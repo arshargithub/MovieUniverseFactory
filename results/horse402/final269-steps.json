@@ -1,0 +1,246 @@
+[
+  {
+    "id": "retarget",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form"
+    ],
+    "acceptance": "Read returned evidence; no known framevisible defect before dependent preview.",
+    "native_recipe": {
+      "path": "results/horse402/final269-retarget-recipe.json",
+      "sha256": "7c062a2b298f969f40493f17663f8972678223c4cadab8c9e3e22dfe9ee33831"
+    }
+  },
+  {
+    "id": "pose_front",
+    "kind": "proof",
+    "depends_on": [
+      "retarget"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form"
+    ],
+    "acceptance": "Read returned evidence; no known framevisible defect before dependent preview.",
+    "native_recipe": {
+      "path": "results/horse402/final269-pose_front-recipe.json",
+      "sha256": "50613a8bde1bda9b865c5e53811628fde2d524f8ec7245aaa5f1172d2cc56479"
+    }
+  },
+  {
+    "id": "pose_side",
+    "kind": "proof",
+    "depends_on": [
+      "retarget",
+      "pose_front"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form"
+    ],
+    "acceptance": "Read returned evidence; no known framevisible defect before dependent preview.",
+    "native_recipe": {
+      "path": "results/horse402/final269-pose_side-recipe.json",
+      "sha256": "772f62864075dfcf17bca183e8bf80da7fd4c388b369fe54f694accfacb81720"
+    }
+  },
+  {
+    "id": "pose_oblique",
+    "kind": "proof",
+    "depends_on": [
+      "retarget",
+      "pose_front",
+      "pose_side"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form"
+    ],
+    "acceptance": "Read returned evidence; no known framevisible defect before dependent preview.",
+    "native_recipe": {
+      "path": "results/horse402/final269-pose_oblique-recipe.json",
+      "sha256": "52167c37570ea251db033d3c4c64b844ad70119e827256a33902d0ce78ff68c5"
+    }
+  },
+  {
+    "id": "preview01",
+    "kind": "proof",
+    "depends_on": [
+      "retarget",
+      "pose_front",
+      "pose_side",
+      "pose_oblique"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form"
+    ],
+    "acceptance": "Read returned evidence; no known framevisible defect before dependent preview.",
+    "native_recipe": {
+      "path": "results/horse402/final269-preview01-recipe.json",
+      "sha256": "1b7a385a0a22e843f6a8e737ed79986aa1c31858c0c35dfc750db41454229a6c"
+    }
+  },
+  {
+    "id": "preview02",
+    "kind": "proof",
+    "depends_on": [
+      "retarget",
+      "pose_front",
+      "pose_side",
+      "pose_oblique",
+      "preview01"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form"
+    ],
+    "acceptance": "Read returned evidence; no known framevisible defect before dependent preview.",
+    "native_recipe": {
+      "path": "results/horse402/final269-preview02-recipe.json",
+      "sha256": "fa7cce4eeb948b1728d4b491bc7bdd501e758c5d44aa05eb5d223c70662c0d24"
+    }
+  },
+  {
+    "id": "preview03",
+    "kind": "proof",
+    "depends_on": [
+      "retarget",
+      "pose_front",
+      "pose_side",
+      "pose_oblique",
+      "preview01",
+      "preview02"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form"
+    ],
+    "acceptance": "Read returned evidence; no known framevisible defect before dependent preview.",
+    "native_recipe": {
+      "path": "results/horse402/final269-preview03-recipe.json",
+      "sha256": "4cb6ae73099d097b37c3a72ebe9eb8d701a08c5fe6da949d7d9605715d688f3f"
+    }
+  },
+  {
+    "id": "preview04",
+    "kind": "proof",
+    "depends_on": [
+      "retarget",
+      "pose_front",
+      "pose_side",
+      "pose_oblique",
+      "preview01",
+      "preview02",
+      "preview03"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form"
+    ],
+    "acceptance": "Read returned evidence; no known framevisible defect before dependent preview.",
+    "native_recipe": {
+      "path": "results/horse402/final269-preview04-recipe.json",
+      "sha256": "919d96980ca773018e1a410259e475851a32621d130bce4cc3aa2fe0d909c769"
+    }
+  },
+  {
+    "id": "preview05",
+    "kind": "proof",
+    "depends_on": [
+      "retarget",
+      "pose_front",
+      "pose_side",
+      "pose_oblique",
+      "preview01",
+      "preview02",
+      "preview03",
+      "preview04"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form"
+    ],
+    "acceptance": "Read returned evidence; no known framevisible defect before dependent preview.",
+    "native_recipe": {
+      "path": "results/horse402/final269-preview05-recipe.json",
+      "sha256": "7e95bb1488565228bc48197359cf128ed3f4f1d7002750d7a44a4a64dedafb42"
+    }
+  },
+  {
+    "id": "preview06",
+    "kind": "proof",
+    "depends_on": [
+      "retarget",
+      "pose_front",
+      "pose_side",
+      "pose_oblique",
+      "preview01",
+      "preview02",
+      "preview03",
+      "preview04",
+      "preview05"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form"
+    ],
+    "acceptance": "Read returned evidence; no known framevisible defect before dependent preview.",
+    "native_recipe": {
+      "path": "results/horse402/final269-preview06-recipe.json",
+      "sha256": "a96e057e2e493524b341eed1def7c200a48fc160d881c8876e59028017fa4aa4"
+    }
+  }
+]

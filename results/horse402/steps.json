@@ -1,0 +1,79 @@
+[
+  {
+    "id": "import",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look"
+    ],
+    "acceptance": "Actual source integrity and no hidden anatomy defect; image judgments separate from import transport.",
+    "native_recipe": {
+      "path": "results/horse402/import-recipe.json",
+      "sha256": "aa7ed9c0065a872ac5526639f58ff25f79d37fcc870e8f0a64de4eb248bf32cf"
+    }
+  },
+  {
+    "id": "front",
+    "kind": "proof",
+    "depends_on": [
+      "import"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look"
+    ],
+    "acceptance": "Actual source integrity and no hidden anatomy defect; image judgments separate from import transport.",
+    "native_recipe": {
+      "path": "results/horse402/front-recipe.json",
+      "sha256": "f3687e69c77b855d6dccd26551774451827b575151f53a9ae429900086062bda"
+    }
+  },
+  {
+    "id": "side",
+    "kind": "proof",
+    "depends_on": [
+      "import",
+      "front"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look"
+    ],
+    "acceptance": "Actual source integrity and no hidden anatomy defect; image judgments separate from import transport.",
+    "native_recipe": {
+      "path": "results/horse402/side-recipe.json",
+      "sha256": "675a97e3670ad76a1d67ea989ff192ca7d042c3565bf61cce0787a00b7cc0d41"
+    }
+  },
+  {
+    "id": "oblique",
+    "kind": "proof",
+    "depends_on": [
+      "import",
+      "front",
+      "side"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look"
+    ],
+    "acceptance": "Actual source integrity and no hidden anatomy defect; image judgments separate from import transport.",
+    "native_recipe": {
+      "path": "results/horse402/oblique-recipe.json",
+      "sha256": "c766ad9550857172ba5d94469b060f7d675b1ae1c63e75f9272a73cdc4c3bc81"
+    }
+  }
+]

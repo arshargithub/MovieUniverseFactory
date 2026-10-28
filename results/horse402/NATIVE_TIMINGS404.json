@@ -1,0 +1,87 @@
+{
+  "jobs": [
+    {
+      "job": "horse403-neutral-import",
+      "exit_code": -11,
+      "elapsed_seconds": 0.8156875842250884,
+      "evidence": {
+        "path": ".runtime/factory-native/horse403-neutral-import/runner-status.json",
+        "sha256": "623e19d626a72f1f86dda9591e1c93251ce3e25c421c3ca64c6c9fcba9db6d80"
+      }
+    },
+    {
+      "job": "horse403-recovered-front",
+      "exit_code": 0,
+      "elapsed_seconds": 2.515492499805987,
+      "evidence": {
+        "path": ".runtime/factory-native/horse403-recovered-front/runner-status.json",
+        "sha256": "9976ca9e7e9f910cd7eb922fa32ca0281a3b076f5d91cfe51bbc53a928108abe"
+      }
+    },
+    {
+      "job": "horse403-recovered-import",
+      "exit_code": 0,
+      "elapsed_seconds": 13.905317791737616,
+      "evidence": {
+        "path": ".runtime/factory-native/horse403-recovered-import/runner-status.json",
+        "sha256": "056dbcb85c76651491f83ebe9f1e4c8d5745fb3b25450b4ee81e52c2c9eb938a"
+      }
+    },
+    {
+      "job": "horse403-recovered-oblique",
+      "exit_code": 0,
+      "elapsed_seconds": 2.368504249956459,
+      "evidence": {
+        "path": ".runtime/factory-native/horse403-recovered-oblique/runner-status.json",
+        "sha256": "4a40b5e3ddd93b5d18e2ec603d682f7f93fe777b5bf5ffc56f20f57e9087a747"
+      }
+    },
+    {
+      "job": "horse403-recovered-side",
+      "exit_code": 0,
+      "elapsed_seconds": 2.3550394591875374,
+      "evidence": {
+        "path": ".runtime/factory-native/horse403-recovered-side/runner-status.json",
+        "sha256": "f06fce872effa30517d5abd0f84954c22dc47b91d3078c3302670ca3a186ca62"
+      }
+    },
+    {
+      "job": "horse404-c269-pose_front",
+      "exit_code": 0,
+      "elapsed_seconds": 7.746597416698933,
+      "evidence": {
+        "path": ".runtime/factory-native/horse404-c269-pose_front/runner-status.json",
+        "sha256": "52c0b5dc4ea178c4369b94ab0ff98bcbae2a3583be5ed9463a0a476e7efbc693"
+      }
+    },
+    {
+      "job": "horse404-c269-retarget",
+      "exit_code": 0,
+      "elapsed_seconds": 1.459865334443748,
+      "evidence": {
+        "path": ".runtime/factory-native/horse404-c269-retarget/runner-status.json",
+        "sha256": "8d232d3c6a2ce3105826e88c54998c69a64d0bf39aaa7050ce3dc6cacf8e5c75"
+      }
+    },
+    {
+      "job": "horse404-pose_front",
+      "exit_code": 0,
+      "elapsed_seconds": 6.12426820769906,
+      "evidence": {
+        "path": ".runtime/factory-native/horse404-pose_front/runner-status.json",
+        "sha256": "7b316fe52fcf9c21d87bd9e11688ab6196dfc77bda9222e301db7a2dd2f0b693"
+      }
+    },
+    {
+      "job": "horse404-retarget",
+      "exit_code": 0,
+      "elapsed_seconds": 1.3905577077530324,
+      "evidence": {
+        "path": ".runtime/factory-native/horse404-retarget/runner-status.json",
+        "sha256": "3fd5a7e45dc11b3ecc636085187b8317942d1d2c6859df1085899a0c9d56d91c"
+      }
+    }
+  ],
+  "total_native_process_seconds": 38.68133025150746,
+  "scope": "Measured child-process occupancy only; serial jobs. Not net engineering time. No invented job start/end timestamps; operating capture gap remains explicit."
+}

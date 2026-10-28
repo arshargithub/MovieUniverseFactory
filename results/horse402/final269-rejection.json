@@ -1,0 +1,49 @@
+{
+  "verdict": "FAIL",
+  "run_digest": "3842c5fbfe056ec114f5e9bb1b5bc8ee1afac2de760118edca544c6e6cd768f1",
+  "observation": "Final269 rejected: absolute segment aiming changes limb placement but leaves unsupported hollow chest at333 and an unnatural folded transverse chest/foreleg flap at339. No source skin/geometry edit occurred. Stop this bounded donor qualification.",
+  "comparison": "Actual same-profile333/339 against268failure and physical rearing reference: target supported breast/root form still absent. Neutral source proof remains valid only in neutral; no posed or AV acceptance.",
+  "open_defects": [
+    "horse404-loaded-chest-collapse",
+    "horse404-descent-chest-web"
+  ],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse404-c269-pose_front/snapshot.json",
+      "sha256": "d8c159970926e683193f0d8ce2d0e0e9bef2d1967a4bf883de71354714c158c9"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse404-c269-pose_front/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse404-c269-pose_front/script-diagnostics.json",
+      "sha256": "0d76979b7f107aa06fbe95c4cc7088d16ef2b4c03f0a6477a840d42f8093cafa"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/horse404-c269-pose_front/frame.png",
+      "sha256": "016313dd664c8030e2ba5a434007d116927e00098e27ba780364ccb03b82e44b"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/horse404-c269-pose_front/frames.json",
+      "sha256": "29335e258f1919c428a8e5c56f0efbaf5f4cdadbc9882bb83751ac5cacdf18d4"
+    },
+    "frame_283": {
+      "path": ".runtime/factory-native/horse404-c269-pose_front/frame.png",
+      "sha256": "016313dd664c8030e2ba5a434007d116927e00098e27ba780364ccb03b82e44b"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/horse404-c269-pose_front/frame-0333.png",
+      "sha256": "0c51bff06efe1960926b88b38e1cd24bfe50bdb0c30b0f65d1f0411142c41f70"
+    },
+    "frame_339": {
+      "path": ".runtime/factory-native/horse404-c269-pose_front/frame-0339.png",
+      "sha256": "b4c738c76d172ed2e0511bea8f3bc9220282fbef4480eabbddb4d39dacaac6f5"
+    }
+  },
+  "proof_kinds397": [],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Second and final failed mapping control; no continuation or preview under this exhausted allocation."
+  }
+}

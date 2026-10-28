@@ -1,0 +1,49 @@
+{
+  "verdict": "FAIL",
+  "run_digest": "7fcabd7159f07a3dab2cd0e0e2e6ded69b291198607ddfa4092a0bf0ffef0c06",
+  "observation": "Rejected mapping control: at333 loaded chest is recessed/strut-like; at339 chest forms a hanging transverse web/flap. Neutral source validity is retained separately; this operation does not qualify posed form or subsequent previews.",
+  "comparison": "Actual333/339front against neutral403 and physical stud-rear reference: natural supported breast/foreleg roots absent. Geometry/weights signature still preserved; preservation alone is not usable posed proof.",
+  "open_defects": [
+    "horse404-loaded-chest-collapse",
+    "horse404-descent-chest-web"
+  ],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse404-pose_front/snapshot.json",
+      "sha256": "8a39de06c8fd39d84fe942b797083bd1a5f85f37b90a27b202a4b82f15a4f80a"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse404-pose_front/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse404-pose_front/script-diagnostics.json",
+      "sha256": "0d76979b7f107aa06fbe95c4cc7088d16ef2b4c03f0a6477a840d42f8093cafa"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/horse404-pose_front/frame.png",
+      "sha256": "d461483c4f37cb47c12850e58fcbe839a2f0779120c763d625da40440388ceae"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/horse404-pose_front/frames.json",
+      "sha256": "7a837c6874d4d9acc5874f8720f0f736122c643ba742e0347a4bd95ee112ad16"
+    },
+    "frame_283": {
+      "path": ".runtime/factory-native/horse404-pose_front/frame.png",
+      "sha256": "d461483c4f37cb47c12850e58fcbe839a2f0779120c763d625da40440388ceae"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/horse404-pose_front/frame-0333.png",
+      "sha256": "a35a46e8ae9a55902e9abc09d92d6391dafee849bd451d127c8c0951f3cd049f"
+    },
+    "frame_339": {
+      "path": ".runtime/factory-native/horse404-pose_front/frame-0339.png",
+      "sha256": "57691a61c5c314d69087c89d872b22b1a98f1a98fc445aa47e92004344d5922b"
+    }
+  },
+  "proof_kinds397": [],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Failed rest-relative mapping experiment. No posed source or fullspeed approval. Neutral-only source proof unchanged."
+  }
+}

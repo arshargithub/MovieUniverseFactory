@@ -1,0 +1,60 @@
+{
+  "verdict": "PASS",
+  "run_digest": "fd6b412fa011fb472de936355067c41cc8a7c5791c0245a1828dd446577b88ad",
+  "observation": "Inspected actual front: complete horse in frame, aligned limbs and continuous chest/neck silhouette, no visible detached root or projecting graft. Low-detail head/coat/tail remain unqualified; faint transverse chest shading needs side/oblique inspection. This passes only native-view availability/preservation, not whole anatomy.",
+  "comparison": "Actual unlit-free diffuse source versus expected complete-source view; full3view anatomical judgment deferred to oblique aggregate.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse403-recovered-front/snapshot.json",
+      "sha256": "0383e9753721166869dfea6713e988bff3387408f2aa5dc13da75f0027e6ec7a"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse403-recovered-front/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse403-recovered-front/script-diagnostics.json",
+      "sha256": "0d76979b7f107aa06fbe95c4cc7088d16ef2b4c03f0a6477a840d42f8093cafa"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/horse403-recovered-front/frame.png",
+      "sha256": "5adab7b57eb163b3deea38a7bd3d53c241e29580386081ffbdcd7622524c37ef"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/horse403-recovered-front/frames.json",
+      "sha256": "ba84bcdb2bf231701857e38ed789a4be946c557596f62efc33d43b3033948559"
+    },
+    "frame_283": {
+      "path": ".runtime/factory-native/horse403-recovered-front/frame.png",
+      "sha256": "5adab7b57eb163b3deea38a7bd3d53c241e29580386081ffbdcd7622524c37ef"
+    }
+  },
+  "proof_kinds397": [],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "First actual neutralview; only source transport/image availability, no targetform proof."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Freshopen snapshot and source preservation verified."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Needs complete matched source-form views before qualified anatomy/film judgment."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Needs complete matched source-form views before qualified anatomy/film judgment."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Needs complete matched source-form views before qualified anatomy/film judgment."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Needs complete matched source-form views before qualified anatomy/film judgment."
+    }
+  }
+}

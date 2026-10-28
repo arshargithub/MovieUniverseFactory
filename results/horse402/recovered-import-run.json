@@ -1,0 +1,42 @@
+{
+  "id": "horse403-recovered-import",
+  "task": "sikh335-supporting-appearance",
+  "step": "import",
+  "cycle": 267,
+  "fingerprint": "c7800efbdf302de56ecd52130dd4940eb9c5f00e668b284e12c96ed657062946",
+  "parent": {
+    "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+    "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44"
+  },
+  "job_digest": "1a72fa5c478f61ef7880372ebd46d7508632596c394d07e4a022adebc1fd3efc",
+  "handler_digest": "9ef72f83ae8794bfc98074d9c301bcce08fd4fa5518882b0aa2accf683443673",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse403-recovered-import/snapshot.json",
+      "sha256": "0383e9753721166869dfea6713e988bff3387408f2aa5dc13da75f0027e6ec7a"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse403-recovered-import/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse403-recovered-import/script-diagnostics.json",
+      "sha256": "667e93f3bfa530da20b180ad78db86449847968bfacbae0a33bbb016b01c4372"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse403-recovered-import/scene.blend",
+      "sha256": "9c01796e2f7238faebab59538156e0002b9257db71f2ffcf260b7f6dd500e9fa"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/horse403-recovered-import/patch-evidence.json",
+      "sha256": "a749790a674433d97fe4db7db3ad56b913bf5187385c10dc957cd3c74e45264a"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/horse402/import-recipe.json",
+    "sha256": "aa7ed9c0065a872ac5526639f58ff25f79d37fcc870e8f0a64de4eb248bf32cf"
+  }
+}

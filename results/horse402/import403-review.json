@@ -1,0 +1,62 @@
+{
+  "verdict": "PASS",
+  "run_digest": "fc4da9db8516d307542432c7189dc7758319905cfce61b084e83cbe85fc87939",
+  "observation": "Actual isolated native source saved:1903vertices,42source joints represented in native rig, originalembedded material replaced with diagnostic diffuse only. No drivers, embedded scripts or unresolved linked dependencies.92accepted source frames retained as inert data. No anatomy/AV qualification.",
+  "comparison": "Fixed source/accepted80hashes, actual imported rig/mesh ownership and script/dependency report versus reviewed import contract.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse403-recovered-import/snapshot.json",
+      "sha256": "0383e9753721166869dfea6713e988bff3387408f2aa5dc13da75f0027e6ec7a"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse403-recovered-import/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse403-recovered-import/script-diagnostics.json",
+      "sha256": "667e93f3bfa530da20b180ad78db86449847968bfacbae0a33bbb016b01c4372"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse403-recovered-import/scene.blend",
+      "sha256": "9c01796e2f7238faebab59538156e0002b9257db71f2ffcf260b7f6dd500e9fa"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/horse403-recovered-import/patch-evidence.json",
+      "sha256": "a749790a674433d97fe4db7db3ad56b913bf5187385c10dc957cd3c74e45264a"
+    }
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Source transport only; actual image form and motion remain unqualified."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Protected source native and GLB hashes retained; isolated donor owns skin."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Import does not supply required visual or human AV evidence."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Import does not supply required visual or human AV evidence."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Import does not supply required visual or human AV evidence."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Import does not supply required visual or human AV evidence."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Import does not supply required visual or human AV evidence."
+    }
+  }
+}

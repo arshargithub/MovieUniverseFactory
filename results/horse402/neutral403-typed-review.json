@@ -1,0 +1,219 @@
+{
+  "criteria": [
+    "preservation",
+    "form",
+    "interfaces",
+    "evidence",
+    "whole_look"
+  ],
+  "evidence": {
+    "front_frame": {
+      "binding": {
+        "path": ".runtime/factory-native/horse403-recovered-front/frame.png",
+        "sha256": "5adab7b57eb163b3deea38a7bd3d53c241e29580386081ffbdcd7622524c37ef"
+      },
+      "mode": "image",
+      "candidate_digest": "e29c11b3e56cbac4f26b7ac7fa8f8dddca38901801fd92509a8044b2696114fd",
+      "scope": "Actual neutral front native source-form evidence only"
+    },
+    "front_snapshot": {
+      "binding": {
+        "path": ".runtime/factory-native/horse403-recovered-front/snapshot.json",
+        "sha256": "0383e9753721166869dfea6713e988bff3387408f2aa5dc13da75f0027e6ec7a"
+      },
+      "mode": "technical",
+      "candidate_digest": "e29c11b3e56cbac4f26b7ac7fa8f8dddca38901801fd92509a8044b2696114fd",
+      "scope": "Actual neutral front native source-form evidence only"
+    },
+    "side_frame": {
+      "binding": {
+        "path": ".runtime/factory-native/horse403-recovered-side/frame.png",
+        "sha256": "1ed743b7dd3b0b320551adf03bcbe95272af2a50b25a8afb95782499223241cc"
+      },
+      "mode": "image",
+      "candidate_digest": "e29c11b3e56cbac4f26b7ac7fa8f8dddca38901801fd92509a8044b2696114fd",
+      "scope": "Actual neutral side native source-form evidence only"
+    },
+    "side_snapshot": {
+      "binding": {
+        "path": ".runtime/factory-native/horse403-recovered-side/snapshot.json",
+        "sha256": "0383e9753721166869dfea6713e988bff3387408f2aa5dc13da75f0027e6ec7a"
+      },
+      "mode": "technical",
+      "candidate_digest": "e29c11b3e56cbac4f26b7ac7fa8f8dddca38901801fd92509a8044b2696114fd",
+      "scope": "Actual neutral side native source-form evidence only"
+    },
+    "oblique_frame": {
+      "binding": {
+        "path": ".runtime/factory-native/horse403-recovered-oblique/frame.png",
+        "sha256": "969eecb793438e471ae75c0968b511c1ff95a1f4a8b752763bc3b7fa1165c9c4"
+      },
+      "mode": "image",
+      "candidate_digest": "e29c11b3e56cbac4f26b7ac7fa8f8dddca38901801fd92509a8044b2696114fd",
+      "scope": "Actual neutral oblique native source-form evidence only"
+    },
+    "oblique_snapshot": {
+      "binding": {
+        "path": ".runtime/factory-native/horse403-recovered-oblique/snapshot.json",
+        "sha256": "0383e9753721166869dfea6713e988bff3387408f2aa5dc13da75f0027e6ec7a"
+      },
+      "mode": "technical",
+      "candidate_digest": "e29c11b3e56cbac4f26b7ac7fa8f8dddca38901801fd92509a8044b2696114fd",
+      "scope": "Actual neutral oblique native source-form evidence only"
+    }
+  },
+  "contract_checks397": [
+    {
+      "id": "preservation",
+      "status": "PASS",
+      "observation": "Original protected native/GLB files retained; snapshot matches on fresh reopen and no legacy drivers/scripts in new scene.",
+      "cells": [
+        {
+          "id": "283:abhay_front402",
+          "status": "PASS",
+          "evidence": [
+            "front_snapshot"
+          ]
+        },
+        {
+          "id": "283:abhay_side402",
+          "status": "PASS",
+          "evidence": [
+            "side_snapshot"
+          ]
+        },
+        {
+          "id": "283:abhay_oblique402",
+          "status": "PASS",
+          "evidence": [
+            "oblique_snapshot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "status": "PASS",
+      "observation": "All3actual neutral views show connected supported breast, shoulder/upperforeleg roots and lowerneck; no projecting inherited graft, detached roots or broad flat replacementplate. Raised/descent still untested.",
+      "cells": [
+        {
+          "id": "283:abhay_front402",
+          "status": "PASS",
+          "evidence": [
+            "front_snapshot",
+            "front_frame"
+          ]
+        },
+        {
+          "id": "283:abhay_side402",
+          "status": "PASS",
+          "evidence": [
+            "side_snapshot",
+            "side_frame"
+          ]
+        },
+        {
+          "id": "283:abhay_oblique402",
+          "status": "PASS",
+          "evidence": [
+            "oblique_snapshot",
+            "oblique_frame"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interfaces",
+      "status": "PASS",
+      "observation": "New42joint armature owns1903vertex skin. Finite normalized weights and42joints; oldrig excluded. Neutral transform/grounding coherent; future retarget, rider/tack/coat contacts remain unqualified.",
+      "cells": [
+        {
+          "id": "283:abhay_front402",
+          "status": "PASS",
+          "evidence": [
+            "front_snapshot",
+            "front_frame"
+          ]
+        },
+        {
+          "id": "283:abhay_side402",
+          "status": "PASS",
+          "evidence": [
+            "side_snapshot",
+            "side_frame"
+          ]
+        },
+        {
+          "id": "283:abhay_oblique402",
+          "status": "PASS",
+          "evidence": [
+            "oblique_snapshot",
+            "oblique_frame"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "status": "PASS",
+      "observation": "Actual front,side,oblique native frames inspected at720px; source scene independently reopened for each. No image-generation or reference substituted for candidate.",
+      "cells": [
+        {
+          "id": "283:abhay_front402",
+          "status": "PASS",
+          "evidence": [
+            "front_snapshot",
+            "front_frame"
+          ]
+        },
+        {
+          "id": "283:abhay_side402",
+          "status": "PASS",
+          "evidence": [
+            "side_snapshot",
+            "side_frame"
+          ]
+        },
+        {
+          "id": "283:abhay_oblique402",
+          "status": "PASS",
+          "evidence": [
+            "oblique_snapshot",
+            "oblique_frame"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whole_look",
+      "status": "PASS",
+      "observation": "Unarmored source has ordinary credible horse proportions and a supported whole-body silhouette. Coat/eyes/mane/tail and coarse joints are finishing limitations; no final film or majestic-performance acceptance claimed.",
+      "cells": [
+        {
+          "id": "283:abhay_front402",
+          "status": "PASS",
+          "evidence": [
+            "front_snapshot",
+            "front_frame"
+          ]
+        },
+        {
+          "id": "283:abhay_side402",
+          "status": "PASS",
+          "evidence": [
+            "side_snapshot",
+            "side_frame"
+          ]
+        },
+        {
+          "id": "283:abhay_oblique402",
+          "status": "PASS",
+          "evidence": [
+            "oblique_snapshot",
+            "oblique_frame"
+          ]
+        }
+      ]
+    }
+  ]
+}

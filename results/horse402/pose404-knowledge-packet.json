@@ -1,0 +1,890 @@
+{
+  "schema_version": 1,
+  "task": {
+    "id": "horse404-posed-source",
+    "operation": "modeling",
+    "entities": [
+      "nihang_horse",
+      "nihang_leader",
+      "renderer"
+    ],
+    "query": "free replacement horse source rig chest anatomy reference pose deformation preservation micro appearance",
+    "intent": "Test the qualified independent horse skin under the accepted powerful rear, without rebuilding anatomy.",
+    "phase": "execution",
+    "inputs": {
+      ".runtime/art-direction/anatomy386-references/lyndon-body-reference.npz": "b789da02d821f2d8b7cb00afe5c8548a3555f80bb22c642bdd94bfd3419d992a",
+      ".runtime/art-direction/anatomy386-references/registered-study204.png": "a1fbc793b5aac094bce1818e84ad7e73173b3af4be0838a3f82623c318cab13f",
+      ".runtime/art-direction/anatomy387-references/study237-b.png": "f0efc2ffb103a4679d2ccd006e5a54dcbe9ddad4bd14ac6ec46160c4dbbb85a1",
+      ".runtime/art-direction/series01-finish248/opening08/actual-450.png": "c874497d244bb8b896d952a8ee30536d33b79bee3d62d4cefd50c8221a37498a",
+      ".runtime/art-direction/series01-sikh256/references/reference-b.mov": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2",
+      ".runtime/art-direction/sikh379-references/cavalo-rear.jpg": "1f99a25cd924d3d7bcc7429e13fe4d6fc1dd4937bccb015b4fa521e725fc1801",
+      ".runtime/art-direction/sikh379-references/friesian-rear.jpg": "fc23837380c482e30224ba371ffc443e1a7540d34386cb20c4002fd250d789d4",
+      ".runtime/art-direction/sikh379-references/umn-front-pectorals.jpg": "d02fe0eb122be49b7510dea2c570f4e057a1e3a0dae40161da48eca9215f5aa3",
+      ".runtime/art-direction/sikh381-references/front-stock-preview.jpg": "2e9fbc0cd7de46dad54f527dd789a46bae2fedea77f0c51030b431ee1978c242",
+      ".runtime/art-direction/sikh381-references/stud-rear.jpg": "920ee4387eadbd24e7e954026115ef3ca8f19b9ca028feb2051b5ecbed109fa4",
+      ".runtime/assets/horse399-quarantine/abhay-source.glb": "f6ff999f847811fd40ebd5e26d40654a5897650f2bfba07b995b8aeec73acb02",
+      ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44",
+      ".runtime/factory-native/sikh386-appearance-c182-front/frame.png": "5a474a8dbcbbb45849af85e9147fafaf4063a48629848b12f8d43a9607058696",
+      ".runtime/factory-native/sikh386-appearance-c182-oblique/frame.png": "2b1ca05d9880f45f64edb2040215da49882ab25d1b2049b83cb9f79ec9694c73",
+      ".runtime/factory-native/sikh386-appearance-c182-side/frame.png": "f2e14ac6bf79574d803565ba65ced22b923b0951e99b50721dbcc98cd15a9ef3",
+      "docs/engineering-intelligence/STAGE_MODEL_ROUTING.md": "5915d56c14961e2a55c80c83ad368393c39b73b11fdfe1929eca4203244b67e0",
+      "docs/knowledge/CURRENT_PRODUCTION_STATE.md": "1222c83c0cec5e8c6df2dc51e8c1cc40dae2218574f040550816088050cd264d",
+      "docs/knowledge/GOVERNANCE_CONFORMANCE_401.md": "1878cfdf4efe1cba34311625d0c1fe1bb0e0a110fcd3aa5ec4996aa3530811ad",
+      "docs/knowledge/MICRO_APPEARANCE_WORKFLOW_386.md": "8020de82e2bd89eed6eec0c08cd2d3cfe4ef1026e15c6182b7e2cc01becf97ee",
+      "docs/knowledge/NATIVE_WORKFLOW_334.md": "73366bd536e11b5a572114e2a9e7b091024a98ac51063997e5f1909b843575cc",
+      "docs/knowledge/REFERENCE_READINESS_378.md": "9c286ec7d930e79197faacd464a478387eb1793e5d24a1b63319c986c4303208",
+      "docs/planning/SHOT_BEAT_QUALITY_BRIEF.md": "f76a2f4b78597bd19605425a6fb4569e5ed3c68e17e16029e03a572880a34dda",
+      "results/horse402/ALLOWANCE.json": "367186e6522468e9cbacde9cbe9ad575f139653438255d7ad15522ef5b23d392",
+      "results/horse402/REQUEST.md": "81fd828ca5a815c05589c939b296309ea26bf4f7d1aca0830e65092e6df1b935",
+      "results/horse402/STRATEGY.md": "62a80bb62888e94d5e3536a4732d572abc09624153108ada26d781355826c62b",
+      "results/horse402/front-recipe.json": "f3687e69c77b855d6dccd26551774451827b575151f53a9ae429900086062bda",
+      "results/horse402/import-recipe.json": "aa7ed9c0065a872ac5526639f58ff25f79d37fcc870e8f0a64de4eb248bf32cf",
+      "results/horse402/knowledge-task.json": "ddbd33e1d44ad10ea833353532f8b443988da353684e33a302384a250a7922f8",
+      "results/horse402/oblique-recipe.json": "c766ad9550857172ba5d94469b060f7d675b1ae1c63e75f9272a73cdc4c3bc81",
+      "results/horse402/side-recipe.json": "675a97e3670ad76a1d67ea989ff192ca7d042c3565bf61cce0787a00b7cc0d41",
+      "results/nihang-scope-review365/ANALYSIS.md": "34515295a8e2700aca5c0e1dc49bffd60d7f25244ae656d885574e2075eb91f8",
+      "results/sikh331/PROOF_AUDIT.md": "24ed70645393f90aeca5898ca917b88aa6ffa129b3d232d687cadbd06fccbc4f",
+      "results/sikh335/STRATEGY.md": "41500855f0ff4c10b905a6cb280e4b6e99a7248b2a9962761d9a8fc97fffae11",
+      "results/sikh335/cast-inspect/FINDINGS.md": "e1231175c431e42bce75208ebbd2efeb752bb79da87de8766877d9b1fddbb637",
+      "results/sikh348/NEXT_PROOF.md": "a5e97945f85c295ca013943298ff8d894f47aca4414fc53422f7fde81e510b09",
+      "results/sikh351/GROUNDING_RECONCILIATION.md": "1a627d2f65cc418599919ef84c46fca204211875c91588a0dea4b64d8dd11808",
+      "results/sikh352/LEARNINGS.md": "4e5f387b0c67eb586667c97117253caeff7ad939e5ebbd906d1b0f31930c8992",
+      "results/sikh352/STRATEGY.md": "4e1fc267f76700cf56afd3d880bd09ba8d67cdbbe8a8bc6507a2aa5cd4e0f6d6",
+      "results/sikh353/LEARNINGS.md": "68bfb72e32f682c8258fc920c726fb1f66afa9a9e48d33228b9ed25df771d981",
+      "results/sikh353/STRATEGY.md": "187c6b3fad90a80aab289a577ff6ad21449169925c5974bda04ff1ff2fa52389",
+      "results/sikh354/LEARNINGS.md": "e7aa493fdc4e008e780b8432784833937ae0203796281594969c22f1d81ccc14",
+      "results/sikh354/RETRO_AUDIT.md": "c8f36cf66031c06595e513f83a2f5334f562ad45dfbf3c950fc0eaff382f6048",
+      "results/sikh354/STRATEGY.md": "9bd5eba5733dc751e64e5e957aaae3172972573cb4c1a5169c4b80cf762f5ebe",
+      "results/sikh357/LEARNINGS.md": "9cc3c8a150783b40ed9c22871cd676edf9ba6aac8c4be7b61b2e1fff005d9b16",
+      "results/sikh357/STRATEGY.md": "e45b13dd1dff6b40aee2cd8bfaec9bc0dae544c8989df3ef09c1cfc9033ca95a",
+      "results/sikh358/LEARNINGS.md": "ca64171302fb0d5ffb7ef26d68d918e53482145266ff0a4ae7312961cf6ae337",
+      "results/sikh358/STRATEGY.md": "a013e8fe13b53d414cd288f5f9ea9f8a36b64fb459ae45402ff60fcc05146f42",
+      "results/sikh361/LEARNINGS.md": "b44c612c5413a8b45bb50dedbbb865ffd133e6ca5866d81810ce20b96e084a5e",
+      "results/sikh361/STRATEGY.md": "8f07bd01891e82b8f4d2ea0e8ac858b342e9df117f0764310333bb92dadb6bbd",
+      "results/sikh362/STRATEGY.md": "bce8b55cb00a1fc0870788699968d83e3d9297014a8c4c83844a2fd2f2fab7c4",
+      "results/sikh363/APPEARANCE111_REVIEW.md": "c5025263cc5a3abb5935e49835c320c1d9765f25d0d98739cf81ed3d0695a13d",
+      "results/sikh363/CAUSAL_AUDIT.md": "5d163f96fa6ba91fb2688bfd07123a6200b4e3d26fd20b84ec8195e0b2065137",
+      "results/sikh363/CLOTH117_RESULT.md": "32c275204f3c3fb4a27ff1459fb86323873dbc0be46a6b5287339bbbd3e1f2b9",
+      "results/sikh363/LEARNINGS.md": "23fb25c8f1155a66d0758f12a6d340b2731ae64d9af949df22f856894c6da29d",
+      "results/sikh363/REQUEST.md": "f33be4d8e362a6bec2976ce415152cefe1867769254031129d25220a0a3ebe44",
+      "results/sikh363/STRATEGY.md": "403b263174b2fa1ae58b2c737c76fd26278e35ac27c5ae9173925cf003bc1099",
+      "results/sikh373/LEARNINGS.md": "4d7d8b7b41a40df4be54606e27859606b070885a8ba8e5051e539eab81bb1024",
+      "results/sikh374/INTERNAL_REJECTION128.json": "502f7042730ef3eb566626d5fb2da05f5e3b3ab58218ea5b715a04ea8bfdea32",
+      "results/sikh374/LEARNINGS.md": "6718913150021e89a67921f16ec13ef5d88a0a61be274e32804f63cb65a42d32",
+      "results/sikh374/REQUEST.md": "df815d77f02ae5160902ddd7d96c6af8a8a5b29420d9b11dbec5f6aaaf2dc29f",
+      "results/sikh374/SOURCE_FORM124_REVIEW.json": "04545a386ef03eee035a333337c311fd3c45f0b07685e1f75b91f1d0ff5f424a",
+      "results/sikh374/STRATEGY.md": "27408c6d82a131337edf63c3a2421288f485e1c6f122cd45944226d4b2f94f20",
+      "results/sikh375/LEARNINGS.md": "635ae0d057e066fa1fe1eee3ec0a839929c07e7851e767011a004178bec90cc9",
+      "results/sikh375/REQUEST.md": "280e525c13c9fe5f967b7bde0357db8489de307fe4ffb6d18d4df1a29b6fecbe",
+      "results/sikh376/REQUEST.md": "36589e3284f3437bc8b60ef08c633d09932c810a7639877a66176d29613b901a",
+      "results/sikh379/REFERENCE_QUALIFICATION.md": "1d8c810772130d16219b41a374aa6b96563ae1da3b83bc524fc9c4d6eefa7c71",
+      "results/sikh379/REQUEST.md": "757c5a9be0df5b65f7db272f1cc1c319ce88fc722dd86a1c45e1d5cd86b1f34d",
+      "results/sikh380/SWITCH.md": "9d9c9a6eee1c0daa6c129e45d88d01b7fe7404b1d60ae31fea96e1c5cddcbcc5",
+      "results/sikh381/REFERENCE_SUPPLEMENT.md": "8c29f64b8c51d48cbe8e46c110f1d5aa5b306b970b795791eb767b90c05ddc6e",
+      "results/sikh381/REQUEST.md": "f35120a67696cb58de8b5d9744c8ef81ab54610ee97cdd53eb76bd681502c24f",
+      "results/sikh381/RETROSPECTIVE381.md": "4da9df31eb3b812af4fed15e6be9e922f4c339c063b4cdb866478e57ab48e5e1",
+      "results/sikh383/REQUEST.md": "e4826614b6c56157b8c29797666caa779b7bc116e6833c15ba3c12e4672c9648",
+      "results/sikh383/STRATEGY.md": "f9a38ceb222ae78af30d8ebd74b31169b227c6e3e0ba4cb962c35c25087b86c6",
+      "results/sikh384/REFERENCE_QUALIFICATION.md": "d4626265ba7f7e9e2db7ee51f07d08923167ce74acf30ca0da293709f5e216af",
+      "results/sikh384/REQUEST.md": "951a996161a98bebb5ca22a27aef7b7b4e8fac8583c01987ea4b46a710376e6c",
+      "results/sikh384/STRATEGY.md": "22fa4e72a493c13a8a237e95863440d2e50cedfcb4576ec1c9d6e51ff8e4b387",
+      "results/sikh385/AUDIT.md": "1e461c579377938c70d1e7084aee1de1e735629663e6fe8415222038be9cb31b",
+      "results/sikh386/CONTINUATION226.md": "33bb2114e905826f811957a0322b20b4824c12ff9f9f517e0dfcfe823073fe71",
+      "results/sikh386/CYCLE182_CLOSEOUT.json": "080f7d1613ffca5e3642d9d90394ce774990e6aa650477051219e6bee732e4bc",
+      "results/sikh386/REFERENCE204_PREPARATION.json": "5d990afccb5e607d45ed23fc120296f8d305f54a83af9de7d703cd40531b0776",
+      "results/sikh386/REFERENCE204_QUALIFICATION.md": "a9d196246d4cd8f18256b32023f0c6d15889f5131bdc42bcff076dd19f6fd8cb",
+      "results/sikh386/REFERENCE_GEOMETRY_SCREEN.md": "ecdb7b9a8f902254b4d5d340526b20581c91aa1dda081f4f659d86846206b0e7",
+      "results/sikh386/REQUEST.md": "c32fce9c5fb2505bf960695550593094db40de370f7f0075d848ad70014a2f87",
+      "results/sikh386/STRATEGY.md": "3df0e2a6cb6074135f3cfe740a301cd015140cfbbcf83f3100c02abca40d3187",
+      "results/sikh386/rejection196.json": "42ba7ee86ad2543c2fe11d48f731853126c8a733750e33fdc5540b0883c40024",
+      "results/sikh387/REFERENCE237_QUALIFICATION.md": "5461ef3d4326f553bd62f15234e3a602a48e7fd8f15903b8c4b0fdcd1ab00ab3",
+      "results/sikh387/REFERENCE237_RECEIPT.json": "89066168dd65fabaf4f8071841a70abfbb8d5409b7a3f1b35f5cb0c16bdb0c0a",
+      "results/sikh387/REQUEST.md": "4b89d7c31e3835ae72c7b3e19ae4ab939a2f9c79f43cd3b4009b94d67422fbfc",
+      "results/sikh390/REQUEST.md": "860256aaf294039218a6a5268687bcb2dbfb7d271fddf0bfccf52b7e9c9e4424",
+      "results/sikh390/STRATEGY.md": "6147555c124ede19e689cce4a9dcb41b4e97a7221b3e286d0d74cfba8bdf0528",
+      "results/sikh390/task261.json": "972c4967131ab06231b88efc0d1844e6597b58c47b00a5df86c5ff9602264f84",
+      "results/workflow330/NIHANG_PROSPECTIVE_BRIEF.md": "ec6570f24081644d996c6b12d602d10a229f28257c4d18e8c9b67f7cb28b0878",
+      "results/workflow399/ABHAY_METADATA.json": "ef0b25c788b5565b31ca7d997bb531d8e21c240836d45f80f0c5436647c83834",
+      "results/workflow399/SCREEN.md": "aceba2f12eff7f1ce56c86286a78a4f12a2c84143f67f22a02479f5ac42a711a",
+      "scripts/horse402_prepare.py": "06dedfaa93893ec1a251cd7a9d83897759fc8cf0a27b88eb89298eab57d0ed39",
+      "src/movie_factory/adapters/blender/horse402.py": "2d354794a2c96aec496556958f675ed74eb941b79141c5b4eea9d6cfaff4e168",
+      "src/movie_factory/adapters/blender/nihang_control.py": "158ac1056a6609812fd36ff2249ab3232c126e9627cd471cb5560f29a71f4d00",
+      "src/movie_factory/adapters/blender/nihang_patch.py": "c33d2dcadc83f4086666663b72d6f2c78b8f581ea109d1a32658c6e1307d9c97",
+      "src/movie_factory/production_contracts.py": "b693d373deb5eb2a10b08b79c24f21bd0b03374cc32eb99158fb3883e57f031f",
+      "results/horse402/ALLOCATION404_APPROVAL.md": "4a7a5877d562d13b1a2d59dddd23c352d023d89082cf172249274c6771b6d4ec",
+      "results/horse402/neutral403-proof.json": "bcf85e411fc45343a3caac4d6935d20325f72a920653fba526fa2dea97adf067",
+      "results/horse402/SOURCE_SKIN_AUDIT.json": "de67ed76858a0221d72e6a79257a4b917c9d41e8b981d5f0a7ecc253aad9146e",
+      "scripts/horse404_plan.py": "9f2991d9d138ea573b2401ecdae062093e53c89c0d204f0e835ff3fbd5867e0b",
+      "src/movie_factory/qualified_component_group403.py": "11e2e7d8043cfd4fb17a6ef188ca40897e30038002cf1c0542de5e6c4426eab2",
+      "results/horse402/pose404-retarget-recipe.json": "ad768f2c5dfc37a2c6c5528a9aaf0a5382ade65b715ff7fac99cb5f8b7bdc9c8",
+      "results/horse402/pose404-pose_front-recipe.json": "50613a8bde1bda9b865c5e53811628fde2d524f8ec7245aaa5f1172d2cc56479",
+      "results/horse402/pose404-pose_side-recipe.json": "772f62864075dfcf17bca183e8bf80da7fd4c388b369fe54f694accfacb81720",
+      "results/horse402/pose404-pose_oblique-recipe.json": "52167c37570ea251db033d3c4c64b844ad70119e827256a33902d0ce78ff68c5",
+      "results/horse402/pose404-preview01-recipe.json": "1b7a385a0a22e843f6a8e737ed79986aa1c31858c0c35dfc750db41454229a6c",
+      "results/horse402/pose404-preview02-recipe.json": "fa7cce4eeb948b1728d4b491bc7bdd501e758c5d44aa05eb5d223c70662c0d24",
+      "results/horse402/pose404-preview03-recipe.json": "4cb6ae73099d097b37c3a72ebe9eb8d701a08c5fe6da949d7d9605715d688f3f",
+      "results/horse402/pose404-preview04-recipe.json": "919d96980ca773018e1a410259e475851a32621d130bce4cc3aa2fe0d909c769",
+      "results/horse402/pose404-preview05-recipe.json": "7e95bb1488565228bc48197359cf128ed3f4f1d7002750d7a44a4a64dedafb42",
+      "results/horse402/pose404-preview06-recipe.json": "a96e057e2e493524b341eed1def7c200a48fc160d881c8876e59028017fa4aa4",
+      ".runtime/factory-native/horse403-recovered-import/snapshot.json": "0383e9753721166869dfea6713e988bff3387408f2aa5dc13da75f0027e6ec7a",
+      ".runtime/factory-native/horse403-recovered-import/dependencies.json": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d",
+      ".runtime/factory-native/horse403-recovered-import/script-diagnostics.json": "667e93f3bfa530da20b180ad78db86449847968bfacbae0a33bbb016b01c4372",
+      ".runtime/factory-native/horse403-recovered-import/scene.blend": "9c01796e2f7238faebab59538156e0002b9257db71f2ffcf260b7f6dd500e9fa",
+      ".runtime/factory-native/horse403-recovered-import/patch-evidence.json": "a749790a674433d97fe4db7db3ad56b913bf5187385c10dc957cd3c74e45264a",
+      ".runtime/factory-native/horse403-recovered-front/snapshot.json": "0383e9753721166869dfea6713e988bff3387408f2aa5dc13da75f0027e6ec7a",
+      ".runtime/factory-native/horse403-recovered-front/dependencies.json": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d",
+      ".runtime/factory-native/horse403-recovered-front/script-diagnostics.json": "0d76979b7f107aa06fbe95c4cc7088d16ef2b4c03f0a6477a840d42f8093cafa",
+      ".runtime/factory-native/horse403-recovered-front/frame.png": "5adab7b57eb163b3deea38a7bd3d53c241e29580386081ffbdcd7622524c37ef",
+      ".runtime/factory-native/horse403-recovered-front/frames.json": "ba84bcdb2bf231701857e38ed789a4be946c557596f62efc33d43b3033948559",
+      ".runtime/factory-native/horse403-recovered-side/snapshot.json": "0383e9753721166869dfea6713e988bff3387408f2aa5dc13da75f0027e6ec7a",
+      ".runtime/factory-native/horse403-recovered-side/dependencies.json": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d",
+      ".runtime/factory-native/horse403-recovered-side/script-diagnostics.json": "0d76979b7f107aa06fbe95c4cc7088d16ef2b4c03f0a6477a840d42f8093cafa",
+      ".runtime/factory-native/horse403-recovered-side/frame.png": "1ed743b7dd3b0b320551adf03bcbe95272af2a50b25a8afb95782499223241cc",
+      ".runtime/factory-native/horse403-recovered-side/frames.json": "098fb02be0af78353d816156bec28bfd10bf0d5ee8e437e0fe0ef49d3591d0d1",
+      ".runtime/factory-native/horse403-recovered-oblique/snapshot.json": "0383e9753721166869dfea6713e988bff3387408f2aa5dc13da75f0027e6ec7a",
+      ".runtime/factory-native/horse403-recovered-oblique/dependencies.json": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d",
+      ".runtime/factory-native/horse403-recovered-oblique/script-diagnostics.json": "0d76979b7f107aa06fbe95c4cc7088d16ef2b4c03f0a6477a840d42f8093cafa",
+      ".runtime/factory-native/horse403-recovered-oblique/frame.png": "969eecb793438e471ae75c0968b511c1ff95a1f4a8b752763bc3b7fa1165c9c4",
+      ".runtime/factory-native/horse403-recovered-oblique/frames.json": "3b533c4c96276eb1eb52252bd62dccb5d14cb829f3e722227d1fb44d1471cd1e"
+    },
+    "execution_authority": {
+      "source": "results/horse402/ALLOCATION404_APPROVAL.md",
+      "scope": "268269posed qualification, no source anatomy reconstruction"
+    },
+    "open_decisions": []
+  },
+  "corpus_digest": "586e0d8753c789ee9e719db30e9e270fd518ae9579df8c8ca76cc159ef228827",
+  "engine_sha256": "54c09108922d30f0d4dfe72318b92af1ff3853a4d142ff7ada5d154b07d4a400",
+  "entity_versions": {
+    "nihang_horse": "320-shot-tier-quality-unqualified-development",
+    "nihang_leader": "320-shot-tier-quality-unqualified-development",
+    "renderer": "248-strict-replay-fail-separate-from253-creative"
+  },
+  "entity_reasons": {
+    "nihang_horse": "explicit task entity",
+    "nihang_leader": "explicit task entity",
+    "renderer": "explicit task entity"
+  },
+  "traversed_edges": [
+    [
+      "nihang_leader",
+      "supported_by",
+      "nihang_horse"
+    ]
+  ],
+  "facets": [
+    "anatomy",
+    "animal_coordination",
+    "contact",
+    "look",
+    "modeling",
+    "motion",
+    "render",
+    "secondary",
+    "sikh_motion",
+    "sikh_scope",
+    "visual"
+  ],
+  "obligations": [
+    {
+      "id": "construction_interfaces",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "modeling",
+        "anatomy",
+        "cloth",
+        "contact",
+        "crowd_support"
+      ],
+      "sources": [
+        "construction319",
+        "support320"
+      ],
+      "check_kind": "review",
+      "action": "319: bind semantic front/up, head-versus-torso ownership and visible prop/cuff frames before adaptation. Freeze coordinates/normals before surface mutation; prove one complete actor/pose before variants. Test the fastest dependent motion at every rendered frame where needed: four-frame sleeve sampling missed a109.5mm spear-plant cuff gap. Preserve working whole forms during local fixes; pointwise hair projection can jump between surfaces. Keep actual per-version recipes, reconcile file-level rights, and measure identical-frame render profiles. Numeric contact, source hashes and strand counts do not establish visible grip, same-film coherence or full-speed AV acceptance. 320: select the intended garment exterior, not an ambiguous nearest side. Calibrate limb lengths to rest anatomy, solve both feet against one pelvis, and respect nonuniform transforms. Inspect clothed partial poses before propagation.",
+      "reason": "matched facets: anatomy, contact, modeling",
+      "citations": [
+        "docs/knowledge/CONSTRUCTION_INTERFACES_319.md",
+        "docs/knowledge/SUPPORTING_SHOT_REVIEW_320.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "reuse_envelope",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "modeling",
+        "motion",
+        "look",
+        "knowledge"
+      ],
+      "sources": [
+        "reuse317"
+      ],
+      "check_kind": "process",
+      "action": "317: evaluate reuse before custom construction without forcing it; compare total adaptation/revalidation cost and quality. Extend existing provenance with source/version/rights/dependencies, tested conditions, failures/evidence and measured-or-unknown effort. Run resource_manifest for the requested use; missing/stale evidence, untested conditions, unresolved rights or open failures block qualification. Assessed resources stay useful but unqualified. Manually verify applicability, rights and perceptual truth; a valid record is not an artistic pass. No new database, installation, spend or upload.",
+      "reason": "matched facets: look, modeling, motion",
+      "citations": [
+        "docs/knowledge/CINEMATIC_REUSE_317.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "animal_coordination",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "animal_coordination"
+      ],
+      "sources": [
+        "reuse317",
+        "support320"
+      ],
+      "check_kind": "review",
+      "action": "D316-02-04: compare elapsed reference phases, joint/hoof axes, support/weight transfer, brief active apex, head/neck and rider/spear/reins through landing. More keyed joints are not naturalness. Distinguish coat from clay/metal under matched lighting; preserve eyes/muzzle/hooves and bind short nap to actual deformation. Keep direct motion judgment pending under313; source/timed frames do not certify continuous performance. Trace constraints through the actual visible hoof endpoint and test grounded/airborne ownership transfer; keyed evaluated quaternion controls, not temporary property edits, are valid diagnostics. 320: trace the complete saddle/pelvis/thigh/knee/ankle/stirrup chain; animated torso/root can conceal static legs. Keep descent momentum into contact before absorption, and judge actual full-speed fluidity separately.",
+      "reason": "matched facets: animal_coordination",
+      "citations": [
+        "docs/knowledge/CINEMATIC_REUSE_317.md",
+        "docs/knowledge/SUPPORTING_SHOT_REVIEW_320.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "authority",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "workflow",
+        "strategy",
+        "context",
+        "unit"
+      ],
+      "check_kind": "process",
+      "action": "Confirm scope and genuine Director decisions. No new spend, installs, specialists, publication or protected creative changes by inference. Routine in-scope technical fixes remain agent-owned. Astra is top tier; failed method needs reassessment, not a nonexistent higher model.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/decisions/0005-production-strategy-before-execution.md",
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/planning/SERIES_01_PASHTUN_FINISHED_UNIT_PLAN.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "strategy",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "strategy",
+        "workflow",
+        "governance397",
+        "governance401"
+      ],
+      "check_kind": "process",
+      "action": "Read current strategy; name outcome, quality floor, interfaces, assumptions, earliest integrated proof, resources, reuse and replan/exit. Repeated compensating patches trigger method reassessment, not renamed passes. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.401requires canonical executable child/proof/source links, bound numerical controls and charged-investment guards; use the read-only scoped scorecard and retain unknown coverage. No new production authority.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/decisions/0005-production-strategy-before-execution.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md",
+        "docs/knowledge/GOVERNANCE_CONFORMANCE_401.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "visual_gate",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context",
+        "workflow",
+        "index",
+        "governance397"
+      ],
+      "check_kind": "review",
+      "action": "Compare the complete claimed result to accepted references and required use, seeking known and new failures plus adjacent regressions. Use explicit failing-shape controls before expensive integration; contact targets and material cannot substitute for the required silhouette. An occluded region is NOT_RUN until visibly inspected. Actual motion/audio where applicable; distinguish frame inspection from playback. Tests, better-than-before and source hashes do not establish perceptual PASS. Known FAIL/NOT_RUN blocks handoff. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "anticipation",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context"
+      ],
+      "check_kind": "review",
+      "action": "Write audience intent and distraction hypotheses before a defect list. Test them against actual evidence, seek counterevidence and unlisted problems, record observations and corrections. Director feedback calibrates fallible judgment; it is not the primary defect detector.224: test opening hook, pacing and causal geography, not merely fit duration.248 adopts larger-than-life impact for The Martials and records it as a Director preference: name the extraordinary character-specific beat and its preparation/payoff; use contrast and believability, not constant maximum speed/loudness or unapproved powers. 249 requires a shot/beat performance and believability brief before execution: apply relevant expertise lenses, predict audience-visible anatomy/contact/physical-response failures, and bind each critical behavior to strategy, interfaces, early proof and observable failure conditions. Cover each beat or explicit inheritance; consult docs/planning/SHOT_BEAT_QUALITY_BRIEF.md. Roles are perspectives, not an org chart. Automatic brief completeness and perceptual judgment are not implemented.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "stopping",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context",
+        "workflow",
+        "strategy",
+        "governance397"
+      ],
+      "check_kind": "review",
+      "action": "Meet the high quality floor first;248 clarifies efficiency means progressively more reliable and economical achievement of that bar, not lowering it. Then weigh visible benefit, dramatic value, reuse and regression/opportunity cost. Re-rank residuals after larger fixes. Prior tolerance is not acceptance. Record deferred details and reopening triggers; no arbitrary timer waives quality or creates handoff. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/decisions/0005-production-strategy-before-execution.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "versioning",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context",
+        "index",
+        "accepted"
+      ],
+      "check_kind": "technical",
+      "action": "Bind actual inputs, accepted scope, source hashes and dependencies. Revalidate affected checks after camera/motion/version changes. Preserve originals and failed evidence. A local commit is not native-media backup; a reopened scene is not proof of portable or general reuse.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "economics",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "index",
+        "workflow",
+        "accepted",
+        "render",
+        "governance397"
+      ],
+      "check_kind": "process",
+      "action": "Track active effort, waits, jobs, actual provider spend and usable output separately; leave unavailable tokens/cost null. Do not add overlapping process/activity time. Diagnostic investment is not repeatable unit cost. Advance the trailer and two episodes, not tooling or polish for its own sake. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md",
+        "docs/planning/LOCAL_RENDER_ACCELERATION_210.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "representation",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "modeling"
+      ],
+      "sources": [
+        "index",
+        "accepted",
+        "workflow"
+      ],
+      "check_kind": "review",
+      "action": "Inspect actual geometry, scale, roots, controls, rights and integrated silhouette before polish. Donor/tool feasibility informs design but does not erase identity. Painted-plus-native hair conflict and knight-body mismatch require representation reassessment, not more noise or local offsets.",
+      "reason": "matched facets: modeling",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "anatomy",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "anatomy"
+      ],
+      "sources": [
+        "accepted",
+        "index",
+        "motion"
+      ],
+      "check_kind": "review",
+      "action": "Compare accepted anatomical transitions with matched camera/scale/light. Separate clay, colour and lighting when diagnostic; preserve throat/clavicles, shoulder and hip volume across full/partial poses. Clothes cannot waive anatomy. Extend approved cheek character outward rather than flatten it.",
+      "reason": "matched facets: anatomy",
+      "citations": [
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/planning/MOTION_DESIGN_TEMPLATE.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "motion",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "motion"
+      ],
+      "sources": [
+        "motion",
+        "index"
+      ],
+      "check_kind": "review",
+      "action": "Complete motion brief; establish transform spaces, evaluated parent state and one contact/travel owner. Test coordinated joints, transition interiors, neutral return and complete motion. Nonzero keys do not prove neck absorption, emotion or natural movement.",
+      "reason": "matched facets: motion",
+      "citations": [
+        "docs/planning/MOTION_DESIGN_TEMPLATE.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "secondary",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "secondary"
+      ],
+      "sources": [
+        "index",
+        "accepted"
+      ],
+      "check_kind": "review",
+      "action": "Check hair/mane/tail/cloth/dust response coherently in actual motion; protect roots/supports and scale forcing by length. Dust needs world-space continuity through turns and contrast without obscuring action. New motion/camera/palette invalidates relevant checks; authored lag is not general physics.",
+      "reason": "matched facets: secondary",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "look",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "visual",
+        "look"
+      ],
+      "sources": [
+        "index",
+        "render",
+        "support320"
+      ],
+      "check_kind": "review",
+      "action": "Preserve illustrated-C richness through form, designed marks, palette/selective darks and physical interaction, not simply flattened shading. Judge moving foreground against painted distance and phone-size hierarchy. Render acceleration cannot trade away selected style or dust/hair readability. 320: supporting status saves unseen-detail work, not visible quality. Compare leader and near crowd cloth/accessories/anatomy with accepted co-star footage, not distant guards or an unfinished principal proxy.",
+      "reason": "matched facets: look, visual",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/planning/LOCAL_RENDER_ACCELERATION_210.md",
+        "docs/knowledge/SUPPORTING_SHOT_REVIEW_320.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "render_profile",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "render"
+      ],
+      "sources": [
+        "render",
+        "current255"
+      ],
+      "check_kind": "technical",
+      "action": "245 demonstrated full540-frame1080x1920/16-sample Metal finishing on this M4, fresh processes, MetalRT ON and persistent data OFF. Ten independent reopen controls meet maximum1/255; this does not erase210 strict-repeat failure or qualify future sources/hardware.248 finger derivative needs new source bindings, chronological review and reopen. Preserve CPU fallback. Measured27-28s/frame is not a guaranteed deadline or authority to lower quality. Current248 strict repeat exception remains FAIL despite253 creative approval: two red-channel values2/255 in one control; no general profile promotion.",
+      "reason": "matched facets: render",
+      "citations": [
+        "docs/planning/LOCAL_RENDER_ACCELERATION_210.md",
+        "docs/knowledge/CURRENT_PRODUCTION_STATE.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "cache_safety",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "render"
+      ],
+      "sources": [
+        "render"
+      ],
+      "check_kind": "technical",
+      "action": "Keep protected natives/caches unchanged, no embedded scripts/credentials/global preference changes. One worker, memory headroom. Persistent data previously caused black groom; require chronological/reopen proof before enabling. Do not equate swap footprint with measured throttling or claim MetalRT isolated the old artifact cause.",
+      "reason": "matched facets: render",
+      "citations": [
+        "docs/planning/LOCAL_RENDER_ACCELERATION_210.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "rights",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "audio",
+        "delivery",
+        "modeling"
+      ],
+      "sources": [
+        "index",
+        "audio",
+        "accepted",
+        "unit"
+      ],
+      "check_kind": "process",
+      "action": "Check source/scan/font/recording/donor rights separately; free is not cleared. Provider feature, balance, terms and retry allowance require fresh eligible-route preflight and budget reservation before external calls. Old workspace/API credits are not interchangeable. Release/publication is separately authorized.",
+      "reason": "matched facets: modeling",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/planning/SERIES_01_PASHTUN_NARRATIVE_AUDIO_PROPOSAL.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md",
+        "docs/planning/SERIES_01_PASHTUN_FINISHED_UNIT_PLAN.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "current_state",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "current255",
+        "governance397",
+        "governance401"
+      ],
+      "check_kind": "process",
+      "action": "Read CURRENT_PRODUCTION_STATE.md and original bound authorities. Latest397: appearance261/261andmotion80/80exhausted, inherited anatomy crafting retired; historical386grants add no allowance.399requires strictly free horse models with commercial rights and a free Blender path; new sources are unqualified, proposed8cycles pending approval. Preserve accepted motion66/75/80and exact253Pashtun20s provisional scope; strict replayFAIL, rights and final release stay separate. Director256-257: Sikh only, action before music, continuous turban/cover, personal recognition and nonrecurring leader. Director260: v03rugged elongated face/broad natural beard; read SERIES_01_SIKH_BASELINE_V01.md for identity/cloth. Rejected v01/v02and incidental art are not authority; no literal pixel match or native acceptance. Director320: isolated contiguousNihang/rear/crowd with one-second handles;319supporting work rejected, crowd watches rider. Director313is directAV judge; frames/source metadata cannot pass full-speed performance. Donor armor and384headpiece direction rejected.386micro-unit/reference/dependency/effectiveness rules and397typed contracts apply; no budget resets or automaticAstra. Unknown domains block. No paid models/tools/calls, installation or publication by inference. Remote protection requires actual inventory/restore/retention receipts, not a manifest or local commit. Latest401repairs the400audit gaps: read GOVERNANCE_CONFORMANCE_401.md and its actual verification receipt. No horse8grant or automatic native readmission.397backup verified.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/CURRENT_PRODUCTION_STATE.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md",
+        "docs/knowledge/GOVERNANCE_CONFORMANCE_401.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_reference",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "modeling",
+        "identity"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU01-AU05/AU08: preserve approved identity/native differences; images are art-direction references, not literal reconstruction mandates. Inspect candidate license, editable topology and whole-character fit before commitment. Test genuinely different visual languages, not filters; interpret unseen views explicitly.",
+      "reason": "matched facets: modeling",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_deformation",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "anatomy",
+        "cloth"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU06/AU09-AU10: separate geometry/texture/light and pivot/weight/corrective hypotheses using matched controls. Test full and partial bends, landmark volumes and neighboring regions. Trace both shawl edges over shoulders/rear above harness with supports in actual motion; do not hide anatomy with clothes or polish a failing representation.",
+      "reason": "matched facets: anatomy",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_performance",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "motion",
+        "secondary"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU07/AU11-AU12: stable gaze is not a rigid torso/neck. Brief coordinated absorption, intent phases, support/forcing/lag/recovery and actual screen visibility. Inspect real motion where available; still samples cannot certify speed, acting or temporal naturalness. New camera/action invalidates affected checks.",
+      "reason": "matched facets: motion, secondary",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_contact",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "contact",
+        "prop"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU13: touching reins does not prove a fist. First inspect bare joint origins and closed silhouette, then thumb/rein/sleeve/mane integration and partial motion. Include known-bad controls and preserve tolerated-defect reopening triggers; no false pass from constraint distance or relative improvement.",
+      "reason": "matched facets: contact",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_surface",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "visual",
+        "look"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU06/AU11: preserve approved surface texture at multiple scales and matched lighting. Terrain, dust contrast, skin, costume and background form one look; light/palette changes reopen dependent visibility. Rich illustrated detail is not flat simplification or photorealistic noise.",
+      "reason": "matched facets: look, visual",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_reuse",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "knowledge",
+        "render",
+        "delivery"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU16: package exact accepted versions, dependencies, rights, editable recipe and tested-use limits; verify remote restore and portable dependency closure. Separate foundation from adaptation, native jobs from work/waits and unknown cost; capture issue/review IDs before next sequence. No prediction from145h divided by20s.",
+      "reason": "matched facets: render",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "sikh_scope",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "sikh_scope"
+      ],
+      "sources": [
+        "sikh257"
+      ],
+      "check_kind": "process",
+      "action": "Director256-257 authorizes Sikh only, complete rough action before music mapping. New motorcycle entrance overrides older mounted protagonist. Preserve Sikh character brief, warmth and agency/influence tension; reference art is ingredients not literal likeness/name. Leader recognizes him personally, not expected recurring; no mentor/father role. Protected Pashtun is not donor identity or automatic action qualification. No paid calls, tools, installs, purchases, publication.",
+      "reason": "matched facets: sikh_scope",
+      "citations": [
+        "docs/planning/SERIES_01_SIKH_SEQUENCE.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "sikh_motion",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "sikh_motion"
+      ],
+      "sources": [
+        "sikh257"
+      ],
+      "check_kind": "review",
+      "action": "Use the seven-beat motion strategy: wheel rolling versus declared slip, supported stationary bike before both hands leave controls, actual knuckle pivots and palms together, coordinated torso/neck, cloth ownership, new horse rear/support proof, stepped crowd clearance before respectful launch. Old gallop/rein qualification does not transfer. Full causal rough sequence before finish; no arbitrary technical handover.",
+      "reason": "matched facets: sikh_motion",
+      "citations": [
+        "docs/planning/SERIES_01_SIKH_SEQUENCE.md"
+      ],
+      "authority": "adopted"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "vehicle_response",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "crowd_support",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "drainage_use",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "identity",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "contact",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "garment",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "geography",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sword",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "narrative",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "quotation",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sound",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "captions",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "retrieval",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "narration_a",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "single_wrap",
+      "reason": "not current authority/workflow"
+    },
+    {
+      "id": "gpu_ban",
+      "reason": "not current authority/workflow"
+    },
+    {
+      "id": "music_reference",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_staging",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_audio",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_review",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sikh_cloth",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sikh_geography",
+      "reason": "outside declared impact facets"
+    }
+  ],
+  "supporting_search": [
+    {
+      "id": "current_state",
+      "status": "adopted",
+      "role": "supporting_only"
+    },
+    {
+      "id": "render_profile",
+      "status": "supported",
+      "role": "supporting_only"
+    },
+    {
+      "id": "retrieval",
+      "status": "adopted",
+      "role": "supporting_only"
+    },
+    {
+      "id": "strategy",
+      "status": "adopted",
+      "role": "supporting_only"
+    },
+    {
+      "id": "narrative",
+      "status": "adopted",
+      "role": "supporting_only"
+    }
+  ],
+  "resource_checks": [],
+  "blockers": [],
+  "dispatch_ready": true,
+  "gaps": [
+    "Detailed linked asset/experiment histories are not exhaustively re-audited in this nine-document pilot.",
+    "Legacy742-turn capture has one truncated response;588 candidates are not all reconciled or approved.",
+    "Task/entity descriptors and dependency relationships are manually curated, not extracted from Blender automatically.",
+    "No new visual/audio review, paid generation, production renderer promotion or release authorization is supplied by a context packet."
+  ],
+  "open_decisions": [],
+  "limits": "Planning readiness is not execution authorization. Manually curated scope and authority records require agent verification. CLI enforces evidence structure/freshness, not honesty or perceptual quality.",
+  "packet_digest": "69f73b0d482d5ae9d890487ad6b17171b9da3cb20caeb1ff674cc4881e02b00a"
+}

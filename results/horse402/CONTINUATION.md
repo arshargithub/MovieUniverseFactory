@@ -1,15 +1,37 @@
-#402 actual continuation status
+#404 stopped continuation: donor fails posed form
 
-AWS backup is parked by the Director. No401S3upload/deletion occurred; preserve prepared snapshot and prior verified397copy.
+The bounded abhayexe horse test is finished with a negative result. Source-form
+neutral proof `horse403-neutral-source-proof` exists, conditions neutral only.
+Actual268 and269 front poses both fail chest/foreleg form. Read
+`RETROSPECTIVE404.md`, `final269-rejection.json` and `STATUS.json`.
 
-Horse source custody/license and skin preflight are complete, not native form. The source has1903vertices/2914triangles,42joints, no unweightedvertices/out-of-rangeindices/negativeweights. Forelegs are parented to a joint namedNeck; do not retarget semantically by name. Own action is not a qualified rear.
+Same canonical task `sikh335-supporting-appearance`,269/269; six family slots
+charged. Family `free-donor-abhay402` retired. No unfinished native process,
+reserved attempt, automatic technical recovery or additional native allocation.
+The two unused ancestor slots do not override the task ceiling or retirement.
+No additional anatomy/weights/remapping campaign is authorized.
 
-No native horse job was attempted. The resumed task hit packet overflow before admission. Do not tell the Director this is a horse-quality failure or a completed qualification. Current267/269, original261history, feature-age and retirement retained. Source-family4prospective reservations include administrative predispatch slots263/265/266/267; they are not four horse renders or four artistic failures. No refund or renamed task. Current267is an unresolved fixed reservation that can finish within authority.
+Neutral source: `.runtime/factory-native/horse403-recovered-import/scene.blend`.
+268: `.runtime/factory-native/horse404-retarget/scene.blend`.
+269: `.runtime/factory-native/horse404-c269-retarget/scene.blend`.
+All are derivatives. `PRESERVATION404.json` freshly confirms accepted66/75/80,
+Pashtun20, actionreference and clean184 unchanged. Failed files stay retained.
 
-Experimental402transport shares exact metadata/opaquehistoricalIDs and repeatedprose/structuredvalues. It is opt-in only on the repairedtask. Small/unrelatedtasks keep401format. Source/text/instruction expansion is lossless in tested controls. It does not prove reducedtotalcontext, cheaperLLMusage, a qualifiedseparate runtime or anatomyjudgment. All learning/authority/checkrequirements remain.
+The final269 handler, source-bound plan, actual frames, FAIL and causal
+retrospective evaluations are canonical. No posed proof or fullspeed preview.
+Do not relabel neutral source validity, valid weights, tests or hashes as art.
 
-Actual full challenge still exceeds adopted24576dynamicbytes. A task-only65536cap question is pending with the Director; no approval assumed.397requires exact Director-backedprofilechanges. Keep cycle,review/stop,model/spend andqualitylimits unchanged. No bound profileamendAPI is installed yet: implement a narrow exactapprovaltransition with tests after approval. No additional general workflow campaign.
+Next recommended method decision: free unarmoured source with its own demonstrated
+rear; allow reference-led action adaptation instead of exact transfer of every
+accepted rig transform. Confirm that creative consequence before new native work.
+Free-only remains binding. New stage must bind this audit and worst-pose proof
+before finish. Source search is not a guarantee that a suitable free asset exists.
 
-Source-firstplan/recipes/handlers are prepared but unqualified. Before run: reconcile finalengine once through same bounded predispatchrepair, refresh tested sourcebindings, finish330stages and retrofit eachactualopenretro finding to TESTING without claiming closure. Critical trap: originalhorse unused legacydrivers can make all visualreviews fail; establish actualnew rig ownership and exclude/clean unused broken dependencies with evidence, never waive knowndefectchecks.
+403 approved only exact64KB task context profile, not relaxed quality/cycles.
+404 allocated268269 within task/family6 and ancestor8; now exhausted.
+Source/packet/startup recovery implementation tests:3068pass16skip11deselected.
+No measured total-token savings or independent perception qualification.
 
-Firstnative proof: neutral front/side/oblique in clay with source mesh/weights unchanged. Do not infer 3Dquality from the sourcepreview or tests. Only then admit raised/descentform, using actual spatial control ownership. Retarget handler currently fails closed (not implemented). Accepted66/75/80action and source masters stay frozen.
+AWS backup is still parked by Director402. No upload/deletion/auth resumed.
+Prior verified397generation plus399journal and prepared401snapshot preserved.
+New local commits are not a verified remote recovery copy.
