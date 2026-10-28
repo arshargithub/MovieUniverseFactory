@@ -305,10 +305,10 @@ def guard(con, state, *, operation='construction', allow_existing=False, recipe_
     recovery=(state.get('recovery_history') or [{}])[-1]
     startup_recovery=(allow_existing and key in s['cycles'] and
         s['cycles'][key].get('result')=='TECHNICAL_FAILURE' and
-        recovery.get('verified_startup_failure') is True and recovery.get('cycle')==state['cycle'] and
+        (recovery.get('verified_startup_failure') is True or recovery.get('registration_recovery') is True) and recovery.get('cycle')==state['cycle'] and
         1<=state.get('technical_recoveries',0)<=3)
     if startup_recovery and root is not None:
-        for b in recovery['startup_evidence'].values():rc.binding(root,b)
+        for b in (recovery.get('startup_evidence') or recovery.get('registration_evidence') or {}).values():rc.binding(root,b)
         for b in recovery['recipes']:rc.binding(root,b)
         if recipe_binding is not None:need(recipe_binding in recovery['recipes'],'STARTUP_RECOVERY_RECIPE_CHANGED')
     in_flight = allow_existing and key in s['cycles'] and (not s['cycles'][key]['completed'] or startup_recovery)
@@ -393,7 +393,18 @@ def amend_task_allocation(root, con, state, ident, data):
          and approval.get('new_allocation')==data['allocation'], 'TASK_ALLOCATION_EXACT_APPROVAL')
     rc.binding(root,approval['human_source'])
     need(data['allocation']>=p['spent'], 'TASK_ALLOCATION_NO_REFUND')
-    need(data['allocation']-p['spent']<=max(0,state['max_corrections']-state['cycle']), 'TASK_ALLOCATION_NO_NEW_ALLOWANCE')
+    available=max(0,state['max_corrections']-state['cycle'])
+    # extend_allowance already advances to the first new correction. That slot
+    # is authorized but may not yet have a governance reservation. Count it once,
+    # only for a pristine extension start; never reopen a spent/failed attempt.
+    history=state.get('allowance_history',[])
+    if history and state.get('stage')=='BRIEFING' and state.get('planning_step')=='GROUNDING' and not state.get('planning_artifacts'):
+        last=history[-1]
+        unused=(state['cycle']==last['prior_cycle']+1 and
+                state['max_corrections']==last['prior_max_corrections']+last['additional_corrections'] and
+                state['task']+':'+str(state['cycle']) not in s['cycles'])
+        if unused:available+=1
+    need(data['allocation']-p['spent']<=available, 'TASK_ALLOCATION_NO_NEW_ALLOWANCE')
     siblings=sum(x['remaining_allocation'] for k,x in s['tasks'].items() if k!=state['task'] and x['node']==t['node'])
     need(siblings+data['allocation']<=s['nodes'][t['node']]['limit'], 'TASK_ALLOCATION_OVER_FAMILY')
     return append(con,ident,'task_allocation',data)

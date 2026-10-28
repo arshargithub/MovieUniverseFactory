@@ -259,3 +259,16 @@ def test_economics_keeps_scenario_separate_and_does_not_invent_C(ledger):
     assert v['qualified_release']['fraction'] is None
     assert g.economics(g.snapshot(c),baseline_cycles=100,total_envelope=400)['scenario']['required_improvement']==pytest.approx(7/3)
     with pytest.raises(wf.Blocked):g.economics(g.snapshot(c),baseline_cycles=100,total_envelope=100)
+
+
+def test_last_new_extension_slot_is_counted_only_while_unreserved(ledger):
+    root,c,a=ledger
+    # The normal fixture allocation is100; exact amendment tests the last slot.
+    fail_cycles(c,0,2)
+    st=state(cycle=3,limit=3);st.update(stage='BRIEFING',planning_step='GROUNDING',planning_artifacts={},allowance_history=[dict(prior_cycle=2,prior_max_corrections=2,additional_corrections=1)])
+    approval=dict(decision='approve_task_allocation',task='t',old_allocation=100,new_allocation=3,human_source=a)
+    (root/'one.json').write_text(json.dumps(approval));d=dict(task='t',allocation=3,authority=bind(root,'one.json'))
+    g.amend_task_allocation(root,c,st,'one',d)
+    # No second amendment can mint an additional correction.
+    approval.update(old_allocation=3,new_allocation=4);(root/'two.json').write_text(json.dumps(approval));d.update(allocation=4,authority=bind(root,'two.json'))
+    with pytest.raises(wf.Blocked,match='NO_NEW_ALLOWANCE'):g.amend_task_allocation(root,c,st,'two',d)

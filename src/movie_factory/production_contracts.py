@@ -202,6 +202,8 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
     # need reviewed integration. Raw numeric controls are not an art proof.
     if kinds == {'abhay_import402'}:
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'SOURCE_IMPORT_IS_TRANSPORT_ONLY')
+    elif kinds == {'mounted_causal409_export'}:
+        need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CAUSAL_EXPORT_IS_TRANSPORT_ONLY')
     elif 'mounted_horse_cache376' in kinds:
         need(op['class'] == 'cache' and 'pose_form' in op['requires'], 'ACTUAL_CACHE_REQUIRES_POSE_PROOF')
     elif kinds - {'bone_pose', 'bone_location', 'bone_scale', 'mesh'}:

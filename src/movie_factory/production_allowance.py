@@ -70,3 +70,38 @@ def extend(controller, task, admission, decision, event_id, *, grounding=None):
         state['planning_feedback']=['Explicit Director allowance amendment. Preserve all original constraints and failures; reground before another native attempt.']
         return controller._stage(state,'BRIEFING')
     return controller._change(task,event_id,'extend_allowance',[admission,decision,grounding],apply)
+
+
+def reconcile_unused_extension(controller, task, decision, grounding, reason, event_id):
+    """One source/engine repair before a newly granted correction is admitted.
+
+    No cycle/allowance change, no worker retry, no post-admission rebase. A
+    narrower technical counterpart of extend's existing atomic regrounding.
+    """
+    rc.binding(controller.root,decision)
+    require(nonempty(reason) and grounding.get('evidence'),'ALLOWANCE_REPAIR_RECORD')
+    for b in grounding['evidence'].values():rc.binding(controller.root,b)
+    def apply(con):
+        state=controller._state(con,task);retro.fresh(con,state)
+        require(state['stage']=='BRIEFING' and state.get('planning_step')=='GROUNDING' and
+                not state.get('planning_artifacts') and not state.get('candidate'),'ALLOWANCE_REPAIR_ALREADY_ADMITTED')
+        require(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'JOB_STILL_ACTIVE')
+        history=state.get('allowance_history',[])
+        require(history and history[-1]['decision']==decision and state.get('allowance_authority')==decision,'ALLOWANCE_REPAIR_AUTHORITY')
+        last=history[-1]
+        require(state['cycle']==last['prior_cycle']+1 and state['max_corrections']==last['prior_max_corrections']+last['additional_corrections'],'ALLOWANCE_REPAIR_COUNTERS')
+        has_native=con.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='native_runs'").fetchone()
+        require(has_native or state.get('mode')!='local_native','ALLOWANCE_REPAIR_NATIVE_LEDGER_MISSING')
+        if has_native:require(not con.execute('SELECT 1 FROM native_runs WHERE task=? AND cycle=?',(task,state['cycle'])).fetchone(),'ALLOWANCE_REPAIR_NATIVE_EXISTS')
+        repairs=state.get('unused_extension_repairs',[])
+        require(not any(x['decision']==decision for x in repairs),'ALLOWANCE_REPAIR_EXHAUSTED')
+        updated=rows(grounding['context_sources'])
+        for old in state['direction']['context_sources']:
+            require(not old['required'] or old['id'] in updated,'REQUIRED_SOURCE_DROPPED')
+            if old['id'] in updated:require(all(updated[old['id']].get(k)==old[k] for k in ('category','status','required','statement','scope')),'REGROUND_AUTHORITY_CHANGED')
+        state['direction'].update(context_sources=grounding['context_sources'],knowledge_task=grounding['knowledge_task'],knowledge_digest=grounding['knowledge_digest'])
+        pp.sources(controller.root,state['direction']);pp.source_context(controller.root,state['direction'])
+        state.setdefault('unused_extension_repairs',[]).append(dict(decision=decision,reason=reason,evidence=grounding['evidence'],prior_engine=state['planning_engine']))
+        state['planning_engine']=pp.engine_digest()
+        return controller._stage(state,'BRIEFING')
+    return controller._change(task,event_id,'reconcile_unused_extension',[decision,grounding,reason],apply)

@@ -650,7 +650,7 @@ class Controller:
             return self._planning_repair(state, target, [reason])
         return self._change(task, event_id, 'replan', [target, reason], apply)
 
-    def recover_native_control(self, task, admission, direction, reason, event_id):
+    def recover_native_control(self, task, admission, direction, reason, event_id, *, registration_evidence=None):
         """Bounded technical recovery, never an artistic review/correction reset.
 
         Only failed source-preserving controls qualify. A fresh continuation
@@ -678,17 +678,39 @@ class Controller:
             runs = [json.loads(r[0]) for r in con.execute(
                 'SELECT record FROM native_runs WHERE task=? AND cycle=? AND fingerprint=?',
                 (task, state['cycle'], state.get('fingerprint')))]
-            require(runs and any(r['status'] == 'FAILED' for r in runs)
-                    and all(r['status'] in {'FAILED', 'RETURNED'} for r in runs), 'RECOVERY_NO_CLOSED_FAILURE')
+            registration=False
+            planned=state['planning_artifacts']['STRATEGIZING']['steps']
+            if registration_evidence:
+                # One of the existing three technical recoveries may repair a
+                # reviewed diagnostic registration rejected before any worker.
+                # This is not an artistic retry or a generic custom-code route.
+                bindings(self.root,registration_evidence)
+                cycle_runs=[json.loads(row[0]) for row in con.execute('SELECT record FROM native_runs WHERE task=? AND cycle=?',(task,state['cycle']))]
+                if cycle_runs:
+                    # Exact409 owner-preflight rejection, before apply's mutation
+                    # loop or the diagnostic handler. This is not arbitrary worker
+                    # recovery; preserve the failed run and existing recovery cap.
+                    require(len(cycle_runs)==1 and len(runs)==1 and runs[0]['status']=='FAILED','RECOVERY_REGISTRATION_NATIVE_EXISTS')
+                    guard=registration_evidence.get('worker_guard')
+                    require(guard is not None,'RECOVERY_GUARD_EVIDENCE')
+                    status=pk.read_json(self.root,guard['path'])
+                    require(guard['path']=='.runtime/factory-native/'+runs[0]['id']+'/worker-status.json' and status.get('error')=='ValueError: PATCH_EXISTING_MESH' and status.get('artifacts')==[] and status.get('ok') is False,'RECOVERY_NOT_OWNER_PREFLIGHT')
+                recipes=[pk.read_json(self.root,x['native_recipe']['path']) for x in planned]
+                require(len(recipes)==2 and all(q.get('operation')=='nihang_patch' and len(q.get('edits',[]))==1 and q['edits'][0].get('kind')=='mounted_causal409_export' for q in recipes),'RECOVERY_ONLY_CAUSAL_EXPORT')
+                require({q['edits'][0].get('source') for q in recipes}=={'old42','new80'},'RECOVERY_CAUSAL_PAIR')
+                ops=state['brief']['production_contract397']['operations']
+                require(all(q['class']=='control' and not q['requires'] and q['produces']==['transport'] for q in ops),'RECOVERY_TRANSPORT_ONLY')
+                registration=True
+            require(registration or (runs and any(r['status'] == 'FAILED' for r in runs)
+                    and all(r['status'] in {'FAILED', 'RETURNED'} for r in runs)), 'RECOVERY_NO_CLOSED_FAILURE')
             for run in runs:
                 verdict = con.execute('SELECT record FROM native_reviews WHERE run=?', (run['id'],)).fetchone()
                 require(not verdict or json.loads(verdict[0])['verdict'] == 'PASS', 'RECOVERY_NOT_ARTISTIC_RETRY')
-            planned=state['planning_artifacts']['STRATEGIZING']['steps']
             startup_evidence={}
             # Authoring can be retried only when the exact unchanged handler
             # demonstrably never reached Python. Retain the failed charged cycle.
             fixed=all(x.get('native_recipe') and pk.read_json(self.root,x['native_recipe']['path'])['operation'] in {'nihang_save','nihang_render'} for x in planned)
-            if not fixed:
+            if not fixed and not registration:
                 from .native_startup_recovery import verify
                 from .native_admission import engine_digest
                 require(len(runs)==1 and runs[0]['status']=='FAILED','RECOVERY_ONLY_UNSTARTED_JOB')
@@ -707,6 +729,7 @@ class Controller:
                 'failed_runs': [r['id'] for r in runs if r['status'] == 'FAILED'],
                 'prior_fingerprint': state.get('fingerprint'), 'prior_engine': state['planning_engine'],
                 'verified_startup_failure':bool(startup_evidence),'startup_evidence':startup_evidence,
+                'registration_recovery':registration,'registration_evidence':registration_evidence if registration else None,
                 'cycle':state['cycle'],'recipes':[x['native_recipe'] for x in planned]})
             state['revision_authority'] = routed['request']['authority']
             state['revision_reason'] = reason
@@ -714,9 +737,10 @@ class Controller:
             state['planning_engine'] = pp.engine_digest()
             pp.invalidate(state, 'GROUNDING')
             return self._stage(state, 'BRIEFING')
-        return self._change(task, event_id, 'recover_native_control', [admission, direction, reason], apply)
+        payload=[admission,direction,reason]+([registration_evidence] if registration_evidence is not None else [])
+        return self._change(task, event_id, 'recover_native_control', payload, apply)
 
-    def reconcile_recovery_planner(self, task, admission, reason, event_id):
+    def reconcile_recovery_planner(self, task, admission, reason, event_id, *, direction=None):
         """Repair planner implementation before any recovered plan/worker exists."""
         from . import planning_pipeline as pp
         routed = self.routing(admission)
@@ -730,10 +754,20 @@ class Controller:
             require(state['recovery_history'][-1]['admission'] == admission
                     and routed.get('continuation_task') == task, 'RECOVERY_CONTINUATION_REQUIRED')
             require(not con.execute('SELECT 1 FROM heavy_job').fetchone(), 'JOB_STILL_ACTIVE')
+            if direction is not None:
+                for key in ('intent','deliverable_id','references','protected','beat_intents'):
+                    require(direction[key]==state['direction'][key],'RECOVERY_SCOPE_CHANGED:'+key)
+                before={x['id']:x for x in state['direction']['context_sources']}
+                after={x['id']:x for x in direction['context_sources']}
+                require(set(before)<=set(after),'RECOVERY_SOURCE_OMISSION')
+                for sid,source in before.items():
+                    require(all(source[k]==after[sid][k] for k in ('category','status','required','statement','scope')),'RECOVERY_SOURCE_AUTHORITY_CHANGED')
+                pp.sources(self.root,direction);pp.source_context(self.root,direction)
+                state['direction']=direction
             state['revision_reason'] = reason
             state['planning_engine'] = pp.engine_digest()
             return self._stage(state, 'BRIEFING')
-        return self._change(task, event_id, 'reconcile_recovery_planner', [admission, reason], apply)
+        return self._change(task, event_id, 'reconcile_recovery_planner', [admission, reason]+([direction] if direction is not None else []), apply)
 
     def revise(self, task, brief, decision, reason, event_id, *, grounding=None):
         """Controller-owned Director direction update. Never resets the retry cap."""

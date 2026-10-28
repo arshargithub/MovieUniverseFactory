@@ -48,3 +48,33 @@ def test_recovery_guards(setup, monkeypatch, fault):
         c._change('t', 'synthetic-only', 'synthetic-test', {}, mutate)
     with pytest.raises(wf.Blocked):
         c.recover_native_control('t', admission, direction, 'diagnosis', 'recover')
+
+
+@pytest.mark.parametrize('fault',[None,'worker_error','artifacts','recipe','limit'])
+def test_exact_causal_owner_preflight_recovery(setup,monkeypatch,fault):
+ import json
+ from test_production_workflow import bind
+ root,c,bridge=failed(setup,monkeypatch)
+ old=c.state('t')
+ for name,source in [('save.json','old42'),('render.json','new80')]:
+  recipe={'operation':'nihang_patch','edits':[{'kind':'mounted_causal409_export','target':'horse','source':source}]}
+  if fault=='recipe':recipe['edits'][0]['kind']='bone_pose'
+  (root/name).write_text(json.dumps(recipe))
+ guard=root/'.runtime/factory-native/proof-run/worker-status.json';guard.parent.mkdir(parents=True,exist_ok=True)
+ guard.write_text(json.dumps({'ok':False,'error':'ValueError: other' if fault=='worker_error' else 'ValueError: PATCH_EXISTING_MESH','artifacts':['unexpected'] if fault=='artifacts' else []}))
+ def fixture(con):
+  s=c._state(con,'t')
+  for step,name in zip(s['planning_artifacts']['STRATEGIZING']['steps'],['save.json','render.json']):step['native_recipe']=bind(root,name)
+  s['brief']['production_contract397']['operations']=[{'id':'proof','class':'control','requires':[],'produces':['transport']}]
+  if fault=='limit':s['technical_recoveries']=3
+  return s
+ c._change('t','synthetic-causal-registration','fixture',{},fixture)
+ ev={'worker_guard':bind(root,str(guard.relative_to(root)))}
+ if fault:
+  with pytest.raises(wf.Blocked):c.recover_native_control('t','recovery',old['direction'],'Synthetic exact-owner preflight evidence','recover-causal',registration_evidence=ev)
+ else:
+  s=c.recover_native_control('t','recovery',old['direction'],'Synthetic exact-owner preflight evidence','recover-causal',registration_evidence=ev)
+  assert s['cycle']==old['cycle'] and s['max_corrections']==old['max_corrections']
+  assert s['technical_recoveries']==1 and s['stage']=='BRIEFING'
+  assert s['recovery_history'][-1]['registration_recovery']
+  assert bridge.runs(old)['proof']['status']=='FAILED'

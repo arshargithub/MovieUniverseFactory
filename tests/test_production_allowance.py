@@ -111,3 +111,13 @@ def test_allowance_reconciliation_cannot_erase_or_promote_sources(setup,change):
     with pytest.raises((wf.Blocked,ValueError)):
         pa.extend(c,'t','extension',binding,'bad-reconciliation',grounding=g)
     assert c.state('t')==before
+
+
+def test_unused_extension_repair_is_once_and_keeps_one_slot(setup):
+    root,c,data=blocked(setup);data['additional_corrections']=1;binding=route(root,c,data)
+    before=pa.extend(c,'t','extension',binding,'one')
+    grounding=dict(context_sources=deepcopy(before['direction']['context_sources']),knowledge_task=before['direction']['knowledge_task'],knowledge_digest=before['direction']['knowledge_digest'],evidence={'review':bind(root,'evidence.jpg')})
+    after=pa.reconcile_unused_extension(c,'t',binding,grounding,'Reviewed pre-admission engine repair','repair')
+    assert (after['cycle'],after['max_corrections'])==(3,3)
+    assert after['allowance_history']==before['allowance_history']
+    with pytest.raises(wf.Blocked,match='EXHAUSTED'):pa.reconcile_unused_extension(c,'t',binding,grounding,'Again','again')
