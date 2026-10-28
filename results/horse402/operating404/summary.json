@@ -1,5 +1,5 @@
 {
-  "closed_episode_count": 0,
+  "closed_episode_count": 1,
   "consumption_per_outcome": {
     "closed_episodes": {
       "engineering_tokens": null,
@@ -86,21 +86,21 @@
       "capture_completeness_not_established",
       "missing_linked_tasks"
     ],
-    "window_end": "2026-10-28T16:04:25.580365+00:00",
+    "window_end": "2026-10-28T16:04:53.040895+00:00",
     "window_start": "2026-10-28T13:52:05.772934+00:00"
   },
   "episodes": [
     {
       "assistant_active_union_seconds": 7632.266537904739,
       "assistant_time_scope": "Recorded activity intervals only; not token generation time",
-      "calendar_elapsed_seconds": null,
-      "coverage_fraction": 0.9980118126098985,
-      "disposition": null,
+      "calendar_elapsed_seconds": 7967.267961025238,
+      "coverage_fraction": 0.9945719969168455,
+      "disposition": "RED",
       "episode_id": "qualification",
       "excluded_input_wait_seconds": null,
       "human_review_seconds": null,
       "jobs": [],
-      "lifecycle": "OPEN",
+      "lifecycle": "CLOSED",
       "native_job_wall_sum_seconds": 0,
       "native_job_wall_union_seconds": null,
       "native_jobs": [],
@@ -109,10 +109,9 @@
       "operational_proxies": {},
       "phase_net_seconds": null,
       "uncertainties": [
-        "missing_or_duplicate_lifecycle_boundary",
         "unexplained_gap"
       ],
-      "unknown_gap_seconds": 15.78582501411438
+      "unknown_gap_seconds": 43.246355056762695
     }
   ],
   "experiment_id": "HORSE402",
@@ -126,8 +125,8 @@
   "net_episode_sum_seconds": null,
   "note": "Episode totals exclude inter-episode gaps. Job sums are process-seconds, not CPU time.",
   "outcome_denominators": {
-    "closed_episodes": 0,
-    "closed_experiments": 0,
+    "closed_episodes": 1,
+    "closed_experiments": 1,
     "director_accepted_outputs": null,
     "technically_successful_outputs": null
   },

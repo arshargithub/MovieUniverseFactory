@@ -4,9 +4,9 @@ Lifecycle closure and qualification colour are independent.
 
 | Episode | Lifecycle / disposition | Calendar s | Excluded input s | Net s | Coverage |
 |---|---|---:|---:|---:|---:|
-| qualification | OPEN / UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 0.9980118126098985 |
+| qualification | CLOSED / RED | 7967.267961025238 | UNKNOWN | UNKNOWN | 0.9945719969168455 |
 
-qualification uncertainty: missing_or_duplicate_lifecycle_boundary, unexplained_gap.
+qualification uncertainty: unexplained_gap.
 
 
 Engineering usage: **UNKNOWN**. Exact attributable tokens: UNKNOWN.
@@ -16,7 +16,7 @@ Cached and reasoning tokens are subsets, not additions to the total.
 Factory API evidence: {'provider_calls': None, 'known_api_cost_usd': None, 'status': 'UNKNOWN', 'reason': 'No provider ledger evidence supplied; absence is not zero.'}.
 Subscription charges are shared fixed overhead; engineering dollar allocation and API-equivalent cost are UNKNOWN.
 
-Outcome denominators: {'closed_experiments': 0, 'closed_episodes': 0, 'technically_successful_outputs': None, 'director_accepted_outputs': None}.
+Outcome denominators: {'closed_experiments': 1, 'closed_episodes': 1, 'technically_successful_outputs': None, 'director_accepted_outputs': None}.
 Consumption per outcome: {'closed_experiments': {'net_seconds': None, 'engineering_tokens': None}, 'closed_episodes': {'net_seconds': None, 'engineering_tokens': None}, 'technically_successful_outputs': {'net_seconds': None, 'engineering_tokens': None}, 'director_accepted_outputs': {'net_seconds': None, 'engineering_tokens': None}}.
 
 See JSON for job sums/unions, phases, work intervals and coverage. Job sums are process-seconds, not CPU core-seconds.
