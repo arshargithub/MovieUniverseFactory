@@ -1,5 +1,32 @@
 # Release 01 — checkpoints
 
+## CP-041 — exchange410, 2026-10-28
+
+- Trailer plus episodes1and2 remain the goal. Exact Pashtun20s retains provisional
+  acceptance. No new Sikh, Gurkha, ending or release acceptance is earned here;
+  overall effort-based completion remains unknown.
+-409completed the original-horse two-shape/two-pose diagnostic. Lower-chest
+  overhang predates113and the later micro-motion units. Shape fairing leaves a
+  coupled attachment/deformation issue; no uniquely sufficient repair was proved.
+-410provides the requested detailed nano-step plan: one positive revealing-pose
+  target, continuous temporal extension, then consumer/final-surface integration.
+  Every edit has source, geometry, visual, spatial, temporal and dependency checks
+  with rejection/rollback. Independent per-frame sculpting is explicitly rejected.
+- Actual appearance authority remains270/270, allocation7exhausted; accepted
+  motion80/80unchanged. Six proposed further cycles are NOT a grant, novelty is
+  not established, and method retirement remains. First useful conditional proof
+  is zero/source/mask qualification plus one convincing339junction target.
+- Planning contract/source/DAG and known-history tabletop checks completed;
+  these are not artistic validation or a guarantee. Planning knowledge gate passes
+  its declared scope. No native call, repair, installation, provider or spend here.
+- Main risk: more carefully reviewed corrective attempts may still fail to make
+  positive form. Stop after the finite target proof gate; don't build caches or
+  anatomy infrastructure around another failed target.
+- This checkpoint is local. No push, S3 backup or new remote-protection claim;
+  AWS remains parked. Scope-bound planning commit preserves the proposal.
+- Next checkpoint420. Full records: results/horse410/PLAN.md and PLAN_CHALLENGE.md.
+
+
 ## CP-040 — exchange400, 2026-10-28
 
 [Full audit checkpoint](../../results/workflow400/CHECKPOINT.md). Framework397

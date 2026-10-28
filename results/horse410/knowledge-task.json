@@ -1,0 +1,33 @@
+{
+  "id": "horse410-repair-plan",
+  "operation": "modeling",
+  "entities": [
+    "nihang_horse",
+    "nihang_leader",
+    "renderer"
+  ],
+  "query": "horse forequarter chest micro appearance planning pose-specific corrective reference anatomy motion preservation review regression retirement efficient quality",
+  "intent": "Plan only: one coherent chest junction target then continuous local deformation, with per-nano-step blast radius gates. No repair allowance.",
+  "phase": "planning",
+  "inputs": {
+    "results/horse410/REQUEST.md": "8685f40342fed481b8d9e47d1eb8906cfcfee61a0c0a1b3d8f9328104fdc369e",
+    "results/horse409/DIAGNOSIS.md": "c451c400d48918e1c6a6e1a9c599121ade86b088b202d1c90d5262d5d0c255b2",
+    "results/horse409/MATCHED_MEASUREMENTS.json": "9c4bb5ae88a48247afc4658fc38c8a84f4bd4415d735b5bdb2b4f31ea20a23ba",
+    "results/horse408/TRACE.md": "5cc312e3d968d5b2e1ca49723f4291840d8f6aeae8ed742a5b5912c3cb67d446",
+    "docs/knowledge/HORSE_REARING_LEARNINGS_392.md": "b7d01eafde0133463ac0da3429c82ae120125b6e7d22facc963fd5780de75a5e",
+    "docs/knowledge/HORSE_CHEST_DIAGNOSTIC_409.md": "f74650277c5c41951d4535d1c8d88fcbf8e34e94d9f4dbf031d8387a21a89b7c",
+    "docs/knowledge/WORK_UNITS_367.md": "2d5ee21cde8c3d5da6e0ef66c437aa33738d2bf43131d47225bd9e3cdb2c10dd",
+    "docs/knowledge/WORK_UNIT_GRANULARITY_369.md": "251478b85c242f3beedd822453d7de982628d9e566381bce30bce4c505fd15ad",
+    "docs/knowledge/MICRO_APPEARANCE_WORKFLOW_386.md": "8020de82e2bd89eed6eec0c08cd2d3cfe4ef1026e15c6182b7e2cc01becf97ee",
+    "docs/knowledge/GOVERNANCE_WORKFLOW_397.md": "c1121484312e7a2d55eea44458b3ff29fa453ccc2e67c00fb95af3c2e1ec776f",
+    "results/sikh388/STRATEGY.md": "e03665c80ff74cc93a2c2c24e2f56cfc2eaf5a0720b3ae7d7d3c22d254416ac0",
+    "results/sikh389/STRATEGY.md": "dbc0d0e48386c7777eb91d5c670fcf1201e476c633f2ae9dbf3b6f9a9ec56393",
+    "results/sikh387/REASSESSMENT246.md": "af77843ded687d5932ae4907874f2d1e239389fda485ccf0f6b5d6b57b491dc6",
+    "results/sikh373/FINAL_FRAME_REVIEW80.md": "1be4237c4b553bc5d381b3561abe22ac23ba37d6b6c493b851ba4f380d5f837e"
+  },
+  "execution_authority": {
+    "source": "results/horse410/REQUEST.md",
+    "scope": "Planning only, no native/repair/cycles"
+  },
+  "open_decisions": []
+}
