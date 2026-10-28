@@ -1,0 +1,42 @@
+[
+  {
+    "id": "old_export",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "causal_data"
+    ],
+    "acceptance": "Actualnumericexport and restoredsource only; no artworkPASS",
+    "native_recipe": {
+      "path": "results/horse409/old_export-recipe.json",
+      "sha256": "0d64a2d99cd217001ce848c2af7d46e5dee8bd9717b47a67cc7984b6dac6617f"
+    }
+  },
+  {
+    "id": "new_export",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "causal_data"
+    ],
+    "acceptance": "Actualnumericexport and restoredsource only; no artworkPASS",
+    "native_recipe": {
+      "path": "results/horse409/new_export-recipe.json",
+      "sha256": "f17f1cfa6a4328850fa67e287140e8dcc2fdb9be35c4fc65363fc6a3adc1290c"
+    }
+  }
+]

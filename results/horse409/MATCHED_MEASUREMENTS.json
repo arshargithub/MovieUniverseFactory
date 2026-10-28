@@ -1,0 +1,97 @@
+{
+  "scope": "Completed exact pre113/flat113 by old326/new339 experiment. Diagnostic only; no repaired horse or production acceptance.",
+  "invariants": {
+    "pre113": true,
+    "flat113": true,
+    "weights": true,
+    "group_names": true,
+    "rest_matrices": true,
+    "triangles": true,
+    "edges": true,
+    "paired_rig_invariant": true,
+    "restored": true,
+    "new339_matches_retained_exactly": true
+  },
+  "changed_vertices_over_1micrometre": 733,
+  "rest_fairing_max_m": 0.08555148541927338,
+  "metrics": {
+    "old326": {
+      "fairing_posed_max_m": 0.08386345207691193,
+      "fairing_posed_mean_changed_vertices_m": 0.03155854716897011,
+      "outside_changed_set_max_m": 7.725644763922901e-07
+    },
+    "new339": {
+      "fairing_posed_max_m": 0.08386349678039551,
+      "fairing_posed_mean_changed_vertices_m": 0.0287008099257946,
+      "outside_changed_set_max_m": 7.372687491624674e-07
+    }
+  },
+  "shape_pose_interaction_max_m": 0.02683878503739834,
+  "shape_values": {
+    "old326": {
+      "flat113": {
+        "shape_values": {
+          "Basis": 0.0,
+          "corr.neck": 0.0,
+          "corr.chin": 0.0,
+          "corr.neck.2": 0.0
+        },
+        "posed_sha256": "8f186126f73c074ed9c194ba9e774aa0c19b217f704c7a2de0f72bfb5827888a"
+      },
+      "pre113": {
+        "shape_values": {
+          "Basis": 0.0,
+          "corr.neck": 0.0,
+          "corr.chin": 0.0,
+          "corr.neck.2": 0.0
+        },
+        "posed_sha256": "0c3c05824a6dc8366fd8d054a72710dbc1f7142e8c3a9f52cc666b5b7c4dd7f2"
+      }
+    },
+    "new339": {
+      "flat113": {
+        "shape_values": {
+          "Basis": 0.0,
+          "corr.neck": 0.0,
+          "corr.chin": 0.0,
+          "corr.neck.2": 0.0
+        },
+        "posed_sha256": "dfb40b7f4f2e47713d1fbea2bc6ea9bd717a02cdc659984b921b80e6ea006b6a"
+      },
+      "pre113": {
+        "shape_values": {
+          "Basis": 0.0,
+          "corr.neck": 0.0,
+          "corr.chin": 0.0,
+          "corr.neck.2": 0.0
+        },
+        "posed_sha256": "68e11391d0e93d3089fb12c478d4c5bec4b310c73a45f9fedf5350b4971a3fb5"
+      }
+    }
+  },
+  "driver_state": {
+    "old326": {
+      "drivers": 64,
+      "invalid": 0,
+      "known_source_defects": [],
+      "embedded_scripts_executed": false
+    },
+    "new339": {
+      "drivers": 64,
+      "invalid": 0,
+      "known_source_defects": [],
+      "embedded_scripts_executed": false
+    }
+  },
+  "observations": [
+    "Lower-chest overhang is visible before113 under old326, not solely introduced by the three later micro-motion units.",
+    "Fairing113 removes anterior/inferior bulk but leaves a ledge at the chest/foreleg junction at old326 and new339.",
+    "New339 changes the neck/forelimb relationship and exposes the sharper underside; shape-only fairing does not eliminate it."
+  ],
+  "limits": [
+    "Two representative descent poses, not an exhaustive sweep or calibrated perceptual severity ranking.",
+    "Restored pre113 is actual110 after earlier106 correction; it is not the untouched raw donor.",
+    "Skin weights and segmented rig response explain a supported mechanism; no independent bone/weight ablation was authorized, so a uniquely sufficient repair is not proved.",
+    "Scientific indexed-cage views omit subdivision and production lighting; existing native shot evidence supplies visual manifestation."
+  ]
+}

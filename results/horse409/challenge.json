@@ -1,0 +1,223 @@
+{
+  "outcome": "admit",
+  "issues": [],
+  "checks": {
+    "grounding": {
+      "status": "PASS",
+      "observation": "Actualsources11042and80, exact409approval and previousfailures retained.",
+      "comparison": "409approval/strategy and actualsource evidence; no resultclaim before dispatch.",
+      "source_ids": [
+        "director409",
+        "director404",
+        "target379"
+      ]
+    },
+    "expert_coverage": {
+      "status": "PASS",
+      "observation": "Anatomy/contact, skin deformation, experimentalcontrols and sourceprovenance translated to pairedsamepose/weights check.",
+      "comparison": "409approval/strategy and actualsource evidence; no resultclaim before dispatch.",
+      "source_ids": [
+        "director409",
+        "director404",
+        "target379"
+      ]
+    },
+    "film_alignment": {
+      "status": "PASS",
+      "observation": "No filmchange, clayassetadoption or repairedhorse claimed; numericdiagnosis only.",
+      "comparison": "409approval/strategy and actualsource evidence; no resultclaim before dispatch.",
+      "source_ids": [
+        "director409",
+        "director404",
+        "target379"
+      ]
+    },
+    "preferences": {
+      "status": "PASS",
+      "observation": "Directoraskswhyfoldhappens; no another anatomycampaign or lowerqualityclaim.",
+      "comparison": "409approval/strategy and actualsource evidence; no resultclaim before dispatch.",
+      "source_ids": [
+        "director409",
+        "director404",
+        "target379"
+      ]
+    },
+    "reference_roles": {
+      "status": "PASS",
+      "observation": "Videoacceptedaction governsphase; physicalphotoslocatebadform; actualsourcecages governmeasurement. Generatedstudies notphysicaltruth.",
+      "comparison": "409approval/strategy and actualsource evidence; no resultclaim before dispatch.",
+      "source_ids": [
+        "director409",
+        "director404",
+        "target379"
+      ]
+    },
+    "method": {
+      "status": "PASS",
+      "observation": "Fourcases fromactualsource110preandcurrentflat underold326andnew339; no pose retargeting or inferredoldgeometry.",
+      "comparison": "409approval/strategy and actualsource evidence; no resultclaim before dispatch.",
+      "source_ids": [
+        "director409",
+        "director404",
+        "target379"
+      ]
+    },
+    "interfaces": {
+      "status": "PASS",
+      "observation": "Actualsourceweights/rigmatrices/keyvalues/modifiers recorded; sourcearraysrestored; independentraw/flatretainedcontrol aidsvalidation.",
+      "comparison": "409approval/strategy and actualsource evidence; no resultclaim before dispatch.",
+      "source_ids": [
+        "director409",
+        "director404",
+        "target379"
+      ]
+    },
+    "efficient_quality": {
+      "status": "PASS",
+      "observation": "Only exacttwoexports andfourcases; no coat/leader/crowd/sequence render. One budgeteddiagnostic.",
+      "comparison": "409approval/strategy and actualsource evidence; no resultclaim before dispatch.",
+      "source_ids": [
+        "director409",
+        "director404",
+        "target379"
+      ]
+    },
+    "authority": {
+      "status": "PASS",
+      "observation": "ExactDirector409slot270/270, taskfamily7withinancestor8; allretirementsstay, explicitrecipeexception only.",
+      "comparison": "409approval/strategy and actualsource evidence; no resultclaim before dispatch.",
+      "source_ids": [
+        "director409",
+        "director404",
+        "target379"
+      ]
+    }
+  },
+  "strongest_counterexample": "Fourwellformedcages alone do not prove a unique skinmechanism; sourcepairinvariance, actualweights/joints and explicituncertainties are required.",
+  "unit_scope_challenge": {
+    "unit_digest": "949554e98f7a109c87bced753dc7dcaf5451a253b4f2cb240cb7e63707a0a9b9",
+    "counterexample": "A movingfold cannot be explainedby restgeometryalone; old/newpose and sameweights mustboth be controlled.",
+    "checks": {
+      "independent_outcome": {
+        "status": "PASS",
+        "observation": "Onefour-cellcausaldiagnosis, not repair.",
+        "evidence": [
+          {
+            "path": "results/horse409/APPROVAL.md",
+            "sha256": "66a990ca0476f19d381e72242aedb82828830e41a2aba2c0b6728d04626bf564"
+          },
+          {
+            "path": "results/horse409/STRATEGY.md",
+            "sha256": "2f7d743cfcd6deb4870be7fac90d1f84b597c90d296902975a6e2a92c621dfc6"
+          }
+        ]
+      },
+      "coupled_context": {
+        "status": "PASS",
+        "observation": "Wholeconnectedchest/root, neighboringvertices and rig included.",
+        "evidence": [
+          {
+            "path": "results/horse409/APPROVAL.md",
+            "sha256": "66a990ca0476f19d381e72242aedb82828830e41a2aba2c0b6728d04626bf564"
+          },
+          {
+            "path": "results/horse409/STRATEGY.md",
+            "sha256": "2f7d743cfcd6deb4870be7fac90d1f84b597c90d296902975a6e2a92c621dfc6"
+          }
+        ]
+      },
+      "positive_target": {
+        "status": "PASS",
+        "observation": "Independentactualsources and restoredstate, no anatomyapproval.",
+        "evidence": [
+          {
+            "path": "results/horse409/APPROVAL.md",
+            "sha256": "66a990ca0476f19d381e72242aedb82828830e41a2aba2c0b6728d04626bf564"
+          },
+          {
+            "path": "results/horse409/STRATEGY.md",
+            "sha256": "2f7d743cfcd6deb4870be7fac90d1f84b597c90d296902975a6e2a92c621dfc6"
+          }
+        ]
+      },
+      "causal_test": {
+        "status": "PASS",
+        "observation": "Two shapes at eachactualpose; no jointchangebetweenpairedshapes.",
+        "evidence": [
+          {
+            "path": "results/horse409/APPROVAL.md",
+            "sha256": "66a990ca0476f19d381e72242aedb82828830e41a2aba2c0b6728d04626bf564"
+          },
+          {
+            "path": "results/horse409/STRATEGY.md",
+            "sha256": "2f7d743cfcd6deb4870be7fac90d1f84b597c90d296902975a6e2a92c621dfc6"
+          }
+        ]
+      },
+      "interfaces": {
+        "status": "PASS",
+        "observation": "Skin/sourcehashes and key/modifierstates checked; no AVpass.",
+        "evidence": [
+          {
+            "path": "results/horse409/APPROVAL.md",
+            "sha256": "66a990ca0476f19d381e72242aedb82828830e41a2aba2c0b6728d04626bf564"
+          },
+          {
+            "path": "results/horse409/STRATEGY.md",
+            "sha256": "2f7d743cfcd6deb4870be7fac90d1f84b597c90d296902975a6e2a92c621dfc6"
+          }
+        ]
+      }
+    }
+  },
+  "reference_challenge": {
+    "readiness_digest": "77206bd33bc97b74e94021ada679bfdefcd8078c18dccc383e61507ce21dc907",
+    "checks": {
+      "film": {
+        "status": "PASS",
+        "observation": "Existingreferencesretainlimitedroles; technicalcausality comes from actualdata, not photopixels.",
+        "counterexample": "Reference resemblance alone cannot identify skin causes.",
+        "evidence": [
+          {
+            "path": "results/horse409/STRATEGY.md",
+            "sha256": "2f7d743cfcd6deb4870be7fac90d1f84b597c90d296902975a6e2a92c621dfc6"
+          }
+        ]
+      },
+      "junction": {
+        "status": "PASS",
+        "observation": "Existingreferencesretainlimitedroles; technicalcausality comes from actualdata, not photopixels.",
+        "counterexample": "Reference resemblance alone cannot identify skin causes.",
+        "evidence": [
+          {
+            "path": "results/horse409/STRATEGY.md",
+            "sha256": "2f7d743cfcd6deb4870be7fac90d1f84b597c90d296902975a6e2a92c621dfc6"
+          }
+        ]
+      },
+      "motion": {
+        "status": "PASS",
+        "observation": "Existingreferencesretainlimitedroles; technicalcausality comes from actualdata, not photopixels.",
+        "counterexample": "Reference resemblance alone cannot identify skin causes.",
+        "evidence": [
+          {
+            "path": "results/horse409/STRATEGY.md",
+            "sha256": "2f7d743cfcd6deb4870be7fac90d1f84b597c90d296902975a6e2a92c621dfc6"
+          }
+        ]
+      },
+      "preservation": {
+        "status": "PASS",
+        "observation": "Existingreferencesretainlimitedroles; technicalcausality comes from actualdata, not photopixels.",
+        "counterexample": "Reference resemblance alone cannot identify skin causes.",
+        "evidence": [
+          {
+            "path": "results/horse409/STRATEGY.md",
+            "sha256": "2f7d743cfcd6deb4870be7fac90d1f84b597c90d296902975a6e2a92c621dfc6"
+          }
+        ]
+      }
+    }
+  },
+  "input_digest": "dcb5c61ad838baaf3803362c62334d1afafc044bb4200a1bd4e63a948b339e4d"
+}

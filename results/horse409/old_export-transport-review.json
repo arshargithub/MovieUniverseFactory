@@ -1,0 +1,44 @@
+{
+  "verdict": "PASS",
+  "observation": "Diagnostic transport only. Exact source hashes,22514vertex identity, source110 fairing replay <2micrometres, paired rig invariance and original shapes/weights restoration verified. No repaired form or AV claim.",
+  "comparison": "Fixed409paired source/control contract. Legacy script defects remain unqualified for production.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse409-owner-old_export/snapshot.json",
+      "sha256": "3dbbf8ae093b46e0fd24bae79a35186c17d230498912a4ea363480f2ca7627a4"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse409-owner-old_export/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse409-owner-old_export/script-diagnostics.json",
+      "sha256": "4e1205462c9c8153ef4f4d15eba35ea263f6079e3b74341771bbb12e2f41f34c"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse409-owner-old_export/scene.blend",
+      "sha256": "6ca93232c67e96eeaed989c277cf8823b3ae24dc5c9e89a9ab24ff8d37fd21cd"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/horse409-owner-old_export/patch-evidence.json",
+      "sha256": "fed877b14bf522031836c1839495c540bcb59ea0123578818fdbc75b6148518e"
+    },
+    "causal409.json": {
+      "path": ".runtime/factory-native/horse409-owner-old_export/causal409.json",
+      "sha256": "0b298d96f86657f2d592a2933ed384c89b5c65ad8342c3a331d5b741e1a27f8e"
+    },
+    "causal409.npz": {
+      "path": ".runtime/factory-native/horse409-owner-old_export/causal409.npz",
+      "sha256": "51c43eccc5e3ce720142e9b83ea88dbeab410da9f2faa1e5b6df64bb33321bc9"
+    }
+  },
+  "run_digest": "804830bfd42b43b85b0d8074e2c715dc9f50c147a205e644ec05a781a865212b",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Numeric causal evidence only, no artistic acceptance."
+  },
+  "proof_kinds397": [
+    "transport"
+  ]
+}
