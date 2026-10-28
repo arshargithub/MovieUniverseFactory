@@ -19,6 +19,12 @@ WARHORSE384_VIEWS = {'warhorse_head_front384','warhorse_head_side384','warhorse_
 ANATOMY386_VIEWS = {'anatomy_chest_front386','anatomy_chest_side386','anatomy_chest_oblique386'}
 
 
+def horse402_module():
+    import importlib.util
+    spec=importlib.util.spec_from_file_location('mf_horse402',Path(__file__).with_name('horse402.py'))
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module
+
+
 def warhorse384_module():
     import importlib.util
     spec=importlib.util.spec_from_file_location('mf_warhorse384',Path(__file__).with_name('warhorse384.py'))
@@ -46,7 +52,7 @@ def validate(recipe):
         if type(recipe[key]) is not int or not lo <= recipe[key] <= hi:
             raise ValueError('NIHANG_RECIPE_BOUND:' + key)
     if recipe['operation']=='nihang_frames':
-        if not isinstance(recipe.get('view','production'),str) or recipe.get('view','production') not in ({'horse_form_front374','horse_form_side374','horse_form_reverse374','horse_reverse371','horse_phase367','horse_side367','flag363','flag363_reverse','production','horse_chest','horse_chest_side','horse_chest_no_corrective','horse_chest_side_no_corrective','leader_right_contact','leader_left_contact','horse_head','horse_head_reverse','leader_front','leader_reverse','leader_contact','leader_anatomy','leader_face','leader_face_left','leader_face_right','leader_face_profile','crowd_front','crowd_reverse','neutral_front','neutral_back','neutral_side'} | ANATOMY_VIEWS | WARHORSE_VIEWS | WARHORSE384_VIEWS | ANATOMY386_VIEWS):
+        if not isinstance(recipe.get('view','production'),str) or recipe.get('view','production') not in ({'horse_form_front374','horse_form_side374','horse_form_reverse374','horse_reverse371','horse_phase367','horse_side367','flag363','flag363_reverse','production','horse_chest','horse_chest_side','horse_chest_no_corrective','horse_chest_side_no_corrective','leader_right_contact','leader_left_contact','horse_head','horse_head_reverse','leader_front','leader_reverse','leader_contact','leader_anatomy','leader_face','leader_face_left','leader_face_right','leader_face_profile','crowd_front','crowd_reverse','neutral_front','neutral_back','neutral_side'} | ANATOMY_VIEWS | WARHORSE_VIEWS | WARHORSE384_VIEWS | ANATOMY386_VIEWS | {'abhay_front402','abhay_side402','abhay_oblique402'}):
             raise ValueError('NIHANG_DIAGNOSTIC_VIEW')
         frames=recipe['frames']
         if (not isinstance(frames,list) or not 1<=len(frames)<=16 or
@@ -59,6 +65,8 @@ def validate(recipe):
 def diagnostic_camera(bpy,view):
     """Temporary evidence camera only. No production-camera key edits or save."""
     from mathutils import Vector
+    if view in {'abhay_front402','abhay_side402','abhay_oblique402'}:
+        return horse402_module().camera(bpy,view)
     if view in ANATOMY386_VIEWS:
         import importlib.util
         spec=importlib.util.spec_from_file_location('mf_anatomy386_camera',Path(__file__).with_name('nihang_anatomy386.py'))
@@ -377,7 +385,7 @@ def selected_state(bpy, frame):
     # In the isolated neutral proof, production objects belong to another scene.
     # A fresh open leaves their unevaluated matrices at identity. Evaluate their
     # owning scene explicitly; never compare cached old matrices with identities.
-    if scene.name in {'MF neutral garment studio','MF383 Warhorse studio'}:
+    if scene.name in {'MF neutral garment studio','MF383 Warhorse studio','MF402 horse qualification studio'}:
         owners=[s for s in bpy.data.scenes if s!=scene and all(n in s.objects for n in OBJECTS)]
         if len(owners)!=1:raise ValueError('NEUTRAL_SOURCE_SCENE_AMBIGUOUS')
         bpy.context.window.scene=owners[0];owners[0].frame_set(frame);bpy.context.view_layer.update()
@@ -411,6 +419,8 @@ def selected_state(bpy, frame):
             result['authored_meshes'][obj.name] = {'geometry_hash': hashlib.sha256(
                 json.dumps(geometry, sort_keys=True).encode()).hexdigest(),
                 'vertices': len(obj.data.vertices), 'faces': len(obj.data.polygons), 'materials': mats}
+    if bpy.data.objects.get('MF402 abhay rig'):
+        result['horse402'] = horse402_module().inventory(bpy)
     if bpy.data.objects.get('MF383 Warhorse rig'):
         result['warhorse383'] = warhorse_module().inventory(bpy)
         result['warhorse384'] = warhorse384_module().inventory(bpy)

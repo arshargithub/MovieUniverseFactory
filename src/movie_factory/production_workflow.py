@@ -500,7 +500,8 @@ class Controller:
         if state['task'] not in s['tasks']: return packet
         summary = gov.task_progress(s, state['task'])
         return pc.compact_packet(packet, summary,
-            maximum=s['tasks'][state['task']]['profile']['context_bytes'])
+            maximum=s['tasks'][state['task']]['profile']['context_bytes'],
+            source_transport402=state.get('predispatch_transport_repairs')==1)
 
     def submit(self, task, actor, ticket, result, event_id):
         def apply(con):
@@ -769,6 +770,54 @@ class Controller:
             state.pop('decision', None)
             return self._planning_repair(state, 'GROUNDING', [reason])
         return self._change(task, event_id, 'revise', [brief, decision, reason, grounding], apply)
+
+    def repair_predispatch_transport(self, task, admission, evidence, reason, event_id):
+        """One reviewed planner-transport repair before any native execution.
+
+        Preserves current cycle, ceiling, failures and all authority/direction.
+        Cannot repair an artistic rejection, re-run a worker, or renew allowance.
+        """
+        from . import planning_pipeline as pp
+        routed=self.routing(admission)
+        rc.binding(self.root,routed['request']['authority'])
+        require(routed.get('continuation_task')==task,'PREDISPATCH_CONTINUATION_REQUIRED')
+        bindings(self.root,evidence)
+        require(nonempty(reason) and evidence,'PREDISPATCH_REVIEW_REQUIRED')
+        def apply(con):
+            state=self._state(con,task);retro.fresh(con,state)
+            require(state['stage']=='BRIEFING' and state['cycle']<=state['max_corrections']
+                    and not state.get('candidate') and not state.get('review'),'PREDISPATCH_ONLY')
+            require(state.get('predispatch_transport_repairs',0)<1,'PREDISPATCH_REPAIR_EXHAUSTED')
+            require(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'JOB_STILL_ACTIVE')
+            require(not con.execute('SELECT 1 FROM native_runs WHERE task=? AND cycle=?',(task,state['cycle'])).fetchone(),'PREDISPATCH_NATIVE_ALREADY_ATTEMPTED')
+            require(routed['request']['authority']==(state.get('revision_authority') or state['authority']),'PREDISPATCH_AUTHORITY_CHANGED')
+            pp.sources(self.root,state['direction']);pp.source_context(self.root,state['direction'])
+            state['predispatch_transport_repairs']=1
+            state.setdefault('predispatch_transport_history',[]).append(dict(reason=reason,evidence=evidence,
+                prior_engine=state['planning_engine'],prior_planning_artifacts=state.get('planning_artifacts',{})))
+            state['planning_engine']=pp.engine_digest();pp.invalidate(state,'GROUNDING')
+            state['planning_feedback']=[reason]
+            return self._stage(state,'BRIEFING')
+        return self._change(task,event_id,'repair_predispatch_transport',[admission,evidence,reason],apply)
+
+    def reconcile_predispatch_transport(self, task, evidence, reason, event_id):
+        """Finish the same bounded transport repair; never retries native art."""
+        from . import planning_pipeline as pp
+        bindings(self.root,evidence);require(nonempty(reason) and evidence,'PREDISPATCH_REVIEW_REQUIRED')
+        def apply(con):
+            state=self._state(con,task);retro.fresh(con,state)
+            require(state.get('predispatch_transport_repairs')==1 and state['stage']=='BRIEFING'
+                    and not state.get('candidate') and not state.get('review'),'PREDISPATCH_ONLY')
+            require(state.get('predispatch_transport_reconciliations',0)<3,'PREDISPATCH_RECONCILIATION_EXHAUSTED')
+            require(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'JOB_STILL_ACTIVE')
+            require(not con.execute('SELECT 1 FROM native_runs WHERE task=? AND cycle=?',(task,state['cycle'])).fetchone(),'PREDISPATCH_NATIVE_ALREADY_ATTEMPTED')
+            pp.sources(self.root,state['direction']);pp.source_context(self.root,state['direction'])
+            state['predispatch_transport_reconciliations']=state.get('predispatch_transport_reconciliations',0)+1
+            state['predispatch_transport_history'].append(dict(reason=reason,evidence=evidence,prior_engine=state['planning_engine'],prior_planning_artifacts=state.get('planning_artifacts',{})))
+            state['planning_engine']=pp.engine_digest();pp.invalidate(state,'GROUNDING')
+            state['planning_feedback']=[reason]
+            return self._stage(state,'BRIEFING')
+        return self._change(task,event_id,'reconcile_predispatch_transport',[evidence,reason],apply)
 
     def reground(self, task, context_sources, knowledge_task, knowledge_digest, reason, event_id):
         """Trusted source reconciliation, not a model response or new creative authority.

@@ -200,7 +200,9 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
     # A conservative reviewed classification, not inference from a model's label.
     # Broad inherited custom handlers require a positive form; new classifications
     # need reviewed integration. Raw numeric controls are not an art proof.
-    if 'mounted_horse_cache376' in kinds:
+    if kinds == {'abhay_import402'}:
+        need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'SOURCE_IMPORT_IS_TRANSPORT_ONLY')
+    elif 'mounted_horse_cache376' in kinds:
         need(op['class'] == 'cache' and 'pose_form' in op['requires'], 'ACTUAL_CACHE_REQUIRES_POSE_PROOF')
     elif kinds - {'bone_pose', 'bone_location', 'bone_scale', 'mesh'}:
         need(op['class'] in {'fit', 'binding', 'integration'} and 'target_form' in op['requires'],
@@ -304,7 +306,7 @@ def review(root, brief, candidate, result, *, subset=None):
     return bad, missing, sorted(set(passed_features))
 
 
-def compact_packet(packet, governance, *, maximum=24576):
+def compact_packet(packet, governance, *, maximum=24576, source_transport402=False):
     """Lossless dependency manifest, stage-specific bodies, hard mandatory floor.
 
     Does not shrink host conversation. Overflow blocks; it never drops rules.
@@ -320,10 +322,162 @@ def compact_packet(packet, governance, *, maximum=24576):
     if step == 'CHALLENGING' and 'STRATEGIZING' in p['planning_inputs']:
         # The brief is already in STRATEGIZING; no duplicated top-level copy.
         p.pop('brief', None)
+    if source_transport402:
+        #402: source metadata is already a separate, explicitly supplied context
+        # envelope. Losslessly share duplicated authority/binding/reference tables;
+        # never move requirements, judgments, operation contracts or free prose.
+        # This lowers transport duplication, not total LLM context or rule coverage.
+        if isinstance(p.get('source_context'), dict) and len(json.dumps({k:v for k,v in p.items() if k not in {'source_context','grounding_knowledge'}}).encode()) > maximum:
+            shared = p['source_context'].setdefault('shared_metadata402', {})
+            def project(value, path='packet'):
+                if isinstance(value, dict):
+                    for key, child in list(value.items()):
+                        if key == 'source_context': continue
+                        if key in {'context_sources', 'source_bindings', 'references', 'reference_readiness'} and isinstance(child, (dict,list)) and len(json.dumps(child)) > 800:
+                            ident = pk.digest(child)
+                            shared.setdefault(ident, child)
+                            value[key] = {'source_metadata402': ident}
+                        else: project(child, path+'/'+key)
+                elif isinstance(value,list):
+                    for child in value: project(child,path)
+            project(p)
+            if shared:
+                p['metadata_instruction402'] = 'Source metadata tables are shared without omission in source_context.shared_metadata402. Use expand_packet402 before machine consumption; read applicable exact tables for semantic review. Requirements, operations and judgments remain in phase bodies. No total-context saving is implied.'
+            else: p['source_context'].pop('shared_metadata402',None)
+        triggers=p.get('retrospective',{}).get('trigger_events386')
+        if isinstance(triggers,list) and triggers and isinstance(p.get('source_context'),dict):
+            # Opaque historical IDs are dependency metadata, not review instructions.
+            # All gates/statuses/digests remain hot; the full ID table remains inline.
+            ident=pk.digest(triggers)
+            p['source_context'].setdefault('trigger_tables402',{})[ident]=triggers
+            p['retrospective']['trigger_events386']={'source_trigger_table402':ident}
+            p['trigger_instruction402']='Expand exact opaque trigger IDs from source_context.trigger_tables402 with expand_packet402 before gate inspection. All active findings/statuses and exact digests remain in the stage body.'
+        if isinstance(p.get('source_context'),dict) and 'metadata_instruction402' in p:
+            for gate in p.get('retrospective',{}).get('gates',{}).values():
+                if isinstance(gate.get('triggers'),list) and len(json.dumps(gate['triggers']))>100:
+                    ident=pk.digest(gate['triggers'])
+                    p['source_context'].setdefault('gate_trigger_tables402',{})[ident]=gate['triggers']
+                    gate['triggers']={'source_gate_triggers402':ident}
+            # Fixed factory contract schemas and opaque integrity maps belong beside
+            # exact source metadata. They stay inline and mandatory, never summarized.
+            for name in ('reference_contract','expert_contract','planning_contract','reference_digests'):
+                if name in p and isinstance(p[name],dict):
+                    ident=pk.digest(p[name]);p['source_context'].setdefault('shared_metadata402',{})[ident]=p[name]
+                    p[name]={'source_metadata402':ident}
+            retro=p.get('retrospective',{})
+            if isinstance(retro.get('gate_digests386'),dict):
+                ident=pk.digest(retro['gate_digests386']);p['source_context'].setdefault('shared_metadata402',{})[ident]=retro['gate_digests386'];retro['gate_digests386']={'source_metadata402':ident}
+            revision=p.get('direction_revision',{})
+            if isinstance(revision.get('source_context'),dict):
+                ident=pk.digest(revision['source_context'])
+                p['source_context'].setdefault('shared_metadata402',{})[ident]=revision['source_context']
+                revision['source_context']={'source_metadata402':ident}
+        # Repeated prose is shown once with exact hash references, never summarized.
+        # This applies only to overflow; ordinary packets keep their old shape.
+        if len(json.dumps({k:v for k,v in p.items() if k not in {'source_context','grounding_knowledge'}}).encode()) > maximum:
+            counts={}
+            def count_text(v):
+                if isinstance(v,str) and len(v)>=32:counts[v]=counts.get(v,0)+1
+                elif isinstance(v,dict):
+                    for k,x in v.items():
+                        if k!='source_context':count_text(x)
+                elif isinstance(v,list):
+                    for x in v:count_text(x)
+            count_text(p)
+            repeated=[v for v,n in counts.items() if n>1]
+            text_ids={v:i for i,v in enumerate(repeated)}
+            texts=[{'text':v,'sha256':pk.digest(v)} for v in repeated]
+            def share_text(v):
+                if isinstance(v,str) and v in text_ids:return {'t402':text_ids[v]}
+                if isinstance(v,dict):return {k:(x if k=='source_context' else share_text(x)) for k,x in v.items()}
+                if isinstance(v,list):return [share_text(x) for x in v]
+                return v
+            if texts:
+                p=share_text(p);p['shared_text402']=texts
+                p['shared_text_instruction402']='Repeated prose is supplied once in shared_text402; expand_packet402 restores every exact occurrence before machine consumption. No summary or rule omission.'
+        # Exact repeated structured applications (e.g. one historical-source
+        # disposition repeated across many IDs) are one visible value, not summaries.
+        counts_v={};values_v={}
+        def count_value(v):
+            if isinstance(v,(dict,list)):
+                key=pk.digest(v)
+                if len(json.dumps(v))>=48:counts_v[key]=counts_v.get(key,0)+1;values_v[key]=v
+                if isinstance(v,dict):
+                    for k,x in v.items():
+                        if k not in {'source_context','shared_text402'}:count_value(x)
+                else:
+                    for x in v:count_value(x)
+        if 'shared_text402' in p or 'metadata_instruction402' in p:count_value(p)
+        table_v=[];ids_v={}
+        def share_value(v):
+            if isinstance(v,(dict,list)) and counts_v.get(pk.digest(v),0)>1:
+                key=pk.digest(v)
+                if key not in ids_v:ids_v[key]=len(table_v);table_v.append({'value':v,'sha256':key})
+                return {'v402':ids_v[key]}
+            if isinstance(v,dict):return {k:(x if k in {'source_context','shared_text402'} else share_value(x)) for k,x in v.items()}
+            if isinstance(v,list):return [share_value(x) for x in v]
+            return v
+        p=share_value(p)
+        if table_v:p['shared_values402']=table_v
     p['dependency_manifest397'] = dependencies
     p['governance397'] = governance
     p['packet_digest397'] = pk.digest(p)
     dynamic = {k: v for k, v in p.items() if k not in {'source_context', 'grounding_knowledge'}}
     encoded = json.dumps(dynamic, sort_keys=True, ensure_ascii=False).encode()
     need(len(encoded) <= maximum, 'CONTEXT_OVERFLOW_RECONCILE_NO_TRUNCATION')
+    return p
+
+
+def expand_packet402(packet):
+    """Restore exact source metadata. No instruction/reference can disappear."""
+    import copy
+    p=copy.deepcopy(packet)
+    values=p.pop('shared_values402',[])
+    def expand_value(v):
+        if isinstance(v,dict):
+            if set(v)=={'v402'}:
+                i=v['v402'];need(type(i) is int and 0<=i<len(values) and pk.digest(values[i]['value'])==values[i]['sha256'],'CORRUPT_SHARED_VALUE402');return copy.deepcopy(values[i]['value'])
+            return {k:expand_value(x) for k,x in v.items()}
+        if isinstance(v,list):return [expand_value(x) for x in v]
+        return v
+    p=expand_value(p)
+    texts=p.pop('shared_text402',[])
+    def expand_text(v):
+        if isinstance(v,dict):
+            if set(v)=={'t402'}:
+                key=v['t402'];need(type(key) is int and 0<=key<len(texts) and pk.digest(texts[key]['text'])==texts[key]['sha256'],'CORRUPT_SHARED_TEXT402');return texts[key]['text']
+            return {k:expand_text(x) for k,x in v.items()}
+        if isinstance(v,list):return [expand_text(x) for x in v]
+        return v
+    p=expand_text(p);p.pop('shared_text_instruction402',None)
+    shared=p.get('source_context',{}).get('shared_metadata402',{})
+    def expand(value,depth=0):
+        need(depth<64,'METADATA_RECURSION402')
+        if isinstance(value,dict):
+            if set(value)=={'source_metadata402'}:
+                key=value['source_metadata402'];need(key in shared and pk.digest(shared[key])==key,'CORRUPT_SHARED_METADATA402')
+                return expand(copy.deepcopy(shared[key]),depth+1)
+            return {k:expand(v,depth+1) for k,v in value.items()}
+        if isinstance(value,list):return [expand(v,depth+1) for v in value]
+        return value
+    for key in list(p):
+        if key!='source_context':p[key]=expand(p[key])
+    triggers=p.get('retrospective',{}).get('trigger_events386')
+    if isinstance(triggers,dict):
+        need(set(triggers)=={'source_trigger_table402'},'TRIGGER_CODEC402')
+        key=triggers['source_trigger_table402'];tables=p.get('source_context',{}).get('trigger_tables402',{})
+        need(key in tables and pk.digest(tables[key])==key,'CORRUPT_TRIGGER_TABLE402')
+        p['retrospective']['trigger_events386']=copy.deepcopy(tables[key])
+        p['source_context'].pop('trigger_tables402')
+    for gate in p.get('retrospective',{}).get('gates',{}).values():
+        item=gate.get('triggers')
+        if isinstance(item,dict):
+            need(set(item)=={'source_gate_triggers402'},'GATE_TRIGGER_CODEC402')
+            key=item['source_gate_triggers402'];tables=p.get('source_context',{}).get('gate_trigger_tables402',{})
+            need(key in tables and pk.digest(tables[key])==key,'CORRUPT_GATE_TRIGGERS402')
+            gate['triggers']=copy.deepcopy(tables[key])
+    p.get('source_context',{}).pop('gate_trigger_tables402',None)
+    p.pop('trigger_instruction402',None)
+    p.pop('metadata_instruction402',None)
+    if 'shared_metadata402' in p.get('source_context',{}):p['source_context'].pop('shared_metadata402')
     return p

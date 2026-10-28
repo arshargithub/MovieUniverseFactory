@@ -25,7 +25,13 @@ def validate(brief):
     if discipline=='appearance':
         proof=unit.get('appearance_proof',{})
         poses,views=proof.get('poses'),proof.get('views')
-        require(isinstance(poses,list) and len(poses)>=3 and len(set(poses))==len(poses)
+        source_only = (unit.get('phase') == 'source_form' and
+                       brief.get('production_contract397', {}).get('scope', {}).get('current_child') == 'source_form')
+        if source_only:
+            contract = brief['production_contract397']
+            require(all(not ({'pose_form','continuous','finish'} & set(op.get('produces',[])))
+                        for op in contract['operations']), 'SOURCE_FORM_CANNOT_QUALIFY_MOTION')
+        require(isinstance(poses,list) and len(poses)>=(1 if source_only else 3) and len(set(poses))==len(poses)
                 and all(type(f) is int and 252<=f<=441 for f in poses), 'UNIT_APPEARANCE_POSES')
         require(isinstance(views,list) and len(views)>=3 and len(set(views))==len(views)
                 and all(nonempty(v) for v in views), 'UNIT_APPEARANCE_VIEWS')
