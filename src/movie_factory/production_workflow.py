@@ -683,12 +683,19 @@ class Controller:
             for run in runs:
                 verdict = con.execute('SELECT record FROM native_reviews WHERE run=?', (run['id'],)).fetchone()
                 require(not verdict or json.loads(verdict[0])['verdict'] == 'PASS', 'RECOVERY_NOT_ARTISTIC_RETRY')
-            for step in state['planning_artifacts']['STRATEGIZING']['steps']:
-                recipe = step.get('native_recipe')
-                require(recipe is not None, 'RECOVERY_ONLY_FIXED_CONTROLS')
-                rc.binding(self.root, recipe)
-                require(pk.read_json(self.root, recipe['path'])['operation'] in {'nihang_save', 'nihang_render'},
-                        'RECOVERY_ONLY_FIXED_CONTROLS')
+            planned=state['planning_artifacts']['STRATEGIZING']['steps']
+            startup_evidence={}
+            # Authoring can be retried only when the exact unchanged handler
+            # demonstrably never reached Python. Retain the failed charged cycle.
+            fixed=all(x.get('native_recipe') and pk.read_json(self.root,x['native_recipe']['path'])['operation'] in {'nihang_save','nihang_render'} for x in planned)
+            if not fixed:
+                from .native_startup_recovery import verify
+                from .native_admission import engine_digest
+                require(len(runs)==1 and runs[0]['status']=='FAILED','RECOVERY_ONLY_UNSTARTED_JOB')
+                step=next(x for x in planned if x['id']==runs[0]['step'])
+                startup_evidence=verify(self.root,runs[0],step,engine_digest())
+            for step in planned:
+                recipe=step.get('native_recipe');require(recipe is not None,'RECOVERY_ONLY_FIXED_CONTROLS');rc.binding(self.root,recipe)
             old_sources = {s['id']: s for s in state['direction']['context_sources']}
             new_sources = {s['id']: s for s in direction['context_sources']}
             require(set(old_sources) <= set(new_sources), 'RECOVERY_SOURCE_OMISSION')
@@ -698,7 +705,9 @@ class Controller:
             state['technical_recoveries'] = state.get('technical_recoveries', 0) + 1
             state.setdefault('recovery_history', []).append({'admission': admission, 'reason': reason,
                 'failed_runs': [r['id'] for r in runs if r['status'] == 'FAILED'],
-                'prior_fingerprint': state.get('fingerprint'), 'prior_engine': state['planning_engine']})
+                'prior_fingerprint': state.get('fingerprint'), 'prior_engine': state['planning_engine'],
+                'verified_startup_failure':bool(startup_evidence),'startup_evidence':startup_evidence,
+                'cycle':state['cycle'],'recipes':[x['native_recipe'] for x in planned]})
             state['revision_authority'] = routed['request']['authority']
             state['revision_reason'] = reason
             state['direction'] = direction
@@ -978,7 +987,7 @@ class Controller:
         """
         from . import production_governance as gov
         require(action in {'node', 'migrate', 'scope_review', 'retire', 'invalidate',
-                           'exception', 'rebind', 'allocation', 'task_allocation', 'milestone'}, 'GOV397_ACTION')
+                           'exception', 'rebind', 'allocation', 'task_allocation', 'profile', 'milestone'}, 'GOV397_ACTION')
         with self.transaction() as con:
             state = self._public(self._state(con, task))
             request_digest=pk.digest(dict(task=task,action=action,data=data))
@@ -995,6 +1004,7 @@ class Controller:
             elif action == 'rebind': gov.rebind(self.root, con, state, event_id, data)
             elif action == 'allocation': gov.amend_limit(self.root, con, event_id, data)
             elif action == 'task_allocation': gov.amend_task_allocation(self.root, con, state, event_id, data)
+            elif action == 'profile': gov.amend_profile(self.root, con, state, event_id, data)
             elif action == 'milestone': gov.milestone(self.root, con, event_id, data)
             else:
                 rc.binding(self.root, data['authority'])

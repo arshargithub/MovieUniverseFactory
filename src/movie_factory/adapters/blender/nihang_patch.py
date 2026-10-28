@@ -33,7 +33,7 @@ def validate(recipe):
         elif kind in {'warhorse_surface384','warhorse_headblend384','warhorse_headrebuild384','warhorse_headgraft384'}:
             import importlib.util
             spec=importlib.util.spec_from_file_location('mf_warhorse384',Path(__file__).with_name('warhorse384.py'));module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);module.validate(edit)
-        elif kind in {'abhay_import402','abhay_retarget402'}:
+        elif kind in {'abhay_import402','abhay_retarget402','abhay_retarget_aim404'}:
             import importlib.util
             spec=importlib.util.spec_from_file_location('mf_horse402',Path(__file__).with_name('horse402.py'));module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);module.validate(edit)
         elif kind in {'warhorse_import383','warhorse_retarget383','warhorse_ground383'}:
@@ -188,7 +188,7 @@ def apply(bpy, recipe,diagnostic_dir=None):
             import importlib.util
             spec=importlib.util.spec_from_file_location('mf_warhorse384',Path(__file__).with_name('warhorse384.py'));module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
             support_evidence.append({'warhorse384':module.run(bpy,diagnostic_dir,edit)})
-        elif edit['kind'] in {'abhay_import402','abhay_retarget402'}:
+        elif edit['kind'] in {'abhay_import402','abhay_retarget402','abhay_retarget_aim404'}:
             import importlib.util
             spec=importlib.util.spec_from_file_location('mf_horse402',Path(__file__).with_name('horse402.py'));module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
             support_evidence.append({'horse402':module.run(bpy,diagnostic_dir,edit)})

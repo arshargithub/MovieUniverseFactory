@@ -133,7 +133,7 @@ class Bridge:
         previous = self.runs(state)
         from . import production_governance as gov
         with closing(self.c.connect()) as con:
-            gov.guard(con,state,allow_existing=True,recipe_digest=pk.digest(recipe_data) if recipe_data else None,root=self.c.root)
+            gov.guard(con,state,allow_existing=True,recipe_digest=pk.digest(recipe_data) if recipe_data else None,root=self.c.root,recipe_binding=recipe)
             gov.validate_plan(con,state,state['brief'],self.c.root)
         from . import production_contracts as pc
         prior_reviews = {}

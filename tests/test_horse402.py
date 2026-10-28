@@ -23,6 +23,17 @@ def test_recipe_and_views():
         c.validate(dict(operation='nihang_frames',frame=283,frames=[283,333,339],view=view,width=640,height=640,samples=8))
 
 
+def test_absolute_aim_uses_anatomical_segments_and_closed_payload():
+    edit=dict(kind='abhay_retarget_aim404',target='abhay402')
+    h.validate(edit)
+    p.validate(dict(operation='nihang_patch',frame=283,width=720,height=720,samples=12,edits=[edit]))
+    pairs=h.semantic_aim_pairs()
+    assert len(pairs)==14 and len(set(pairs))==14
+    assert all(a not in {'Foot','Finger0'} and 'Nub' not in b for _,a,b in pairs)
+    assert ('L','UpperArm','Forearm') in pairs and ('R','UpperArm','Forearm') in pairs
+    with pytest.raises(ValueError):h.validate(dict(edit,aim='arbitrary'))
+
+
 def test_wrong_source_bytes_fail(tmp_path):
     q=tmp_path/'bad.glb';q.write_bytes(b'bad')
     with pytest.raises(ValueError,match='HASH'):h.validate_glb(q)

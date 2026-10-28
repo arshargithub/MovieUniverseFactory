@@ -85,6 +85,9 @@ def replay(history, base=None):
             s['nodes'][d['node']]['limit'] = d['limit']
         elif k == 'task_allocation':
             s['tasks'][d['task']]['remaining_allocation'] = d['allocation']
+        elif k == 'task_profile':
+            s['tasks'][d['task']]['profile'] = d['profile']
+            s['tasks'][d['task']]['profile_authority'] = d['authority']
         elif k == 'milestone':
             s['nodes'][d['node']]['completion_proofs'] = d['proofs']
         elif k == 'effect':
@@ -284,7 +287,7 @@ def task_progress(s, task):
                 scope_review_required=any(n >= 2 for n in failures.values()))
 
 
-def guard(con, state, *, operation='construction', allow_existing=False, recipe_digest=None, root=None):
+def guard(con, state, *, operation='construction', allow_existing=False, recipe_digest=None, root=None, recipe_binding=None):
     s = snapshot(con)
     if state['task'] not in s['tasks']:
         need(state.get('mode') != 'local_native', 'MIGRATION_REQUIRED')
@@ -293,16 +296,32 @@ def guard(con, state, *, operation='construction', allow_existing=False, recipe_
     if root is not None:
         t=s['tasks'][state['task']]
         rc.binding(root,t['authority'])
+        if t.get('profile_authority'):rc.binding(root,t['profile_authority'])
         for b in t['history_evidence'].values():rc.binding(root,b)
         for n in p['lineage']:rc.binding(root,s['nodes'][n]['authority'])
     key = state['task'] + ':' + str(state['cycle'])
     if operation == 'review' and key in s['cycles']:
         return p  # Finish existing evidence at the ceiling; never reserve new work.
-    in_flight = allow_existing and key in s['cycles'] and not s['cycles'][key]['completed']
+    recovery=(state.get('recovery_history') or [{}])[-1]
+    startup_recovery=(allow_existing and key in s['cycles'] and
+        s['cycles'][key].get('result')=='TECHNICAL_FAILURE' and
+        recovery.get('verified_startup_failure') is True and recovery.get('cycle')==state['cycle'] and
+        1<=state.get('technical_recoveries',0)<=3)
+    if startup_recovery and root is not None:
+        for b in recovery['startup_evidence'].values():rc.binding(root,b)
+        for b in recovery['recipes']:rc.binding(root,b)
+        if recipe_binding is not None:need(recipe_binding in recovery['recipes'],'STARTUP_RECOVERY_RECIPE_CHANGED')
+    in_flight = allow_existing and key in s['cycles'] and (not s['cycles'][key]['completed'] or startup_recovery)
+    recipe_digests={recipe_digest}
+    if recipe_binding is not None:
+        need(root is not None and recipe_digest is not None,'RECIPE_ALIAS_BOUNDARY')
+        rc.binding(root,recipe_binding)
+        need(pk.digest(pk.read_json(root,recipe_binding['path']))==recipe_digest,'RECIPE_ALIAS_DIFFERENT_PAYLOAD')
+        recipe_digests.add(recipe_binding['sha256'])
     exceptions = [x for x in s['exceptions'].values() if x['task'] == state['task'] and
                   x['node'] in p['lineage'] and p['spent'] - x['start_spent'] -
-                  int(key in s['cycles'] and not s['cycles'][key]['completed']) < x['limit'] and
-                  operation in x['operations'] and (recipe_digest is None or recipe_digest in x['recipes'])]
+                  int(key in s['cycles'] and (not s['cycles'][key]['completed'] or startup_recovery)) < x['limit'] and
+                  operation in x['operations'] and (recipe_digest is None or bool(recipe_digests & set(x['recipes'])))]
     exception = exceptions[-1] if exceptions else None
     need(not p['retirement'] or exception, 'RETIRED_FOR_PRODUCTION')
     need(not p['blocked_features'] or exception or in_flight, 'NO_PROGRESS_STOP_RECOMMEND_REALLOCATION')
@@ -378,6 +397,20 @@ def amend_task_allocation(root, con, state, ident, data):
     siblings=sum(x['remaining_allocation'] for k,x in s['tasks'].items() if k!=state['task'] and x['node']==t['node'])
     need(siblings+data['allocation']<=s['nodes'][t['node']]['limit'], 'TASK_ALLOCATION_OVER_FAMILY')
     return append(con,ident,'task_allocation',data)
+
+
+def amend_profile(root, con, state, ident, data):
+    """Exact Director-backed context-only amendment, no investment changes."""
+    rc.binding(root,data['authority']);a=pk.read_json(root,data['authority']['path'])
+    s=snapshot(con);t=s['tasks'][state['task']];old=t['profile'];new=data.get('profile',{})
+    need(data.get('task')==state['task'] and set(new)==set(DEFAULTS),'PROFILE_TASK_FIELDS')
+    need(a.get('decision')=='approve_governance_profile' and a.get('task')==state['task']
+         and a.get('prior_profile')==old and a.get('profile')==new,'PROFILE_EXACT_APPROVAL')
+    rc.binding(root,a['human_source'])
+    need(new['review_after']==old['review_after'] and new['stop_after']==old['stop_after']
+         and integer(new['context_bytes'],1) and new['context_bytes']!=old['context_bytes'],'CONTEXT_ONLY_PROFILE_CHANGE')
+    need(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'ACTIVE_JOB')
+    return append(con,ident,'task_profile',dict(task=state['task'],profile=new,prior_profile=old,authority=data['authority']))
 
 
 def milestone(root, con, ident, data):

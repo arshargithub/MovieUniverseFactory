@@ -382,6 +382,14 @@ def selected_state(bpy, frame):
         return [[round(float(v), 6) for v in row] for row in m]
     result = {'frame': frame, 'objects': {}, 'camera': scene.camera.name if scene.camera else None,
               'object_count': len(bpy.data.objects)}
+    if scene.name=='MF402 horse qualification studio':
+        # Source-qualified standalone derivative. Old production objects and
+        # invalid legacy drivers are intentionally absent, not waived.
+        if not scene.camera:raise ValueError('HORSE402_CAMERA_MISSING')
+        result.update(camera_matrix=matrix(scene.camera.matrix_world),camera_lens=scene.camera.data.lens,
+                      horse402=horse402_module().inventory(bpy),authored_meshes={})
+        if result['horse402'] is None:raise ValueError('HORSE402_SOURCE_MISSING')
+        return result
     # In the isolated neutral proof, production objects belong to another scene.
     # A fresh open leaves their unevaluated matrices at identity. Evaluate their
     # owning scene explicitly; never compare cached old matrices with identities.
