@@ -1,0 +1,635 @@
+{
+  "closed_episode_count": 1,
+  "consumption_per_outcome": {
+    "closed_episodes": {
+      "engineering_tokens": null,
+      "net_seconds": null
+    },
+    "closed_experiments": {
+      "engineering_tokens": null,
+      "net_seconds": null
+    },
+    "director_accepted_outputs": {
+      "engineering_tokens": null,
+      "net_seconds": null
+    },
+    "technically_successful_outputs": {
+      "engineering_tokens": null,
+      "net_seconds": null
+    }
+  },
+  "cost_scope": "Development investment; repeatable runtime cost remains in the campaign provider records.",
+  "engineering_usage": {
+    "account_allowance": {
+      "observations": [],
+      "scope": "account-wide; not experiment token attribution"
+    },
+    "actual_engineering_charge_usd": null,
+    "api_equivalent_estimate_usd": null,
+    "blocks": [],
+    "captured_tasks": [],
+    "category_coverage": {
+      "cache_write_input_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "cached_input_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "input_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "output_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "reasoning_output_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "total_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      }
+    },
+    "exact_attributable_tokens": null,
+    "expected_tasks": [],
+    "missing_tasks": [],
+    "observed_tokens": {
+      "cache_write_input_tokens": null,
+      "cached_input_tokens": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_output_tokens": null,
+      "total_tokens": null
+    },
+    "status": "UNKNOWN",
+    "subscription": {
+      "allocation_usd": null,
+      "treatment": "shared fixed overhead"
+    },
+    "token_definitions": {
+      "cache_write_input_tokens": "Retained as reported; not added to total.",
+      "cached_input_tokens": "Subset of input; do not add to total.",
+      "input_tokens": "Reported input total; cached input is a subset.",
+      "output_tokens": "Reported output total; reasoning output is a subset.",
+      "reasoning_output_tokens": "Subset of output; do not add to total.",
+      "total_tokens": "Reported total; input plus output, without subset double counting."
+    },
+    "uncertainties": [
+      "capture_completeness_not_established"
+    ],
+    "window_end": "2026-10-29T00:51:13.147002+00:00",
+    "window_start": "2026-10-28T21:35:27.299042+00:00"
+  },
+  "episodes": [
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 11745.84795999527,
+      "coverage_fraction": 0.3344815582703487,
+      "disposition": "RED",
+      "episode_id": "forward",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "horse412-source271",
+          "job_kind": "native",
+          "monotonic_seconds": 25.986789042130113,
+          "outcome": "PASSED",
+          "utc_seconds": 25.987061023712158
+        },
+        {
+          "job_id": "horse412-front271",
+          "job_kind": "native",
+          "monotonic_seconds": 80.81557395821437,
+          "outcome": "PASSED",
+          "utc_seconds": 80.82028913497925
+        },
+        {
+          "job_id": "horse412-side271",
+          "job_kind": "native",
+          "monotonic_seconds": 80.30957950046286,
+          "outcome": "PASSED",
+          "utc_seconds": 80.31038403511047
+        },
+        {
+          "job_id": "horse412-reverse271",
+          "job_kind": "native",
+          "monotonic_seconds": 79.95660787494853,
+          "outcome": "PASSED",
+          "utc_seconds": 79.9571840763092
+        },
+        {
+          "job_id": "horse412-side272",
+          "job_kind": "native",
+          "monotonic_seconds": 1.4081923747435212,
+          "outcome": "FAILED",
+          "utc_seconds": 1.4083211421966553
+        },
+        {
+          "job_id": "horse412-save273",
+          "job_kind": "native",
+          "monotonic_seconds": 9.662059625145048,
+          "outcome": "PASSED",
+          "utc_seconds": 9.662231206893921
+        },
+        {
+          "job_id": "horse412-side273",
+          "job_kind": "native",
+          "monotonic_seconds": 448.25915270810947,
+          "outcome": "PASSED",
+          "utc_seconds": 448.26010489463806
+        },
+        {
+          "job_id": "horse412-front273",
+          "job_kind": "native",
+          "monotonic_seconds": 176.9819029159844,
+          "outcome": "PASSED",
+          "utc_seconds": 176.98318696022034
+        },
+        {
+          "job_id": "horse412-reverse273",
+          "job_kind": "native",
+          "monotonic_seconds": 170.60188891692087,
+          "outcome": "PASSED",
+          "utc_seconds": 170.6032750606537
+        },
+        {
+          "job_id": "horse412-zero275",
+          "job_kind": "native",
+          "monotonic_seconds": 47.87128933286294,
+          "outcome": "PASSED",
+          "utc_seconds": 47.87165689468384
+        },
+        {
+          "job_id": "horse412-apply275",
+          "job_kind": "native",
+          "monotonic_seconds": 43.63700145902112,
+          "outcome": "PASSED",
+          "utc_seconds": 43.63734698295593
+        },
+        {
+          "job_id": "horse412-side275",
+          "job_kind": "native",
+          "monotonic_seconds": 322.6611229586415,
+          "outcome": "PASSED",
+          "utc_seconds": 322.663889169693
+        },
+        {
+          "job_id": "horse412-zero276",
+          "job_kind": "native",
+          "monotonic_seconds": 38.26522908266634,
+          "outcome": "PASSED",
+          "utc_seconds": 38.26554989814758
+        },
+        {
+          "job_id": "horse412-apply276",
+          "job_kind": "native",
+          "monotonic_seconds": 38.228653999976814,
+          "outcome": "PASSED",
+          "utc_seconds": 38.22899103164673
+        },
+        {
+          "job_id": "horse412-side276",
+          "job_kind": "native",
+          "monotonic_seconds": 273.36623458284885,
+          "outcome": "PASSED",
+          "utc_seconds": 273.3680028915405
+        },
+        {
+          "job_id": "horse412-front276",
+          "job_kind": "native",
+          "monotonic_seconds": 134.18572291685268,
+          "outcome": "PASSED",
+          "utc_seconds": 134.1868929862976
+        },
+        {
+          "job_id": "horse412-zero277",
+          "job_kind": "native",
+          "monotonic_seconds": 39.555103708058596,
+          "outcome": "PASSED",
+          "utc_seconds": 39.555455923080444
+        },
+        {
+          "job_id": "horse412-apply277",
+          "job_kind": "native",
+          "monotonic_seconds": 41.73603816702962,
+          "outcome": "PASSED",
+          "utc_seconds": 41.73636817932129
+        },
+        {
+          "job_id": "horse412-side277",
+          "job_kind": "native",
+          "monotonic_seconds": 214.72306666709483,
+          "outcome": "PASSED",
+          "utc_seconds": 214.72555303573608
+        },
+        {
+          "job_id": "horse412-front277",
+          "job_kind": "native",
+          "monotonic_seconds": 124.44450125005096,
+          "outcome": "PASSED",
+          "utc_seconds": 124.4456889629364
+        },
+        {
+          "job_id": "horse412-zero278",
+          "job_kind": "native",
+          "monotonic_seconds": 38.32801458379254,
+          "outcome": "PASSED",
+          "utc_seconds": 38.32834792137146
+        },
+        {
+          "job_id": "horse412-baselinefront278",
+          "job_kind": "native",
+          "monotonic_seconds": 48.617951000109315,
+          "outcome": "PASSED",
+          "utc_seconds": 48.618330001831055
+        },
+        {
+          "job_id": "horse412-baselinereverse278",
+          "job_kind": "native",
+          "monotonic_seconds": 76.16999945929274,
+          "outcome": "PASSED",
+          "utc_seconds": 76.17086100578308
+        },
+        {
+          "job_id": "horse412-apply278",
+          "job_kind": "native",
+          "monotonic_seconds": 64.21807220811024,
+          "outcome": "PASSED",
+          "utc_seconds": 64.21858596801758
+        },
+        {
+          "job_id": "horse412-side278",
+          "job_kind": "native",
+          "monotonic_seconds": 254.17049158271402,
+          "outcome": "PASSED",
+          "utc_seconds": 254.1723439693451
+        },
+        {
+          "job_id": "horse412-front278",
+          "job_kind": "native",
+          "monotonic_seconds": 199.3109016669914,
+          "outcome": "PASSED",
+          "utc_seconds": 199.31455206871033
+        },
+        {
+          "job_id": "horse412-reverse278",
+          "job_kind": "native",
+          "monotonic_seconds": 198.27310687489808,
+          "outcome": "PASSED",
+          "utc_seconds": 198.27458906173706
+        },
+        {
+          "job_id": "horse412-clay279",
+          "job_kind": "native",
+          "monotonic_seconds": 33.717002916149795,
+          "outcome": "PASSED",
+          "utc_seconds": 33.717292070388794
+        },
+        {
+          "job_id": "horse412-side279",
+          "job_kind": "native",
+          "monotonic_seconds": 114.38260241691023,
+          "outcome": "PASSED",
+          "utc_seconds": 114.3833839893341
+        },
+        {
+          "job_id": "horse412-front279",
+          "job_kind": "native",
+          "monotonic_seconds": 124.80111791705713,
+          "outcome": "PASSED",
+          "utc_seconds": 124.80200815200806
+        },
+        {
+          "job_id": "horse412-reverse279",
+          "job_kind": "native",
+          "monotonic_seconds": 118.96946887532249,
+          "outcome": "PASSED",
+          "utc_seconds": 118.97103714942932
+        },
+        {
+          "job_id": "horse412-zero280",
+          "job_kind": "native",
+          "monotonic_seconds": 63.40520829195157,
+          "outcome": "PASSED",
+          "utc_seconds": 63.40585207939148
+        },
+        {
+          "job_id": "horse412-basefront280",
+          "job_kind": "native",
+          "monotonic_seconds": 22.013070583809167,
+          "outcome": "PASSED",
+          "utc_seconds": 22.013288974761963
+        },
+        {
+          "job_id": "horse412-basereverse280",
+          "job_kind": "native",
+          "monotonic_seconds": 22.381184458266944,
+          "outcome": "PASSED",
+          "utc_seconds": 22.381414890289307
+        },
+        {
+          "job_id": "horse412-apply280",
+          "job_kind": "native",
+          "monotonic_seconds": 63.4033495830372,
+          "outcome": "PASSED",
+          "utc_seconds": 63.40383005142212
+        },
+        {
+          "job_id": "horse412-side280",
+          "job_kind": "native",
+          "monotonic_seconds": 93.91570645803586,
+          "outcome": "PASSED",
+          "utc_seconds": 93.91637802124023
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": 3928.732959918212,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "horse412-source271",
+          "job_kind": "native",
+          "monotonic_seconds": 25.986789042130113,
+          "outcome": "PASSED",
+          "utc_seconds": 25.987061023712158
+        },
+        {
+          "job_id": "horse412-front271",
+          "job_kind": "native",
+          "monotonic_seconds": 80.81557395821437,
+          "outcome": "PASSED",
+          "utc_seconds": 80.82028913497925
+        },
+        {
+          "job_id": "horse412-side271",
+          "job_kind": "native",
+          "monotonic_seconds": 80.30957950046286,
+          "outcome": "PASSED",
+          "utc_seconds": 80.31038403511047
+        },
+        {
+          "job_id": "horse412-reverse271",
+          "job_kind": "native",
+          "monotonic_seconds": 79.95660787494853,
+          "outcome": "PASSED",
+          "utc_seconds": 79.9571840763092
+        },
+        {
+          "job_id": "horse412-side272",
+          "job_kind": "native",
+          "monotonic_seconds": 1.4081923747435212,
+          "outcome": "FAILED",
+          "utc_seconds": 1.4083211421966553
+        },
+        {
+          "job_id": "horse412-save273",
+          "job_kind": "native",
+          "monotonic_seconds": 9.662059625145048,
+          "outcome": "PASSED",
+          "utc_seconds": 9.662231206893921
+        },
+        {
+          "job_id": "horse412-side273",
+          "job_kind": "native",
+          "monotonic_seconds": 448.25915270810947,
+          "outcome": "PASSED",
+          "utc_seconds": 448.26010489463806
+        },
+        {
+          "job_id": "horse412-front273",
+          "job_kind": "native",
+          "monotonic_seconds": 176.9819029159844,
+          "outcome": "PASSED",
+          "utc_seconds": 176.98318696022034
+        },
+        {
+          "job_id": "horse412-reverse273",
+          "job_kind": "native",
+          "monotonic_seconds": 170.60188891692087,
+          "outcome": "PASSED",
+          "utc_seconds": 170.6032750606537
+        },
+        {
+          "job_id": "horse412-zero275",
+          "job_kind": "native",
+          "monotonic_seconds": 47.87128933286294,
+          "outcome": "PASSED",
+          "utc_seconds": 47.87165689468384
+        },
+        {
+          "job_id": "horse412-apply275",
+          "job_kind": "native",
+          "monotonic_seconds": 43.63700145902112,
+          "outcome": "PASSED",
+          "utc_seconds": 43.63734698295593
+        },
+        {
+          "job_id": "horse412-side275",
+          "job_kind": "native",
+          "monotonic_seconds": 322.6611229586415,
+          "outcome": "PASSED",
+          "utc_seconds": 322.663889169693
+        },
+        {
+          "job_id": "horse412-zero276",
+          "job_kind": "native",
+          "monotonic_seconds": 38.26522908266634,
+          "outcome": "PASSED",
+          "utc_seconds": 38.26554989814758
+        },
+        {
+          "job_id": "horse412-apply276",
+          "job_kind": "native",
+          "monotonic_seconds": 38.228653999976814,
+          "outcome": "PASSED",
+          "utc_seconds": 38.22899103164673
+        },
+        {
+          "job_id": "horse412-side276",
+          "job_kind": "native",
+          "monotonic_seconds": 273.36623458284885,
+          "outcome": "PASSED",
+          "utc_seconds": 273.3680028915405
+        },
+        {
+          "job_id": "horse412-front276",
+          "job_kind": "native",
+          "monotonic_seconds": 134.18572291685268,
+          "outcome": "PASSED",
+          "utc_seconds": 134.1868929862976
+        },
+        {
+          "job_id": "horse412-zero277",
+          "job_kind": "native",
+          "monotonic_seconds": 39.555103708058596,
+          "outcome": "PASSED",
+          "utc_seconds": 39.555455923080444
+        },
+        {
+          "job_id": "horse412-apply277",
+          "job_kind": "native",
+          "monotonic_seconds": 41.73603816702962,
+          "outcome": "PASSED",
+          "utc_seconds": 41.73636817932129
+        },
+        {
+          "job_id": "horse412-side277",
+          "job_kind": "native",
+          "monotonic_seconds": 214.72306666709483,
+          "outcome": "PASSED",
+          "utc_seconds": 214.72555303573608
+        },
+        {
+          "job_id": "horse412-front277",
+          "job_kind": "native",
+          "monotonic_seconds": 124.44450125005096,
+          "outcome": "PASSED",
+          "utc_seconds": 124.4456889629364
+        },
+        {
+          "job_id": "horse412-zero278",
+          "job_kind": "native",
+          "monotonic_seconds": 38.32801458379254,
+          "outcome": "PASSED",
+          "utc_seconds": 38.32834792137146
+        },
+        {
+          "job_id": "horse412-baselinefront278",
+          "job_kind": "native",
+          "monotonic_seconds": 48.617951000109315,
+          "outcome": "PASSED",
+          "utc_seconds": 48.618330001831055
+        },
+        {
+          "job_id": "horse412-baselinereverse278",
+          "job_kind": "native",
+          "monotonic_seconds": 76.16999945929274,
+          "outcome": "PASSED",
+          "utc_seconds": 76.17086100578308
+        },
+        {
+          "job_id": "horse412-apply278",
+          "job_kind": "native",
+          "monotonic_seconds": 64.21807220811024,
+          "outcome": "PASSED",
+          "utc_seconds": 64.21858596801758
+        },
+        {
+          "job_id": "horse412-side278",
+          "job_kind": "native",
+          "monotonic_seconds": 254.17049158271402,
+          "outcome": "PASSED",
+          "utc_seconds": 254.1723439693451
+        },
+        {
+          "job_id": "horse412-front278",
+          "job_kind": "native",
+          "monotonic_seconds": 199.3109016669914,
+          "outcome": "PASSED",
+          "utc_seconds": 199.31455206871033
+        },
+        {
+          "job_id": "horse412-reverse278",
+          "job_kind": "native",
+          "monotonic_seconds": 198.27310687489808,
+          "outcome": "PASSED",
+          "utc_seconds": 198.27458906173706
+        },
+        {
+          "job_id": "horse412-clay279",
+          "job_kind": "native",
+          "monotonic_seconds": 33.717002916149795,
+          "outcome": "PASSED",
+          "utc_seconds": 33.717292070388794
+        },
+        {
+          "job_id": "horse412-side279",
+          "job_kind": "native",
+          "monotonic_seconds": 114.38260241691023,
+          "outcome": "PASSED",
+          "utc_seconds": 114.3833839893341
+        },
+        {
+          "job_id": "horse412-front279",
+          "job_kind": "native",
+          "monotonic_seconds": 124.80111791705713,
+          "outcome": "PASSED",
+          "utc_seconds": 124.80200815200806
+        },
+        {
+          "job_id": "horse412-reverse279",
+          "job_kind": "native",
+          "monotonic_seconds": 118.96946887532249,
+          "outcome": "PASSED",
+          "utc_seconds": 118.97103714942932
+        },
+        {
+          "job_id": "horse412-zero280",
+          "job_kind": "native",
+          "monotonic_seconds": 63.40520829195157,
+          "outcome": "PASSED",
+          "utc_seconds": 63.40585207939148
+        },
+        {
+          "job_id": "horse412-basefront280",
+          "job_kind": "native",
+          "monotonic_seconds": 22.013070583809167,
+          "outcome": "PASSED",
+          "utc_seconds": 22.013288974761963
+        },
+        {
+          "job_id": "horse412-basereverse280",
+          "job_kind": "native",
+          "monotonic_seconds": 22.381184458266944,
+          "outcome": "PASSED",
+          "utc_seconds": 22.381414890289307
+        },
+        {
+          "job_id": "horse412-apply280",
+          "job_kind": "native",
+          "monotonic_seconds": 63.4033495830372,
+          "outcome": "PASSED",
+          "utc_seconds": 63.40383005142212
+        },
+        {
+          "job_id": "horse412-side280",
+          "job_kind": "native",
+          "monotonic_seconds": 93.91570645803586,
+          "outcome": "PASSED",
+          "utc_seconds": 93.91637802124023
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "unexplained_gap"
+      ],
+      "unknown_gap_seconds": 7817.078431129456
+    }
+  ],
+  "experiment_id": "HORSE412",
+  "factory_api": {
+    "known_api_cost_usd": null,
+    "provider_calls": null,
+    "reason": "No provider ledger evidence supplied; absence is not zero.",
+    "status": "UNKNOWN"
+  },
+  "model_setting_observations": [],
+  "net_episode_sum_seconds": null,
+  "note": "Episode totals exclude inter-episode gaps. Job sums are process-seconds, not CPU time.",
+  "outcome_denominators": {
+    "closed_episodes": 1,
+    "closed_experiments": 1,
+    "director_accepted_outputs": 0,
+    "technically_successful_outputs": null
+  },
+  "schema_version": "1.0"
+}
