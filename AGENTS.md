@@ -47,6 +47,8 @@ audience-visible outcome, included/excluded scope, evidence, remaining blocker
 and one concrete next work package with its exit criteria. Check the actual
 response against this contract; recording a rule is not applying it.
 
+At the end of every correction grant, show an actual render of the best retained visible progress when progress exists, with scope, comparison and remaining failures explicit (Director412). Static-only progress cannot qualify motion; a requested progress render is not production acceptance. If no visible progress was retained, say so plainly.
+
 No inferred authority for new spend, tools/installations, specialists, cloud,
 uploads, publication or material identity/style changes. Routine built-in image
 generation is agent-owned within scope, without a two-image approval gate.
