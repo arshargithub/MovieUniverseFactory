@@ -19,7 +19,13 @@ def hashes(path,offset=0,count=None):
   assert len(data)==n;out.append(hashlib.sha256(data).hexdigest())
  err=p.stderr.read();assert p.wait()==0,err[-2000:];return out
 pa=hashes(old);first=hashes(full,0,480);si=hashes(sikh);joined=hashes(full,20,707);assert len(pa)==480 and pa==first;assert len(si)==707 and si==joined
-proof=dict(pashtun480_decoded_frames_exact=True,sikh707_frames_exact_in_join=True,protected_pashtun=bind(old),unchanged_audio_source=True,new_media=[bind(full),bind(sikh)])
+def audio_hash(p):
+ data=subprocess.check_output([FF,'-v','error','-i',str(p),'-map','0:a:0','-f','f32le','-ar','48000','-ac','2','-'])
+ return hashlib.sha256(data).hexdigest()
+old_sikh=R/'.runtime/art-direction/sikh422-context/sikh-context-with-music.mp4';old_full=R/'.runtime/art-direction/sikh422-context/pashtun-sikh-context-with-music.mp4'
+audio_sikh_same=audio_hash(old_sikh)==audio_hash(sikh);audio_full_same=audio_hash(old_full)==audio_hash(full)
+assert audio_sikh_same and audio_full_same,'Audio changed unexpectedly'
+proof=dict(pashtun480_decoded_frames_exact=True,sikh707_frames_exact_in_join=True,protected_pashtun=bind(old),unchanged_audio_source=True,sikh_decoded_audio_exact=audio_sikh_same,combined_decoded_audio_exact=audio_full_same,new_media=[bind(full),bind(sikh)])
 (D/'reuse-proof.json').write_text(json.dumps(proof,indent=2))
 # Actual encoded frames at cuts and response phases.
 indices=[82,83,84,96,108,109,274,275,276,283,293,294,306,314,333,339,342,367,368,380]

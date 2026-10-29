@@ -8,7 +8,7 @@ def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def bind(p):return dict(path=str(Path(p).relative_to(R)),sha256=sha(p))
 def save(n,v):(D/n).write_text(json.dumps(v,indent=2)+'\n')
 def call(args):
- t=time.monotonic();p=subprocess.run([FF,'-y','-v','error',*args],capture_output=True,text=True);jobs.append(dict(args=args,seconds=time.monotonic()-t,exit=p.returncode));save('encode-jobs.json',jobs)
+ t=time.monotonic();epoch=time.time();p=subprocess.run([FF,'-y','-v','error',*args],capture_output=True,text=True);jobs.append(dict(args=args,start_epoch=epoch,end_epoch=time.time(),seconds=time.monotonic()-t,exit=p.returncode));save('encode-jobs.json',jobs)
  if p.returncode:raise RuntimeError(p.stderr[-4000:])
 c=Controller(R,'.runtime/factory-entry.sqlite3');s=c.state('sikh335-supporting-appearance');br=Bridge(c);runs=br.runs(s);new={};duplicates=[]
 for name,run in runs.items():
@@ -24,7 +24,9 @@ for name,run in runs.items():
 required=set(range(84,109))|set(range(276,368));assert set(new)==required,(sorted(required-set(new)))
 old=json.loads((R/'results/horse422/timeline.json').read_text())['frames'];timeline=[]
 for f in range(1,708):
- p=new.get(f,R/'.runtime/art-direction/sikh422-context/frames'/f'{f:04d}.png');assert p.exists();dest=F/f'{f:04d}.png'
+ p=new.get(f,R/'.runtime/art-direction/sikh422-context/frames'/f'{f:04d}.png');assert p.exists();
+ if f not in new:assert sha(p)==old[f-1]['source']['sha256'],('UNEXPECTED_OLD_SOURCE_CHANGE',f)
+ dest=F/f'{f:04d}.png'
  if dest.is_symlink():assert dest.resolve()==p.resolve()
  else:dest.symlink_to(p.resolve())
  timeline.append(dict(output_frame=f,source=bind(p),new_camera=f in new))
