@@ -1,0 +1,1 @@
+The first packaging pass used a fixed crop for the upper context panels. Internal review found it could clip the horse later in the window. The final version shows the complete original frame above the matched tracked detail. The initial clip and encoder are preserved; neither version changes native poses, fields or source images.
