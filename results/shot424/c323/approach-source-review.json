@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Original source saved at96; no actor changes. Named camera proof remains separate.",
+  "comparison": "Actual pinned original80 source and424 camera-only transport; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c323-approach-source/snapshot.json",
+      "sha256": "7530b1e220ef92a2603ee3da8c3212d31e1aa61d0e637c252c6fa7343145c816"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c323-approach-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c323-approach-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/shot424-c323-approach-source/scene.blend",
+      "sha256": "343ac5321e58bb7e1a64f6e025538236b94403cc7bcb121770eaf6c7caae12f9"
+    }
+  },
+  "run_digest": "83145abaf96ce97f18fe16c69c9decf54e9ba9c40d0557e7dd3cd01bf0fb415f",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Original source saved at96; no actor changes. Named camera proof remains separate."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Original source saved at96; no actor changes. Named camera proof remains separate."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Original source saved at96; no actor changes. Named camera proof remains separate."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Original source saved at96; no actor changes. Named camera proof remains separate."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Original source saved at96; no actor changes. Named camera proof remains separate."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Original source saved at96; no actor changes. Named camera proof remains separate."
+    }
+  }
+}

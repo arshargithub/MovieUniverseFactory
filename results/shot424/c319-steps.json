@@ -1,0 +1,324 @@
+[
+  {
+    "id": "source",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-source-recipe.json",
+      "sha256": "fd8958f55c9a9e9a2f0b4e976553fd2f8e49bae95e121f9c52546d69a0e41c2f"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+      "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44"
+    }
+  },
+  {
+    "id": "approach-source",
+    "kind": "proof",
+    "depends_on": [
+      "source"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-approach-source-recipe.json",
+      "sha256": "d30074331e712f73bba5babb4802b96fc6909cf041996517066e654e3439dcc8"
+    }
+  },
+  {
+    "id": "approach-proof",
+    "kind": "proof",
+    "depends_on": [
+      "approach-source"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-approach-proof-recipe.json",
+      "sha256": "7b9810f22bd17d99744fba38dd2e74c682fc6b574f88d757e926665cfcaff473"
+    }
+  },
+  {
+    "id": "bridge-source",
+    "kind": "proof",
+    "depends_on": [
+      "source"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-bridge-source-recipe.json",
+      "sha256": "b7cb45c249f471ab2d5834d12adc313eb578d2413c407ee0ac33bd1183b2a6b7"
+    }
+  },
+  {
+    "id": "bridge-proof",
+    "kind": "proof",
+    "depends_on": [
+      "bridge-source"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-bridge-proof-recipe.json",
+      "sha256": "0fa29dc652106c4f60e6b2bb25ccdb516575f769f531a70775acd51a2f85527c"
+    }
+  },
+  {
+    "id": "leader-source",
+    "kind": "proof",
+    "depends_on": [
+      "source"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-leader-source-recipe.json",
+      "sha256": "60e510b244eba0ff8dc1a789686ba4ea982b66fa5d1be9c5c55bbe20d572dba0"
+    }
+  },
+  {
+    "id": "leader-proof",
+    "kind": "proof",
+    "depends_on": [
+      "leader-source"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-leader-proof-recipe.json",
+      "sha256": "5c4eb41b2dd11336b267c9d50779196984407b121471916ed6ba48fcd49508f4"
+    }
+  },
+  {
+    "id": "approach-finish-84",
+    "kind": "proof",
+    "depends_on": [
+      "approach-proof"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-approach-finish-84-recipe.json",
+      "sha256": "f47f597fcc73074c64e348105bc7a60e9e82ff24fa2eb732bc620874a36b4a2d"
+    }
+  },
+  {
+    "id": "approach-finish-99",
+    "kind": "proof",
+    "depends_on": [
+      "approach-proof"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-approach-finish-99-recipe.json",
+      "sha256": "60678cfbbfa78f33b38061a2aa0af09fcd504ea86d5461f22654c502542fba65"
+    }
+  },
+  {
+    "id": "bridge-finish-276",
+    "kind": "proof",
+    "depends_on": [
+      "bridge-proof"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-bridge-finish-276-recipe.json",
+      "sha256": "3339cb359f08a02add3752d57804a754cb4eae85a7e7cc9cbb37484386077f3f"
+    }
+  },
+  {
+    "id": "bridge-finish-291",
+    "kind": "proof",
+    "depends_on": [
+      "bridge-proof"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-bridge-finish-291-recipe.json",
+      "sha256": "035cbbf4beb56f2861410ed516373387bdd29dd73f2a347c96cb6f1931b8d8a2"
+    }
+  },
+  {
+    "id": "leader-finish-294",
+    "kind": "proof",
+    "depends_on": [
+      "leader-proof"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-leader-finish-294-recipe.json",
+      "sha256": "24dd88275f485efc8d754a93cfd29a080be8013e71280e398118cef16077bdb5"
+    }
+  },
+  {
+    "id": "leader-finish-309",
+    "kind": "proof",
+    "depends_on": [
+      "leader-proof"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-leader-finish-309-recipe.json",
+      "sha256": "ae8ed0af30739b23d533f2da6444570c2876f123d1708954d8262801943dbee9"
+    }
+  },
+  {
+    "id": "leader-finish-324",
+    "kind": "proof",
+    "depends_on": [
+      "leader-proof"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-leader-finish-324-recipe.json",
+      "sha256": "63a04774ae9f77ddce6852bca1c01bb44b4330f15ca9576efdbd3ce3a8f4f34f"
+    }
+  },
+  {
+    "id": "leader-finish-339",
+    "kind": "proof",
+    "depends_on": [
+      "leader-proof"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-leader-finish-339-recipe.json",
+      "sha256": "f5e04805064deb57057a7f7d26f631d37b6c6dbc288fae2342f8d94c142ac8c8"
+    }
+  },
+  {
+    "id": "leader-finish-354",
+    "kind": "proof",
+    "depends_on": [
+      "leader-proof"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual camera/coverage/source proof; no automatic artistic or AV pass.",
+    "native_recipe": {
+      "path": "results/shot424/c319-leader-finish-354-recipe.json",
+      "sha256": "cb8769e0e5582f6287da62ca4445f7c2c8d61107f7a3d41729a0d282aa06e72a"
+    }
+  }
+]

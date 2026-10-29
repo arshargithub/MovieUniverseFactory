@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Source80 saved unchanged at283; no artistic claim from transport.",
+  "comparison": "Actual pinned original80 source and424 camera-only transport; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c321-source/snapshot.json",
+      "sha256": "ba184accc29855f40b1a1303cd6b71113abaed954b4a30c51f8851c6b9d79d85"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c321-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c321-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/shot424-c321-source/scene.blend",
+      "sha256": "8d3889062003dd1723776f80e027a8fa6db40f010e208085258aba495138d470"
+    }
+  },
+  "run_digest": "5c0519b3776c8a7d608500bda691f3ee09fc774def827ff3bff9da64cd550d77",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Source80 saved unchanged at283; no artistic claim from transport."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Source80 saved unchanged at283; no artistic claim from transport."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Source80 saved unchanged at283; no artistic claim from transport."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Source80 saved unchanged at283; no artistic claim from transport."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Source80 saved unchanged at283; no artistic claim from transport."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Source80 saved unchanged at283; no artistic claim from transport."
+    }
+  }
+}

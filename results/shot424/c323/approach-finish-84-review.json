@@ -1,0 +1,122 @@
+{
+  "verdict": "PASS",
+  "observation": "Inspected every84..98 frame: readable hill-mounted leader and torch persist above the crowd while rider travels in foreground. Camera tracking is continuous across the sampled frames, no new crowd/horse clipping or disappearing landmark; source travel and scene unchanged. Full-speed continuity pending Director.",
+  "comparison": "Actual pinned original80 source and424 camera-only transport; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/snapshot.json",
+      "sha256": "7530b1e220ef92a2603ee3da8c3212d31e1aa61d0e637c252c6fa7343145c816"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame.png",
+      "sha256": "73fd768d1de792ed5e8132461325018f58e8cc6ac9b19920f0fa87565fbf07e0"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frames.json",
+      "sha256": "f8a54e2c862a5173bf1883221338fd52bfbec790d44fa5351192a7f04556c737"
+    },
+    "frame_84": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0084.png",
+      "sha256": "d129fc89d18cb245a75ea1c70a5705a9fa77ee87b381c36bbebe51f2df0d909c"
+    },
+    "frame_85": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0085.png",
+      "sha256": "3bc22190f57174824676fcbe41af1ec1d6a0b057503ba94e0c3c4df946682099"
+    },
+    "frame_86": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0086.png",
+      "sha256": "67588bb0cd8159eab32adf8915a88e167dd2bb0800c9a145c0d52ac7387ae513"
+    },
+    "frame_87": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0087.png",
+      "sha256": "9c436365e8f624a241c4894905a01dc6f42ee73991c1be43ab9b247a3a353014"
+    },
+    "frame_88": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0088.png",
+      "sha256": "14608461a7e754b5b2edb317145957e1ef641e1270ae1f025f8f3ae3a6832a8d"
+    },
+    "frame_89": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0089.png",
+      "sha256": "4440224a6abe083bbdc39d4465745c38101eb2c746f0c780d4a58c8ad8cefa01"
+    },
+    "frame_90": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0090.png",
+      "sha256": "fd9371bed8c0f5345d68503ef78cc2cbd16199ceb95280f1dceb3c5e70721f9b"
+    },
+    "frame_91": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0091.png",
+      "sha256": "477307c9c60fb3bd4d78a295cb2e4692ead07a3eee753a04f6535c9cf477f209"
+    },
+    "frame_92": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0092.png",
+      "sha256": "e18abcf2d8247844133216eaaea2435df75be7e114374f04dd08a79c4505938b"
+    },
+    "frame_93": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0093.png",
+      "sha256": "ddc4e44f3c8df2141898059e170287dd9a5985cd61f4613d9a15fe2b8802847b"
+    },
+    "frame_94": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0094.png",
+      "sha256": "bab7341d6d8325883d5132a2309bf8a592ec8a7644dc64553f92ca1c74124319"
+    },
+    "frame_95": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0095.png",
+      "sha256": "4331d767f72e89a29aa046db0aef7bc726af591e0335336ced5efc08b423164f"
+    },
+    "frame_96": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame.png",
+      "sha256": "73fd768d1de792ed5e8132461325018f58e8cc6ac9b19920f0fa87565fbf07e0"
+    },
+    "frame_97": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0097.png",
+      "sha256": "988c1114cfce1bda7d27899dbde2b0a0a6d7c742711696dcdd77286aabf996e7"
+    },
+    "frame_98": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-84/frame-0098.png",
+      "sha256": "2f9dd569710fc09302abdae7f3468b76d7986cf98fc36fe7d0593feefc308857"
+    }
+  },
+  "run_digest": "f3aa23175c7d35b3f9728379f94166723776ef6c031f6089e53f19ab0aa4d44d",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Inspected every84..98 frame: readable hill-mounted leader and torch persist above the crowd while rider travels in foreground. Camera tracking is continuous across the sampled frames, no new crowd/horse clipping or disappearing landmark; source travel and scene unchanged. Full-speed continuity pending Director."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected every84..98 frame: readable hill-mounted leader and torch persist above the crowd while rider travels in foreground. Camera tracking is continuous across the sampled frames, no new crowd/horse clipping or disappearing landmark; source travel and scene unchanged. Full-speed continuity pending Director."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected every84..98 frame: readable hill-mounted leader and torch persist above the crowd while rider travels in foreground. Camera tracking is continuous across the sampled frames, no new crowd/horse clipping or disappearing landmark; source travel and scene unchanged. Full-speed continuity pending Director."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected every84..98 frame: readable hill-mounted leader and torch persist above the crowd while rider travels in foreground. Camera tracking is continuous across the sampled frames, no new crowd/horse clipping or disappearing landmark; source travel and scene unchanged. Full-speed continuity pending Director."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected every84..98 frame: readable hill-mounted leader and torch persist above the crowd while rider travels in foreground. Camera tracking is continuous across the sampled frames, no new crowd/horse clipping or disappearing landmark; source travel and scene unchanged. Full-speed continuity pending Director."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected every84..98 frame: readable hill-mounted leader and torch persist above the crowd while rider travels in foreground. Camera tracking is continuous across the sampled frames, no new crowd/horse clipping or disappearing landmark; source travel and scene unchanged. Full-speed continuity pending Director."
+    }
+  }
+}

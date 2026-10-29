@@ -1,0 +1,29 @@
+{
+  "correction": "The323 pose-review prose incorrectly said byte-identical before the comparison completed. PNGs differ; decoded RGB differs by at most2 levels on a handful of samples. Actual323 image339 was independently inspected and retains the same torch/horse/crest framing. Scope pass remains based on actual images, not exact-byte equivalence. Earlier immutable prose retained as error history.",
+  "comparisons": [
+    {
+      "file": "frame.png",
+      "png_identical": false,
+      "rgb_mean_absolute_error": 6.148726851851852e-06,
+      "rgb_max_error": 2.0
+    },
+    {
+      "file": "frame-0294.png",
+      "png_identical": false,
+      "rgb_mean_absolute_error": 5.4253472222222224e-06,
+      "rgb_max_error": 2.0
+    },
+    {
+      "file": "frame-0339.png",
+      "png_identical": false,
+      "rgb_mean_absolute_error": 1.0489004629629629e-05,
+      "rgb_max_error": 1.0
+    },
+    {
+      "file": "frame-0367.png",
+      "png_identical": false,
+      "rgb_mean_absolute_error": 2.170138888888889e-06,
+      "rgb_max_error": 1.0
+    }
+  ]
+}

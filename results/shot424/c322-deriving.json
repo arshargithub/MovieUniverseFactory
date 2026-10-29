@@ -1,0 +1,1420 @@
+{
+  "input_digest": "7cffd40eeb80aa39d24384a512842b832e7972cfa3f31fc1620c13eda75f0800",
+  "outcome": "complete",
+  "artifact": {
+    "requirements": [
+      {
+        "id": "preservation",
+        "criterion": "Original80 geometry, pose/action/world, rider, tack and tail unchanged. Camera-only rendering; protected masters hash-identical.",
+        "modes": [
+          "technical",
+          "authority"
+        ],
+        "director_av": false
+      },
+      {
+        "id": "geography",
+        "criterion": "Approach makes mounted leader on screen-left hill readable against sky, with crowd and rider in shared geography.",
+        "modes": [
+          "image",
+          "technical"
+        ],
+        "director_av": false
+      },
+      {
+        "id": "bridge",
+        "criterion": "After greeting, foreground rider/bike, middle crowd and leader on hill establish an exchange without crossing the established line.",
+        "modes": [
+          "image",
+          "technical"
+        ],
+        "director_av": false
+      },
+      {
+        "id": "leader",
+        "criterion": "Front-three-quarter whole horse retains approved rearing silhouette and readable chest at339; night sky/crest/torch match established location.",
+        "modes": [
+          "image",
+          "technical"
+        ],
+        "director_av": false
+      },
+      {
+        "id": "reuse",
+        "criterion": "Only affected coverage rendered; Pashtun and unchanged Sikh footage reused, existing music/action timing retained.",
+        "modes": [
+          "technical",
+          "authority"
+        ],
+        "director_av": false
+      },
+      {
+        "id": "director_av",
+        "criterion": "Connected whole passage at original speed, perceptible geography/response and seamless music/effects; Director full-speed judgment.",
+        "modes": [
+          "direct_motion",
+          "direct_audio"
+        ],
+        "director_av": true
+      }
+    ],
+    "beats": [
+      {
+        "id": "exchange",
+        "audience_read": "A rider greets an identifiable mounted leader, whose accepted rear responds within the same moonlit place.",
+        "framing": "Approach, shared-space bridge and whole-horse three-quarter view; actual descent339 is first veto test.",
+        "lenses": {
+          "story_performance": {
+            "applies": true,
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority.",
+            "requirements": [
+              "geography",
+              "bridge",
+              "director_av"
+            ]
+          },
+          "camera_editorial": {
+            "applies": true,
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority.",
+            "requirements": [
+              "geography",
+              "bridge",
+              "leader",
+              "director_av"
+            ]
+          },
+          "animation_physics": {
+            "applies": true,
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority.",
+            "requirements": [
+              "preservation",
+              "director_av"
+            ]
+          },
+          "anatomy_contact": {
+            "applies": true,
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority.",
+            "requirements": [
+              "leader"
+            ]
+          },
+          "effects_environment": {
+            "applies": true,
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority.",
+            "requirements": [
+              "leader"
+            ]
+          },
+          "sound_music": {
+            "applies": true,
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority.",
+            "requirements": [
+              "reuse",
+              "director_av"
+            ]
+          },
+          "production_reuse": {
+            "applies": true,
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority.",
+            "requirements": [
+              "preservation",
+              "reuse"
+            ]
+          }
+        }
+      }
+    ],
+    "derivations": {
+      "preservation": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "animation_physics",
+          "production_reuse"
+        ],
+        "derivation": "Original80 geometry, pose/action/world, rider, tack and tail unchanged. Camera-only rendering; protected masters hash-identical.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut"
+        ]
+      },
+      "geography": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "story_performance",
+          "camera_editorial"
+        ],
+        "derivation": "Approach makes mounted leader on screen-left hill readable against sky, with crowd and rider in shared geography.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut"
+        ]
+      },
+      "bridge": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "story_performance",
+          "camera_editorial"
+        ],
+        "derivation": "After greeting, foreground rider/bike, middle crowd and leader on hill establish an exchange without crossing the established line.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut"
+        ]
+      },
+      "leader": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "camera_editorial",
+          "anatomy_contact",
+          "effects_environment"
+        ],
+        "derivation": "Front-three-quarter whole horse retains approved rearing silhouette and readable chest at339; night sky/crest/torch match established location.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut"
+        ]
+      },
+      "reuse": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "sound_music",
+          "production_reuse"
+        ],
+        "derivation": "Only affected coverage rendered; Pashtun and unchanged Sikh footage reused, existing music/action timing retained.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut"
+        ]
+      },
+      "director_av": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "story_performance",
+          "camera_editorial",
+          "animation_physics",
+          "sound_music"
+        ],
+        "derivation": "Connected whole passage at original speed, perceptible geography/response and seamless music/effects; Director full-speed judgment.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut"
+        ]
+      }
+    },
+    "context_mapping": {
+      "direction": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "learnings": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "film_language": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director_preferences": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "references": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "controls": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "constraints": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "cast_findings": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "audit348": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "reconciliation351": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy352": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy353": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "lessons352": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy354": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "retro354": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "lessons353": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy357": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "lessons354": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy358": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "lessons357": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy361": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "lessons358": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "routing360": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy362": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "lessons361": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "audit363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "structural111": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "causal363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "cloth363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director374": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy374": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "carry373": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "form_failure365": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director375": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "carry374": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director376": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "carry375": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director379": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "reference378": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "target379": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director380": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director381": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "target381": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director383": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy383": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "carry381": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director384": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy384": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "refs384": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director386": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "scope386": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "effects386": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "audit385": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy386": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director387": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "closure226": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director390": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "strategy390": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director402": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director404": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director409": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director411": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director412": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "progress412": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "nano_reassessment412": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director416": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director-extra25": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "director424": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "continuity423": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "rear_approval423": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      },
+      "camera_handler424": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source statement and declared scope; current424 camera authority supersedes historical implementation assignments without clearing failures."
+      }
+    },
+    "knowledge_mapping": {
+      "construction_interfaces": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "reuse_envelope": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "vehicle_response": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "animal_coordination": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "crowd_support": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "drainage_use": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "authority": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "strategy": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "visual_gate": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "anticipation": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "stopping": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "versioning": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "economics": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "representation": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "anatomy": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "motion": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "secondary": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "look": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "render_profile": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "cache_safety": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "rights": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "current_state": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "au_reference": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "au_deformation": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "au_performance": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "au_contact": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "au_surface": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "au_staging": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "au_reuse": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "sikh_scope": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "sikh_cloth": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "sikh_motion": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      },
+      "sikh_geography": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only use of existing assets: retain known failures and scope limits, revalidate visible interfaces and shared look; no asset reconstruction."
+      }
+    },
+    "reference_readiness": {
+      "version": 1,
+      "scope": {
+        "version": 1,
+        "id": "camera424",
+        "kind": "production",
+        "needs": [
+          {
+            "id": "staging",
+            "purpose": "staging",
+            "question": "How do rider/crowd/hill leader relate and remain recognizable across shots?",
+            "critical": true,
+            "coverage": [
+              "scene"
+            ]
+          },
+          {
+            "id": "action",
+            "purpose": "motion_mechanics",
+            "question": "Which action and timing must be retained?",
+            "critical": true,
+            "coverage": [
+              "accepted_action"
+            ]
+          }
+        ]
+      },
+      "decisions": {
+        "staging": {
+          "decision": "reuse_existing",
+          "status": "sufficient",
+          "reason": "Existing source establishes the intended relationship/action; actual new framing is the early proof, not assumed.",
+          "reopen_when": "Source cannot establish required pose/position, or new proof contradicts it.",
+          "references": [
+            {
+              "id": "spatial_source",
+              "origin": "accepted_asset",
+              "observation": "Existing approach establishes leader upper-left and crowd middle; current tiny silhouette and422 field background fail clear continuity.",
+              "governs": "Current labeled need only.",
+              "excluded_authority": "No inferred hidden-view acceptance, new choreography or universal anatomy.",
+              "provenance": "Existing Director-reviewed local production evidence.",
+              "rights_use": "reference_only",
+              "coverage": {
+                "scene": "Existing approach establishes leader upper-left and crowd middle; current tiny silhouette and422 field background fail clear continuity."
+              },
+              "evidence": [
+                {
+                  "path": "results/shot423/approach-reverse.jpg",
+                  "sha256": "744b6be5a7c13751c15754e94b6e1b4497cf63a0186751f593581aa0f34158fc"
+                }
+              ]
+            }
+          ]
+        },
+        "action": {
+          "decision": "reuse_existing",
+          "status": "sufficient",
+          "reason": "Existing source establishes the intended relationship/action; actual new framing is the early proof, not assumed.",
+          "reopen_when": "Source cannot establish required pose/position, or new proof contradicts it.",
+          "references": [
+            {
+              "id": "accepted_rear",
+              "origin": "accepted_asset",
+              "observation": "Complete original276..367 action approved; framing may change, pose/timing may not.",
+              "governs": "Current labeled need only.",
+              "excluded_authority": "No inferred hidden-view acceptance, new choreography or universal anatomy.",
+              "provenance": "Existing Director-reviewed local production evidence.",
+              "rights_use": "reference_only",
+              "coverage": {
+                "accepted_action": "Complete original276..367 action approved; framing may change, pose/timing may not."
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/art-direction/sikh373-review-c80/full-rear-with-landing.mp4",
+                  "sha256": "24f72986851884830ef4924ce8e3b11086d1707c6607223148b5eb4e18ee6446"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "reference_mapping": {
+      "preservation": [
+        "staging",
+        "action"
+      ],
+      "geography": [
+        "staging",
+        "action"
+      ],
+      "bridge": [
+        "staging",
+        "action"
+      ],
+      "leader": [
+        "staging",
+        "action"
+      ],
+      "reuse": [
+        "staging",
+        "action"
+      ],
+      "director_av": [
+        "staging",
+        "action"
+      ]
+    }
+  }
+}

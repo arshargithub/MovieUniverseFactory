@@ -1,0 +1,183 @@
+{
+  "verdict": "PASS",
+  "observation": "All four actual323 frames are byte-identical to the inspected322 controls. Whole horse/spear fit, full torch/hill/sky establish same night, and339 preserves approved80 chest presentation. Camera only; full-speed AV pending.",
+  "comparison": "Actual source-bound424 linked coverage and Director-approved original80 action/appearance; no hidden pose, artistic finish or direct AV claim.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c323-leader-proof/snapshot.json",
+      "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c323-leader-proof/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c323-leader-proof/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/shot424-c323-leader-proof/frame.png",
+      "sha256": "205f9d4568ed144823b5814eeb0186ff833d75d809470c36551bd5d757bbb662"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/shot424-c323-leader-proof/frames.json",
+      "sha256": "de570a80e0ad3b235843311c25a0d55b7fe9ec46f386ea12045fa55a36e9a0c2"
+    },
+    "frame_294": {
+      "path": ".runtime/factory-native/shot424-c323-leader-proof/frame-0294.png",
+      "sha256": "e19f35f653df759b3644ba1d21d1016fb1587c693da39356334f3192bdd4775f"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/shot424-c323-leader-proof/frame.png",
+      "sha256": "205f9d4568ed144823b5814eeb0186ff833d75d809470c36551bd5d757bbb662"
+    },
+    "frame_339": {
+      "path": ".runtime/factory-native/shot424-c323-leader-proof/frame-0339.png",
+      "sha256": "2e2b87e1b220c8aa7fe84086cf355a19d2e34b8aadae7e8564620c555907f390"
+    },
+    "frame_367": {
+      "path": ".runtime/factory-native/shot424-c323-leader-proof/frame-0367.png",
+      "sha256": "a2899d09352d3a5f6de21966acf4e1f5b2d939157e8800a776e649809679fc28"
+    }
+  },
+  "run_digest": "e28f462b35df44c22c84b95af76558a97b2ae9a6908682a73258937be0e88c14",
+  "cycle_disposition": {
+    "category": "scoped_image_proof_pass",
+    "observation": "Camera pose/framing proof at exact returned frames only."
+  },
+  "proof_kinds397": [
+    "transport",
+    "pose_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "leader"
+      ],
+      "feature": "continuous-forequarter-form",
+      "proof_kind": "pose_form",
+      "conditions": {
+        "scope": "Shot-limited camera coverage only; no anatomical improvement or universal horse form qualification.",
+        "view": "shot424_leader",
+        "camera_case": {
+          "path": "results/shot424/camera-case.json",
+          "sha256": "e58a0290f2b6f21de5f7d9fb3c51f6e4deee57d8bc344c7c613a6c5def36b135"
+        },
+        "source_native": {
+          "path": ".runtime/factory-native/shot424-c323-leader-source/scene.blend",
+          "sha256": "e0d97ff086a7c88c9fa21c7df57e78aebdfc3af53210f9c22348a94e408e0c0c"
+        },
+        "profile": "720x1280 EEVEE16",
+        "pending": [
+          "Director full-speed AV",
+          "tail work",
+          "leader/crowd finish"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "leader",
+          "status": "PASS",
+          "observation": "All four actual323 frames are byte-identical to the inspected322 controls. Whole horse/spear fit, full torch/hill/sky establish same night, and339 preserves approved80 chest presentation. Camera only; full-speed AV pending.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_294",
+                "frame_333",
+                "frame_339",
+                "frame_367",
+                "snapshot"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-leader-proof/frame.png",
+            "sha256": "205f9d4568ed144823b5814eeb0186ff833d75d809470c36551bd5d757bbb662"
+          },
+          "candidate_digest": "7fa8d3fafed1d26c271bf67ea1d08f73b4fb9a0a700889e2d8cd919c1c5d5416",
+          "mode": "image",
+          "observation": "All four actual323 frames are byte-identical to the inspected322 controls. Whole horse/spear fit, full torch/hill/sky establish same night, and339 preserves approved80 chest presentation. Camera only; full-speed AV pending."
+        },
+        "frame_294": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-leader-proof/frame-0294.png",
+            "sha256": "e19f35f653df759b3644ba1d21d1016fb1587c693da39356334f3192bdd4775f"
+          },
+          "candidate_digest": "7fa8d3fafed1d26c271bf67ea1d08f73b4fb9a0a700889e2d8cd919c1c5d5416",
+          "mode": "image",
+          "observation": "All four actual323 frames are byte-identical to the inspected322 controls. Whole horse/spear fit, full torch/hill/sky establish same night, and339 preserves approved80 chest presentation. Camera only; full-speed AV pending."
+        },
+        "frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-leader-proof/frame.png",
+            "sha256": "205f9d4568ed144823b5814eeb0186ff833d75d809470c36551bd5d757bbb662"
+          },
+          "candidate_digest": "7fa8d3fafed1d26c271bf67ea1d08f73b4fb9a0a700889e2d8cd919c1c5d5416",
+          "mode": "image",
+          "observation": "All four actual323 frames are byte-identical to the inspected322 controls. Whole horse/spear fit, full torch/hill/sky establish same night, and339 preserves approved80 chest presentation. Camera only; full-speed AV pending."
+        },
+        "frame_339": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-leader-proof/frame-0339.png",
+            "sha256": "2e2b87e1b220c8aa7fe84086cf355a19d2e34b8aadae7e8564620c555907f390"
+          },
+          "candidate_digest": "7fa8d3fafed1d26c271bf67ea1d08f73b4fb9a0a700889e2d8cd919c1c5d5416",
+          "mode": "image",
+          "observation": "All four actual323 frames are byte-identical to the inspected322 controls. Whole horse/spear fit, full torch/hill/sky establish same night, and339 preserves approved80 chest presentation. Camera only; full-speed AV pending."
+        },
+        "frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-leader-proof/frame-0367.png",
+            "sha256": "a2899d09352d3a5f6de21966acf4e1f5b2d939157e8800a776e649809679fc28"
+          },
+          "candidate_digest": "7fa8d3fafed1d26c271bf67ea1d08f73b4fb9a0a700889e2d8cd919c1c5d5416",
+          "mode": "image",
+          "observation": "All four actual323 frames are byte-identical to the inspected322 controls. Whole horse/spear fit, full torch/hill/sky establish same night, and339 preserves approved80 chest presentation. Camera only; full-speed AV pending."
+        },
+        "snapshot": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-leader-proof/snapshot.json",
+            "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+          },
+          "candidate_digest": "7fa8d3fafed1d26c271bf67ea1d08f73b4fb9a0a700889e2d8cd919c1c5d5416",
+          "mode": "technical",
+          "observation": "Actual selected-state source/camera snapshot and source-bound camera-only handler. No actor/action authoring."
+        }
+      }
+    }
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "leader": {
+      "status": "PASS",
+      "observation": "All four actual323 frames are byte-identical to the inspected322 controls. Whole horse/spear fit, full torch/hill/sky establish same night, and339 preserves approved80 chest presentation. Camera only; full-speed AV pending."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    }
+  }
+}

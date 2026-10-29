@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Reopened saved source at96, required rig/leader retained; camera plan only, no actor edits.",
+  "comparison": "Actual pinned original80 source and424 camera-only transport; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c318-approach-source/snapshot.json",
+      "sha256": "7530b1e220ef92a2603ee3da8c3212d31e1aa61d0e637c252c6fa7343145c816"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c318-approach-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c318-approach-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/shot424-c318-approach-source/scene.blend",
+      "sha256": "31192d368f3f3ad1c9b66a9c40b7ea19ed8f786f2da7e786c4bb6001c3853185"
+    }
+  },
+  "run_digest": "b7a63d82c0e956d5da17424a467df52edbc0f324661f8ae592e97b75c720062a",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Reopened saved source at96, required rig/leader retained; camera plan only, no actor edits."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Reopened saved source at96, required rig/leader retained; camera plan only, no actor edits."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Reopened saved source at96, required rig/leader retained; camera plan only, no actor edits."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Reopened saved source at96, required rig/leader retained; camera plan only, no actor edits."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Reopened saved source at96, required rig/leader retained; camera plan only, no actor edits."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Reopened saved source at96, required rig/leader retained; camera plan only, no actor edits."
+    }
+  }
+}

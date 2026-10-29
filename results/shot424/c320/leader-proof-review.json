@@ -1,0 +1,52 @@
+{
+  "verdict": "FAIL",
+  "observation": "Raised camera retains approved chest-view character and whole horse, but eliminates established torch from frame. Need wider/receded camera to preserve the recognizable hill torch and night geography.",
+  "comparison": "423 same-place/night anchors, accepted80 body and camera-only424 scope.",
+  "open_defects": [
+    "Raised camera retains approved chest-view character and whole horse, but eliminates established torch from frame. Need wider/receded camera to preserve the recognizable hill torch and night geography."
+  ],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c320-leader-proof/snapshot.json",
+      "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c320-leader-proof/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c320-leader-proof/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/shot424-c320-leader-proof/frame.png",
+      "sha256": "e90f177d0dbf5e729ae58c27f7c3877da6bf608e331b8c6c8d18160fdd7d745f"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/shot424-c320-leader-proof/frames.json",
+      "sha256": "d1a5ea102c8edca25c519b03cc2f790de189e98f760b53fa3cad831fe422f47f"
+    },
+    "frame_294": {
+      "path": ".runtime/factory-native/shot424-c320-leader-proof/frame-0294.png",
+      "sha256": "f862251e6964aebf747601d6fef6f724416479c67d5c2b777fbb995fdf66c927"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/shot424-c320-leader-proof/frame.png",
+      "sha256": "e90f177d0dbf5e729ae58c27f7c3877da6bf608e331b8c6c8d18160fdd7d745f"
+    },
+    "frame_339": {
+      "path": ".runtime/factory-native/shot424-c320-leader-proof/frame-0339.png",
+      "sha256": "d8a20255f3f6867338d97a614ff859b2935d65b8596e9e3624efc1a79d3e0da7"
+    },
+    "frame_367": {
+      "path": ".runtime/factory-native/shot424-c320-leader-proof/frame-0367.png",
+      "sha256": "83c4d06eab529742621fb9353c96335725a648b6e21dd7f4374e85034f1eb008"
+    }
+  },
+  "run_digest": "c5f3ad4dc12b6481df3be282b4fbce4a2ce3bbe3c9cc0888cc3b4e879a894240",
+  "cycle_disposition": {
+    "category": "art_rejected",
+    "observation": "Camera framing fails; original motion/body preserved."
+  },
+  "proof_kinds397": []
+}

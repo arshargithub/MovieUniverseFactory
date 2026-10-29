@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Original80 source saved at333; raised camera changes only framing, actor geometry and action retained.",
+  "comparison": "Actual pinned original80 source and424 camera-only transport; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c320-leader-source/snapshot.json",
+      "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c320-leader-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c320-leader-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/shot424-c320-leader-source/scene.blend",
+      "sha256": "8bd6d85aa0658091dd3fc746b3d458e30b2fd78e0c3ba4d59ab0de855cb6d065"
+    }
+  },
+  "run_digest": "723ca4279230718e8147dee39bb4474279dffb0a95ebe9b54c8d1ee0c236d60d",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Original80 source saved at333; raised camera changes only framing, actor geometry and action retained."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 source saved at333; raised camera changes only framing, actor geometry and action retained."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 source saved at333; raised camera changes only framing, actor geometry and action retained."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 source saved at333; raised camera changes only framing, actor geometry and action retained."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 source saved at333; raised camera changes only framing, actor geometry and action retained."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 source saved at333; raised camera changes only framing, actor geometry and action retained."
+    }
+  }
+}

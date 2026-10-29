@@ -1,0 +1,16 @@
+{
+  "status": "FORMAL_REVIEW_PACKET_BLOCKED",
+  "error": "GOV397_CONTEXT_OVERFLOW_RECONCILE_NO_TRUNCATION",
+  "canonical_stage": "REVIEWING",
+  "cycle": 323,
+  "max_corrections": 325,
+  "context_cap_bytes": 65536,
+  "candidate_artifact_bindings": 209,
+  "candidate_json_bytes": 39751,
+  "evidence": {
+    "path": "results/shot424/closeout2.log",
+    "sha256": "6df544467eb74c358d9b0ff070ff74bc8b7e0479350082eff8bb77069c22586c"
+  },
+  "scope": "Review transport failure; no packet-size policy change, source truncation, model call, native rerun or artistic waiver. Existing manual313 queue is permitted with separately disclosed technical limits.",
+  "remediation": "Propose a reviewed lossless artifact-binding transport plus exact expansion/negative controls and a candidate-preserving migration; do not change engines during this completed native camera batch."
+}

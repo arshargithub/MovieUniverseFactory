@@ -1,0 +1,169 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual276/283/293 final-resolution frames inspected: stationary rider foreground, crowd middle and mounted leader on the same screen-left hill, with recognizable torch and moon/sky. Near-axial bridge establishes the recipient before294; source action/world unchanged. Whole temporal exchange remains Director AV.",
+  "comparison": "Actual source-bound424 linked coverage and Director-approved original80 action/appearance; no hidden pose, artistic finish or direct AV claim.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c323-bridge-proof/snapshot.json",
+      "sha256": "ba184accc29855f40b1a1303cd6b71113abaed954b4a30c51f8851c6b9d79d85"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c323-bridge-proof/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c323-bridge-proof/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/shot424-c323-bridge-proof/frame.png",
+      "sha256": "9615918d27cf13329cfbeb703fd68ce06f1f40bf74336f1d8549d4186a327ab2"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/shot424-c323-bridge-proof/frames.json",
+      "sha256": "686487672a851c879becc1ec8596c7f2b5e65c6122a91071cd35df799019e99f"
+    },
+    "frame_276": {
+      "path": ".runtime/factory-native/shot424-c323-bridge-proof/frame-0276.png",
+      "sha256": "7032c1b67327ee23baa60380698f6f61ea0ca7687cbd7e8d5827744c8e45cad9"
+    },
+    "frame_283": {
+      "path": ".runtime/factory-native/shot424-c323-bridge-proof/frame.png",
+      "sha256": "9615918d27cf13329cfbeb703fd68ce06f1f40bf74336f1d8549d4186a327ab2"
+    },
+    "frame_293": {
+      "path": ".runtime/factory-native/shot424-c323-bridge-proof/frame-0293.png",
+      "sha256": "57cfb8a23f5cd810afa5daa8db708a1726fa416c47b49eeda63e2223639b7767"
+    }
+  },
+  "run_digest": "62543fd46e1dad91d221c883c8048755ee4bf4b51df7a646042d40eb774688b5",
+  "cycle_disposition": {
+    "category": "scoped_image_proof_pass",
+    "observation": "Camera pose/framing proof at exact returned frames only."
+  },
+  "proof_kinds397": [
+    "transport",
+    "pose_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "bridge"
+      ],
+      "feature": "continuous-forequarter-form",
+      "proof_kind": "pose_form",
+      "conditions": {
+        "scope": "Shot-limited camera coverage only; no anatomical improvement or universal horse form qualification.",
+        "view": "shot424_bridge",
+        "camera_case": {
+          "path": "results/shot424/camera-case.json",
+          "sha256": "e58a0290f2b6f21de5f7d9fb3c51f6e4deee57d8bc344c7c613a6c5def36b135"
+        },
+        "source_native": {
+          "path": ".runtime/factory-native/shot424-c323-bridge-source/scene.blend",
+          "sha256": "4c586d657642733e93def7a252490e89b3b0cc87ea8063188d59433e86cdd90f"
+        },
+        "profile": "720x1280 EEVEE16",
+        "pending": [
+          "Director full-speed AV",
+          "tail work",
+          "leader/crowd finish"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "bridge",
+          "status": "PASS",
+          "observation": "Actual276/283/293 final-resolution frames inspected: stationary rider foreground, crowd middle and mounted leader on the same screen-left hill, with recognizable torch and moon/sky. Near-axial bridge establishes the recipient before294; source action/world unchanged. Whole temporal exchange remains Director AV.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_276",
+                "frame_283",
+                "frame_293",
+                "snapshot"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-bridge-proof/frame.png",
+            "sha256": "9615918d27cf13329cfbeb703fd68ce06f1f40bf74336f1d8549d4186a327ab2"
+          },
+          "candidate_digest": "beed5130b554ab5a29cf078d175deb08d04b5a964155f1669cc196a5a0105cb5",
+          "mode": "image",
+          "observation": "Actual276/283/293 final-resolution frames inspected: stationary rider foreground, crowd middle and mounted leader on the same screen-left hill, with recognizable torch and moon/sky. Near-axial bridge establishes the recipient before294; source action/world unchanged. Whole temporal exchange remains Director AV."
+        },
+        "frame_276": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-bridge-proof/frame-0276.png",
+            "sha256": "7032c1b67327ee23baa60380698f6f61ea0ca7687cbd7e8d5827744c8e45cad9"
+          },
+          "candidate_digest": "beed5130b554ab5a29cf078d175deb08d04b5a964155f1669cc196a5a0105cb5",
+          "mode": "image",
+          "observation": "Actual276/283/293 final-resolution frames inspected: stationary rider foreground, crowd middle and mounted leader on the same screen-left hill, with recognizable torch and moon/sky. Near-axial bridge establishes the recipient before294; source action/world unchanged. Whole temporal exchange remains Director AV."
+        },
+        "frame_283": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-bridge-proof/frame.png",
+            "sha256": "9615918d27cf13329cfbeb703fd68ce06f1f40bf74336f1d8549d4186a327ab2"
+          },
+          "candidate_digest": "beed5130b554ab5a29cf078d175deb08d04b5a964155f1669cc196a5a0105cb5",
+          "mode": "image",
+          "observation": "Actual276/283/293 final-resolution frames inspected: stationary rider foreground, crowd middle and mounted leader on the same screen-left hill, with recognizable torch and moon/sky. Near-axial bridge establishes the recipient before294; source action/world unchanged. Whole temporal exchange remains Director AV."
+        },
+        "frame_293": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-bridge-proof/frame-0293.png",
+            "sha256": "57cfb8a23f5cd810afa5daa8db708a1726fa416c47b49eeda63e2223639b7767"
+          },
+          "candidate_digest": "beed5130b554ab5a29cf078d175deb08d04b5a964155f1669cc196a5a0105cb5",
+          "mode": "image",
+          "observation": "Actual276/283/293 final-resolution frames inspected: stationary rider foreground, crowd middle and mounted leader on the same screen-left hill, with recognizable torch and moon/sky. Near-axial bridge establishes the recipient before294; source action/world unchanged. Whole temporal exchange remains Director AV."
+        },
+        "snapshot": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-bridge-proof/snapshot.json",
+            "sha256": "ba184accc29855f40b1a1303cd6b71113abaed954b4a30c51f8851c6b9d79d85"
+          },
+          "candidate_digest": "beed5130b554ab5a29cf078d175deb08d04b5a964155f1669cc196a5a0105cb5",
+          "mode": "technical",
+          "observation": "Actual selected-state source/camera snapshot and source-bound camera-only handler. No actor/action authoring."
+        }
+      }
+    }
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "bridge": {
+      "status": "PASS",
+      "observation": "Actual276/283/293 final-resolution frames inspected: stationary rider foreground, crowd middle and mounted leader on the same screen-left hill, with recognizable torch and moon/sky. Near-axial bridge establishes the recipient before294; source action/world unchanged. Whole temporal exchange remains Director AV."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    }
+  }
+}

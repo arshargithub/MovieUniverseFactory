@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Original80 saved at333 for leader view. Primary action/body/tail source retained.",
+  "comparison": "Actual pinned original80 source and424 camera-only transport; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c319-leader-source/snapshot.json",
+      "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c319-leader-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c319-leader-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/shot424-c319-leader-source/scene.blend",
+      "sha256": "98c717a136d617ddebaf0c84aa1a3fc620cdc1ec6aa831a764ce70d4b19e8565"
+    }
+  },
+  "run_digest": "7ab3202fa2d21b9a7e60e7ad77688bc4f858d40eb3021f2daca18a4aa0785b22",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Original80 saved at333 for leader view. Primary action/body/tail source retained."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved at333 for leader view. Primary action/body/tail source retained."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved at333 for leader view. Primary action/body/tail source retained."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved at333 for leader view. Primary action/body/tail source retained."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved at333 for leader view. Primary action/body/tail source retained."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved at333 for leader view. Primary action/body/tail source retained."
+    }
+  }
+}

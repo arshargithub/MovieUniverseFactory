@@ -1,0 +1,53 @@
+{
+  "verdict": "FAIL",
+  "observation": "Actual294/333/339/367 inspected. Night/crest connects location but lower view reveals projecting chest ridge at339; torch clips left edge. Source preservation itself succeeded.",
+  "comparison": "Accepted original80 higher view; new camera cannot expose rejected body artifacts.",
+  "open_defects": [
+    "Low-angle chest339 visibility",
+    "Left torch margin"
+  ],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c319-leader-proof/snapshot.json",
+      "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c319-leader-proof/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c319-leader-proof/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/shot424-c319-leader-proof/frame.png",
+      "sha256": "6262055b4a831a4e722ecc4af0a2dbcf918b61c7bcd0981422741bae9a9c51f5"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/shot424-c319-leader-proof/frames.json",
+      "sha256": "2105d7f45e8b47979167989fa8c513eaec1742027efa3b2e4fc3735cbf2efb34"
+    },
+    "frame_294": {
+      "path": ".runtime/factory-native/shot424-c319-leader-proof/frame-0294.png",
+      "sha256": "8d02b66bb1f00d7bc61b94ddfdaede4c654bed3ddee30efafebfe167361e3b28"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/shot424-c319-leader-proof/frame.png",
+      "sha256": "6262055b4a831a4e722ecc4af0a2dbcf918b61c7bcd0981422741bae9a9c51f5"
+    },
+    "frame_339": {
+      "path": ".runtime/factory-native/shot424-c319-leader-proof/frame-0339.png",
+      "sha256": "cb35ec692169cc7884b1ecbb12996991a3d88a0e39abca211724d8ad7f448be8"
+    },
+    "frame_367": {
+      "path": ".runtime/factory-native/shot424-c319-leader-proof/frame-0367.png",
+      "sha256": "44bc46a24e8b535f1c5bf4b80b6cd0531be44997920482a94ca34cd79f5d85b6"
+    }
+  },
+  "run_digest": "6974ce98920afc57d4aba605deffbc2f77f5739f36b592239ab6e3165930d9fd",
+  "cycle_disposition": {
+    "category": "art_rejected",
+    "observation": "Camera rejected, not anatomy reconstructed."
+  },
+  "proof_kinds397": []
+}

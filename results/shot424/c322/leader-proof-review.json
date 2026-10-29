@@ -1,0 +1,183 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual294/333/339/367 inspected at720portrait: entire horse and spear stay inside frame, full hill torch is recognizable on left, sky/crest/fields retain the established night location. Chest339 retains the accepted original80 presentation rather than reopening anatomy. Primary action and world positions unchanged; full-speed judgment pending.",
+  "comparison": "Actual source-bound424 linked coverage and Director-approved original80 action/appearance; no hidden pose, artistic finish or direct AV claim.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c322-leader-proof/snapshot.json",
+      "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c322-leader-proof/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c322-leader-proof/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/shot424-c322-leader-proof/frame.png",
+      "sha256": "a6e9fa0c7bf9b13a6133f25f098c68d25d2cb8a146872214e12ceb47e4473d6b"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/shot424-c322-leader-proof/frames.json",
+      "sha256": "13b8daff915a4d432981115963c5a0fa3a828a58cdbb35091a2f547092fd08cd"
+    },
+    "frame_294": {
+      "path": ".runtime/factory-native/shot424-c322-leader-proof/frame-0294.png",
+      "sha256": "5762f1e75ff6d2153a0d04343bc5e904ad9d0fdc5e2d60c5791533cdfca5b35a"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/shot424-c322-leader-proof/frame.png",
+      "sha256": "a6e9fa0c7bf9b13a6133f25f098c68d25d2cb8a146872214e12ceb47e4473d6b"
+    },
+    "frame_339": {
+      "path": ".runtime/factory-native/shot424-c322-leader-proof/frame-0339.png",
+      "sha256": "69521205502f81b1b20d1cf07f2ec9db1e7ade2863ec3b428aba2ed93f49506f"
+    },
+    "frame_367": {
+      "path": ".runtime/factory-native/shot424-c322-leader-proof/frame-0367.png",
+      "sha256": "8867f0f995a1505b2f8f572882e04723fe3bc6950520fd79b109abcd7c8153f4"
+    }
+  },
+  "run_digest": "fe6c2920913a24782a1eecc3484a79f8169e1149f00441f0707cc37e5e09a2fa",
+  "cycle_disposition": {
+    "category": "scoped_image_proof_pass",
+    "observation": "Camera pose/framing proof at exact returned frames only."
+  },
+  "proof_kinds397": [
+    "transport",
+    "pose_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "leader"
+      ],
+      "feature": "continuous-forequarter-form",
+      "proof_kind": "pose_form",
+      "conditions": {
+        "scope": "Shot-limited camera coverage only; no anatomical improvement or universal horse form qualification.",
+        "view": "shot424_leader",
+        "camera_case": {
+          "path": "results/shot424/camera-case.json",
+          "sha256": "e58a0290f2b6f21de5f7d9fb3c51f6e4deee57d8bc344c7c613a6c5def36b135"
+        },
+        "source_native": {
+          "path": ".runtime/factory-native/shot424-c322-leader-source/scene.blend",
+          "sha256": "6f788f1e9e47cb1fa6cc09025e7842cebbeb834fe32301d82501137ecf2f1712"
+        },
+        "profile": "720x1280 EEVEE16",
+        "pending": [
+          "Director full-speed AV",
+          "tail work",
+          "leader/crowd finish"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "leader",
+          "status": "PASS",
+          "observation": "Actual294/333/339/367 inspected at720portrait: entire horse and spear stay inside frame, full hill torch is recognizable on left, sky/crest/fields retain the established night location. Chest339 retains the accepted original80 presentation rather than reopening anatomy. Primary action and world positions unchanged; full-speed judgment pending.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_294",
+                "frame_333",
+                "frame_339",
+                "frame_367",
+                "snapshot"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c322-leader-proof/frame.png",
+            "sha256": "a6e9fa0c7bf9b13a6133f25f098c68d25d2cb8a146872214e12ceb47e4473d6b"
+          },
+          "candidate_digest": "b9fe662c1fe1def940d4046527d0c2bb74b2c7024025e7b1ccf62c1eb790491b",
+          "mode": "image",
+          "observation": "Actual294/333/339/367 inspected at720portrait: entire horse and spear stay inside frame, full hill torch is recognizable on left, sky/crest/fields retain the established night location. Chest339 retains the accepted original80 presentation rather than reopening anatomy. Primary action and world positions unchanged; full-speed judgment pending."
+        },
+        "frame_294": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c322-leader-proof/frame-0294.png",
+            "sha256": "5762f1e75ff6d2153a0d04343bc5e904ad9d0fdc5e2d60c5791533cdfca5b35a"
+          },
+          "candidate_digest": "b9fe662c1fe1def940d4046527d0c2bb74b2c7024025e7b1ccf62c1eb790491b",
+          "mode": "image",
+          "observation": "Actual294/333/339/367 inspected at720portrait: entire horse and spear stay inside frame, full hill torch is recognizable on left, sky/crest/fields retain the established night location. Chest339 retains the accepted original80 presentation rather than reopening anatomy. Primary action and world positions unchanged; full-speed judgment pending."
+        },
+        "frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c322-leader-proof/frame.png",
+            "sha256": "a6e9fa0c7bf9b13a6133f25f098c68d25d2cb8a146872214e12ceb47e4473d6b"
+          },
+          "candidate_digest": "b9fe662c1fe1def940d4046527d0c2bb74b2c7024025e7b1ccf62c1eb790491b",
+          "mode": "image",
+          "observation": "Actual294/333/339/367 inspected at720portrait: entire horse and spear stay inside frame, full hill torch is recognizable on left, sky/crest/fields retain the established night location. Chest339 retains the accepted original80 presentation rather than reopening anatomy. Primary action and world positions unchanged; full-speed judgment pending."
+        },
+        "frame_339": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c322-leader-proof/frame-0339.png",
+            "sha256": "69521205502f81b1b20d1cf07f2ec9db1e7ade2863ec3b428aba2ed93f49506f"
+          },
+          "candidate_digest": "b9fe662c1fe1def940d4046527d0c2bb74b2c7024025e7b1ccf62c1eb790491b",
+          "mode": "image",
+          "observation": "Actual294/333/339/367 inspected at720portrait: entire horse and spear stay inside frame, full hill torch is recognizable on left, sky/crest/fields retain the established night location. Chest339 retains the accepted original80 presentation rather than reopening anatomy. Primary action and world positions unchanged; full-speed judgment pending."
+        },
+        "frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c322-leader-proof/frame-0367.png",
+            "sha256": "8867f0f995a1505b2f8f572882e04723fe3bc6950520fd79b109abcd7c8153f4"
+          },
+          "candidate_digest": "b9fe662c1fe1def940d4046527d0c2bb74b2c7024025e7b1ccf62c1eb790491b",
+          "mode": "image",
+          "observation": "Actual294/333/339/367 inspected at720portrait: entire horse and spear stay inside frame, full hill torch is recognizable on left, sky/crest/fields retain the established night location. Chest339 retains the accepted original80 presentation rather than reopening anatomy. Primary action and world positions unchanged; full-speed judgment pending."
+        },
+        "snapshot": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c322-leader-proof/snapshot.json",
+            "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+          },
+          "candidate_digest": "b9fe662c1fe1def940d4046527d0c2bb74b2c7024025e7b1ccf62c1eb790491b",
+          "mode": "technical",
+          "observation": "Actual selected-state source/camera snapshot and source-bound camera-only handler. No actor/action authoring."
+        }
+      }
+    }
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "leader": {
+      "status": "PASS",
+      "observation": "Actual294/333/339/367 inspected at720portrait: entire horse and spear stay inside frame, full hill torch is recognizable on left, sky/crest/fields retain the established night location. Chest339 retains the accepted original80 presentation rather than reopening anatomy. Primary action and world positions unchanged; full-speed judgment pending."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    }
+  }
+}

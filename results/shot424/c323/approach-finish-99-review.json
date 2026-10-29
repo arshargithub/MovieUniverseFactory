@@ -1,0 +1,106 @@
+{
+  "verdict": "PASS",
+  "observation": "Inspected every99..108 frame and96 control. Leader, elevated torch, hill and crowd remain visible as the rider approaches; camera-relative rider travel stays continuous and cut108/109 is reserved for final encoded check. No actor motion changes, no missing landmarks or new frame clipping.",
+  "comparison": "Actual pinned original80 source and424 camera-only transport; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/snapshot.json",
+      "sha256": "7530b1e220ef92a2603ee3da8c3212d31e1aa61d0e637c252c6fa7343145c816"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frame.png",
+      "sha256": "0627828c4d0640bb225411296333985449ea9b89d510cbe228c4ca632cf8a012"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frames.json",
+      "sha256": "b7505491c64b13ae71b4d0e333e6758a9c3cd825491cb0b6c6762031f9442e23"
+    },
+    "frame_96": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frame.png",
+      "sha256": "0627828c4d0640bb225411296333985449ea9b89d510cbe228c4ca632cf8a012"
+    },
+    "frame_99": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frame-0099.png",
+      "sha256": "8ad1c202cf11487ac4d366ab2b8bea4fed8df76131eab082b236343effa42f20"
+    },
+    "frame_100": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frame-0100.png",
+      "sha256": "0860c41a52f56be6f95ad8dfd055ca62006a203179d019d1fe9858f707d6bcb6"
+    },
+    "frame_101": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frame-0101.png",
+      "sha256": "4bf7f328c65aeba08f9831a987c8f014b8309963360793b35202fdfb7eb76d9b"
+    },
+    "frame_102": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frame-0102.png",
+      "sha256": "680a226ea670659e182fcd8ed663ebb0c3a3a5d2e81c56966b2bbb48ea953f05"
+    },
+    "frame_103": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frame-0103.png",
+      "sha256": "b2c2d194a2bf5463aa0568a274642ae678139b099c2927271a3f9e8662772bc8"
+    },
+    "frame_104": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frame-0104.png",
+      "sha256": "16ef948f373557964c91aef575e9dc3fe2afeb1f54b544c07cb1b8ab2c801548"
+    },
+    "frame_105": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frame-0105.png",
+      "sha256": "587489226ac81fb74d3b25077b754b13eaa3a43d83cfd1e1a3cf6f5c5810d38c"
+    },
+    "frame_106": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frame-0106.png",
+      "sha256": "df6bd3ac514662b0d5e49947aedbe507643e07dcf131bb814b33c860fc4b3791"
+    },
+    "frame_107": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frame-0107.png",
+      "sha256": "988f47d25f02919fa445570ae609834771dcd12a726ec1535b0045105009554f"
+    },
+    "frame_108": {
+      "path": ".runtime/factory-native/shot424-c323-approach-finish-99/frame-0108.png",
+      "sha256": "d9277a3859a5c030300b5d8d392b559a34e57ee889d2b7f6e3525c146dd20502"
+    }
+  },
+  "run_digest": "aec6f8348e848c865a8c87e3f65cf5cca891be7401aabb9260f74dd8cb4dc4b2",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Inspected every99..108 frame and96 control. Leader, elevated torch, hill and crowd remain visible as the rider approaches; camera-relative rider travel stays continuous and cut108/109 is reserved for final encoded check. No actor motion changes, no missing landmarks or new frame clipping."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected every99..108 frame and96 control. Leader, elevated torch, hill and crowd remain visible as the rider approaches; camera-relative rider travel stays continuous and cut108/109 is reserved for final encoded check. No actor motion changes, no missing landmarks or new frame clipping."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected every99..108 frame and96 control. Leader, elevated torch, hill and crowd remain visible as the rider approaches; camera-relative rider travel stays continuous and cut108/109 is reserved for final encoded check. No actor motion changes, no missing landmarks or new frame clipping."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected every99..108 frame and96 control. Leader, elevated torch, hill and crowd remain visible as the rider approaches; camera-relative rider travel stays continuous and cut108/109 is reserved for final encoded check. No actor motion changes, no missing landmarks or new frame clipping."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected every99..108 frame and96 control. Leader, elevated torch, hill and crowd remain visible as the rider approaches; camera-relative rider travel stays continuous and cut108/109 is reserved for final encoded check. No actor motion changes, no missing landmarks or new frame clipping."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected every99..108 frame and96 control. Leader, elevated torch, hill and crowd remain visible as the rider approaches; camera-relative rider travel stays continuous and cut108/109 is reserved for final encoded check. No actor motion changes, no missing landmarks or new frame clipping."
+    }
+  }
+}

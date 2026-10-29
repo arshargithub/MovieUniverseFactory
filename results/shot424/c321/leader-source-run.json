@@ -1,0 +1,38 @@
+{
+  "id": "shot424-c321-leader-source",
+  "task": "sikh335-supporting-appearance",
+  "step": "leader-source",
+  "cycle": 321,
+  "fingerprint": "194b639e9ab2cf14a8aff06a1dc27255748999a78830d2e4193f6539c7ecd3cd",
+  "parent": {
+    "path": ".runtime/factory-native/shot424-c321-source/scene.blend",
+    "sha256": "8d3889062003dd1723776f80e027a8fa6db40f010e208085258aba495138d470"
+  },
+  "job_digest": "0c7de37a7d824c3e164bf004254902d054322b658b20b138c0316a05c8412db9",
+  "handler_digest": "212a7664368008d3d362efaf0b4b9c924fb529b533d041e5f538bd60e4d1f35a",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c321-leader-source/snapshot.json",
+      "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c321-leader-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c321-leader-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/shot424-c321-leader-source/scene.blend",
+      "sha256": "17f653a9ff411705395b1841c6f36fb350bc20ba8cb80eeb20d6841de36cb33f"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/shot424/c320-leader-source-recipe.json",
+    "sha256": "60e510b244eba0ff8dc1a789686ba4ea982b66fa5d1be9c5c55bbe20d572dba0"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual720portrait84/96/108 inspected: rider foreground, crowd and mounted leader on screen-left hill are simultaneously readable; leader/torch/crest remain visible across the longer approach window. Original source travel unchanged. This qualifies framing only, not direct playback.",
+  "comparison": "Actual source-bound424 linked coverage and Director-approved original80 action/appearance; no hidden pose, artistic finish or direct AV claim.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c323-approach-proof/snapshot.json",
+      "sha256": "7530b1e220ef92a2603ee3da8c3212d31e1aa61d0e637c252c6fa7343145c816"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c323-approach-proof/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c323-approach-proof/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/shot424-c323-approach-proof/frame.png",
+      "sha256": "606a62067b8f37a866083942a2b7aef7e2147f56d529d09576d58e9869801557"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/shot424-c323-approach-proof/frames.json",
+      "sha256": "e7a79034396ae8546e8a3081d6bb11894b822fe72665a136ad12c7c5372b6a66"
+    },
+    "frame_84": {
+      "path": ".runtime/factory-native/shot424-c323-approach-proof/frame-0084.png",
+      "sha256": "4f5c19434290327a0d5f62a4499ecbc947580ed9e18c03983ebe7a65061bffe8"
+    },
+    "frame_96": {
+      "path": ".runtime/factory-native/shot424-c323-approach-proof/frame.png",
+      "sha256": "606a62067b8f37a866083942a2b7aef7e2147f56d529d09576d58e9869801557"
+    },
+    "frame_108": {
+      "path": ".runtime/factory-native/shot424-c323-approach-proof/frame-0108.png",
+      "sha256": "17ddf83e0890e6754db4726a68abdaf8bd65de58de003cc78e2b56cd4bf54e28"
+    }
+  },
+  "run_digest": "0cf82281d07fb1f7c2300b16063e7f97148e9bcc0d08fc641044a4bbec84e627",
+  "cycle_disposition": {
+    "category": "scoped_image_proof_pass",
+    "observation": "Camera pose/framing proof at exact returned frames only."
+  },
+  "proof_kinds397": [
+    "transport",
+    "pose_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "geography"
+      ],
+      "feature": "continuous-forequarter-form",
+      "proof_kind": "pose_form",
+      "conditions": {
+        "scope": "Shot-limited camera coverage only; no anatomical improvement or universal horse form qualification.",
+        "view": "shot424_approach",
+        "camera_case": {
+          "path": "results/shot424/camera-case.json",
+          "sha256": "e58a0290f2b6f21de5f7d9fb3c51f6e4deee57d8bc344c7c613a6c5def36b135"
+        },
+        "source_native": {
+          "path": ".runtime/factory-native/shot424-c323-approach-source/scene.blend",
+          "sha256": "343ac5321e58bb7e1a64f6e025538236b94403cc7bcb121770eaf6c7caae12f9"
+        },
+        "profile": "720x1280 EEVEE16",
+        "pending": [
+          "Director full-speed AV",
+          "tail work",
+          "leader/crowd finish"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "geography",
+          "status": "PASS",
+          "observation": "Actual720portrait84/96/108 inspected: rider foreground, crowd and mounted leader on screen-left hill are simultaneously readable; leader/torch/crest remain visible across the longer approach window. Original source travel unchanged. This qualifies framing only, not direct playback.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_84",
+                "frame_96",
+                "frame_108",
+                "snapshot"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-approach-proof/frame.png",
+            "sha256": "606a62067b8f37a866083942a2b7aef7e2147f56d529d09576d58e9869801557"
+          },
+          "candidate_digest": "d8dced13ac20c71e7bed37fce3afd048987d6bd13b755c003522cd9b57be5036",
+          "mode": "image",
+          "observation": "Actual720portrait84/96/108 inspected: rider foreground, crowd and mounted leader on screen-left hill are simultaneously readable; leader/torch/crest remain visible across the longer approach window. Original source travel unchanged. This qualifies framing only, not direct playback."
+        },
+        "frame_84": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-approach-proof/frame-0084.png",
+            "sha256": "4f5c19434290327a0d5f62a4499ecbc947580ed9e18c03983ebe7a65061bffe8"
+          },
+          "candidate_digest": "d8dced13ac20c71e7bed37fce3afd048987d6bd13b755c003522cd9b57be5036",
+          "mode": "image",
+          "observation": "Actual720portrait84/96/108 inspected: rider foreground, crowd and mounted leader on screen-left hill are simultaneously readable; leader/torch/crest remain visible across the longer approach window. Original source travel unchanged. This qualifies framing only, not direct playback."
+        },
+        "frame_96": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-approach-proof/frame.png",
+            "sha256": "606a62067b8f37a866083942a2b7aef7e2147f56d529d09576d58e9869801557"
+          },
+          "candidate_digest": "d8dced13ac20c71e7bed37fce3afd048987d6bd13b755c003522cd9b57be5036",
+          "mode": "image",
+          "observation": "Actual720portrait84/96/108 inspected: rider foreground, crowd and mounted leader on screen-left hill are simultaneously readable; leader/torch/crest remain visible across the longer approach window. Original source travel unchanged. This qualifies framing only, not direct playback."
+        },
+        "frame_108": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-approach-proof/frame-0108.png",
+            "sha256": "17ddf83e0890e6754db4726a68abdaf8bd65de58de003cc78e2b56cd4bf54e28"
+          },
+          "candidate_digest": "d8dced13ac20c71e7bed37fce3afd048987d6bd13b755c003522cd9b57be5036",
+          "mode": "image",
+          "observation": "Actual720portrait84/96/108 inspected: rider foreground, crowd and mounted leader on screen-left hill are simultaneously readable; leader/torch/crest remain visible across the longer approach window. Original source travel unchanged. This qualifies framing only, not direct playback."
+        },
+        "snapshot": {
+          "binding": {
+            "path": ".runtime/factory-native/shot424-c323-approach-proof/snapshot.json",
+            "sha256": "7530b1e220ef92a2603ee3da8c3212d31e1aa61d0e637c252c6fa7343145c816"
+          },
+          "candidate_digest": "d8dced13ac20c71e7bed37fce3afd048987d6bd13b755c003522cd9b57be5036",
+          "mode": "technical",
+          "observation": "Actual selected-state source/camera snapshot and source-bound camera-only handler. No actor/action authoring."
+        }
+      }
+    }
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "geography": {
+      "status": "PASS",
+      "observation": "Actual720portrait84/96/108 inspected: rider foreground, crowd and mounted leader on screen-left hill are simultaneously readable; leader/torch/crest remain visible across the longer approach window. Original source travel unchanged. This qualifies framing only, not direct playback."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    }
+  }
+}

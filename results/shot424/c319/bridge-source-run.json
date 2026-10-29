@@ -1,0 +1,38 @@
+{
+  "id": "shot424-c319-bridge-source",
+  "task": "sikh335-supporting-appearance",
+  "step": "bridge-source",
+  "cycle": 319,
+  "fingerprint": "53ae4e4d12a69e4cf4ebad80cfb288616ef17b367ae6737215e0c92b6f0d0d89",
+  "parent": {
+    "path": ".runtime/factory-native/shot424-c319-source/scene.blend",
+    "sha256": "4b6d966930f32d7d04254f9fa088319d4f5659816532509fb415c97e503aa770"
+  },
+  "job_digest": "c10aed5306e99f9c2e518dfc05d9f6eee6b048f72a212c7ec5e7bf0b46aee1a8",
+  "handler_digest": "212a7664368008d3d362efaf0b4b9c924fb529b533d041e5f538bd60e4d1f35a",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c319-bridge-source/snapshot.json",
+      "sha256": "ba184accc29855f40b1a1303cd6b71113abaed954b4a30c51f8851c6b9d79d85"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c319-bridge-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c319-bridge-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/shot424-c319-bridge-source/scene.blend",
+      "sha256": "2eaa87a303e6162cb91a2c945a1444473f2f31518e6becc3493a77adffa72c01"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/shot424/c318-bridge-source-recipe.json",
+    "sha256": "1ec1f608557bd5be5aaf27ed148e71e158c37fc9bd0786b20f3887402d63fc05"
+  }
+}

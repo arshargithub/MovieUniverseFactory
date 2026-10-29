@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Source80 original action saved in derivative; masters untouched.",
+  "comparison": "Actual pinned original80 source and424 camera-only transport; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c322-source/snapshot.json",
+      "sha256": "ba184accc29855f40b1a1303cd6b71113abaed954b4a30c51f8851c6b9d79d85"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c322-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c322-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/shot424-c322-source/scene.blend",
+      "sha256": "416e48929d709877fc73848bd3391d277063e1e7c40e6d7f3d7f7c0758ab18e4"
+    }
+  },
+  "run_digest": "1cec5118185f166f34fb024d7e09324da0d452a48008648db04282ac5b6d15a9",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Source80 original action saved in derivative; masters untouched."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Source80 original action saved in derivative; masters untouched."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Source80 original action saved in derivative; masters untouched."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Source80 original action saved in derivative; masters untouched."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Source80 original action saved in derivative; masters untouched."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Source80 original action saved in derivative; masters untouched."
+    }
+  }
+}

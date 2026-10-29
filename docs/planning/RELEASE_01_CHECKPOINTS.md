@@ -1,5 +1,16 @@
 # Release 01 — checkpoints
 
+## CP-042 — scheduled420, recorded with424 on2026-10-29
+
+- Trailer plus episodes1and2 remain the goal. Pashtun20s retains provisional acceptance. No final release approval or effort-based completion percentage is inferred.
+-411–420 preserved the original task/history through chronological manual diagnostics and bounded corrections. Partial scoped proofs did not establish universal horse anatomy. Original motion80 and all failed alternatives remained protected.
+-421–423 changed the useful decision: the full original action was assessed in its actual presentation; Director423 approved the rearing. The remaining priority became film-camera continuity, before the tail.
+-424 executes that camera package under10 slots316–325, using8 through323. Approach, post-greeting shared space and closer same-night/torch/crest response are rendered and integrated into both complete music cuts.117 unique replacement frames;590 Sikh source frames and all480 Pashtun frames reused. Original action/body/tail and decoded sound unchanged.
+- All changed native frames and encoded boundaries reviewed; final decode/reuse and knowledge evidence gates pass in scope. Director full-speed AV pending. Principal proxy, supporting finish and tail remain separately open.
+- Formal Controller review is **not closed**:209 native artifact bindings make the review packet exceed its existing cap. The adopted313 manual AV queue is used with the limitation disclosed; no truncation, profile increase, fake modality or release pass. Preserve completed media while resolving transport.
+- Actual native job wall occupancy3892.94s across36 jobs (34 returned),155 rendered outputs including controls; worker elapsed3800.65s. Outer engagement capture includes foreground work and render waiting; exact active/wait partition and engineering tokens/cost remain unknown. Do not add overlapping job time to the engagement interval.
+- Local preservation only. No new Git push or S3 backup; AWS remains parked. Next checkpoint430. Evidence and forward lessons: results/shot424/.
+
 ## CP-041 — exchange410, 2026-10-28
 
 - Trailer plus episodes1and2 remain the goal. Exact Pashtun20s retains provisional

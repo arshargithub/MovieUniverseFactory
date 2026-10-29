@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Original80 saved at283; primary actor geometry/action and original master unchanged.",
+  "comparison": "Actual pinned original80 source and424 camera-only transport; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot424-c323-bridge-source/snapshot.json",
+      "sha256": "ba184accc29855f40b1a1303cd6b71113abaed954b4a30c51f8851c6b9d79d85"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot424-c323-bridge-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot424-c323-bridge-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/shot424-c323-bridge-source/scene.blend",
+      "sha256": "4c586d657642733e93def7a252490e89b3b0cc87ea8063188d59433e86cdd90f"
+    }
+  },
+  "run_digest": "0d425f98eb5c3defc16a08ce9ecac165f7104eaa6c6d3c543d64f05c91ab7364",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Original80 saved at283; primary actor geometry/action and original master unchanged."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved at283; primary actor geometry/action and original master unchanged."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved at283; primary actor geometry/action and original master unchanged."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved at283; primary actor geometry/action and original master unchanged."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved at283; primary actor geometry/action and original master unchanged."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved at283; primary actor geometry/action and original master unchanged."
+    }
+  }
+}
