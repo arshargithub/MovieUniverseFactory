@@ -1,0 +1,134 @@
+{
+  "input_digest": "03b979d21901413080bf6ca9a21460c539cc0ebe6b9248b83398d06416e3dd43",
+  "outcome": "admit",
+  "checks": {
+    "grounding": {
+      "status": "PASS",
+      "observation": "Original request and EDIT_STRATEGY constrain this frozen-media edit; direct AV stays pending.",
+      "comparison": "Compared original422 direction,421 shot envelope, exact374 acceptance and current knowledge; no scope reset or whole-film pass.",
+      "source_ids": [
+        "direction",
+        "learnings",
+        "film_language",
+        "director_preferences",
+        "references",
+        "controls",
+        "constraints"
+      ]
+    },
+    "expert_coverage": {
+      "status": "PASS",
+      "observation": "Original request and EDIT_STRATEGY constrain this frozen-media edit; direct AV stays pending.",
+      "comparison": "Compared original422 direction,421 shot envelope, exact374 acceptance and current knowledge; no scope reset or whole-film pass.",
+      "source_ids": [
+        "direction",
+        "learnings",
+        "film_language",
+        "director_preferences",
+        "references",
+        "controls",
+        "constraints"
+      ]
+    },
+    "film_alignment": {
+      "status": "PASS",
+      "observation": "Original request and EDIT_STRATEGY constrain this frozen-media edit; direct AV stays pending.",
+      "comparison": "Compared original422 direction,421 shot envelope, exact374 acceptance and current knowledge; no scope reset or whole-film pass.",
+      "source_ids": [
+        "direction",
+        "learnings",
+        "film_language",
+        "director_preferences",
+        "references",
+        "controls",
+        "constraints"
+      ]
+    },
+    "preferences": {
+      "status": "PASS",
+      "observation": "Original request and EDIT_STRATEGY constrain this frozen-media edit; direct AV stays pending.",
+      "comparison": "Compared original422 direction,421 shot envelope, exact374 acceptance and current knowledge; no scope reset or whole-film pass.",
+      "source_ids": [
+        "direction",
+        "learnings",
+        "film_language",
+        "director_preferences",
+        "references",
+        "controls",
+        "constraints"
+      ]
+    },
+    "reference_roles": {
+      "status": "PASS",
+      "observation": "Exact accepted motion is reused, while surrounding old footage is context, not accepted new appearance.",
+      "comparison": "Compared original422 direction,421 shot envelope, exact374 acceptance and current knowledge; no scope reset or whole-film pass.",
+      "source_ids": [
+        "direction",
+        "learnings",
+        "film_language",
+        "director_preferences",
+        "references",
+        "controls",
+        "constraints"
+      ]
+    },
+    "method": {
+      "status": "PASS",
+      "observation": "Complete old81-frame leader shot replaced by accepted92frames; no repeated old rear.",
+      "comparison": "Compared original422 direction,421 shot envelope, exact374 acceptance and current knowledge; no scope reset or whole-film pass.",
+      "source_ids": [
+        "direction",
+        "learnings",
+        "film_language",
+        "director_preferences",
+        "references",
+        "controls",
+        "constraints"
+      ]
+    },
+    "interfaces": {
+      "status": "PASS",
+      "observation": "11-frame extension shifts downstream picture/effects; continuous source music extended, Pashtun preserved.",
+      "comparison": "Compared original422 direction,421 shot envelope, exact374 acceptance and current knowledge; no scope reset or whole-film pass.",
+      "source_ids": [
+        "direction",
+        "learnings",
+        "film_language",
+        "director_preferences",
+        "references",
+        "controls",
+        "constraints"
+      ]
+    },
+    "efficient_quality": {
+      "status": "PASS",
+      "observation": "No new scene render for this requested context review.",
+      "comparison": "Compared original422 direction,421 shot envelope, exact374 acceptance and current knowledge; no scope reset or whole-film pass.",
+      "source_ids": [
+        "direction",
+        "learnings",
+        "film_language",
+        "director_preferences",
+        "references",
+        "controls",
+        "constraints"
+      ]
+    },
+    "authority": {
+      "status": "PASS",
+      "observation": "Editorial display/edit requested; native task315/80 remains exhausted.",
+      "comparison": "Compared original422 direction,421 shot envelope, exact374 acceptance and current knowledge; no scope reset or whole-film pass.",
+      "source_ids": [
+        "direction",
+        "learnings",
+        "film_language",
+        "director_preferences",
+        "references",
+        "controls",
+        "constraints"
+      ]
+    }
+  },
+  "strongest_counterexample": "A valid edit can still expose diagnostic-camera/background discontinuity; show honestly as requested context, not final integration.",
+  "issues": []
+}

@@ -1,0 +1,102 @@
+{
+  "status": "AWAITING_DIRECTOR_AV",
+  "policy": "313 explicit requested context display; not strict review_control deliver or release acceptance",
+  "media": {
+    "sikh-context-with-music.mp4": {
+      "binding": {
+        "path": ".runtime/art-direction/sikh422-context/sikh-context-with-music.mp4",
+        "sha256": "2ce58f79906f4f4f722e7ec8790f9d3518adfe0f6218567728269b75c8426cc9"
+      },
+      "profile": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "color_space": "bt709",
+            "color_transfer": "iec61966-2-1",
+            "color_primaries": "bt709",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "707"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "1381"
+          }
+        ],
+        "format": {
+          "duration": "29.458333"
+        }
+      },
+      "full_decode": "PASS",
+      "decoded_frame_proof": {
+        "path": "results/horse422/sikh-final.framemd5",
+        "sha256": "439966e25e71065cc158683ab80b15f0dcd38847cd9103903694fa45e5d05280"
+      }
+    },
+    "pashtun-sikh-context-with-music.mp4": {
+      "binding": {
+        "path": ".runtime/art-direction/sikh422-context/pashtun-sikh-context-with-music.mp4",
+        "sha256": "54af9f1490c94d3e7bb1210e973e72c6df921a5c1c548b91bf8e5c821e838848"
+      },
+      "profile": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "color_space": "bt709",
+            "color_transfer": "iec61966-2-1",
+            "color_primaries": "bt709",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "1187"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "2319"
+          }
+        ],
+        "format": {
+          "duration": "49.458333"
+        }
+      },
+      "full_decode": "PASS",
+      "decoded_frame_proof": {
+        "path": "results/horse422/combined-final.framemd5",
+        "sha256": "6acaa7e25ae7dde5e00ef1513b1ea72776ad877bb5a182ea0bf07dc5726dd66c"
+      }
+    }
+  },
+  "scope": "Both requested existing-footage context cuts with exact accepted motion80. Old tail/leader/crowd and rider proxy retained.",
+  "agent_review": {
+    "path": "results/horse422/editorial-review.json",
+    "sha256": "de2147360cc57150f0d96f1933e6adfb469bf27ae171b1f1839ec4d85e3717d0"
+  },
+  "knowledge_gate": {
+    "path": "results/horse422/knowledge-gate.json",
+    "sha256": "9bc9cbbed81abf80b26b66e696750d89c341579c77d38ee18dcc5a15e460cfd9"
+  },
+  "pending": [
+    "Full-speed cut/crop/continuity perception",
+    "Music and sound listening/sync/overall effect"
+  ],
+  "tail": "PLAN_ONLY per latest explicit reply",
+  "new_native_cycles": 0,
+  "production_approved": false
+}

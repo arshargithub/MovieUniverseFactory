@@ -1,0 +1,1 @@
+Director419: The comparison omits standing, preparation and lift. Investigate why the chest fold appears on landing although it seems absent on standing/prep/lift, given the return resembles the reverse of the ascent. Use existing whole-action clips and retained pose/mesh exports first; no inference of new correction cycles, Blender work, spending or uploads.

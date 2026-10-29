@@ -1,0 +1,32 @@
+{
+  "id": "sikh422-existing-media-context",
+  "operation": "audio",
+  "entities": [
+    "nihang_horse",
+    "nihang_leader",
+    "sikh_camera",
+    "renderer",
+    "music_reference"
+  ],
+  "query": "existing accepted footage edit music continuity source reuse protected Pashtun timing no new native construction",
+  "intent": "Assemble requested current Sikh and Pashtun-Sikh context cuts with accepted motion80 and existing selected music. No native authoring or new horse cycles.",
+  "phase": "execution",
+  "inputs": {
+    "results/horse422/REQUEST.md": "06efb490d00250afb79d3dab5d9db1ab505a11e962bf9f4d0b40931b394b4925",
+    "results/horse422/EDIT_STRATEGY.md": "e638fdf3fc7247d811d5fecdcdf852132db08feac6bdf7c3fd8d942ca8f429f8",
+    "results/horse421/SHOT_USE_ASSESSMENT.md": "1fe9f584c43686f66573ed74e76e0f8e497d1d6635f41a388c82494ba4e91b9a",
+    "results/sikh374/LANDING_ACCEPTANCE.json": "694abc6345aa9540e2a2cf8e0c572ac6929e684038b573cd72fb935e9043f5db",
+    "results/sikh373/media-manifest80.json": "2fd7f2285ac0cd1e08779b70d1dee917708b66f324ec334f01b57f0994d8cdeb",
+    ".runtime/art-direction/series01-sikh319/delivery-19/verification.json": "22b13a987968987c2fa0724a9d13a98feea3a6f2cf499dbad03264fdc5470b61",
+    ".runtime/art-direction/series01-sikh318/audio-04/manifest.json": "3d54974f243e8ea64d42a885f57ba8ca24ab7195ea335e2746dce1dc37b6bc83",
+    ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b",
+    "docs/knowledge/CURRENT_PRODUCTION_STATE.md": "1222c83c0cec5e8c6df2dc51e8c1cc40dae2218574f040550816088050cd264d"
+  },
+  "open_decisions": [],
+  "execution_authority": {
+    "source": "results/horse422/REQUEST.md",
+    "scope": "Local editorial assembly from existing media only. Tail construction deferred pending finite allowance."
+  },
+  "max_context_characters": 60000,
+  "preserve_accepted_artifact": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b"
+}

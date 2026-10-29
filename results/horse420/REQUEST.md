@@ -1,0 +1,1 @@
+Director420: The complete original action looks fine from this angle. What did I say was wrong then, and is the angle hiding defects? Read-only source/feedback audit and existing-media comparison. No construction, rendering, acceptance reversal, new cycles, spending or upload.

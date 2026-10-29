@@ -1,0 +1,203 @@
+{
+  "fingerprint": "7ee7444a312daab0f787076ed5d377a9c92f5f8a7318352e0153a2dcb062bddb",
+  "candidate_digest": "6954f5069374142171285bdde9e73fb0c563113c6c3de2f16868b06ddfadd529",
+  "evidence": {
+    "frames": {
+      "binding": {
+        "path": "results/horse422/final-encoded-review.jpg",
+        "sha256": "db2f0be8828c702a3bbfe68a9e1b9d4db244b8a339850a4c2956d525b17dd094"
+      },
+      "mode": "timed_images",
+      "candidate_digest": "6954f5069374142171285bdde9e73fb0c563113c6c3de2f16868b06ddfadd529",
+      "scope": "Decoded final joins/changed full-action phases and endpoint; not direct playback."
+    },
+    "technical": {
+      "binding": {
+        "path": "results/horse422/outputs.json",
+        "sha256": "658e9dfaaec16fbeff8a30bcb77b19c866501742bfa29a9bc433990a9a4e417c"
+      },
+      "mode": "technical",
+      "candidate_digest": "6954f5069374142171285bdde9e73fb0c563113c6c3de2f16868b06ddfadd529",
+      "scope": "Final full decode/count/time/color and exact picture reuse proofs."
+    },
+    "sourceproof": {
+      "binding": {
+        "path": "results/horse422/final-reuse-proof.json",
+        "sha256": "2fe0be57840feceb04d465a5dcc13a9675f232644918ab99a44e540ae94e1812"
+      },
+      "mode": "technical",
+      "candidate_digest": "6954f5069374142171285bdde9e73fb0c563113c6c3de2f16868b06ddfadd529",
+      "scope": "480Pashtun and707Sikh decoded-frame identity across final outputs."
+    },
+    "sound": {
+      "binding": {
+        "path": "results/horse422/audio-timing.json",
+        "sha256": "fbe47def19e69d6c51c6c4cdf7605f5225a07b6b3493f90a65368274ae709b03"
+      },
+      "mode": "technical",
+      "candidate_digest": "6954f5069374142171285bdde9e73fb0c563113c6c3de2f16868b06ddfadd529",
+      "scope": "Same source track/gain; local event timing/PCM identity; not listening."
+    },
+    "authority": {
+      "binding": {
+        "path": "results/horse422/REQUEST.md",
+        "sha256": "06efb490d00250afb79d3dab5d9db1ab505a11e962bf9f4d0b40931b394b4925"
+      },
+      "mode": "authority",
+      "candidate_digest": "6954f5069374142171285bdde9e73fb0c563113c6c3de2f16868b06ddfadd529",
+      "scope": "Requested current context cuts, not final release or new native allowance."
+    }
+  },
+  "checks": [
+    {
+      "id": "picture",
+      "status": "PASS",
+      "observation": "All707Sikh frames and1187combined frames decode. Accepted original rear inserted complete, body retained in portrait. Cut changes to field-facing diagnostic view are disclosed as current context.",
+      "comparison": "Original422 request and fixed source/film limits; no broad production-readiness claim.",
+      "evidence": [
+        "frames",
+        "technical",
+        "sourceproof",
+        "sound",
+        "authority"
+      ]
+    },
+    {
+      "id": "sound",
+      "status": "PASS",
+      "observation": "Continuous existing music extended11frames, horse contacts aligned342/343, first20s Pashtun PCM preserved; signal checks pass, listening pending.",
+      "comparison": "Original422 request and fixed source/film limits; no broad production-readiness claim.",
+      "evidence": [
+        "frames",
+        "technical",
+        "sourceproof",
+        "sound",
+        "authority"
+      ]
+    },
+    {
+      "id": "scope",
+      "status": "PASS",
+      "observation": "No new Blender frames/provider/spend or native cycles. Original masters and old failures preserved. Tail plan only; existing315/80 exhausted limits retained.",
+      "comparison": "Original422 request and fixed source/film limits; no broad production-readiness claim.",
+      "evidence": [
+        "frames",
+        "technical",
+        "sourceproof",
+        "sound",
+        "authority"
+      ]
+    },
+    {
+      "id": "playback",
+      "status": "NOT_RUN",
+      "observation": "Director playback/listening remains pending for this context assembly.",
+      "comparison": "Original422 request and fixed source/film limits; no broad production-readiness claim.",
+      "evidence": []
+    }
+  ],
+  "reference_checks": {
+    "accepted_rear": {
+      "reference_digest": "cb574cde040fb4feeec338848befc7ee85949049ce4561523f4c8cfbc35d564d",
+      "observation": "Source identity and declared reuse application verified; accepted motion speed unchanged, old context remains visibly unfinished.",
+      "comparison": "Compared actual final source/crop/timeline to exact bound reference; no independent AV claim.",
+      "evidence": [
+        "frames",
+        "technical",
+        "sourceproof",
+        "sound",
+        "authority"
+      ],
+      "aspects": [
+        {
+          "id": "use",
+          "status": "PASS",
+          "observation": "Bound source used within declared existing-media scope; identity/protection and frame/timing checks recorded."
+        }
+      ]
+    },
+    "sikh_context": {
+      "reference_digest": "ac4ecd539e379cdf4230dd4ba0057a2a593f7b9860f2876e6c061ea49ad4d24c",
+      "observation": "Source identity and declared reuse application verified; accepted motion speed unchanged, old context remains visibly unfinished.",
+      "comparison": "Compared actual final source/crop/timeline to exact bound reference; no independent AV claim.",
+      "evidence": [
+        "frames",
+        "technical",
+        "sourceproof",
+        "sound",
+        "authority"
+      ],
+      "aspects": [
+        {
+          "id": "use",
+          "status": "PASS",
+          "observation": "Bound source used within declared existing-media scope; identity/protection and frame/timing checks recorded."
+        }
+      ]
+    },
+    "pashtun": {
+      "reference_digest": "33b0f61a7c45d9f31e7e9e3304bc9a1a8c96a0c980c7851c106ef7c024d489ce",
+      "observation": "Source identity and declared reuse application verified; accepted motion speed unchanged, old context remains visibly unfinished.",
+      "comparison": "Compared actual final source/crop/timeline to exact bound reference; no independent AV claim.",
+      "evidence": [
+        "frames",
+        "technical",
+        "sourceproof",
+        "sound",
+        "authority"
+      ],
+      "aspects": [
+        {
+          "id": "use",
+          "status": "PASS",
+          "observation": "Bound source used within declared existing-media scope; identity/protection and frame/timing checks recorded."
+        }
+      ]
+    },
+    "music": {
+      "reference_digest": "96e5fd2d6b09a825bf4ae7e0ad1eff316520bb90fb23eb08a0f7e47e54d39dd5",
+      "observation": "Source identity and declared reuse application verified; accepted motion speed unchanged, old context remains visibly unfinished.",
+      "comparison": "Compared actual final source/crop/timeline to exact bound reference; no independent AV claim.",
+      "evidence": [
+        "frames",
+        "technical",
+        "sourceproof",
+        "sound",
+        "authority"
+      ],
+      "aspects": [
+        {
+          "id": "use",
+          "status": "PASS",
+          "observation": "Bound source used within declared existing-media scope; identity/protection and frame/timing checks recorded."
+        }
+      ]
+    }
+  },
+  "audience_read": "Requested whole current Sikh and Pashtun\u2013Sikh context cuts are available with music; not a finished movie-quality supporting cast.",
+  "strongest_counterexample": "A coherent edit does not make the inherited rider proxy, tail or leader/crowd production-ready. These known limitations are explicitly retained and visible.",
+  "adjacent_review": "Original motion/body/chest/source masters unchanged. Exact Pashtun prefix and Sikh suffix pixel identity verified; video/audio start0. Different camera background/limited spear framing disclosed.",
+  "open_visible_defects": [],
+  "out_of_scope_known_limitations": [
+    "Old tail needs correction",
+    "Principal rider is proxy",
+    "Leader/costume/permission/crowd remain unfinished",
+    "Diagnostic angle is not final story camera qualification"
+  ],
+  "intent_checks": {
+    "assembly": {
+      "status": "PASS",
+      "scope": "supported_evidence_only",
+      "observation": "Both complete requested contexts contain accepted rear and unchanged surrounding source pictures with existing music stem; actual crop and join frames inspected.",
+      "comparison": "Original422 requested progress view; motion/listening and full-production approval remain Director-owned.",
+      "evidence": [
+        "frames",
+        "technical",
+        "sourceproof",
+        "sound",
+        "authority"
+      ]
+    }
+  },
+  "planning_gaps": []
+}

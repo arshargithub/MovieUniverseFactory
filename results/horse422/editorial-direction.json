@@ -1,0 +1,191 @@
+{
+  "intent": "Assemble Sikh and Pashtun\u2013Sikh music context cuts with accepted motion80 using existing rendered media.",
+  "deliverable_id": "director422-existing-media-context-cuts",
+  "references": [
+    {
+      "id": "accepted_rear",
+      "binding": {
+        "path": ".runtime/art-direction/sikh373-review-c80/full-rear-with-landing.mp4",
+        "sha256": "24f72986851884830ef4924ce8e3b11086d1707c6607223148b5eb4e18ee6446"
+      },
+      "role": "exact_asset",
+      "authority": "Existing Director-supplied/accepted context; scope stated in EDIT_STRATEGY.",
+      "scope": "Reuse existing content in requested context edit.",
+      "fidelity": "Exact source identity; original action speed; disclosed crop/encode only.",
+      "allowed_variation": "Assembly, vertical presentation and local event synchronization described in strategy.",
+      "not_authority": "No new character identity, music selection, native authoring, universal asset or release acceptance.",
+      "aspects": [
+        {
+          "id": "use",
+          "instruction": "Use only within the declared frozen-media editorial scope.",
+          "requirements": [
+            "picture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sikh_context",
+      "binding": {
+        "path": ".runtime/art-direction/series01-sikh319/delivery-19/sikh-29s.mp4",
+        "sha256": "f1807f3a346802376c6955d1b5f0378d9e40b6b8eaed73b0c00a6b8393425c9a"
+      },
+      "role": "source_evidence",
+      "authority": "Existing Director-supplied/accepted context; scope stated in EDIT_STRATEGY.",
+      "scope": "Reuse existing content in requested context edit.",
+      "fidelity": "Exact source identity; original action speed; disclosed crop/encode only.",
+      "allowed_variation": "Assembly, vertical presentation and local event synchronization described in strategy.",
+      "not_authority": "No new character identity, music selection, native authoring, universal asset or release acceptance.",
+      "aspects": [
+        {
+          "id": "use",
+          "instruction": "Use only within the declared frozen-media editorial scope.",
+          "requirements": [
+            "picture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pashtun",
+      "binding": {
+        "path": ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4",
+        "sha256": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b"
+      },
+      "role": "exact_asset",
+      "authority": "Existing Director-supplied/accepted context; scope stated in EDIT_STRATEGY.",
+      "scope": "Reuse existing content in requested context edit.",
+      "fidelity": "Exact source identity; original action speed; disclosed crop/encode only.",
+      "allowed_variation": "Assembly, vertical presentation and local event synchronization described in strategy.",
+      "not_authority": "No new character identity, music selection, native authoring, universal asset or release acceptance.",
+      "aspects": [
+        {
+          "id": "use",
+          "instruction": "Use only within the declared frozen-media editorial scope.",
+          "requirements": [
+            "picture",
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "binding": {
+        "path": "artifacts/imports/suno-theme-01/original/Harmonic Release.wav",
+        "sha256": "42234a4a8e44c70daf384d233a29b4e52bfb707f5ff22aa1b18efd5d97b1080b"
+      },
+      "role": "exact_asset",
+      "authority": "Existing Director-supplied/accepted context; scope stated in EDIT_STRATEGY.",
+      "scope": "Reuse existing content in requested context edit.",
+      "fidelity": "Exact source identity; original action speed; disclosed crop/encode only.",
+      "allowed_variation": "Assembly, vertical presentation and local event synchronization described in strategy.",
+      "not_authority": "No new character identity, music selection, native authoring, universal asset or release acceptance.",
+      "aspects": [
+        {
+          "id": "use",
+          "instruction": "Use only within the declared frozen-media editorial scope.",
+          "requirements": [
+            "sound"
+          ]
+        }
+      ]
+    }
+  ],
+  "protected": [
+    "Original80 motion/surface and exact candidate",
+    "Pashtun20s master and unfaded join PCM",
+    "All prior task limits and failed evidence"
+  ],
+  "beat_intents": {
+    "assembly": "See the full existing Sikh sequence and the current combined sequence with accepted rear and music."
+  },
+  "context_sources": [
+    {
+      "id": "direction",
+      "category": "direction",
+      "binding": {
+        "path": "results/horse422/REQUEST.md",
+        "sha256": "06efb490d00250afb79d3dab5d9db1ab505a11e962bf9f4d0b40931b394b4925"
+      },
+      "status": "adopted",
+      "required": true,
+      "statement": "Requested two context cuts, accepted rear and tail next.",
+      "scope": "This requested frozen-media context assembly only."
+    },
+    {
+      "id": "learnings",
+      "category": "learnings",
+      "binding": {
+        "path": "results/horse421/SHOT_USE_ASSESSMENT.md",
+        "sha256": "1fe9f584c43686f66573ed74e76e0f8e497d1d6635f41a388c82494ba4e91b9a"
+      },
+      "status": "adopted",
+      "required": true,
+      "statement": "Shot-specific horse use; no universal anatomy claim.",
+      "scope": "This requested frozen-media context assembly only."
+    },
+    {
+      "id": "film_language",
+      "category": "film_language",
+      "binding": {
+        "path": "results/horse422/EDIT_STRATEGY.md",
+        "sha256": "e638fdf3fc7247d811d5fecdcdf852132db08feac6bdf7c3fd8d942ca8f429f8"
+      },
+      "status": "adopted",
+      "required": true,
+      "statement": "Preserve larger-than-life action/music and actual shot continuity.",
+      "scope": "This requested frozen-media context assembly only."
+    },
+    {
+      "id": "director_preferences",
+      "category": "director_preferences",
+      "binding": {
+        "path": "results/horse422/REQUEST.md",
+        "sha256": "06efb490d00250afb79d3dab5d9db1ab505a11e962bf9f4d0b40931b394b4925"
+      },
+      "status": "adopted",
+      "required": true,
+      "statement": "Reuse footage; avoid expensive unnecessary renders; tail before other new work.",
+      "scope": "This requested frozen-media context assembly only."
+    },
+    {
+      "id": "references",
+      "category": "references",
+      "binding": {
+        "path": "results/sikh374/LANDING_ACCEPTANCE.json",
+        "sha256": "694abc6345aa9540e2a2cf8e0c572ac6929e684038b573cd72fb935e9043f5db"
+      },
+      "status": "adopted",
+      "required": true,
+      "statement": "Exact accepted motion80 and its limits.",
+      "scope": "This requested frozen-media context assembly only."
+    },
+    {
+      "id": "controls",
+      "category": "controls",
+      "binding": {
+        "path": "results/horse422/knowledge-task.json",
+        "sha256": "6d53356cd3a1cea2093ed09fc9142b70a5391d030b42d70985360606972d03e8"
+      },
+      "status": "adopted",
+      "required": true,
+      "statement": "Fresh covered source/input bindings and accepted Pashtun authority.",
+      "scope": "This requested frozen-media context assembly only."
+    },
+    {
+      "id": "constraints",
+      "category": "constraints",
+      "binding": {
+        "path": "results/horse422/EDIT_STRATEGY.md",
+        "sha256": "e638fdf3fc7247d811d5fecdcdf852132db08feac6bdf7c3fd8d942ca8f429f8"
+      },
+      "status": "adopted",
+      "required": true,
+      "statement": "Frozen media only; no new native correction authority or release pass.",
+      "scope": "This requested frozen-media context assembly only."
+    }
+  ],
+  "knowledge_task": "results/horse422/knowledge-task.json",
+  "knowledge_digest": "4a3fdc27a54a8cac277ae8639ce743222cd03215b28142549f110cd576a085f3"
+}
