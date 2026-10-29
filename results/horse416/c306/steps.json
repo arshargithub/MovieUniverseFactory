@@ -1,0 +1,121 @@
+[
+  {
+    "id": "prefix",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano319_form"
+    ],
+    "acceptance": "Actualevidence only, numerical/transportpass is not an artpass.",
+    "native_recipe": {
+      "path": "results/horse416/c306/prefix-recipe.json",
+      "sha256": "99210d6091297eaf52a7b7241a2a167faaf0ef720ece3f6e5751dad48c0a0f09"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/horse416-c305-apply/scene.blend",
+      "sha256": "20f4702b11a58c0f00639912cba63c9beb7d0e35408f24e8ec86f01dd3f2487c"
+    }
+  },
+  {
+    "id": "apply",
+    "kind": "proof",
+    "depends_on": [
+      "prefix"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano319_form"
+    ],
+    "acceptance": "Actualevidence only, numerical/transportpass is not an artpass.",
+    "native_recipe": {
+      "path": "results/horse416/c306/apply-recipe.json",
+      "sha256": "2c849b8ee11e35e60198cd016cf575b5ad254fa7d5a1b3c76773d265f79e8e81"
+    }
+  },
+  {
+    "id": "side",
+    "kind": "proof",
+    "depends_on": [
+      "apply"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano319_form"
+    ],
+    "acceptance": "Actualevidence only, numerical/transportpass is not an artpass.",
+    "native_recipe": {
+      "path": "results/horse416/c306/side-recipe.json",
+      "sha256": "8fb180f0a21f45067166e55b0a39bfd0e7e896b301e4ecaa7e91d4eb50d4ad3e"
+    }
+  },
+  {
+    "id": "front",
+    "kind": "proof",
+    "depends_on": [
+      "apply"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano319_form"
+    ],
+    "acceptance": "Actualevidence only, numerical/transportpass is not an artpass.",
+    "native_recipe": {
+      "path": "results/horse416/c306/front-recipe.json",
+      "sha256": "d6de04ac4d5c735e104e9ddea95abbc73cd90c14e94fbb688fc238eeffe3c286"
+    }
+  },
+  {
+    "id": "reverse",
+    "kind": "proof",
+    "depends_on": [
+      "apply",
+      "side",
+      "front"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano319_form"
+    ],
+    "acceptance": "Actualevidence only, numerical/transportpass is not an artpass.",
+    "native_recipe": {
+      "path": "results/horse416/c306/reverse-recipe.json",
+      "sha256": "aca93e5f976f58a640ae5169345b859b8c2fa5f1eb51b90ffe57982386d20ca2"
+    }
+  }
+]

@@ -1,0 +1,215 @@
+{
+  "verdict": "PASS",
+  "observation": "At317 the lateral upperroot ridge is softened into a supported transition, without the inflatedcap or squared hollow of300. Actualside/front/opposite and316..320context were inspected. No new chest mass, rootgap or distalleg distortion. Previous316actualcages are identical and its renderedside image is pixelpreserved. The lower ordinaryarmpit crease and originalfoldedleg forms remain; this is a local317form proof, not fullhorse/continuousmotion or Director approval.318+sourcefolds remain open.",
+  "comparison": "Actual target317 originalsource/matchedcontrols and physicalfront/rear references; priorqualifiedfields and acceptedaction remain frozen.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c304-reverse/snapshot.json",
+      "sha256": "7f6cfcae4eb3c50d11469fc25c6768228a268642c0115413d5b461eb72b0b2a5"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c304-reverse/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c304-reverse/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/horse416-c304-reverse/frame.png",
+      "sha256": "7a4302a1d4c4a3232f3c0a6c7973bb1956c0d96cef575f8bf936b39d58417b32"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/horse416-c304-reverse/frames.json",
+      "sha256": "a029dbba9a07d30a68ae60b9f664d6a214afa02e52b34efd1bc233e1bce0af18"
+    },
+    "frame_317": {
+      "path": ".runtime/factory-native/horse416-c304-reverse/frame.png",
+      "sha256": "7a4302a1d4c4a3232f3c0a6c7973bb1956c0d96cef575f8bf936b39d58417b32"
+    },
+    "frame_319": {
+      "path": ".runtime/factory-native/horse416-c304-reverse/frame-0319.png",
+      "sha256": "15ce1dcabcc9587e61760b35a55eefaa201c13f2977a17fa6dc286d0a71636e3"
+    },
+    "image_side": {
+      "path": ".runtime/factory-native/horse416-c304-side/frame.png",
+      "sha256": "c92ef118e6bd966f30360953e3a0b44de90409888c1bc83479e7e85c0fc51381"
+    },
+    "snapshot_side": {
+      "path": ".runtime/factory-native/horse416-c304-side/snapshot.json",
+      "sha256": "7f6cfcae4eb3c50d11469fc25c6768228a268642c0115413d5b461eb72b0b2a5"
+    },
+    "image_front": {
+      "path": ".runtime/factory-native/horse416-c304-front/frame.png",
+      "sha256": "ed7f17a56814e1516ebaead7fb9cc4aed5080ddc65d713e24b9f071e90b3e459"
+    },
+    "snapshot_front": {
+      "path": ".runtime/factory-native/horse416-c304-front/snapshot.json",
+      "sha256": "7f6cfcae4eb3c50d11469fc25c6768228a268642c0115413d5b461eb72b0b2a5"
+    },
+    "image_opposite": {
+      "path": ".runtime/factory-native/horse416-c304-reverse/frame.png",
+      "sha256": "7a4302a1d4c4a3232f3c0a6c7973bb1956c0d96cef575f8bf936b39d58417b32"
+    },
+    "snapshot_opposite": {
+      "path": ".runtime/factory-native/horse416-c304-reverse/snapshot.json",
+      "sha256": "7f6cfcae4eb3c50d11469fc25c6768228a268642c0115413d5b461eb72b0b2a5"
+    }
+  },
+  "run_digest": "6b68b346c42eb345b1833e1dcbbfd634c6fa444913a2dd8e4e746cd06d6fba77",
+  "cycle_disposition": {
+    "category": "scoped_image_proof_pass",
+    "observation": "Only the local targetframe proof; no DirectorAV or fullrearing approval."
+  },
+  "proof_kinds397": [
+    "transport",
+    "target_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "nano317_form"
+      ],
+      "feature": "continuous-forequarter-form",
+      "proof_kind": "target_form",
+      "conditions": {
+        "frame": 317,
+        "child": "nano317",
+        "scope": "Localframe317rootform only; no fullmotion or finishedhorse pass.",
+        "profile": "960square8sample horse_form374",
+        "source_native": {
+          "path": ".runtime/factory-native/horse416-c304-apply/scene.blend",
+          "sha256": "0dd42a6b4dcb81043eaa7443db5a39068a0e753ce8f52d867f9841ea2fc7d3f3"
+        }
+      },
+      "contract_checks397": [
+        {
+          "id": "nano317_form",
+          "status": "PASS",
+          "observation": "At317 the lateral upperroot ridge is softened into a supported transition, without the inflatedcap or squared hollow of300. Actualside/front/opposite and316..320context were inspected. No new chest mass, rootgap or distalleg distortion. Previous316actualcages are identical and its renderedside image is pixelpreserved. The lower ordinaryarmpit crease and originalfoldedleg forms remain; this is a local317form proof, not fullhorse/continuousmotion or Director approval.318+sourcefolds remain open.",
+          "cells": [
+            {
+              "id": "317:side",
+              "status": "PASS",
+              "evidence": [
+                "image_side",
+                "snapshot_side"
+              ]
+            },
+            {
+              "id": "317:front",
+              "status": "PASS",
+              "evidence": [
+                "image_front",
+                "snapshot_front"
+              ]
+            },
+            {
+              "id": "317:opposite",
+              "status": "PASS",
+              "evidence": [
+                "image_opposite",
+                "snapshot_opposite"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "image_side": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c304-side/frame.png",
+            "sha256": "c92ef118e6bd966f30360953e3a0b44de90409888c1bc83479e7e85c0fc51381"
+          },
+          "candidate_digest": "8017e1335110787d0bac00679930320ca0980489e1995b8e9deae7ba27d55b8d",
+          "mode": "image",
+          "observation": "Actualmatchednative targetform inspected at normalwholeframe and rootcrop."
+        },
+        "snapshot_side": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c304-side/snapshot.json",
+            "sha256": "7f6cfcae4eb3c50d11469fc25c6768228a268642c0115413d5b461eb72b0b2a5"
+          },
+          "candidate_digest": "8017e1335110787d0bac00679930320ca0980489e1995b8e9deae7ba27d55b8d",
+          "mode": "technical",
+          "observation": "Native samecandidate selectedstate and dependency controls; not a numerical anatomy score."
+        },
+        "image_front": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c304-front/frame.png",
+            "sha256": "ed7f17a56814e1516ebaead7fb9cc4aed5080ddc65d713e24b9f071e90b3e459"
+          },
+          "candidate_digest": "8017e1335110787d0bac00679930320ca0980489e1995b8e9deae7ba27d55b8d",
+          "mode": "image",
+          "observation": "Actualmatchednative targetform inspected at normalwholeframe and rootcrop."
+        },
+        "snapshot_front": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c304-front/snapshot.json",
+            "sha256": "7f6cfcae4eb3c50d11469fc25c6768228a268642c0115413d5b461eb72b0b2a5"
+          },
+          "candidate_digest": "8017e1335110787d0bac00679930320ca0980489e1995b8e9deae7ba27d55b8d",
+          "mode": "technical",
+          "observation": "Native samecandidate selectedstate and dependency controls; not a numerical anatomy score."
+        },
+        "image_opposite": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c304-reverse/frame.png",
+            "sha256": "7a4302a1d4c4a3232f3c0a6c7973bb1956c0d96cef575f8bf936b39d58417b32"
+          },
+          "candidate_digest": "8017e1335110787d0bac00679930320ca0980489e1995b8e9deae7ba27d55b8d",
+          "mode": "image",
+          "observation": "Actualmatchednative targetform inspected at normalwholeframe and rootcrop."
+        },
+        "snapshot_opposite": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c304-reverse/snapshot.json",
+            "sha256": "7f6cfcae4eb3c50d11469fc25c6768228a268642c0115413d5b461eb72b0b2a5"
+          },
+          "candidate_digest": "8017e1335110787d0bac00679930320ca0980489e1995b8e9deae7ba27d55b8d",
+          "mode": "technical",
+          "observation": "Native samecandidate selectedstate and dependency controls; not a numerical anatomy score."
+        }
+      }
+    }
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "nano317_form": {
+      "status": "PASS",
+      "observation": "At317 the lateral upperroot ridge is softened into a supported transition, without the inflatedcap or squared hollow of300. Actualside/front/opposite and316..320context were inspected. No new chest mass, rootgap or distalleg distortion. Previous316actualcages are identical and its renderedside image is pixelpreserved. The lower ordinaryarmpit crease and originalfoldedleg forms remain; this is a local317form proof, not fullhorse/continuousmotion or Director approval.318+sourcefolds remain open."
+    }
+  }
+}

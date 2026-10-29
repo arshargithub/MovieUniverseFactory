@@ -1,0 +1,88 @@
+[
+  {
+    "acceptance": "Actualsource/transport evidence, no artpass.",
+    "depends_on": [],
+    "id": "clay",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/horse416/c297/clay-recipe.json",
+      "sha256": "c3c744c34c81eb6b7e611b1ed688c8caf63ebe563d67724502b18ec48cff3918"
+    },
+    "requirements": [
+      "director_form_motion",
+      "evidence",
+      "form",
+      "interfaces",
+      "posed_form",
+      "preservation",
+      "source_frontier",
+      "whole_look"
+    ]
+  },
+  {
+    "acceptance": "Actualsource/transport evidence, no artpass.",
+    "depends_on": [
+      "clay"
+    ],
+    "id": "side",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/horse416/c297/side-recipe.json",
+      "sha256": "daaab35973a4f484cac19c088eb6200e99879928effcfbe105792052612a29ca"
+    },
+    "requirements": [
+      "director_form_motion",
+      "evidence",
+      "form",
+      "interfaces",
+      "posed_form",
+      "preservation",
+      "source_frontier",
+      "whole_look"
+    ]
+  },
+  {
+    "acceptance": "Actualsource/transport evidence, no artpass.",
+    "depends_on": [
+      "clay"
+    ],
+    "id": "front",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/horse416/c297/front-recipe.json",
+      "sha256": "8969e1a0881c7d863b67bf7c9e5bd17fbc8b407f66419459491d36b0ae9fc0ad"
+    },
+    "requirements": [
+      "director_form_motion",
+      "evidence",
+      "form",
+      "interfaces",
+      "posed_form",
+      "preservation",
+      "source_frontier",
+      "whole_look"
+    ]
+  },
+  {
+    "acceptance": "Actualsource/transport evidence, no artpass.",
+    "depends_on": [
+      "clay"
+    ],
+    "id": "reverse",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/horse416/c297/reverse-recipe.json",
+      "sha256": "f9a3c70cd6afab99f973ee55d6899649e52a9b3e1e26357dfd15baa2dfcc699a"
+    },
+    "requirements": [
+      "director_form_motion",
+      "evidence",
+      "form",
+      "interfaces",
+      "posed_form",
+      "preservation",
+      "source_frontier",
+      "whole_look"
+    ]
+  }
+]

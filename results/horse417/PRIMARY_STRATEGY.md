@@ -1,0 +1,9 @@
+# Primary ledge: exact target and next discriminating control
+
+The original target is anterior underside chest projection in descent, first small at336, obvious338–341. The lateral316–319 cleanup is saved but earns no primary progress. Original80/source335 is a preceding control for this defect, not whole-anatomy approval. Actual primary witnesses437/435/464 and their face vertices are identified in ray-witness339-frontledge.json; actual native333–341 controls in primary-ledge-chronology.jpg.
+
+308 exact374-vertex candidate is a diagnostic, not an acceptable repair: it retracts the primary witnesses30mm posterior/15mm superior and its cage preflight introduces26–40 skin/skin crossing pairs (not coat cards). Render it as a labelled negative/control to see whether the proposed direction even retracts the visible ledge. This does not waive collision veto or earn progress; no need to construct a new collision-engine campaign before seeing the primary contour response. Stop after the first revealing side proof if it fails. Zero response and original rig/key/weight/world preservation remain mandatory transport controls.
+
+Next candidate must use tissue ownership and the actual contour response to change the causal selection/direction; no automatic coefficient search. Existing numerical crossings are not ignored; any retained repair must have no newly introduced intersections plus actual side/front/opposite and adjacent-frame evidence. A changed pair count alone is not an artistic outcome.
+
+Work remains same original task, explicit315 ceiling, source/action and history preserved, Sol6.1 High. One local native worker at a time, no spend/cloud/upload/install. Retired family gets only source-bound exact-recipe exceptions from existing finite grant. No full motion/coat/leader/shot approval. Each hypothesis and failure stays in canonical cycle history. At grant end show actual primary comparison even if no primary repair was retained.

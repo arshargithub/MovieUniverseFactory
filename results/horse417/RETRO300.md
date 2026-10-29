@@ -1,0 +1,5 @@
+# Actual300 form failure and applied reassessment
+
+The lateral outward brush is visible and technically confined; it disproves the idea that the previous no-effect result was solely transport failure. But it creates a fuller proximal cap and deep lower hollow. The uppergroove and lowerroot cannot be judged as independent aesthetic successes because one connectedsurface creates both. Keep a single frame316 outcome, broaden the shape test to their combined contour and try a bounded local smoothing brush rather than a larger outward coefficient. Preserve originalrig/keys/weights and all earlier source frames. Newcrossings remain a preflight veto. Actualside first then allrequiredviews; no retainedframe from improvement alone.
+
+This is a method/selection failure, not a missing visualreference: source300 versus source316 and actual anatomicalfront/rear references make the undesired cap/hollow explicit. The last alleged good335prefix was also a judgment failure; repaired via chronological actualcontrols296/297. No Director approval is required for this in-scope brush decision.

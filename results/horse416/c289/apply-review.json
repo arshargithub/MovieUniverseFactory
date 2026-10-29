@@ -1,0 +1,94 @@
+{
+  "verdict": "PASS",
+  "observation": "Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending.",
+  "comparison": "Actual80source, closedFKcase/control and source-preservation data; actualallview anatomicalreview remains separate.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c289-apply/snapshot.json",
+      "sha256": "deaf3c09a532230aa8b535b25909e708b10b1cd518d26986fd37149e7f54a668"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c289-apply/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c289-apply/script-diagnostics.json",
+      "sha256": "4e1205462c9c8153ef4f4d15eba35ea263f6079e3b74341771bbb12e2f41f34c"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse416-c289-apply/scene.blend",
+      "sha256": "3a4aafb47f26a4aaeea707d5557fe27d32c08dffc377ee715ad8b9254417a233"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/horse416-c289-apply/patch-evidence.json",
+      "sha256": "6b18c9e59ee95906187f0671a73cd1c56007b1a301e3412bbc65e6476e1ce91a"
+    },
+    "pivot_report": {
+      "path": ".runtime/factory-native/horse416-c289-apply/pivot416.json",
+      "sha256": "e9d4669b009c9de096301d1eaa7b84dde63064a73ed3e43e0f993f7b1dc5b75e"
+    },
+    "actual_pose_skin": {
+      "path": ".runtime/factory-native/horse416-c289-apply/pivot416.npz",
+      "sha256": "92247095cedfd9696b1e95f07ba43403e9747fbe9d50c8f3999f1765c9374ef7"
+    }
+  },
+  "run_digest": "f9f9469d60cf9ae42cd6e2f44d8f7c9bb6d94031020debb7d0ddbb734af11511",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/controlonly; no form or motionpass from numericalsuccess."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending."
+    },
+    "nano336_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending."
+    },
+    "nano337_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending."
+    },
+    "nano338_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending."
+    },
+    "nano339_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpectoral-control output: source mesh/weights, allnonpectoral deformbones including legs, rootworld and precedingprefix remain unchanged; actual skinresponse recorded. Technical proofonly, visualform pending."
+    }
+  }
+}

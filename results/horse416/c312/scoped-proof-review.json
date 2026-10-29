@@ -1,0 +1,235 @@
+{
+  "verdict": "PASS",
+  "observation": "Actualmatched336side/front/opposite inspected atwholehorse and closecrop. Centralanteriorledge retracts3\u20136pixels into a supportedroundunderside; no311droppedlip, newopenweb, detachedcap or chest-width/foreleg change in revealingangles. Original335and337..339sidecontrols pixel-identical, actual183sample outsidepatch/rig/key/weight/prefix preserved and0newcrossings. Qualifies central336outline only. Existinglateralrootcrease, laterdescent, originalcoat and fullmotion remainopen; no DirectorAV/finishedhorse pass.",
+  "comparison": "Actual target336 originalsource/matchedcontrols and physicalfront/rear references; priorqualifiedfields and acceptedaction remain frozen.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c312-reverse/snapshot.json",
+      "sha256": "bd21858c470ff43c3dbd5d60b668e54ddee8468d313313703fc119516add84f1"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c312-reverse/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c312-reverse/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/horse416-c312-reverse/frame.png",
+      "sha256": "36e58ee94f627fe838831b169d6823a9f07d0403689bb8b06654e2db9287835f"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/horse416-c312-reverse/frames.json",
+      "sha256": "2217abb376c237cfcaa426c042281b28b46556a36dd5ab8389e28c2ef631aec9"
+    },
+    "frame_336": {
+      "path": ".runtime/factory-native/horse416-c312-reverse/frame.png",
+      "sha256": "36e58ee94f627fe838831b169d6823a9f07d0403689bb8b06654e2db9287835f"
+    },
+    "frame_338": {
+      "path": ".runtime/factory-native/horse416-c312-reverse/frame-0338.png",
+      "sha256": "d1f5d5f78de6c17eb52b2ff4ae2e6f532d961c0ec4d18b40dc00a447546a2fd6"
+    },
+    "image_side": {
+      "path": ".runtime/factory-native/horse416-c312-side/frame.png",
+      "sha256": "6c6d27cb7a2e2e7a0aace2d9f3aeb0796d0d9322c515cfbae96fe1c6d12c1e31"
+    },
+    "snapshot_side": {
+      "path": ".runtime/factory-native/horse416-c312-side/snapshot.json",
+      "sha256": "bd21858c470ff43c3dbd5d60b668e54ddee8468d313313703fc119516add84f1"
+    },
+    "image_front": {
+      "path": ".runtime/factory-native/horse416-c312-front/frame.png",
+      "sha256": "485a899fa89a39b3fefb838b99fc7c8f6424437aba3e7fb729c0741525e8b5fc"
+    },
+    "snapshot_front": {
+      "path": ".runtime/factory-native/horse416-c312-front/snapshot.json",
+      "sha256": "bd21858c470ff43c3dbd5d60b668e54ddee8468d313313703fc119516add84f1"
+    },
+    "image_opposite": {
+      "path": ".runtime/factory-native/horse416-c312-reverse/frame.png",
+      "sha256": "36e58ee94f627fe838831b169d6823a9f07d0403689bb8b06654e2db9287835f"
+    },
+    "snapshot_opposite": {
+      "path": ".runtime/factory-native/horse416-c312-reverse/snapshot.json",
+      "sha256": "bd21858c470ff43c3dbd5d60b668e54ddee8468d313313703fc119516add84f1"
+    }
+  },
+  "run_digest": "2abf1c0c8f5ca8f2cf9fdc4bf4fa5248158ddbe42c369be658b0be77efe986d2",
+  "cycle_disposition": {
+    "category": "scoped_image_proof_pass",
+    "observation": "Actualcentralanterioroutline336 only. Lateralcreases/remainingphase unresolved; currentframebilateraloutline andothergeometry must be checked."
+  },
+  "proof_kinds397": [
+    "transport",
+    "target_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "nano336_form"
+      ],
+      "feature": "continuous-forequarter-form",
+      "proof_kind": "target_form",
+      "conditions": {
+        "frame": 336,
+        "child": "nano336",
+        "scope": "Actualcentralanterioroutline336 only. Lateralcreases/remainingphase unresolved; currentframebilateraloutline andothergeometry must be checked.",
+        "profile": "960square8sample horse_form374",
+        "source_native": {
+          "path": ".runtime/factory-native/horse416-c312-apply/scene.blend",
+          "sha256": "54d16995db4ce2109b896d5eb73b690d9ee626248fd4fed1eefce1dc021d1868"
+        },
+        "target_side": "central-sternal-bilateral",
+        "primary_witnesses": [
+          442,
+          867,
+          3210,
+          3248,
+          6632,
+          7011,
+          12516,
+          12914,
+          22383,
+          22479
+        ],
+        "unresolved": [
+          "opposite-side sourcefold",
+          "futureframes",
+          "fullmotion",
+          "coat",
+          "DirectorAV"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "nano336_form",
+          "status": "PASS",
+          "observation": "Actualmatched336side/front/opposite inspected atwholehorse and closecrop. Centralanteriorledge retracts3\u20136pixels into a supportedroundunderside; no311droppedlip, newopenweb, detachedcap or chest-width/foreleg change in revealingangles. Original335and337..339sidecontrols pixel-identical, actual183sample outsidepatch/rig/key/weight/prefix preserved and0newcrossings. Qualifies central336outline only. Existinglateralrootcrease, laterdescent, originalcoat and fullmotion remainopen; no DirectorAV/finishedhorse pass.",
+          "cells": [
+            {
+              "id": "336:side",
+              "status": "PASS",
+              "evidence": [
+                "image_side",
+                "snapshot_side"
+              ]
+            },
+            {
+              "id": "336:front",
+              "status": "PASS",
+              "evidence": [
+                "image_front",
+                "snapshot_front"
+              ]
+            },
+            {
+              "id": "336:opposite",
+              "status": "PASS",
+              "evidence": [
+                "image_opposite",
+                "snapshot_opposite"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "image_side": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c312-side/frame.png",
+            "sha256": "6c6d27cb7a2e2e7a0aace2d9f3aeb0796d0d9322c515cfbae96fe1c6d12c1e31"
+          },
+          "candidate_digest": "4990d4d7fb5453b0b937a410933a22de0d87b38b84682c3d54a4a2d3fc35041a",
+          "mode": "image",
+          "observation": "Actualmatchednative targetform inspected at normalwholeframe and rootcrop."
+        },
+        "snapshot_side": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c312-side/snapshot.json",
+            "sha256": "bd21858c470ff43c3dbd5d60b668e54ddee8468d313313703fc119516add84f1"
+          },
+          "candidate_digest": "4990d4d7fb5453b0b937a410933a22de0d87b38b84682c3d54a4a2d3fc35041a",
+          "mode": "technical",
+          "observation": "Native samecandidate selectedstate and dependency controls; not a numerical anatomy score."
+        },
+        "image_front": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c312-front/frame.png",
+            "sha256": "485a899fa89a39b3fefb838b99fc7c8f6424437aba3e7fb729c0741525e8b5fc"
+          },
+          "candidate_digest": "4990d4d7fb5453b0b937a410933a22de0d87b38b84682c3d54a4a2d3fc35041a",
+          "mode": "image",
+          "observation": "Actualmatchednative targetform inspected at normalwholeframe and rootcrop."
+        },
+        "snapshot_front": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c312-front/snapshot.json",
+            "sha256": "bd21858c470ff43c3dbd5d60b668e54ddee8468d313313703fc119516add84f1"
+          },
+          "candidate_digest": "4990d4d7fb5453b0b937a410933a22de0d87b38b84682c3d54a4a2d3fc35041a",
+          "mode": "technical",
+          "observation": "Native samecandidate selectedstate and dependency controls; not a numerical anatomy score."
+        },
+        "image_opposite": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c312-reverse/frame.png",
+            "sha256": "36e58ee94f627fe838831b169d6823a9f07d0403689bb8b06654e2db9287835f"
+          },
+          "candidate_digest": "4990d4d7fb5453b0b937a410933a22de0d87b38b84682c3d54a4a2d3fc35041a",
+          "mode": "image",
+          "observation": "Actualmatchednative targetform inspected at normalwholeframe and rootcrop."
+        },
+        "snapshot_opposite": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c312-reverse/snapshot.json",
+            "sha256": "bd21858c470ff43c3dbd5d60b668e54ddee8468d313313703fc119516add84f1"
+          },
+          "candidate_digest": "4990d4d7fb5453b0b937a410933a22de0d87b38b84682c3d54a4a2d3fc35041a",
+          "mode": "technical",
+          "observation": "Native samecandidate selectedstate and dependency controls; not a numerical anatomy score."
+        }
+      }
+    }
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "nano336_form": {
+      "status": "PASS",
+      "observation": "Actualmatched336side/front/opposite inspected atwholehorse and closecrop. Centralanteriorledge retracts3\u20136pixels into a supportedroundunderside; no311droppedlip, newopenweb, detachedcap or chest-width/foreleg change in revealingangles. Original335and337..339sidecontrols pixel-identical, actual183sample outsidepatch/rig/key/weight/prefix preserved and0newcrossings. Qualifies central336outline only. Existinglateralrootcrease, laterdescent, originalcoat and fullmotion remainopen; no DirectorAV/finishedhorse pass."
+    }
+  }
+}

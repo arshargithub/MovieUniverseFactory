@@ -1,0 +1,38 @@
+{
+  "id": "horse416-c303-candidate",
+  "task": "sikh335-supporting-appearance",
+  "step": "candidate",
+  "cycle": 303,
+  "fingerprint": "32a04e2d69bfd4fa552b2207b2789cbca2638327db8f5bb51e13fbe3c59ec5c9",
+  "parent": {
+    "path": ".runtime/factory-native/horse416-c301-apply/scene.blend",
+    "sha256": "2e586280e432e4b679b0e5daf6ff4f2865a1745a9fff1577ef62e76ffc393032"
+  },
+  "job_digest": "dba69d10fce86e2718e2273d412ab2e473a5c866dd8a85e6a311fe73d9205238",
+  "handler_digest": "7a44ec37d5bd2011404c956924921a50a85aec709188e2e6769e8d81e5f08155",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c303-candidate/snapshot.json",
+      "sha256": "536bb528efc41fe66a6252019efbc477ab0b998a5aadc97f070429c3090ce80d"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c303-candidate/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c303-candidate/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse416-c303-candidate/scene.blend",
+      "sha256": "77c6435270d7d34b5cbfee0db2cdbf5a0b01920696cd90cbb14c2af8d2d9842a"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/horse416/c303/candidate-recipe.json",
+    "sha256": "65c4c978cb55777a8c6c6875382d0cd68ecb204b12fd18dc3159ae4a7043c3bb"
+  }
+}

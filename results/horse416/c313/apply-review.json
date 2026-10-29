@@ -1,0 +1,86 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual applyreport and183sampledata inspected. Expectednativevectorresponse error=1.1175870895385742e-07m; outside mask=0.0m; rigmatrices=0. Originalkey/deformingweight preservation verified. No anatomicalclaim.",
+  "comparison": "Pinnedoriginal80source, hashpinned explicitcurrentcase and closednativefield response. This is persistence/scope/controlproof only.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c313-apply/snapshot.json",
+      "sha256": "f846d3da7f7c7306712b98b433776d4dbe2b9ba0d0cc25a11bef4fafe4caf0f4"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c313-apply/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c313-apply/script-diagnostics.json",
+      "sha256": "4e1205462c9c8153ef4f4d15eba35ea263f6079e3b74341771bbb12e2f41f34c"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse416-c313-apply/scene.blend",
+      "sha256": "ef9d429c1a2007dd3e62985ef8d77f691f1be1d7640941ff6abdf9c36488dec1"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/horse416-c313-apply/patch-evidence.json",
+      "sha256": "cf5d71366fc4ab1db07e0b45b90a89256438ae0146efb8c816fc6d549f217b12"
+    },
+    "manual_report": {
+      "path": ".runtime/factory-native/horse416-c313-apply/manual412.json",
+      "sha256": "9edbf9a43e5b05988584968166d0a40dcef33668b3ea98f744fbc6600dbd8eb3"
+    },
+    "actual_cages": {
+      "path": ".runtime/factory-native/horse416-c313-apply/manual412.npz",
+      "sha256": "184391acc3c8501f129bc6f9344b032ffffa76756cdcdec55dd998d922ced38e"
+    },
+    "ownership": {
+      "path": ".runtime/factory-native/horse416-c313-apply/ownership-check.json",
+      "sha256": "1d0f5bdd43f41fa4c051fc69a5b0382b37dfaf601e971562ab253e6b8dd3dfc5"
+    }
+  },
+  "run_digest": "94b718e03ff616c1b3b3a46179fffe943851e50bf457ec28c803efef410528d4",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "No artpass from technical fieldresponse; actual freshnativeforms remain mandatory."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual controlresponse and scope only; form/wholelook/AV pending actualviews."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Actual controlresponse and scope only; form/wholelook/AV pending actualviews."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Actual controlresponse and scope only; form/wholelook/AV pending actualviews."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Actual controlresponse and scope only; form/wholelook/AV pending actualviews."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Actual controlresponse and scope only; form/wholelook/AV pending actualviews."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Actual controlresponse and scope only; form/wholelook/AV pending actualviews."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Actual controlresponse and scope only; form/wholelook/AV pending actualviews."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Actual controlresponse and scope only; form/wholelook/AV pending actualviews."
+    },
+    "nano337_form": {
+      "status": "NOT_TESTED",
+      "observation": "Actual controlresponse and scope only; form/wholelook/AV pending actualviews."
+    }
+  }
+}

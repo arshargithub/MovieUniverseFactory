@@ -1,0 +1,78 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual originalmaterial report inspected: evaluatedgeometry/rig/materialslots/indices/normals/modifiers unchanged by visibilitycontrol. Originalcoat preserved; no readability/anatomy/AV claim from transport.",
+  "comparison": "Protected80originalcoat and matched319source/corrected plan; actualimages remain mandatory.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c307-source/snapshot.json",
+      "sha256": "69ec2845a411c78363b9c202b37a2e1c2db49e75be3ca5f4162d93f4a85654d0"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c307-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c307-source/script-diagnostics.json",
+      "sha256": "4e1205462c9c8153ef4f4d15eba35ea263f6079e3b74341771bbb12e2f41f34c"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse416-c307-source/scene.blend",
+      "sha256": "800211ac81f5b2b2d7974893d6a0a5e225cff57b4526eb5cee4247b7aa12c16c"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/horse416-c307-source/patch-evidence.json",
+      "sha256": "2b10a442fd48217670ea275f49cffa3cdf92fd3cc6d53d8757a4efce2de63855"
+    },
+    "material_report": {
+      "path": ".runtime/factory-native/horse416-c307-source/original-material417.json",
+      "sha256": "a67e50baf8b54dbc43f046629304a2b08edb453c80143328c692e444c4d6a2a3"
+    }
+  },
+  "run_digest": "b6a05ef10834a69185b0dec6ec25dba238ce7049fe9aac3601dbf4c9a3732b9f",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Visibility/selected-state invariantcontrol only."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Invariantcontrol only; materialreadability and completeproduction goals require actualimages."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Invariantcontrol only; materialreadability and completeproduction goals require actualimages."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Invariantcontrol only; materialreadability and completeproduction goals require actualimages."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Invariantcontrol only; materialreadability and completeproduction goals require actualimages."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Invariantcontrol only; materialreadability and completeproduction goals require actualimages."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Invariantcontrol only; materialreadability and completeproduction goals require actualimages."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Invariantcontrol only; materialreadability and completeproduction goals require actualimages."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Invariantcontrol only; materialreadability and completeproduction goals require actualimages."
+    },
+    "material_readability": {
+      "status": "NOT_TESTED",
+      "observation": "Invariantcontrol only; materialreadability and completeproduction goals require actualimages."
+    }
+  }
+}

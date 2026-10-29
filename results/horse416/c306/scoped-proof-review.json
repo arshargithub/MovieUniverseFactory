@@ -1,0 +1,215 @@
+{
+  "verdict": "PASS",
+  "observation": "At319 the sharp lateralroot ridge is softened into supported tissue without a new projectingcap/squaredhollow. Actualside/rootcrop, front, opposite and318..322context inspected. Qualified318image is pixelpreserved and allpreviouscages unchanged. No new chestmass, rootgap or distalleg change. This is only the local319rootform; wholehorse anatomy/coat, later320+folds, completecontinuousperformance and DirectorAV remainpending.",
+  "comparison": "Actual target319 originalsource/matchedcontrols and physicalfront/rear references; priorqualifiedfields and acceptedaction remain frozen.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c306-reverse/snapshot.json",
+      "sha256": "69ec2845a411c78363b9c202b37a2e1c2db49e75be3ca5f4162d93f4a85654d0"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c306-reverse/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c306-reverse/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/horse416-c306-reverse/frame.png",
+      "sha256": "80d651018f87667e9d43e763fd87fc1a9e2780f30cd2801ea679a00044113fec"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/horse416-c306-reverse/frames.json",
+      "sha256": "69c0d0fb19fd60779ec91dbdabe50c15330e7f57a182404d1bfcbbc303914335"
+    },
+    "frame_319": {
+      "path": ".runtime/factory-native/horse416-c306-reverse/frame.png",
+      "sha256": "80d651018f87667e9d43e763fd87fc1a9e2780f30cd2801ea679a00044113fec"
+    },
+    "frame_321": {
+      "path": ".runtime/factory-native/horse416-c306-reverse/frame-0321.png",
+      "sha256": "efb9d747173985dc2746c9dfb40f563a8a9a78a51104a5c52e97dd1951b8482a"
+    },
+    "image_side": {
+      "path": ".runtime/factory-native/horse416-c306-side/frame.png",
+      "sha256": "d7761b234e5044438c8a735021332df4d27c317e96725659e88e6ee0b3cfe3f9"
+    },
+    "snapshot_side": {
+      "path": ".runtime/factory-native/horse416-c306-side/snapshot.json",
+      "sha256": "69ec2845a411c78363b9c202b37a2e1c2db49e75be3ca5f4162d93f4a85654d0"
+    },
+    "image_front": {
+      "path": ".runtime/factory-native/horse416-c306-front/frame.png",
+      "sha256": "0be3542818349823a724bf78a816f8ea0729f0395e84867378fe4dda4a367646"
+    },
+    "snapshot_front": {
+      "path": ".runtime/factory-native/horse416-c306-front/snapshot.json",
+      "sha256": "69ec2845a411c78363b9c202b37a2e1c2db49e75be3ca5f4162d93f4a85654d0"
+    },
+    "image_opposite": {
+      "path": ".runtime/factory-native/horse416-c306-reverse/frame.png",
+      "sha256": "80d651018f87667e9d43e763fd87fc1a9e2780f30cd2801ea679a00044113fec"
+    },
+    "snapshot_opposite": {
+      "path": ".runtime/factory-native/horse416-c306-reverse/snapshot.json",
+      "sha256": "69ec2845a411c78363b9c202b37a2e1c2db49e75be3ca5f4162d93f4a85654d0"
+    }
+  },
+  "run_digest": "27c8938f2a7e733e4f38bab8f77fd0a29a45600ca74f5165722a27f36933c7bb",
+  "cycle_disposition": {
+    "category": "scoped_image_proof_pass",
+    "observation": "Only the local targetframe proof; no DirectorAV or fullrearing approval."
+  },
+  "proof_kinds397": [
+    "transport",
+    "target_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "nano319_form"
+      ],
+      "feature": "continuous-forequarter-form",
+      "proof_kind": "target_form",
+      "conditions": {
+        "frame": 319,
+        "child": "nano319",
+        "scope": "Localframe319rootform only; no fullmotion or finishedhorse pass.",
+        "profile": "960square8sample horse_form374",
+        "source_native": {
+          "path": ".runtime/factory-native/horse416-c306-apply/scene.blend",
+          "sha256": "86cfa33a6bd4499f889eeafd2c6c47e7cd7515d2eefdd771de845e074818f9bb"
+        }
+      },
+      "contract_checks397": [
+        {
+          "id": "nano319_form",
+          "status": "PASS",
+          "observation": "At319 the sharp lateralroot ridge is softened into supported tissue without a new projectingcap/squaredhollow. Actualside/rootcrop, front, opposite and318..322context inspected. Qualified318image is pixelpreserved and allpreviouscages unchanged. No new chestmass, rootgap or distalleg change. This is only the local319rootform; wholehorse anatomy/coat, later320+folds, completecontinuousperformance and DirectorAV remainpending.",
+          "cells": [
+            {
+              "id": "319:side",
+              "status": "PASS",
+              "evidence": [
+                "image_side",
+                "snapshot_side"
+              ]
+            },
+            {
+              "id": "319:front",
+              "status": "PASS",
+              "evidence": [
+                "image_front",
+                "snapshot_front"
+              ]
+            },
+            {
+              "id": "319:opposite",
+              "status": "PASS",
+              "evidence": [
+                "image_opposite",
+                "snapshot_opposite"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "image_side": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c306-side/frame.png",
+            "sha256": "d7761b234e5044438c8a735021332df4d27c317e96725659e88e6ee0b3cfe3f9"
+          },
+          "candidate_digest": "7e1265c8dd8967e28382aa85961083196ffbbdf5833b2277b7eda8a5c17767b7",
+          "mode": "image",
+          "observation": "Actualmatchednative targetform inspected at normalwholeframe and rootcrop."
+        },
+        "snapshot_side": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c306-side/snapshot.json",
+            "sha256": "69ec2845a411c78363b9c202b37a2e1c2db49e75be3ca5f4162d93f4a85654d0"
+          },
+          "candidate_digest": "7e1265c8dd8967e28382aa85961083196ffbbdf5833b2277b7eda8a5c17767b7",
+          "mode": "technical",
+          "observation": "Native samecandidate selectedstate and dependency controls; not a numerical anatomy score."
+        },
+        "image_front": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c306-front/frame.png",
+            "sha256": "0be3542818349823a724bf78a816f8ea0729f0395e84867378fe4dda4a367646"
+          },
+          "candidate_digest": "7e1265c8dd8967e28382aa85961083196ffbbdf5833b2277b7eda8a5c17767b7",
+          "mode": "image",
+          "observation": "Actualmatchednative targetform inspected at normalwholeframe and rootcrop."
+        },
+        "snapshot_front": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c306-front/snapshot.json",
+            "sha256": "69ec2845a411c78363b9c202b37a2e1c2db49e75be3ca5f4162d93f4a85654d0"
+          },
+          "candidate_digest": "7e1265c8dd8967e28382aa85961083196ffbbdf5833b2277b7eda8a5c17767b7",
+          "mode": "technical",
+          "observation": "Native samecandidate selectedstate and dependency controls; not a numerical anatomy score."
+        },
+        "image_opposite": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c306-reverse/frame.png",
+            "sha256": "80d651018f87667e9d43e763fd87fc1a9e2780f30cd2801ea679a00044113fec"
+          },
+          "candidate_digest": "7e1265c8dd8967e28382aa85961083196ffbbdf5833b2277b7eda8a5c17767b7",
+          "mode": "image",
+          "observation": "Actualmatchednative targetform inspected at normalwholeframe and rootcrop."
+        },
+        "snapshot_opposite": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c306-reverse/snapshot.json",
+            "sha256": "69ec2845a411c78363b9c202b37a2e1c2db49e75be3ca5f4162d93f4a85654d0"
+          },
+          "candidate_digest": "7e1265c8dd8967e28382aa85961083196ffbbdf5833b2277b7eda8a5c17767b7",
+          "mode": "technical",
+          "observation": "Native samecandidate selectedstate and dependency controls; not a numerical anatomy score."
+        }
+      }
+    }
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "nano319_form": {
+      "status": "PASS",
+      "observation": "At319 the sharp lateralroot ridge is softened into supported tissue without a new projectingcap/squaredhollow. Actualside/rootcrop, front, opposite and318..322context inspected. Qualified318image is pixelpreserved and allpreviouscages unchanged. No new chestmass, rootgap or distalleg change. This is only the local319rootform; wholehorse anatomy/coat, later320+folds, completecontinuousperformance and DirectorAV remainpending."
+    }
+  }
+}

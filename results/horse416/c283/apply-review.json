@@ -1,0 +1,94 @@
+{
+  "verdict": "PASS",
+  "observation": "Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews.",
+  "comparison": "Actual80source, closedFKcase/control and source-preservation data; actualallview anatomicalreview remains separate.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c283-apply/snapshot.json",
+      "sha256": "d7a6dd30d95f141ddf45b6b223e719bf46cbf0cd3e388359b914c867e89cc240"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c283-apply/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c283-apply/script-diagnostics.json",
+      "sha256": "4e1205462c9c8153ef4f4d15eba35ea263f6079e3b74341771bbb12e2f41f34c"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse416-c283-apply/scene.blend",
+      "sha256": "dbabf2d0acef1552a06bb37d46ddba23934dbad77ab1802842161098ee9a74c7"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/horse416-c283-apply/patch-evidence.json",
+      "sha256": "45a8c4a60946d086bb5ac4df18fc848959c2f399234b3a80e583f11270d9dc47"
+    },
+    "pivot_report": {
+      "path": ".runtime/factory-native/horse416-c283-apply/pivot416.json",
+      "sha256": "be7b64df43999bdaadf9daf2a6dd5a04573d82dbd10ab9e25acba8e5fcc2d174"
+    },
+    "actual_pose_skin": {
+      "path": ".runtime/factory-native/horse416-c283-apply/pivot416.npz",
+      "sha256": "b229ad36370fdbd9738c6124412a8baa19106c8941332d78a823fcc536adbed3"
+    }
+  },
+  "run_digest": "f747dcdd05dc4b4aa4986b810efc84063c7acbe6537142c962a48b8f90aa22ea",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/controlonly; no form or motionpass from numericalsuccess."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews."
+    },
+    "nano336_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews."
+    },
+    "nano337_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews."
+    },
+    "nano338_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews."
+    },
+    "nano339_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Outward-axis8degree actualcontrol: mesh/weights and body/hind/root/prefix preserved; forelegpose changed asdeclared. Actualroot/clearanceform pendingmatchedfront andsideviews."
+    }
+  }
+}

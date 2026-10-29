@@ -1,0 +1,9 @@
+# Internal recovery, original task and allowance
+
+The Director417 continuation authorizes ordinary internal recovery, not a relaxed gate. Existing correction maximum315, retirement and protected sources remain. Cycle295 has no native output and is recorded as technical failure for its oversized challenge packet.
+
+The source-only diagnostic plan incorrectly carried active nano336–339 correction requirements and their repeated expert methods after changing to earlier source qualification. These four cells remain in historical plans and the deferred anatomical work; they are inapplicable to this diagnostic. Remove them from this current diagnostic's requirements, criteria, lens links and reference mapping. Retain the complete anatomical goal as pending form/posed_form/whole_look/Director_AV requirements, plus preservation, interfaces and source_frontier. No required grounding source or historical finding may be discarded. Re-express repetitive method prose concisely around this source-only test; inspect a lossless packet round-trip and enforce the unchanged cap.
+
+Blender294 crashed in Metal backend detection before Python/scene loading. The restricted shell may be relevant, but this is unproven. After fresh admission, run the exact source-only job through the same Bridge using normal local-app access if sandbox review allows it. A successful launch only establishes transport; inspect source coordinates and actual earlier frames separately. A second crash requires inspecting its specific evidence rather than automatic replay.
+
+After source qualification, identify the earliest actually defective frame without preserving frame335 as Director-approved. A small explicit deformation correction requires a visible goal and observed surface ownership. The 293 collision test was technically valid but visually ineffective; do not reuse its field as a repaired prefix.

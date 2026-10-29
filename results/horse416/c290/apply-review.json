@@ -1,0 +1,94 @@
+{
+  "verdict": "PASS",
+  "observation": "Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review.",
+  "comparison": "Actual80source, closedFKcase/control and source-preservation data; actualallview anatomicalreview remains separate.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c290-apply/snapshot.json",
+      "sha256": "ca52c47d5f64db0fa894d129b215af79df30d83461b43f7aa2d2dae5a255c4e2"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c290-apply/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c290-apply/script-diagnostics.json",
+      "sha256": "4e1205462c9c8153ef4f4d15eba35ea263f6079e3b74341771bbb12e2f41f34c"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse416-c290-apply/scene.blend",
+      "sha256": "8c09a2343d8372e744971be03b47a172b1167edb989366a09310c6e584508781"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/horse416-c290-apply/patch-evidence.json",
+      "sha256": "9363a0e0c6fb54db0eb313bd316418d9ac79a2eccc0d461678dac945347b957e"
+    },
+    "pivot_report": {
+      "path": ".runtime/factory-native/horse416-c290-apply/pivot416.json",
+      "sha256": "6e3512ce3e84f0ca0ea8d477ba816d591740c2c52f37b59f05bdcd10c5fb8bfa"
+    },
+    "actual_pose_skin": {
+      "path": ".runtime/factory-native/horse416-c290-apply/pivot416.npz",
+      "sha256": "04a54996ed2ace64293a7c1a11b71d611f6bd2d1e9e563902f78195e69de3b08"
+    }
+  },
+  "run_digest": "0eace84f1dc665163eb35916d9e1e34b79b1c29415f2a62e19e2a639b5cf7813",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/controlonly; no form or motionpass from numericalsuccess."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review."
+    },
+    "nano336_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review."
+    },
+    "nano337_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review."
+    },
+    "nano338_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review."
+    },
+    "nano339_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pectoral control verified source mesh/weights, leg/body and prefix preservation. No anatomicalpass until visual review."
+    }
+  }
+}

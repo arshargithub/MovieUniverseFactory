@@ -1,0 +1,70 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual clay report inspected: diagnostic geometry/actions unchanged; neutral geometric normals; original source intact. Source-only transport accepted, no anatomy or motion approval.",
+  "comparison": "Actual80source, closedFKcase/control and source-preservation data; actualallview anatomicalreview remains separate.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c296-clay/snapshot.json",
+      "sha256": "265dff0a2b9a85fe04c47b10eed21c770e16fe11e88207c58368e7f985993a99"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c296-clay/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c296-clay/script-diagnostics.json",
+      "sha256": "4e1205462c9c8153ef4f4d15eba35ea263f6079e3b74341771bbb12e2f41f34c"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse416-c296-clay/scene.blend",
+      "sha256": "de8a91a211d53a77955a4a248bbb866600ac6f4fe03a3fe54816551f79e7fc54"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/horse416-c296-clay/patch-evidence.json",
+      "sha256": "4b614587f08516b2918709554b60361828b3f1df0c15805712a3aeb3bdba3b03"
+    }
+  },
+  "run_digest": "b2b47e52841d58e80fcf8e48fd30152443d81cf762492b01f3a8dada0dd260dd",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/controlonly; no form or motionpass from numericalsuccess."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actual clay report inspected: diagnostic geometry/actions unchanged; neutral geometric normals; original source intact. Source-only transport accepted, no anatomy or motion approval."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actual clay report inspected: diagnostic geometry/actions unchanged; neutral geometric normals; original source intact. Source-only transport accepted, no anatomy or motion approval."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actual clay report inspected: diagnostic geometry/actions unchanged; neutral geometric normals; original source intact. Source-only transport accepted, no anatomy or motion approval."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actual clay report inspected: diagnostic geometry/actions unchanged; neutral geometric normals; original source intact. Source-only transport accepted, no anatomy or motion approval."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actual clay report inspected: diagnostic geometry/actions unchanged; neutral geometric normals; original source intact. Source-only transport accepted, no anatomy or motion approval."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actual clay report inspected: diagnostic geometry/actions unchanged; neutral geometric normals; original source intact. Source-only transport accepted, no anatomy or motion approval."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actual clay report inspected: diagnostic geometry/actions unchanged; neutral geometric normals; original source intact. Source-only transport accepted, no anatomy or motion approval."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actual clay report inspected: diagnostic geometry/actions unchanged; neutral geometric normals; original source intact. Source-only transport accepted, no anatomy or motion approval."
+    }
+  }
+}

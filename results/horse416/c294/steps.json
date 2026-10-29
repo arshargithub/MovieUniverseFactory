@@ -1,0 +1,104 @@
+[
+  {
+    "id": "clay",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano336_form",
+      "nano337_form",
+      "nano338_form",
+      "nano339_form"
+    ],
+    "acceptance": "Actualsource/transport evidence, no artpass.",
+    "native_recipe": {
+      "path": "results/horse416/c294/clay-recipe.json",
+      "sha256": "04d215b07aef024bd66e3e43ffc6cb5b84a638768a2ebdf6b64e5f59a79baa90"
+    }
+  },
+  {
+    "id": "side",
+    "kind": "proof",
+    "depends_on": [
+      "clay"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano336_form",
+      "nano337_form",
+      "nano338_form",
+      "nano339_form"
+    ],
+    "acceptance": "Actualsource/transport evidence, no artpass.",
+    "native_recipe": {
+      "path": "results/horse416/c294/side-recipe.json",
+      "sha256": "1346f5e86e821943b87dea0fdaf96a5329f98c6007857a15e67417e33a343d07"
+    }
+  },
+  {
+    "id": "front",
+    "kind": "proof",
+    "depends_on": [
+      "clay"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano336_form",
+      "nano337_form",
+      "nano338_form",
+      "nano339_form"
+    ],
+    "acceptance": "Actualsource/transport evidence, no artpass.",
+    "native_recipe": {
+      "path": "results/horse416/c294/front-recipe.json",
+      "sha256": "d6d95b57941a27c259e7e10c676483122b2eb0f6e862991feabee3b12ba4cb42"
+    }
+  },
+  {
+    "id": "reverse",
+    "kind": "proof",
+    "depends_on": [
+      "clay"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano336_form",
+      "nano337_form",
+      "nano338_form",
+      "nano339_form"
+    ],
+    "acceptance": "Actualsource/transport evidence, no artpass.",
+    "native_recipe": {
+      "path": "results/horse416/c294/reverse-recipe.json",
+      "sha256": "20abf4021525dc8215d7a2b53b9e701a3e0f8c786da7cc3bcddeee8206602551"
+    }
+  }
+]

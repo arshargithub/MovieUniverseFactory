@@ -1,0 +1,132 @@
+[
+  {
+    "id": "zero",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano336_form",
+      "nano337_form",
+      "nano338_form",
+      "nano339_form"
+    ],
+    "acceptance": "Actualscoped evidence only; no automatic art/AVpass.",
+    "native_recipe": {
+      "path": "results/horse416/c281/zero-recipe.json",
+      "sha256": "bff60b574cb172c6ed2226140b31bc4e63b076f77a20e301afc9f1d5576f9592"
+    }
+  },
+  {
+    "id": "apply",
+    "kind": "proof",
+    "depends_on": [
+      "zero"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano336_form",
+      "nano337_form",
+      "nano338_form",
+      "nano339_form"
+    ],
+    "acceptance": "Actualscoped evidence only; no automatic art/AVpass.",
+    "native_recipe": {
+      "path": "results/horse416/c281/apply-recipe.json",
+      "sha256": "925ffe617e287a21743b948010889b8fe7536c937135ce0c1b77f500a433fd5a"
+    }
+  },
+  {
+    "id": "side",
+    "kind": "proof",
+    "depends_on": [
+      "apply"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano336_form",
+      "nano337_form",
+      "nano338_form",
+      "nano339_form"
+    ],
+    "acceptance": "Actualscoped evidence only; no automatic art/AVpass.",
+    "native_recipe": {
+      "path": "results/horse416/c281/side-recipe.json",
+      "sha256": "818541a6e3a9a709a9db466cdff1ec7746c9cde501e54e10ad15890e39415b87"
+    }
+  },
+  {
+    "id": "front",
+    "kind": "proof",
+    "depends_on": [
+      "apply"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano336_form",
+      "nano337_form",
+      "nano338_form",
+      "nano339_form"
+    ],
+    "acceptance": "Actualscoped evidence only; no automatic art/AVpass.",
+    "native_recipe": {
+      "path": "results/horse416/c281/front-recipe.json",
+      "sha256": "06769c976c9d92b3984a205acc42707f14a75d809323510490e5e97b21808b59"
+    }
+  },
+  {
+    "id": "reverse",
+    "kind": "proof",
+    "depends_on": [
+      "apply",
+      "side",
+      "front"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "nano336_form",
+      "nano337_form",
+      "nano338_form",
+      "nano339_form"
+    ],
+    "acceptance": "Actualscoped evidence only; no automatic art/AVpass.",
+    "native_recipe": {
+      "path": "results/horse416/c281/reverse-recipe.json",
+      "sha256": "655db5049d6de2d7c9bcd56bd6a2aab33de897125302d058b05f4e5ae8941f7e"
+    }
+  }
+]

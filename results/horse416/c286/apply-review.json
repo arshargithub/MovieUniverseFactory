@@ -1,0 +1,94 @@
+{
+  "verdict": "PASS",
+  "observation": "Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass.",
+  "comparison": "Actual80source, closedFKcase/control and source-preservation data; actualallview anatomicalreview remains separate.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c286-apply/snapshot.json",
+      "sha256": "dd9c278a10ede7c864a8485720ec01d43604b7765b0ff4f10fa28c6e0c69d4d0"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c286-apply/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c286-apply/script-diagnostics.json",
+      "sha256": "4e1205462c9c8153ef4f4d15eba35ea263f6079e3b74341771bbb12e2f41f34c"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse416-c286-apply/scene.blend",
+      "sha256": "078c9566b342774d711bb5a320832ca5d683de7db6a859e8948dc5a4b10b9956"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/horse416-c286-apply/patch-evidence.json",
+      "sha256": "3ca1ae91ed5dcee87d2fd36ede0b6bb36e8049e90893b4fa5465f02daa407936"
+    },
+    "pivot_report": {
+      "path": ".runtime/factory-native/horse416-c286-apply/pivot416.json",
+      "sha256": "bfad279078d670485e626660b08875e12ee3d914c677ed27e43048f68e704de1"
+    },
+    "actual_pose_skin": {
+      "path": ".runtime/factory-native/horse416-c286-apply/pivot416.npz",
+      "sha256": "6f8a4f7bb0d28ce4691d81d825ab5d7683f32a9adbb65c1b534f332a53696507"
+    }
+  },
+  "run_digest": "a751f2b5004fa52abf0e90df3e8f6de2c93cade778d26842852f7ff7f4ad16a1",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/controlonly; no form or motionpass from numericalsuccess."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass."
+    },
+    "nano336_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass."
+    },
+    "nano337_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass."
+    },
+    "nano338_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass."
+    },
+    "nano339_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualhalf-frame compensated control output checked: unchangedsource mesh/weights, body/hind/world and prefix; actual183sample distal-matrix preservation passes. It changes elbow plane on336 and neighboringhalf frames only. Technical control, no anatomical or motionpass."
+    }
+  }
+}

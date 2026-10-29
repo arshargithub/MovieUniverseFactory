@@ -1,0 +1,1 @@
+Contact-protected root proposal removed all five target-frame new crossings but introduces a new pair at335.5. Earlier335 remains unchanged; intermediate subframe stillfails strict non-regression. Source overlap baseline is nonzero, so pair identity is checked. No native or artpass. Investigate protecting the newly identified contact without losing intendedridge movement.

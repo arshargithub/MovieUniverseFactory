@@ -1,0 +1,115 @@
+[
+  {
+    "id": "source",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "material_readability"
+    ],
+    "acceptance": "Actualdiagnostic evidence only; no automaticartpass.",
+    "native_recipe": {
+      "path": "results/horse416/c307/source-recipe.json",
+      "sha256": "9a420848577ec14cb8dd73ac0442d2752c6d40545a1ae4de97282dcb8a6c7692"
+    }
+  },
+  {
+    "id": "source_side",
+    "kind": "proof",
+    "depends_on": [
+      "source"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "material_readability"
+    ],
+    "acceptance": "Actualdiagnostic evidence only; no automaticartpass.",
+    "native_recipe": {
+      "path": "results/horse416/c307/source_side-recipe.json",
+      "sha256": "7d435eb1b332f41ce4fa50b9f432792af244ff581505df17d9dd701d13e0df5b"
+    }
+  },
+  {
+    "id": "corrected",
+    "kind": "proof",
+    "depends_on": [
+      "source_side"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "material_readability"
+    ],
+    "acceptance": "Actualdiagnostic evidence only; no automaticartpass.",
+    "native_recipe": {
+      "path": "results/horse416/c307/corrected-recipe.json",
+      "sha256": "2efa22b6d5f8aeed5523d768cee769ac193c2e2366f2b0602a40b656f378e850"
+    }
+  },
+  {
+    "id": "corrected_side",
+    "kind": "proof",
+    "depends_on": [
+      "corrected"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "material_readability"
+    ],
+    "acceptance": "Actualdiagnostic evidence only; no automaticartpass.",
+    "native_recipe": {
+      "path": "results/horse416/c307/corrected_side-recipe.json",
+      "sha256": "7d435eb1b332f41ce4fa50b9f432792af244ff581505df17d9dd701d13e0df5b"
+    }
+  },
+  {
+    "id": "corrected_front",
+    "kind": "proof",
+    "depends_on": [
+      "corrected"
+    ],
+    "requirements": [
+      "preservation",
+      "form",
+      "interfaces",
+      "evidence",
+      "whole_look",
+      "director_form_motion",
+      "posed_form",
+      "source_frontier",
+      "material_readability"
+    ],
+    "acceptance": "Actualdiagnostic evidence only; no automaticartpass.",
+    "native_recipe": {
+      "path": "results/horse416/c307/corrected_front-recipe.json",
+      "sha256": "1bed60094af590c179780bc645c153ae16db8bcd4699e568e8a42f5b1406ad38"
+    }
+  }
+]

@@ -1,0 +1,5 @@
+# Trusted diagnostic handler review
+
+`original_material417.py` accepts exactly kind/target constants, verifies the original80file hash, refuses clayderivatives, and hides other scenegeometry while leaving the horse's originalcoat and normals untouched. It accepts no paths, code, shaderparameters, transforms or meshpayloads. Selected evaluatedgeometry, originalshape-keydata/values, rig/world matrices, materialslots/indices, cornernormals, custom-normalflag and modifierstate must remain identical. Visibility is the only declared change. The fixed module is admitted in the standard numericpatch registry and included by its existing complete adapterhash manifest.
+
+Unitcontrols reject arbitraryextra fields/targets and art/fitting claims from this diagnostic. The combinedmanual+visibility operation remains targetauthoring/transport, never a self-proved anatomy/finish result.13focusedtests pass using mocks/arrays; actual Blender execution is still the early qualification and must failclosed on invariant/API mismatch. No rawlauncher, embeddedscript execution, newtool/install/provider/spend or source-master mutation.

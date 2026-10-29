@@ -1,0 +1,70 @@
+{
+  "verdict": "PASS",
+  "observation": "Exactqualified336native reopened underitsinputconditions; transportonly, no newformclaim.",
+  "comparison": "Actual80source, closedFKcase/control and source-preservation data; actualallview anatomicalreview remains separate.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c314-prefix/snapshot.json",
+      "sha256": "bd21858c470ff43c3dbd5d60b668e54ddee8468d313313703fc119516add84f1"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c314-prefix/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c314-prefix/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse416-c314-prefix/scene.blend",
+      "sha256": "aab2899b0ff2fc99e2296559174d47b08ddf9fd4188301920128b38f3723408b"
+    }
+  },
+  "run_digest": "0b8ef014ebcd348d9e8ea6c901976ef65d656cbed085893f2c4bda70334a44da",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/controlonly; no form or motionpass from numericalsuccess."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Exactqualified336native reopened underitsinputconditions; transportonly, no newformclaim."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Exactqualified336native reopened underitsinputconditions; transportonly, no newformclaim."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Exactqualified336native reopened underitsinputconditions; transportonly, no newformclaim."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Exactqualified336native reopened underitsinputconditions; transportonly, no newformclaim."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Exactqualified336native reopened underitsinputconditions; transportonly, no newformclaim."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Exactqualified336native reopened underitsinputconditions; transportonly, no newformclaim."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Exactqualified336native reopened underitsinputconditions; transportonly, no newformclaim."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Exactqualified336native reopened underitsinputconditions; transportonly, no newformclaim."
+    },
+    "nano337_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Exactqualified336native reopened underitsinputconditions; transportonly, no newformclaim."
+    }
+  }
+}

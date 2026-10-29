@@ -1,0 +1,94 @@
+{
+  "verdict": "PASS",
+  "observation": "Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass.",
+  "comparison": "Actual80source, closedFKcase/control and source-preservation data; actualallview anatomicalreview remains separate.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c281-apply/snapshot.json",
+      "sha256": "83014ced03a2499e10d18cc5b4954fc715d9c1dbd8d87d170d3ca3c63fb5a6f8"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c281-apply/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c281-apply/script-diagnostics.json",
+      "sha256": "4e1205462c9c8153ef4f4d15eba35ea263f6079e3b74341771bbb12e2f41f34c"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse416-c281-apply/scene.blend",
+      "sha256": "311d66a887b2d5139436986599506a24a5ab1712aa22d7e3e24a756f0ef99dad"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/horse416-c281-apply/patch-evidence.json",
+      "sha256": "d8fc3413184cb4f8c89a23e6287a1e2936b00b83b9a312769818c613be602a11"
+    },
+    "pivot_report": {
+      "path": ".runtime/factory-native/horse416-c281-apply/pivot416.json",
+      "sha256": "f4e8d119bd243fd9af0d0f1c338fc28dc5c25c128cf9c06cc555d76052efb509"
+    },
+    "actual_pose_skin": {
+      "path": ".runtime/factory-native/horse416-c281-apply/pivot416.npz",
+      "sha256": "64d2d5d2bd5420d5433557f057b137cb9b8b7095e47d4802e68afed9fde0c9ca"
+    }
+  },
+  "run_digest": "0999e0e0fb12b040bb57629b3f4f6d4940789091d82c91a4cee4447cee184ccd",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/controlonly; no form or motionpass from numericalsuccess."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass."
+    },
+    "nano336_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass."
+    },
+    "nano337_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass."
+    },
+    "nano338_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass."
+    },
+    "nano339_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualminus8degree counterfactual changes the foreleg/skin with max150mmendpointskinresponse, while originalmesh/weights, nonforelegdeformbones, worldmotion and prefix remain unchanged. Nativepose/skin report inspected; no anatomy or motionpass."
+    }
+  }
+}

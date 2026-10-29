@@ -1,0 +1,1 @@
+Director: Internal recovery issues should have been handled internally. Keep going. Switched main chat back to Sol 6.1 High. Continue original frame-by-frame horse trial under existing authorization through315; no new spending or scope.

@@ -1,0 +1,211 @@
+{
+  "verdict": "PASS",
+  "observation": "At316 the sharp upperroot pinching is softened into a supported transition; no newcap,hollow,gap orlegdistortion in matched side/front/opposite. Lower natural armpit crease remains. This qualifies only the stated local316form; later317+sourcefolds and fullspeed/finish remain open.",
+  "comparison": "Actual301samecandidate and297original316 controls plus existing physicalfront/rear formreferences; sourceidentity and acceptedaction remain frozen.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c303-reverse/snapshot.json",
+      "sha256": "536bb528efc41fe66a6252019efbc477ab0b998a5aadc97f070429c3090ce80d"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c303-reverse/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c303-reverse/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/horse416-c303-reverse/frame.png",
+      "sha256": "f0230f0f9eca29f399996ade496e02b921b85d341aff5dc85f83fa83e5765f08"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/horse416-c303-reverse/frames.json",
+      "sha256": "1b177a3268b525c5996e99ff8f0e380c48f9879bf5eb2e1629fa934a8dd42edb"
+    },
+    "frame_316": {
+      "path": ".runtime/factory-native/horse416-c303-reverse/frame.png",
+      "sha256": "f0230f0f9eca29f399996ade496e02b921b85d341aff5dc85f83fa83e5765f08"
+    },
+    "image_side": {
+      "path": ".runtime/factory-native/horse416-c303-side/frame.png",
+      "sha256": "07884dd0ac26ff09c866f972d7f26bc30c4d552696cce7aab95b59a541209ac6"
+    },
+    "snapshot_side": {
+      "path": ".runtime/factory-native/horse416-c303-side/snapshot.json",
+      "sha256": "536bb528efc41fe66a6252019efbc477ab0b998a5aadc97f070429c3090ce80d"
+    },
+    "image_front": {
+      "path": ".runtime/factory-native/horse416-c303-front/frame.png",
+      "sha256": "4c86bc29abacae82f7b8cf052d461675036b3bc1fb09178a3b83d2d47ccdc84c"
+    },
+    "snapshot_front": {
+      "path": ".runtime/factory-native/horse416-c303-front/snapshot.json",
+      "sha256": "536bb528efc41fe66a6252019efbc477ab0b998a5aadc97f070429c3090ce80d"
+    },
+    "image_opposite": {
+      "path": ".runtime/factory-native/horse416-c303-reverse/frame.png",
+      "sha256": "f0230f0f9eca29f399996ade496e02b921b85d341aff5dc85f83fa83e5765f08"
+    },
+    "snapshot_opposite": {
+      "path": ".runtime/factory-native/horse416-c303-reverse/snapshot.json",
+      "sha256": "536bb528efc41fe66a6252019efbc477ab0b998a5aadc97f070429c3090ce80d"
+    }
+  },
+  "run_digest": "bc1540d80a358f5757286c530dbaa3c81ad15d935ef8d96adc0d1ed285c69fc0",
+  "cycle_disposition": {
+    "category": "scoped_image_proof_pass",
+    "observation": "Only the local targetframe proof; no DirectorAV or fullrearing approval."
+  },
+  "proof_kinds397": [
+    "transport",
+    "target_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "nano316_form"
+      ],
+      "feature": "continuous-forequarter-form",
+      "proof_kind": "target_form",
+      "conditions": {
+        "frame": 316,
+        "child": "nano316",
+        "scope": "Local first-rising-frame root form only; no fullmotion or finishedhorse pass.",
+        "profile": "960square8sample horse_form374",
+        "source_native": {
+          "path": ".runtime/factory-native/horse416-c303-candidate/scene.blend",
+          "sha256": "77c6435270d7d34b5cbfee0db2cdbf5a0b01920696cd90cbb14c2af8d2d9842a"
+        }
+      },
+      "contract_checks397": [
+        {
+          "id": "nano316_form",
+          "status": "PASS",
+          "observation": "At316 the sharp upperroot pinching is softened into a supported transition; no newcap,hollow,gap orlegdistortion in matched side/front/opposite. Lower natural armpit crease remains. This qualifies only the stated local316form; later317+sourcefolds and fullspeed/finish remain open.",
+          "cells": [
+            {
+              "id": "316:side",
+              "status": "PASS",
+              "evidence": [
+                "image_side",
+                "snapshot_side"
+              ]
+            },
+            {
+              "id": "316:front",
+              "status": "PASS",
+              "evidence": [
+                "image_front",
+                "snapshot_front"
+              ]
+            },
+            {
+              "id": "316:opposite",
+              "status": "PASS",
+              "evidence": [
+                "image_opposite",
+                "snapshot_opposite"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "image_side": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c303-side/frame.png",
+            "sha256": "07884dd0ac26ff09c866f972d7f26bc30c4d552696cce7aab95b59a541209ac6"
+          },
+          "candidate_digest": "b1ef4cd08c42c6e292ab759488c342539b3592e60587ddb4a547c9089fee5416",
+          "mode": "image",
+          "observation": "Actualmatchednative targetform inspected at normalwholeframe and rootcrop."
+        },
+        "snapshot_side": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c303-side/snapshot.json",
+            "sha256": "536bb528efc41fe66a6252019efbc477ab0b998a5aadc97f070429c3090ce80d"
+          },
+          "candidate_digest": "b1ef4cd08c42c6e292ab759488c342539b3592e60587ddb4a547c9089fee5416",
+          "mode": "technical",
+          "observation": "Native samecandidate selectedstate and dependency controls; not a numerical anatomy score."
+        },
+        "image_front": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c303-front/frame.png",
+            "sha256": "4c86bc29abacae82f7b8cf052d461675036b3bc1fb09178a3b83d2d47ccdc84c"
+          },
+          "candidate_digest": "b1ef4cd08c42c6e292ab759488c342539b3592e60587ddb4a547c9089fee5416",
+          "mode": "image",
+          "observation": "Actualmatchednative targetform inspected at normalwholeframe and rootcrop."
+        },
+        "snapshot_front": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c303-front/snapshot.json",
+            "sha256": "536bb528efc41fe66a6252019efbc477ab0b998a5aadc97f070429c3090ce80d"
+          },
+          "candidate_digest": "b1ef4cd08c42c6e292ab759488c342539b3592e60587ddb4a547c9089fee5416",
+          "mode": "technical",
+          "observation": "Native samecandidate selectedstate and dependency controls; not a numerical anatomy score."
+        },
+        "image_opposite": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c303-reverse/frame.png",
+            "sha256": "f0230f0f9eca29f399996ade496e02b921b85d341aff5dc85f83fa83e5765f08"
+          },
+          "candidate_digest": "b1ef4cd08c42c6e292ab759488c342539b3592e60587ddb4a547c9089fee5416",
+          "mode": "image",
+          "observation": "Actualmatchednative targetform inspected at normalwholeframe and rootcrop."
+        },
+        "snapshot_opposite": {
+          "binding": {
+            "path": ".runtime/factory-native/horse416-c303-reverse/snapshot.json",
+            "sha256": "536bb528efc41fe66a6252019efbc477ab0b998a5aadc97f070429c3090ce80d"
+          },
+          "candidate_digest": "b1ef4cd08c42c6e292ab759488c342539b3592e60587ddb4a547c9089fee5416",
+          "mode": "technical",
+          "observation": "Native samecandidate selectedstate and dependency controls; not a numerical anatomy score."
+        }
+      }
+    }
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Samecandidate/native preservation only; fullfeature requirements remain pending."
+    },
+    "nano316_form": {
+      "status": "PASS",
+      "observation": "At316 the sharp upperroot pinching is softened into a supported transition; no newcap,hollow,gap orlegdistortion in matched side/front/opposite. Lower natural armpit crease remains. This qualifies only the stated local316form; later317+sourcefolds and fullspeed/finish remain open."
+    }
+  }
+}

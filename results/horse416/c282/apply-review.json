@@ -1,0 +1,94 @@
+{
+  "verdict": "PASS",
+  "observation": "Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending.",
+  "comparison": "Actual80source, closedFKcase/control and source-preservation data; actualallview anatomicalreview remains separate.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/horse416-c282-apply/snapshot.json",
+      "sha256": "89ad68e1f9b40594dfd3ae21e20980202575248bbdb4d6317e54d94c4439e76c"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/horse416-c282-apply/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/horse416-c282-apply/script-diagnostics.json",
+      "sha256": "4e1205462c9c8153ef4f4d15eba35ea263f6079e3b74341771bbb12e2f41f34c"
+    },
+    "native": {
+      "path": ".runtime/factory-native/horse416-c282-apply/scene.blend",
+      "sha256": "cfdfc2e9f25980b29e3da3b7ca0fcaaf0ba11f7f5cf1c58140b984170f3619f9"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/horse416-c282-apply/patch-evidence.json",
+      "sha256": "53d8fa4d0c3d01008db7bcca9723efc32512b43f73c8633a67a0ef14065b59c3"
+    },
+    "pivot_report": {
+      "path": ".runtime/factory-native/horse416-c282-apply/pivot416.json",
+      "sha256": "5b79ac58f18e424f95abfaac4eb11f6d22f25d1916deff3a4525dff764067d71"
+    },
+    "actual_pose_skin": {
+      "path": ".runtime/factory-native/horse416-c282-apply/pivot416.npz",
+      "sha256": "dc852eb51b95d683a3f2d2245d54f21eaf8e2f0b00324fed912d1b233e9b0ad1"
+    }
+  },
+  "run_digest": "2f8d3cd0bbacc8601d34f55c196f6089df5180ff6754eb3d9edb28ad57f6ced2",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/controlonly; no form or motionpass from numericalsuccess."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending."
+    },
+    "form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending."
+    },
+    "interfaces": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending."
+    },
+    "evidence": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending."
+    },
+    "whole_look": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending."
+    },
+    "director_form_motion": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending."
+    },
+    "posed_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending."
+    },
+    "source_frontier": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending."
+    },
+    "nano336_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending."
+    },
+    "nano337_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending."
+    },
+    "nano338_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending."
+    },
+    "nano339_form": {
+      "status": "NOT_TESTED",
+      "observation": "Nativecontrolpreservation only; knownartfailures/pendingviews not promoted. Actualpositive8degree pose report/data checked: forelegresponse while originalmesh/weights and body/hind/root/prefix remain exact. Native control transport only; actualroot and legform stillpending."
+    }
+  }
+}

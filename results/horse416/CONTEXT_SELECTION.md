@@ -1,0 +1,3 @@
+# Context selection for the additional approved grant
+
+All existing required sources, roles, status and bindings remain. The full `results/sikh381/RETROSPECTIVE381.md` prior ten-cycle evidence was read at this transition. For the bounded active packet, `carry381` may select lines3–9, which preserve the audience-visible failure and accepted-master constraint; the omitted historical cycle table is still preserved at lines10–24, the canonical task ledger and the unchanged source file. This explicitly reviewed excerpt change frees room for the Director's new25-cycle authorization without dropping a required source or silently truncating core rules. The full source remains a bound source and is available whenever detailed history is relevant.

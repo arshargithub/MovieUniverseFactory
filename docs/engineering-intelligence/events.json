@@ -3081,6 +3081,56 @@
       ],
       "engineering_subscription_usage": null,
       "engineering_cost_usd": null
+    },
+    {
+      "event_id": "horse416-terra-resume-20261028",
+      "event_type": "model_switch",
+      "recorded_date": "2026-10-28",
+      "reported_model": "gpt-6.1-terra",
+      "reported_reasoning_effort": null,
+      "runtime_verified": true,
+      "attribution": "Director explicitly switched chat to Terra 6.1; current runtime identifies gpt-6.1-terra. Previous Sol6.1 High was project default and not independently verified for every earlier turn.",
+      "scope": "Continue existing horse416 nano-motion, within remaining original grant; not a general workflow policy change.",
+      "outcome": "In progress; no speed or quality comparison established.",
+      "evidence": [
+        "results/horse416/TERRA_RESUME.md",
+        "results/horse416/c284/apply-run.json"
+      ],
+      "engineering_subscription_usage": null,
+      "engineering_cost_usd": null
+    },
+    {
+      "event_id": "horse417-sol-resume-20261029",
+      "event_type": "model_switch",
+      "recorded_date": "2026-10-29",
+      "reported_model": "gpt-6.1-sol",
+      "reported_reasoning_effort": "high",
+      "runtime_verified": true,
+      "attribution": "Director reports switching main chat to Sol6.1 High; current runtime identifies Sol6.1. No separate runtime call.",
+      "scope": "Existing chronological original-horse task, remaining allowance through315. Internal recovery and source qualification before corrections.",
+      "outcome": "In progress. No comparative model performance or savings claim.",
+      "evidence": [
+        "results/horse417/DIRECTOR.md"
+      ],
+      "engineering_subscription_usage": null,
+      "engineering_cost_usd": null
+    },
+    {
+      "event_id": "horse417-sol-outcome-20261029",
+      "event_type": "engineering_outcome",
+      "recorded_date": "2026-10-29",
+      "reported_model": "gpt-6.1-sol",
+      "reported_reasoning_effort": "high",
+      "runtime_verified": true,
+      "attribution": "Director-reported Sol6.1 High; runtime model identifies Sol6.1. Sameagent planning/execution/review, no separateLLM calls.",
+      "scope": "Originalhorse same315grant; actualtarget336..338partialgeometry proofs.",
+      "outcome": "Retainedcentral336/337/338; 308/309/310/311/313failures preserved. Originalprojection localized correctly onlyafteractualsilhouette mapping. Wholehorse remains unqualified; no modelcomparison/savings claim.",
+      "evidence": [
+        "results/horse417/closure/GRANT_SUMMARY.md",
+        "results/horse417/latest-proof.json"
+      ],
+      "engineering_subscription_usage": null,
+      "engineering_cost_usd": null
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",

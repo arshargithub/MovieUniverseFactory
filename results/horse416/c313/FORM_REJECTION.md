@@ -1,0 +1,4 @@
+# Actualtarget rejection
+
+Actual337side improvesfrontledge, but oppositeangle exposes sharperridge/dimple at upperpatchboundary; supportedjunction criterion remains ambiguous/FAIL. No337proofretained. Preserve312qualified336field; changeonly337scalarfalloff to softenboundary beforeadvancing. Actualfrontobservationtimingcorrection recorded separately; allimagesreviewedbeforethisfailuredecision.
+No retainedpose-form or continuousmotionproof. Retain failedcandidate and originalgrant/history.

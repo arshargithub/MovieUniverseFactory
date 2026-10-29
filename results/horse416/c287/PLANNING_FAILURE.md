@@ -1,0 +1,1 @@
+Pre-dispatch semantic review caught stale hypothesis: brief still describes shoulder-angle control while recipe changes pectoral motion. No worker launched. Retain as charged planning failure and rebuild matching current method rather than bypassing the challenge.
