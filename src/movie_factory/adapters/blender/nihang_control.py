@@ -39,8 +39,17 @@ def warhorse_module():
     return module
 
 
+def coverage424_module():
+    import importlib.util
+    spec=importlib.util.spec_from_file_location('mf_coverage424',Path(__file__).with_name('shot_camera424.py'))
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module
+
+
 def validate(recipe):
+    module424=coverage424_module();COVERAGE424=module424.VIEWS;frame_allowed=module424.frame_allowed
+    coverage=isinstance(recipe,dict) and recipe.get('view') in COVERAGE424
     fields={'operation', 'frame', 'width', 'height', 'samples'}
+    if coverage and recipe.get('operation')=='nihang_save':fields.add('view')
     if isinstance(recipe,dict) and recipe.get('operation')=='nihang_frames':
         fields.add('frames')
         if 'view' in recipe:fields.add('view')
@@ -49,21 +58,23 @@ def validate(recipe):
     if recipe['operation'] not in {'nihang_save', 'nihang_render', 'nihang_rig_inspect','nihang_cast_inspect','nihang_frames'}:
         raise ValueError('NIHANG_OPERATION')
     for key, lo, hi in [('frame', 252, 441), ('width', 64, 1080), ('height', 64, 1920), ('samples', 1, 32)]:
-        if type(recipe[key]) is not int or not lo <= recipe[key] <= hi:
+        if type(recipe[key]) is not int or not ((key=='frame' and coverage and frame_allowed(recipe['view'],recipe[key])) or (not (key=='frame' and coverage) and lo <= recipe[key] <= hi)):
             raise ValueError('NIHANG_RECIPE_BOUND:' + key)
     if recipe['operation']=='nihang_frames':
-        if not isinstance(recipe.get('view','production'),str) or recipe.get('view','production') not in ({'horse_form_front374','horse_form_side374','horse_form_reverse374','horse_reverse371','horse_phase367','horse_side367','flag363','flag363_reverse','production','horse_chest','horse_chest_side','horse_chest_no_corrective','horse_chest_side_no_corrective','leader_right_contact','leader_left_contact','horse_head','horse_head_reverse','leader_front','leader_reverse','leader_contact','leader_anatomy','leader_face','leader_face_left','leader_face_right','leader_face_profile','crowd_front','crowd_reverse','neutral_front','neutral_back','neutral_side'} | ANATOMY_VIEWS | WARHORSE_VIEWS | WARHORSE384_VIEWS | ANATOMY386_VIEWS | {'abhay_front402','abhay_side402','abhay_oblique402'}):
+        if not isinstance(recipe.get('view','production'),str) or recipe.get('view','production') not in ({'horse_form_front374','horse_form_side374','horse_form_reverse374','horse_reverse371','horse_phase367','horse_side367','flag363','flag363_reverse','production','horse_chest','horse_chest_side','horse_chest_no_corrective','horse_chest_side_no_corrective','leader_right_contact','leader_left_contact','horse_head','horse_head_reverse','leader_front','leader_reverse','leader_contact','leader_anatomy','leader_face','leader_face_left','leader_face_right','leader_face_profile','crowd_front','crowd_reverse','neutral_front','neutral_back','neutral_side'} | ANATOMY_VIEWS | WARHORSE_VIEWS | WARHORSE384_VIEWS | ANATOMY386_VIEWS | {'abhay_front402','abhay_side402','abhay_oblique402'} | COVERAGE424):
             raise ValueError('NIHANG_DIAGNOSTIC_VIEW')
         frames=recipe['frames']
         if (not isinstance(frames,list) or not 1<=len(frames)<=16 or
-                any(type(f) is not int or not 252<=f<=441 for f in frames) or
+                any(type(f) is not int or not (frame_allowed(recipe['view'],f) if coverage else 252<=f<=441) for f in frames) or
                 len(set(frames))!=len(frames) or recipe['frame'] not in frames):
             raise ValueError('NIHANG_FRAME_SET')
     return recipe
 
 
 def diagnostic_camera(bpy,view):
-    """Temporary evidence camera only. No production-camera key edits or save."""
+    """Named evidence/coverage camera; never edits actor or source camera keys."""
+    if view.startswith('shot424_'):
+        return coverage424_module().camera(bpy,view)
     from mathutils import Vector
     if view in {'abhay_front402','abhay_side402','abhay_oblique402'}:
         return horse402_module().camera(bpy,view)
@@ -554,13 +565,15 @@ def run(out, job):
         artifacts.append('scene.blend')
     else:
         scene = bpy.context.scene
-        scene.render.engine = 'CYCLES'
+        coverage424=recipe.get('view','').startswith('shot424_')
+        scene.render.engine = 'BLENDER_EEVEE' if coverage424 else 'CYCLES'
+        if coverage424:scene.eevee.taa_render_samples=recipe['samples']
         scene.cycles.device = 'CPU'
         scene.cycles.samples = recipe['samples']
         scene.cycles.seed = 333
         # Reuse static render data within this serial chunk. This is not a new
         # render style; repeated327 image controls must still match exactly.
-        scene.render.use_persistent_data = True
+        scene.render.use_persistent_data = not coverage424
         scene.render.resolution_x = recipe['width']
         scene.render.resolution_y = recipe['height']
         scene.render.resolution_percentage = 100
@@ -575,6 +588,9 @@ def run(out, job):
             filename='frame.png' if frame==recipe['frame'] else f'frame-{frame:04d}.png'
             scene.render.filepath = str(out / filename)
             camera_matrix=[[float(v) for v in row] for row in scene.camera.matrix_world]
+            coverage_landmarks=None
+            if coverage424:
+                coverage_landmarks=coverage424_module().landmarks(bpy,scene.camera)
             try:bpy.ops.render.render(write_still=True)
             finally:
                 scene.camera=original_camera
@@ -590,6 +606,7 @@ def run(out, job):
                             data=ob.data;bpy.data.objects.remove(ob,do_unlink=True);bpy.data.lights.remove(data)
             manifest.append({'frame':frame,'file':filename,'sha256':digest_file(out/filename),
                              'view':view,'camera_matrix':camera_matrix})
+            if coverage_landmarks is not None:manifest[-1]['coverage424']=coverage_landmarks
             if view in ANATOMY_VIEWS:
                 manifest[-1]['anatomy']=anatomy_inventory(bpy)
                 for ob in list(bpy.data.objects):
