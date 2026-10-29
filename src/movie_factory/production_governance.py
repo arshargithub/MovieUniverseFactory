@@ -405,8 +405,14 @@ def amend_task_allocation(root, con, state, ident, data):
                 state['task']+':'+str(state['cycle']) not in s['cycles'])
         if unused:available+=1
     need(data['allocation']-p['spent']<=available, 'TASK_ALLOCATION_NO_NEW_ALLOWANCE')
-    siblings=sum(x['remaining_allocation'] for k,x in s['tasks'].items() if k!=state['task'] and x['node']==t['node'])
-    need(siblings+data['allocation']<=s['nodes'][t['node']]['limit'], 'TASK_ALLOCATION_OVER_FAMILY')
+    # Task allocations are cumulative across a rebind; historical reservations
+    # remain charged to their original family. Only unspent commitments consume
+    # the destination family's remaining budget. Never refund task/global spend.
+    siblings=sum(max(0,x['remaining_allocation']-task_progress(s,k)['spent'])
+                 for k,x in s['tasks'].items() if k!=state['task'] and x['node']==t['node'])
+    family_spent=sum(c['node'] in descendants(s,t['node']) for c in s['cycles'].values())
+    need(siblings+data['allocation']-p['spent']<=s['nodes'][t['node']]['limit']-family_spent,
+         'TASK_ALLOCATION_OVER_FAMILY')
     return append(con,ident,'task_allocation',data)
 
 

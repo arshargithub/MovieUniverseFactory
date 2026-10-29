@@ -272,3 +272,22 @@ def test_last_new_extension_slot_is_counted_only_while_unreserved(ledger):
     # No second amendment can mint an additional correction.
     approval.update(old_allocation=3,new_allocation=4);(root/'two.json').write_text(json.dumps(approval));d.update(allocation=4,authority=bind(root,'two.json'))
     with pytest.raises(wf.Blocked,match='NO_NEW_ALLOWANCE'):g.amend_task_allocation(root,c,st,'two',d)
+
+
+def test_rebound_task_keeps_spend_without_double_reserving_old_family(ledger):
+ root,c,a=ledger
+ fail_cycles(c,0,2)
+ g.define_node(root,c,'destination',dict(id='destination',kind='family',parent='c',limit=0,purpose='same capability scoped continuation',authority=a))
+ # Source family reservations retain the two spent cycles; destination gets2.
+ g.append(c,'synthetic-limit-source','node_limit',dict(node='f',limit=98))
+ g.append(c,'synthetic-limit-destination','node_limit',dict(node='destination',limit=2))
+ g.rebind(root,c,state(),'move',dict(task='t',node='destination',authority=a))
+ def grant(total,eid):
+  value=dict(decision='approve_task_allocation',task='t',old_allocation=100,new_allocation=total,human_source=a)
+  p=root/(eid+'.json');p.write_text(json.dumps(value));return dict(task='t',allocation=total,authority=bind(root,p.name))
+ g.amend_task_allocation(root,c,state(cycle=2,limit=10),'ok',grant(4,'ok'))
+ s=g.snapshot(c);assert g.task_progress(s,'t')['spent']==2 and g.task_progress(s,'t')['remaining']==2
+ assert sum(x['node']=='f' for x in s['cycles'].values())==2
+ bad=dict(decision='approve_task_allocation',task='t',old_allocation=4,new_allocation=5,human_source=a)
+ (root/'bad.json').write_text(json.dumps(bad))
+ with pytest.raises(wf.Blocked,match='OVER_FAMILY'):g.amend_task_allocation(root,c,state(cycle=2,limit=10),'bad',dict(task='t',allocation=5,authority=bind(root,'bad.json')))

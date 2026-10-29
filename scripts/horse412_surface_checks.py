@@ -1,0 +1,13 @@
+"""Outer diagnostic on actual native emitted cages; not an anatomy scorer."""
+from pathlib import Path
+import json,sys,numpy as np
+from movie_factory.adapters.blender.anatomy_bind386 import crossing_pairs
+r=Path(__file__).resolve().parents[1];native=Path(sys.argv[1]);z=np.load(r/native/'manual412.npz');src=np.load(r/'.runtime/factory-native/horse412-c271-source/forward412.npz');case=json.loads((r/native/'manual412.json').read_text())['case'];target=case.get('target_frame',336);faces=src['triangles'];edges=src['edges'];mask=np.zeros(22514,bool);mask[z['ids']]=True;affected=mask[faces].any(1);selected=mask[edges].any(1);e=edges[selected];rows=[]
+for i,time in enumerate(z['times']):
+ if not target-3<=time<=target+3:continue
+ a=z['before'][i];b=z['after'][i];old=crossing_pairs(a,faces,affected);new=crossing_pairs(b,faces,affected);la=np.linalg.norm(a[e[:,1]]-a[e[:,0]],axis=1);lb=np.linalg.norm(b[e[:,1]]-b[e[:,0]],axis=1);ratio=lb/np.maximum(la,1e-9);aa=a[faces[affected]];bb=b[faces[affected]];na=np.cross(aa[:,1]-aa[:,0],aa[:,2]-aa[:,0]);nb=np.cross(bb[:,1]-bb[:,0],bb[:,2]-bb[:,0]);an=np.linalg.norm(na,axis=1);bn=np.linalg.norm(nb,axis=1);valid=an>1e-8;area=bn[valid]/an[valid];dot=np.einsum('ni,ni->n',na[valid],nb[valid])/np.maximum(an[valid]*bn[valid],1e-12);turn=np.degrees(np.arccos(np.clip(dot,-1,1)));rows.append(dict(min_area_ratio=float(area.min()),max_normal_turn_degrees=float(turn.max()),frame=float(time),old_crossings=len(old),new_crossings=len(new),introduced_crossings=len(new-old),new_pairs=[list(x) for x in sorted(new-old)[:12]],min_edge_ratio=float(ratio.min()),max_edge_ratio=float(ratio.max())))
+before=z['before'];after=z['after'];t=z['times'];prefix=t<=335;outside=~mask;d=after-before;out=dict(native=str(native),scope='Actualcage numericblast-radius only. Native subdivision/views and Director AV remain mandatory.',rows=rows,prefix_max_delta_m=float(abs(d[prefix]).max()),outside_mask_max_delta_m=float(abs(d[:,outside]).max()),largest_delta_m=float(np.linalg.norm(d,axis=2).max()),introduced_crossings=max(x['introduced_crossings'] for x in rows),future_unqualified=[target+1 if 'target_frame' in case else 340,367]);
+if case.get('previous_cages'):
+ q=r/case['previous_cages']['path'];import hashlib
+ assert hashlib.sha256(q.read_bytes()).hexdigest()==case['previous_cages']['sha256'];old=np.load(q);assert np.array_equal(old['times'],t);prior=t<=case['previous_frontier'];out['previous_qualified_prefix_delta_m']=float(abs(after[prior]-old['after'][prior]).max());assert out['previous_qualified_prefix_delta_m']<3e-6
+dest=r/'results/horse412'/f'c{sys.argv[2]}'/'surface-checks.json';dest.write_text(json.dumps(out,indent=2)+'\n');print(json.dumps({k:v for k,v in out.items() if k!='rows'},indent=2))

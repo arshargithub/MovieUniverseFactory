@@ -202,7 +202,13 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
     # need reviewed integration. Raw numeric controls are not an art proof.
     if kinds == {'abhay_import402'}:
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'SOURCE_IMPORT_IS_TRANSPORT_ONLY')
-    elif kinds == {'mounted_causal409_export'}:
+    elif kinds == {'mounted_anatomy386_clay'}:
+        need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CLAY412_DIAGNOSTIC_ONLY')
+    elif kinds == {'mounted_manual412_field','mounted_anatomy386_clay'}:
+        need(op['class']=='target' and set(op['requires'])<= {'transport'} and op['produces']==['transport'], 'CLAY412_UNQUALIFIED_MANUAL_TARGET_ONLY')
+    elif kinds == {'mounted_manual412_field'}:
+        need(op['class']=='target' and set(op['requires'])<= {'transport'} and op['produces']==['transport'], 'MANUAL412_UNQUALIFIED_TARGET_ONLY')
+    elif kinds in ({'mounted_causal409_export'},{'mounted_forward412_inspect'}):
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CAUSAL_EXPORT_IS_TRANSPORT_ONLY')
     elif 'mounted_horse_cache376' in kinds:
         need(op['class'] == 'cache' and 'pose_form' in op['requires'], 'ACTUAL_CACHE_REQUIRES_POSE_PROOF')

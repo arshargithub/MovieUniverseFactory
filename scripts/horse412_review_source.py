@@ -1,0 +1,8 @@
+from pathlib import Path
+import json,sys
+from movie_factory import production_workflow as w,production_knowledge as p
+from movie_factory.native_admission import Bridge
+r=Path(__file__).resolve().parents[1];c=w.Controller(r,'.runtime/factory-entry.sqlite3');t='sikh335-supporting-appearance';s=c.state(t);br=Bridge(c);name=sys.argv[1];run=br.runs(s)[name]
+text={'side':'Actual333..341native sideframes inspected together and whole335/339individually: no projecting shelf at335; crease sharpens336, ledge obvious337..340. This locates the target, does not pass the source form.','front':'Actual333,337,340front frames inspected: lower chest into paired forelimb roots must retain supporting volume. No correction or formpass.','reverse':'Actual333,337,340opposite frames inspected: compare both roots and contour, not side-only silhouette. No correction or formpass.'}[name]
+v=dict(verdict='PASS',observation=text,comparison='Exactoriginal80source and actual chronological cage data; existing physical references are form cues, no donor anatomy or pixelmatching.',open_defects=[],evidence=run['artifacts'],run_digest=p.digest(run),cycle_disposition=dict(category='causal_control_only',observation='Unchanged source diagnostic only; shelf remains failing production art, transport success is not progress.'),proof_kinds397=['transport'],requirement_outcomes={x['id']:dict(status='PASS' if x['id']=='preservation' else 'NOT_TESTED',observation='Source transport only; all production form/wholebeat/AV criteria remain unqualified.') for x in s['brief']['requirements']})
+br.record_review(t,name,v);o=r/f'results/horse412/c{s["cycle"]}/{name}-review.json';o.write_text(json.dumps(v,indent=2)+'\n');print(name,'source review recorded')

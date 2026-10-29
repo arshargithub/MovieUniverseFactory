@@ -299,6 +299,12 @@ class Bridge:
         from . import production_contracts as pc
         pc.native_review(state, step, run, verdict)
         require(all(b in verdict['evidence'].values() for b in run['artifacts'].values()), 'REVIEW_MUST_INSPECT_ACTUAL_OUTPUT')
+        proof_artifacts = run['artifacts']
+        if subproof_uses_dependencies(run, verdict.get('subproofs397', [])):
+            previous=self.runs(state)
+            proof_artifacts=subproof_artifacts(state,step,run,previous)
+            for dep in rows(state['planning_artifacts']['STRATEGIZING']['steps'])[step]['depends_on']:
+                self.qualified(previous[dep])
         with self.c.transaction() as con:
             old = con.execute('SELECT record FROM native_reviews WHERE run=?',(run['id'],)).fetchone()
             if old:
@@ -317,8 +323,8 @@ class Bridge:
                 gov.capture_outcomes(con,state,outcomes,'native-feature:'+run['id'])
             for index, sub in enumerate(verdict.get('subproofs397', [])):
                 require(verdict['verdict']=='PASS' and not verdict['open_defects'], 'FAILED_SUBPROOF397')
-                candidate = {'version':run['id'],'artifacts':run['artifacts']}
-                require(all(e['binding'] in run['artifacts'].values() for e in sub['evidence'].values()),
+                candidate = {'version':run['id'],'artifacts':proof_artifacts}
+                require(all(e['binding'] in proof_artifacts.values() for e in sub['evidence'].values()),
                         'SUBPROOF_NOT_NATIVE_OUTPUT397')
                 bad, missing, features = pc.review(self.c.root,state['brief'],candidate,sub,subset=sub['criteria'])
                 require(not bad and not missing and sub['feature'] in features, 'SUBPROOF_NOT_QUALIFIED397')
@@ -331,9 +337,36 @@ class Bridge:
                     dict(id=run['id']+':'+str(index),task=task,cycle=state['cycle'],feature=sub['feature'],
                          validated_contract=pk.digest(state['brief']['production_contract397']),
                          conditions=dict(sub['conditions'],proof_kind=sub['proof_kind'], **child_conditions),
-                         evidence={**run['artifacts'],'source_native':run['parent'],
+                         evidence={**proof_artifacts,'source_native':run['parent'],
                                    **{k:e['binding'] for k,e in sub['evidence'].items()}}))
         return verdict
+
+
+def subproof_uses_dependencies(run, subproofs):
+    """Keep legacy single-output candidate identity unless other views are cited.
+
+    External bindings still must pass the explicit same-candidate dependency
+    checks below; this predicate grants no extra evidence authority.
+    """
+    own = list(run['artifacts'].values())
+    return any(e['binding'] not in own for sub in subproofs
+               for e in sub['evidence'].values())
+
+
+def subproof_artifacts(state, step, run, previous):
+    """Only explicit same-candidate dependencies may supply multi-view proof."""
+    steps=rows(state['planning_artifacts']['STRATEGIZING']['steps'])
+    evidence=dict(run['artifacts'])
+    for dep in steps[step]['depends_on']:
+        require(dep in previous, 'SUBPROOF_DEPENDENCY_MISSING397')
+        other=previous[dep]
+        require(all(other.get(k)==run.get(k) for k in ('task','cycle','fingerprint')),
+                'SUBPROOF_DEPENDENCY_LINEAGE397')
+        require(other.get('status')=='RETURNED', 'SUBPROOF_DEPENDENCY_FAILED397')
+        same=(other['artifacts']['native']==run['parent'] if 'native' in other.get('artifacts',{}) else other.get('parent')==run['parent'])
+        require(same, 'SUBPROOF_DIFFERENT_CANDIDATE397')
+        evidence.update({dep+':'+k:v for k,v in other['artifacts'].items()})
+    return evidence
 
 
 def review_observations(requirements, brief_requirements, verdict, status):
