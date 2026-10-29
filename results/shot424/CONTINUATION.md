@@ -1,34 +1,23 @@
-#424 live continuation (not completion)
+#424 completed-media continuation
 
-Latest Director: execute423 camera-continuity proposal,10 cycles. Original task `sikh335-supporting-appearance` now323/325; camera-only family. Original horse action80/body/tail, Pashtun and music frozen. No new spend/cloud/upload/model switch. Tail remains parked.
+The camera-continuity deliverable is rendered, assembled and checked. Do NOT rerun native renders or resubmit the builder. All sessions have completed.
 
-All native work uses canonical Controller/Bridge and reviewed `shot_camera424.py`. Use OS-escalated `exec_command` for the admitted Python orchestrator because sandbox Metal startup crashes. Never launch raw Blender.
+Director authority: ten camera-only slots316–325 on original `sikh335-supporting-appearance`; eight used through323. Two unspent slots are camera-only, not tail permission. Original80 motion/body/tail, Pashtun and sound remain preserved. No new spend/cloud/upload/model change. Tail remains plan-only until separate finite authority.
 
-Current native plan is admitted at323. Leader proof reviewed, full torch/horse/spear/crest/sky and339 visibility passed within accepted80 appearance. Actual323 proof has tiny RGB differences from322; premature byte-identity prose corrected in `RENDER_REPETITION_CORRECTION.json` and canonical outcome. Do not repeat the byte-identity claim.
+Review these exact outputs via `DIRECTOR_AV_QUEUE.json`:
+- `.runtime/art-direction/sikh424-continuity/sikh-continuity-with-music.mp4` (29.458333s)
+- `.runtime/art-direction/sikh424-continuity/pashtun-sikh-continuity-with-music.mp4` (49.458333s)
 
-Running sessions at last update:
-- unified exec35222: `scripts/shot424_finish_batch.py leader` — serial leader294..367 chunks; no automatic visual reviews.
-- unified exec50041: `scripts/shot424_after_leader.py` — waits for all leader chunks RETURNED, then saves/technically reviews approach-source and renders approach-proof. Stops for actual image review.
+All117 changed camera frames and encoded boundaries inspected.590 Sikh source frames and480 Pashtun frames reused. Protected Pashtun picture, joined Sikh picture and both cuts' decoded audio verified exact under `reuse-proof.json`.155 actual native rendered outputs include controls/repeats.52 focused tests passed. Knowledge gate ready_for_review, not artistic approval.
 
-Already visually reviewed dense chunks294,309,324 with `shot424_review.py`. Pending339 and354 as they return. Generate/view every dense-frame sheet with `shot424_sheet.py leader-finish-N`; compare key high-res339 with approved original80 if needed. Then record actual scoped observation using `shot424_review.py NAME NOTE`.
+Canonical task is **REVIEWING**,323/325. Builder was submitted, and `wf.review_result` validates the complete scoped internal review with no agent-check failures/missing evidence and Director AV pending. The formal reviewer packet exceeds the existing64KB cap (209 native artifact bindings); it was NOT bypassed, truncated or falsely closed. Explicit313 manual AV queue is used, with `TECHNICAL_REVIEW_LIMIT.json`. Preserve completed media while resolving review transport. Do not infer native or release acceptance from the manual queue.
 
-After approach-proof returns, inspect all84/96/108 actual images; qualify with `shot424_pose_review.py approach-proof NOTE`; then `shot424_finish_batch.py approach`. Save/review bridge-source, render bridge-proof; inspect276/283/293, qualify with pose_review; then finish_batch bridge. One heavy worker at a time; don't overlap encoding with native renders. Recipes/steps already admitted; no additional cycle required. Finished rendered chunks need actual frame review before use.
+Next: Director camera playback verdict; candidate-preserving, lossless review-artifact transport repair if needed, without any native rerender or cap increase by inference; then separately authorized tail-only work with natural attachment/follow-through through the accepted full rear and this framing. Principal proxy, leader/crowd/spear/flag finish and release remain separate.
 
-All scripts use project.venv and cwd root. `shot424_dispatch.py STEP` chooses exact admitted source/parent and recipe. Max16 frames per job,600s; existing finish chunks take about5–9minutes and fit the bound. No routine director handoff.
+Current camera code: `shot_camera424.py`, closed source-bound `camera-case.json`, canonical Bridge. Original image approvals only scope the stated action/views. Actual323 EEVEE proof differs from322 by tiny RGB levels; the premature byte-identity statement was corrected and retained. Do not repeat it.
 
-After ALL native steps RETURNED and reviewed, run:
-- `.venv/bin/python scripts/shot424_assemble.py`
-- `.venv/bin/python scripts/shot424_verify.py`
-These replace only117 frames (approach84..108, bridge276..293, leader294..367) in the707-frame Sikh cut, reusing590 others and original422 audio. Pashtun480 frames copied unchanged; joined1187 frames. No new action timing or music.
+Operating episode camera424 closed YELLOW/manual AV. Canonical native occupancy3892.94s across36 jobs (34 returned); worker elapsed3800.65s. Outer engagement7099.67s includes render waiting, not measured reasoning time; no adding overlapping jobs. Exact active/wait partition and engineering tokens/cost unknown; bootstrap/final receipt gaps disclosed. `OPERATING_CLOSEOUT.json` and append-only corrected `operating-events.json` retain evidence.
 
-View `results/shot424/encoded-review.jpg`, inspect actual encoded boundaries/source/time, then complete knowledge-review+gate and manual313 Director AV queue. `shot424_closeout.py` is prepared but MUST only run after actual review and all outputs; it submits native builder and scoped review to READY_FOR_DIRECTOR_AV. It may need normal schema/packet corrections, never fake a pass or waive rules. Original task/counters/history retained. The native candidate has exact Bridge artifacts; encoded media bound separately in review/queue. No release approval.
+Local implementation commits f402c6a4/d818dba2 and records5f38cbaf exist; final receipts follow separately. No push/S3 protection claim. AWS parked. Unrelated working-tree files preserved.
 
-Output targets:
-`.runtime/art-direction/sikh424-continuity/sikh-continuity-with-music.mp4`
-`.runtime/art-direction/sikh424-continuity/pashtun-sikh-continuity-with-music.mp4`
-
-Before final: persist424 status/exchange/current state and lessons AFTER native closeout to avoid stale input bindings during renders; finish operating `shot424-main` interval (SERIES01-NIHANG,camera424), export measurements, scoped local commits separately. AWS remains parked; no push/S3 claim. Implementation commit f402c6a4 exists; later helper/doc additions not yet committed. Preserve unrelated dirty files.
-
-Final deliver both clips, concise camera-only outcome, rearing/music untouched, tail next. Director full-speed AV pending. No new review question for algorithms.8/10 slots used through323;2 unspent remain camera-only, not tail authority.
-
-Memory used earlier: MEMORY.md1–3, rollout01a0ac1e-959c-7900-9fa6-f185accfeeae. Append required memory citation block last in final.
+Memory used earlier: MEMORY.md1–3; rollout01a0ac1e-959c-7900-9fa6-f185accfeeae. Required citation block remains last in final.
