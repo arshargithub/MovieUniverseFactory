@@ -3,7 +3,7 @@ import hashlib,json
 from pathlib import Path
 import numpy as np
 SOURCE=('.runtime/factory-native/sikh373-motion-c80-contact/scene.blend','204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44')
-CASE=('results/horse412/cases/nano336-smooth-final.json','26eb10e779611b1b416edd173d6e5d58cedbd8f0443326b5847456c56036b79a')
+CASE=('results/horse417/cases/c315.json','23083c318b122ddcf804a9986cd6668ac96af1d95d5db3c7f31942aca0e3ea80')
 
 def validate(e):
  if not isinstance(e,dict) or set(e)!={'kind','target','mode'} or e['kind']!='mounted_manual412_field' or e['target']!='horse' or e['mode'] not in ['zero','apply']:raise ValueError('MANUAL412_FIELDS')

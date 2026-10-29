@@ -122,6 +122,13 @@ def validate(recipe):
             for key, lo, hi in [('pitch',-1.1,-.3),('hip_back',-.2,.4),('hip_drop',0,.45),('neck_pitch',-.4,.8),('poll_pitch',0,1.2)]:
                 if type(edit[key]) not in (int,float) or not math.isfinite(edit[key]) or not lo<=edit[key]<=hi:
                     raise ValueError('PATCH_SUPPORT_BOUND:'+key)
+        elif kind == 'mounted_pivot416':
+            import importlib.util
+            spec=importlib.util.spec_from_file_location('mf_pivot416',Path(__file__).with_name('horse_pivot416.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+            m.validate(edit)
+        elif kind == 'mounted_original_material417':
+            import importlib.util
+            spec=importlib.util.spec_from_file_location('mf_material417_validate',Path(__file__).with_name('original_material417.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);m.validate(edit)
         elif kind == 'mounted_manual412_field':
             import importlib.util
             spec=importlib.util.spec_from_file_location('mf_manual412_validate',Path(__file__).with_name('horse_manual412.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);m.validate(edit)
@@ -162,7 +169,7 @@ def apply(bpy, recipe,diagnostic_dir=None):
     # named derivative; it cannot overwrite an accepted existing object.
     names = set()
     for edit in recipe['edits']:
-        if edit['kind'] in {'mounted_causal409_export','mounted_forward412_inspect','mounted_manual412_field'}:
+        if edit['kind'] in {'mounted_causal409_export','mounted_forward412_inspect','mounted_manual412_field','mounted_pivot416','mounted_original_material417'}:
             if bpy.data.objects.get('horse') is None or bpy.data.objects.get('horse.rig') is None:raise ValueError('CAUSAL409_OWNERS')
         elif edit['kind'] in {'mounted_anatomy389_contour','mounted_anatomy389_skinning','mounted_anatomy387_owner_target','mounted_anatomy388_corrective_control','mounted_upperarm387_rigid','mounted_anatomy387_static_control','mounted_anatomy387_static_target','mounted_articulation387_calibrated','mounted_articulation387','mounted_anatomy386_export','mounted_anatomy386_target','mounted_anatomy386_reference','mounted_anatomy386_clay','mounted_anatomy386_raw_control','mounted_anatomy386_rest','mounted_anatomy386_form','mounted_anatomy386_pectoral','mounted_anatomy386_connected','mounted_anatomy386_weights','mounted_anatomy386_weights_core','mounted_anatomy386_bind_preserve','mounted_anatomy386_bind_core','mounted_anatomy386_rigid_support','mounted_anatomy386_dominant_support','mounted_anatomy386_muscle_contract','mounted_forequarter381','mounted_forequarter381_donor_inspect','mounted_forequarter381_data','mounted_horse_chest380','mounted_horse_chest380_coat','mounted_horse_chest379','mounted_horseform374_inspect','mounted_horseform374_sculpt','mounted_horseform374_contact','mounted_horse_deform375_inspect','mounted_horse_deform375_weights','mounted_horse_corrective375','mounted_horse_pose376_inspect','mounted_horse_pose376_correct','mounted_horse_multiform376','mounted_horse_cache376'}:
             if bpy.data.objects.get('horse') is None:raise ValueError('FORM374_SOURCE_OWNER')
@@ -199,6 +206,13 @@ def apply(bpy, recipe,diagnostic_dir=None):
             import importlib.util
             spec=importlib.util.spec_from_file_location('mf_warhorse384',Path(__file__).with_name('warhorse384.py'));module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
             support_evidence.append({'warhorse384':module.run(bpy,diagnostic_dir,edit)})
+        elif edit['kind']=='mounted_pivot416':
+            import importlib.util
+            spec=importlib.util.spec_from_file_location('mf_pivot416',Path(__file__).with_name('horse_pivot416.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+            support_evidence.append({'pivot416':m.run(bpy,diagnostic_dir,edit)})
+        elif edit['kind']=='mounted_original_material417':
+            import importlib.util
+            spec=importlib.util.spec_from_file_location('mf_material417',Path(__file__).with_name('original_material417.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);support_evidence.append({'material417':m.run(bpy,diagnostic_dir,edit)})
         elif edit['kind']=='mounted_manual412_field':
             import importlib.util
             spec=importlib.util.spec_from_file_location('mf_manual412',Path(__file__).with_name('horse_manual412.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);support_evidence.append({'manual412':m.run(bpy,diagnostic_dir,edit)})

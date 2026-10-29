@@ -202,8 +202,14 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
     # need reviewed integration. Raw numeric controls are not an art proof.
     if kinds == {'abhay_import402'}:
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'SOURCE_IMPORT_IS_TRANSPORT_ONLY')
+    elif kinds == {'mounted_original_material417'}:
+        need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'MATERIAL417_CONTROL_ONLY')
+    elif kinds == {'mounted_manual412_field','mounted_original_material417'}:
+        need(op['class']=='target' and set(op['requires'])<= {'transport'} and op['produces']==['transport'], 'MATERIAL417_MANUAL_TARGET_ONLY')
     elif kinds == {'mounted_anatomy386_clay'}:
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CLAY412_DIAGNOSTIC_ONLY')
+    elif kinds in ({'mounted_pivot416'},{'mounted_pivot416','mounted_anatomy386_clay'}):
+        need(op['class']=='target' and set(op['requires']) <= {'transport'} and op['produces']==['transport'], 'PIVOT416_DIAGNOSTIC_TARGET')
     elif kinds == {'mounted_manual412_field','mounted_anatomy386_clay'}:
         need(op['class']=='target' and set(op['requires'])<= {'transport'} and op['produces']==['transport'], 'CLAY412_UNQUALIFIED_MANUAL_TARGET_ONLY')
     elif kinds == {'mounted_manual412_field'}:

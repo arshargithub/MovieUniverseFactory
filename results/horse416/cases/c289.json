@@ -1,0 +1,36 @@
+{
+  "id": "pectoral-motion-negative8-zero-boundaries",
+  "target_frame": 336,
+  "previous_frontier": 335,
+  "keys": [
+    {
+      "frame": 335,
+      "L": 0,
+      "R": 0
+    },
+    {
+      "frame": 335.5,
+      "L": -4,
+      "R": 0
+    },
+    {
+      "frame": 336,
+      "L": -8,
+      "R": 0
+    },
+    {
+      "frame": 336.5,
+      "L": -4,
+      "R": 0
+    },
+    {
+      "frame": 337,
+      "L": 0,
+      "R": 0
+    }
+  ],
+  "hypothesis": "Shoulder-angle change may reduce crease; do not assume its causal sufficiency.",
+  "scope": "Onlyframe336FK L upperarm; other originalframes unchanged; source mesh and weights frozen.",
+  "control": "breast_rotation",
+  "axis": "X"
+}

@@ -1,0 +1,9 @@
+"""One distinct causal split: primary near-side chest versus asymmetric folded arm."""
+from pathlib import Path
+import json,numpy as np
+from movie_factory.adapters.blender.anatomy_bind386 import crossing_pairs
+r=Path(__file__).resolve().parents[1];z=np.load(r/'.runtime/factory-native/horse412-c271-source/forward412.npz');c=json.loads((r/'results/horse417/cases/c309.json').read_text());fld=c['fields'][0];ids=np.array(fld['vertex_ids']);v=np.array(fld['vectors_m']);keep=z['basis'][ids,0]>0;ids=ids[keep];v=v[keep];fld.update(vertex_ids=ids.tolist(),vectors_m=v.tolist(),id='near-primary-owned-ledgetuck');c.update(id='primary336-nearside-owned',hypothesis='309newcrossings are exclusively opposite-side. Original left/rightlegfolds differ. Isolate observed+Xprimaryanteriorledge and leave negativeXsource untouched; no bilateralformclaim. Primary437and435retain meaningfulresponse, distalarm frozen.',scope='One near-side336anteriorledge only; oppositefrontledge remains unresolved, checkedfornewregression, not an approved bilateraljunction.',rejected_parent='results/horse417/cases/c309.json',target_side='positiveX');(r/'results/horse417/cases/c310.json').write_text(json.dumps(c,indent=2)+'\n');aff=np.isin(z['triangles'],ids).any(1);rows=[]
+for j,t in enumerate(z['times']):
+ if not 335<=t<=337:continue
+ a=z['posed'][j];b=a.copy();b[ids]+=np.interp(t,[335,336,337],[0,1,0])*v;old=crossing_pairs(a,z['triangles'],aff);new=crossing_pairs(b,z['triangles'],aff);rows.append(dict(frame=float(t),old=len(old),new=len(new),introduced=len(new-old),pairs=[list(p) for p in sorted(new-old)]))
+out=dict(frame=336,vertices=len(ids),min_restX=float(z['basis'][ids,0].min()),max_model_displacement=float(np.linalg.norm(v,axis=1).max()),controls=rows,scope=c['scope']);(r/'results/horse417/proposal310.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps({**out,'controls':[{k:v for k,v in row.items() if k!='pairs'} for row in rows]}))

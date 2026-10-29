@@ -1,0 +1,18 @@
+"""Advance exactly one frame after a canonical actual central-contour proof."""
+from pathlib import Path
+import json,hashlib,numpy as np
+from movie_factory.production_workflow import Controller
+from movie_factory.adapters.blender.anatomy_bind386 import crossing_pairs
+r=Path(__file__).resolve().parents[1];s=Controller(r,'.runtime/factory-entry.sqlite3').state('sikh335-supporting-appearance');n=s['cycle']+1;assert n<=315
+proof=json.loads((r/'results/horse417/latest-proof.json').read_text());prev=int(proof['conditions']['frame']);assert proof['conditions'].get('target_side')=='central-sternal-bilateral', 'WRONG_REGION_PROOF';f=prev+1;assert 337<=f<=339
+q=r/f'results/horse417/cases/c{s["cycle"]}.json';c=json.loads(q.read_text());assert c['target_frame']==prev
+z=np.load(r/'.runtime/factory-native/horse412-c271-source/forward412.npz');template=c['fields'][-1];ids=np.array(template['vertex_ids']);vv=np.array(template['vectors_m']);w=np.linalg.norm(vv,axis=1)/np.linalg.norm(np.array(c['camera_model_vector']));assert w.max()<=1.00001;chord=json.loads((r/'results/horse417/midline-chord-diagnostic.json').read_text())['rows'];base=next(x['projection_px'] for x in chord if x['frame']==336);scale=next(x['projection_px'] for x in chord if x['frame']==f)/base;assert 1<=scale<=2.1
+row=next(x for x in json.loads((r/'.runtime/factory-native/horse412-c279-side/frames.json').read_text()) if x['frame']==f);j=list(z['times']).index(f);M=np.linalg.inv(np.array(row['camera_matrix']))@z['horse_world'][j];direction=np.linalg.solve(M[:3,:3],[.025*scale,.015*scale,0]);v=w[:,None]*direction;c['fields'].append(dict(id=f'central-contour{f}',vertex_ids=ids.tolist(),vectors_m=v.tolist(),knots=[[276,0],[prev,0],[f,1],[f+1,0],[367,0]]));prior=r/f'.runtime/factory-native/horse416-c{s["cycle"]}-apply/manual412.npz';assert prior.exists();c.update(id=f'primary{f}-chronological-central',target_frame=f,previous_frontier=prev,previous_cages=dict(path=str(prior.relative_to(r)),sha256=hashlib.sha256(prior.read_bytes()).hexdigest()),hypothesis=f'Retain exact qualifiedcentral{prev}field. Add one{f}field on sameowned134tissue, camera-calibratedright/up; sourcechordratio{scale:.4f} supplies a startingmanualmagnitude; carry the lastqualifiedscalarfalloff without renormalizing or restoring the failedsharperprofile, not anatomicaltruth. Actualoutline/allviews and frozenprefix decide; no automaticadvance.',scope=f'Centralanterioroutline through{f} only; lateralrootcrease, followingframes, coat andfullmotion unresolved.',camera_target_m=[.025*scale,.015*scale,0],camera_model_vector=direction.tolist(),magnitude_role='Startingmanualestimate from sourcecage chord, actualrenderpositiveform stillmandatory.')
+(r/f'results/horse417/cases/c{n}.json').write_text(json.dumps(c,indent=2)+'\n');mask=np.zeros(22514,bool);mask[ids]=True;aff=mask[z['triangles']].any(1);rows=[]
+for j,t in enumerate(z['times']):
+ if not prev-.5<=t<=f+1:continue
+ a=z['posed'][j];b=a.copy()
+ for field in c['fields']:
+  k=np.array(field['knots']);b[field['vertex_ids']]+=np.interp(t,k[:,0],k[:,1])*np.array(field['vectors_m'])
+ old=crossing_pairs(a,z['triangles'],aff);new=crossing_pairs(b,z['triangles'],aff);rows.append(dict(frame=float(t),old=len(old),new=len(new),introduced=len(new-old),pairs=[list(p) for p in sorted(new-old)]))
+out=dict(frame=f,vertices=len(ids),prior_frame=prev,scale=scale,direction_model_m=direction.tolist(),max_new_vector_m=float(np.linalg.norm(v,axis=1).max()),controls=rows,scope='Single nextframe afteractualproof; no artpass. Oldfields exact, newfieldzero throughpriorframe.');(r/f'results/horse417/proposal{n}.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps({**out,'controls':[{k:v for k,v in row.items() if k!='pairs'} for row in rows]}))
