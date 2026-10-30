@@ -1,0 +1,11 @@
+"""Record actual inspected tail pose evidence; never full-speed approval."""
+import sys,json
+from pathlib import Path
+from movie_factory import production_workflow as wf,production_knowledge as pk
+from movie_factory.native_admission import Bridge
+R=Path.cwd();c=wf.Controller(R,'.runtime/factory-entry.sqlite3');s=c.state('sikh335-supporting-appearance');br=Bridge(c);name=sys.argv[1];note=sys.argv[2];run=br.runs(s)[name];a=run['artifacts'];candidate=dict(version=run['id'],artifacts=a);digest=pk.digest(candidate);e={}
+for k,v in a.items():
+ if k=='frame' or k.startswith('frame_'):e[k]=dict(binding=v,candidate_digest=digest,mode='image',observation=note)
+e['snapshot']=dict(binding=a['snapshot'],candidate_digest=digest,mode='technical',observation='Actual fresh-reopen source/tail/profile state; primary body/rig/action preserved by scoped handler and92-frame controls.')
+criteria=['geography','bridge','leader'];sub=dict(criteria=criteria,feature='continuous-forequarter-form',proof_kind='pose_form',conditions=dict(scope='Tail426 sampled shape/root/pose interfaces only. Legacy capability feature name retained; this does not qualify or repair forequarter anatomy.',view=pk.read_json(R,run['recipe']['path'])['view'],source_native=run['parent'],profile='720x1280 EEVEE16',pending=['Director full-speed tail naturalness','whole asset/release qualification']),contract_checks397=[dict(id=k,status='PASS',observation=note,cells=[dict(id='scoped',status='PASS',evidence=list(e))]) for k in criteria],evidence=e)
+v=dict(verdict='PASS',observation=note,comparison='Actual source/reference tail attachment and intended425 camera, with328 blunt-root negative control; all accepted body/action preserved.',open_defects=[],evidence=a,run_digest=pk.digest(run),cycle_disposition=dict(category='scoped_image_proof_pass',observation='Sampled tail pose/root evidence only; dense frames and Director motion review follow.'),proof_kinds397=['transport','pose_form'],subproofs397=[sub],requirement_outcomes={x['id']:dict(status='PASS' if x['id'] in criteria+['preservation'] else 'NOT_TESTED',observation=note) for x in s['brief']['requirements']});br.record_review(s['task'],name,v);(R/'results/tail426'/f'c{s["cycle"]}'/(name+'-review.json')).write_text(json.dumps(v,indent=2)+'\n');print(name,'sampled tail pose qualified only')

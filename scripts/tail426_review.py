@@ -1,0 +1,6 @@
+import json,sys
+from pathlib import Path
+from movie_factory import production_workflow as wf,production_knowledge as pk
+from movie_factory.native_admission import Bridge
+R=Path.cwd();c=wf.Controller(R,'.runtime/factory-entry.sqlite3');s=c.state('sikh335-supporting-appearance');br=Bridge(c);name=sys.argv[1];note=sys.argv[2];run=br.runs(s)[name];diag=pk.read_json(R,run['artifacts']['scripts']['path']);assert not diag.get('known_source_defects'),diag.get('known_source_defects')
+v=dict(verdict='PASS',observation=note,comparison='Actual original80 source, tail426 ownership/primary-preservation and frozen425 camera; no automatic artistic or full-speed AV pass.',open_defects=[],evidence=run['artifacts'],run_digest=pk.digest(run),cycle_disposition=dict(category='causal_control_only',observation='Transport/source or representative framing control; dense motion and final scene judgment remain separate.'),proof_kinds397=['transport'],requirement_outcomes={x['id']:dict(status='PASS' if x['id']=='preservation' else 'NOT_TESTED',observation=note) for x in s['brief']['requirements']});br.record_review(s['task'],name,v);(R/'results/tail426'/f'c{s["cycle"]}'/(name+'-review.json')).write_text(json.dumps(v,indent=2));print(name,'reviewed')

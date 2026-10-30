@@ -1,0 +1,41 @@
+"""Same retained tail; shorter bounded jobs, no artistic rebuild."""
+import copy,json
+from pathlib import Path
+from movie_factory import production_workflow as wf,production_knowledge as pk,expert_planning as ep,production_governance as gov
+R=Path.cwd();D=R/'results/tail426';T='sikh335-supporting-appearance';c=wf.Controller(R,'.runtime/factory-entry.sqlite3');s=c.state(T);assert s['cycle']==329;b=copy.deepcopy(s['brief']);src=copy.deepcopy(s['direction']['context_sources']);cycle=330
+SOURCE='.runtime/factory-native/tail426-c329-tail-target/scene.blend'
+def bind(p):return dict(path=p,sha256=pk.file_hash(R/p))
+def write(n,v):p=D/n;p.write_text(json.dumps(v,indent=2)+'\n');return bind(str(p.relative_to(R)))
+kt=pk.read_json(R,b['knowledge_task']);kt.update(id='tail426-finish',intent='Finish the retained329 full rooted tail in the accepted425 scene, preserving original body/action and music.')
+for p in list(kt['inputs']):kt['inputs'][p]=pk.file_hash(R/p)
+for p in [SOURCE,'results/tail426/c329/tail-side-review.json','results/tail426/c329/tail-rear-review.json','results/tail426/c329/tail-story-review.json','results/tail426/FINISH_CHUNK_PLAN.md']:kt['inputs'][p]=pk.file_hash(R/p)
+write('knowledge-task.json',kt);packet=pk.task_packet(R,kt);write('knowledge-packet.json',packet);assert packet['dispatch_ready'],packet['blockers'];b['knowledge_digest']=packet['packet_digest']
+for p in list(b['source_bindings']):b['source_bindings'][p]=bind(p)
+for p in kt['inputs']:b['source_bindings'][p]=bind(p)
+for x in src:x['binding']=bind(x['binding']['path']);b['source_bindings'][x['binding']['path']]=x['binding']
+b.update(intent=kt['intent'],strategy='Reuse exact329 tail derivative with no authoring. Fresh save/reopen and integrated333/339/343 controls, then ten-frame chunks under unchanged600s worker limit. Reuse all other425 footage, original audio and accepted Pashtun.',early_proof='Fresh333/339/343 intended frames match retained329 tail/root/body/camera. Existing329 side/reverse276..367 evidence remains the form reference; inspect every new finish frame and encoded cuts.',scope='Final330 slot in the five-cycle tail grant; same329 artwork, only bounded render transport and final integration.',exclusions='No new tail variant, body/rig/action/actor/camera/light/audio edit, spending/cloud/model or new allowance.')
+for k,v in b['expert_plan']['realizations'].items():v.update(method=b['strategy'],early_proof=b['early_proof'],failure_condition='Fresh derivative loses root/form/state or render chunk exceeds600s; no final picture with missing/failed frames.')
+b['expert_plan']['beat_intents']={'exchange':b['intent']};b['expert_plan']['challenge'].update(plan_digest='__PARENT_COMPUTES__',intent_coverage={'exchange':dict(reason='Retained tail only; finish into same425 full cuts.',requirements=[q['id'] for q in b['requirements']])},cross_discipline_conflicts='Transport changes must not become artistic drift; native source and all other film frames/audio frozen.',omission_probe='Fresh body/tail state, source/action clock, tail shadow, all294..367 frames,293/294 and367/368 interfaces, exact sound/Pashtun reuse.',scope_tradeoff='Reuse329 actual look/pose evidence; render no unchanged actor/environment footage.')
+steps=[];ops=[];base=dict(width=720,height=1280,samples=16)
+def add(name,recipe,deps,cls,requires,produces,parent=None):
+ rb=write(f'c{cycle}-{name}-recipe.json',recipe);b['source_bindings'][rb['path']]=rb
+ q=dict(id=name,kind='proof' if cls=='control' else 'build',depends_on=deps,requirements=[q['id'] for q in b['requirements']],acceptance='Actual unchanged-tail source/pose or finish evidence; Director AV remains pending.',native_recipe=rb)
+ if parent:q['native_parent']=bind(parent)
+ steps.append(q);ops.append(dict(id=name,**{'class':cls},requires=requires,produces=produces,prerequisite_steps=deps,recipe=rb))
+add('source',dict(base,operation='nihang_save',frame=333),[],'control',[],['transport'],SOURCE)
+add('tail-story',dict(base,operation='nihang_frames',frame=333,frames=[333,339,343],view='shot425_leader'),['source'],'control',['transport'],['transport','pose_form'])
+for start in range(294,368,10):
+ fs=list(range(start,min(start+10,368)))
+ if 333 not in fs:fs.append(333)
+ add(f'leader-finish-{start}',dict(base,operation='nihang_frames',frame=333,frames=sorted(fs),view='shot425_leader'),['source','tail-story'],'finish',['pose_form'],['transport'])
+u=b['work_unit'];u.update(id='tail426-c330',phase='tail_integration',primary_outcome=b['intent'],allowed_domains=['named_coverage_render_settings','output_media_integration'],frozen_domains=['all_native_actor_tail_body_rig_action','425_camera_and_lights','original_masters_audio','history'],operations=['nihang_save','nihang_frames'],edit_kinds=['none_tail_reuse'])
+u['scope_decision'].update(current_child='tail_integration',rationale='Actual329 three-view root/form proof retained. Only transport chunk size changes; no new artwork or simulation.',worst_proof=b['early_proof'],integration_proof='Every294..367 new intended frame and two complete music cuts, plus one-second handles.',considered_outcomes=[dict(id='tail_integration',criterion='Retained full rooted tail in full original-speed scene',disposition='current',reason='Consumes actual329 tail/source evidence'),dict(id='new_tail_variant',criterion='New artistic tail model',disposition='deferred',reason='Not permitted by this finish scope')])
+u['causal_experiment'].update(unknown='Will the retained tail preserve its pose/readability after fresh reopen and final encoding within bounded jobs?',hypothesis='Unchanged native tail with shorter rendering jobs keeps visual proof and completes affected-shot integration.',discriminator=b['early_proof'],success_prediction='All native/encoded tail frames intact, same primary action/camera/audio and no new artifacts.',failure_prediction='Missing frame, state drift, root defect, deadline failure or encoded discontinuity.',failure_response='Stop at330 with best actual progress and exact failure; no automatic extension.')
+u['scope_challenge'].update(observation='One integration outcome, not another appearance correction.',counterexample='A clean still or successful encode can still hide missing tail frames or fail full-speed motion.')
+scope=b['production_contract397']['scope'];scope.update(current_child='tail_integration',question=u['causal_experiment']['unknown'],first_operation='source',success_next='Complete two context cuts and Director AV queue.',failure_next=u['causal_experiment']['failure_response'],smaller_proof='Fresh339 and exact329 comparison.',discriminator=b['early_proof'],changes=[dict(domain='render_transport',control='same_tail_ten_frame_batches')],prerequisites=['Actual329 three-view tail proof','Same329 native target and425 camera','Existing final330 slot'],evidence=dict(request=bind('results/tail426/DIRECTOR_FOLLOWUP.md'),chunking=bind('results/tail426/FINISH_CHUNK_PLAN.md')))
+b['production_contract397'].update(operations=ops,input_proofs=[])
+b=ep.seal_planner_response(b);write('c330-brief.json',b);write('c330-steps.json',steps);wf.validate_brief(R,b,'production','local_native')
+c.revise(T,b,bind('results/tail426/DIRECTOR_FOLLOWUP.md'),'Measured40s story frames risk600s deadline in old16-frame batches. Preserve passing329 tail exactly; last330 slot uses ten-frame finish batches and fresh no-edit integrated proof.', 'tail426-c330-finish',grounding=dict(context_sources=src,reason='Transport-only change after actual tail proof; no artistic variant, model, cap or spending change.',evidence={'tail_side':bind('results/tail426/c329/tail-side-review.json'),'tail_rear':bind('results/tail426/c329/tail-rear-review.json'),'tail_story':bind('results/tail426/c329/tail-story-review.json'),'chunking':bind('results/tail426/FINISH_CHUNK_PLAN.md')}))
+with c.connect() as con:j=gov.snapshot(con);pr=gov.task_progress(j,T);old=j['reviews'].get(T,{})
+c.governance(T,'scope_review',dict(task=T,decision='keep',diagnostic=scope,effect_counts={k:v+old.get('effect_counts',{}).get(k,0) for k,v in pr['ineffective_interventions'].items()},next_operation='source',next_operation_binding=ops[0]),'tail426-c330-scope')
+print('330 finish plan prepared; artwork unchanged')

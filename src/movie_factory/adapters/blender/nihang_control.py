@@ -63,7 +63,7 @@ def validate(recipe):
         if type(recipe[key]) is not int or not ((key=='frame' and coverage and frame_allowed(recipe['view'],recipe[key])) or (not (key=='frame' and coverage) and lo <= recipe[key] <= hi)):
             raise ValueError('NIHANG_RECIPE_BOUND:' + key)
     if recipe['operation']=='nihang_frames':
-        if not isinstance(recipe.get('view','production'),str) or recipe.get('view','production') not in ({'horse_form_front374','horse_form_side374','horse_form_reverse374','horse_reverse371','horse_phase367','horse_side367','flag363','flag363_reverse','production','horse_chest','horse_chest_side','horse_chest_no_corrective','horse_chest_side_no_corrective','leader_right_contact','leader_left_contact','horse_head','horse_head_reverse','leader_front','leader_reverse','leader_contact','leader_anatomy','leader_face','leader_face_left','leader_face_right','leader_face_profile','crowd_front','crowd_reverse','neutral_front','neutral_back','neutral_side'} | ANATOMY_VIEWS | WARHORSE_VIEWS | WARHORSE384_VIEWS | ANATOMY386_VIEWS | {'abhay_front402','abhay_side402','abhay_oblique402'} | COVERAGE424):
+        if not isinstance(recipe.get('view','production'),str) or recipe.get('view','production') not in ({'horse_form_front374','horse_form_side374','horse_form_reverse374','horse_reverse371','horse_phase367','horse_side367','flag363','flag363_reverse','production','horse_chest','horse_chest_side','horse_chest_no_corrective','horse_chest_side_no_corrective','leader_right_contact','leader_left_contact','horse_head','horse_head_reverse','leader_front','leader_reverse','leader_contact','leader_anatomy','leader_face','leader_face_left','leader_face_right','leader_face_profile','crowd_front','crowd_reverse','neutral_front','neutral_back','neutral_side'} | ANATOMY_VIEWS | WARHORSE_VIEWS | WARHORSE384_VIEWS | ANATOMY386_VIEWS | {'abhay_front402','abhay_side402','abhay_oblique402'} | COVERAGE424 | {'tail426_side','tail426_rear'}):
             raise ValueError('NIHANG_DIAGNOSTIC_VIEW')
         frames=recipe['frames']
         if (not isinstance(frames,list) or not 1<=len(frames)<=16 or
@@ -75,6 +75,9 @@ def validate(recipe):
 
 def diagnostic_camera(bpy,view):
     """Named evidence/coverage camera; never edits actor or source camera keys."""
+    if view in {'tail426_side','tail426_rear'}:
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('mf_tail426',Path(__file__).with_name('nihang_tail426.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m.camera(bpy,view)
     if view.startswith(('shot424_','shot425_')):
         return coverage424_module(view).camera(bpy,view)
     from mathutils import Vector
@@ -568,8 +571,8 @@ def run(out, job):
     else:
         scene = bpy.context.scene
         coverage424=recipe.get('view','').startswith(('shot424_','shot425_'))
-        scene.render.engine = 'BLENDER_EEVEE' if coverage424 else 'CYCLES'
-        if coverage424:scene.eevee.taa_render_samples=recipe['samples']
+        scene.render.engine = 'BLENDER_EEVEE' if coverage424 or recipe.get('view','').startswith('tail426_') else 'CYCLES'
+        if scene.render.engine=='BLENDER_EEVEE':scene.eevee.taa_render_samples=recipe['samples']
         scene.cycles.device = 'CPU'
         scene.cycles.samples = recipe['samples']
         scene.cycles.seed = 333

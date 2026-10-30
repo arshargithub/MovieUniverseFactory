@@ -1000,6 +1000,43 @@ class Controller:
             return state
         return self._change(task,event_id,'retrospective:'+action,data,apply)
 
+    def note_unmeasured_historical_scope(self, task, brief, outcome_event, evidence, event_id):
+        """Close a missing meta-scope observation, never award a historical PASS.
+
+        A completed older plan can have real outcomes but no __requirements__
+        observation. Replanning must not fabricate an old-plan result or leave
+        its meta intervention permanently unresolvable. Require the exact old
+        brief and an actual same-plan outcome; record only NOT_TESTED.
+        """
+        rc.binding(self.root, brief)
+        bindings(self.root, evidence)
+        require(bool(evidence), 'HISTORICAL_SCOPE_EVIDENCE')
+        old = pk.read_json(self.root, brief['path'])
+        digest = pk.digest(old)
+        def apply(con):
+            state = self._state(con, task)
+            value = retro.fresh(con, state)
+            require(digest != pk.digest(state.get('brief')), 'HISTORICAL_SCOPE_CURRENT_PLAN')
+            history = retro.events(con, task)
+            actual = next((e for e in history if e['id'] == outcome_event and e['kind'] == 'outcome'), None)
+            require(actual is not None and actual['data']['plan'] == digest,
+                    'HISTORICAL_SCOPE_NO_ACTUAL_OUTCOME')
+            require(any(x['key'] == '__requirements__' and x['plan'] == digest and
+                        x['effect_required'] and 'result' not in x
+                        for x in value['interventions'].values()), 'HISTORICAL_SCOPE_NO_OPEN_TRIAL')
+            from copy import deepcopy
+            scoped = deepcopy(state)
+            scoped['brief'] = old
+            retro.outcome(con, scoped, event_id + ':observation', dict(
+                role='technical', attempt='historical-scope:' + outcome_event,
+                observations=[dict(requirement='__requirements__', status='NOT_TESTED',
+                                   observation='Meta-scope effectiveness was not measured before replanning; no artistic success inferred.')],
+                evidence=dict(evidence, exact_historical_brief=brief),
+                historical_source_outcome=outcome_event))
+            return state
+        return self._change(task, event_id, 'note_unmeasured_historical_scope',
+                            [brief, outcome_event, evidence], apply)
+
     def retrospective_batch(self, task, items, event_id):
         """Atomic shared-response processing; each original item/event survives."""
         require(isinstance(items,list) and 0 < len(items) <= 32,'RETRO_BATCH_BOUND397')
