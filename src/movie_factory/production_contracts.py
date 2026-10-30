@@ -215,8 +215,10 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
     elif kinds == {'mounted_manual412_field'}:
         need(op['class']=='target' and set(op['requires'])<= {'transport'} and op['produces']==['transport'], 'MANUAL412_UNQUALIFIED_TARGET_ONLY')
     elif kinds in ({'mounted_causal409_export'},{'mounted_forward412_inspect'},
-                   {'mounted_tail426_inspect'}):
+                   {'mounted_tail426_inspect'},{'mounted_leader429_inspect'}):
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CAUSAL_EXPORT_IS_TRANSPORT_ONLY')
+    elif kinds == {'mounted_leader431_plant'}:
+        need(op['class']=='target' and set(op['requires']) <= {'transport'} and op['produces']==['transport'], 'PLANT431_TARGET_NOT_ART_PROOF')
     elif kinds == {'mounted_tail426_build'}:
         need(op['class']=='target' and set(op['requires']) <= {'transport'} and op['produces']==['transport'], 'TAIL426_TARGET_NOT_ART_PROOF')
     elif 'mounted_horse_cache376' in kinds:
