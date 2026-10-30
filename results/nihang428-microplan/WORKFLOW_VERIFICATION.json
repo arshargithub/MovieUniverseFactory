@@ -1,0 +1,40 @@
+{
+  "status": "IMPLEMENTED_MICRO_TASK_CONTRACT_VERIFIED_BY_SOURCE_INSPECTION",
+  "implementation": [
+    {
+      "path": "src/movie_factory/production_contracts.py",
+      "lines": [
+        60,
+        88
+      ],
+      "observation": "Split requires named ordered children, question/acceptance/criteria/proof kind/exclusive operations/current child and invariants."
+    },
+    {
+      "path": "src/movie_factory/production_contracts.py",
+      "lines": [
+        144,
+        171
+      ],
+      "observation": "Only current child operations eligible; each prerequisite must bind exact proof kind, child/criterion/reference digest and source artifact; canonical qualification checked separately."
+    }
+  ],
+  "existing_negative_controls": [
+    "tests/test_conformance401.py:test_split_negative_contracts",
+    "tests/test_conformance401.py:test_controller_admits_eligible_split_and_blocks_fictitious_predecessor",
+    "tests/test_micro_appearance386.py:test_multiple_independent_current_outcomes_rejected",
+    "tests/test_micro_appearance386.py:test_semantic_false_pass_still_explicit"
+  ],
+  "verification": "Inspected actual source and existing synthetic test definitions this turn; did not rerun tests or claim artistic/semantic qualification.",
+  "gap": "427 presented parent packages with some internal split ideas, not a full micro-task list.428 supplies explicit proposed children. Future canonical native plans/recipes/qualification are not admitted by this document.",
+  "limit": "Choosing correct scope and truthful visual acceptance remains agent judgment; valid but oversized/artistically poor plans can still pass structural checks.",
+  "new_native_cycles": 0,
+  "appearance": [
+    330,
+    330
+  ],
+  "motion": [
+    80,
+    80
+  ],
+  "construction_authorized": false
+}
