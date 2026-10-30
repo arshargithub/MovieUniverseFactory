@@ -1,0 +1,9 @@
+# Investment decision required before native350
+
+Current Director431–433scope: both hand anatomies and supporting spear arm. Actual audit confirms reversed right proximal finger direction, extreme left wrist line, folded thumb and deep shaft penetration.346wrist-support poses visibly improve;349finger-capsule fit failed actual skin/palm veto, so dependent renders were not launched. No hand or whole leader pass.
+
+Canonical guard returns STOP_AND_REALLOCATE before reserving350.19of25leader429slots331..349are reserved;6existing slots350..355remain. The feature clock reports135because the inherited capability uses a single continuous-forequarter-form feature.346wrist proof remains valid(seq466), but349grasp regression(seq478) makes it no longer reset that broad feature clock. This is not135hand attempts and does not revoke actual earlier accepted horse/tail or erase wrist evidence. Finer scoped regression accounting needs review; no silent feature rename/refund or gate bypass was applied.
+
+Recommendation: one exact actual-skin-fitting candidate350from existing allowance, then stop on failure. Source339, frozen skin436code/seed and three recipe hashes are in PROPOSED_EXCEPTION_350.json. No new spending, model, installation or cloud. No auto variants/renewal. The method fits actual evaluated palm/all-digit skin with bounded inward joints and20–54degree thumbIP, then rechecks native phases/support. Numerical score cannot pass anatomy or thumb/index self-contact; actual reference and revealing views retain veto. If not productive, reallocate rather than repeat this branch indefinitely.
+
+Governance397requires an exact human-backed exception at the stop threshold. The prepared proposal is NOTAPPROVED. The current task and source350plan are preserved atGROUNDING, no native350job has run. AWS/S3/push remain parked.

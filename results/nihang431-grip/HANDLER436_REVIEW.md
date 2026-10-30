@@ -1,0 +1,6 @@
+Skin436 replaces the failed435capsule objective with actual evaluated native skin for palm and all five digits. One canonical333numeric fit, at most241evaluations/eight coordinate sweeps, every vector/score retained. Bounds constrain inward finger angles,20–54degree thumb IPand ≤5cm component-bounded hand shift, with exact native arm lengths re-solved. Source339body/rest/shaft unchanged; no shape/weight edits.140frame bone/horse/pole guards and sixactual final skin controls, then images. Numeric objective cannot certify natural grip, self-contact or full motion. Thumb-index separation must be judged in actual contextual/opposing controls. This is one numeric optimization inside one plan/execute/review cycle, not hidden LLM correction cycles.
+
+CodeSHA 53154814acc5fa119b27e89c156125ed23c6350dc92d6fd54dcd972a3b7ee5a0
+Seed [-0.008469299294181186, 0.004, 1.0857428593867968, 0.6102441299777125, 0.7840370231325656, 1.1402427459983357, 0.8594332511396872, 0.9499679656331597, 1.1051507779122898, 0.8224957816317757, 0.7019569433807051, 0.8308120276574433, 0.7224100560306755, 0.44001415398427307, 0.6]
+........................................................................ [100%]
+72 passed in 0.91s

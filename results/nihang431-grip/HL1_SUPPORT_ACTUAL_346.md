@@ -1,0 +1,5 @@
+# HL1support poses only
+
+Actual matched303/333/350after pictures inspected against source. Hand/forearm line is visibly straighter, supported by a lifted/repositioned elbow;303and350show whole shoulder/elbow/sleeve context without projecting cuff/shoulder flaps.333horse foreground obscures part of shoulder, so it qualifies visible hand/forearm only;350reveals the same post314arm-local pose. No fist, thumb, shaft-contact, overall appearance or full-speed AV pass. Source fingers/shaft and their known failure are unchanged.
+
+Native report:140frames, maximum axis angle18.34degrees;333about10.04degrees versus about61degrees before using the actual runtime axis. This vector angle is not clinical flexion. All other bones/pole and horse guarded, pose residual7.62e-6. Source authored meshes/materials equal. Static controls do not qualify fluidity or every costume interface in full motion. HL2must re-evaluate support if grasp/wrist moves. Known shaft penetration, compressed thumb and reversed rein fingers remain failed. No Director acceptance.

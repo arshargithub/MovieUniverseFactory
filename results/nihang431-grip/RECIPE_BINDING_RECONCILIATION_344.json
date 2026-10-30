@@ -1,0 +1,328 @@
+{
+  "reason": "343challenge overflow:86accumulated historical recipe aliases, not new task instructions. Retain complete history and source IDs; remove only obsolete recipe aliases from current execution inputs, not files or canonical records.",
+  "removed": {
+    "results/nihang429-leader/c331-inspect-recipe.json": {
+      "path": "results/nihang429-leader/c331-inspect-recipe.json",
+      "sha256": "b4a319f41518ee626ba96ab6af2962e759c91c64ecd98d17e394d163ca72e5ff"
+    },
+    "results/nihang429-leader/c333-m1_build-recipe.json": {
+      "path": "results/nihang429-leader/c333-m1_build-recipe.json",
+      "sha256": "5c67d904d20f91c687d446e9ba9a42f2b6ce43e63b992f8eb7adc379228ad23a"
+    },
+    "results/nihang429-leader/c333-m1_contact-recipe.json": {
+      "path": "results/nihang429-leader/c333-m1_contact-recipe.json",
+      "sha256": "feb7ff428a527600ec40ff30656a9af5cc7eae352751ebec00e1ca7c5da46e7b"
+    },
+    "results/nihang429-leader/c333-m1_proof-recipe.json": {
+      "path": "results/nihang429-leader/c333-m1_proof-recipe.json",
+      "sha256": "4b40f80634e24c7739dda38f4e9a68def17cecc30239062f4eb754d022cde893"
+    },
+    "results/nihang429-leader/c333-m1_reverse-recipe.json": {
+      "path": "results/nihang429-leader/c333-m1_reverse-recipe.json",
+      "sha256": "160dfc4d0cea91a38831efc73edf60068b72ba7e18a7a0b2edc61b31c8d9ec64"
+    },
+    "results/nihang429-leader/c335-m1_phase-recipe.json": {
+      "path": "results/nihang429-leader/c335-m1_phase-recipe.json",
+      "sha256": "789bdce4252ea619106261a8f5d51e38a939fc588b224c8024b580be0f1814df"
+    },
+    "results/nihang429-leader/c336-m1_contact-recipe.json": {
+      "path": "results/nihang429-leader/c336-m1_contact-recipe.json",
+      "sha256": "c1d37a6c3e7c08b5ea255092ec27ffea7a74118fff3523aac16b7f85674308b6"
+    },
+    "results/nihang429-leader/c336-m1_phase-recipe.json": {
+      "path": "results/nihang429-leader/c336-m1_phase-recipe.json",
+      "sha256": "6a5a8229af351db83ff61d773e8dc318b640b2da889c935de00c165b089d76d1"
+    },
+    "results/nihang429-leader/c336-m1_reverse-recipe.json": {
+      "path": "results/nihang429-leader/c336-m1_reverse-recipe.json",
+      "sha256": "b41bc8c8898296028f6bb3622d3992d54fc764c98e3971aba0bd23262850ba1d"
+    },
+    "results/nihang429-leader/c336-m1_source-recipe.json": {
+      "path": "results/nihang429-leader/c336-m1_source-recipe.json",
+      "sha256": "f15f0cc68c832545ead9b3b36d86511dc89d52b3a35599c90d458ec18428843f"
+    },
+    "results/nihang429-leader/c337-m1_build-recipe.json": {
+      "path": "results/nihang429-leader/c337-m1_build-recipe.json",
+      "sha256": "cb4a74353925388a5016ec0d470dcef1066bef789e6a59f31dd7069d9ee1e8ab"
+    },
+    "results/nihang429-leader/c337-m1_contact-recipe.json": {
+      "path": "results/nihang429-leader/c337-m1_contact-recipe.json",
+      "sha256": "f29b3d7c2dca1a97f383dd7341722accce740fd62c5d4aab7b042080a2c912d9"
+    },
+    "results/nihang429-leader/c337-m1_phase-recipe.json": {
+      "path": "results/nihang429-leader/c337-m1_phase-recipe.json",
+      "sha256": "483c1560ee955d6ac0c2504083c005fd415953e081140d2deb457e3fd7f37765"
+    },
+    "results/nihang429-leader/c337-m1_proof-recipe.json": {
+      "path": "results/nihang429-leader/c337-m1_proof-recipe.json",
+      "sha256": "8d71edc466039e7c1f02f62b932d6cf8e74ebab832e48132a0765a567abf3819"
+    },
+    "results/nihang429-leader/c337-m1_reverse-recipe.json": {
+      "path": "results/nihang429-leader/c337-m1_reverse-recipe.json",
+      "sha256": "061ba1f55d4910b05190d19c6c1125b3c589ba10a724112ac7e983d22234e5ad"
+    },
+    "results/nihang429-leader/c338-m1_build-recipe.json": {
+      "path": "results/nihang429-leader/c338-m1_build-recipe.json",
+      "sha256": "cb4a74353925388a5016ec0d470dcef1066bef789e6a59f31dd7069d9ee1e8ab"
+    },
+    "results/nihang429-leader/c338-m1_contact-recipe.json": {
+      "path": "results/nihang429-leader/c338-m1_contact-recipe.json",
+      "sha256": "da9b08157b73ea397d2f8c3393e56fb68afe9b39f577ebdbacca129884431f11"
+    },
+    "results/nihang429-leader/c338-m1_phase-recipe.json": {
+      "path": "results/nihang429-leader/c338-m1_phase-recipe.json",
+      "sha256": "483c1560ee955d6ac0c2504083c005fd415953e081140d2deb457e3fd7f37765"
+    },
+    "results/nihang429-leader/c338-m1_proof-recipe.json": {
+      "path": "results/nihang429-leader/c338-m1_proof-recipe.json",
+      "sha256": "4429d28b185dd1cd61f50fb8194c7aa4eb6db95f3f2851782b97c8ab4e57f28a"
+    },
+    "results/nihang429-leader/c338-m1_reverse-recipe.json": {
+      "path": "results/nihang429-leader/c338-m1_reverse-recipe.json",
+      "sha256": "061ba1f55d4910b05190d19c6c1125b3c589ba10a724112ac7e983d22234e5ad"
+    },
+    "results/nihang429-leader/c339-m2_contact-recipe.json": {
+      "path": "results/nihang429-leader/c339-m2_contact-recipe.json",
+      "sha256": "7535ac10514e33c51175e1d29706681ba2e999c5ea823cd46a798720d1875b11"
+    },
+    "results/nihang429-leader/c339-m2_face-recipe.json": {
+      "path": "results/nihang429-leader/c339-m2_face-recipe.json",
+      "sha256": "231f12cd870b27e3e47319e4c6d62fdfa4c366e7d9e0c333cc04861ca9b30243"
+    },
+    "results/nihang429-leader/c339-m2_phase-recipe.json": {
+      "path": "results/nihang429-leader/c339-m2_phase-recipe.json",
+      "sha256": "c948502b3e18902da4dc7c12530405de74114dc314058389cf11e1b8eb3880ed"
+    },
+    "results/nihang429-leader/c339-m2_reverse-recipe.json": {
+      "path": "results/nihang429-leader/c339-m2_reverse-recipe.json",
+      "sha256": "ef4093cd90269d22f179dc0fce478e962d2de58b311a49341d5dc2bf008e2cb8"
+    },
+    "results/nihang429-leader/c339-m2_source-recipe.json": {
+      "path": "results/nihang429-leader/c339-m2_source-recipe.json",
+      "sha256": "fb22575b0550b30f772fee9ebc928e098f4801b79699b6013b19aece9c5f7b31"
+    },
+    "results/nihang429-leader/c340-m3_build-recipe.json": {
+      "path": "results/nihang429-leader/c340-m3_build-recipe.json",
+      "sha256": "1a9d1c26ee5347a14b33add06bf4e2ad59640fb1e6125bdcea21bfce0bd4e83e"
+    },
+    "results/nihang429-leader/c340-m3_phase-recipe.json": {
+      "path": "results/nihang429-leader/c340-m3_phase-recipe.json",
+      "sha256": "28f9600f3bd3f6a9c6d148fc7aedb1b3c5ec528a379c2c4215ce6c563ca4b4e5"
+    },
+    "results/nihang429-leader/c340-m3_proof-recipe.json": {
+      "path": "results/nihang429-leader/c340-m3_proof-recipe.json",
+      "sha256": "bde0aef9a178b30bba159f3f054eb0e6ef65ba8b8b362264c5d062e902c52837"
+    },
+    "results/nihang429-leader/c340-m3_reverse-recipe.json": {
+      "path": "results/nihang429-leader/c340-m3_reverse-recipe.json",
+      "sha256": "7c907c0e4c4668cf1cc431c114c723e960408aed1d57848bb0892b4234e76a82"
+    },
+    "results/nihang429-leader/c340-m3_right_after-recipe.json": {
+      "path": "results/nihang429-leader/c340-m3_right_after-recipe.json",
+      "sha256": "2be7928dc9627431db91bb43147da4efdb547938f1303eabb884a60f01ab40fb"
+    },
+    "results/nihang429-leader/c340-m3_source-recipe.json": {
+      "path": "results/nihang429-leader/c340-m3_source-recipe.json",
+      "sha256": "fb22575b0550b30f772fee9ebc928e098f4801b79699b6013b19aece9c5f7b31"
+    },
+    "results/nihang429-leader/c340-m3_source_right-recipe.json": {
+      "path": "results/nihang429-leader/c340-m3_source_right-recipe.json",
+      "sha256": "a920028fdfbb1b06edd793f2bc1a72d6177ab64d283ba04c0f92ae1ebc912668"
+    },
+    "results/nihang429-leader/c341-L_pose_A-recipe.json": {
+      "path": "results/nihang429-leader/c341-L_pose_A-recipe.json",
+      "sha256": "2ca9690f72057505f6ff73ba61e02b0a5380525f3593425a749a0cac664377a2"
+    },
+    "results/nihang429-leader/c341-L_pose_B-recipe.json": {
+      "path": "results/nihang429-leader/c341-L_pose_B-recipe.json",
+      "sha256": "375f18060fb2e15386ef14923e780983f5d4ea2750a537edf42d7c557f47e6d2"
+    },
+    "results/nihang429-leader/c341-L_pose_edge-recipe.json": {
+      "path": "results/nihang429-leader/c341-L_pose_edge-recipe.json",
+      "sha256": "9cd4c8505dd473671d964b2d02a29e2ab0b2d98014d759ff305a20017089e948"
+    },
+    "results/nihang429-leader/c341-L_rest-recipe.json": {
+      "path": "results/nihang429-leader/c341-L_rest-recipe.json",
+      "sha256": "768cf32f3d3f162e06a820fcad0f6f0d2604562d2398c327d273287f742e0a06"
+    },
+    "results/nihang429-leader/c341-L_rest_A-recipe.json": {
+      "path": "results/nihang429-leader/c341-L_rest_A-recipe.json",
+      "sha256": "2ca9690f72057505f6ff73ba61e02b0a5380525f3593425a749a0cac664377a2"
+    },
+    "results/nihang429-leader/c341-L_rest_B-recipe.json": {
+      "path": "results/nihang429-leader/c341-L_rest_B-recipe.json",
+      "sha256": "375f18060fb2e15386ef14923e780983f5d4ea2750a537edf42d7c557f47e6d2"
+    },
+    "results/nihang429-leader/c341-L_rest_edge-recipe.json": {
+      "path": "results/nihang429-leader/c341-L_rest_edge-recipe.json",
+      "sha256": "9cd4c8505dd473671d964b2d02a29e2ab0b2d98014d759ff305a20017089e948"
+    },
+    "results/nihang429-leader/c341-R_pose_A-recipe.json": {
+      "path": "results/nihang429-leader/c341-R_pose_A-recipe.json",
+      "sha256": "44de2b40ab8f17e7404e9634df03ccc9dbc5fecdc3fef6744d02c2628cf02647"
+    },
+    "results/nihang429-leader/c341-R_pose_B-recipe.json": {
+      "path": "results/nihang429-leader/c341-R_pose_B-recipe.json",
+      "sha256": "a42734c3c0c5ba8291363c4b8f7b571e5d1143d99b96e2e65ba702aedf00f009"
+    },
+    "results/nihang429-leader/c341-R_pose_edge-recipe.json": {
+      "path": "results/nihang429-leader/c341-R_pose_edge-recipe.json",
+      "sha256": "363b2c335e0fd0b0fec809028d40bbf79174c9b67ab0fbe7de4ac2cb9e509a76"
+    },
+    "results/nihang429-leader/c341-R_rest-recipe.json": {
+      "path": "results/nihang429-leader/c341-R_rest-recipe.json",
+      "sha256": "f5f95a85fbc8c6d76e083fcab62b19808d4a915c89a15882ed6cfc9306612250"
+    },
+    "results/nihang429-leader/c341-R_rest_A-recipe.json": {
+      "path": "results/nihang429-leader/c341-R_rest_A-recipe.json",
+      "sha256": "44de2b40ab8f17e7404e9634df03ccc9dbc5fecdc3fef6744d02c2628cf02647"
+    },
+    "results/nihang429-leader/c341-R_rest_B-recipe.json": {
+      "path": "results/nihang429-leader/c341-R_rest_B-recipe.json",
+      "sha256": "a42734c3c0c5ba8291363c4b8f7b571e5d1143d99b96e2e65ba702aedf00f009"
+    },
+    "results/nihang429-leader/c341-R_rest_edge-recipe.json": {
+      "path": "results/nihang429-leader/c341-R_rest_edge-recipe.json",
+      "sha256": "363b2c335e0fd0b0fec809028d40bbf79174c9b67ab0fbe7de4ac2cb9e509a76"
+    },
+    "results/nihang429-leader/c341-hand_source-recipe.json": {
+      "path": "results/nihang429-leader/c341-hand_source-recipe.json",
+      "sha256": "fd567e84746146a29b354abd60720dd4d3de12b8d749f1fb97a817edab34c1f6"
+    },
+    "results/tail426/c326-inspect-recipe.json": {
+      "path": "results/tail426/c326-inspect-recipe.json",
+      "sha256": "3ad5bb930b9413124952bbf330c8c02aa9cfdc9e6e6139612c15c405f7fcce12"
+    },
+    "results/tail426/c328-leader-finish-294-recipe.json": {
+      "path": "results/tail426/c328-leader-finish-294-recipe.json",
+      "sha256": "d21dc112da0e4cc058aa6fcda8b2b44487a84316f4303b3832b5300e01e8239d"
+    },
+    "results/tail426/c328-leader-finish-309-recipe.json": {
+      "path": "results/tail426/c328-leader-finish-309-recipe.json",
+      "sha256": "19f86e1a095e5269d3486926443edfbaff47942ed518ab62bee1b152b215e2e2"
+    },
+    "results/tail426/c328-leader-finish-324-recipe.json": {
+      "path": "results/tail426/c328-leader-finish-324-recipe.json",
+      "sha256": "12a4d29a17f3bd75f8ab55279be7c86c855c582326221ae54418c7e5b3879a75"
+    },
+    "results/tail426/c328-leader-finish-339-recipe.json": {
+      "path": "results/tail426/c328-leader-finish-339-recipe.json",
+      "sha256": "94a9f286838fc8dea514c249f21263d2912d4dca5c1dee86ae5d1f28e1e44dac"
+    },
+    "results/tail426/c328-leader-finish-354-recipe.json": {
+      "path": "results/tail426/c328-leader-finish-354-recipe.json",
+      "sha256": "e54de2a9331b2861bb1ea38056498dcf912344797c40ac8b288cd853f7121e51"
+    },
+    "results/tail426/c328-source-recipe.json": {
+      "path": "results/tail426/c328-source-recipe.json",
+      "sha256": "b53fbd86a78b8e1983cc813fe56551f9b868ea2f5beb6f0b075103f69990ecfb"
+    },
+    "results/tail426/c328-tail-rear-recipe.json": {
+      "path": "results/tail426/c328-tail-rear-recipe.json",
+      "sha256": "1c0a9c9c6a76582f5d197ea5f72636dd5a693441567e08ae0cb93dc036ee0d56"
+    },
+    "results/tail426/c328-tail-side-recipe.json": {
+      "path": "results/tail426/c328-tail-side-recipe.json",
+      "sha256": "9923b208a7d29f28d4024b2d0dd0361fda2fdfa73b53a9f4950ea9bc6b995b2b"
+    },
+    "results/tail426/c328-tail-story-recipe.json": {
+      "path": "results/tail426/c328-tail-story-recipe.json",
+      "sha256": "3fd1e258db4ecdde6a1cdc136d02536fff50a2880732ba123c43a2aaaeb1312b"
+    },
+    "results/tail426/c328-tail-target-recipe.json": {
+      "path": "results/tail426/c328-tail-target-recipe.json",
+      "sha256": "168ea4d7565122cb8673672fc48da760eb4b06f3bc48dd2c3c20d72082260bae"
+    },
+    "results/tail426/c329-leader-finish-294-recipe.json": {
+      "path": "results/tail426/c329-leader-finish-294-recipe.json",
+      "sha256": "d21dc112da0e4cc058aa6fcda8b2b44487a84316f4303b3832b5300e01e8239d"
+    },
+    "results/tail426/c329-leader-finish-309-recipe.json": {
+      "path": "results/tail426/c329-leader-finish-309-recipe.json",
+      "sha256": "19f86e1a095e5269d3486926443edfbaff47942ed518ab62bee1b152b215e2e2"
+    },
+    "results/tail426/c329-leader-finish-324-recipe.json": {
+      "path": "results/tail426/c329-leader-finish-324-recipe.json",
+      "sha256": "12a4d29a17f3bd75f8ab55279be7c86c855c582326221ae54418c7e5b3879a75"
+    },
+    "results/tail426/c329-leader-finish-339-recipe.json": {
+      "path": "results/tail426/c329-leader-finish-339-recipe.json",
+      "sha256": "94a9f286838fc8dea514c249f21263d2912d4dca5c1dee86ae5d1f28e1e44dac"
+    },
+    "results/tail426/c329-leader-finish-354-recipe.json": {
+      "path": "results/tail426/c329-leader-finish-354-recipe.json",
+      "sha256": "e54de2a9331b2861bb1ea38056498dcf912344797c40ac8b288cd853f7121e51"
+    },
+    "results/tail426/c329-source-recipe.json": {
+      "path": "results/tail426/c329-source-recipe.json",
+      "sha256": "b53fbd86a78b8e1983cc813fe56551f9b868ea2f5beb6f0b075103f69990ecfb"
+    },
+    "results/tail426/c329-tail-rear-recipe.json": {
+      "path": "results/tail426/c329-tail-rear-recipe.json",
+      "sha256": "1c0a9c9c6a76582f5d197ea5f72636dd5a693441567e08ae0cb93dc036ee0d56"
+    },
+    "results/tail426/c329-tail-side-recipe.json": {
+      "path": "results/tail426/c329-tail-side-recipe.json",
+      "sha256": "9923b208a7d29f28d4024b2d0dd0361fda2fdfa73b53a9f4950ea9bc6b995b2b"
+    },
+    "results/tail426/c329-tail-story-recipe.json": {
+      "path": "results/tail426/c329-tail-story-recipe.json",
+      "sha256": "3fd1e258db4ecdde6a1cdc136d02536fff50a2880732ba123c43a2aaaeb1312b"
+    },
+    "results/tail426/c329-tail-target-recipe.json": {
+      "path": "results/tail426/c329-tail-target-recipe.json",
+      "sha256": "168ea4d7565122cb8673672fc48da760eb4b06f3bc48dd2c3c20d72082260bae"
+    },
+    "results/tail426/c330-leader-finish-294-recipe.json": {
+      "path": "results/tail426/c330-leader-finish-294-recipe.json",
+      "sha256": "1b6f0a88dfcd6b49c9657b735f0e20acf356d98f5e299d40e975faf5a862aaee"
+    },
+    "results/tail426/c330-leader-finish-304-recipe.json": {
+      "path": "results/tail426/c330-leader-finish-304-recipe.json",
+      "sha256": "4f15045c50267bc83aacca3f74c897d9795a04f01e323afbe07fb899163f6bca"
+    },
+    "results/tail426/c330-leader-finish-314-recipe.json": {
+      "path": "results/tail426/c330-leader-finish-314-recipe.json",
+      "sha256": "682cd33d035bc1f16b07eb39adb1fd0ec46269be582101bc985ce91b0191eb1d"
+    },
+    "results/tail426/c330-leader-finish-324-recipe.json": {
+      "path": "results/tail426/c330-leader-finish-324-recipe.json",
+      "sha256": "9831e2f09ce25dc6a5a07a4d1632872b2d9df80825f3279b44d6043d59b2a5ab"
+    },
+    "results/tail426/c330-leader-finish-334-recipe.json": {
+      "path": "results/tail426/c330-leader-finish-334-recipe.json",
+      "sha256": "006fa610569ae5188fef89d53cae6bff93769aad09fec444a162dbb694f7acc1"
+    },
+    "results/tail426/c330-leader-finish-344-recipe.json": {
+      "path": "results/tail426/c330-leader-finish-344-recipe.json",
+      "sha256": "d87c27c3180f4f63e37e325ca3c3181142428b78f0703d53f739a04173d7a6ae"
+    },
+    "results/tail426/c330-leader-finish-354-recipe.json": {
+      "path": "results/tail426/c330-leader-finish-354-recipe.json",
+      "sha256": "be8b14ed784d8f6025aee9976dfb1e71c4027e87efc99d5667d50e28796fc2a0"
+    },
+    "results/tail426/c330-leader-finish-364-recipe.json": {
+      "path": "results/tail426/c330-leader-finish-364-recipe.json",
+      "sha256": "e68a964315f46f46114eaa78b072ee63322bcaddfcdf425b5c5fe04d023465f1"
+    },
+    "results/tail426/c330-source-recipe.json": {
+      "path": "results/tail426/c330-source-recipe.json",
+      "sha256": "b53fbd86a78b8e1983cc813fe56551f9b868ea2f5beb6f0b075103f69990ecfb"
+    },
+    "results/tail426/c330-tail-story-recipe.json": {
+      "path": "results/tail426/c330-tail-story-recipe.json",
+      "sha256": "d1ead02c4dc4fb7a8ba64cb8b90928c2a4bf824dfbbc8cd31064bd48e0ae0219"
+    }
+  },
+  "kept_current": [
+    "results/nihang429-leader/c343-L_A-recipe.json",
+    "results/nihang429-leader/c343-L_B-recipe.json",
+    "results/nihang429-leader/c343-L_edge-recipe.json",
+    "results/nihang429-leader/c343-L_rest-recipe.json",
+    "results/nihang429-leader/c343-R_A-recipe.json",
+    "results/nihang429-leader/c343-R_B-recipe.json",
+    "results/nihang429-leader/c343-R_edge-recipe.json",
+    "results/nihang429-leader/c343-R_rest-recipe.json"
+  ],
+  "authority": "Original355cap unchanged; no context/profile limit increase."
+}

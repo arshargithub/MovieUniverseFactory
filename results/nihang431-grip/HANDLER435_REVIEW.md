@@ -1,0 +1,6 @@
+HL2afour-digit candidate only, using actual345shaft/native rest, independent CC0real grip photograph and anatomy reference. Analytic capsule fitting predicts bounded9.8mm hand shift and inward native-L-B rotations. Capsule success is not skin success: closed435bakes actual four fingers, carries unchanged thumb articulation, re-solves supported arm, then runs actual433skin/shaft distances and333palm radial check. Source pole/horse/right/torso/authored meshes protected; numeric drift guard1e-5. Inspect actual skin report before expensive views: deep digit/palm penetration rejects. Thumb remains unqualified and requires independent next unit, no whole grasp/actor claim.
+
+Code SHA 1741f7c814b39f9048ac8c2b507b1dc59bb9a9fc940cee8142d10ee09dfc9dcc
+Parameters {"kind": "mounted_spear435_fingers", "target": "mounted leader", "shift": [-0.008469299294181186, 0.004], "angles": [[1.0857428593867968, 0.6102441299777125, 0.7840370231325656], [1.1402427459983357, 0.8594332511396872, 0.9499679656331597], [1.1051507779122898, 0.8224957816317757, 0.7019569433807051], [0.8308120276574433, 0.7224100560306755, 0.44001415398427307]]}
+................................................................         [100%]
+64 passed in 0.79s

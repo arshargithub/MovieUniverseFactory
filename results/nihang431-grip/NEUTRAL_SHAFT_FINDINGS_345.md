@@ -1,0 +1,9 @@
+# Independent spear-hand findings
+
+Actual345left native neutral A/B/edge controls are saved and fresh-open rendered after diagnostic isolation repair. They provide the real thumb/MCP/precurve geometry; shading/mesh detail alone does not establish a robust anatomical recognizer. Edge native precurve is toward geometricB, and current left proximal phalanges bend toward that side. This differs from the Director-rejected right hand, whose native rest precurve isA but current proximal segments point-B. Do not flip both sides.
+
+Current left still fails. Actual shaft radius is18mm. Before neutral edits, evaluated finger-region vertices penetrate its fitted cylindrical surface in all294/303/314/333/350/367samples, reaching about18mm in the index group. This radial vertex test is not an exact volume/end-cap or thumb-to-index collision solver, but such deep axial-region penetration is a blocker. Director433also identifies compressed thumb/index contact.
+
+At333the source wrist matrix matches332source to1.5e-7;333is outside the276..314M1edited interval, so its forearm is unchanged. Wrist-to-middle-MCP axis is62.53degrees from the forearm, compared with5.72degrees in the actual native rest geometry. This vector comparison is not clinical flexion/deviation decomposition. Both Director433defects are substantiated.
+
+Smallest next repair: HL1changes the elbow/forearm support to align with the existing hand direction while keeping wrist, every finger, shaft and horse exact. A two-link sphere-intersection control predicts approximately10degrees at333with preserved lengths, by raising/repositioning the elbow, not by bending fingers. Actual clothing/shoulder and phase pictures must test it. Then HL2corrects thumb and full shaft closure; it must recheck HL1because moving the grasp can affect support. Right rein HRremains independently failed. Body/flag/look work remains withheld until hand units qualify.
