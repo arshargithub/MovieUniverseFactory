@@ -39,14 +39,16 @@ def warhorse_module():
     return module
 
 
-def coverage424_module():
+def coverage424_module(view='shot424_leader'):
     import importlib.util
-    spec=importlib.util.spec_from_file_location('mf_coverage424',Path(__file__).with_name('shot_camera424.py'))
+    filename='shot_camera425.py' if view.startswith('shot425_') else 'shot_camera424.py'
+    spec=importlib.util.spec_from_file_location('mf_coverage',Path(__file__).with_name(filename))
     module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module
 
 
 def validate(recipe):
-    module424=coverage424_module();COVERAGE424=module424.VIEWS;frame_allowed=module424.frame_allowed
+    module424=coverage424_module();module425=coverage424_module('shot425_leader');COVERAGE424=module424.VIEWS|module425.VIEWS
+    def frame_allowed(v,f):return coverage424_module(v).frame_allowed(v,f)
     coverage=isinstance(recipe,dict) and recipe.get('view') in COVERAGE424
     fields={'operation', 'frame', 'width', 'height', 'samples'}
     if coverage and recipe.get('operation')=='nihang_save':fields.add('view')
@@ -73,8 +75,8 @@ def validate(recipe):
 
 def diagnostic_camera(bpy,view):
     """Named evidence/coverage camera; never edits actor or source camera keys."""
-    if view.startswith('shot424_'):
-        return coverage424_module().camera(bpy,view)
+    if view.startswith(('shot424_','shot425_')):
+        return coverage424_module(view).camera(bpy,view)
     from mathutils import Vector
     if view in {'abhay_front402','abhay_side402','abhay_oblique402'}:
         return horse402_module().camera(bpy,view)
@@ -565,7 +567,7 @@ def run(out, job):
         artifacts.append('scene.blend')
     else:
         scene = bpy.context.scene
-        coverage424=recipe.get('view','').startswith('shot424_')
+        coverage424=recipe.get('view','').startswith(('shot424_','shot425_'))
         scene.render.engine = 'BLENDER_EEVEE' if coverage424 else 'CYCLES'
         if coverage424:scene.eevee.taa_render_samples=recipe['samples']
         scene.cycles.device = 'CPU'
@@ -590,7 +592,7 @@ def run(out, job):
             camera_matrix=[[float(v) for v in row] for row in scene.camera.matrix_world]
             coverage_landmarks=None
             if coverage424:
-                coverage_landmarks=coverage424_module().landmarks(bpy,scene.camera)
+                coverage_landmarks=coverage424_module(view).landmarks(bpy,scene.camera)
             try:bpy.ops.render.render(write_still=True)
             finally:
                 scene.camera=original_camera
