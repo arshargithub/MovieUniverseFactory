@@ -1,0 +1,1 @@
+Director426 follow-up to five-cycle question: “Yeah. And I suspect you can re-use a lot of the work we did to fix the tail for the Pashtun sequence”. Interpreted as affirmative approval of the pending five-tail-cycle proposal plus explicit reuse investigation. No spend/model/asset expansion.

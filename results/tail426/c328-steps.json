@@ -1,0 +1,219 @@
+[
+  {
+    "id": "source",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual source/pose/target proof within declared scope; no automatic motion/audio pass.",
+    "native_recipe": {
+      "path": "results/tail426/c328-source-recipe.json",
+      "sha256": "b53fbd86a78b8e1983cc813fe56551f9b868ea2f5beb6f0b075103f69990ecfb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+      "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44"
+    }
+  },
+  {
+    "id": "tail-target",
+    "kind": "build",
+    "depends_on": [
+      "source"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual source/pose/target proof within declared scope; no automatic motion/audio pass.",
+    "native_recipe": {
+      "path": "results/tail426/c328-tail-target-recipe.json",
+      "sha256": "168ea4d7565122cb8673672fc48da760eb4b06f3bc48dd2c3c20d72082260bae"
+    }
+  },
+  {
+    "id": "tail-side",
+    "kind": "proof",
+    "depends_on": [
+      "tail-target"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual source/pose/target proof within declared scope; no automatic motion/audio pass.",
+    "native_recipe": {
+      "path": "results/tail426/c328-tail-side-recipe.json",
+      "sha256": "9923b208a7d29f28d4024b2d0dd0361fda2fdfa73b53a9f4950ea9bc6b995b2b"
+    }
+  },
+  {
+    "id": "tail-rear",
+    "kind": "proof",
+    "depends_on": [
+      "tail-target"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual source/pose/target proof within declared scope; no automatic motion/audio pass.",
+    "native_recipe": {
+      "path": "results/tail426/c328-tail-rear-recipe.json",
+      "sha256": "1c0a9c9c6a76582f5d197ea5f72636dd5a693441567e08ae0cb93dc036ee0d56"
+    }
+  },
+  {
+    "id": "tail-story",
+    "kind": "proof",
+    "depends_on": [
+      "tail-target"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual source/pose/target proof within declared scope; no automatic motion/audio pass.",
+    "native_recipe": {
+      "path": "results/tail426/c328-tail-story-recipe.json",
+      "sha256": "3fd1e258db4ecdde6a1cdc136d02536fff50a2880732ba123c43a2aaaeb1312b"
+    }
+  },
+  {
+    "id": "leader-finish-294",
+    "kind": "build",
+    "depends_on": [
+      "tail-target",
+      "tail-side",
+      "tail-rear",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual source/pose/target proof within declared scope; no automatic motion/audio pass.",
+    "native_recipe": {
+      "path": "results/tail426/c328-leader-finish-294-recipe.json",
+      "sha256": "d21dc112da0e4cc058aa6fcda8b2b44487a84316f4303b3832b5300e01e8239d"
+    }
+  },
+  {
+    "id": "leader-finish-309",
+    "kind": "build",
+    "depends_on": [
+      "tail-target",
+      "tail-side",
+      "tail-rear",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual source/pose/target proof within declared scope; no automatic motion/audio pass.",
+    "native_recipe": {
+      "path": "results/tail426/c328-leader-finish-309-recipe.json",
+      "sha256": "19f86e1a095e5269d3486926443edfbaff47942ed518ab62bee1b152b215e2e2"
+    }
+  },
+  {
+    "id": "leader-finish-324",
+    "kind": "build",
+    "depends_on": [
+      "tail-target",
+      "tail-side",
+      "tail-rear",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual source/pose/target proof within declared scope; no automatic motion/audio pass.",
+    "native_recipe": {
+      "path": "results/tail426/c328-leader-finish-324-recipe.json",
+      "sha256": "12a4d29a17f3bd75f8ab55279be7c86c855c582326221ae54418c7e5b3879a75"
+    }
+  },
+  {
+    "id": "leader-finish-339",
+    "kind": "build",
+    "depends_on": [
+      "tail-target",
+      "tail-side",
+      "tail-rear",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual source/pose/target proof within declared scope; no automatic motion/audio pass.",
+    "native_recipe": {
+      "path": "results/tail426/c328-leader-finish-339-recipe.json",
+      "sha256": "94a9f286838fc8dea514c249f21263d2912d4dca5c1dee86ae5d1f28e1e44dac"
+    }
+  },
+  {
+    "id": "leader-finish-354",
+    "kind": "build",
+    "depends_on": [
+      "tail-target",
+      "tail-side",
+      "tail-rear",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual source/pose/target proof within declared scope; no automatic motion/audio pass.",
+    "native_recipe": {
+      "path": "results/tail426/c328-leader-finish-354-recipe.json",
+      "sha256": "e54de2a9331b2861bb1ea38056498dcf912344797c40ac8b288cd853f7121e51"
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "status": "FORMAL_REVIEW_PACKET_BLOCKED",
+  "error": "GOV397_CONTEXT_OVERFLOW_RECONCILE_NO_TRUNCATION",
+  "canonical_stage": "REVIEWING",
+  "cycle": 330,
+  "max_corrections": 330,
+  "context_cap_bytes": 65536,
+  "candidate_artifact_bindings": 133,
+  "candidate_json_bytes": 25302,
+  "evidence": {
+    "path": "results/tail426/closeout.log",
+    "sha256": "d99ca162cf1319ca704ef99cb0c9df439190cb4884e928a18f9d3184cc871c32"
+  },
+  "scope": "No cap/policy change, source truncation, native rerun or artistic waiver. Manual313 queue explicitly separates complete scoped evidence from blocked formal transport.",
+  "remediation": "Reconcile lossless review artifact transport in a separate scoped engineering package before future covered work; preserve all current failures and candidates."
+}

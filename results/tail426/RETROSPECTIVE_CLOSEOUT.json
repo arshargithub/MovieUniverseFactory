@@ -1,0 +1,34 @@
+{
+  "current_plan": "60531a83e45c364c59269f957f0b4ff95517390eb499817dde745a60cc669666",
+  "outcome_event": "tail426-c330-final-scoped-outcome",
+  "interventions": {
+    "tail426-c330-__requirements__-response-admit": {
+      "effect_required": true,
+      "evaluation": "tail426-c330-effect-__requirements__",
+      "key": "__requirements__",
+      "outcome_event": "tail426-c330-final-scoped-outcome",
+      "plan": "60531a83e45c364c59269f957f0b4ff95517390eb499817dde745a60cc669666",
+      "response_event": "tail426-c330-__requirements__-response",
+      "result": "inconclusive"
+    },
+    "tail426-c330-director_av-response-admit": {
+      "effect_required": true,
+      "evaluation": "tail426-c330-effect-director_av",
+      "key": "director_av",
+      "outcome_event": "tail426-c330-final-scoped-outcome",
+      "plan": "60531a83e45c364c59269f957f0b4ff95517390eb499817dde745a60cc669666",
+      "response_event": "tail426-c330-director_av-response",
+      "result": "inconclusive"
+    },
+    "tail426-c330-reuse-response-admit": {
+      "effect_required": true,
+      "evaluation": "tail426-c330-effect-reuse",
+      "key": "reuse",
+      "outcome_event": "tail426-c330-final-scoped-outcome",
+      "plan": "60531a83e45c364c59269f957f0b4ff95517390eb499817dde745a60cc669666",
+      "response_event": "tail426-c330-reuse-response",
+      "result": "effective"
+    }
+  },
+  "limitations": "Effective only for actual reuse checks. AV/meta are explicitly inconclusive, not passed; original root rejection/history preserved."
+}

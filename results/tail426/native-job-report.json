@@ -1,0 +1,334 @@
+{
+  "jobs": [
+    {
+      "id": "tail426-c327-inspect",
+      "cycle": 327,
+      "status": "RETURNED",
+      "operation": "nihang_patch",
+      "view": null,
+      "frame_count": 0,
+      "canonical_job_seconds": 28.075755,
+      "worker_elapsed_seconds": 23.552129707997665,
+      "start": "2026-10-30T14:37:59.366781+00:00",
+      "end": "2026-10-30T14:38:27.442536+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c327-inspect/runner-status.json",
+        "sha256": "8b34b50bffef4141c802d2429ddc391eba40766e59228805667f36893b520533"
+      }
+    },
+    {
+      "id": "tail426-c328-source",
+      "cycle": 328,
+      "status": "RETURNED",
+      "operation": "nihang_save",
+      "view": null,
+      "frame_count": 0,
+      "canonical_job_seconds": 10.289422,
+      "worker_elapsed_seconds": 6.842568792002567,
+      "start": "2026-10-30T15:02:26.885134+00:00",
+      "end": "2026-10-30T15:02:37.174556+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c328-source/runner-status.json",
+        "sha256": "b3b1ac74812fd68ed7bc846c052b16dfd76b624f46ade9f24fc48e5d012200b5"
+      }
+    },
+    {
+      "id": "tail426-c328-tail-target",
+      "cycle": 328,
+      "status": "RETURNED",
+      "operation": "nihang_patch",
+      "view": null,
+      "frame_count": 0,
+      "canonical_job_seconds": 83.308344,
+      "worker_elapsed_seconds": 79.86348133399952,
+      "start": "2026-10-30T15:03:17.583248+00:00",
+      "end": "2026-10-30T15:04:40.891592+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c328-tail-target/runner-status.json",
+        "sha256": "58ac5f3f62f62e672679debcdb60801c473fe0f1e2a9031e32f53980eb2e2bd8"
+      }
+    },
+    {
+      "id": "tail426-c328-tail-side",
+      "cycle": 328,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "tail426_side",
+      "frame_count": 6,
+      "canonical_job_seconds": 156.175426,
+      "worker_elapsed_seconds": 152.03386587500063,
+      "start": "2026-10-30T15:05:25.314640+00:00",
+      "end": "2026-10-30T15:08:01.490066+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c328-tail-side/runner-status.json",
+        "sha256": "13d5f640d4cc54923857df3a888c12b8c1c825b5ccc63d882ab437447bc684df"
+      }
+    },
+    {
+      "id": "tail426-c328-tail-rear",
+      "cycle": 328,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "tail426_rear",
+      "frame_count": 6,
+      "canonical_job_seconds": 159.044251,
+      "worker_elapsed_seconds": 154.35282862499662,
+      "start": "2026-10-30T15:08:04.812325+00:00",
+      "end": "2026-10-30T15:10:43.856576+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c328-tail-rear/runner-status.json",
+        "sha256": "accbe98cc903360dd7579f5f81d56025956bbf6f5f84afe838e665a20e347e5f"
+      }
+    },
+    {
+      "id": "tail426-c329-source",
+      "cycle": 329,
+      "status": "RETURNED",
+      "operation": "nihang_save",
+      "view": null,
+      "frame_count": 0,
+      "canonical_job_seconds": 11.414786,
+      "worker_elapsed_seconds": 6.396485749999556,
+      "start": "2026-10-30T15:16:52.844151+00:00",
+      "end": "2026-10-30T15:17:04.258937+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c329-source/runner-status.json",
+        "sha256": "d14c6c050cb08fa21a4245c39a99fa43260e687ba17efa9f4366697521d7b24d"
+      }
+    },
+    {
+      "id": "tail426-c329-tail-target",
+      "cycle": 329,
+      "status": "RETURNED",
+      "operation": "nihang_patch",
+      "view": null,
+      "frame_count": 0,
+      "canonical_job_seconds": 108.384984,
+      "worker_elapsed_seconds": 103.20554600000105,
+      "start": "2026-10-30T15:17:31.325875+00:00",
+      "end": "2026-10-30T15:19:19.710859+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c329-tail-target/runner-status.json",
+        "sha256": "cc158ae6eaab8dbbd6f2412f337fbf36e3e3beb0fbb4b4ff854ab6dbac70bc1f"
+      }
+    },
+    {
+      "id": "tail426-c329-tail-side",
+      "cycle": 329,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "tail426_side",
+      "frame_count": 6,
+      "canonical_job_seconds": 169.137738,
+      "worker_elapsed_seconds": 164.02788516700093,
+      "start": "2026-10-30T15:20:03.511678+00:00",
+      "end": "2026-10-30T15:22:52.649416+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c329-tail-side/runner-status.json",
+        "sha256": "5d1721211696592de354617af9ce8c1f474234f4e6f3e275fb4c384d4b8070e9"
+      }
+    },
+    {
+      "id": "tail426-c329-tail-story",
+      "cycle": 329,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 6,
+      "canonical_job_seconds": 251.159126,
+      "worker_elapsed_seconds": 245.07543712500046,
+      "start": "2026-10-30T15:22:56.857213+00:00",
+      "end": "2026-10-30T15:27:08.016339+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c329-tail-story/runner-status.json",
+        "sha256": "c7f8744072623453198f5dda4f1d0f0555fa2e9977c6ba3397e09037175ecbd9"
+      }
+    },
+    {
+      "id": "tail426-c329-tail-rear",
+      "cycle": 329,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "tail426_rear",
+      "frame_count": 6,
+      "canonical_job_seconds": 186.588383,
+      "worker_elapsed_seconds": 180.6541814580014,
+      "start": "2026-10-30T15:27:12.258021+00:00",
+      "end": "2026-10-30T15:30:18.846404+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c329-tail-rear/runner-status.json",
+        "sha256": "a75f73f0098f728183ca04b29d95883ab916e2419e9f267dcb30db826612f99f"
+      }
+    },
+    {
+      "id": "tail426-c330-source",
+      "cycle": 330,
+      "status": "RETURNED",
+      "operation": "nihang_save",
+      "view": null,
+      "frame_count": 0,
+      "canonical_job_seconds": 11.604538,
+      "worker_elapsed_seconds": 7.000867250000738,
+      "start": "2026-10-30T15:33:52.918787+00:00",
+      "end": "2026-10-30T15:34:04.523325+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c330-source/runner-status.json",
+        "sha256": "09f4d05b62dad34144de3473876738f89346e8231d094aa4e75724ddc6a35339"
+      }
+    },
+    {
+      "id": "tail426-c330-tail-story",
+      "cycle": 330,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 3,
+      "canonical_job_seconds": 104.85924,
+      "worker_elapsed_seconds": 100.3998676250012,
+      "start": "2026-10-30T15:35:19.192337+00:00",
+      "end": "2026-10-30T15:37:04.051577+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c330-tail-story/runner-status.json",
+        "sha256": "dbebc18126c12b17ae89337bc07a4e533558fc9a5e70e8a3ac313cc0a0943d47"
+      }
+    },
+    {
+      "id": "tail426-c330-leader-finish-294",
+      "cycle": 330,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 11,
+      "canonical_job_seconds": 345.093863,
+      "worker_elapsed_seconds": 340.12891887500155,
+      "start": "2026-10-30T15:37:49.281406+00:00",
+      "end": "2026-10-30T15:43:34.375269+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c330-leader-finish-294/runner-status.json",
+        "sha256": "518c6e0b8ea87a9bbbe0785248b96d26f499f4f56d11ea751fbf4b036f0fc94d"
+      }
+    },
+    {
+      "id": "tail426-c330-leader-finish-304",
+      "cycle": 330,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 11,
+      "canonical_job_seconds": 356.220384,
+      "worker_elapsed_seconds": 349.93990583399864,
+      "start": "2026-10-30T15:43:40.135392+00:00",
+      "end": "2026-10-30T15:49:36.355776+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c330-leader-finish-304/runner-status.json",
+        "sha256": "6814774c5f75bc319245e586abf578ea68260cdcf62bee1cb331e0beaae66be8"
+      }
+    },
+    {
+      "id": "tail426-c330-leader-finish-314",
+      "cycle": 330,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 11,
+      "canonical_job_seconds": 399.049435,
+      "worker_elapsed_seconds": 392.4697991659996,
+      "start": "2026-10-30T15:49:41.544300+00:00",
+      "end": "2026-10-30T15:56:20.593735+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c330-leader-finish-314/runner-status.json",
+        "sha256": "f9b3be1f3341feb689fd7825445b46568723989b732b809339df74adf47ef0a5"
+      }
+    },
+    {
+      "id": "tail426-c330-leader-finish-324",
+      "cycle": 330,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 10,
+      "canonical_job_seconds": 2185.583821,
+      "worker_elapsed_seconds": 320.38962937500037,
+      "start": "2026-10-30T15:56:25.254275+00:00",
+      "end": "2026-10-30T16:32:50.838096+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c330-leader-finish-324/runner-status.json",
+        "sha256": "1167eb9c653a0e26f95e385a971ae7f076589612c68a8a007313306af5c08124"
+      }
+    },
+    {
+      "id": "tail426-c330-leader-finish-334",
+      "cycle": 330,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 11,
+      "canonical_job_seconds": 307.511136,
+      "worker_elapsed_seconds": 302.7349349169999,
+      "start": "2026-10-30T16:32:53.359694+00:00",
+      "end": "2026-10-30T16:38:00.870830+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c330-leader-finish-334/runner-status.json",
+        "sha256": "eba63ee02781f23b72be5ab8feb045bf780b5c4fa6d642c03acb278278b420fa"
+      }
+    },
+    {
+      "id": "tail426-c330-leader-finish-344",
+      "cycle": 330,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 11,
+      "canonical_job_seconds": 301.259693,
+      "worker_elapsed_seconds": 296.089993333997,
+      "start": "2026-10-30T16:38:05.394013+00:00",
+      "end": "2026-10-30T16:43:06.653706+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c330-leader-finish-344/runner-status.json",
+        "sha256": "5261b352e0242102a6aa9f9c97cb56383e66295571fcf24300452e9651c9c0d0"
+      }
+    },
+    {
+      "id": "tail426-c330-leader-finish-354",
+      "cycle": 330,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 11,
+      "canonical_job_seconds": 310.807679,
+      "worker_elapsed_seconds": 306.0083364580023,
+      "start": "2026-10-30T16:43:10.827490+00:00",
+      "end": "2026-10-30T16:48:21.635169+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c330-leader-finish-354/runner-status.json",
+        "sha256": "44328bd1881b84ff075fa7a7297c5cbc30ef9913428179ccbca10541c46c5494"
+      }
+    },
+    {
+      "id": "tail426-c330-leader-finish-364",
+      "cycle": 330,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 5,
+      "canonical_job_seconds": 151.534033,
+      "worker_elapsed_seconds": 147.43363225000212,
+      "start": "2026-10-30T16:48:24.089328+00:00",
+      "end": "2026-10-30T16:50:55.623361+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/tail426-c330-leader-finish-364/runner-status.json",
+        "sha256": "4573ebf50cfd1898cab73662eb7a887b874172abc826b4ceccb1259143450b40"
+      }
+    }
+  ],
+  "total_jobs": 20,
+  "returned_jobs": 20,
+  "rendered_frame_outputs": 114,
+  "native_job_seconds": 5637.102037000001,
+  "worker_seconds": 3678.600294918004,
+  "scope": "Actual native tail work including failed jobs, proofs and repeated controls. Unique replacement frames74; do not add job sums to overlapping assistant engagement.",
+  "coverage": "Canonical native intervals exact. Outer engagement interval includes foreground work and render waiting; exact active reasoning/render-wait partition not captured. Bootstrap before recorded start excluded; A31-minute interval between328/329 is unclassified; native rendering resumed. No verified Director idle is subtracted.",
+  "engineering_usage": "UNKNOWN",
+  "new_provider_calls": 0,
+  "new_cloud_calls": 0
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "source",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual unchanged-tail source/pose or finish evidence; Director AV remains pending.",
+    "native_recipe": {
+      "path": "results/tail426/c330-source-recipe.json",
+      "sha256": "b53fbd86a78b8e1983cc813fe56551f9b868ea2f5beb6f0b075103f69990ecfb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/tail426-c329-tail-target/scene.blend",
+      "sha256": "ec00536b22b80a272a95e94231f68f270992dd11052d9b406915f27ce2d35eaa"
+    }
+  },
+  {
+    "id": "tail-story",
+    "kind": "proof",
+    "depends_on": [
+      "source"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual unchanged-tail source/pose or finish evidence; Director AV remains pending.",
+    "native_recipe": {
+      "path": "results/tail426/c330-tail-story-recipe.json",
+      "sha256": "d1ead02c4dc4fb7a8ba64cb8b90928c2a4bf824dfbbc8cd31064bd48e0ae0219"
+    }
+  },
+  {
+    "id": "leader-finish-294",
+    "kind": "build",
+    "depends_on": [
+      "source",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual unchanged-tail source/pose or finish evidence; Director AV remains pending.",
+    "native_recipe": {
+      "path": "results/tail426/c330-leader-finish-294-recipe.json",
+      "sha256": "1b6f0a88dfcd6b49c9657b735f0e20acf356d98f5e299d40e975faf5a862aaee"
+    }
+  },
+  {
+    "id": "leader-finish-304",
+    "kind": "build",
+    "depends_on": [
+      "source",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual unchanged-tail source/pose or finish evidence; Director AV remains pending.",
+    "native_recipe": {
+      "path": "results/tail426/c330-leader-finish-304-recipe.json",
+      "sha256": "4f15045c50267bc83aacca3f74c897d9795a04f01e323afbe07fb899163f6bca"
+    }
+  },
+  {
+    "id": "leader-finish-314",
+    "kind": "build",
+    "depends_on": [
+      "source",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual unchanged-tail source/pose or finish evidence; Director AV remains pending.",
+    "native_recipe": {
+      "path": "results/tail426/c330-leader-finish-314-recipe.json",
+      "sha256": "682cd33d035bc1f16b07eb39adb1fd0ec46269be582101bc985ce91b0191eb1d"
+    }
+  },
+  {
+    "id": "leader-finish-324",
+    "kind": "build",
+    "depends_on": [
+      "source",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual unchanged-tail source/pose or finish evidence; Director AV remains pending.",
+    "native_recipe": {
+      "path": "results/tail426/c330-leader-finish-324-recipe.json",
+      "sha256": "9831e2f09ce25dc6a5a07a4d1632872b2d9df80825f3279b44d6043d59b2a5ab"
+    }
+  },
+  {
+    "id": "leader-finish-334",
+    "kind": "build",
+    "depends_on": [
+      "source",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual unchanged-tail source/pose or finish evidence; Director AV remains pending.",
+    "native_recipe": {
+      "path": "results/tail426/c330-leader-finish-334-recipe.json",
+      "sha256": "006fa610569ae5188fef89d53cae6bff93769aad09fec444a162dbb694f7acc1"
+    }
+  },
+  {
+    "id": "leader-finish-344",
+    "kind": "build",
+    "depends_on": [
+      "source",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual unchanged-tail source/pose or finish evidence; Director AV remains pending.",
+    "native_recipe": {
+      "path": "results/tail426/c330-leader-finish-344-recipe.json",
+      "sha256": "d87c27c3180f4f63e37e325ca3c3181142428b78f0703d53f739a04173d7a6ae"
+    }
+  },
+  {
+    "id": "leader-finish-354",
+    "kind": "build",
+    "depends_on": [
+      "source",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual unchanged-tail source/pose or finish evidence; Director AV remains pending.",
+    "native_recipe": {
+      "path": "results/tail426/c330-leader-finish-354-recipe.json",
+      "sha256": "be8b14ed784d8f6025aee9976dfb1e71c4027e87efc99d5667d50e28796fc2a0"
+    }
+  },
+  {
+    "id": "leader-finish-364",
+    "kind": "build",
+    "depends_on": [
+      "source",
+      "tail-story"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual unchanged-tail source/pose or finish evidence; Director AV remains pending.",
+    "native_recipe": {
+      "path": "results/tail426/c330-leader-finish-364-recipe.json",
+      "sha256": "e68a964315f46f46114eaa78b072ee63322bcaddfcdf425b5c5fe04d023465f1"
+    }
+  }
+]

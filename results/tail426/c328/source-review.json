@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Read original80 source and saved derivative snapshot. Native source/action preserved; dependencies empty and no unsafe/invalid driver diagnostics. This save is transport only, not tail improvement.",
+  "comparison": "Actual original80 source, tail426 ownership/primary-preservation and frozen425 camera; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/tail426-c328-source/snapshot.json",
+      "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/tail426-c328-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/tail426-c328-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/tail426-c328-source/scene.blend",
+      "sha256": "3f14709ed1580462cd64a642e3d30de7554d8661e12cf7cf6762564248af5c0c"
+    }
+  },
+  "run_digest": "2a48ead7e9403c6cba8a6b451f865fad2fe38ee1c16148397af04bbada4b85bf",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Read original80 source and saved derivative snapshot. Native source/action preserved; dependencies empty and no unsafe/invalid driver diagnostics. This save is transport only, not tail improvement."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Read original80 source and saved derivative snapshot. Native source/action preserved; dependencies empty and no unsafe/invalid driver diagnostics. This save is transport only, not tail improvement."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Read original80 source and saved derivative snapshot. Native source/action preserved; dependencies empty and no unsafe/invalid driver diagnostics. This save is transport only, not tail improvement."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Read original80 source and saved derivative snapshot. Native source/action preserved; dependencies empty and no unsafe/invalid driver diagnostics. This save is transport only, not tail improvement."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Read original80 source and saved derivative snapshot. Native source/action preserved; dependencies empty and no unsafe/invalid driver diagnostics. This save is transport only, not tail improvement."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Read original80 source and saved derivative snapshot. Native source/action preserved; dependencies empty and no unsafe/invalid driver diagnostics. This save is transport only, not tail improvement."
+    }
+  }
+}

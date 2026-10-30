@@ -1,0 +1,24 @@
+[
+  {
+    "id": "inspect",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av"
+    ],
+    "acceptance": "Actual source ownership and chronological transform inventory; no artistic tail pass.",
+    "native_recipe": {
+      "path": "results/tail426/c326-inspect-recipe.json",
+      "sha256": "3ad5bb930b9413124952bbf330c8c02aa9cfdc9e6e6139612c15c405f7fcce12"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+      "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44"
+    }
+  }
+]

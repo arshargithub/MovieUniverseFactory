@@ -1,0 +1,9 @@
+#426 closed diagnostic handler review
+
+Reviewed new mounted_tail426_inspect patch kind: exact kind/target only, no paths, code or numeric caller transforms. Opens through canonical Bridge; reads tail-named object ownership, hidden states, curve geometry, modifiers/materials and actual tail chain276–367. Restores frame/subframe; creates no object, pose, mesh, material or animation edit. The standard patch transport saves only a derivative and records selected before/after state. No arbitrary asset scripts run.
+
+Tests:5 new closed-vocabulary/integration cases plus inherited native patch/handler regressions. This qualifies diagnostic transport only. Actual returned source ownership must be inspected before selecting the final tail representation. No artistic or continuous-motion pass.
+
+Build extension: exact mounted_tail426_build target horse only. Reuses207 pinned/length-projection design in metres, preserves six native dock points and every original body/rig sample276–367. Hides only45 verified old overlay curves; creates one528-strand world-space groom with92-frame shape keys. No native body, bone, primary action or camera edit. New camera diagnostics are temporary fixed tail views.55 focused tests pass, including stationary hang, root-driven lag, length/root bounds and malformed input rejection. Numeric checks are not art acceptance; actual root/hock/ground/whole-shot frames must pass before dense rendering.
+
+Admission repair:326 was blocked before a native worker because the closed read-only diagnostic was initially classified as general custom authoring.327 explicitly integrated that diagnostic classification. A separate historical-meta-note helper can record only NOT_TESTED against an exact older brief and actual same-plan outcome; it cannot grant an artistic PASS.93 tests pass. No old failure or counter erased.

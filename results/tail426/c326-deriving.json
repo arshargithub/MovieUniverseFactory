@@ -1,0 +1,1508 @@
+{
+  "input_digest": "5ca0803da4ca4de853f60781cb94feb03afaedc61e7670b1d30bd595e9e96d62",
+  "outcome": "complete",
+  "artifact": {
+    "requirements": [
+      {
+        "criterion": "Original80 body/chest/limb/rider/tack primary poses and all accepted masters unchanged; diagnostic may not edit the tail.",
+        "director_av": false,
+        "id": "preservation",
+        "modes": [
+          "technical",
+          "authority"
+        ]
+      },
+      {
+        "criterion": "Inventory actual visible tail objects, their parent/bone/cache ownership, hidden legacy layers and current root alignment.",
+        "director_av": false,
+        "id": "geography",
+        "modes": [
+          "technical",
+          "authority"
+        ]
+      },
+      {
+        "criterion": "Inspect root/middle/tip over276..367 and identify whether visible points inherit only one bone or a deforming chain.",
+        "director_av": false,
+        "id": "bridge",
+        "modes": [
+          "technical",
+          "authority"
+        ]
+      },
+      {
+        "criterion": "Decide evidence-based representation: retain adequate groom and repair ownership, or adapt Pashtun root-pinned bushy guide approach; no unsupported blind bone patch.",
+        "director_av": false,
+        "id": "leader",
+        "modes": [
+          "technical",
+          "authority"
+        ]
+      },
+      {
+        "criterion": "Keep425 camera and full music cuts protected; use read-only source inspection now and only tail-visible frames later.",
+        "director_av": false,
+        "id": "reuse",
+        "modes": [
+          "technical",
+          "authority"
+        ]
+      },
+      {
+        "criterion": "Later integrated tail through full accepted action needs Director full-speed naturalness review; no current production-tail pass.",
+        "director_av": true,
+        "id": "director_av",
+        "modes": [
+          "direct_motion",
+          "direct_audio"
+        ]
+      }
+    ],
+    "beats": [
+      {
+        "audience_read": "A believable weighted full tail supports the commanding rear without attracting attention as a rigid rod.",
+        "framing": "Keep425 portrait composition; add revealing tail-root reverse diagnostic only, never replace story camera.",
+        "id": "exchange",
+        "lenses": {
+          "anatomy_contact": {
+            "applies": true,
+            "requirements": [
+              "leader"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          },
+          "animation_physics": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "director_av"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          },
+          "camera_editorial": {
+            "applies": true,
+            "requirements": [
+              "geography",
+              "bridge",
+              "leader",
+              "director_av"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          },
+          "effects_environment": {
+            "applies": true,
+            "requirements": [
+              "leader"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          },
+          "production_reuse": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "reuse"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          },
+          "sound_music": {
+            "applies": true,
+            "requirements": [
+              "reuse",
+              "director_av"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          },
+          "story_performance": {
+            "applies": true,
+            "requirements": [
+              "geography",
+              "bridge",
+              "director_av"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          }
+        }
+      }
+    ],
+    "derivations": {
+      "bridge": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "story_performance",
+          "camera_editorial"
+        ],
+        "derivation": "Inspect root/middle/tip over276..367 and identify whether visible points inherit only one bone or a deforming chain.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail"
+        ]
+      },
+      "director_av": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "story_performance",
+          "camera_editorial",
+          "animation_physics",
+          "sound_music"
+        ],
+        "derivation": "Later integrated tail through full accepted action needs Director full-speed naturalness review; no current production-tail pass.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail"
+        ]
+      },
+      "geography": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "story_performance",
+          "camera_editorial"
+        ],
+        "derivation": "Inventory actual visible tail objects, their parent/bone/cache ownership, hidden legacy layers and current root alignment.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail"
+        ]
+      },
+      "leader": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "camera_editorial",
+          "anatomy_contact",
+          "effects_environment"
+        ],
+        "derivation": "Decide evidence-based representation: retain adequate groom and repair ownership, or adapt Pashtun root-pinned bushy guide approach; no unsupported blind bone patch.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail"
+        ]
+      },
+      "preservation": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "animation_physics",
+          "production_reuse"
+        ],
+        "derivation": "Original80 body/chest/limb/rider/tack primary poses and all accepted masters unchanged; diagnostic may not edit the tail.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail"
+        ]
+      },
+      "reuse": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "sound_music",
+          "production_reuse"
+        ],
+        "derivation": "Keep425 camera and full music cuts protected; use read-only source inspection now and only tail-visible frames later.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail"
+        ]
+      }
+    },
+    "context_mapping": {
+      "direction": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "learnings": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "film_language": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director_preferences": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "references": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "controls": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "constraints": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "cast_findings": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "audit348": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "reconciliation351": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy352": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy353": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "lessons352": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy354": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "retro354": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "lessons353": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy357": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "lessons354": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy358": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "lessons357": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy361": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "lessons358": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "routing360": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy362": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "lessons361": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "audit363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "structural111": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "causal363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "cloth363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director374": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy374": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "carry373": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "form_failure365": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director375": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "carry374": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director376": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "carry375": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director379": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "reference378": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "target379": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director380": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director381": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "target381": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director383": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy383": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "carry381": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director384": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy384": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "refs384": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director386": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "scope386": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "effects386": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "audit385": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy386": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director387": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "closure226": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director390": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy390": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director402": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director404": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director409": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director411": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director412": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "progress412": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "nano_reassessment412": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director416": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director-extra25": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director424": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "continuity423": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "rear_approval423": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "camera_handler424": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director425": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "handler425": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "director426": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "tail426_followup": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "tail426_reuse": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      },
+      "tail426_handler": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to tail/ownership and preservation; preserve history without reviving anatomy work."
+      }
+    },
+    "knowledge_mapping": {
+      "construction_interfaces": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "reuse_envelope": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "vehicle_response": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "animal_coordination": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "crowd_support": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "drainage_use": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "authority": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "strategy": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "visual_gate": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "anticipation": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "stopping": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "versioning": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "economics": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "representation": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "anatomy": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "motion": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "secondary": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "look": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "render_profile": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "cache_safety": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "rights": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "current_state": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "au_reference": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "au_deformation": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "au_performance": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "au_contact": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "au_surface": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "au_staging": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "au_reuse": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "sikh_scope": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "sikh_cloth": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "sikh_motion": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      },
+      "sikh_geography": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Apply current tail source/physical-response, reuse and known-failure interfaces; no character/anatomy reconstruction or new actor qualification."
+      }
+    },
+    "reference_readiness": {
+      "version": 1,
+      "scope": {
+        "version": 1,
+        "id": "tail426",
+        "kind": "production",
+        "needs": [
+          {
+            "id": "mechanics",
+            "purpose": "motion_mechanics",
+            "question": "How does tail hang, lag and recover through rear?",
+            "critical": true,
+            "coverage": [
+              "prep",
+              "rear",
+              "recovery"
+            ]
+          },
+          {
+            "id": "design",
+            "purpose": "design",
+            "question": "Which groom quality and film look are already accepted?",
+            "critical": true,
+            "coverage": [
+              "groom"
+            ]
+          }
+        ]
+      },
+      "decisions": {
+        "mechanics": {
+          "decision": "reuse_existing",
+          "status": "sufficient",
+          "reason": "Actual source timed controls inspected and existing implementations reviewed; adequate for ownership/representation choice. Native attachment remains unknown until diagnostic.",
+          "reopen_when": "Current-source inspection reveals a different groom or source coverage cannot constrain tail mechanics.",
+          "references": [
+            {
+              "id": "tail_mechanics",
+              "origin": "director",
+              "observation": "{'prep': 'Visible relaxed hanging dock during single-hoof brace14..15s.', 'rear': 'Reference15.6..18s shows tail hanging behind pelvis rather than rigidly following body angle.', 'recovery': 'Reference continuation supplies broad landing response; fine fibers are unresolved, so no literal fiber timing claim.'}",
+              "governs": "mechanics",
+              "excluded_authority": "No exact breed/body/coat/light copying or unobserved fiber proof.",
+              "provenance": "Local Director source / accepted production master.",
+              "rights_use": "reference_only",
+              "coverage": {
+                "prep": "Visible relaxed hanging dock during single-hoof brace14..15s.",
+                "rear": "Reference15.6..18s shows tail hanging behind pelvis rather than rigidly following body angle.",
+                "recovery": "Reference continuation supplies broad landing response; fine fibers are unresolved, so no literal fiber timing claim."
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                }
+              ]
+            }
+          ]
+        },
+        "design": {
+          "decision": "reuse_existing",
+          "status": "sufficient",
+          "reason": "Actual source timed controls inspected and existing implementations reviewed; adequate for ownership/representation choice. Native attachment remains unknown until diagnostic.",
+          "reopen_when": "Current-source inspection reveals a different groom or source coverage cannot constrain tail mechanics.",
+          "references": [
+            {
+              "id": "pashtun_tail",
+              "origin": "accepted_asset",
+              "observation": "{'groom': 'Accepted248 film and207 implementation show coherent dense tail, root pinning and flexible length-preserving shape.'}",
+              "governs": "design",
+              "excluded_authority": "No exact breed/body/coat/light copying or unobserved fiber proof.",
+              "provenance": "Local Director source / accepted production master.",
+              "rights_use": "reference_only",
+              "coverage": {
+                "groom": "Accepted248 film and207 implementation show coherent dense tail, root pinning and flexible length-preserving shape."
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4",
+                  "sha256": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "reference_mapping": {
+      "preservation": [
+        "mechanics",
+        "design"
+      ],
+      "geography": [
+        "mechanics",
+        "design"
+      ],
+      "bridge": [
+        "mechanics",
+        "design"
+      ],
+      "leader": [
+        "mechanics",
+        "design"
+      ],
+      "reuse": [
+        "mechanics",
+        "design"
+      ],
+      "director_av": [
+        "mechanics",
+        "design"
+      ]
+    }
+  }
+}

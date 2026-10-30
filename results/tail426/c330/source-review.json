@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Fresh330 derivative selected snapshot matches329 target exactly. No authoring was invoked; all body/rig/source-tail state retained, safe dependencies unchanged. Transport only.",
+  "comparison": "Actual original80 source, tail426 ownership/primary-preservation and frozen425 camera; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/tail426-c330-source/snapshot.json",
+      "sha256": "66cf6e0684832dc063d45735f2ab33b26ebe3ec5fb7e734fe0d503d0613ec660"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/tail426-c330-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/tail426-c330-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/tail426-c330-source/scene.blend",
+      "sha256": "2ff651e70dec21daa0bfd708882b5fcfcf18bf3462e1bc27acdd8e0741e2076f"
+    }
+  },
+  "run_digest": "36e43607d490a628d7e46b9f3f27f49093b8db6cea8585f87387d1b096d8ecc5",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Fresh330 derivative selected snapshot matches329 target exactly. No authoring was invoked; all body/rig/source-tail state retained, safe dependencies unchanged. Transport only."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Fresh330 derivative selected snapshot matches329 target exactly. No authoring was invoked; all body/rig/source-tail state retained, safe dependencies unchanged. Transport only."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Fresh330 derivative selected snapshot matches329 target exactly. No authoring was invoked; all body/rig/source-tail state retained, safe dependencies unchanged. Transport only."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Fresh330 derivative selected snapshot matches329 target exactly. No authoring was invoked; all body/rig/source-tail state retained, safe dependencies unchanged. Transport only."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Fresh330 derivative selected snapshot matches329 target exactly. No authoring was invoked; all body/rig/source-tail state retained, safe dependencies unchanged. Transport only."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Fresh330 derivative selected snapshot matches329 target exactly. No authoring was invoked; all body/rig/source-tail state retained, safe dependencies unchanged. Transport only."
+    }
+  }
+}

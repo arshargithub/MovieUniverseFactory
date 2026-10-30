@@ -1,0 +1,3 @@
+# Tail426 finishing transport
+
+Measured329 story proofs take roughly40seconds per frame. Fifteen-frame chunks plus selected333 may exceed the existing600second Bridge deadline. Preserve that deadline and the exact qualified329 tail/body/camera, and use the last approved cycle330 for same-source save/reopen, three integrated controls and ten-frame finish chunks. No new tail variant, primary motion, profile or spending. Reuse329 full side/reverse phase evidence as reference; current330 controls revalidate the unchanged derivative rather than rebuild it. This consumes the existing final slot; no grant extension or cap relaxation.

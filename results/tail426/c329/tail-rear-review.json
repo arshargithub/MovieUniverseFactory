@@ -1,0 +1,250 @@
+{
+  "verdict": "PASS",
+  "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director.",
+  "comparison": "Actual source/reference tail attachment and intended425 camera, with328 blunt-root negative control; all accepted body/action preserved.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/tail426-c329-tail-rear/snapshot.json",
+      "sha256": "66cf6e0684832dc063d45735f2ab33b26ebe3ec5fb7e734fe0d503d0613ec660"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/tail426-c329-tail-rear/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/tail426-c329-tail-rear/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/tail426-c329-tail-rear/frame.png",
+      "sha256": "13592d2b210034726509782ada26b61b3159e79f226f08fd2644f5e2aecdf461"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/tail426-c329-tail-rear/frames.json",
+      "sha256": "12f61a16b01c48a9ef85c7cb40181cba1d1c5ff329855ee694073c1dcb7ab3f9"
+    },
+    "frame_276": {
+      "path": ".runtime/factory-native/tail426-c329-tail-rear/frame-0276.png",
+      "sha256": "f0d7c770440270a085f9b43a2b54dd7056e8b5452cce96a6a35f32d56a4ed2b5"
+    },
+    "frame_310": {
+      "path": ".runtime/factory-native/tail426-c329-tail-rear/frame-0310.png",
+      "sha256": "6bfe3d10fb070228aded8eebdd6d5b5d664e354b2d341d908fdb22eb8bfe0bc4"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/tail426-c329-tail-rear/frame.png",
+      "sha256": "13592d2b210034726509782ada26b61b3159e79f226f08fd2644f5e2aecdf461"
+    },
+    "frame_339": {
+      "path": ".runtime/factory-native/tail426-c329-tail-rear/frame-0339.png",
+      "sha256": "513e3545e303b9a3f76f60616a100e6d0d856863fd7fe305f4458aa86efb32bd"
+    },
+    "frame_343": {
+      "path": ".runtime/factory-native/tail426-c329-tail-rear/frame-0343.png",
+      "sha256": "be42d21c895724b17fa1f3194ca02742d2d77f6957674cde4f6d19628f9b1106"
+    },
+    "frame_367": {
+      "path": ".runtime/factory-native/tail426-c329-tail-rear/frame-0367.png",
+      "sha256": "7540f131ac64a3c7eb943b3f52d0dd41f92ae9ecfc8194bd98556f0b9bef2c7f"
+    }
+  },
+  "run_digest": "3ed8b1b8e97ba816cb1deb5b8db217316b3e5761b39cd9f21bfb1b23fe617398",
+  "cycle_disposition": {
+    "category": "scoped_image_proof_pass",
+    "observation": "Sampled tail pose/root evidence only; dense frames and Director motion review follow."
+  },
+  "proof_kinds397": [
+    "transport",
+    "pose_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "geography",
+        "bridge",
+        "leader"
+      ],
+      "feature": "continuous-forequarter-form",
+      "proof_kind": "pose_form",
+      "conditions": {
+        "scope": "Tail426 sampled shape/root/pose interfaces only. Legacy capability feature name retained; this does not qualify or repair forequarter anatomy.",
+        "view": "tail426_rear",
+        "source_native": {
+          "path": ".runtime/factory-native/tail426-c329-tail-target/scene.blend",
+          "sha256": "ec00536b22b80a272a95e94231f68f270992dd11052d9b406915f27ce2d35eaa"
+        },
+        "profile": "720x1280 EEVEE16",
+        "pending": [
+          "Director full-speed tail naturalness",
+          "whole asset/release qualification"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "geography",
+          "status": "PASS",
+          "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_276",
+                "frame_310",
+                "frame_333",
+                "frame_339",
+                "frame_343",
+                "frame_367",
+                "snapshot"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bridge",
+          "status": "PASS",
+          "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_276",
+                "frame_310",
+                "frame_333",
+                "frame_339",
+                "frame_343",
+                "frame_367",
+                "snapshot"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leader",
+          "status": "PASS",
+          "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_276",
+                "frame_310",
+                "frame_333",
+                "frame_339",
+                "frame_343",
+                "frame_367",
+                "snapshot"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-rear/frame.png",
+            "sha256": "13592d2b210034726509782ada26b61b3159e79f226f08fd2644f5e2aecdf461"
+          },
+          "candidate_digest": "99a849d722d32ac3df3fe4b7967a95475a3a03d3f18028ca18cc5fa720c47f1f",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+        },
+        "frame_276": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-rear/frame-0276.png",
+            "sha256": "f0d7c770440270a085f9b43a2b54dd7056e8b5452cce96a6a35f32d56a4ed2b5"
+          },
+          "candidate_digest": "99a849d722d32ac3df3fe4b7967a95475a3a03d3f18028ca18cc5fa720c47f1f",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+        },
+        "frame_310": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-rear/frame-0310.png",
+            "sha256": "6bfe3d10fb070228aded8eebdd6d5b5d664e354b2d341d908fdb22eb8bfe0bc4"
+          },
+          "candidate_digest": "99a849d722d32ac3df3fe4b7967a95475a3a03d3f18028ca18cc5fa720c47f1f",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+        },
+        "frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-rear/frame.png",
+            "sha256": "13592d2b210034726509782ada26b61b3159e79f226f08fd2644f5e2aecdf461"
+          },
+          "candidate_digest": "99a849d722d32ac3df3fe4b7967a95475a3a03d3f18028ca18cc5fa720c47f1f",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+        },
+        "frame_339": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-rear/frame-0339.png",
+            "sha256": "513e3545e303b9a3f76f60616a100e6d0d856863fd7fe305f4458aa86efb32bd"
+          },
+          "candidate_digest": "99a849d722d32ac3df3fe4b7967a95475a3a03d3f18028ca18cc5fa720c47f1f",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+        },
+        "frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-rear/frame-0343.png",
+            "sha256": "be42d21c895724b17fa1f3194ca02742d2d77f6957674cde4f6d19628f9b1106"
+          },
+          "candidate_digest": "99a849d722d32ac3df3fe4b7967a95475a3a03d3f18028ca18cc5fa720c47f1f",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+        },
+        "frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-rear/frame-0367.png",
+            "sha256": "7540f131ac64a3c7eb943b3f52d0dd41f92ae9ecfc8194bd98556f0b9bef2c7f"
+          },
+          "candidate_digest": "99a849d722d32ac3df3fe4b7967a95475a3a03d3f18028ca18cc5fa720c47f1f",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+        },
+        "snapshot": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-rear/snapshot.json",
+            "sha256": "66cf6e0684832dc063d45735f2ab33b26ebe3ec5fb7e734fe0d503d0613ec660"
+          },
+          "candidate_digest": "99a849d722d32ac3df3fe4b7967a95475a3a03d3f18028ca18cc5fa720c47f1f",
+          "mode": "technical",
+          "observation": "Actual fresh-reopen source/tail/profile state; primary body/rig/action preserved by scoped handler and92-frame controls."
+        }
+      }
+    }
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+    },
+    "geography": {
+      "status": "PASS",
+      "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+    },
+    "bridge": {
+      "status": "PASS",
+      "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+    },
+    "leader": {
+      "status": "PASS",
+      "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "All276/310/333/339/343/367 reverse views inspected against328 and native dock. Root starts now blend into rump; coherent tail covers the fixed anatomical dock with irregular strand edges. At raised and landing phases fibers brush the hind-leg silhouette without a visible solid strut, hard slice, detached mass or ground cut. Standing recovery returns to weighted hang. Body/tack/rider unchanged; temporal naturalness remains pending Director."
+    }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "verdict": "PASS",
+  "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV.",
+  "comparison": "Actual source/reference tail attachment and intended425 camera, with328 blunt-root negative control; all accepted body/action preserved.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/tail426-c330-tail-story/snapshot.json",
+      "sha256": "66cf6e0684832dc063d45735f2ab33b26ebe3ec5fb7e734fe0d503d0613ec660"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/tail426-c330-tail-story/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/tail426-c330-tail-story/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/tail426-c330-tail-story/frame.png",
+      "sha256": "0ebef1007cc10174992d9bc40b09a785f8bbd0b0edccb781ba1148c1fcaf6a26"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/tail426-c330-tail-story/frames.json",
+      "sha256": "8e8b296df4983386c1e5f5c67fbc714ad1a8b5f796d53006571859dafb527875"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/tail426-c330-tail-story/frame.png",
+      "sha256": "0ebef1007cc10174992d9bc40b09a785f8bbd0b0edccb781ba1148c1fcaf6a26"
+    },
+    "frame_339": {
+      "path": ".runtime/factory-native/tail426-c330-tail-story/frame-0339.png",
+      "sha256": "66a95108ec378832824b41ee053597fca6fadcf81b2c4b51673d3e6a2075c326"
+    },
+    "frame_343": {
+      "path": ".runtime/factory-native/tail426-c330-tail-story/frame-0343.png",
+      "sha256": "4b1038cd80e2eccc7f24ebcf82694a8e462323e6efa239ec7e3ddd042cb54148"
+    }
+  },
+  "run_digest": "7bad355fced61beb625c8e286dee908d7bc30558cfd5e1f538809984b28732d2",
+  "cycle_disposition": {
+    "category": "scoped_image_proof_pass",
+    "observation": "Sampled tail pose/root evidence only; dense frames and Director motion review follow."
+  },
+  "proof_kinds397": [
+    "transport",
+    "pose_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "geography",
+        "bridge",
+        "leader"
+      ],
+      "feature": "continuous-forequarter-form",
+      "proof_kind": "pose_form",
+      "conditions": {
+        "scope": "Tail426 sampled shape/root/pose interfaces only. Legacy capability feature name retained; this does not qualify or repair forequarter anatomy.",
+        "view": "shot425_leader",
+        "source_native": {
+          "path": ".runtime/factory-native/tail426-c330-source/scene.blend",
+          "sha256": "2ff651e70dec21daa0bfd708882b5fcfcf18bf3462e1bc27acdd8e0741e2076f"
+        },
+        "profile": "720x1280 EEVEE16",
+        "pending": [
+          "Director full-speed tail naturalness",
+          "whole asset/release qualification"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "geography",
+          "status": "PASS",
+          "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_333",
+                "frame_339",
+                "frame_343",
+                "snapshot"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bridge",
+          "status": "PASS",
+          "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_333",
+                "frame_339",
+                "frame_343",
+                "snapshot"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leader",
+          "status": "PASS",
+          "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_333",
+                "frame_339",
+                "frame_343",
+                "snapshot"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c330-tail-story/frame.png",
+            "sha256": "0ebef1007cc10174992d9bc40b09a785f8bbd0b0edccb781ba1148c1fcaf6a26"
+          },
+          "candidate_digest": "d872806a6eb17f5950781259db3aa3c07427ee8e660b99b1a7d86487b0dea952",
+          "mode": "image",
+          "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV."
+        },
+        "frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c330-tail-story/frame.png",
+            "sha256": "0ebef1007cc10174992d9bc40b09a785f8bbd0b0edccb781ba1148c1fcaf6a26"
+          },
+          "candidate_digest": "d872806a6eb17f5950781259db3aa3c07427ee8e660b99b1a7d86487b0dea952",
+          "mode": "image",
+          "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV."
+        },
+        "frame_339": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c330-tail-story/frame-0339.png",
+            "sha256": "66a95108ec378832824b41ee053597fca6fadcf81b2c4b51673d3e6a2075c326"
+          },
+          "candidate_digest": "d872806a6eb17f5950781259db3aa3c07427ee8e660b99b1a7d86487b0dea952",
+          "mode": "image",
+          "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV."
+        },
+        "frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c330-tail-story/frame-0343.png",
+            "sha256": "4b1038cd80e2eccc7f24ebcf82694a8e462323e6efa239ec7e3ddd042cb54148"
+          },
+          "candidate_digest": "d872806a6eb17f5950781259db3aa3c07427ee8e660b99b1a7d86487b0dea952",
+          "mode": "image",
+          "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV."
+        },
+        "snapshot": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c330-tail-story/snapshot.json",
+            "sha256": "66cf6e0684832dc063d45735f2ab33b26ebe3ec5fb7e734fe0d503d0613ec660"
+          },
+          "candidate_digest": "d872806a6eb17f5950781259db3aa3c07427ee8e660b99b1a7d86487b0dea952",
+          "mode": "technical",
+          "observation": "Actual fresh-reopen source/tail/profile state; primary body/rig/action preserved by scoped handler and92-frame controls."
+        }
+      }
+    }
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV."
+    },
+    "geography": {
+      "status": "PASS",
+      "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV."
+    },
+    "bridge": {
+      "status": "PASS",
+      "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV."
+    },
+    "leader": {
+      "status": "PASS",
+      "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Fresh330333/339/343 frames inspected against329 exact retained derivative and prior side/reverse full-phase controls. Same supported full tapered tail, no renewed root edge, detached clump, solid leg/ground cut or changed body/leader/props framing.330 source selected snapshot is exactly329 target snapshot. This current pose proof admits bounded finish only; full-speed tail response remains Director AV."
+    }
+  }
+}

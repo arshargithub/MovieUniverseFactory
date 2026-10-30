@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Original80 saved derivative reviewed; selected primary state and safe dependencies unchanged. Source transport only.",
+  "comparison": "Actual original80 source, tail426 ownership/primary-preservation and frozen425 camera; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/tail426-c329-source/snapshot.json",
+      "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/tail426-c329-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/tail426-c329-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/tail426-c329-source/scene.blend",
+      "sha256": "310ef225842282f8fb6f67543127909ffdd1bc9842b63562bbf506794b89d4fd"
+    }
+  },
+  "run_digest": "89d8c1ddeac7f1a1ba8c736dcbabd58245cc2d5aa74f15ff82f476d1abcda157",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Original80 saved derivative reviewed; selected primary state and safe dependencies unchanged. Source transport only."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved derivative reviewed; selected primary state and safe dependencies unchanged. Source transport only."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved derivative reviewed; selected primary state and safe dependencies unchanged. Source transport only."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved derivative reviewed; selected primary state and safe dependencies unchanged. Source transport only."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved derivative reviewed; selected primary state and safe dependencies unchanged. Source transport only."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 saved derivative reviewed; selected primary state and safe dependencies unchanged. Source transport only."
+    }
+  }
+}

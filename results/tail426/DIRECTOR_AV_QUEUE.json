@@ -1,0 +1,238 @@
+{
+  "status": "AWAITING_DIRECTOR_AV",
+  "policy": "Manual313 only. Complete source/image/technical evidence with formal review packet overflow separately disclosed; no release or strict deliver pass.",
+  "task": "sikh335-supporting-appearance",
+  "canonical_stage": "REVIEWING",
+  "cycle": 330,
+  "max_corrections": 330,
+  "native_candidate_digest": "70e6581b7ee4349d4e63b57a3bbed2bd41f73da7b9b2996cdd35f62549d8a817",
+  "media": {
+    "sikh-tail-with-music.mp4": {
+      "binding": {
+        "path": ".runtime/art-direction/sikh426-tail/sikh-tail-with-music.mp4",
+        "sha256": "a1734af4795fb54aa9d08eb2c5ea46fbbec0e5bf455066d5acbbc9c3a2a7eae3"
+      },
+      "profile": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "color_space": "bt709",
+            "color_transfer": "iec61966-2-1",
+            "color_primaries": "bt709",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "707"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "1381"
+          }
+        ],
+        "format": {
+          "duration": "29.458333"
+        }
+      },
+      "full_decode": "PASS"
+    },
+    "pashtun-sikh-tail-with-music.mp4": {
+      "binding": {
+        "path": ".runtime/art-direction/sikh426-tail/pashtun-sikh-tail-with-music.mp4",
+        "sha256": "d4c4feb932d4522076d389c89b9afae6b1a9d59c97e741112bdb765f3d9c894a"
+      },
+      "profile": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "color_space": "bt709",
+            "color_transfer": "iec61966-2-1",
+            "color_primaries": "bt709",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "1187"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "2319"
+          }
+        ],
+        "format": {
+          "duration": "49.458333"
+        }
+      },
+      "full_decode": "PASS"
+    },
+    "rear-tail-review-with-music.mp4": {
+      "binding": {
+        "path": ".runtime/art-direction/sikh426-tail/rear-tail-review-with-music.mp4",
+        "sha256": "77b8201753fd12aacfa4e2f1884c935450e626eff7cdd06c4e53a438e1e3aeb4"
+      },
+      "profile": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "nb_read_frames": "140"
+          },
+          {
+            "codec_type": "audio",
+            "nb_read_frames": "274"
+          }
+        ],
+        "format": {
+          "duration": "5.833333"
+        }
+      },
+      "full_decode": "PASS",
+      "source_frames": [
+        252,
+        391
+      ],
+      "continuity_handles": "24frames before276 and24 after367 at24fps; no primary action retiming"
+    }
+  },
+  "requirements": [
+    {
+      "criterion": "All92 evaluated original body/rig matrices and mesh coordinates exact; original80 masters,425 camera and music untouched.",
+      "director_av": false,
+      "id": "preservation",
+      "modes": [
+        "technical",
+        "authority"
+      ]
+    },
+    {
+      "criterion": "One visible groom with45 old rigid overlay locks hidden; new roots remain attached to measured native dock, no exposed duplicate rod or root gap.",
+      "director_av": false,
+      "id": "geography",
+      "modes": [
+        "image",
+        "technical"
+      ]
+    },
+    {
+      "criterion": "Tail core matches actual original dock each frame; supple distal hair remains continuous through bracing/rise/apex/landing/recovery, without hock/ground penetration or snap.",
+      "director_av": false,
+      "id": "bridge",
+      "modes": [
+        "image",
+        "technical"
+      ]
+    },
+    {
+      "criterion": "Tail reads as full clumped hair with weighted hanging length and irregular taper, not short wire bundle, solid wedge, rigid fan or repetitive pendulum; compare accepted Pashtun and supplied rear reference.",
+      "director_av": false,
+      "id": "leader",
+      "modes": [
+        "image",
+        "technical"
+      ]
+    },
+    {
+      "criterion": "Only tail-visible affected leader footage rendered after pose proof; other425 footage/audio and Pashtun reused without action retiming.",
+      "director_av": false,
+      "id": "reuse",
+      "modes": [
+        "technical",
+        "authority"
+      ]
+    },
+    {
+      "criterion": "Director judges complete tail motion at original speed in intended view and integrated music cuts; numeric/image tests cannot qualify biological fluidity.",
+      "director_av": true,
+      "id": "director_av",
+      "modes": [
+        "direct_motion",
+        "direct_audio"
+      ]
+    }
+  ],
+  "protected_masters": {
+    "original80": {
+      "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+      "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44"
+    },
+    "accepted_rear": {
+      "path": ".runtime/art-direction/sikh373-review-c80/full-rear-with-landing.mp4",
+      "sha256": "24f72986851884830ef4924ce8e3b11086d1707c6607223148b5eb4e18ee6446"
+    },
+    "pashtun": {
+      "path": ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4",
+      "sha256": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b"
+    }
+  },
+  "agent_checks": {
+    "verdict": "SCOPED_IMAGE_SOURCE_TECHNICAL_CHECKS_PASS",
+    "review": {
+      "path": "results/tail426/internal-review.json",
+      "sha256": "884521fc00f23ad3e2cee925c6ba69ad13f59701abfa98f77250c025a42b5e63"
+    },
+    "findings": {
+      "failures": [],
+      "missing_evidence": [],
+      "pending_director_av": [
+        "director_av"
+      ],
+      "planning_gaps": [],
+      "production_approved": false,
+      "director_approved": false
+    },
+    "reuse_proof": {
+      "path": "results/tail426/reuse-proof.json",
+      "sha256": "918cef0c00d5add9c8b8d796a7b929248c44690565b3ad226b2e6a07f35f20c1"
+    },
+    "all74_changed_frames_reviewed": true,
+    "knowledge_gate": {
+      "path": "results/tail426/knowledge-gate.json",
+      "sha256": "9bc9cbbed81abf80b26b66e696750d89c341579c77d38ee18dcc5a15e460cfd9"
+    }
+  },
+  "pending_human": [
+    "Full-speed tail weight, root attachment, whip and settling across the complete accepted rear",
+    "Integrated continuity and overall audiovisual effect; audio unchanged"
+  ],
+  "technical_limitations": [
+    {
+      "status": "FORMAL_REVIEW_PACKET_BLOCKED",
+      "error": "GOV397_CONTEXT_OVERFLOW_RECONCILE_NO_TRUNCATION",
+      "canonical_stage": "REVIEWING",
+      "cycle": 330,
+      "max_corrections": 330,
+      "context_cap_bytes": 65536,
+      "candidate_artifact_bindings": 133,
+      "candidate_json_bytes": 25302,
+      "evidence": {
+        "path": "results/tail426/closeout.log",
+        "sha256": "d99ca162cf1319ca704ef99cb0c9df439190cb4884e928a18f9d3184cc871c32"
+      },
+      "scope": "No cap/policy change, source truncation, native rerun or artistic waiver. Manual313 queue explicitly separates complete scoped evidence from blocked formal transport.",
+      "remediation": "Reconcile lossless review artifact transport in a separate scoped engineering package before future covered work; preserve all current failures and candidates."
+    },
+    "Agent direct motion/audio capabilities remain false; strict legacy307 qualification remains separate."
+  ],
+  "out_of_scope": [
+    "Primary rearing/body/chest/camera/music changes",
+    "Principal Sikh proxy, leader/crowd/flag/tack further finish",
+    "General tail collision/dynamics or future-motion qualification",
+    "Whole Sikh/trailer release approval"
+  ],
+  "next_package": "After tail verdict, leader appearance at accepted camera: face, clothing and saddle at same-film phone-view quality; preserve accepted performance. Crowd replication only after leader proof. Separate finite native authority required."
+}

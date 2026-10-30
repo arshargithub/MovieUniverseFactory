@@ -1,0 +1,80 @@
+{
+  "status": "PROVISIONALLY_ACCEPTED",
+  "director_reply": "Provisional pass. Might come back to it later. But good for now. Go ahead on the tail.",
+  "scope": "Exact425 camera revision only, not full Sikh sequence, tail or release approval.",
+  "media": {
+    "sikh-lower-camera-with-music.mp4": {
+      "binding": {
+        "path": ".runtime/art-direction/sikh425-lower-camera/sikh-lower-camera-with-music.mp4",
+        "sha256": "de2386e288d41519a4517a356ce968447fa51b65d726921f3e9f2bce70d25ed0"
+      },
+      "profile": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "color_space": "bt709",
+            "color_transfer": "iec61966-2-1",
+            "color_primaries": "bt709",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "707"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "1381"
+          }
+        ],
+        "format": {
+          "duration": "29.458333"
+        }
+      },
+      "full_decode": "PASS"
+    },
+    "pashtun-sikh-lower-camera-with-music.mp4": {
+      "binding": {
+        "path": ".runtime/art-direction/sikh425-lower-camera/pashtun-sikh-lower-camera-with-music.mp4",
+        "sha256": "46c93ba152c1730a1848b539557da7bf666c4ec0a226312dab31e991cc491b7e"
+      },
+      "profile": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "color_space": "bt709",
+            "color_transfer": "iec61966-2-1",
+            "color_primaries": "bt709",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "1187"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "2319"
+          }
+        ],
+        "format": {
+          "duration": "49.458333"
+        }
+      },
+      "full_decode": "PASS"
+    }
+  },
+  "reopen": "Director may revisit; retain425 masters and camera recipe."
+}

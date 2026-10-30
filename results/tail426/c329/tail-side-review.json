@@ -1,0 +1,250 @@
+{
+  "verdict": "PASS",
+  "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV.",
+  "comparison": "Actual source/reference tail attachment and intended425 camera, with328 blunt-root negative control; all accepted body/action preserved.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/tail426-c329-tail-side/snapshot.json",
+      "sha256": "66cf6e0684832dc063d45735f2ab33b26ebe3ec5fb7e734fe0d503d0613ec660"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/tail426-c329-tail-side/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/tail426-c329-tail-side/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/tail426-c329-tail-side/frame.png",
+      "sha256": "0f3682eec27b3c9dbaff455712e2d9d0c5dff8f8d1ff0b0e8f83c0030d2e976e"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/tail426-c329-tail-side/frames.json",
+      "sha256": "41fdb89cc5be84b2b89e8ec48717df8427ba80b9b2f0663cd711f7a6f4df27eb"
+    },
+    "frame_276": {
+      "path": ".runtime/factory-native/tail426-c329-tail-side/frame-0276.png",
+      "sha256": "348a88f91a4368e3d1af8e9a6418b21afa3205cad98f251dcd51eb97f88c9c7c"
+    },
+    "frame_310": {
+      "path": ".runtime/factory-native/tail426-c329-tail-side/frame-0310.png",
+      "sha256": "33d465afdf2e559f4d418cab5e0b981e9be39a809b2ca3b8db53a319d40b49ea"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/tail426-c329-tail-side/frame.png",
+      "sha256": "0f3682eec27b3c9dbaff455712e2d9d0c5dff8f8d1ff0b0e8f83c0030d2e976e"
+    },
+    "frame_339": {
+      "path": ".runtime/factory-native/tail426-c329-tail-side/frame-0339.png",
+      "sha256": "1849c4a60198c7647436d0fea29a83ba91ac22cceee2e117c2880004aacf7fd8"
+    },
+    "frame_343": {
+      "path": ".runtime/factory-native/tail426-c329-tail-side/frame-0343.png",
+      "sha256": "058b9a55f1641739b1c7b0008cede5b7728777d3a563f99a8a820a3ab0cf6bfe"
+    },
+    "frame_367": {
+      "path": ".runtime/factory-native/tail426-c329-tail-side/frame-0367.png",
+      "sha256": "0a54f0ae6b6a64a72c7d818bbb0b8ed87778188132c67a43fcf4ef622bcde4d7"
+    }
+  },
+  "run_digest": "b082fc3b7e2a77238a02565cb7a4f447772402ae9ba31439436ca852efc607bf",
+  "cycle_disposition": {
+    "category": "scoped_image_proof_pass",
+    "observation": "Sampled tail pose/root evidence only; dense frames and Director motion review follow."
+  },
+  "proof_kinds397": [
+    "transport",
+    "pose_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "geography",
+        "bridge",
+        "leader"
+      ],
+      "feature": "continuous-forequarter-form",
+      "proof_kind": "pose_form",
+      "conditions": {
+        "scope": "Tail426 sampled shape/root/pose interfaces only. Legacy capability feature name retained; this does not qualify or repair forequarter anatomy.",
+        "view": "tail426_side",
+        "source_native": {
+          "path": ".runtime/factory-native/tail426-c329-tail-target/scene.blend",
+          "sha256": "ec00536b22b80a272a95e94231f68f270992dd11052d9b406915f27ce2d35eaa"
+        },
+        "profile": "720x1280 EEVEE16",
+        "pending": [
+          "Director full-speed tail naturalness",
+          "whole asset/release qualification"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "geography",
+          "status": "PASS",
+          "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_276",
+                "frame_310",
+                "frame_333",
+                "frame_339",
+                "frame_343",
+                "frame_367",
+                "snapshot"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bridge",
+          "status": "PASS",
+          "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_276",
+                "frame_310",
+                "frame_333",
+                "frame_339",
+                "frame_343",
+                "frame_367",
+                "snapshot"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leader",
+          "status": "PASS",
+          "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_276",
+                "frame_310",
+                "frame_333",
+                "frame_339",
+                "frame_343",
+                "frame_367",
+                "snapshot"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-side/frame.png",
+            "sha256": "0f3682eec27b3c9dbaff455712e2d9d0c5dff8f8d1ff0b0e8f83c0030d2e976e"
+          },
+          "candidate_digest": "efced2092349636e68a4de0d94cefb8c1856522df83ec6ffaf734fd6fea3bbe3",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+        },
+        "frame_276": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-side/frame-0276.png",
+            "sha256": "348a88f91a4368e3d1af8e9a6418b21afa3205cad98f251dcd51eb97f88c9c7c"
+          },
+          "candidate_digest": "efced2092349636e68a4de0d94cefb8c1856522df83ec6ffaf734fd6fea3bbe3",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+        },
+        "frame_310": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-side/frame-0310.png",
+            "sha256": "33d465afdf2e559f4d418cab5e0b981e9be39a809b2ca3b8db53a319d40b49ea"
+          },
+          "candidate_digest": "efced2092349636e68a4de0d94cefb8c1856522df83ec6ffaf734fd6fea3bbe3",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+        },
+        "frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-side/frame.png",
+            "sha256": "0f3682eec27b3c9dbaff455712e2d9d0c5dff8f8d1ff0b0e8f83c0030d2e976e"
+          },
+          "candidate_digest": "efced2092349636e68a4de0d94cefb8c1856522df83ec6ffaf734fd6fea3bbe3",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+        },
+        "frame_339": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-side/frame-0339.png",
+            "sha256": "1849c4a60198c7647436d0fea29a83ba91ac22cceee2e117c2880004aacf7fd8"
+          },
+          "candidate_digest": "efced2092349636e68a4de0d94cefb8c1856522df83ec6ffaf734fd6fea3bbe3",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+        },
+        "frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-side/frame-0343.png",
+            "sha256": "058b9a55f1641739b1c7b0008cede5b7728777d3a563f99a8a820a3ab0cf6bfe"
+          },
+          "candidate_digest": "efced2092349636e68a4de0d94cefb8c1856522df83ec6ffaf734fd6fea3bbe3",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+        },
+        "frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-side/frame-0367.png",
+            "sha256": "0a54f0ae6b6a64a72c7d818bbb0b8ed87778188132c67a43fcf4ef622bcde4d7"
+          },
+          "candidate_digest": "efced2092349636e68a4de0d94cefb8c1856522df83ec6ffaf734fd6fea3bbe3",
+          "mode": "image",
+          "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+        },
+        "snapshot": {
+          "binding": {
+            "path": ".runtime/factory-native/tail426-c329-tail-side/snapshot.json",
+            "sha256": "66cf6e0684832dc063d45735f2ab33b26ebe3ec5fb7e734fe0d503d0613ec660"
+          },
+          "candidate_digest": "efced2092349636e68a4de0d94cefb8c1856522df83ec6ffaf734fd6fea3bbe3",
+          "mode": "technical",
+          "observation": "Actual fresh-reopen source/tail/profile state; primary body/rig/action preserved by scoped handler and92-frame controls."
+        }
+      }
+    }
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+    },
+    "geography": {
+      "status": "PASS",
+      "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+    },
+    "bridge": {
+      "status": "PASS",
+      "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+    },
+    "leader": {
+      "status": "PASS",
+      "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "All276/310/333/339/343/367 actual side controls compared with328. Roots now emerge smoothly inside the dock; blunt raised fiber-start edge removed. Full clumped dark taper retained through rise and descent. Brief landing hair whip has no visible solid separation or ground penetration. Primary body/dock/rig exact; full-speed naturalness remains Director AV."
+    }
+  }
+}

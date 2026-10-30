@@ -1,0 +1,13 @@
+# Tail426 carry-forward
+
+- Reuse the accepted Pashtun207 representation: coherent clumps transported by a pinned, length-constrained response. Reuse is conditional, not trajectory copying. Convert force/length assumptions to the recipient scene and retain actual attachment ownership.
+- The visible old Nihang overlay was45 independent curves all attached to the first deform bone. Animating a downstream bone would not have solved that overlay. Actual ownership inspection was decisive.
+- Preserve the anatomical dock separately from the flexible hair. Tail-only replacement can leave92 evaluated primary mesh/rig samples exact while improving secondary motion. This is a shot-bounded method, not general hair physics/collision qualification.
+-328 caught a blunt root before full-shot finish. A good numerical root pin is insufficient: fiber starts must emerge inside the actual skin envelope. Root feathering is an appearance interface test, distinct from attachment error.
+- Early proofs should put the most revealing single frame first, then broaden after review. A serial batch can already have started its next view before an external stop; register a review dependency when that stop is economically important. Retain attempted outputs and release leases; never auto-replay.
+- Legacy task features conflate tail/root failures with continuous-forequarter form. The conservative aggregate invalidation does not mean the unchanged body regressed. Preserve that history and disclose this accounting limitation. Any continued work needs a narrowly bound current assignment, not an anatomy-method restart or invented new progress identity. A future governance change should support independently scoped feature qualifications without resetting task/ancestor spend.
+- A historical intervention lacking a meta-scope observation must remain inconclusive; an exact older brief plus actual same-plan outcome can supply only a NOT_TESTED note. Do not claim process effectiveness from technical transport or provisional Director acceptance.
+
+- Measured local story renders rose to roughly32–40s/frame after the full groom, versus about13s/frame in425. Adapt finish chunk size to measured runtime before launch; never wait for600s failures. Future render-efficiency work should test component layers/holdouts and shadow/occlusion/seam controls before claiming isolated 3D edits can use cheap compositing. This pass retains full-scene quality in the changed74-frame interval.
+
+- A roughly31-minute wall-clock gap occurred between frames328 and329 during the same render; subsequent frames resumed normal cadence. Cause unverified. Retain actual UTC intervals and worker timing separately; do not classify this gap as active compute or Director idle by inference.
