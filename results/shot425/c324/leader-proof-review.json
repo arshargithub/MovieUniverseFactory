@@ -1,0 +1,211 @@
+{
+  "verdict": "PASS",
+  "observation": "Inspected294/313/333/339/342/367 actual720portrait frames against424. Camera is visibly lower and less oblique; the frontal chest/paired legs give a more commanding rear. Whole horse/hooves/spear/full torch fit. Leader face reads at entry/rise/descent/recovery; brief horse occlusion at apex also exists in the protected source.339 retains accepted-body presentation without reconstruction. Same night/crest and unchanged source motion; full-speed Director judgment pending.",
+  "comparison": "Actual source-bound425 linked coverage and Director-approved original80 action/appearance; no hidden pose, artistic finish or direct AV claim.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot425-c324-leader-proof/snapshot.json",
+      "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot425-c324-leader-proof/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot425-c324-leader-proof/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/shot425-c324-leader-proof/frame.png",
+      "sha256": "4b0ec9968f74436b4082c17f6f2841035c2ca6111bbb067aca3cbd92c7568909"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/shot425-c324-leader-proof/frames.json",
+      "sha256": "5fbbc8ae8050a084da5322fc0cb70bec1386669958c5e6fdd73678a6dbcd9ec2"
+    },
+    "frame_294": {
+      "path": ".runtime/factory-native/shot425-c324-leader-proof/frame-0294.png",
+      "sha256": "85c7b1613a1d738adb7bec1e698c1108d9a3e6e6ee05473afca40e030c2cfe50"
+    },
+    "frame_313": {
+      "path": ".runtime/factory-native/shot425-c324-leader-proof/frame-0313.png",
+      "sha256": "9fdb25dbcc6085d2f6ea95d2db1b99a00af5b8520c9d7c293fde725347bfc1f5"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/shot425-c324-leader-proof/frame.png",
+      "sha256": "4b0ec9968f74436b4082c17f6f2841035c2ca6111bbb067aca3cbd92c7568909"
+    },
+    "frame_339": {
+      "path": ".runtime/factory-native/shot425-c324-leader-proof/frame-0339.png",
+      "sha256": "f4ca6f0b7f097798bc00a1c6d02e34811eeeb1a38e6b34082af0d67608414ef9"
+    },
+    "frame_342": {
+      "path": ".runtime/factory-native/shot425-c324-leader-proof/frame-0342.png",
+      "sha256": "7b1da23dc156366b7241371769f4d53cac704bbde56b899323307d89e01aa167"
+    },
+    "frame_367": {
+      "path": ".runtime/factory-native/shot425-c324-leader-proof/frame-0367.png",
+      "sha256": "aa195e8f424103d4cd18ae70c6f79e26ac803c7144cd8a3e000e5d4afcefc492"
+    }
+  },
+  "run_digest": "8773c8cb2023d7a99e460d4cc7d7f71fb61e2ed146edca4395e4cf285a893268",
+  "cycle_disposition": {
+    "category": "scoped_image_proof_pass",
+    "observation": "Camera pose/framing proof at exact returned frames only."
+  },
+  "proof_kinds397": [
+    "transport",
+    "pose_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "leader"
+      ],
+      "feature": "continuous-forequarter-form",
+      "proof_kind": "pose_form",
+      "conditions": {
+        "scope": "Shot-limited camera coverage only; no anatomical improvement or universal horse form qualification.",
+        "view": "shot425_leader",
+        "camera_case": {
+          "path": "results/shot425/camera-case.json",
+          "sha256": "db36fb5319062b0d55a458b44eb37c57d23ea7b7e0a5e6476878715eba748b62"
+        },
+        "source_native": {
+          "path": ".runtime/factory-native/shot425-c324-source/scene.blend",
+          "sha256": "5178fbb8f766dec71531b54e7e4a8e538573297884ffdb749456f482b50985ba"
+        },
+        "profile": "720x1280 EEVEE16",
+        "pending": [
+          "Director full-speed AV",
+          "tail work",
+          "leader/crowd finish"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "leader",
+          "status": "PASS",
+          "observation": "Inspected294/313/333/339/342/367 actual720portrait frames against424. Camera is visibly lower and less oblique; the frontal chest/paired legs give a more commanding rear. Whole horse/hooves/spear/full torch fit. Leader face reads at entry/rise/descent/recovery; brief horse occlusion at apex also exists in the protected source.339 retains accepted-body presentation without reconstruction. Same night/crest and unchanged source motion; full-speed Director judgment pending.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_294",
+                "frame_313",
+                "frame_333",
+                "frame_339",
+                "frame_342",
+                "frame_367",
+                "snapshot"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/shot425-c324-leader-proof/frame.png",
+            "sha256": "4b0ec9968f74436b4082c17f6f2841035c2ca6111bbb067aca3cbd92c7568909"
+          },
+          "candidate_digest": "a5ee0f44e881841e48e18c8fa916e2a003333f4dd32e41383ab633b8e83541b1",
+          "mode": "image",
+          "observation": "Inspected294/313/333/339/342/367 actual720portrait frames against424. Camera is visibly lower and less oblique; the frontal chest/paired legs give a more commanding rear. Whole horse/hooves/spear/full torch fit. Leader face reads at entry/rise/descent/recovery; brief horse occlusion at apex also exists in the protected source.339 retains accepted-body presentation without reconstruction. Same night/crest and unchanged source motion; full-speed Director judgment pending."
+        },
+        "frame_294": {
+          "binding": {
+            "path": ".runtime/factory-native/shot425-c324-leader-proof/frame-0294.png",
+            "sha256": "85c7b1613a1d738adb7bec1e698c1108d9a3e6e6ee05473afca40e030c2cfe50"
+          },
+          "candidate_digest": "a5ee0f44e881841e48e18c8fa916e2a003333f4dd32e41383ab633b8e83541b1",
+          "mode": "image",
+          "observation": "Inspected294/313/333/339/342/367 actual720portrait frames against424. Camera is visibly lower and less oblique; the frontal chest/paired legs give a more commanding rear. Whole horse/hooves/spear/full torch fit. Leader face reads at entry/rise/descent/recovery; brief horse occlusion at apex also exists in the protected source.339 retains accepted-body presentation without reconstruction. Same night/crest and unchanged source motion; full-speed Director judgment pending."
+        },
+        "frame_313": {
+          "binding": {
+            "path": ".runtime/factory-native/shot425-c324-leader-proof/frame-0313.png",
+            "sha256": "9fdb25dbcc6085d2f6ea95d2db1b99a00af5b8520c9d7c293fde725347bfc1f5"
+          },
+          "candidate_digest": "a5ee0f44e881841e48e18c8fa916e2a003333f4dd32e41383ab633b8e83541b1",
+          "mode": "image",
+          "observation": "Inspected294/313/333/339/342/367 actual720portrait frames against424. Camera is visibly lower and less oblique; the frontal chest/paired legs give a more commanding rear. Whole horse/hooves/spear/full torch fit. Leader face reads at entry/rise/descent/recovery; brief horse occlusion at apex also exists in the protected source.339 retains accepted-body presentation without reconstruction. Same night/crest and unchanged source motion; full-speed Director judgment pending."
+        },
+        "frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/shot425-c324-leader-proof/frame.png",
+            "sha256": "4b0ec9968f74436b4082c17f6f2841035c2ca6111bbb067aca3cbd92c7568909"
+          },
+          "candidate_digest": "a5ee0f44e881841e48e18c8fa916e2a003333f4dd32e41383ab633b8e83541b1",
+          "mode": "image",
+          "observation": "Inspected294/313/333/339/342/367 actual720portrait frames against424. Camera is visibly lower and less oblique; the frontal chest/paired legs give a more commanding rear. Whole horse/hooves/spear/full torch fit. Leader face reads at entry/rise/descent/recovery; brief horse occlusion at apex also exists in the protected source.339 retains accepted-body presentation without reconstruction. Same night/crest and unchanged source motion; full-speed Director judgment pending."
+        },
+        "frame_339": {
+          "binding": {
+            "path": ".runtime/factory-native/shot425-c324-leader-proof/frame-0339.png",
+            "sha256": "f4ca6f0b7f097798bc00a1c6d02e34811eeeb1a38e6b34082af0d67608414ef9"
+          },
+          "candidate_digest": "a5ee0f44e881841e48e18c8fa916e2a003333f4dd32e41383ab633b8e83541b1",
+          "mode": "image",
+          "observation": "Inspected294/313/333/339/342/367 actual720portrait frames against424. Camera is visibly lower and less oblique; the frontal chest/paired legs give a more commanding rear. Whole horse/hooves/spear/full torch fit. Leader face reads at entry/rise/descent/recovery; brief horse occlusion at apex also exists in the protected source.339 retains accepted-body presentation without reconstruction. Same night/crest and unchanged source motion; full-speed Director judgment pending."
+        },
+        "frame_342": {
+          "binding": {
+            "path": ".runtime/factory-native/shot425-c324-leader-proof/frame-0342.png",
+            "sha256": "7b1da23dc156366b7241371769f4d53cac704bbde56b899323307d89e01aa167"
+          },
+          "candidate_digest": "a5ee0f44e881841e48e18c8fa916e2a003333f4dd32e41383ab633b8e83541b1",
+          "mode": "image",
+          "observation": "Inspected294/313/333/339/342/367 actual720portrait frames against424. Camera is visibly lower and less oblique; the frontal chest/paired legs give a more commanding rear. Whole horse/hooves/spear/full torch fit. Leader face reads at entry/rise/descent/recovery; brief horse occlusion at apex also exists in the protected source.339 retains accepted-body presentation without reconstruction. Same night/crest and unchanged source motion; full-speed Director judgment pending."
+        },
+        "frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/shot425-c324-leader-proof/frame-0367.png",
+            "sha256": "aa195e8f424103d4cd18ae70c6f79e26ac803c7144cd8a3e000e5d4afcefc492"
+          },
+          "candidate_digest": "a5ee0f44e881841e48e18c8fa916e2a003333f4dd32e41383ab633b8e83541b1",
+          "mode": "image",
+          "observation": "Inspected294/313/333/339/342/367 actual720portrait frames against424. Camera is visibly lower and less oblique; the frontal chest/paired legs give a more commanding rear. Whole horse/hooves/spear/full torch fit. Leader face reads at entry/rise/descent/recovery; brief horse occlusion at apex also exists in the protected source.339 retains accepted-body presentation without reconstruction. Same night/crest and unchanged source motion; full-speed Director judgment pending."
+        },
+        "snapshot": {
+          "binding": {
+            "path": ".runtime/factory-native/shot425-c324-leader-proof/snapshot.json",
+            "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+          },
+          "candidate_digest": "a5ee0f44e881841e48e18c8fa916e2a003333f4dd32e41383ab633b8e83541b1",
+          "mode": "technical",
+          "observation": "Actual selected-state source/camera snapshot and source-bound camera-only handler. No actor/action authoring."
+        }
+      }
+    }
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "leader": {
+      "status": "PASS",
+      "observation": "Inspected294/313/333/339/342/367 actual720portrait frames against424. Camera is visibly lower and less oblique; the frontal chest/paired legs give a more commanding rear. Whole horse/hooves/spear/full torch fit. Leader face reads at entry/rise/descent/recovery; brief horse occlusion at apex also exists in the protected source.339 retains accepted-body presentation without reconstruction. Same night/crest and unchanged source motion; full-speed Director judgment pending."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Scoped camera proof; no whole-result qualification."
+    }
+  }
+}

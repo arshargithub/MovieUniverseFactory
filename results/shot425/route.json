@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "route": "production",
+  "production_workflow": true,
+  "request": {
+    "text": "Director425: \u201cthe angle that captures the nihang rear-up closeup at second32. I think it needs to be offset less and be lower. so perspective should move to the left and below. I do not think that is the most flattering angle for the horse, and I think left and lower will make the horse and leader feel more commanding.\u201d\n\nCamera-only correction using the two remaining424 camera slots324\u2013325 on original task. Preserve original80 motion/body/tail, frozen424 approach/bridge/other footage and sound. No new resources or tail authority. Interpret left as camera/viewer-left and less offset as a more frontal horse/leader view; prove framing before rendering only294..367.\n",
+    "operations": [
+      "native_inspect",
+      "edit",
+      "render",
+      "code",
+      "test",
+      "document"
+    ],
+    "rationale": "Continue same camera-only task with lower, less oblique leader coverage; no actor, performance, audio, spending or allowance reset.",
+    "authority": {
+      "path": "results/shot425/REQUEST.md",
+      "sha256": "452c09a866a35de8a4359ae4eb06c78533d71af2206204c1cad946766108b371"
+    },
+    "continuation": true
+  },
+  "authority_granted": false,
+  "semantic_classification": "agent_declared_operations",
+  "engine": "f6581ddcbbbd9e31f6a9d5440f485bb401c7270635e3c1d883fa90fef73df6ec",
+  "id": "shot425-lower-left",
+  "continuation_task": "sikh335-supporting-appearance"
+}

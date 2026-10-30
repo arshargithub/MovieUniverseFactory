@@ -1,0 +1,32 @@
+{
+  "decision": "approve_governance_exception",
+  "task": "sikh335-supporting-appearance",
+  "assignment": {
+    "node": "camera-coverage424",
+    "limit": 2,
+    "operations": [
+      "construction",
+      "native_transport",
+      "review",
+      "key_pose_render",
+      "motion_preview"
+    ],
+    "recipes": [
+      "ec9f8027b213c8d01366c2b3c6ddb74df53d47ac5abd43e88eceaef9a96b7356",
+      "07adf84309ea46627feabc3eb79e6a4e5ad094c061a4694fbc9b237ebcfd492e",
+      "f7956869e364ea25c088a29522947331c6d2ce0b1677ef1d1d41b6e0d1046a06",
+      "f5cdd22a25629aecadf078bf7bf05889aa4eedbfc9293f39025c5f11f05c54df",
+      "05e71bfa955c5c8260e584e217b5f8e66d563d48910be663a32b9f187d808462",
+      "09f080754fde8c874bd0c37da9d2287fc30f8815d9dee79d424604eda843eb4f",
+      "67df1f3ba00a711990b802227722bf039ec535aed828213a7b170a23f8d45cbc"
+    ],
+    "acknowledges_retirement": true,
+    "new_variants": false,
+    "renew_automatically": false
+  },
+  "human_source": {
+    "path": "results/shot425/REQUEST.md",
+    "sha256": "452c09a866a35de8a4359ae4eb06c78533d71af2206204c1cad946766108b371"
+  },
+  "scope": "Exact remaining425 camera recipes only; no new allocation or retired anatomy restart."
+}

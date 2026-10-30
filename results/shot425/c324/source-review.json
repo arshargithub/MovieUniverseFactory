@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Original80 derivative saved at333; actor/action/material/light/tail unchanged, disabled embedded UI remains unexecuted.",
+  "comparison": "Actual pinned original80 source and425 camera-only transport; no automatic artistic or full-speed AV pass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/shot425-c324-source/snapshot.json",
+      "sha256": "0cb249e7ba77df6c57d6123c91d7f4fcf992ab5ac144eaf7f6138ef33ddeb1cf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/shot425-c324-source/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/shot425-c324-source/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "native": {
+      "path": ".runtime/factory-native/shot425-c324-source/scene.blend",
+      "sha256": "5178fbb8f766dec71531b54e7e4a8e538573297884ffdb749456f482b50985ba"
+    }
+  },
+  "run_digest": "d58bef49da05bdcba03511598c1c7a184fef0f6255387f64cbabf4611bfa3007",
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport/source or representative framing control; dense motion and final scene judgment remain separate."
+  },
+  "proof_kinds397": [
+    "transport"
+  ],
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Original80 derivative saved at333; actor/action/material/light/tail unchanged, disabled embedded UI remains unexecuted."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 derivative saved at333; actor/action/material/light/tail unchanged, disabled embedded UI remains unexecuted."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 derivative saved at333; actor/action/material/light/tail unchanged, disabled embedded UI remains unexecuted."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 derivative saved at333; actor/action/material/light/tail unchanged, disabled embedded UI remains unexecuted."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 derivative saved at333; actor/action/material/light/tail unchanged, disabled embedded UI remains unexecuted."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Original80 derivative saved at333; actor/action/material/light/tail unchanged, disabled embedded UI remains unexecuted."
+    }
+  }
+}

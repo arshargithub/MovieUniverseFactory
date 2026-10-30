@@ -1,0 +1,209 @@
+{
+  "outcome": "admit",
+  "issues": [],
+  "checks": {
+    "grounding": {
+      "status": "PASS",
+      "observation": "Latest425 requests only lower/camera-left/less-oblique close coverage. Keep previous approach/bridge and all action/audio unchanged; inherited history remains.",
+      "comparison": "423 proposal and exact425 source-bound plan; this is planning adequacy, not a rendered visual pass.",
+      "source_ids": [
+        "continuity423",
+        "rear_approval423",
+        "director425"
+      ]
+    },
+    "expert_coverage": {
+      "status": "PASS",
+      "observation": "Cinematography derives frontal power and low perspective, while anatomy/contact rejects exposed chest339 defects and props/face occlusion. Original movement remains fixed.",
+      "comparison": "423 proposal and exact425 source-bound plan; this is planning adequacy, not a rendered visual pass.",
+      "source_ids": [
+        "continuity423",
+        "rear_approval423",
+        "director425"
+      ]
+    },
+    "film_alignment": {
+      "status": "PASS",
+      "observation": "Keep original night, crest and elevated torch. No global relight, material or identity change; compare source424 context and approved80 body.",
+      "comparison": "423 proposal and exact425 source-bound plan; this is planning adequacy, not a rendered visual pass.",
+      "source_ids": [
+        "continuity423",
+        "rear_approval423",
+        "director425"
+      ]
+    },
+    "preferences": {
+      "status": "PASS",
+      "observation": "Commanding, flattering horse and leader, with less lateral offset. Agent owns camera numerics; Director owns full-speed acceptance. Tail parked.",
+      "comparison": "423 proposal and exact425 source-bound plan; this is planning adequacy, not a rendered visual pass.",
+      "source_ids": [
+        "continuity423",
+        "rear_approval423",
+        "director425"
+      ]
+    },
+    "reference_roles": {
+      "status": "PASS",
+      "observation": "Original80 exact motion; current high424 view is the comparison to improve. Existing scene/night and rejected prior coverage retain labeled roles.",
+      "comparison": "423 proposal and exact425 source-bound plan; this is planning adequacy, not a rendered visual pass.",
+      "source_ids": [
+        "continuity423",
+        "rear_approval423",
+        "director425"
+      ]
+    },
+    "method": {
+      "status": "PASS",
+      "observation": "Separate source-bound named425 camera;64 focused tests pass. Six actual representative poses before dense render. No actor edits or arbitrary worker code.",
+      "comparison": "423 proposal and exact425 source-bound plan; this is planning adequacy, not a rendered visual pass.",
+      "source_ids": [
+        "continuity423",
+        "rear_approval423",
+        "director425"
+      ]
+    },
+    "interfaces": {
+      "status": "PASS",
+      "observation": "Only294..367 replaced; check293/294 and367/368, source timing, whole horse/spear/torch and visible leader. Reuse all other424 footage and audio.",
+      "comparison": "423 proposal and exact425 source-bound plan; this is planning adequacy, not a rendered visual pass.",
+      "source_ids": [
+        "continuity423",
+        "rear_approval423",
+        "director425"
+      ]
+    },
+    "efficient_quality": {
+      "status": "PASS",
+      "observation": "Render only74 unique response frames after representative proof; no wholefilm or approach rerender. Two remaining slots324..325, no new allocation.",
+      "comparison": "423 proposal and exact425 source-bound plan; this is planning adequacy, not a rendered visual pass.",
+      "source_ids": [
+        "continuity423",
+        "rear_approval423",
+        "director425"
+      ]
+    },
+    "authority": {
+      "status": "PASS",
+      "observation": "Same original task, counters and retirements. Current425 camera correction uses remaining424 grant only; no new spend/model/asset/animation/tail authority.",
+      "comparison": "423 proposal and exact425 source-bound plan; this is planning adequacy, not a rendered visual pass.",
+      "source_ids": [
+        "continuity423",
+        "rear_approval423",
+        "director425"
+      ]
+    }
+  },
+  "strongest_counterexample": "The desired lower frontal shot may make the chest ridge, spear-face occlusion or cut discontinuity worse; reject actual proof before dense rendering.",
+  "unit_scope_challenge": {
+    "unit_digest": "b27c25c2aad4c1529a6af75fa2ebb0cf424c582ae9ddb75781015650d6191f8d",
+    "counterexample": "Individually attractive close view can fail shared-space relationship; both camera proofs must be judged together.",
+    "checks": {
+      "independent_outcome": {
+        "status": "PASS",
+        "observation": "One spatial-continuity outcome across linked views.",
+        "evidence": [
+          {
+            "path": "results/shot423/CONTINUITY_PROPOSAL.md",
+            "sha256": "1f104bd3034860efc73c360d4ae46874ab868eb6bee7308d6953a4095e30c2d8"
+          },
+          {
+            "path": "results/shot425/REQUEST.md",
+            "sha256": "452c09a866a35de8a4359ae4eb06c78533d71af2206204c1cad946766108b371"
+          }
+        ]
+      },
+      "coupled_context": {
+        "status": "PASS",
+        "observation": "All three layers and night landmarks needed together.",
+        "evidence": [
+          {
+            "path": "results/shot423/CONTINUITY_PROPOSAL.md",
+            "sha256": "1f104bd3034860efc73c360d4ae46874ab868eb6bee7308d6953a4095e30c2d8"
+          },
+          {
+            "path": "results/shot425/REQUEST.md",
+            "sha256": "452c09a866a35de8a4359ae4eb06c78533d71af2206204c1cad946766108b371"
+          }
+        ]
+      },
+      "positive_target": {
+        "status": "PASS",
+        "observation": "Read rider greeting as directed to this leader on this hill.",
+        "evidence": [
+          {
+            "path": "results/shot423/CONTINUITY_PROPOSAL.md",
+            "sha256": "1f104bd3034860efc73c360d4ae46874ab868eb6bee7308d6953a4095e30c2d8"
+          },
+          {
+            "path": "results/shot425/REQUEST.md",
+            "sha256": "452c09a866a35de8a4359ae4eb06c78533d71af2206204c1cad946766108b371"
+          }
+        ]
+      },
+      "causal_test": {
+        "status": "PASS",
+        "observation": "Camera-only profiles; no actor relocation or retiming.",
+        "evidence": [
+          {
+            "path": "results/shot423/CONTINUITY_PROPOSAL.md",
+            "sha256": "1f104bd3034860efc73c360d4ae46874ab868eb6bee7308d6953a4095e30c2d8"
+          },
+          {
+            "path": "results/shot425/REQUEST.md",
+            "sha256": "452c09a866a35de8a4359ae4eb06c78533d71af2206204c1cad946766108b371"
+          }
+        ]
+      },
+      "interfaces": {
+        "status": "PASS",
+        "observation": "Source pose, world positions and exact293/294/367 cuts frozen.",
+        "evidence": [
+          {
+            "path": "results/shot423/CONTINUITY_PROPOSAL.md",
+            "sha256": "1f104bd3034860efc73c360d4ae46874ab868eb6bee7308d6953a4095e30c2d8"
+          },
+          {
+            "path": "results/shot425/REQUEST.md",
+            "sha256": "452c09a866a35de8a4359ae4eb06c78533d71af2206204c1cad946766108b371"
+          }
+        ]
+      }
+    }
+  },
+  "reference_challenge": {
+    "readiness_digest": "a48d8251c566623f6a8248aa4de00fb7cc70ab889a130289330e8b7dee567e1d",
+    "checks": {
+      "action": {
+        "status": "PASS",
+        "observation": "Existing scene/action evidence sufficient to construct and test the new camera hypothesis.",
+        "counterexample": "Reference existence does not prove new framing or anatomy visibility.",
+        "evidence": [
+          {
+            "path": "results/shot423/CONTINUITY_PROPOSAL.md",
+            "sha256": "1f104bd3034860efc73c360d4ae46874ab868eb6bee7308d6953a4095e30c2d8"
+          },
+          {
+            "path": "results/shot425/REQUEST.md",
+            "sha256": "452c09a866a35de8a4359ae4eb06c78533d71af2206204c1cad946766108b371"
+          }
+        ]
+      },
+      "staging": {
+        "status": "PASS",
+        "observation": "Existing scene/action evidence sufficient to construct and test the new camera hypothesis.",
+        "counterexample": "Reference existence does not prove new framing or anatomy visibility.",
+        "evidence": [
+          {
+            "path": "results/shot423/CONTINUITY_PROPOSAL.md",
+            "sha256": "1f104bd3034860efc73c360d4ae46874ab868eb6bee7308d6953a4095e30c2d8"
+          },
+          {
+            "path": "results/shot425/REQUEST.md",
+            "sha256": "452c09a866a35de8a4359ae4eb06c78533d71af2206204c1cad946766108b371"
+          }
+        ]
+      }
+    }
+  },
+  "input_digest": "461f112da1c51b6653fe8f0244ff371885a7f0cad389238e50fbf7f4543b2d67"
+}

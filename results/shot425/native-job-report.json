@@ -1,0 +1,126 @@
+{
+  "jobs": [
+    {
+      "id": "shot425-c324-source",
+      "cycle": 324,
+      "status": "RETURNED",
+      "operation": "nihang_save",
+      "view": null,
+      "frame_count": 0,
+      "canonical_job_seconds": 6.02744,
+      "worker_elapsed_seconds": 3.964488625060767,
+      "start": "2026-10-30T01:43:31.446158+00:00",
+      "end": "2026-10-30T01:43:37.473598+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/shot425-c324-source/runner-status.json",
+        "sha256": "b12d6ca3d609aa533f36d7dea86f9387f89c36dde7dd6a23357f43f522273c1a"
+      }
+    },
+    {
+      "id": "shot425-c324-leader-proof",
+      "cycle": 324,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 6,
+      "canonical_job_seconds": 84.364093,
+      "worker_elapsed_seconds": 81.785925750155,
+      "start": "2026-10-30T01:43:40.162026+00:00",
+      "end": "2026-10-30T01:45:04.526119+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/shot425-c324-leader-proof/runner-status.json",
+        "sha256": "b29e5ffb27cc6c64b6fa50c944cf88c07b40f25599dc41ac78220fc090150a48"
+      }
+    },
+    {
+      "id": "shot425-c324-leader-finish-294",
+      "cycle": 324,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 16,
+      "canonical_job_seconds": 220.718064,
+      "worker_elapsed_seconds": 217.99971362482756,
+      "start": "2026-10-30T01:47:40.122718+00:00",
+      "end": "2026-10-30T01:51:20.840782+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/shot425-c324-leader-finish-294/runner-status.json",
+        "sha256": "c8a7500450071ea3d1f49f3df1e8a22a4b5f0d18d9417cf9f458b8df15280d87"
+      }
+    },
+    {
+      "id": "shot425-c324-leader-finish-309",
+      "cycle": 324,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 16,
+      "canonical_job_seconds": 291.220948,
+      "worker_elapsed_seconds": 288.5354511672631,
+      "start": "2026-10-30T01:51:22.553245+00:00",
+      "end": "2026-10-30T01:56:13.774193+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/shot425-c324-leader-finish-309/runner-status.json",
+        "sha256": "a337c104dde48ea6ee1afb2b873b4beccb9b5ea93119e55bfb27591eb9a55c44"
+      }
+    },
+    {
+      "id": "shot425-c324-leader-finish-324",
+      "cycle": 324,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 15,
+      "canonical_job_seconds": 293.324204,
+      "worker_elapsed_seconds": 290.5286887502298,
+      "start": "2026-10-30T01:56:15.474303+00:00",
+      "end": "2026-10-30T02:01:08.798507+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/shot425-c324-leader-finish-324/runner-status.json",
+        "sha256": "380f78f809b45a9a6b946bb196389181bfdbd567ab822d140c9db8711f4c3e93"
+      }
+    },
+    {
+      "id": "shot425-c324-leader-finish-339",
+      "cycle": 324,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 16,
+      "canonical_job_seconds": 271.768151,
+      "worker_elapsed_seconds": 268.97546708304435,
+      "start": "2026-10-30T02:01:10.593877+00:00",
+      "end": "2026-10-30T02:05:42.362028+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/shot425-c324-leader-finish-339/runner-status.json",
+        "sha256": "8f3d2cb5b78f439eb0fcf2ecc6cd9d736533442589550b33d930da16245a9b0c"
+      }
+    },
+    {
+      "id": "shot425-c324-leader-finish-354",
+      "cycle": 324,
+      "status": "RETURNED",
+      "operation": "nihang_frames",
+      "view": "shot425_leader",
+      "frame_count": 15,
+      "canonical_job_seconds": 264.321403,
+      "worker_elapsed_seconds": 261.48929983284324,
+      "start": "2026-10-30T02:05:44.060062+00:00",
+      "end": "2026-10-30T02:10:08.381465+00:00",
+      "receipt": {
+        "path": ".runtime/factory-native/shot425-c324-leader-finish-354/runner-status.json",
+        "sha256": "486e85d295d8bada8705fa1db7ddaa00ab26a9b650df84e3fa18f8bfa2765dfa"
+      }
+    }
+  ],
+  "total_jobs": 7,
+  "returned_jobs": 7,
+  "rendered_frame_outputs": 84,
+  "native_job_seconds": 1431.744303,
+  "worker_seconds": 1413.2790348334238,
+  "scope": "Actual native camera work including failed jobs, proofs and repeated controls. Unique replacement frames74; do not add job sums to overlapping assistant engagement.",
+  "coverage": "Canonical native intervals exact. Outer engagement interval includes foreground work and render waiting; exact active reasoning/render-wait partition not captured. Bootstrap before recorded start excluded; network interruption gap is unpartitioned; native jobs continued and no verified Director idle is subtracted.",
+  "engineering_usage": "UNKNOWN",
+  "new_provider_calls": 0,
+  "new_cloud_calls": 0
+}

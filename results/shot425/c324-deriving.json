@@ -1,0 +1,1448 @@
+{
+  "input_digest": "eda89a466c0f6dd14cedcf6b7e8c76bdd7524bc15b46c0d0897b638011a6a1fc",
+  "outcome": "complete",
+  "artifact": {
+    "requirements": [
+      {
+        "criterion": "Original80 geometry/action/world/material/light/tail and protected masters unchanged; camera only.",
+        "director_av": false,
+        "id": "preservation",
+        "modes": [
+          "technical",
+          "authority"
+        ]
+      },
+      {
+        "criterion": "424 approach and shared-space bridge preserved exactly in source; their hill/torch/night relationship retained in close shot.",
+        "director_av": false,
+        "id": "geography",
+        "modes": [
+          "image",
+          "technical"
+        ]
+      },
+      {
+        "criterion": "Existing293-to294 and367-to368 interfaces retain action chronology; no repeated/retimed frames or changed sound.",
+        "director_av": false,
+        "id": "bridge",
+        "modes": [
+          "image",
+          "technical"
+        ]
+      },
+      {
+        "criterion": "Lower, camera-left, less-oblique whole-horse view feels commanding and flattering. Horse/hooves/spear/full torch fit; leader face remains readable; chest339 no worse than approved80 presentation.",
+        "director_av": false,
+        "id": "leader",
+        "modes": [
+          "image",
+          "technical"
+        ]
+      },
+      {
+        "criterion": "Only294..367 rendered; every other424 source frame and original audio reused. Pashtun remains unchanged.",
+        "director_av": false,
+        "id": "reuse",
+        "modes": [
+          "technical",
+          "authority"
+        ]
+      },
+      {
+        "criterion": "Director full-speed judgment of commanding appearance, cut continuity and complete audiovisual effect.",
+        "director_av": true,
+        "id": "director_av",
+        "modes": [
+          "direct_motion",
+          "direct_audio"
+        ]
+      }
+    ],
+    "beats": [
+      {
+        "audience_read": "A lower, more frontal view makes the powerful rear and mounted leader feel commanding, in the established hill/torch/night setting.",
+        "framing": "Only closer leader294..367 changes; all other camera coverage frozen.",
+        "id": "exchange",
+        "lenses": {
+          "anatomy_contact": {
+            "applies": true,
+            "requirements": [
+              "leader"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          },
+          "animation_physics": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "director_av"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          },
+          "camera_editorial": {
+            "applies": true,
+            "requirements": [
+              "geography",
+              "bridge",
+              "leader",
+              "director_av"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          },
+          "effects_environment": {
+            "applies": true,
+            "requirements": [
+              "leader"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          },
+          "production_reuse": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "reuse"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          },
+          "sound_music": {
+            "applies": true,
+            "requirements": [
+              "reuse",
+              "director_av"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          },
+          "story_performance": {
+            "applies": true,
+            "requirements": [
+              "geography",
+              "bridge",
+              "director_av"
+            ],
+            "why": "Apply the lens to camera/coverage interfaces; preserve all existing actor/action and music authority."
+          }
+        }
+      }
+    ],
+    "derivations": {
+      "bridge": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "story_performance",
+          "camera_editorial"
+        ],
+        "derivation": "Existing293-to294 and367-to368 interfaces retain action chronology; no repeated/retimed frames or changed sound.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view"
+        ]
+      },
+      "director_av": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "story_performance",
+          "camera_editorial",
+          "animation_physics",
+          "sound_music"
+        ],
+        "derivation": "Director full-speed judgment of commanding appearance, cut continuity and complete audiovisual effect.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view"
+        ]
+      },
+      "geography": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "story_performance",
+          "camera_editorial"
+        ],
+        "derivation": "424 approach and shared-space bridge preserved exactly in source; their hill/torch/night relationship retained in close shot.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view"
+        ]
+      },
+      "leader": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "camera_editorial",
+          "anatomy_contact",
+          "effects_environment"
+        ],
+        "derivation": "Lower, camera-left, less-oblique whole-horse view feels commanding and flattering. Horse/hooves/spear/full torch fit; leader face remains readable; chest339 no worse than approved80 presentation.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view"
+        ]
+      },
+      "preservation": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "animation_physics",
+          "production_reuse"
+        ],
+        "derivation": "Original80 geometry/action/world/material/light/tail and protected masters unchanged; camera only.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view"
+        ]
+      },
+      "reuse": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "sound_music",
+          "production_reuse"
+        ],
+        "derivation": "Only294..367 rendered; every other424 source frame and original audio reused. Pashtun remains unchanged.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view"
+        ]
+      }
+    },
+    "context_mapping": {
+      "direction": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "learnings": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "film_language": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director_preferences": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "references": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "controls": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "constraints": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "cast_findings": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "audit348": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "reconciliation351": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy352": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy353": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "lessons352": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy354": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "retro354": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "lessons353": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy357": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "lessons354": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy358": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "lessons357": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy361": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "lessons358": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "routing360": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy362": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "lessons361": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "audit363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "structural111": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "causal363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "cloth363": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director374": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy374": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "carry373": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "form_failure365": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director375": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "carry374": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director376": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "carry375": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director379": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "reference378": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "target379": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director380": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director381": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "target381": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director383": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy383": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "carry381": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director384": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy384": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "refs384": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director386": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "scope386": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "effects386": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "audit385": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy386": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director387": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "closure226": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director390": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "strategy390": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director402": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director404": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director409": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director411": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director412": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "progress412": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "nano_reassessment412": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director416": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director-extra25": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director424": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "continuity423": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "rear_approval423": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "camera_handler424": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "director425": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      },
+      "handler425": {
+        "requirements": [
+          "preservation",
+          "geography",
+          "bridge",
+          "leader",
+          "reuse",
+          "director_av"
+        ],
+        "reason": "Apply exact bound source scope to camera/visibility and preservation; preserve history without reviving anatomy work."
+      }
+    },
+    "knowledge_mapping": {
+      "construction_interfaces": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "reuse_envelope": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "vehicle_response": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "animal_coordination": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "crowd_support": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "drainage_use": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "authority": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "strategy": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "visual_gate": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "anticipation": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "stopping": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "versioning": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "economics": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "representation": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "anatomy": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "motion": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "secondary": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "look": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "render_profile": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "cache_safety": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "rights": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "current_state": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "au_reference": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "au_deformation": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "au_performance": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "au_contact": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "au_surface": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "au_staging": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "au_reuse": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "sikh_scope": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "sikh_cloth": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "sikh_motion": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      },
+      "sikh_geography": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "reuse"
+        ],
+        "reason": "Camera-only source reuse: apply relevant visible interfaces and known failures, preserve accepted primary motion; no wider asset readiness inferred."
+      }
+    },
+    "reference_readiness": {
+      "decisions": {
+        "action": {
+          "decision": "reuse_existing",
+          "reason": "Existing source establishes the intended relationship/action; actual new framing is the early proof, not assumed.",
+          "references": [
+            {
+              "coverage": {
+                "accepted_action": "Complete original276..367 action approved; framing may change, pose/timing may not."
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/art-direction/sikh373-review-c80/full-rear-with-landing.mp4",
+                  "sha256": "24f72986851884830ef4924ce8e3b11086d1707c6607223148b5eb4e18ee6446"
+                }
+              ],
+              "excluded_authority": "No inferred hidden-view acceptance, new choreography or universal anatomy.",
+              "governs": "Current labeled need only.",
+              "id": "accepted_rear",
+              "observation": "Complete original276..367 action approved; framing may change, pose/timing may not.",
+              "origin": "accepted_asset",
+              "provenance": "Existing Director-reviewed local production evidence.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "New actual camera cannot preserve flattering accepted-body presentation or required scene anchors.",
+          "status": "sufficient"
+        },
+        "staging": {
+          "decision": "reuse_existing",
+          "reason": "Existing source establishes the intended relationship/action; actual new framing is the early proof, not assumed.",
+          "references": [
+            {
+              "coverage": {
+                "scene": "Existing approach establishes leader upper-left and crowd middle; current tiny silhouette and422 field background fail clear continuity."
+              },
+              "evidence": [
+                {
+                  "path": "results/shot423/approach-reverse.jpg",
+                  "sha256": "744b6be5a7c13751c15754e94b6e1b4497cf63a0186751f593581aa0f34158fc"
+                }
+              ],
+              "excluded_authority": "No inferred hidden-view acceptance, new choreography or universal anatomy.",
+              "governs": "Current labeled need only.",
+              "id": "spatial_source",
+              "observation": "Existing approach establishes leader upper-left and crowd middle; current tiny silhouette and422 field background fail clear continuity.",
+              "origin": "accepted_asset",
+              "provenance": "Existing Director-reviewed local production evidence.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "New actual camera cannot preserve flattering accepted-body presentation or required scene anchors.",
+          "status": "sufficient"
+        }
+      },
+      "scope": {
+        "id": "camera424",
+        "kind": "production",
+        "needs": [
+          {
+            "coverage": [
+              "scene"
+            ],
+            "critical": true,
+            "id": "staging",
+            "purpose": "staging",
+            "question": "How do rider/crowd/hill leader relate and remain recognizable across shots?"
+          },
+          {
+            "coverage": [
+              "accepted_action"
+            ],
+            "critical": true,
+            "id": "action",
+            "purpose": "motion_mechanics",
+            "question": "Which action and timing must be retained?"
+          }
+        ],
+        "version": 1
+      },
+      "version": 1
+    },
+    "reference_mapping": {
+      "preservation": [
+        "staging",
+        "action"
+      ],
+      "geography": [
+        "staging",
+        "action"
+      ],
+      "bridge": [
+        "staging",
+        "action"
+      ],
+      "leader": [
+        "staging",
+        "action"
+      ],
+      "reuse": [
+        "staging",
+        "action"
+      ],
+      "director_av": [
+        "staging",
+        "action"
+      ]
+    }
+  }
+}

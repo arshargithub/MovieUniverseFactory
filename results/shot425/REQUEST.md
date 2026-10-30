@@ -1,0 +1,3 @@
+Director425: “the angle that captures the nihang rear-up closeup at second32. I think it needs to be offset less and be lower. so perspective should move to the left and below. I do not think that is the most flattering angle for the horse, and I think left and lower will make the horse and leader feel more commanding.”
+
+Camera-only correction using the two remaining424 camera slots324–325 on original task. Preserve original80 motion/body/tail, frozen424 approach/bridge/other footage and sound. No new resources or tail authority. Interpret left as camera/viewer-left and less offset as a more frontal horse/leader view; prove framing before rendering only294..367.

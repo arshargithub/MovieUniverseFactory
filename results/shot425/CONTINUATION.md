@@ -1,0 +1,1 @@
+425 camera correction finished; await Director AV for exact media in DIRECTOR_AV_QUEUE.json. Task sikh335-supporting-appearance324/325 READY_FOR_DIRECTOR_AV. Do not rerun source or dense frames. Tail remains parked, finite grant needed for native edits. No AWS/push.

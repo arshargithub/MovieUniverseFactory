@@ -1,0 +1,416 @@
+{
+  "fingerprint": "d6ed35bda1edf50f30cee4ab388c25ca04d895c460fc82850ecb664325aff4b4",
+  "candidate_digest": "3142ba6cd03a74977ea0d9e99827effe2ff6a05d27cc777509dcb59e3447f6e6",
+  "evidence": {
+    "frames": {
+      "binding": {
+        "path": "results/shot425/encoded-review.jpg",
+        "sha256": "77508df02b34acba49c8a7ab06211b80845cbd878d4d2aef2c995a77867eba21"
+      },
+      "mode": "image",
+      "candidate_digest": "3142ba6cd03a74977ea0d9e99827effe2ff6a05d27cc777509dcb59e3447f6e6",
+      "scope": "Decoded final boundaries and rear phases; all native dense frames separately inspected."
+    },
+    "timed_frames": {
+      "binding": {
+        "path": "results/shot425/encoded-review.jpg",
+        "sha256": "77508df02b34acba49c8a7ab06211b80845cbd878d4d2aef2c995a77867eba21"
+      },
+      "mode": "timed_images",
+      "candidate_digest": "3142ba6cd03a74977ea0d9e99827effe2ff6a05d27cc777509dcb59e3447f6e6",
+      "scope": "Encoded intended-frame/time comparisons; not direct playback."
+    },
+    "technical": {
+      "binding": {
+        "path": "results/shot425/outputs.json",
+        "sha256": "5c23653914f0d1feef9b0c47e0431817fe0f94ef6111447dcfc2af8a462ee3a3"
+      },
+      "mode": "technical",
+      "candidate_digest": "3142ba6cd03a74977ea0d9e99827effe2ff6a05d27cc777509dcb59e3447f6e6",
+      "scope": "Final codecs/counts/start times/full decodes, exact source audio reuse and rendered-region mapping."
+    },
+    "reuse": {
+      "binding": {
+        "path": "results/shot425/reuse-proof.json",
+        "sha256": "c2709671e2622b08d0fc01da786dcecbad0cd28006683afc919ab2b7b0d4185b"
+      },
+      "mode": "technical",
+      "candidate_digest": "3142ba6cd03a74977ea0d9e99827effe2ff6a05d27cc777509dcb59e3447f6e6",
+      "scope": "All480 Pashtun decoded frames and707 Sikh join frames exact, original master and audio source protected."
+    },
+    "authority": {
+      "binding": {
+        "path": "results/shot425/REQUEST.md",
+        "sha256": "452c09a866a35de8a4359ae4eb06c78533d71af2206204c1cad946766108b371"
+      },
+      "mode": "authority",
+      "candidate_digest": "3142ba6cd03a74977ea0d9e99827effe2ff6a05d27cc777509dcb59e3447f6e6",
+      "scope": "Exact425 camera-only grant; tail/geometry/primary action unchanged."
+    },
+    "notes": {
+      "binding": {
+        "path": "results/shot425/REVIEW_NOTES.md",
+        "sha256": "b05bc46c32a176fb579c856a97bb6cb58c6107fa5f171f30082a102b921c4ba4"
+      },
+      "mode": "authority",
+      "candidate_digest": "3142ba6cd03a74977ea0d9e99827effe2ff6a05d27cc777509dcb59e3447f6e6",
+      "scope": "Retained failures, scoped camera and review limitations; not artistic release approval."
+    }
+  },
+  "checks": [
+    {
+      "id": "preservation",
+      "status": "PASS",
+      "observation": "All source actor/action data preserved by the camera-only handler; original masters hash-identical. Source frame map and24fps unchanged.",
+      "comparison": "Exact425 correction,424 continuity plan, accepted80 motion and final encoded/source evidence; no whole-film release claim.",
+      "evidence": [
+        "technical",
+        "authority"
+      ]
+    },
+    {
+      "id": "geography",
+      "status": "PASS",
+      "observation": "Frozen424 approach84..108 makes the mounted leader readable on his hill with crowd between him and rider; inspected actual representative/dense frames and encoded cuts.",
+      "comparison": "Exact425 correction,424 continuity plan, accepted80 motion and final encoded/source evidence; no whole-film release claim.",
+      "evidence": [
+        "frames",
+        "technical"
+      ]
+    },
+    {
+      "id": "bridge",
+      "status": "PASS",
+      "observation": "Frozen424 post-greeting276..293 re-establishes rider, crowd and leader in one place before the spear-cue cut at294; no repeated action frames.",
+      "comparison": "Exact425 correction,424 continuity plan, accepted80 motion and final encoded/source evidence; no whole-film release claim.",
+      "evidence": [
+        "frames",
+        "technical"
+      ]
+    },
+    {
+      "id": "leader",
+      "status": "PASS",
+      "observation": "Lower camera-left, more frontal whole-horse response retains accepted action,339 appearance envelope, full elevated torch and spear margins; sky and crest remain consistent with the frozen shared-space shot.",
+      "comparison": "Exact425 correction,424 continuity plan, accepted80 motion and final encoded/source evidence; no whole-film release claim.",
+      "evidence": [
+        "frames",
+        "technical"
+      ]
+    },
+    {
+      "id": "reuse",
+      "status": "PASS",
+      "observation": "Only74 camera frames replaced;633 Sikh source frames and all480 Pashtun frames reused. Audio/source music and effects timing unchanged.",
+      "comparison": "Exact425 correction,424 continuity plan, accepted80 motion and final encoded/source evidence; no whole-film release claim.",
+      "evidence": [
+        "technical",
+        "authority"
+      ]
+    },
+    {
+      "id": "director_av",
+      "status": "NOT_RUN",
+      "observation": "Awaiting Director full-speed motion, causal continuity, cut pacing and listening judgment; agent capabilities remain false.",
+      "comparison": "Exact425 correction,424 continuity plan, accepted80 motion and final encoded/source evidence; no whole-film release claim.",
+      "evidence": []
+    }
+  ],
+  "contract_checks397": [
+    {
+      "id": "preservation",
+      "status": "PASS",
+      "observation": "All source actor/action data preserved by the camera-only handler; original masters hash-identical. Source frame map and24fps unchanged.",
+      "cells": [
+        {
+          "id": "scoped",
+          "status": "PASS",
+          "evidence": [
+            "technical",
+            "authority"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "status": "PASS",
+      "observation": "Frozen424 approach84..108 makes the mounted leader readable on his hill with crowd between him and rider; inspected actual representative/dense frames and encoded cuts.",
+      "cells": [
+        {
+          "id": "scoped",
+          "status": "PASS",
+          "evidence": [
+            "frames",
+            "technical"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "status": "PASS",
+      "observation": "Frozen424 post-greeting276..293 re-establishes rider, crowd and leader in one place before the spear-cue cut at294; no repeated action frames.",
+      "cells": [
+        {
+          "id": "scoped",
+          "status": "PASS",
+          "evidence": [
+            "frames",
+            "technical"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leader",
+      "status": "PASS",
+      "observation": "Lower camera-left, more frontal whole-horse response retains accepted action,339 appearance envelope, full elevated torch and spear margins; sky and crest remain consistent with the frozen shared-space shot.",
+      "cells": [
+        {
+          "id": "scoped",
+          "status": "PASS",
+          "evidence": [
+            "frames",
+            "technical"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reuse",
+      "status": "PASS",
+      "observation": "Only74 camera frames replaced;633 Sikh source frames and all480 Pashtun frames reused. Audio/source music and effects timing unchanged.",
+      "cells": [
+        {
+          "id": "scoped",
+          "status": "PASS",
+          "evidence": [
+            "technical",
+            "authority"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "director_av",
+      "status": "UNKNOWN",
+      "observation": "Awaiting Director full-speed motion, causal continuity, cut pacing and listening judgment; agent capabilities remain false.",
+      "cells": [
+        {
+          "id": "scoped",
+          "status": "UNKNOWN",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "reference_checks": {
+    "accepted_rear": {
+      "reference_digest": "590f5209d8c51d0ba3197067dd8ba5061ba4665b9d4ba6273c4e49fd9f75eea2",
+      "observation": "Exact reference role retained, actual new framing tested; rejected camera comparator not used as candidate.",
+      "comparison": "Actual linked camera frames against423 spatial evidence, negative422 disconnected view and approved80 motion; only supported evidence judged.",
+      "evidence": [
+        "frames",
+        "technical",
+        "authority",
+        "reuse"
+      ],
+      "aspects": [
+        {
+          "id": "application",
+          "status": "PASS",
+          "observation": "Applied stated source role and linked requirement; no new Director AV or hidden-view approval."
+        }
+      ]
+    },
+    "story_night": {
+      "reference_digest": "83ac218787ed3b693feadce730682f24536f6363f595a7559c792601aee19691",
+      "observation": "Exact reference role retained, actual new framing tested; rejected camera comparator not used as candidate.",
+      "comparison": "Actual linked camera frames against423 spatial evidence, negative422 disconnected view and approved80 motion; only supported evidence judged.",
+      "evidence": [
+        "frames",
+        "technical",
+        "authority",
+        "reuse"
+      ],
+      "aspects": [
+        {
+          "id": "application",
+          "status": "PASS",
+          "observation": "Applied stated source role and linked requirement; no new Director AV or hidden-view approval."
+        }
+      ]
+    },
+    "spatial_source": {
+      "reference_digest": "24e38e6ff74abee0c9999a815f3abc4743d913b97965bf03ca9dd7414ce18567",
+      "observation": "Exact reference role retained, actual new framing tested; rejected camera comparator not used as candidate.",
+      "comparison": "Actual linked camera frames against423 spatial evidence, negative422 disconnected view and approved80 motion; only supported evidence judged.",
+      "evidence": [
+        "frames",
+        "technical",
+        "authority",
+        "reuse"
+      ],
+      "aspects": [
+        {
+          "id": "application",
+          "status": "PASS",
+          "observation": "Applied stated source role and linked requirement; no new Director AV or hidden-view approval."
+        }
+      ]
+    },
+    "disconnected_cut": {
+      "reference_digest": "513058db11b81d54fa3ddc0696c755963109ed02520bf17109b62917ecbdf473",
+      "observation": "Exact reference role retained, actual new framing tested; rejected camera comparator not used as candidate.",
+      "comparison": "Actual linked camera frames against423 spatial evidence, negative422 disconnected view and approved80 motion; only supported evidence judged.",
+      "evidence": [
+        "frames",
+        "technical",
+        "authority",
+        "reuse"
+      ],
+      "aspects": [
+        {
+          "id": "application",
+          "status": "PASS",
+          "observation": "Applied stated source role and linked requirement; no new Director AV or hidden-view approval."
+        }
+      ]
+    },
+    "current_high_view": {
+      "reference_digest": "7e97194a7d74daed874f5d39a6f188328a8434612f6222268da9c14579cea0f3",
+      "observation": "Exact reference role retained, actual new framing tested; rejected camera comparator not used as candidate.",
+      "comparison": "Actual linked camera frames against423 spatial evidence, negative422 disconnected view and approved80 motion; only supported evidence judged.",
+      "evidence": [
+        "frames",
+        "technical",
+        "authority",
+        "reuse"
+      ],
+      "aspects": [
+        {
+          "id": "angle",
+          "status": "PASS",
+          "observation": "Applied stated source role and linked requirement; no new Director AV or hidden-view approval."
+        }
+      ]
+    }
+  },
+  "reference_readiness_review": {
+    "readiness_digest": "a48d8251c566623f6a8248aa4de00fb7cc70ab889a130289330e8b7dee567e1d",
+    "aspects": {
+      "action": {
+        "status": "PASS",
+        "observation": "Existing scene and action sources proved adequate for camera planning; actual controls tested the unknown framing.",
+        "comparison": "Actual linked camera frames against423 spatial evidence, negative422 disconnected view and approved80 motion; only supported evidence judged.",
+        "evidence": [
+          "frames",
+          "technical",
+          "reuse"
+        ]
+      },
+      "staging": {
+        "status": "PASS",
+        "observation": "Existing scene and action sources proved adequate for camera planning; actual controls tested the unknown framing.",
+        "comparison": "Actual linked camera frames against423 spatial evidence, negative422 disconnected view and approved80 motion; only supported evidence judged.",
+        "evidence": [
+          "frames",
+          "technical",
+          "reuse"
+        ]
+      }
+    }
+  },
+  "audience_read": "The rider encounters and greets this mounted leader on this hill; the lower, more frontal response shares the established moonlit place. Temporal effect awaits Director playback.",
+  "strongest_counterexample": "A coherent frame sequence can still fail at real speed; Director must judge readability/dwell and musical/cut flow. At peak rear the horse naturally occludes the leader as in protected action; existing protagonist proxy, tail and leader/crowd finish remain separate.",
+  "adjacent_review": "Inspected approach83/84 and108/109, greeting275/276, bridge293/294, reveal339 and grounded367/368, whole body/spear/torch margins through all74 changed frames, unchanged Pashtun join and exact source audio identity.",
+  "open_visible_defects": [],
+  "out_of_scope_known_limitations": [
+    "Principal Sikh proxy",
+    "Tail not corrected",
+    "Leader/crowd further finish separate",
+    "No universal anatomical qualification",
+    "Human AV pending"
+  ],
+  "intent_checks": {
+    "exchange": {
+      "scope": "supported_evidence_only",
+      "status": "PASS",
+      "observation": "Connected spatial layers, repeated hill/torch/night anchors and continuous source action are visible in intended-frame evidence.",
+      "comparison": "Actual linked camera frames against423 spatial evidence, negative422 disconnected view and approved80 motion; only supported evidence judged.",
+      "evidence": [
+        "frames",
+        "technical",
+        "reuse"
+      ]
+    }
+  },
+  "planning_gaps": [],
+  "unit_review": {
+    "id": "camera425-c324",
+    "criteria": {
+      "leader": {
+        "status": "PASS",
+        "observation": "Lower camera-left, more frontal whole-horse response retains accepted action,339 appearance envelope, full elevated torch and spear margins; sky and crest remain consistent with the frozen shared-space shot.",
+        "comparison": "Actual linked camera frames against423 spatial evidence, negative422 disconnected view and approved80 motion; only supported evidence judged.",
+        "evidence": [
+          "frames",
+          "technical",
+          "reuse"
+        ]
+      }
+    },
+    "boundaries": {
+      "approach_to_stop": {
+        "status": "PASS",
+        "observation": "Actual encoded cut frames and source map inspected; primary pose timing/action preserved. Full-speed effect pending Director.",
+        "comparison": "Actual linked camera frames against423 spatial evidence, negative422 disconnected view and approved80 motion; only supported evidence judged.",
+        "evidence": [
+          "frames",
+          "technical",
+          "reuse"
+        ]
+      },
+      "response_to_crowd": {
+        "status": "PASS",
+        "observation": "Actual encoded cut frames and source map inspected; primary pose timing/action preserved. Full-speed effect pending Director.",
+        "comparison": "Actual linked camera frames against423 spatial evidence, negative422 disconnected view and approved80 motion; only supported evidence judged.",
+        "evidence": [
+          "frames",
+          "technical",
+          "reuse"
+        ]
+      }
+    },
+    "largest_remaining_mismatch": {
+      "blocking": false,
+      "observation": "No known source/frame-visible blocker in the scoped camera work; temporal readability is pending Director AV. Out-of-scope existing proxy/tail/appearance limitations remain disclosed.",
+      "evidence": [
+        "frames",
+        "technical"
+      ]
+    },
+    "outside_scope_changes": [],
+    "cycle_disposition": {
+      "category": "scoped_image_proof_pass",
+      "hypothesis_result": "effective",
+      "observation": "Scoped camera visibility and framing evidence passed; no full-speed AV or whole asset pass."
+    },
+    "dependency_checks": {
+      "motion80": {
+        "status": "PASS",
+        "observation": "Exact original80 scene and action reused; only camera/render settings changed.",
+        "changed_interfaces": [
+          "camera visibility"
+        ],
+        "revalidation": "PASS",
+        "evidence": [
+          "frames",
+          "technical",
+          "reuse"
+        ]
+      }
+    }
+  }
+}

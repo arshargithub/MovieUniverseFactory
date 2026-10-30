@@ -1,0 +1,191 @@
+{
+  "status": "AWAITING_DIRECTOR_AV",
+  "policy": "313 Director audiovisual review; canonical task324 READY_FOR_DIRECTOR_AV after scoped image/source/technical checks. Not strict review_control deliver or release approval.",
+  "task": "sikh335-supporting-appearance",
+  "native_candidate_digest": "3142ba6cd03a74977ea0d9e99827effe2ff6a05d27cc777509dcb59e3447f6e6",
+  "media": {
+    "sikh-lower-camera-with-music.mp4": {
+      "binding": {
+        "path": ".runtime/art-direction/sikh425-lower-camera/sikh-lower-camera-with-music.mp4",
+        "sha256": "de2386e288d41519a4517a356ce968447fa51b65d726921f3e9f2bce70d25ed0"
+      },
+      "profile": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "color_space": "bt709",
+            "color_transfer": "iec61966-2-1",
+            "color_primaries": "bt709",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "707"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "1381"
+          }
+        ],
+        "format": {
+          "duration": "29.458333"
+        }
+      },
+      "full_decode": "PASS"
+    },
+    "pashtun-sikh-lower-camera-with-music.mp4": {
+      "binding": {
+        "path": ".runtime/art-direction/sikh425-lower-camera/pashtun-sikh-lower-camera-with-music.mp4",
+        "sha256": "46c93ba152c1730a1848b539557da7bf666c4ec0a226312dab31e991cc491b7e"
+      },
+      "profile": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "color_space": "bt709",
+            "color_transfer": "iec61966-2-1",
+            "color_primaries": "bt709",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "1187"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "2319"
+          }
+        ],
+        "format": {
+          "duration": "49.458333"
+        }
+      },
+      "full_decode": "PASS"
+    }
+  },
+  "requirements": [
+    {
+      "criterion": "Original80 geometry/action/world/material/light/tail and protected masters unchanged; camera only.",
+      "director_av": false,
+      "id": "preservation",
+      "modes": [
+        "technical",
+        "authority"
+      ]
+    },
+    {
+      "criterion": "424 approach and shared-space bridge preserved exactly in source; their hill/torch/night relationship retained in close shot.",
+      "director_av": false,
+      "id": "geography",
+      "modes": [
+        "image",
+        "technical"
+      ]
+    },
+    {
+      "criterion": "Existing293-to294 and367-to368 interfaces retain action chronology; no repeated/retimed frames or changed sound.",
+      "director_av": false,
+      "id": "bridge",
+      "modes": [
+        "image",
+        "technical"
+      ]
+    },
+    {
+      "criterion": "Lower, camera-left, less-oblique whole-horse view feels commanding and flattering. Horse/hooves/spear/full torch fit; leader face remains readable; chest339 no worse than approved80 presentation.",
+      "director_av": false,
+      "id": "leader",
+      "modes": [
+        "image",
+        "technical"
+      ]
+    },
+    {
+      "criterion": "Only294..367 rendered; every other424 source frame and original audio reused. Pashtun remains unchanged.",
+      "director_av": false,
+      "id": "reuse",
+      "modes": [
+        "technical",
+        "authority"
+      ]
+    },
+    {
+      "criterion": "Director full-speed judgment of commanding appearance, cut continuity and complete audiovisual effect.",
+      "director_av": true,
+      "id": "director_av",
+      "modes": [
+        "direct_motion",
+        "direct_audio"
+      ]
+    }
+  ],
+  "protected_masters": {
+    "original80": {
+      "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+      "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44"
+    },
+    "accepted_rear": {
+      "path": ".runtime/art-direction/sikh373-review-c80/full-rear-with-landing.mp4",
+      "sha256": "24f72986851884830ef4924ce8e3b11086d1707c6607223148b5eb4e18ee6446"
+    },
+    "pashtun": {
+      "path": ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4",
+      "sha256": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b"
+    }
+  },
+  "agent_checks": {
+    "verdict": "SCOPED_IMAGE_SOURCE_TECHNICAL_CHECKS_PASS",
+    "review": {
+      "path": "results/shot425/internal-review.json",
+      "sha256": "9fc06023472b72ca3cc8a16fcbf8c00c237f200322cc133ba318f35fa8f375a6"
+    },
+    "findings": {
+      "director_approved": false,
+      "failures": [],
+      "missing_evidence": [],
+      "pending_director_av": [
+        "director_av"
+      ],
+      "planning_gaps": [],
+      "production_approved": false
+    },
+    "reuse_proof": {
+      "path": "results/shot425/reuse-proof.json",
+      "sha256": "c2709671e2622b08d0fc01da786dcecbad0cd28006683afc919ab2b7b0d4185b"
+    },
+    "all_changed_frames_reviewed": true
+  },
+  "pending_human": [
+    "Lower, less oblique camera effect and intended commanding read",
+    "Continuity into and out of leader response at full speed",
+    "Listening and overall audiovisual effect; audio unchanged"
+  ],
+  "technical_limitations": [
+    "Agent direct motion/audio review remains unavailable; human full-speed judgment pending. Strict legacy307 replay qualification remains separate. The narrower425 formal controller packet passed without changing the64KB cap; this is not a global cap remediation."
+  ],
+  "out_of_scope": [
+    "Tail correction remains parked",
+    "Principal Sikh is still proxy",
+    "Leader/crowd and spear/flag finish not requalified",
+    "No universal anatomy or release pass"
+  ],
+  "next_package": "Tail-only correction through accepted full rear and this camera coverage; maintain attachment, natural follow-through and body/action invariants. Separate finite authority required.",
+  "knowledge_gate": {
+    "path": "results/shot425/knowledge-gate.json",
+    "sha256": "9bc9cbbed81abf80b26b66e696750d89c341579c77d38ee18dcc5a15e460cfd9"
+  }
+}

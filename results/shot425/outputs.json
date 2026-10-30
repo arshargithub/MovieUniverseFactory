@@ -1,0 +1,90 @@
+{
+  "media": {
+    "sikh-lower-camera-with-music.mp4": {
+      "binding": {
+        "path": ".runtime/art-direction/sikh425-lower-camera/sikh-lower-camera-with-music.mp4",
+        "sha256": "de2386e288d41519a4517a356ce968447fa51b65d726921f3e9f2bce70d25ed0"
+      },
+      "profile": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "color_space": "bt709",
+            "color_transfer": "iec61966-2-1",
+            "color_primaries": "bt709",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "707"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "1381"
+          }
+        ],
+        "format": {
+          "duration": "29.458333"
+        }
+      },
+      "full_decode": "PASS"
+    },
+    "pashtun-sikh-lower-camera-with-music.mp4": {
+      "binding": {
+        "path": ".runtime/art-direction/sikh425-lower-camera/pashtun-sikh-lower-camera-with-music.mp4",
+        "sha256": "46c93ba152c1730a1848b539557da7bf666c4ec0a226312dab31e991cc491b7e"
+      },
+      "profile": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "color_space": "bt709",
+            "color_transfer": "iec61966-2-1",
+            "color_primaries": "bt709",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "1187"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "2319"
+          }
+        ],
+        "format": {
+          "duration": "49.458333"
+        }
+      },
+      "full_decode": "PASS"
+    }
+  },
+  "new_camera_frames": 74,
+  "no_pashtun_render": true,
+  "unaffected_sikh_frames_reused": 633,
+  "audio_sources": [
+    {
+      "path": ".runtime/art-direction/sikh422-context/sikh-context.wav",
+      "sha256": "c07f3234bd8eae4ea509a52d55933d643d6f7462f71c8df989a4486d96973663"
+    },
+    {
+      "path": ".runtime/art-direction/sikh422-context/combined-context.wav",
+      "sha256": "10ead4690fd8052f219b0e6155db7a168467b98fab358a4700aefe42db668801"
+    }
+  ],
+  "limitations": "Camera-continuity review only; protagonist proxy, leader/crowd finish and tail remain separate. Direct AV pending Director."
+}
