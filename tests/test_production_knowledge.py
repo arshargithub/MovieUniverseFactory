@@ -155,7 +155,9 @@ def test_supporting320_lessons_do_not_become_music_requirements(root):
 
 
 def test_sikh257_authority_remains_input_bound(root):
-    t = task(root, 'motion', ['sikh'])
+    #431adds a required anatomical-direction control; keep this authority test
+    #on one actual work unit rather than raising the24KBwhole-sequence budget.
+    t = task(root, 'motion', ['sikh_hand'])
     t['phase'] = 'execution'
     assert 'MISSING_EXECUTION_AUTHORITY' in pk.task_packet(root,t)['blockers']
     source = 'docs/planning/SERIES_01_SIKH_SEQUENCE.md'

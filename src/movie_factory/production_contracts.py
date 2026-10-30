@@ -217,6 +217,16 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
     elif kinds in ({'mounted_causal409_export'},{'mounted_forward412_inspect'},
                    {'mounted_tail426_inspect'},{'mounted_leader429_inspect'}):
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CAUSAL_EXPORT_IS_TRANSPORT_ONLY')
+    elif kinds == {'mounted_spear436_skinfit'}:
+        need(op['class']=='target' and set(op['requires']) <= {'transport'} and op['produces']==['transport'], 'SPEAR436_OPTIMIZER_NOT_ART_PASS')
+    elif kinds == {'mounted_spear435_fingers'}:
+        need(op['class']=='target' and set(op['requires']) <= {'transport'} and op['produces']==['transport'], 'SPEAR435_TARGET_NOT_GRASP_PASS')
+    elif kinds == {'mounted_spear434_alignment'}:
+        need(op['class']=='target' and set(op['requires']) <= {'transport'} and op['produces']==['transport'], 'SPEAR434_TARGET_NOT_GRIP_PASS')
+    elif kinds == {'mounted_hand433_control'}:
+        need(op['class']=='control' and set(op['requires']) <= {'transport'} and op['produces']==['transport'], 'HAND433_DIAGNOSTIC_NOT_ART')
+    elif kinds == {'mounted_leader432_balance'}:
+        need(op['class']=='target' and set(op['requires']) <= {'transport','pose_form'} and op['produces']==['transport'], 'BALANCE432_TARGET_NOT_ART_PROOF')
     elif kinds == {'mounted_leader431_plant'}:
         need(op['class']=='target' and set(op['requires']) <= {'transport'} and op['produces']==['transport'], 'PLANT431_TARGET_NOT_ART_PROOF')
     elif kinds == {'mounted_tail426_build'}:
