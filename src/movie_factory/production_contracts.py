@@ -360,11 +360,19 @@ def compact_packet(packet, governance, *, maximum=24576, source_transport402=Fal
         # This lowers transport duplication, not total LLM context or rule coverage.
         if isinstance(p.get('source_context'), dict) and len(json.dumps({k:v for k,v in p.items() if k not in {'source_context','grounding_knowledge'}}).encode()) > maximum:
             shared = p['source_context'].setdefault('shared_metadata402', {})
+            def binding_table(v):
+                def bound(x):
+                    return isinstance(x,dict) and set(x)=={'path','sha256'} and all(isinstance(y,str) for y in x.values())
+                return (bound(v) or isinstance(v,list) and bool(v) and all(bound(x) for x in v) or
+                        isinstance(v,dict) and bool(v) and all(bound(x) for x in v.values()))
             def project(value, path='packet'):
                 if isinstance(value, dict):
                     for key, child in list(value.items()):
                         if key == 'source_context': continue
-                        if key in {'context_sources', 'source_bindings', 'references', 'reference_readiness'} and isinstance(child, (dict,list)) and len(json.dumps(child)) > 800:
+                        # Pure path/hash evidence is the same source metadata wherever
+                        # it occurs. Never move observations, decisions or metrics.
+                        if (binding_table(child) and len(json.dumps(child))>120 or
+                            key in {'context_sources', 'source_bindings', 'references', 'reference_readiness'} and isinstance(child, (dict,list)) and len(json.dumps(child)) > 800):
                             ident = pk.digest(child)
                             shared.setdefault(ident, child)
                             value[key] = {'source_metadata402': ident}
@@ -447,7 +455,10 @@ def compact_packet(packet, governance, *, maximum=24576, source_transport402=Fal
         if 'shared_text402' in p or 'metadata_instruction402' in p:count_value(p)
         table_v=[];ids_v={}
         def share_value(v):
-            if isinstance(v,(dict,list)) and counts_v.get(pk.digest(v),0)>1:
+            if isinstance(v,(dict,list)) and counts_v.get(pk.digest(v),0)>1 and (
+                counts_v[pk.digest(v)]*len(json.dumps(v,ensure_ascii=False).encode()) >
+                len(json.dumps({'value':v,'sha256':pk.digest(v)},ensure_ascii=False).encode())+
+                counts_v[pk.digest(v)]*24+8):
                 key=pk.digest(v)
                 if key not in ids_v:ids_v[key]=len(table_v);table_v.append({'value':v,'sha256':key})
                 return {'v402':ids_v[key]}
