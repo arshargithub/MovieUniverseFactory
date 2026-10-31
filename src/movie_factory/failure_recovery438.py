@@ -188,11 +188,16 @@ def install(con):
 def native_admission(root, con, state, step, recipe, *, record_id=None):
     """Called by the bridge, never a recovery bypass of its governance guard."""
     kinds = {e.get('kind') for e in recipe.get('edits', [])}
-    required = bool(kinds & {'mounted_rein441_pose','mounted_spear436_skinfit', 'mounted_grasp439_pose', 'mounted_grasp440_transfer'})
+    required = bool(kinds & {'mounted_right_support454','mounted_rein441_pose','mounted_spear436_skinfit', 'mounted_grasp439_pose', 'mounted_grasp440_transfer'})
     policy = validate_policy(root, state['brief'])
     need(not required or policy is not None, 'CRITICAL_GUARD_CONTRACT_REQUIRED')
     if policy is None:
         return None
+    if 'mounted_right_support454' in kinds:
+        from .adapters.blender.nihang_support454 import GUARD_ID,GUARD_DEFINITION
+        guards={g['id']:g for g in policy['guards']}
+        need(GUARD_ID in guards and guards[GUARD_ID]['definition']==GUARD_DEFINITION,'GUARD_DEFINITION_CHANGED')
+        need(guards[GUARD_ID]['handler']['path']=='src/movie_factory/adapters/blender/nihang_support454.py' and guards[GUARD_ID]['writer']['path']=='src/movie_factory/failure_recovery438.py','WRONG_GUARD_IMPLEMENTATION')
     if 'mounted_rein441_pose' in kinds:
         from .adapters.blender.nihang_rein441 import GUARD_DEFINITION
         guards={g['id']:g for g in policy['guards']}

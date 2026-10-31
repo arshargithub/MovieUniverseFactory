@@ -6,6 +6,42 @@ import json
 from . import production_knowledge as pk,review_control as rc
 
 
+def allowance_limit(root, state, bound, *, retry=False):
+    """Explicit Director454 extension; never renew the default three implicitly.
+
+    Same task/cycle/recipe set, immutable human source and at most two extra
+    startup failures. This does not qualify a post-Python or artistic retry.
+    """
+    def need(v):
+        if not v: raise ValueError('STARTUP_ALLOWANCE_SCOPE')
+    rc.binding(root, bound)
+    a = pk.read_json(root, bound['path'])
+    need(a.get('decision') == 'approve_startup_recoveries')
+    rc.binding(root, a['human_source']); rc.binding(root, a['failure'])
+    need(a.get('task') == state['task'] and a.get('cycle') == state['cycle']
+         and a.get('original_max_corrections') == state['max_corrections'])
+    need(a.get('starting_count') == 3 and type(a.get('additional_recoveries')) is int
+         and 1 <= a['additional_recoveries'] <= 2
+         and a.get('maximum_count') == 3 + a['additional_recoveries'])
+    count = state.get('technical_recoveries', 0)
+    need(3 <= count < a['maximum_count'] if retry else 3 < count <= a['maximum_count'])
+    strategy = state['planning_artifacts'].get('STRATEGIZING')
+    if strategy is not None:
+        recipes = [x['native_recipe'] for x in strategy['steps']]
+    else:
+        need(not retry and bool(state.get('recovery_history')))
+        recipes = state['recovery_history'][-1]['recipes']
+    need(sorted(x['sha256'] for x in recipes) == sorted(a['recipe_sha256s']))
+    failure = pk.read_json(root, a['failure']['path'])
+    need(failure.get('run_id') == a.get('failed_run')
+         and failure.get('cycle') == state['cycle']
+         and failure.get('status') == 'VERIFIED_BEFORE_PYTHON_SCENE_LOAD')
+    if count > 3:
+        prior = state['recovery_history'][-1]
+        need(prior.get('startup_allowance') == bound and prior.get('verified_startup_failure') is True)
+    return a['maximum_count']
+
+
 def verify(root, run, step, handler_digest):
     def need(v):
         if not v:raise ValueError('NOT_VERIFIED_NATIVE_STARTUP_FAILURE')

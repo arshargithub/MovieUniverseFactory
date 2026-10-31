@@ -650,7 +650,7 @@ class Controller:
             return self._planning_repair(state, target, [reason])
         return self._change(task, event_id, 'replan', [target, reason], apply)
 
-    def recover_native_control(self, task, admission, direction, reason, event_id, *, registration_evidence=None):
+    def recover_native_control(self, task, admission, direction, reason, event_id, *, registration_evidence=None, startup_allowance=None):
         """Bounded technical recovery, never an artistic review/correction reset.
 
         Only failed source-preserving controls qualify. A fresh continuation
@@ -672,7 +672,11 @@ class Controller:
                     'RECOVERY_NATIVE_STATE')
             require(not con.execute('SELECT 1 FROM heavy_job').fetchone(), 'JOB_STILL_ACTIVE')
             require(not state.get('candidate') and not state.get('review'), 'RECOVERY_NOT_ARTISTIC_RETRY')
-            require(state.get('technical_recoveries', 0) < 3, 'TECHNICAL_RECOVERY_LIMIT')
+            recovery_limit = 3
+            if startup_allowance is not None:
+                from .native_startup_recovery import allowance_limit
+                recovery_limit = allowance_limit(self.root, state, startup_allowance, retry=True)
+            require(state.get('technical_recoveries', 0) < recovery_limit, 'TECHNICAL_RECOVERY_LIMIT')
             for key in ('intent', 'deliverable_id', 'references', 'protected', 'beat_intents'):
                 require(direction[key] == state['direction'][key], 'RECOVERY_SCOPE_CHANGED:' + key)
             runs = [json.loads(r[0]) for r in con.execute(
@@ -716,6 +720,7 @@ class Controller:
                 require(len(runs)==1 and runs[0]['status']=='FAILED','RECOVERY_ONLY_UNSTARTED_JOB')
                 step=next(x for x in planned if x['id']==runs[0]['step'])
                 startup_evidence=verify(self.root,runs[0],step,engine_digest())
+            require(startup_allowance is None or bool(startup_evidence), 'ALLOWANCE_ONLY_VERIFIED_STARTUP')
             for step in planned:
                 recipe=step.get('native_recipe');require(recipe is not None,'RECOVERY_ONLY_FIXED_CONTROLS');rc.binding(self.root,recipe)
             old_sources = {s['id']: s for s in state['direction']['context_sources']}
@@ -730,7 +735,8 @@ class Controller:
                 'prior_fingerprint': state.get('fingerprint'), 'prior_engine': state['planning_engine'],
                 'verified_startup_failure':bool(startup_evidence),'startup_evidence':startup_evidence,
                 'registration_recovery':registration,'registration_evidence':registration_evidence if registration else None,
-                'cycle':state['cycle'],'recipes':[x['native_recipe'] for x in planned]})
+                'cycle':state['cycle'],'recipes':[x['native_recipe'] for x in planned],
+                **({'startup_allowance':startup_allowance} if startup_allowance is not None else {})})
             state['revision_authority'] = routed['request']['authority']
             state['revision_reason'] = reason
             state['direction'] = direction
@@ -738,6 +744,7 @@ class Controller:
             pp.invalidate(state, 'GROUNDING')
             return self._stage(state, 'BRIEFING')
         payload=[admission,direction,reason]+([registration_evidence] if registration_evidence is not None else [])
+        if startup_allowance is not None: payload.append(startup_allowance)
         return self._change(task, event_id, 'recover_native_control', payload, apply)
 
     def reconcile_recovery_planner(self, task, admission, reason, event_id, *, direction=None):

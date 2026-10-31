@@ -39,6 +39,8 @@ def run(bpy,out,e):
                 digits[str(digit)]=dict(vertices=len(pts),min_radial_surface_distance=float(sd[inside].min()) if inside.any() else None,vertices_inside_shaft_3mm=int(((sd<-.003)&inside).sum()),nearest_absolute_surface_distance=float(np.abs(sd[inside]).min()) if inside.any() else None)
         finally:ev.to_mesh_clear()
         report['spear_surface_controls'].append(dict(frame=frame,axis=list(axis),center=list(center),shaft_radius=radius,shaft_length=hi-lo,digits=digits,scope='PCA cylinder radial vertex check; not exact end-cap/contact/volume or grip acceptance.'))
+    if e['state']=='inspect':
+        report['right_hand_horse_clearance454']=horse_clearance454(bpy,scene)
     scene.frame_set(333);bpy.context.view_layer.update()
     if e['state']=='rest':
         side=e['side'];names=[n for n in rig.pose.bones.keys() if n.endswith('.'+side) and n.startswith(('finger','metacarpal'))]
@@ -47,6 +49,84 @@ def run(bpy,out,e):
             for prop in ('location','rotation_quaternion','scale'):pb.keyframe_insert(prop,frame=333)
         bpy.context.view_layer.update();report['rest_control']=dict(side=side,bones=names,frame=333,scope='Only diagnostic derivative: source wrist retained, finger/metacarpal basis reset to native neutral. Not a production grip or source master.')
     scene.frame_set(333 if e['state']=='rest' else saved);bpy.context.view_layer.update();(out/'hand433.json').write_text(json.dumps(report,indent=2)+'\n');return dict(report='hand433.json',scope=report['scope'],state=e['state'],side=e['side'])
+
+
+def parity454(counts):
+    """Three finite, agreeing ray counts; disagreement is explicitly unknown."""
+    if len(counts)!=3 or any(type(x) is not int or x<0 for x in counts):return None
+    votes=[x%2 for x in counts]
+    return bool(votes[0]) if len(set(votes))==1 else None
+
+
+def ray_counts454(tree,p):
+    from mathutils import Vector
+    counts=[]
+    for axis in [(1,.137,.071),(.193,1,.113),(.233,.173,1)]:
+        direction=Vector(axis).normalized();origin=p.copy();n=0
+        for _ in range(64):
+            hit,_,_,_=tree.ray_cast(origin,direction,100.)
+            if hit is None:counts.append(n);break
+            n+=1;origin=hit+direction*1e-5
+        else:counts.append(-1)
+    return counts
+
+
+def horse_clearance454(bpy,scene):
+    """Read-only evaluated geometry diagnostic; never an automatic contact pass."""
+    from mathutils import Vector
+    from mathutils.bvhtree import BVHTree
+    cube=[Vector(v) for v in [(-1,-1,-1),(-1,-1,1),(-1,1,-1),(-1,1,1),
+                            (1,-1,-1),(1,-1,1),(1,1,-1),(1,1,1)]]
+    control=BVHTree.FromPolygons(cube,[(0,1,3,2),(4,6,7,5),(0,4,5,1),
+                                     (2,3,7,6),(0,2,6,4),(1,5,7,3)])
+    calibration=[]
+    for point,expected in [((.13,.17,.19),True),((2,.2,.3),False)]:
+        counts=ray_counts454(control,Vector(point));actual=parity454(counts)
+        if actual is not expected:raise ValueError('CLEARANCE454_CALIBRATION')
+        calibration.append(dict(point=point,expected_inside=expected,counts=counts,actual_inside=actual))
+    scale=float(scene.unit_settings.scale_length)
+    if not np.isfinite(scale) or scale<=0:raise ValueError('CLEARANCE454_SCALE')
+    horse=bpy.data.objects['horse'];body=bpy.data.objects['MF coherent Nihang body']
+    groups={g.index for g in body.vertex_groups if g.name.endswith('.R') and
+            g.name.startswith(('wrist','finger','metacarpal'))}
+    if not groups:raise ValueError('CLEARANCE454_HAND_GROUPS')
+    rows=[]
+    for f in [294,303,314,333,350,367]:
+        scene.frame_set(f);bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get()
+        ev=horse.evaluated_get(dg);mesh=ev.to_mesh()
+        try:
+            vertices=[ev.matrix_world@v.co for v in mesh.vertices]
+            faces=[tuple(p.vertices) for p in mesh.polygons]
+            edges={}
+            for face in faces:
+                for a,z in zip(face,face[1:]+face[:1]):
+                    k=tuple(sorted((a,z)));edges[k]=edges.get(k,0)+1
+            manifold=all(n==2 for n in edges.values())
+            tree=BVHTree.FromPolygons(vertices,faces)
+        finally:ev.to_mesh_clear()
+        ev=body.evaluated_get(dg);mesh=ev.to_mesh(preserve_all_data_layers=True,depsgraph=dg)
+        try:points=[(v.index,ev.matrix_world@v.co) for v in mesh.vertices
+                    if sum(g.weight for g in v.groups if g.group in groups)>.3]
+        finally:ev.to_mesh_clear()
+        if not points:raise ValueError('CLEARANCE454_EVALUATED_HAND')
+        inside=[];ambiguous=0;minimum=None
+        for index,p in points:
+            nearest,normal,face,distance=tree.find_nearest(p)
+            if nearest is None:raise ValueError('CLEARANCE454_EMPTY_HORSE')
+            minimum=distance*scale if minimum is None else min(minimum,distance*scale)
+            counts=ray_counts454(tree,p)
+            vote=parity454(counts)
+            if vote is None:ambiguous+=1
+            elif vote and distance*scale>.003:
+                inside.append(dict(vertex=index,depth_m=distance*scale,point=list(p),nearest=list(nearest)))
+        rows.append(dict(frame=f,hand_vertices=len(points),horse_vertices=len(vertices),
+            closed_manifold=manifold,boundary_edges=sum(n==1 for n in edges.values()),
+            nonmanifold_edges=sum(n>2 for n in edges.values()),ambiguous_vertices=ambiguous,
+            consistent_inside_over_3mm=len(inside),nearest_surface_m=minimum,
+            deepest=sorted(inside,key=lambda x:-x['depth_m'])[:5]))
+    return dict(scope='World-meter evaluated Rhand/horse query only; three agreeing ray parities. '
+        'Open/nonmanifold mesh or disagreement limits inference. No anatomical/contact/art PASS.',
+        source_scene_scale_length=scale,coordinate_points='Blender world units; distances use scene scale_length',calibration=calibration,rows=rows)
 
 def camera(bpy,view):
     from mathutils import Vector,Matrix

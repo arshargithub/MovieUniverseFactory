@@ -137,7 +137,7 @@ def run(bpy,out,e):
  failure.atomic_json(out/'rein441.json',dict(schema=1,context=context,recipe=e,changed=changed,prediction=prediction,guard=metrics,frames=frames,editframes=editframes,scope='Actual target/guards; whole grasp/contact skin and source-visible defects require independent image review. No motion/whole leader acceptance.'))
  return dict(report='rein441.json',phase=e['phase'])
 
-VIEWS={'rein441_R_A','rein441_R_B','rein441_R_edge','rein441_R_chain'}
+VIEWS={'rein441_R_A','rein441_R_B','rein441_R_edge','rein441_R_chain','rein441_R_reverse_chain'}
 def camera(bpy,view):
  if view not in VIEWS:raise ValueError('REIN441_VIEW')
  if not view.endswith('_chain'):
@@ -149,4 +149,4 @@ def camera(bpy,view):
   return cam
  from mathutils import Vector
  rig=bpy.data.objects['MF coherent Nihang rig'];root=bpy.data.objects['mounted leader'];s=rig.matrix_world@rig.pose.bones['upperarm01.R'].head;w=rig.matrix_world@rig.pose.bones['wrist.R'].head;target=(s+w)*.5
- data=bpy.data.cameras.new('441 right supported arm control');data.type='ORTHO';data.ortho_scale=.9;cam=bpy.data.objects.new(data.name,data);bpy.context.scene.collection.objects.link(cam);cam.location=target+root.matrix_world.to_quaternion()@Vector((-1.4,-.9,.4));cam.rotation_euler=(target-cam.location).to_track_quat('-Z','Y').to_euler();return cam
+ data=bpy.data.cameras.new('441 right supported arm control');data.type='ORTHO';data.ortho_scale=.9;cam=bpy.data.objects.new(data.name,data);bpy.context.scene.collection.objects.link(cam);cam.location=target+root.matrix_world.to_quaternion()@Vector((-1.4,.9 if view=='rein441_R_reverse_chain' else -.9,.4));cam.rotation_euler=(target-cam.location).to_track_quat('-Z','Y').to_euler();return cam

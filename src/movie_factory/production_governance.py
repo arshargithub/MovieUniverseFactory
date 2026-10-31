@@ -346,10 +346,15 @@ def guard(con, state, *, operation='construction', allow_existing=False, recipe_
     if operation == 'review' and key in s['cycles']:
         return p  # Finish existing evidence at the ceiling; never reserve new work.
     recovery=(state.get('recovery_history') or [{}])[-1]
+    recovery_limit = 3
+    if (allow_existing and recovery.get('cycle') == state['cycle']
+            and recovery.get('startup_allowance') is not None and root is not None):
+        from .native_startup_recovery import allowance_limit
+        recovery_limit = allowance_limit(root, state, recovery['startup_allowance'])
     startup_recovery=(allow_existing and key in s['cycles'] and
         s['cycles'][key].get('result')=='TECHNICAL_FAILURE' and
         (recovery.get('verified_startup_failure') is True or recovery.get('registration_recovery') is True) and recovery.get('cycle')==state['cycle'] and
-        1<=state.get('technical_recoveries',0)<=3)
+        1<=state.get('technical_recoveries',0)<=recovery_limit)
     if startup_recovery and root is not None:
         for b in (recovery.get('startup_evidence') or recovery.get('registration_evidence') or {}).values():rc.binding(root,b)
         for b in recovery['recipes']:rc.binding(root,b)

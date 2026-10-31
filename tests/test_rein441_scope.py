@@ -17,6 +17,6 @@ def test_static_child_names_do_not_require_fake_temporal_poses():
 
 def test_rein_actual_prop_control_views_are_closed():
  from movie_factory.adapters.blender.nihang_control import validate
- for v in ['rein441_R_A','rein441_R_B','rein441_R_edge','rein441_R_chain']:
+ for v in ['rein441_R_A','rein441_R_B','rein441_R_edge','rein441_R_chain','rein441_R_reverse_chain']:
   assert validate(dict(operation='nihang_frames',frame=333,frames=[333],width=576,height=576,samples=8,view=v))
  with pytest.raises(ValueError):validate(dict(operation='nihang_frames',frame=333,frames=[333],width=576,height=576,samples=8,view='rein441_arbitrary'))

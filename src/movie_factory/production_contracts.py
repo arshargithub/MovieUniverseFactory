@@ -219,6 +219,8 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
     elif kinds in ({'mounted_causal409_export'},{'mounted_forward412_inspect'},
                    {'mounted_tail426_inspect'},{'mounted_leader429_inspect'}):
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CAUSAL_EXPORT_IS_TRANSPORT_ONLY')
+    elif kinds == {'mounted_right_support454'}:
+        need(op['class']=='target' and set(op['requires']) <= {'transport'} and op['produces']==['transport'], 'SUPPORT454_TARGET_NOT_ART_PASS')
     elif kinds == {'mounted_rein441_pose'}:
         phase=recipe['edits'][0]['phase']
         if phase=='transfer':
