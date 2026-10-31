@@ -1,0 +1,92 @@
+{
+  "verdict": "FAIL",
+  "observation": "Actual303/333/350contact images reviewed against real power-grip reference and known431/433failures. Thumb projects upward instead of opposing/supporting the fingers; index remains extended across the shaft and fingers are spread in a claw-like pose. These fail natural grasp independently of the successful unchanged1e-5reconstruction guard and digit/shaft clearance. No whole-left-grasp, actor, motion or AVpass. Right rein remains independently failed.",
+  "comparison": "Actual real hammer/power grip: thumb opposition and coherent finger enclosure, versus355thumb-up separated digits. Numerical/persistence controls are not anatomical appearance.",
+  "open_defects": [
+    "Thumb does not oppose fingers",
+    "Extended index and spread claw-like fingers",
+    "Independent wrong right rein curl remains"
+  ],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader429-c355-contact438/snapshot.json",
+      "sha256": "66cf6e0684832dc063d45735f2ab33b26ebe3ec5fb7e734fe0d503d0613ec660"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader429-c355-contact438/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader429-c355-contact438/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/leader429-c355-contact438/frame.png",
+      "sha256": "82ac06d6fbc5093a447a62502976750c80b1b9f7de71cb125dcf9033a92b3752"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/leader429-c355-contact438/frames.json",
+      "sha256": "06eb7b5c9ee2cfbfa105bbaa351dc182c4a65d6b5e8354fb5762a47c8b491036"
+    },
+    "frame_303": {
+      "path": ".runtime/factory-native/leader429-c355-contact438/frame-0303.png",
+      "sha256": "376fd6554e3cf874495743be31d309c030ba2af16ac3675824c7edd06d2612c4"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/leader429-c355-contact438/frame.png",
+      "sha256": "82ac06d6fbc5093a447a62502976750c80b1b9f7de71cb125dcf9033a92b3752"
+    },
+    "frame_350": {
+      "path": ".runtime/factory-native/leader429-c355-contact438/frame-0350.png",
+      "sha256": "efb45a308e3c5fb91d051730dd10bc1caaf4d38e6337bff161ade8e3e4400eac"
+    },
+    "analysis": {
+      "path": "results/workflow438-recovery/ART_REJECTION355.md",
+      "sha256": "a9a360aa1e963259dd54ff64cbea27eebb6320891714aff302290800d42a16c9"
+    },
+    "guard": {
+      "path": ".runtime/factory-native/leader429-c355-target438/guard-receipt438.json",
+      "sha256": "ae4931e15fb5935e2cdb61f31923fb7200b2f626285d8e366b40e80be3f50ed8"
+    },
+    "fit": {
+      "path": ".runtime/factory-native/leader429-c355-target438/skin436-checkpoint.json",
+      "sha256": "e501c35c8db596f7b558be7bc0c9726df69120d2d5c561ae5c64194aa921daab"
+    }
+  },
+  "run_digest": "a32f3533da5071d1e71352fcf1786b5dbc15c47acb75f5f8962132a788b26e42",
+  "proof_kinds397": [],
+  "cycle_disposition": {
+    "category": "art_rejected",
+    "observation": "Actual303/333/350contact images reviewed against real power-grip reference and known431/433failures. Thumb projects upward instead of opposing/supporting the fingers; index remains extended across the shaft and fingers are spread in a claw-like pose. These fail natural grasp independently of the successful unchanged1e-5reconstruction guard and digit/shaft clearance. No whole-left-grasp, actor, motion or AVpass. Right rein remains independently failed."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "FAIL",
+      "observation": "Candidate rejected, no scope qualification. Numeric preservation passed separately; this is not a new horse/scene regression."
+    },
+    "geography": {
+      "status": "FAIL",
+      "observation": "Candidate rejected, no scope qualification. Numeric preservation passed separately; this is not a new horse/scene regression."
+    },
+    "bridge": {
+      "status": "FAIL",
+      "observation": "Candidate rejected, no scope qualification. Numeric preservation passed separately; this is not a new horse/scene regression."
+    },
+    "leader": {
+      "status": "FAIL",
+      "observation": "Candidate rejected, no scope qualification. Numeric preservation passed separately; this is not a new horse/scene regression."
+    },
+    "reuse": {
+      "status": "FAIL",
+      "observation": "Candidate rejected, no scope qualification. Numeric preservation passed separately; this is not a new horse/scene regression."
+    },
+    "director_av": {
+      "status": "FAIL",
+      "observation": "Candidate rejected, no scope qualification. Numeric preservation passed separately; this is not a new horse/scene regression."
+    },
+    "performance429": {
+      "status": "FAIL",
+      "observation": "Candidate rejected, no scope qualification. Numeric preservation passed separately; this is not a new horse/scene regression."
+    }
+  }
+}

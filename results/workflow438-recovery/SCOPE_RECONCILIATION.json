@@ -1,0 +1,94 @@
+{
+  "before": {
+    "task": "sikh335-supporting-appearance",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 86,
+    "historical_slots": 261,
+    "remaining": 5,
+    "feature_age": {
+      "continuous-forequarter-form": 136
+    },
+    "completed_result_age": {
+      "continuous-forequarter-form": 136
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "continuous-forequarter-form": 1
+    },
+    "lineage": [
+      "leader-finish429",
+      "nihang-form",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "leader-finish429": 20,
+      "nihang-form": 86,
+      "trailer01": 86,
+      "release01": 86
+    },
+    "retirement": [],
+    "warnings": [
+      "continuous-forequarter-form"
+    ],
+    "blocked_features": [
+      "continuous-forequarter-form"
+    ],
+    "proof_stamps": {
+      "continuous-forequarter-form": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "after": {
+    "task": "sikh335-supporting-appearance",
+    "decision": "REASSESS",
+    "spent": 86,
+    "historical_slots": 261,
+    "remaining": 5,
+    "feature_age": {
+      "leader-grasp-anatomy": 10
+    },
+    "completed_result_age": {
+      "leader-grasp-anatomy": 10
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "leader-grasp-anatomy": 0
+    },
+    "lineage": [
+      "leader-finish429",
+      "nihang-form",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "leader-finish429": 20,
+      "nihang-form": 86,
+      "trailer01": 86,
+      "release01": 86
+    },
+    "retirement": [],
+    "warnings": [
+      "leader-grasp-anatomy"
+    ],
+    "blocked_features": [],
+    "proof_stamps": {
+      "leader-grasp-anatomy": "historical-baseline"
+    },
+    "investment_review_required": [
+      "leader-grasp-anatomy"
+    ],
+    "scope_review_required": false
+  },
+  "original_records_conserved": true,
+  "original_limit": 355,
+  "backup": {
+    "path": ".runtime/workflow438-before.sqlite3",
+    "sha256": "6787710105b4703f6ae3e8bcda8e4391ba33c56fd1a7d4501a7e088f59c90b80"
+  },
+  "no_new_artistic_proof": true,
+  "unknowns": [
+    "Project-wide and pre341hand-effort census remains incomplete. Ten known current-unit cycles are a measured lower bound, not total historical hand effort. Zero floor refers only to unreserved current-unit cycles before its first evidenced admission, not zero project investment."
+  ]
+}

@@ -1,0 +1,7 @@
+#438 scope reconciliation — measured current unit, conserved history
+
+All86canonical reservations remain charged, with261baseline historical slots and all earlier original counter history retained. Current leader family20of25slots331..350; five remain351..355. All cycle payloads, valid/invalid proofs, explicit retirement records and exceptions are byte-digest equal before/after.434exact exception remains historical and expired. Backup is a consistent local SQLite copy, not remote protection.
+
+Old broad continuous-forequarter-form age136is archived, not rewritten into136hand failures. Current leader-grasp-anatomy projection includes every current-unit341..350cycle, including planning errors and technical failures: measured age10.331..340plant/hoist/body/staging and all earlier domains stay in original records and total investment. The projection cannot promote346support into whole-grasp acceptance. Actual project/pre341hand effort is incomplete and remains unknown; the current-unit ten is a known lower bound, not a complete all-history hand census or a claim of zero earlier effort.
+
+This is a source/reasoned applicability judgment authorized by Director438adoption, not an automated discovery of semantic truth. Exact per-cycle evidence, original broad history and conservation tests are retained. Current10cycle investment review is now due and must be applied internally before further construction. No new native allowance, inherited horse reopening or artistic acceptance follows.

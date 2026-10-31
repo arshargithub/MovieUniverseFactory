@@ -1,0 +1,38 @@
+{
+  "text": "Director438approves final437workflow amendment implementation/testing then continuation of existing Nihang task within original remaining allowance.",
+  "operations": [
+    "code",
+    "test",
+    "document",
+    "native_inspect",
+    "edit",
+    "render"
+  ],
+  "rationale": "Mixed request: first lightweight engineering implementation/fixture testing and explicit accounting reconciliation; then existing serial production planning/execution/review. Native remains admitted, original355ceiling retained.",
+  "authority": {
+    "path": "results/workflow438-recovery/DIRECTOR.md",
+    "sha256": "cc0a111aa0c40df736ccbeb9e753138254e8d54c1157216461768e798bdd0242"
+  },
+  "continuation": true,
+  "decomposition": [
+    {
+      "phase": "engineering",
+      "operations": [
+        "code",
+        "test",
+        "document"
+      ],
+      "native_execution": false
+    },
+    {
+      "phase": "existing_production_continuation",
+      "operations": [
+        "native_inspect",
+        "edit",
+        "render"
+      ],
+      "task": "sikh335-supporting-appearance",
+      "max_corrections": 355
+    }
+  ]
+}

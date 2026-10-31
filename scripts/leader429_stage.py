@@ -50,6 +50,14 @@ if child=='HL2b':
  g['reconciliation']='349actual skin falsifies capsule fitting. Merge shared palm/finger/thumb grasp into HL2b; no four-digit pass inherited. Correct thumb IP and fit actual native skin, then reprove arm/phase/contact. Horse/tail/camera/music/right/torso protected; original355cap.'
  st['method_choice']['alternatives']='Continue proxy tuning or freeze the failed thumb/palm while qualifying fingers. Rejected after actual349skin evidence.436uses actual evaluated skin, bounded inward joints and supported arm; reference/context judgment still vetoes numerical fit.'
  st['replan_triggers']='Skin/shaft, thumb/index or joint-direction failure, poor actual closure/support/cuff, or frozen-state drift vetoes. Score/worker success cannot pass. No new grant or hidden LLM cycles; fixed numeric search is logged.'
+if n>=351 and child=='HL2b':
+ g['reconciliation']='438adopts tested failure/recovery and conserved scope projection.351repeats350source/seed/goal with telemetry only; original355ceiling/five remaining slots, expired434not reused. All required old source statuses/statements preserved.'
+ st['method_choice']['alternatives']='Blind target/guard changes and expired350reuse rejected; collect actual cause first.'
+ st['resource_scope']='Original355ceiling, one worker, no new spend/model/cloud.'
+ st['replan_triggers']='Any preservation rejection blocks images; UNKNOWN permits diagnosis only. Actual skin/thumb/support still veto a numerical success; next method changes require existing scope/retro and finite authority.'
+if n>=354 and child=='HL2b':
+ g['reconciliation']='438continuation;353actual guard isolated thumb reproduction at300, all frozen domains exact. Current repair preserves the requested matrices and asserts identical fitted vector; original355ceiling.'
+ st['method_choice']['alternatives']='Retargeting the thumb, relaxing1e-5 or re-running aesthetic fit variants rejected. Reconstruct local channels against achieved parent matrices, then actual native guards/images veto.'
 for stage,a in [('GROUNDING',g),('DERIVING',d),('STRATEGIZING',st)]:
  s=c.state(T)
  if s.get('planning_step')!=stage:continue

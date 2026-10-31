@@ -1,0 +1,32 @@
+{
+  "classification": "IMPLEMENTATION_FAULT",
+  "origin": "leader429-c353-target438",
+  "scope_digest": "33bbdd33c5b3a86356913ce955bb75f3940fe091774f634fbcb52921d3ff704f",
+  "target_unchanged": true,
+  "thresholds_unchanged": true,
+  "confirmed": "Authored thumb matrix not faithfully reproduced by emitted channels; all frozen bones/pole0 and horse exact. This identifies an implementation representation failure, not a requested anatomy change.",
+  "hypothesis": "Each local basis used ideal desired parent matrices; achieved parent TRS error can accumulate at distal thumb. Reconstruct against achieved parent matrices while retaining exact desired targets.",
+  "diagnostic": {
+    "observed_max": 1.195073127746582e-05,
+    "threshold": 1e-05,
+    "frame": 300,
+    "bone": "finger1-3.L",
+    "expected_matrix_gram_error": 1.2012487021761942e-05,
+    "closest_world_TRS_residual": 6.765225198435143e-06
+  },
+  "limits": "World TRS residual is a discriminating representation check, not a proof of Blender-local feasibility or a successful fix. Actual same-vector native guard and images remain required. Do not relax1e-5.",
+  "evidence": {
+    "actual": {
+      "path": ".runtime/factory-native/leader429-c353-target438/failure-receipt438.json",
+      "sha256": "ea3290c6fbc25c845e6aca2b9620338e1a5cfa3d8b7a7a9b458d53aff3403106"
+    },
+    "checkpoint": {
+      "path": ".runtime/factory-native/leader429-c353-target438/skin436-checkpoint.json",
+      "sha256": "8b62d8f4cffadba06752fd729f5d5f84bd26d1f7e0496ec67634e4cc7578b760"
+    },
+    "handler": {
+      "path": "src/movie_factory/adapters/blender/nihang_spear436.py",
+      "sha256": "1a4e89dd3a46f2de101afb593be45710d3b84166005372182a841505713f6de1"
+    }
+  }
+}

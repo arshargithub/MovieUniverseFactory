@@ -1,0 +1,341 @@
+{
+  "scope": {
+    "changes": [
+      {
+        "domain": "left_grasp_support",
+        "control": "actual_skin_numeric_fit"
+      }
+    ],
+    "children": [
+      {
+        "acceptance": "Actual native neutral/opposing controls, temporary isolation restored, source wrist unchanged; actual surface distances reported without anatomical self-certification.",
+        "criteria": [
+          "geography"
+        ],
+        "depends_on": [],
+        "id": "Entry0",
+        "operation_ids": [
+          "L_rest",
+          "L_A",
+          "L_B",
+          "L_edge"
+        ],
+        "proof_kind": "transport",
+        "question": "Bilateral neutral landmark and spear surface diagnostics before hand repair."
+      },
+      {
+        "acceptance": "M1actual lift/strike/contact/support across required context and reverse poses; known wrist/cuff/body/attachment defects veto. Director full-speed remains pending.",
+        "criteria": [
+          "bridge"
+        ],
+        "depends_on": [
+          "Entry0"
+        ],
+        "id": "M1",
+        "operation_ids": [
+          "m1_build",
+          "m1_proof",
+          "m1_contact",
+          "m1_reverse",
+          "m1_phase"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Can current leader plant with visible effort/hand support in accepted shot while horse remains exact?"
+      },
+      {
+        "acceptance": "Actual post-plant raised-spear permission/attention/contact and phase boundaries, visible in setup/recovery. Missing/ambiguous evidence FAIL. Full-speed Director AV pending.",
+        "criteria": [
+          "performance429"
+        ],
+        "depends_on": [
+          "M1"
+        ],
+        "id": "M2",
+        "operation_ids": [
+          "m2_source",
+          "m2_face",
+          "m2_contact",
+          "m2_reverse",
+          "m2_phase"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Does exact428M2positive target work in its declared coupled context?"
+      },
+      {
+        "acceptance": "Natural forearm/hand line in actual303/333/350, actual shoulder/elbow/cuff and all wrist/digit/pole/horse invariants. Only support, not grip credibility.",
+        "criteria": [
+          "performance429"
+        ],
+        "depends_on": [],
+        "id": "HL1",
+        "operation_ids": [
+          "source434",
+          "before434",
+          "target434",
+          "after434"
+        ],
+        "proof_kind": "pose_form",
+        "question": "HL1only: remove extreme spear wrist-to-forearm bend by repositioning the supporting elbow, retaining exact current hand and shaft."
+      },
+      {
+        "acceptance": "Actual four-digit/palm shaft enclosure and supported arm on declared poses. No deep evaluated-skin penetration. Thumb retained failing, not grasp/whole actor approval.",
+        "criteria": [
+          "performance429"
+        ],
+        "depends_on": [],
+        "id": "HL2a",
+        "operation_ids": [
+          "target435",
+          "contact435",
+          "chain435"
+        ],
+        "proof_kind": "pose_form",
+        "question": "HL2aonly: four fingers enclose the actual spear shaft without deep skin penetration, with wrist support re-established after a small grasp shift."
+      },
+      {
+        "acceptance": "Actual skin clears shaft, thumb/index distinct and naturally opposed; verified inward finger articulation and supported arm/cuff on declared phases. No right/whole actor pass.",
+        "criteria": [
+          "performance429"
+        ],
+        "depends_on": [],
+        "id": "HL2b",
+        "operation_ids": [
+          "target438",
+          "contact438",
+          "chain438"
+        ],
+        "proof_kind": "pose_form",
+        "question": "HL2b: credible coupled spear grasp, correcting thumb/palm/finger contact and preserving natural arm support."
+      },
+      {
+        "acceptance": "Actual verified anatomical frame, positive/431negative comparisons and prop/phase proof; ambiguity cannot PASS.",
+        "criteria": [
+          "leader"
+        ],
+        "depends_on": [
+          "HL2b"
+        ],
+        "id": "HR",
+        "operation_ids": [
+          "hr_target",
+          "hr_proof"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Does right rein hand flex toward independently verified palm with correct MCP/thumb and actual rein/cuff support?"
+      },
+      {
+        "acceptance": "Verified native anatomical frame; actual elbow/forearm/wrist/hand/shaft coordinated proof, thumb opposition and skin contact through plant/hoist. No mirrored or finger-only pass.",
+        "criteria": [
+          "leader"
+        ],
+        "depends_on": [
+          "HR"
+        ],
+        "id": "HL",
+        "operation_ids": [
+          "hl_target",
+          "hl_proof"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Does independently verified left spear grasp have natural wrist/forearm alignment and uncompressed thumb/index with credible shaft support?"
+      },
+      {
+        "acceptance": "Supported coherent torso/neck/head/arms through crest/descent/landing, connected hands/seat, fixed horse/plant/permission and source boundaries. Actual frame/phase proof, no full-speed AV claim.",
+        "criteria": [
+          "performance429"
+        ],
+        "depends_on": [
+          "HL"
+        ],
+        "id": "M3",
+        "operation_ids": [
+          "m3_source",
+          "m3_source_right",
+          "m3_build",
+          "m3_proof",
+          "m3_right_after",
+          "m3_reverse",
+          "m3_phase"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Does exact428M3positive target work in its declared coupled context?"
+      },
+      {
+        "acceptance": "Actual reference comparison and every stated A1pass/boundary/failure condition in approved428microplan; no self-pass of Director AV.",
+        "criteria": [
+          "leader"
+        ],
+        "depends_on": [
+          "M3"
+        ],
+        "id": "A1",
+        "operation_ids": [
+          "a1_build",
+          "a1_proof"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Does exact428A1positive target work in its declared coupled context?"
+      },
+      {
+        "acceptance": "Actual reference comparison and every stated A2pass/boundary/failure condition in approved428microplan; no self-pass of Director AV.",
+        "criteria": [
+          "leader"
+        ],
+        "depends_on": [
+          "A1"
+        ],
+        "id": "A2",
+        "operation_ids": [
+          "a2_build",
+          "a2_proof"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Does exact428A2positive target work in its declared coupled context?"
+      },
+      {
+        "acceptance": "Actual reference comparison and every stated A3pass/boundary/failure condition in approved428microplan; no self-pass of Director AV.",
+        "criteria": [
+          "leader"
+        ],
+        "depends_on": [
+          "A2"
+        ],
+        "id": "A3",
+        "operation_ids": [
+          "a3_build",
+          "a3_proof"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Does exact428A3positive target work in its declared coupled context?"
+      },
+      {
+        "acceptance": "Actual reference comparison and every stated F1pass/boundary/failure condition in approved428microplan; no self-pass of Director AV.",
+        "criteria": [
+          "leader"
+        ],
+        "depends_on": [
+          "A3"
+        ],
+        "id": "F1",
+        "operation_ids": [
+          "f1_build",
+          "f1_proof"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Does exact428F1positive target work in its declared coupled context?"
+      },
+      {
+        "acceptance": "Actual reference comparison and every stated F2pass/boundary/failure condition in approved428microplan; no self-pass of Director AV.",
+        "criteria": [
+          "leader"
+        ],
+        "depends_on": [
+          "F1"
+        ],
+        "id": "F2",
+        "operation_ids": [
+          "f2_build",
+          "f2_proof"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Does exact428F2positive target work in its declared coupled context?"
+      },
+      {
+        "acceptance": "Actual reference comparison and every stated I1pass/boundary/failure condition in approved428microplan; no self-pass of Director AV.",
+        "criteria": [
+          "reuse"
+        ],
+        "depends_on": [
+          "F2"
+        ],
+        "id": "I1",
+        "operation_ids": [
+          "i1_build",
+          "i1_proof"
+        ],
+        "proof_kind": "finish",
+        "question": "Does exact428I1positive target work in its declared coupled context?"
+      }
+    ],
+    "coupling_counterexample": "Skin can clear shaft while thumb intersects index or grip looks limp; actual anatomy/context veto numerical success.",
+    "current_child": "HL2b",
+    "decision": "split",
+    "discriminator": "Actual skin/thumb/palm, joint direction and frozen-state report first. Then left contact and chain phase views; thumb-index separation needs revealing control if ambiguous.",
+    "evidence": {
+      "authority": {
+        "path": "results/workflow438-recovery/DIRECTOR.md",
+        "sha256": "cc0a111aa0c40df736ccbeb9e753138254e8d54c1157216461768e798bdd0242"
+      },
+      "failure": {
+        "path": "results/nihang431-grip/TEST350_OUTCOME.json",
+        "sha256": "0c7c3eb5db6f6e3ae28d30a3b27845645710d8991209ef49cc813293f1320bd5"
+      },
+      "qualification": {
+        "path": "results/workflow438-recovery/GUARD_QUALIFICATION.json",
+        "sha256": "66a4085530495655a9e61c527f9d00317aa49e9963ab9372da3053a6dffdf039"
+      },
+      "scope": {
+        "path": "results/workflow438-recovery/SCOPE_RECONCILIATION.md",
+        "sha256": "c3953c748fc80670d802bc5f45ca1709ef42d4c65fe3d1269e1d95bb123b0e61"
+      }
+    },
+    "failure_next": "UNKNOWNpermits diagnosis only. Actual drift/skin/anatomy failure blocks; repair preserves target, guards and existing grant.",
+    "first_operation": "target438",
+    "invariants": [
+      {
+        "condition": "Horse80 and accepted430tail,425camera/audio untouched.",
+        "owner": "director"
+      }
+    ],
+    "prerequisites": [
+      "349actual skin falsifier",
+      "Verified native rest and real grip photo",
+      "Reviewed436handler/tests",
+      "Original25grant"
+    ],
+    "question": "HL2b: credible coupled spear grasp, correcting thumb/palm/finger contact and preserving natural arm support.",
+    "smaller_proof": "Actual skin/thumb/palm, joint direction and frozen-state report first. Then left contact and chain phase views; thumb-index separation needs revealing control if ambiguous.",
+    "success_next": "Review actual contact/chain views against real grip and431negative; then independent right rein only if current left qualifies."
+  },
+  "unit": {
+    "allowance_binding": {
+      "path": "results/nihang429-leader/REQUEST.md",
+      "sha256": "1cfa4039a89ab148fc6893489e341afcd2bfdb12c9fc22975b41ce5211293cc1"
+    },
+    "considered_outcomes": [
+      {
+        "criterion": "Source/orientation controls",
+        "disposition": "current",
+        "id": "Entry0",
+        "reason": "Technical prerequisite"
+      },
+      {
+        "criterion": "Right rein anatomy",
+        "disposition": "deferred",
+        "id": "HR",
+        "reason": "Known Director failure"
+      },
+      {
+        "criterion": "Left spear anatomy",
+        "disposition": "deferred",
+        "id": "HL",
+        "reason": "Separate Director-required audit"
+      },
+      {
+        "criterion": "Supported response",
+        "disposition": "deferred",
+        "id": "M3",
+        "reason": "Both hands must qualify first"
+      }
+    ],
+    "coupled_context": "Palm, five digits, shaft, wrist/arm/cuff.",
+    "current_child": "HL2b",
+    "decision": "split",
+    "independent_judgment": "One credible spear grasp with support.",
+    "integration_proof": "Entire leader passage with context/music and all child boundaries, then fullSikh/combined.",
+    "parent_task": "sikh335-supporting-appearance",
+    "rationale": "Current grasp goal unchanged; one diagnostic supplies missing actual350preservation cause. All accepted unrelated targets fixed.",
+    "worst_proof": "Actual skin/thumb/palm, joint direction and frozen-state report first. Then left contact and chain phase views; thumb-index separation needs revealing control if ambiguous."
+  },
+  "status": "Retained complete historical/future graph, not active proof or new allowance"
+}

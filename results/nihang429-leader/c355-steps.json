@@ -1,0 +1,67 @@
+[
+  {
+    "id": "target438",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429"
+    ],
+    "acceptance": "Same actual grip/support target and source; guard/skin rejection vetoes, no numeric or static whole-motion pass.",
+    "native_recipe": {
+      "path": "results/nihang429-leader/c354-target438-recipe.json",
+      "sha256": "e4f962291b34671165b6f4be739686ade2d8f06a4f2105f25dcf70b63d36624e"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader429-c339-m2_source/scene.blend",
+      "sha256": "04becba983c57d7a6696970bfbc20e7499b4a7b53420557db9aa3f1b6f54cab2"
+    }
+  },
+  {
+    "id": "contact438",
+    "kind": "proof",
+    "depends_on": [
+      "target438"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429"
+    ],
+    "acceptance": "Same actual grip/support target and source; guard/skin rejection vetoes, no numeric or static whole-motion pass.",
+    "native_recipe": {
+      "path": "results/nihang429-leader/c354-contact438-recipe.json",
+      "sha256": "323ea83d1ba4036de02400147239db7869e85f0c1fe5cfda88b647b5b70e44f4"
+    }
+  },
+  {
+    "id": "chain438",
+    "kind": "proof",
+    "depends_on": [
+      "target438"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429"
+    ],
+    "acceptance": "Same actual grip/support target and source; guard/skin rejection vetoes, no numeric or static whole-motion pass.",
+    "native_recipe": {
+      "path": "results/nihang429-leader/c354-chain438-recipe.json",
+      "sha256": "91d7a8f8ae7e78611ab17c3f25f867c4d0811df63c876cc76f5f4cd5f3d96c11"
+    }
+  }
+]

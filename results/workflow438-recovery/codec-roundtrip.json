@@ -1,0 +1,30 @@
+{
+  "bytes": 63030,
+  "limit": 65536,
+  "all_original_dynamic_fields_restored": true,
+  "checks": {
+    "task": true,
+    "stage": true,
+    "actor": true,
+    "ticket": true,
+    "cycle": true,
+    "max_corrections": true,
+    "offline_only": true,
+    "frozen_evidence_only": true,
+    "direction": true,
+    "authority": true,
+    "retrospective": true,
+    "reference_contract": true,
+    "grounding_knowledge": true,
+    "direction_revision": true,
+    "planning_step": true,
+    "planning_input_digest": true,
+    "reference_digests": true,
+    "planning_contract": true,
+    "planning_inputs": true,
+    "planning_feedback": true,
+    "expert_instruction": true,
+    "expert_contract": true
+  },
+  "scope": "Pure lossless codec probe; no stage ticket submission or native authorization."
+}

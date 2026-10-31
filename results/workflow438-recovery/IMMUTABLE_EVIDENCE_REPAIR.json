@@ -1,0 +1,20 @@
+{
+  "status": "EXACT_PRIOR_BYTES_RESTORED",
+  "old_qualification": {
+    "path": "results/workflow438-recovery/GUARD_QUALIFICATION.json",
+    "sha256": "66a4085530495655a9e61c527f9d00317aa49e9963ab9372da3053a6dffdf039"
+  },
+  "old_review": {
+    "path": "results/workflow438-recovery/HANDLER_REVIEW.md",
+    "sha256": "ba665dc67351fdd31086d1d778b3eb8eb8e6287480dfa90125f68bdb69e20474"
+  },
+  "new_versioned_qualification": {
+    "path": "results/workflow438-recovery/GUARD_QUALIFICATION354.json",
+    "sha256": "5c1f584c653b2c1e4403fa3ea7ad787eb1c7bf55a03e07ddade18490270954de"
+  },
+  "new_versioned_review": {
+    "path": "results/workflow438-recovery/HANDLER_REVIEW354.md",
+    "sha256": "b661dd6c609e761037fb2f19f20f71bce118a1495973c31a59818db105e00a2a"
+  },
+  "lesson": "Never overwrite an artifact already bound in an active retrospective. Version it before repair; preserve exact historical bytes."
+}

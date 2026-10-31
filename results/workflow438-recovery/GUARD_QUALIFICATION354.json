@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "guard": "SPEAR436_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "pole": 1e-05,
+    "horse": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_spear436.py",
+    "sha256": "94f9c8668c0b7974c99723d62214e6c56c33f5a7c91e6bf2f0b2641329b1bfa3"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "97714e46dd0e42b8036a38620e50ecfa18efb49bb4f6ba834e80bb9afc8a79fd"
+  },
+  "checks": {
+    "actual_matrix_failure_receipt": true,
+    "storage_failure_explicit": true,
+    "missing_evidence_unknown": true,
+    "unknown_not_repair": true,
+    "scope_guard": true,
+    "retirement_conserved": true,
+    "source_provenance": true,
+    "bridge_single_use": true,
+    "achieved_parent_channels": true,
+    "expected_fit_assertion": true
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/grip438-reconstruction-tests/stdout.log",
+    "sha256": "dc5b1b011497816342c55fb68be56611fcbaf8357802c5bb4e730b44560627eb"
+  },
+  "limits": "343software/retrievalchecks. Native actual target reproduction, grasp anatomy and AV still required."
+}

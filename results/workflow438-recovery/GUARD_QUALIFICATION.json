@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "guard": "SPEAR436_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "pole": 1e-05,
+    "horse": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_spear436.py",
+    "sha256": "1a4e89dd3a46f2de101afb593be45710d3b84166005372182a841505713f6de1"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "97714e46dd0e42b8036a38620e50ecfa18efb49bb4f6ba834e80bb9afc8a79fd"
+  },
+  "checks": {
+    "actual_matrix_failure_receipt": true,
+    "storage_failure_explicit": true,
+    "missing_evidence_unknown": true,
+    "unknown_not_repair": true,
+    "scope_guard": true,
+    "retirement_conserved": true,
+    "source_provenance": true,
+    "bridge_single_use": true
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/workflow438-final-checks/stdout.log",
+    "sha256": "118196512f75727862640dfc644af07f322f6fd7c6be7d5a58ff1fa7e967ac1e"
+  },
+  "test_source": {
+    "path": "tests/test_failure_recovery438.py",
+    "sha256": "bdbce4149617f91800d42d774bfa4b3e2fbe25dd8e9dc79587a0d1f0bd4edaaf"
+  },
+  "limits": "327fixture/retrieval/software checks. No live438native guard qualification or anatomical/AV judgment yet."
+}

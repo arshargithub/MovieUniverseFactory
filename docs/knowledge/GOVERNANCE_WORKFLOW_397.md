@@ -5,6 +5,14 @@ migration, Git push and verified replacement-backup retention. The primary goal
 is finished footage at the accepted quality floor, with fewer avoidable Director
 inputs. Infrastructure work does not count as artistic progress.
 
+## Current438 amendment
+
+Director438 adopts [failure evidence, internal recovery and handoff](FAILURE_RECOVERY_438.md).
+Follow its source-bound guard contracts, original-grant recovery, explicit scope
+reconciliation and pre-handoff receipt. Exact retired-method exceptions, original
+charges and Director AV remain separate. Initial guard coverage is spear436;
+legacy limitations and raw-chat enforcement boundaries stay explicit.
+
 ## Mandatory sequence and boundaries
 
 Router332 remains first for every request. It selects lightweight operations or
