@@ -188,7 +188,7 @@ def install(con):
 def native_admission(root, con, state, step, recipe, *, record_id=None):
     """Called by the bridge, never a recovery bypass of its governance guard."""
     kinds = {e.get('kind') for e in recipe.get('edits', [])}
-    required = bool(kinds & {'mounted_spear436_skinfit', 'mounted_grasp439_pose'})
+    required = bool(kinds & {'mounted_spear436_skinfit', 'mounted_grasp439_pose', 'mounted_grasp440_transfer'})
     policy = validate_policy(root, state['brief'])
     need(not required or policy is not None, 'CRITICAL_GUARD_CONTRACT_REQUIRED')
     if policy is None:
@@ -201,7 +201,13 @@ def native_admission(root, con, state, step, recipe, *, record_id=None):
         need(guards['SPEAR436_PRESERVATION']['handler']['path']=='src/movie_factory/adapters/blender/nihang_spear436.py'
              and guards['SPEAR436_PRESERVATION']['writer']['path']=='src/movie_factory/failure_recovery438.py',
              'WRONG_GUARD_IMPLEMENTATION')
-    if 'mounted_grasp439_pose' in kinds:
+    if 'mounted_grasp440_transfer' in kinds:
+        from .adapters.blender.nihang_grasp440 import GUARD_DEFINITION
+        guards = {g['id']: g for g in policy['guards']}
+        need('GRASP440_SOURCE_FORM' in guards and guards['GRASP440_SOURCE_FORM']['definition']==GUARD_DEFINITION,'GUARD_DEFINITION_CHANGED')
+        need(guards['GRASP440_SOURCE_FORM']['handler']['path']=='src/movie_factory/adapters/blender/nihang_grasp440.py'
+             and guards['GRASP440_SOURCE_FORM']['writer']['path']=='src/movie_factory/failure_recovery438.py','WRONG_GUARD_IMPLEMENTATION')
+    if kinds & {'mounted_grasp439_pose','mounted_grasp440_transfer'}:
         from .adapters.blender.nihang_grasp439 import GUARD_DEFINITION
         guards = {g['id']: g for g in policy['guards']}
         need('GRASP439_PRESERVATION' in guards and guards['GRASP439_PRESERVATION']['definition'] == GUARD_DEFINITION, 'GUARD_DEFINITION_CHANGED')

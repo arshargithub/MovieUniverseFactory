@@ -27,7 +27,10 @@ def validate(recipe):
         name = edit.get('target')
         if not isinstance(name, str) or not name or len(name) > 128 or any(c in name for c in '/\\\n'):
             raise ValueError('PATCH_TARGET')
-        if kind == 'mounted_grasp439_pose':
+        if kind == 'mounted_grasp440_transfer':
+            import importlib.util
+            spec=importlib.util.spec_from_file_location('mf_grasp440_validate',Path(__file__).with_name('nihang_grasp440.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);m.validate(edit)
+        elif kind == 'mounted_grasp439_pose':
             import importlib.util
             spec=importlib.util.spec_from_file_location('mf_grasp439_validate',Path(__file__).with_name('nihang_grasp439.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);m.validate(edit)
         elif kind == 'mounted_spear436_skinfit':
@@ -196,7 +199,7 @@ def apply(bpy, recipe,diagnostic_dir=None):
     # named derivative; it cannot overwrite an accepted existing object.
     names = set()
     for edit in recipe['edits']:
-        if edit['kind'] in {'mounted_grasp439_pose','mounted_spear436_skinfit','mounted_spear435_fingers','mounted_spear434_alignment','mounted_hand433_control','mounted_leader432_balance','mounted_leader431_plant','mounted_leader429_inspect','mounted_tail426_inspect','mounted_tail426_build','mounted_causal409_export','mounted_forward412_inspect','mounted_manual412_field','mounted_pivot416','mounted_original_material417'}:
+        if edit['kind'] in {'mounted_grasp440_transfer','mounted_grasp439_pose','mounted_spear436_skinfit','mounted_spear435_fingers','mounted_spear434_alignment','mounted_hand433_control','mounted_leader432_balance','mounted_leader431_plant','mounted_leader429_inspect','mounted_tail426_inspect','mounted_tail426_build','mounted_causal409_export','mounted_forward412_inspect','mounted_manual412_field','mounted_pivot416','mounted_original_material417'}:
             if bpy.data.objects.get('horse') is None or bpy.data.objects.get('horse.rig') is None:raise ValueError('CAUSAL409_OWNERS')
         elif edit['kind'] in {'mounted_anatomy389_contour','mounted_anatomy389_skinning','mounted_anatomy387_owner_target','mounted_anatomy388_corrective_control','mounted_upperarm387_rigid','mounted_anatomy387_static_control','mounted_anatomy387_static_target','mounted_articulation387_calibrated','mounted_articulation387','mounted_anatomy386_export','mounted_anatomy386_target','mounted_anatomy386_reference','mounted_anatomy386_clay','mounted_anatomy386_raw_control','mounted_anatomy386_rest','mounted_anatomy386_form','mounted_anatomy386_pectoral','mounted_anatomy386_connected','mounted_anatomy386_weights','mounted_anatomy386_weights_core','mounted_anatomy386_bind_preserve','mounted_anatomy386_bind_core','mounted_anatomy386_rigid_support','mounted_anatomy386_dominant_support','mounted_anatomy386_muscle_contract','mounted_forequarter381','mounted_forequarter381_donor_inspect','mounted_forequarter381_data','mounted_horse_chest380','mounted_horse_chest380_coat','mounted_horse_chest379','mounted_horseform374_inspect','mounted_horseform374_sculpt','mounted_horseform374_contact','mounted_horse_deform375_inspect','mounted_horse_deform375_weights','mounted_horse_corrective375','mounted_horse_pose376_inspect','mounted_horse_pose376_correct','mounted_horse_multiform376','mounted_horse_cache376'}:
             if bpy.data.objects.get('horse') is None:raise ValueError('FORM374_SOURCE_OWNER')
@@ -225,7 +228,10 @@ def apply(bpy, recipe,diagnostic_dir=None):
             names.add(edit['target'])
     support_evidence=[]
     for edit in recipe['edits']:
-        if edit['kind']=='mounted_grasp439_pose':
+        if edit['kind']=='mounted_grasp440_transfer':
+            import importlib.util
+            spec=importlib.util.spec_from_file_location('mf_grasp440_run',Path(__file__).with_name('nihang_grasp440.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);support_evidence.append({'grasp440':m.run(bpy,diagnostic_dir,edit)})
+        elif edit['kind']=='mounted_grasp439_pose':
             import importlib.util
             spec=importlib.util.spec_from_file_location('mf_grasp439_run',Path(__file__).with_name('nihang_grasp439.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);support_evidence.append({'grasp439':m.run(bpy,diagnostic_dir,edit)})
         elif edit['kind']=='mounted_spear436_skinfit':

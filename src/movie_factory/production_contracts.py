@@ -219,6 +219,8 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
     elif kinds in ({'mounted_causal409_export'},{'mounted_forward412_inspect'},
                    {'mounted_tail426_inspect'},{'mounted_leader429_inspect'}):
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CAUSAL_EXPORT_IS_TRANSPORT_ONLY')
+    elif kinds == {'mounted_grasp440_transfer'}:
+        need(op['class']=='integration' and set(op['requires'])=={'target_form'} and op['produces']==['transport'], 'GRASP440_QUALIFIED_FORM_BEFORE_TRANSFER')
     elif kinds == {'mounted_grasp439_pose'}:
         need(op['class']=='target' and set(op['requires']) <= {'transport'} and op['produces']==['transport'], 'GRASP439_TARGET_NOT_ART_PASS')
     elif kinds == {'mounted_spear436_skinfit'}:
