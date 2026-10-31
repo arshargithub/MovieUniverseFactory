@@ -81,6 +81,11 @@ class Bridge:
 
     def runs(self, state):
         with closing(self.c.connect()) as con:
+            if 'fingerprint' not in state:
+                require(state.get('stage') == 'BRIEFING' and not con.execute(
+                    'SELECT 1 FROM native_runs WHERE task=? AND cycle=?',
+                    (state['task'], state['cycle'])).fetchone(), 'NATIVE_STATE_BINDING_MISSING')
+                return {}  # Unadmitted planning draft has no current native run.
             return {r['step']: json.loads(r['record']) for r in con.execute(
                 'SELECT step,record FROM native_runs WHERE task=? AND cycle=? AND fingerprint=?',
                 (state['task'], state['cycle'], state['fingerprint']))}
