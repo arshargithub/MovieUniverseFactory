@@ -1,0 +1,3 @@
+Director451: "nah. it doesn't belong in the movie. the fidelity, realism, detail is a notch above our movie.when the nihang leaders face comes into focus at the end, he almost has a smile and seems to have a soft face, does not look like a rugged nihang warrior like from the reference clip. and yeah the spear motion feels more like he's doing a trick.and then theres the weird extreme lifting of the right reign with his hand upwards like he's lifting the horse up in to the rear."
+
+Record rejection and diagnose/reassess the generative route. Existing paid image-led two-call grant is exhausted; no new generation, native correction, upload or spend inferred.

@@ -1,0 +1,672 @@
+{
+  "schema_version": 1,
+  "task": {
+    "id": "nihang451-style-identity-calibration",
+    "operation": "look",
+    "entities": [
+      "nihang_leader",
+      "nihang_horse",
+      "punjab_night"
+    ],
+    "query": "same film coherence overrealistic material detail rugged mature face unsmiling authority hand rein spear ownership static pre-impact image reference roles",
+    "intent": "Apply451rejection through built-in image calibration only; actual accepted co-star film style and physical hand ownership. No new paid video or native work.",
+    "phase": "execution",
+    "inputs": {
+      "results/nihang451-rejection/DIRECTOR.md": "0d80a84610ef953b25e79c75e151f978ac7eef4ad041eaa2d3da5b7bf161e56e",
+      "results/nihang451-rejection/PLAN.md": "25763aebeb2660e58b60b95c121c87bef155100d962919c2ee657ecd8b5d7c9d",
+      ".runtime/art-direction/nihang446-hybrid/inputs/keyframe-v1.png": "d77b2a32d726081840b53cedf0fb7ddb4b7372778f546e9103078d05e486422e",
+      ".runtime/art-direction/nihang451-calibration/accepted-pashtun-style.png": "492c63fdd6d16c25233112b84e033836ca8874944c2c5010dce66e60489e666c"
+    },
+    "open_decisions": [],
+    "execution_authority": {
+      "source": "results/nihang451-rejection/DIRECTOR.md",
+      "scope": "Independent built-in image adjustment under existing goal and core agent-owned image authority; no paid/native continuation"
+    },
+    "max_context_characters": 64000
+  },
+  "corpus_digest": "dbe76ed7b7e3d1c607c9845ade5bdc59d4d943179121c47033b1038ec425f200",
+  "engine_sha256": "54c09108922d30f0d4dfe72318b92af1ff3853a4d142ff7ada5d154b07d4a400",
+  "entity_versions": {
+    "nihang_horse": "320-shot-tier-quality-unqualified-development",
+    "nihang_leader": "320-shot-tier-quality-unqualified-development",
+    "punjab_night": "257-unqualified-development-not-Pashtun"
+  },
+  "entity_reasons": {
+    "nihang_leader": "explicit task entity",
+    "nihang_horse": "explicit task entity",
+    "punjab_night": "explicit task entity"
+  },
+  "traversed_edges": [
+    [
+      "nihang_leader",
+      "supported_by",
+      "nihang_horse"
+    ]
+  ],
+  "facets": [
+    "animal_coordination",
+    "camera",
+    "contact",
+    "drainage_use",
+    "look",
+    "motion",
+    "secondary",
+    "sikh_geography",
+    "sikh_motion",
+    "sikh_scope",
+    "visual"
+  ],
+  "obligations": [
+    {
+      "id": "construction_interfaces",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "modeling",
+        "anatomy",
+        "cloth",
+        "contact",
+        "crowd_support"
+      ],
+      "sources": [
+        "construction319",
+        "support320"
+      ],
+      "check_kind": "review",
+      "action": "319: bind semantic front/up, head-versus-torso ownership and visible prop/cuff frames before adaptation. Freeze coordinates/normals before surface mutation; prove one complete actor/pose before variants. Test the fastest dependent motion at every rendered frame where needed: four-frame sleeve sampling missed a109.5mm spear-plant cuff gap. Preserve working whole forms during local fixes; pointwise hair projection can jump between surfaces. Keep actual per-version recipes, reconcile file-level rights, and measure identical-frame render profiles. Numeric contact, source hashes and strand counts do not establish visible grip, same-film coherence or full-speed AV acceptance. 320: select the intended garment exterior, not an ambiguous nearest side. Calibrate limb lengths to rest anatomy, solve both feet against one pelvis, and respect nonuniform transforms. Inspect clothed partial poses before propagation.",
+      "reason": "matched facets: contact",
+      "citations": [
+        "docs/knowledge/CONSTRUCTION_INTERFACES_319.md",
+        "docs/knowledge/SUPPORTING_SHOT_REVIEW_320.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "reuse_envelope",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "modeling",
+        "motion",
+        "look",
+        "knowledge"
+      ],
+      "sources": [
+        "reuse317"
+      ],
+      "check_kind": "process",
+      "action": "317: evaluate reuse before custom construction without forcing it; compare total adaptation/revalidation cost and quality. Extend existing provenance with source/version/rights/dependencies, tested conditions, failures/evidence and measured-or-unknown effort. Run resource_manifest for the requested use; missing/stale evidence, untested conditions, unresolved rights or open failures block qualification. Assessed resources stay useful but unqualified. Manually verify applicability, rights and perceptual truth; a valid record is not an artistic pass. No new database, installation, spend or upload.",
+      "reason": "matched facets: look, motion",
+      "citations": [
+        "docs/knowledge/CINEMATIC_REUSE_317.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "animal_coordination",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "animal_coordination"
+      ],
+      "sources": [
+        "reuse317",
+        "support320"
+      ],
+      "check_kind": "review",
+      "action": "D316-02-04: compare elapsed reference phases, joint/hoof axes, support/weight transfer, brief active apex, head/neck and rider/spear/reins through landing. More keyed joints are not naturalness. Distinguish coat from clay/metal under matched lighting; preserve eyes/muzzle/hooves and bind short nap to actual deformation. Keep direct motion judgment pending under313; source/timed frames do not certify continuous performance. Trace constraints through the actual visible hoof endpoint and test grounded/airborne ownership transfer; keyed evaluated quaternion controls, not temporary property edits, are valid diagnostics. 320: trace the complete saddle/pelvis/thigh/knee/ankle/stirrup chain; animated torso/root can conceal static legs. Keep descent momentum into contact before absorption, and judge actual full-speed fluidity separately.",
+      "reason": "matched facets: animal_coordination",
+      "citations": [
+        "docs/knowledge/CINEMATIC_REUSE_317.md",
+        "docs/knowledge/SUPPORTING_SHOT_REVIEW_320.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "drainage_use",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "drainage_use"
+      ],
+      "sources": [
+        "reuse317"
+      ],
+      "check_kind": "review",
+      "action": "D316-05: cluster rooted growth, broken stubble, erosion and deposits by drainage/use; preserve lane and occupied crossings. Avoid uniform scatter or continuous green strips. Ground-support changes invalidate wheel, foot and FX checks.",
+      "reason": "matched facets: drainage_use",
+      "citations": [
+        "docs/knowledge/CINEMATIC_REUSE_317.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "authority",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "workflow",
+        "strategy",
+        "context",
+        "unit"
+      ],
+      "check_kind": "process",
+      "action": "Confirm scope and genuine Director decisions. No new spend, installs, specialists, publication or protected creative changes by inference. Routine in-scope technical fixes remain agent-owned. Astra is top tier; failed method needs reassessment, not a nonexistent higher model.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/decisions/0005-production-strategy-before-execution.md",
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/planning/SERIES_01_PASHTUN_FINISHED_UNIT_PLAN.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "strategy",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "strategy",
+        "workflow",
+        "governance397",
+        "governance401"
+      ],
+      "check_kind": "process",
+      "action": "Read current strategy; name outcome, quality floor, interfaces, assumptions, earliest integrated proof, resources, reuse and replan/exit. Repeated compensating patches trigger method reassessment, not renamed passes. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.401requires canonical executable child/proof/source links, bound numerical controls and charged-investment guards; use the read-only scoped scorecard and retain unknown coverage. No new production authority.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/decisions/0005-production-strategy-before-execution.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md",
+        "docs/knowledge/GOVERNANCE_CONFORMANCE_401.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "visual_gate",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context",
+        "workflow",
+        "index",
+        "governance397"
+      ],
+      "check_kind": "review",
+      "action": "Compare the complete claimed result to accepted references and required use, seeking known and new failures plus adjacent regressions. Use explicit failing-shape controls before expensive integration; contact targets and material cannot substitute for the required silhouette. An occluded region is NOT_RUN until visibly inspected. Actual motion/audio where applicable; distinguish frame inspection from playback. Tests, better-than-before and source hashes do not establish perceptual PASS. Known FAIL/NOT_RUN blocks handoff. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "anticipation",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context"
+      ],
+      "check_kind": "review",
+      "action": "Write audience intent and distraction hypotheses before a defect list. Test them against actual evidence, seek counterevidence and unlisted problems, record observations and corrections. Director feedback calibrates fallible judgment; it is not the primary defect detector.224: test opening hook, pacing and causal geography, not merely fit duration.248 adopts larger-than-life impact for The Martials and records it as a Director preference: name the extraordinary character-specific beat and its preparation/payoff; use contrast and believability, not constant maximum speed/loudness or unapproved powers. 249 requires a shot/beat performance and believability brief before execution: apply relevant expertise lenses, predict audience-visible anatomy/contact/physical-response failures, and bind each critical behavior to strategy, interfaces, early proof and observable failure conditions. Cover each beat or explicit inheritance; consult docs/planning/SHOT_BEAT_QUALITY_BRIEF.md. Roles are perspectives, not an org chart. Automatic brief completeness and perceptual judgment are not implemented.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "stopping",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context",
+        "workflow",
+        "strategy",
+        "governance397"
+      ],
+      "check_kind": "review",
+      "action": "Quality first248: improve reliability/cost, not lowering quality. Weigh visible/dramatic value, reuse, regression/opportunity cost; re-rank residuals. Prior tolerance is not acceptance. Record deferrals/reopening triggers; timers cannot waive quality/create handoffs.397: typed contracts, stable feature/cycle accounting, scoped proof/reassessment/retirement; structure is not art.438: failure evidence, versioned receipts, original-grant recovery, focused active graphs and handoff checks.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/decisions/0005-production-strategy-before-execution.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "versioning",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context",
+        "index",
+        "accepted"
+      ],
+      "check_kind": "technical",
+      "action": "Bind actual inputs, accepted scope, source hashes and dependencies. Revalidate affected checks after camera/motion/version changes. Preserve originals and failed evidence. A local commit is not native-media backup; a reopened scene is not proof of portable or general reuse.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "economics",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "index",
+        "workflow",
+        "accepted",
+        "render",
+        "governance397"
+      ],
+      "check_kind": "process",
+      "action": "Track active effort, waits, jobs, actual provider spend and usable output separately; leave unavailable tokens/cost null. Do not add overlapping process/activity time. Diagnostic investment is not repeatable unit cost. Advance the trailer and two episodes, not tooling or polish for its own sake. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md",
+        "docs/planning/LOCAL_RENDER_ACCELERATION_210.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "motion",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "motion"
+      ],
+      "sources": [
+        "motion",
+        "index"
+      ],
+      "check_kind": "review",
+      "action": "Complete motion brief; establish transform spaces, evaluated parent state and one contact/travel owner. Test coordinated joints, transition interiors, neutral return and complete motion. Nonzero keys do not prove neck absorption, emotion or natural movement.",
+      "reason": "matched facets: motion",
+      "citations": [
+        "docs/planning/MOTION_DESIGN_TEMPLATE.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "secondary",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "secondary"
+      ],
+      "sources": [
+        "index",
+        "accepted"
+      ],
+      "check_kind": "review",
+      "action": "Check hair/mane/tail/cloth/dust response coherently in actual motion; protect roots/supports and scale forcing by length. Dust needs world-space continuity through turns and contrast without obscuring action. New motion/camera/palette invalidates relevant checks; authored lag is not general physics.",
+      "reason": "matched facets: secondary",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "look",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "visual",
+        "look"
+      ],
+      "sources": [
+        "index",
+        "render",
+        "support320"
+      ],
+      "check_kind": "review",
+      "action": "Preserve illustrated-C richness through form, designed marks, palette/selective darks and physical interaction, not simply flattened shading. Judge moving foreground against painted distance and phone-size hierarchy. Render acceleration cannot trade away selected style or dust/hair readability. 320: supporting status saves unseen-detail work, not visible quality. Compare leader and near crowd cloth/accessories/anatomy with accepted co-star footage, not distant guards or an unfinished principal proxy.",
+      "reason": "matched facets: look, visual",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/planning/LOCAL_RENDER_ACCELERATION_210.md",
+        "docs/knowledge/SUPPORTING_SHOT_REVIEW_320.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "current_state",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "current255",
+        "governance397",
+        "governance401"
+      ],
+      "check_kind": "process",
+      "action": "Read CURRENT_PRODUCTION_STATE.md and original bound authorities. Latest397: appearance261/261andmotion80/80exhausted, inherited anatomy crafting retired; historical386grants add no allowance.399requires strictly free horse models with commercial rights and a free Blender path; new sources are unqualified, proposed8cycles pending approval. Preserve accepted motion66/75/80and exact253Pashtun20s provisional scope; strict replayFAIL, rights and final release stay separate. Director256-257: Sikh only, action before music, continuous turban/cover, personal recognition and nonrecurring leader. Director260: v03rugged elongated face/broad natural beard; read SERIES_01_SIKH_BASELINE_V01.md for identity/cloth. Rejected v01/v02and incidental art are not authority; no literal pixel match or native acceptance. Director320: isolated contiguousNihang/rear/crowd with one-second handles;319supporting work rejected, crowd watches rider. Director313is directAV judge; frames/source metadata cannot pass full-speed performance. Donor armor and384headpiece direction rejected.386micro-unit/reference/dependency/effectiveness rules and397typed contracts apply; no budget resets or automaticAstra. Unknown domains block. No paid models/tools/calls, installation or publication by inference. Remote protection requires actual inventory/restore/retention receipts, not a manifest or local commit. Latest401repairs the400audit gaps: read GOVERNANCE_CONFORMANCE_401.md and its actual verification receipt. No horse8grant or automatic native readmission.397backup verified.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/CURRENT_PRODUCTION_STATE.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md",
+        "docs/knowledge/GOVERNANCE_CONFORMANCE_401.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_performance",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "motion",
+        "secondary"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU07/AU11-AU12: stable gaze is not a rigid torso/neck. Brief coordinated absorption, intent phases, support/forcing/lag/recovery and actual screen visibility. Inspect real motion where available; still samples cannot certify speed, acting or temporal naturalness. New camera/action invalidates affected checks.",
+      "reason": "matched facets: motion, secondary",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_contact",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "contact",
+        "prop",
+        "anatomy"
+      ],
+      "sources": [
+        "audit250",
+        "visual431"
+      ],
+      "check_kind": "review",
+      "action": "AU13: touching reins does not prove a fist. First inspect bare joint origins and closed silhouette, then thumb/rein/sleeve/mane integration and partial motion. Include known-bad controls and preserve tolerated-defect reopening triggers; no false pass from constraint distance or relative improvement. 431: rendered anatomical judgment can confidently invert finger direction. For hands, verify palm/dorsum, thumb side, MCP/hinge frame against independent rest/reference, then inward flexion using actual geometry plus palm/dorsal/side and rein/cuff phase views. Use431known-bad negative. Closure/contact/skin silhouettes or signed angles without verified anatomy cannot pass. Ambiguity/missing controls are FAIL/NOT_RUN; check both hands. Separate staging/persistence from anatomy and Director AV; quarantine hand-dependent qualifications after a known false pass. 433: check shoulder-to-hand/prop support, thumb/index contact and skin/shaft penetration separately. Capsules or wrist-only fixes cannot pass a grasp; recheck support after grasp edits.",
+      "reason": "matched facets: contact",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md",
+        "docs/knowledge/VISUAL_REVIEW_LIMITS_431.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_surface",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "visual",
+        "look"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU06/AU11: preserve approved surface texture at multiple scales and matched lighting. Terrain, dust contrast, skin, costume and background form one look; light/palette changes reopen dependent visibility. Rich illustrated detail is not flat simplification or photorealistic noise.",
+      "reason": "matched facets: look, visual",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_staging",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "camera"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU04/AU12: establish danger and escape route before decisive action; screen-side coordinates, occlusion and camera proximity must support thought process and signature beat. Protect opening hook and final determined continuation; camera work is narrative, not only beautiful framing.",
+      "reason": "matched facets: camera",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "sikh_scope",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "sikh_scope"
+      ],
+      "sources": [
+        "sikh257"
+      ],
+      "check_kind": "process",
+      "action": "Director256-257 authorizes Sikh only, complete rough action before music mapping. New motorcycle entrance overrides older mounted protagonist. Preserve Sikh character brief, warmth and agency/influence tension; reference art is ingredients not literal likeness/name. Leader recognizes him personally, not expected recurring; no mentor/father role. Protected Pashtun is not donor identity or automatic action qualification. No paid calls, tools, installs, purchases, publication.",
+      "reason": "matched facets: sikh_scope",
+      "citations": [
+        "docs/planning/SERIES_01_SIKH_SEQUENCE.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "sikh_motion",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "sikh_motion"
+      ],
+      "sources": [
+        "sikh257"
+      ],
+      "check_kind": "review",
+      "action": "Use the seven-beat motion strategy: wheel rolling versus declared slip, supported stationary bike before both hands leave controls, actual knuckle pivots and palms together, coordinated torso/neck, cloth ownership, new horse rear/support proof, stepped crowd clearance before respectful launch. Old gallop/rein qualification does not transfer. Full causal rough sequence before finish; no arbitrary technical handover.",
+      "reason": "matched facets: sikh_motion",
+      "citations": [
+        "docs/planning/SERIES_01_SIKH_SEQUENCE.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "sikh_geography",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "sikh_geography"
+      ],
+      "sources": [
+        "sikh257"
+      ],
+      "check_kind": "review",
+      "action": "Moonlit cultivated Punjab with divided fields, trees interrupting horizon and low leader mound, not Pashtun desert/mountain reuse. Opening rider anatomical right/viewer left; widening then OTS must establish crowd and leader. Illustrated richness and readable night values at phone size. Exact crop/season/style realization remains proposed; do not manufacture documentary authenticity.",
+      "reason": "matched facets: sikh_geography",
+      "citations": [
+        "docs/planning/SERIES_01_SIKH_SEQUENCE.md"
+      ],
+      "authority": "adopted"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "vehicle_response",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "crowd_support",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "identity",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "representation",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "anatomy",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "contact",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "garment",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "geography",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sword",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "render_profile",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "cache_safety",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "narrative",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "quotation",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sound",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "captions",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "rights",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "retrieval",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "narration_a",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "single_wrap",
+      "reason": "not current authority/workflow"
+    },
+    {
+      "id": "gpu_ban",
+      "reason": "not current authority/workflow"
+    },
+    {
+      "id": "music_reference",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_reference",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_deformation",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_audio",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_reuse",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_review",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sikh_cloth",
+      "reason": "outside declared impact facets"
+    }
+  ],
+  "supporting_search": [
+    {
+      "id": "current_state",
+      "status": "adopted",
+      "role": "supporting_only"
+    },
+    {
+      "id": "render_profile",
+      "status": "supported",
+      "role": "supporting_only"
+    },
+    {
+      "id": "construction_interfaces",
+      "status": "supported",
+      "role": "supporting_only"
+    },
+    {
+      "id": "animal_coordination",
+      "status": "adopted",
+      "role": "supporting_only"
+    },
+    {
+      "id": "drainage_use",
+      "status": "adopted",
+      "role": "supporting_only"
+    }
+  ],
+  "resource_checks": [],
+  "blockers": [],
+  "dispatch_ready": true,
+  "gaps": [
+    "Detailed linked asset/experiment histories are not exhaustively re-audited in this nine-document pilot.",
+    "Legacy742-turn capture has one truncated response;588 candidates are not all reconciled or approved.",
+    "Task/entity descriptors and dependency relationships are manually curated, not extracted from Blender automatically.",
+    "No new visual/audio review, paid generation, production renderer promotion or release authorization is supplied by a context packet."
+  ],
+  "open_decisions": [],
+  "limits": "Planning readiness is not execution authorization. Manually curated scope and authority records require agent verification. CLI enforces evidence structure/freshness, not honesty or perceptual quality.",
+  "packet_digest": "dd696f9345c63d3685792a094a5857975c105f333646606bac6bc287d3766e38"
+}
