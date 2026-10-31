@@ -1,0 +1,496 @@
+[
+  {
+    "episode_id": "leader429",
+    "event_id": "grasp439-director-wait",
+    "event_type": "wait_started",
+    "evidence_ref": "results/nihang439-grasp/EXCEPTION_PROPOSAL.json",
+    "experiment_id": "SERIES01-NIHANG",
+    "phase": "grasp439",
+    "reason": "director_response",
+    "run_id": null,
+    "schema_version": "1.0",
+    "task_id": null,
+    "turn_id": null,
+    "utc": "2026-10-31T13:06:48.645458+00:00",
+    "wait_id": "grasp439-stop-decision"
+  },
+  {
+    "episode_id": "leader429",
+    "event_id": "grip440-wait-end",
+    "event_type": "wait_ended",
+    "evidence_ref": null,
+    "experiment_id": "SERIES01-NIHANG",
+    "phase": "construction",
+    "reason": "Director440 approves scoped five cycles",
+    "run_id": null,
+    "schema_version": "1.0",
+    "task_id": null,
+    "turn_id": null,
+    "utc": "2026-10-31T14:10:00.370641+00:00",
+    "wait_id": "grasp439-stop-decision"
+  },
+  {
+    "activity_id": "grip440-main",
+    "actor": "assistant",
+    "episode_id": "leader429",
+    "event_id": "grip440-work",
+    "event_type": "work_started",
+    "evidence_ref": null,
+    "experiment_id": "SERIES01-NIHANG",
+    "phase": "construction",
+    "reason": null,
+    "run_id": null,
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T14:10:00.454170+00:00"
+  },
+  {
+    "episode_id": "leader429",
+    "event_id": "grip440-wait-end-observed-bootstrap",
+    "event_type": "wait_ended",
+    "evidence_ref": "results/nihang440-grip/DIRECTOR.md filesystem mtime",
+    "experiment_id": "SERIES01-NIHANG",
+    "phase": "construction",
+    "reason": "Earliest retained Director440file creation is an observed active-work lower bound; later initial emit incorrectly included intervening bootstrap in Director wait. Earlier bootstrap remains an unmeasured gap.",
+    "run_id": null,
+    "schema_version": "1.0",
+    "supersedes": "grip440-wait-end",
+    "task_id": null,
+    "turn_id": null,
+    "utc": "2026-10-31T14:06:48.596277+00:00",
+    "wait_id": "grasp439-stop-decision"
+  },
+  {
+    "activity_id": "grip440-main",
+    "actor": "assistant",
+    "episode_id": "leader429",
+    "event_id": "grip440-work-observed-bootstrap",
+    "event_type": "work_started",
+    "evidence_ref": "results/nihang440-grip/DIRECTOR.md filesystem mtime",
+    "experiment_id": "SERIES01-NIHANG",
+    "phase": "construction",
+    "reason": "Earliest retained Director440file creation is an observed active-work lower bound; later initial emit incorrectly included intervening bootstrap in Director wait. Earlier bootstrap remains an unmeasured gap.",
+    "run_id": null,
+    "schema_version": "1.0",
+    "supersedes": "grip440-work",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T14:06:48.596277+00:00"
+  },
+  {
+    "count": 24.338315082997724,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c362-chain439",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c362-chain439/runner-status.json",
+      "sha256": "51e6641c2271ceb8bbe50e2b93849e1f6892ac4a6efc24ccebe0b0936c394b0b"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c362-chain439",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.753747+00:00"
+  },
+  {
+    "count": 25.75428275000013,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c362-contact439",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c362-contact439/runner-status.json",
+      "sha256": "e5bc28756738bafd269c7281d0df54f77e723e7576abdd8d390bbe126b24732d"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c362-contact439",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.755712+00:00"
+  },
+  {
+    "count": 4.356145416997606,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c362-dorsal439",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c362-dorsal439/runner-status.json",
+      "sha256": "914fe71808debe0a48956371f4a505d282ef0f99e6cd86f1225fce45ede29187"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c362-dorsal439",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.757312+00:00"
+  },
+  {
+    "count": 4.352486125004361,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c362-edge439",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c362-edge439/runner-status.json",
+      "sha256": "a84dc1ed36f7edc40ede8c7a5cd71a9621ce8b2e77e8d1dea238f1791070108a"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c362-edge439",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.758866+00:00"
+  },
+  {
+    "count": 4.493031541998789,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c362-palm439",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c362-palm439/runner-status.json",
+      "sha256": "719187f18c3f435cf33e6526e84aeb83f1dbd6179a3b18542bbb8a62e164f7c7"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c362-palm439",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.760159+00:00"
+  },
+  {
+    "count": 9.445723040997109,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c362-target439",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c362-target439/runner-status.json",
+      "sha256": "1ba9161f49f7e2d4b178559153b22eb05425f5a4ec4ae1c5066ead601ec824e2"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c362-target439",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.761372+00:00"
+  },
+  {
+    "count": 76.6571917500114,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c363-contact440",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c363-contact440/runner-status.json",
+      "sha256": "d57110ef8d6f51382b284f73c7e4d5e1c0aeb2c95c1da13ee498ce92cb9f79e2"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c363-contact440",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.763064+00:00"
+  },
+  {
+    "count": 6.473688875004882,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c363-edge440",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c363-edge440/runner-status.json",
+      "sha256": "08951799bd15ed68ae6ebb22dd915882c9bcbabdd5967c5788dbeb07ecc144e7"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c363-edge440",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.764083+00:00"
+  },
+  {
+    "count": 34.098090708997915,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c363-transfer440",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c363-transfer440/runner-status.json",
+      "sha256": "8dbaa7efe270c881531d4ef3a0232f92d875274ab9161ac838f388b921bb6f56"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c363-transfer440",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.765084+00:00"
+  },
+  {
+    "count": 74.0494449580001,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c364-chain440",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c364-chain440/runner-status.json",
+      "sha256": "a8cb87018c2f1970236806b602433acbe49682a92f5492cb95c49310fcccf6dd"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c364-chain440",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.766521+00:00"
+  },
+  {
+    "count": 74.30258458299795,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c364-contact440",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c364-contact440/runner-status.json",
+      "sha256": "a1962a7a4b1290d0ec1be1a9049963fdbf30c85336a8ff6c8a19a8100b38f941"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c364-contact440",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.768360+00:00"
+  },
+  {
+    "count": 8.595875250000972,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c364-edge440",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c364-edge440/runner-status.json",
+      "sha256": "d1cd09eefac3a7362a03dcadca0294ccfedab3b2c2358c4b942fbd4804f7922f"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c364-edge440",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.769772+00:00"
+  },
+  {
+    "count": 63.46390466700541,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c364-phase440",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c364-phase440/runner-status.json",
+      "sha256": "7c1d95c88ed44bdedc3b5f618a8ac357da4a567bf029838c80adb161338ddbab"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c364-phase440",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.770970+00:00"
+  },
+  {
+    "count": 2.644663874991238,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c364-source440",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c364-source440/runner-status.json",
+      "sha256": "fd4780eb1897d83ed3d2b3dfcddc11e601c96eca99b5fb7ac7a2d6be3a72dc14"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c364-source440",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.772243+00:00"
+  },
+  {
+    "count": 2.694036708009662,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c364-static440",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c364-static440/runner-status.json",
+      "sha256": "2b773bd5af2ebd9552e26d1cb6f31d41775e9fed8ffef3345d3b9d8302de0210"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c364-static440",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.773515+00:00"
+  },
+  {
+    "count": 255.0870748749876,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c365-preview440_0",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c365-preview440_0/runner-status.json",
+      "sha256": "cac994be78550cbe792ef372ee01b7aa865c770ef440dd061dabfe0a1932659a"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c365-preview440_0",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.774947+00:00"
+  },
+  {
+    "count": 302.7362500409945,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c365-preview440_1",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c365-preview440_1/runner-status.json",
+      "sha256": "c8134a33844f3db365f854a065b5249509734c4c508ad01bdd676afa59891232"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c365-preview440_1",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.776218+00:00"
+  },
+  {
+    "count": 304.57782983299694,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c365-preview440_2",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c365-preview440_2/runner-status.json",
+      "sha256": "0a0fcbdad6bcb7dfe40faebf8e3e3c8b28282bafa941a494dbe996d5e0dc35e7"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c365-preview440_2",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.778549+00:00"
+  },
+  {
+    "count": 291.20738849999907,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c365-preview440_3",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c365-preview440_3/runner-status.json",
+      "sha256": "19859b87db1b3dc6787be6db1807d4eb5ac9c8f35416ecd228a226a0dde045ab"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c365-preview440_3",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.780084+00:00"
+  },
+  {
+    "count": 257.44727162500203,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c365-preview440_4",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c365-preview440_4/runner-status.json",
+      "sha256": "ae02635dc228592681260aa61ff387e5a052840b2fd629bfceab23ee0ef199b2"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c365-preview440_4",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.781208+00:00"
+  },
+  {
+    "count": 2.7592587910039583,
+    "episode_id": "leader429",
+    "event_id": "grip440-native-duration-leader429-c365-preview_source440",
+    "event_type": "proxy_observed",
+    "evidence_ref": {
+      "path": ".runtime/factory-native/leader429-c365-preview_source440/runner-status.json",
+      "sha256": "29b4382883e0d7ae92bae47a6543148f4b72e3c579b94c135411316dbadfad5b"
+    },
+    "experiment_id": "SERIES01-NIHANG",
+    "name": "native_runner_elapsed_seconds",
+    "phase": "construction",
+    "reason": "Actual monotonic runner duration, not CPUcoreseconds, net effort or a reconstructed wall interval.",
+    "run_id": "leader429-c365-preview_source440",
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:17:09.782561+00:00"
+  },
+  {
+    "activity_id": "grip440-main",
+    "actor": "assistant",
+    "episode_id": "leader429",
+    "event_id": "grip440-work-end",
+    "event_type": "work_ended",
+    "evidence_ref": null,
+    "experiment_id": "SERIES01-NIHANG",
+    "phase": "review",
+    "reason": "Scoped spear-grip evidence complete; exact clip queued for Director AV. Broader leader episode remains open.",
+    "run_id": null,
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-10-31T15:20:50.319348+00:00"
+  }
+]
