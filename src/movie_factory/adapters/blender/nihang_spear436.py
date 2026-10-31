@@ -10,9 +10,34 @@ def failure_tools():
     module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module
 
 def validate(e):
-    if set(e)!={'kind','target','seed'} or e['kind']!='mounted_spear436_skinfit' or e['target']!='mounted leader':raise ValueError('SPEAR436_FIELDS')
+    if set(e) not in ({'kind','target','seed'},{'kind','target','seed','expected_fit'}) or e['kind']!='mounted_spear436_skinfit' or e['target']!='mounted leader':raise ValueError('SPEAR436_FIELDS')
     if not isinstance(e['seed'],list) or len(e['seed'])!=15 or any(type(x) not in (int,float) or not math.isfinite(x) or not lo<=x<=hi for x,(lo,hi) in zip(e['seed'],BOUNDS)):raise ValueError('SPEAR436_SEED')
+    if 'expected_fit' in e and (not isinstance(e['expected_fit'],list) or len(e['expected_fit'])!=15 or
+       any(type(x) not in (int,float) or not math.isfinite(x) or not lo<=x<=hi for x,(lo,hi) in zip(e['expected_fit'],BOUNDS))):raise ValueError('SPEAR438_EXPECTED_FIT')
     return e
+
+def bake_channels(bones,desired,frames,changed,make_matrix):
+    """Reconstruct each local channel against its achieved, not ideal, parent.
+
+    The desired matrices never change. Actual Blender evaluation remains the veto.
+    """
+    def depth(name):
+        count=0;parent=bones[name].parent
+        while parent is not None:count+=1;parent=parent.parent
+        return count
+    order=sorted(changed,key=depth);rows={n:[] for n in changed};previous={};worst=0.
+    for frame in frames:
+        target=desired[frame];achieved={n:m.copy() for n,m in target.items()}
+        for name in order:
+            bone=bones[name];parent=bone.parent
+            kwargs=dict(parent_matrix=achieved[parent.name],parent_matrix_local=parent.matrix_local) if parent else {}
+            basis=bone.convert_local_to_pose(target[name],bone.matrix_local,invert=True,**kwargs)
+            loc,q,scale=basis.decompose();q.normalize()
+            if name in previous and q.dot(previous[name])<0:q.negate()
+            previous[name]=q.copy();rows[name].append((loc,q,scale))
+            achieved[name]=bone.convert_local_to_pose(make_matrix(loc,q,scale),bone.matrix_local,**kwargs)
+            worst=max(worst,max(abs(achieved[name][i][j]-target[name][i][j]) for i in range(4) for j in range(4)))
+    return rows,dict(predicted_max_pose_error=worst,order=order,scope='Representation prediction only; desired matrices unchanged, actual native evaluation required.')
 
 def parameters(x):return dict(shift=list(x[:2]),angles=[list(x[2+i*3:5+i*3]) for i in range(4)],thumb_ip=float(x[-1]))
 
@@ -79,15 +104,16 @@ def run(bpy,out,edit):
     checkpoint=out/'skin436-checkpoint.json'
     failure.atomic_json(checkpoint,dict(schema=1,qualified=False,context=context,phase='fit_complete_before_bake',
         parameters=parameters(best),vector=list(map(float,best)),score=float(best_score),history=history))
+    if 'expected_fit' in edit and np.max(np.abs(best-np.asarray(edit['expected_fit'])))>1e-12:
+        raise ValueError('SPEAR438_FIT_TARGET_CHANGED')
     desired={};pose_records=[]
     for f in frames:
         desired[f],pose=fk.pose_matrices(saved[f]['bones'],bones,parameters(best),support,align);pose_records.append(dict(frame=f,**pose))
+    from mathutils import Matrix
+    channel_rows,prediction=bake_channels(bones,desired,frames,changed,Matrix.LocRotScale)
+    failure.atomic_json(out/'bake436-prediction.json',prediction)
     for n in changed:
-        bone=bones[n];parent=bone.parent;values=[];previous=None
-        for f in frames:
-            m=desired[f];basis=bone.convert_local_to_pose(m[n],bone.matrix_local,invert=True,parent_matrix=m[parent.name],parent_matrix_local=parent.matrix_local) if parent else m[n];loc,q,scale=basis.decompose();q.normalize()
-            if previous is not None and q.dot(previous)<0:q.negate()
-            previous=q.copy();values.append((loc,q,scale))
+        values=channel_rows[n]
         rig.pose.bones[n].rotation_mode='QUATERNION';prefix=rig.pose.bones[n].path_from_id()+'.'
         for i,prop in enumerate(('location','rotation_quaternion','scale')):replace(rig,prefix+prop,[r[i] for r in values],frames,bpy)
     error=0.;frozen=0.;pole_error=0.;worst=dict(pose=None,frozen=None,pole=None)
