@@ -180,3 +180,22 @@ def test_native_context_and_receipt_cannot_change_origin_source(tmp_path):
     assert f.classify(tmp_path,run,item)['classification']=='UNKNOWN'
     run['parent']['sha256']='0'*64
     with pytest.raises(f.RecoveryError,match='SOURCE_PROVENANCE'):f.classify(tmp_path,run,item)
+
+
+from test_production_workflow import setup
+
+
+def test_unreserved_revision_binding_refresh_does_not_replay_started_cycle(setup,monkeypatch):
+    from test_native_handler333 import prepare
+    root,c,bridge,calls=prepare(setup,monkeypatch)
+    old=c.state('t');b=copy.deepcopy(old['brief']);a=old['authority']
+    c.revise('t',b,a,'Synthetic same-target draft','new-revision')
+    with c.connect() as con:before=g.snapshot(con)
+    draft=c.state('t');assert draft['cycle']==1 and not draft['planning_artifacts']
+    v=c.refresh_unstarted_bindings438('t',b,draft['direction']['context_sources'],a,{'authority':a},'refresh')
+    assert v['cycle']==1 and not calls
+    with c.connect() as con:assert g.snapshot(con)['cycles']==before['cycles']
+    bad=copy.deepcopy(b);bad['intent']='new artistic target'
+    with pytest.raises(ValueError,match='TARGET_CHANGED'):c.refresh_unstarted_bindings438('t',bad,draft['direction']['context_sources'],a,{'authority':a},'bad-target')
+    c.packet('t')  # Actual planning reservation makes this path unavailable.
+    with pytest.raises(ValueError,match='ALREADY_RESERVED'):c.refresh_unstarted_bindings438('t',b,draft['direction']['context_sources'],a,{'authority':a},'not-unstarted')

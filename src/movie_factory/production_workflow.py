@@ -814,6 +814,46 @@ class Controller:
             return self._planning_repair(state, 'GROUNDING', [reason])
         return self._change(task, event_id, 'revise', [brief, decision, reason, grounding], apply)
 
+    def refresh_unstarted_bindings438(self, task, brief, context_sources, decision, evidence, event_id):
+        """Repair a revision draft before its first planning reservation.
+
+        No started attempt, artistic target or charged cycle can be replaced here.
+        This is not native/startup recovery and never renews those old counters.
+        """
+        from . import production_governance as gov, planning_pipeline as pp
+        rc.binding(self.root,decision);bindings(self.root,evidence)
+        def target(b):
+            unit=b.get('work_unit',{})
+            return pk.digest(dict(intent=b['intent'],protected=b['protected'],references=b['references'],
+                criteria=b.get('production_contract397',{}).get('criteria',b['requirements']),
+                allowed=unit.get('allowed_domains'),frozen=unit.get('frozen_domains')))
+        def apply(con):
+            state=self._state(con,task)
+            require(state['stage']=='BRIEFING' and state['planning_step']=='GROUNDING' and
+                    not state['planning_artifacts'] and not state.get('candidate') and not state.get('review'),
+                    'DRAFT438_ALREADY_STARTED')
+            require(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'JOB_STILL_ACTIVE')
+            require(not con.execute('SELECT 1 FROM native_runs WHERE task=? AND cycle=?',
+                                    (task,state['cycle'])).fetchone(),'DRAFT438_NATIVE_EXISTS')
+            require(task+':'+str(state['cycle']) not in gov.snapshot(con)['cycles'],'DRAFT438_ALREADY_RESERVED')
+            require(decision==state.get('revision_authority'),'DRAFT438_AUTHORITY_CHANGED')
+            prior=con.execute("SELECT state FROM events WHERE task=? AND json_extract(state,'$.stage')='EXECUTING' ORDER BY seq DESC LIMIT 1",(task,)).fetchone()
+            require(prior is not None and target(json.loads(prior[0])['brief'])==target(brief),'DRAFT438_TARGET_CHANGED')
+            validate_brief(self.root,brief,state['route'],state.get('mode','offline'))
+            updated=rows(context_sources)
+            for old in state['direction']['context_sources']:
+                require(old['id'] in updated and all(updated[old['id']].get(k)==old[k]
+                    for k in ('category','status','required','statement','scope')),'DRAFT438_SOURCE_AUTHORITY_CHANGED')
+            state['direction'].update(context_sources=context_sources,knowledge_task=brief['knowledge_task'],
+                                      knowledge_digest=brief['knowledge_digest'])
+            pp.sources(self.root,state['direction']);pp.source_context(self.root,state['direction'])
+            state['planning_engine']=pp.engine_digest()
+            state.setdefault('unstarted_binding_repairs438',[]).append(dict(cycle=state['cycle'],
+                authority=decision,evidence=evidence,meaning='Unreserved draft only; no charged attempt/counter/refund.'))
+            return state
+        return self._change(task,event_id,'refresh_unstarted_bindings438',
+                            [brief,context_sources,decision,evidence],apply)
+
     def repair_predispatch_transport(self, task, admission, evidence, reason, event_id):
         """One reviewed planner-transport repair before any native execution.
 
