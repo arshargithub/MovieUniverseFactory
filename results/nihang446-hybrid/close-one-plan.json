@@ -1,0 +1,39 @@
+{
+  "id": "close-one",
+  "method": "generated_video",
+  "purpose": "Bounded hybrid finishing qualification on accepted close-action control",
+  "question": "Can appearance improve materially while source action, staging and same-film design survive?",
+  "provider": "runway_api",
+  "model": "aleph2",
+  "prompt": "Apply the keyframe appearance consistently to this same continuous shot: richly illustrated cinematic 3D, indigo layered Nihang dumalla and worn blue cotton robes, ochre sash, rugged mature Punjabi bearded leader, detailed dark brown horse coat and leather tack. Keep the input camera, composition, subject scale, night sky, hill and torch. Preserve exact source horse preparation, powerful rear, brief apex and heavy landing at their original times; preserve rider and spear movement. Carry the small ochre flag tied below the spearhead throughout; believable hands around reins and spear. Change appearance and material richness only. No photorealism, extra limbs, morphing, slow motion, camera changes, captions or text. Keep all hooves and prop contacts coherent.",
+  "ledger_stage": "close",
+  "ledger_scope": "trial",
+  "max_request_usd": 0.87,
+  "inputs": [
+    {
+      "path": ".runtime/art-direction/nihang446-hybrid/inputs/close-continuous.mp4",
+      "sha256": "81a2e38a95511f75b4ba050d4f05dae528777e5c404b05faa8b7c7c2a5b12fbd"
+    },
+    {
+      "path": ".runtime/art-direction/nihang446-hybrid/inputs/keyframe-v2.png",
+      "sha256": "81cdafd4b6a93a0234cf3f73c650d39f89a7c1ddcc3e46703ff7d9672a7f609e"
+    }
+  ],
+  "video": {
+    "path": ".runtime/art-direction/nihang446-hybrid/inputs/close-continuous.mp4",
+    "sha256": "81a2e38a95511f75b4ba050d4f05dae528777e5c404b05faa8b7c7c2a5b12fbd"
+  },
+  "keyframe": {
+    "path": ".runtime/art-direction/nihang446-hybrid/inputs/keyframe-v2.png",
+    "sha256": "81cdafd4b6a93a0234cf3f73c650d39f89a7c1ddcc3e46703ff7d9672a7f609e"
+  },
+  "keyframe_at": 0,
+  "qualification": {
+    "path": "results/nihang446-hybrid/qualification.json",
+    "sha256": "ba429dbfd1dfa1ad35f97fd3b87e0793e10c4813aaf5c100988ad9452dc0fdb0"
+  },
+  "strategy": {
+    "path": "results/nihang446-hybrid/PLAN.md",
+    "sha256": "339d0b42578174d800bd2ff81a3e1506e3044df8462f10cfb6bda2ac1973d25f"
+  }
+}

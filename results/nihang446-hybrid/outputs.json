@@ -1,0 +1,108 @@
+{
+  ".runtime/provider-account/nihang446-hybrid/close-one-1.mp4": {
+    "binding": {
+      "path": ".runtime/provider-account/nihang446-hybrid/close-one-1.mp4",
+      "sha256": "1a1b76451d889bb8734cd75ecf4581f31c0b9f6af443f3e7b0c22ed3e4bb2f89"
+    },
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1",
+          "nb_frames": "74"
+        }
+      ],
+      "format": {
+        "duration": "3.083333",
+        "size": "1658231"
+      }
+    },
+    "full_decode": "PASS"
+  },
+  ".runtime/provider-account/nihang446-hybrid/close-two-1.mp4": {
+    "binding": {
+      "path": ".runtime/provider-account/nihang446-hybrid/close-two-1.mp4",
+      "sha256": "c33f3de9b0c4c9ef1666bb8ef852c926cdd7d2ee30973a169ce5ae9232fde2ba"
+    },
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1",
+          "nb_frames": "74"
+        }
+      ],
+      "format": {
+        "duration": "3.083333",
+        "size": "1647457"
+      }
+    },
+    "full_decode": "PASS"
+  },
+  "results/nihang446-hybrid/trial-two-context.mp4": {
+    "binding": {
+      "path": "results/nihang446-hybrid/trial-two-context.mp4",
+      "sha256": "ecdc205beccc8f34115dd95ece1786f92f63022a5c45940823d5398c730f30e7"
+    },
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1",
+          "nb_frames": "140"
+        },
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "nb_frames": "275"
+        }
+      ],
+      "format": {
+        "duration": "5.833333",
+        "size": "4376936"
+      }
+    },
+    "full_decode": "PASS"
+  },
+  "results/nihang446-hybrid/before-after.mp4": {
+    "binding": {
+      "path": "results/nihang446-hybrid/before-after.mp4",
+      "sha256": "c7e72d80ad7aa511579b6f46a8bf8916c2d5539c6ee2cb2cdcd7b71f4ade2f05"
+    },
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 960,
+          "r_frame_rate": "24/1",
+          "nb_frames": "140"
+        },
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "nb_frames": "275"
+        }
+      ],
+      "format": {
+        "duration": "5.833333",
+        "size": "2568909"
+      }
+    },
+    "full_decode": "PASS"
+  }
+}

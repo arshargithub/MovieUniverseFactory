@@ -1,0 +1,31 @@
+#446 — controlled generative finishing qualification
+
+Status: Director-authorized bounded method test; no production acceptance or native task reset.
+
+## Grounding
+
+Director446 follows444's five-output staged proposal and445's645APIcredit observation. Max560credits/USD5.60, at most5outputs, no subscription/top-up. Non-sensitive synthetic media egress authorized; never credentials, source .blend or third-party reference-b. Reference-b is motion/cultural construction authority, not upload material or actor likeness. Accepted Pashtun20s is same-film rendering language only. Existing426shot is exact camera/action/tail control; it predates440grip/flag improvements and is NOT the accepted latest whole leader. Old failed appearance is changeable. Original masters, stopped grasp task367 and history remain untouched.
+
+Fresh packet: `.runtime/knowledge-pilot213/nihang446.json`. Manually reconciled: authority/current-state text has stale historical native counters; current445readout,441stop and446grant prevail. AU01/06/11/13 apply to style, coherent surfaces, motion preservation and fallible hand judgment. Render-profile/cache rules do not imply a new native job; motorcycle, drainage, protagonist uncover and crowd choreography are outside this isolated close test. Their existing frames must remain untouched until any separately qualified companion edit. Reuse is adaptation qualification, not a general resource PASS.
+
+Sources:444RECOMMENDATION complete;425/426source mappings; accepted253Pashtun; source horse manifest and closure ASSETS. Original horse upstream Tarnyloo17172is CC-BY, fdoss00128627rig/tack listingCC0; both freshly inspected31Oct2026. All CC-BY versions permit commercial adaptations with attribution; exact historical version/redistribution reconciliation remains release-pending, not an assertion the raw model is cleared. This test sends rendered pixels privately and retains attribution/source/modification provenance; no raw asset publication. Knight donor crownjoshuaCC0; local leader clothes/scene authored. Provider commercial output use permitted, training/improvement terms disclosed in qualification. No exclusive-rights guarantee.
+
+## Derivation: audience and expert requirements
+
+One outcome: a commanding believable Nihang and majestic dark horse, visibly belonging beside accepted Pashtun, while the accepted action/camera remains recognizable.
+
+Art/cultural construction: coherent indigo dumalla layers, rugged bearded adult Punjabi leader, ochre sash, believable gravity folds and saddle; reject cap/fantasy armor and plastic/clay surfaces. Horse anatomy/animation: retain preparation→powerful rear→brief apex→forceful landing and original screen support; inspect legs/chest/head/reins at every transition. Staging: retain low camera, source hill/torch/sky geography; spear must read and face not be newly occluded. Contact/cloth: hands must bend inward around props, no fused reins or disappearing poles, flag tied at source support and visually consistent. Same-film: rich illustrated3D, selective darks and material character; reject photorealistic replacement or generic cartoon simplification. Continuity: recognizable horse/leader/turban/flag/palette across alternate coverage and cut. Human313judges actual-speed temporal naturalness and AV; frame review cannot certify it.
+
+## Strategy
+
+Use bounded built-in image edit for look keyframe, then Aleph2video_to_video on exact silent3Dguide; no new native rendering. API transport reuses private key loader and existing poll/download. Host `reference_acquisition.dispatch_video` binds provider qualification, actual plan/input hashes, Director source and persistent ledger before POST. Its qualified host-side method-test route does not claim a nonexistent live-provider Controller mode. Serial stages are preserved here and in per-attempt receipts; no offline/native admission is misrepresented as live-provider authority. Native397stop remains in force.
+
+Source inspection corrected an assumption:426review has140frames252..391and multiple cuts. Close camera is294..367,74frames=3.083333s, not a four-second continuous action. This close begins after the initial wider preparation bridge276..293. Use the complete continuous close first, no retiming. Companion must cover that earlier bridge and geography before any claim of complete-action proof. Discarded first extraction (wide+close) preserved as diagnostic only. First keyframe enlarged actors/changed moon: rejected;v2returned the source framing approximately, still an experimental style guide rather than exact pixel control.
+
+Paid sequence: close1, at most close2if evidence supports correction. Two unusable close outputs STOP. Only a promising close allows up to2companion views and one targeted revision. Every plan requires binding of prior positive review before dependent stages. Max5physicalgeneration requests shared; no automatic transport or artistic retry. Per-request conservativeceil(duration*28)credits; default SDRMP4, no priced output-format surcharge. Failed/unknown charges remain reserved. Provider result alone is never progress credit or production acceptance.
+
+## Fresh challenge before dispatch
+
+Strongest counterexample: pleasing image generation changes actor scale, light and design, and Aleph can then invent an attractive different rear. Mitigation: actual source/timed-frame comparison, no camera or speed request, explicit rejection for phase/support drift. Missing source flag/old grips cannot be silently frozen; improvement must be visible without creating identity/prop continuity breaks. A silent3.083sclose cannot qualify the whole action, companion cut or AV. Editing the whole multi-shot excerpt first would confound the main question and is rejected. Unknown mandatory commercial rights would block; exact upstream license version remains a release record while commercial adaptation permission is present. Frame-uncertain hands remain unqualified, not credible by assertion. If the close is unusable twice, save comparison and stop with original3Dfallback; no expanded provider tournament or native-counter reset.
+
+Challenge disposition: admit only close1bounded qualification, then evidence-led conditional stages. No promise that outputs will satisfy motion or identity preservation.

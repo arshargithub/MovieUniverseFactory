@@ -1,0 +1,43 @@
+{
+  "id": "close-two",
+  "method": "generated_video",
+  "purpose": "Bounded hybrid finishing qualification on accepted close-action control",
+  "question": "Can appearance improve materially while source action, staging and same-film design survive?",
+  "provider": "runway_api",
+  "model": "aleph2",
+  "prompt": "Upgrade ONLY the mounted Nihang man, his dark brown horse and their worn clothes/tack to the illustrated cinematic 3D look of the keyframe. Keep original camera, subject size, action timing and background. LEFT TALL POLE IS A BURNING TORCH: preserve its metal basket and visible orange FIRE exactly; never put a flag or spearhead there. The other pole held by the rider is the SPEAR: only this hand-held spear has the small ochre flag tied beneath its blade. Detailed layered indigo dumalla turban, rugged brown Punjabi face and long beard, natural folded indigo robes and ochre sash, rich short horse coat and leather saddle. Keep original horse preparation, rear, apex and landing, all leg/support positions, rider and spear movements. Credible inward-clasped hands on actual props. No camera change, extra flags/poles/legs, photorealism, text or slow motion. Keep the whole hill, fields and sky unchanged.",
+  "ledger_stage": "close",
+  "ledger_scope": "trial",
+  "max_request_usd": 0.87,
+  "inputs": [
+    {
+      "path": ".runtime/art-direction/nihang446-hybrid/inputs/close-continuous.mp4",
+      "sha256": "81a2e38a95511f75b4ba050d4f05dae528777e5c404b05faa8b7c7c2a5b12fbd"
+    },
+    {
+      "path": ".runtime/art-direction/nihang446-hybrid/inputs/keyframe-v2.png",
+      "sha256": "81cdafd4b6a93a0234cf3f73c650d39f89a7c1ddcc3e46703ff7d9672a7f609e"
+    }
+  ],
+  "video": {
+    "path": ".runtime/art-direction/nihang446-hybrid/inputs/close-continuous.mp4",
+    "sha256": "81a2e38a95511f75b4ba050d4f05dae528777e5c404b05faa8b7c7c2a5b12fbd"
+  },
+  "keyframe": {
+    "path": ".runtime/art-direction/nihang446-hybrid/inputs/keyframe-v2.png",
+    "sha256": "81cdafd4b6a93a0234cf3f73c650d39f89a7c1ddcc3e46703ff7d9672a7f609e"
+  },
+  "keyframe_at": 0,
+  "qualification": {
+    "path": "results/nihang446-hybrid/qualification.json",
+    "sha256": "ba429dbfd1dfa1ad35f97fd3b87e0793e10c4813aaf5c100988ad9452dc0fdb0"
+  },
+  "strategy": {
+    "path": "results/nihang446-hybrid/PLAN.md",
+    "sha256": "339d0b42578174d800bd2ff81a3e1506e3044df8462f10cfb6bda2ac1973d25f"
+  },
+  "correction_of": {
+    "path": "results/nihang446-hybrid/close-one-review.json",
+    "sha256": "19a68802e13556d7e06160cbe010394790fd1eab91e8882ad10f09ffe7202ed6"
+  }
+}
