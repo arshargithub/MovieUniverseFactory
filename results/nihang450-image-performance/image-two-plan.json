@@ -1,0 +1,39 @@
+{
+  "id": "image-two",
+  "method": "generated_video",
+  "purpose": "450preferred-image complete performance, film-paced4s",
+  "question": "Can image-led generation deliver the preferred appearance plus powerful coordinated reference-derived rear/permission, in our film pace?",
+  "provider": "runway_api",
+  "model": "gen4.5",
+  "prompt": "A single powerful rear, performed once in real time. Locked low-angle full-body shot. Horse and rider finish on the same patch of ground. First the upright rider gives his vertical spear a short downward jab, stamping its butt into the earth beside his boot; the pole stays upright. The horse lowers its head, flexes its hindquarters and braces a forehoof. It immediately powers into one high majestic rear while the rider lifts the spear straight upward, flag high in a clear command. His seat and torso balance with the horse; his other hand holds the reins firmly. The horse briefly balances at its high point, then lands its forehooves heavily, scattering dirt. During the final second all four hooves settle on the ground, rider composed and flagged spear raised. Flag, mane, tail and rich robe folds flutter naturally. Maintain the starting image's illustrated cinematic style and character design, with the whole horse and raised spear in view.",
+  "duration": 4,
+  "ledger_stage": "companion",
+  "ledger_scope": "trial",
+  "max_request_usd": 0.48,
+  "inputs": [
+    {
+      "path": ".runtime/art-direction/nihang450-image-performance/preferred-start.png",
+      "sha256": "08265632f5b14db3f406fbb5f9de0f18804048bc377d421cc55ee51e14abe976"
+    }
+  ],
+  "image": {
+    "path": ".runtime/art-direction/nihang450-image-performance/preferred-start.png",
+    "sha256": "08265632f5b14db3f406fbb5f9de0f18804048bc377d421cc55ee51e14abe976"
+  },
+  "qualification": {
+    "path": "results/nihang450-image-performance/qualification.json",
+    "sha256": "114580909e86ef3d63550ff727c2b5adbbef1d6c06a8ad557e74def455b28c5c"
+  },
+  "strategy": {
+    "path": "results/nihang450-image-performance/PLAN.md",
+    "sha256": "37d05765d57d8593c2de99bef0680e93942160667c09fd4c122ea67b83db00f2"
+  },
+  "reallocation": {
+    "path": "results/nihang450-image-performance/reallocation.json",
+    "sha256": "e6707312a10238de3fe5e85b80945ff4bd91f44c24d5d644c5859206a14e2bf7"
+  },
+  "correction_of": {
+    "path": "results/nihang450-image-performance/image-one-review.json",
+    "sha256": "3b95e9dc05cfa7a4f916fa3e46a044a69e3bb83b6fed5092a6508f07e1920aa2"
+  }
+}

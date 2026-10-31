@@ -1,0 +1,9 @@
+# Release checkpoint450 — next460
+
+Goal remains trailer +episodes1/2 with the accepted quality floor and larger-than-life direction. No new release or audience-growth claim. Pashtun20s remains provisionally accepted; Sikhhas an existing rough sequence/music with unfinished principal/supporting people. Gurkha/ending/episodes not advanced in this pass. No reliable overall completion percentage is newly measured.
+
+441–450carry-forward: hand judgment needs explicit anatomy evidence; supporting-shot generative realization was considered with multi-angle continuity;445checked distinctAPI/webcreditpools;446showed constrained native finishing and prop error;447Directorchose richer first image and exposed wrong-method inference;448–449derived4sfrom real reference/current3.833saction rather than an8sallowance;450tested pure image-led performance with no native video input and actual film context. Four paidvideooutputs across446/450, two distinct methods, no native renders; latest balance381credits. Image-led result visibly richer but gesture/control stillFAIL. No acceptance from improvement or software tests.
+
+Process application: router-first continuation, reference roles, serial plan/challenge, fresh scoped learning packet, persistent sharedbudget, failed-evidence correction and bounded stop applied. DirectAVremains Director-owned. Two limited tests cannot validate generativeproduction/revision/continuity economics. Current known plant/control/gaze failures prevent production promotion; next scope is one command micro-motion, not broad anatomy/fidelity rebuilding.
+
+Protection: original accepted native horse, Sikhmaster and Pashtunhashes unchanged. Implementation/planning committed separately and locally. Newmedia/private providerreceipts retained locally; no new remote push/S3restore/retention verification this pass, and none claimed. Original native task367stop and all history persist. No modelescalation or automatic last-slot renewal.
