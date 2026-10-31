@@ -1,0 +1,5 @@
+# Closed handler review441
+
+Reviewed441source before admission: fixed mounted-leader/right-hand scope; same finite439angle/thumb bounds; no arbitrary code/path/script input; native mirrored rest/precurve crosscheck; wrist excluded from changed channels; entire CMC/MCP/IP thumb; achieved-parent bake; static-to-transfer checks incoming target and never imports/restores old action. Two existing rein curves and sufficient point count required. Only distal third regenerated; original bit-end prefix guarded over140frames. Left spear/other bones/pole and exact horse matrices preserved over140frames. Critical values checkpoint before abort. Actual numerical guard includes pose/frozen/pole1e-5, horse0, prefix1e-5meters. Actual image controls can still reject shape/self/prop contact. Source-level tests are not a native anatomical qualification.
+
+44focused tests passed (rein441, grasp439, grip440, failure recovery438). No worker has run441yet. The accepted364native is the input, not original339. Raw sources and prior negative remain immutable. Review limitation431remains active; this does not claim independent anatomical judgment reliability.

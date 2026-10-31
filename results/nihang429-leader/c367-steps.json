@@ -1,0 +1,146 @@
+[
+  {
+    "id": "right_target441",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441"
+    ],
+    "acceptance": "Complete static right grasp/contact proof only, no AV/whole leader admission.",
+    "native_recipe": {
+      "path": "results/nihang441-rein/c367-right_target441-recipe.json",
+      "sha256": "065df5dddf902d148172d6522559d395a9a3a7131fb0f3bd1f5775f3b1766d2a"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader429-c364-source440/scene.blend",
+      "sha256": "08d4ab15b607771af31f6457294281de489fe7d813d95f9a5a27901d75dd5eb1"
+    }
+  },
+  {
+    "id": "right_contact441",
+    "kind": "proof",
+    "depends_on": [
+      "right_target441"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441"
+    ],
+    "acceptance": "Complete static right grasp/contact proof only, no AV/whole leader admission.",
+    "native_recipe": {
+      "path": "results/nihang441-rein/c367-right_contact441-recipe.json",
+      "sha256": "7ff427482375ad1c79c6b1b0bd3de007019baccd84b985c2b7fd261208266e06"
+    }
+  },
+  {
+    "id": "right_palm441",
+    "kind": "proof",
+    "depends_on": [
+      "right_target441"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441"
+    ],
+    "acceptance": "Complete static right grasp/contact proof only, no AV/whole leader admission.",
+    "native_recipe": {
+      "path": "results/nihang441-rein/c367-right_palm441-recipe.json",
+      "sha256": "40ea36b4cdff71e386a533f0bebb8efbee05d4f7019a7f5fee6d62f0a8e40bf9"
+    }
+  },
+  {
+    "id": "right_dorsal441",
+    "kind": "proof",
+    "depends_on": [
+      "right_target441"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441"
+    ],
+    "acceptance": "Complete static right grasp/contact proof only, no AV/whole leader admission.",
+    "native_recipe": {
+      "path": "results/nihang441-rein/c367-right_dorsal441-recipe.json",
+      "sha256": "cef39ad8fddbf1111a2b953de6724d4857bcd6188a3ad3d467d05d4b25c557fc"
+    }
+  },
+  {
+    "id": "right_edge441",
+    "kind": "proof",
+    "depends_on": [
+      "right_target441"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441"
+    ],
+    "acceptance": "Complete static right grasp/contact proof only, no AV/whole leader admission.",
+    "native_recipe": {
+      "path": "results/nihang441-rein/c367-right_edge441-recipe.json",
+      "sha256": "b055df017df2e22df19c4b9927cc9b2f881a66ed0abf0292892788be94418b8d"
+    }
+  },
+  {
+    "id": "right_chain441",
+    "kind": "proof",
+    "depends_on": [
+      "right_target441",
+      "right_contact441",
+      "right_palm441",
+      "right_dorsal441",
+      "right_edge441"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441"
+    ],
+    "acceptance": "Complete static right grasp/contact proof only, no AV/whole leader admission.",
+    "native_recipe": {
+      "path": "results/nihang441-rein/c367-right_chain441-recipe.json",
+      "sha256": "374d4a4064a54d6b4e6b1507588c87ad2a405c83be7365d1f69b8a129d4a1672"
+    }
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "guard": "REIN441_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "pole": 1e-05,
+    "horse": 0,
+    "rein_prefix": 1e-05
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_rein441.py",
+    "sha256": "15262c72e2685370c7a18222d830d73ee7103a2ffc39ba6b8d6cda7c1fa78d2c"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "9071543265c9702cdfbc81c84fa8e4e6f395ce5cbed37311d784d0c37171c45a"
+  },
+  "checks": {
+    "closed_right_scope": true,
+    "native_palmar_cues": true,
+    "frozen_wrist": true,
+    "no_whole_action_restore": true,
+    "actual_frozen_horse_pole_prefix_guards": true
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/rein441-tests/stdout.log",
+    "sha256": "36f5d491e25794904d3652c523f8d93dc480b39d01b496ac73f6a459d5415755"
+  },
+  "limitations": "Software/handler review only. Actual441anatomical form/skin/prop proof not yet run."
+}

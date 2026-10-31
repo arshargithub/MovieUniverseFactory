@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "guard": "REIN441_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "pole": 1e-05,
+    "horse": 0,
+    "rein_prefix": 1e-05
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_rein441.py",
+    "sha256": "55fe97a84920d61fb2fb6218c6d5928c1daa340730657ce4692c2100a66d0f58"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "9071543265c9702cdfbc81c84fa8e4e6f395ce5cbed37311d784d0c37171c45a"
+  },
+  "checks": {
+    "closed_scope": true,
+    "frozen_wrist": true,
+    "whole_thumb": true,
+    "actual_rein_controls": true,
+    "source_membership_restore": true
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/rein441-control-tests/stdout.log",
+    "sha256": "8372b73839f560f29b6bca126a635e6ef4035c9cd03825f563cfa5b3d6046502"
+  },
+  "limitations": "Software and reviewed handler only; actual367form remains unqualified."
+}

@@ -1,0 +1,77 @@
+{
+  "exchange": 441,
+  "task": "sikh335-supporting-appearance",
+  "charged_cycles": [
+    366
+  ],
+  "new_charged": 1,
+  "reserved367": false,
+  "native_jobs": 6,
+  "rendered_images": 5,
+  "jobs": [
+    {
+      "id": "leader429-c366-right_chain441",
+      "status": "RETURNED",
+      "elapsed_seconds": 28.378948083001887,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c366-right_chain441/runner-status.json",
+        "sha256": "c62e43fb6e7f302fb364bce9746511081d9a0b0da5aed2bd288f35e402e07f0f"
+      }
+    },
+    {
+      "id": "leader429-c366-right_contact441",
+      "status": "RETURNED",
+      "elapsed_seconds": 29.10640925000189,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c366-right_contact441/runner-status.json",
+        "sha256": "f40f02acc9c7f07ab538e90d6755e2e76bcb9f19f08202c05581b548fa882138"
+      }
+    },
+    {
+      "id": "leader429-c366-right_dorsal441",
+      "status": "RETURNED",
+      "elapsed_seconds": 4.867595208997955,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c366-right_dorsal441/runner-status.json",
+        "sha256": "64e8a9230f800dbd9430c9f2d6cdbed5da8f927d5c223ba3d8406c756af1dfac"
+      }
+    },
+    {
+      "id": "leader429-c366-right_edge441",
+      "status": "RETURNED",
+      "elapsed_seconds": 5.000170250001247,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c366-right_edge441/runner-status.json",
+        "sha256": "3e194e82761afe02a44175c4f5f8787ea9c7c64f08e122975d5a6eaaac4376cf"
+      }
+    },
+    {
+      "id": "leader429-c366-right_palm441",
+      "status": "RETURNED",
+      "elapsed_seconds": 5.300798041003873,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c366-right_palm441/runner-status.json",
+        "sha256": "3395939ebc4e033989030684310a7ee5fb415dd440573d149e2f3f3a695e082b"
+      }
+    },
+    {
+      "id": "leader429-c366-right_target441",
+      "status": "RETURNED",
+      "elapsed_seconds": 34.63905291700212,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c366-right_target441/runner-status.json",
+        "sha256": "872c00c8beacf2174cf943c6fc198ed8acaea7e589efc3e87cd7399b13f9e79b"
+      }
+    }
+  ],
+  "runner_elapsed_sum_seconds": 107.29297375000897,
+  "baseline_spent": 100,
+  "current_spent": 101,
+  "original_ceiling": 375,
+  "remaining_numbered_slots": 9,
+  "canonical_remaining": 10,
+  "discrepancy": "One retained historical unreserved gap; no refund.",
+  "tokens": null,
+  "cost": "No provider/cloud calls or new spending",
+  "limitation": "Runner duration sum overlaps activity capture; not net effort and not CPUcoretime. Full historic cycle count/usage remains unknown."
+}
