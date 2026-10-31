@@ -32,7 +32,7 @@ write('SOURCE_RECONCILIATION.json',dict(changed=changes,reviewed='Only439closed 
 newpaths=['src/movie_factory/adapters/blender/nihang_grasp439.py','tests/test_grasp439.py',str(D/'DIRECTOR.md'),str(D/'ALLOWANCE.json'),str(D/'HANDLER_REVIEW.md'),str(D/'GUARD_QUALIFICATION.json'),str(D/'STRATEGY.md'),str(D/'SOURCE_RECONCILIATION.json'),'results/workflow438-recovery/FORWARD_LEARNINGS.md','results/workflow438-recovery/ART_REJECTION355.md']
 for p in newpaths:b['source_bindings'][p]=bind(p)
 for ident,p,cat,statement in [('director439',str(D/'DIRECTOR.md'),'direction','20additional cycles on original Nihang task; static full grasp then phase transfer, preserve accepted scene and resources.'),('grasp439',str(D/'STRATEGY.md'),'constraints','Positive whole-grasp static proof before transfer; original authority and20feature-age stop preserved.'),('learn438','results/workflow438-recovery/FORWARD_LEARNINGS.md','learnings','Target accuracy and collision clearance did not yield anatomy; version evidence and qualify positive static form first.')]:
- 
+
  if not any(x['id']==ident for x in src):src.append(dict(id=ident,binding=bind(p),category=cat,status='adopted',required=True,statement=statement,scope='Current natural whole grasp and exact original grant; no artistic acceptance.',lines=[1,5]))
 # Explicit phase selection, after reading both complete passages; full sources remain bound.
 selection={'lessons357':[7,7],'target379':[18,20],'grasp439':[1,3]}
