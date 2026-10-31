@@ -116,3 +116,63 @@ class RunwayEditProvider(RunwayProvider):
         save_json(path, record)
         return dict(id=task_id, status="PENDING", cost_usd=None,
                     estimated_credits=estimate)
+
+
+class RunwayImageTrialProvider(RunwayEditProvider):
+    """Director450's four-second image-led route, on the same campaign ledger.
+
+    The host guard reserves first. Only two named image attempts may claim this
+    campaign directory. Existing Aleph receipts and unknown charges are retained.
+    """
+
+    def generate(self, plan):
+        name = plan.get("id")
+        if (name not in {"image-one", "image-two"}
+                or plan.get("provider") != "runway_api"
+                or plan.get("model") != "gen4.5"
+                or plan.get("duration") != 4
+                or "video" in plan or "keyframes" in plan):
+            raise RunwayError("Only approved four-second image-led work items supported")
+        prompt = plan.get("prompt")
+        if not isinstance(prompt, str) or not 1 <= len(prompt.encode("utf-16-le")) // 2 <= 1000:
+            raise RunwayError("Motion prompt must fit 1000 UTF16 units")
+        if plan.get("max_request_usd", 0) < .48:
+            raise RunwayError("Reservation must cover48credits")
+        if plan.get("image") not in plan["inputs"]:
+            raise RunwayError("Image must be in approval-bound inputs")
+        if name == "image-two":
+            # Actual evidence-led correction, not an automatic retry.
+            prior = self.output / "image-one-1.json"
+            if not prior.exists() or json.loads(prior.read_text()).get("status") != "SUCCEEDED":
+                raise RunwayError("First output must be retrieved/reviewed before correction")
+            binding(self.root, plan["correction_of"])
+            review = pk.read_json(self.root, plan["correction_of"]["path"])
+            if review.get("status") != "REJECTED" or not review.get("findings"):
+                raise RunwayError("Correction requires explicit failed-evidence review")
+        _, uri = self._media(plan["image"], "image/png")
+        if len(uri) > 2_500_000:
+            # Gen4.5 documented2MB unencoded PNG envelope, unlike Aleph5MBURI.
+            raw_size = len(base64.b64decode(uri.split(",", 1)[1]))
+            if raw_size > 2_000_000:
+                raise RunwayError("Gen4.5 input needs an admitted bounded delivery derivative")
+        path = self.output / f"{name}-1.json"
+        try:
+            fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+        except FileExistsError:
+            raise RunwayError("Already claimed: poll/reconcile, never redispatch") from None
+        with os.fdopen(fd, "w") as f:
+            f.write('{"status":"CLAIMED"}\n'); f.flush(); os.fsync(f.fileno())
+        record = dict(name=name, model="gen4.5", status="DISPATCH_UNCERTAIN",
+            plan_digest=pk.digest(plan), submitted_utc=utc_now(), duration=4,
+            prompt=prompt, inputs=plan["inputs"], estimated_credits=48,
+            actual_cost_usd=None, ratio="720:1280")
+        save_json(path, record)
+        data = self._request("POST", "/v1/image_to_video", dict(model="gen4.5",
+            duration=4, ratio="720:1280", promptText=prompt, promptImage=uri))
+        try:
+            task_id = str(uuid.UUID(data["id"]))
+        except (KeyError, ValueError, TypeError):
+            raise RunwayError("Missing task ID: charge unknown, do not resubmit") from None
+        record.update(task_id=task_id, status="PENDING")
+        save_json(path, record)
+        return dict(id=task_id, status="PENDING", cost_usd=None, estimated_credits=48)

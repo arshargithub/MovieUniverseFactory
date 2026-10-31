@@ -6,7 +6,7 @@ from unittest.mock import patch
 import httpx
 import pytest
 
-from movie_factory.providers.runway_edit_provider import RunwayEditProvider
+from movie_factory.providers.runway_edit_provider import RunwayEditProvider, RunwayImageTrialProvider
 from movie_factory.providers.runway_provider import RunwayError
 
 
@@ -64,3 +64,37 @@ def test_transport_failure_retains_claim_no_retry(tmp_path):
             p.edit(plan)
     assert len(calls) == 1
     assert json.loads((tmp_path/'out/close-one-1.json').read_text())['status'] == 'DISPATCH_UNCERTAIN'
+
+
+def image_trial(tmp_path):
+    old, plan, calls, _ = setup_trial(tmp_path)
+    p = RunwayImageTrialProvider(tmp_path, tmp_path/'out', client=old.client)
+    plan.update(id='image-one', model='gen4.5', duration=4,
+                image=plan.pop('keyframe'), max_request_usd=.48)
+    del plan['video']
+    plan['inputs'] = [plan['image']]
+    return p, plan, calls
+
+
+def test_image_led_payload_contains_no_video_and_no_old_motion(tmp_path):
+    p, plan, calls = image_trial(tmp_path)
+    r = p.generate(plan)
+    payload = json.loads(calls[0].content)
+    assert payload['duration'] == 4 and payload['model'] == 'gen4.5'
+    assert set(payload) == {'model', 'duration', 'ratio', 'promptText', 'promptImage'}
+    assert r['cost_usd'] is None and r['estimated_credits'] == 48
+    with pytest.raises(RunwayError, match='Already claimed'):
+        p.generate(plan)
+    assert len(calls) == 1
+
+
+@pytest.mark.parametrize('change', ['video', 'duration', 'cost', 'correction'])
+def test_image_trial_rejects_scope_drift_before_dispatch(tmp_path, change):
+    p, plan, calls = image_trial(tmp_path)
+    if change == 'video': plan['video'] = 'old-native.mp4'
+    if change == 'duration': plan['duration'] = 8
+    if change == 'cost': plan['max_request_usd'] = .2
+    if change == 'correction': plan['id'] = 'image-two'
+    with pytest.raises(RunwayError):
+        p.generate(plan)
+    assert calls == []
