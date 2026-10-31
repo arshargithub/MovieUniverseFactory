@@ -415,7 +415,13 @@ def compact_packet(packet, governance, *, maximum=24576, source_transport402=Fal
                 elif isinstance(v,list):
                     for x in v:count_text(x)
             count_text(p)
-            repeated=[v for v,n in counts.items() if n>1]
+            # Interning a twice-used64-byte hash costs more than showing it twice:
+            # the table also carries its own64-byte integrity hash and references.
+            # Share only when the serialized text table is conservatively smaller.
+            # All text/metadata stays present and the existing hard cap is unchanged.
+            repeated=[v for v,n in counts.items() if n>1 and
+                n*len(json.dumps(v,ensure_ascii=False).encode()) >
+                len(json.dumps({'text':v,'sha256':pk.digest(v)},ensure_ascii=False).encode())+n*24+8]
             text_ids={v:i for i,v in enumerate(repeated)}
             texts=[{'text':v,'sha256':pk.digest(v)} for v in repeated]
             def share_text(v):
