@@ -1,0 +1,39 @@
+{
+  "id": "image-three",
+  "method": "generated_video",
+  "purpose": "453single calibrated retry using final originalcampaignslot",
+  "question": "Does recalibrated style/preimpactpose plus explicithandownership preserve moviefit/ruggedface and correct stamp/rear/hoist without liftedreins?",
+  "provider": "runway_api",
+  "model": "gen4.5",
+  "prompt": "A single four-second action at real speed. Preserve the image's stylized 3D painted materials and rugged weathered face. His mouth stays closed and unsmiling, gaze steady ahead. His RIGHT hand (viewer LEFT) keeps the reins gripped LOW near his waist throughout. His LEFT hand owns the upright spear throughout. First he lowers the spear vertically ten centimeters so its butt strikes the earth. The horse dips its head, loads its bent hindquarters and braces one forehoof, then powers into one high majestic rear. During the rise his LEFT hand lifts the same spear straight upward, flag raised in command; his RIGHT rein hand stays low as his torso balances naturally. After a brief active apex, both forehooves land heavily with a burst of dirt. Horse and rider settle on the same ground with spear raised. Flag, robes, mane and tail respond naturally. Locked low-angle full-body framing keeps horse, hooves and spear in view.",
+  "duration": 4,
+  "ledger_stage": "revision",
+  "ledger_scope": "trial",
+  "max_request_usd": 0.48,
+  "inputs": [
+    {
+      "path": ".runtime/art-direction/nihang453-image-trial/start.png",
+      "sha256": "e2e79c9249ab0fec135900c9baee7651783e8138da11253c9488dcb86b9784e5"
+    }
+  ],
+  "image": {
+    "path": ".runtime/art-direction/nihang453-image-trial/start.png",
+    "sha256": "e2e79c9249ab0fec135900c9baee7651783e8138da11253c9488dcb86b9784e5"
+  },
+  "qualification": {
+    "path": "results/nihang453-final-image-trial/qualification.json",
+    "sha256": "34ac92c729dd896725763c8de25ea5fbbb279800c6b35facc56eda62450008f7"
+  },
+  "strategy": {
+    "path": "results/nihang453-final-image-trial/PLAN.md",
+    "sha256": "146b55809f706ef4959210bc0d055d5e2ab7c4cac4db614cef4ed839e16ea5a6"
+  },
+  "extension": {
+    "path": "results/nihang453-final-image-trial/extension.json",
+    "sha256": "34b7195d080892658c3a75b01d0deb5306ad55ca751dbf6bd7b4e6e1538a502e"
+  },
+  "correction_of": {
+    "path": "results/nihang451-rejection/review.json",
+    "sha256": "f06961b938cdbaebb720511fbe0470585fc09772a80b441df5c3b0ebb115d15b"
+  }
+}
