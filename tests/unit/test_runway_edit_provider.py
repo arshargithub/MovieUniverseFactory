@@ -98,3 +98,23 @@ def test_image_trial_rejects_scope_drift_before_dispatch(tmp_path, change):
     with pytest.raises(RunwayError):
         p.generate(plan)
     assert calls == []
+
+
+def test_third_image_requires_bound_extension_and_retains_rejection(tmp_path):
+    p, plan, calls = image_trial(tmp_path)
+    plan['id'] = 'image-three'
+    with pytest.raises(RunwayError, match='extension'):
+        p.generate(plan)
+    source = tmp_path/'director.txt'; source.write_text('One more calibrated4second call')
+    review = tmp_path/'rejection.json'; review.write_text(json.dumps({'director_verdict':'450VIDEO_REJECTED'}))
+    def bind(f): return dict(path=f.name,sha256=hashlib.sha256(f.read_bytes()).hexdigest())
+    ext = tmp_path/'extension.json'
+    ext.write_text(json.dumps(dict(decision='approve_one_calibrated_image_retry',
+        work_item='image-three',max_calls=1,max_request_usd=.48,
+        source=bind(source),ledger_path='out/budget.jsonl')))
+    plan.update(extension=bind(ext),correction_of=bind(review))
+    result = p.generate(plan)
+    assert result['estimated_credits']==48 and len(calls)==1
+    with pytest.raises(RunwayError, match='Already claimed'):
+        p.generate(plan)
+    assert len(calls)==1

@@ -121,13 +121,13 @@ class RunwayEditProvider(RunwayProvider):
 class RunwayImageTrialProvider(RunwayEditProvider):
     """Director450's four-second image-led route, on the same campaign ledger.
 
-    The host guard reserves first. Only two named image attempts may claim this
-    campaign directory. Existing Aleph receipts and unknown charges are retained.
+    The host guard reserves first. Two initial attempts plus Director453's one
+    approval-bound extension share the original campaign and unknown charges.
     """
 
     def generate(self, plan):
         name = plan.get("id")
-        if (name not in {"image-one", "image-two"}
+        if (name not in {"image-one", "image-two", "image-three"}
                 or plan.get("provider") != "runway_api"
                 or plan.get("model") != "gen4.5"
                 or plan.get("duration") != 4
@@ -149,6 +149,23 @@ class RunwayImageTrialProvider(RunwayEditProvider):
             review = pk.read_json(self.root, plan["correction_of"]["path"])
             if review.get("status") != "REJECTED" or not review.get("findings"):
                 raise RunwayError("Correction requires explicit failed-evidence review")
+        if name == "image-three":
+            ext_binding = plan.get("extension")
+            if not isinstance(ext_binding, dict):
+                raise RunwayError("Third image request needs an explicit single-call extension")
+            binding(self.root, ext_binding)
+            ext = pk.read_json(self.root, ext_binding["path"])
+            binding(self.root, ext["source"])
+            if (ext.get("decision") != "approve_one_calibrated_image_retry"
+                    or ext.get("work_item") != name or ext.get("max_calls") != 1
+                    or ext.get("max_request_usd") != .48
+                    or plan.get("max_request_usd") != .48
+                    or (self.root/ext["ledger_path"]).resolve() != self.output/"budget.jsonl"):
+                raise RunwayError("Extension does not match this fixed campaign/request")
+            binding(self.root, plan["correction_of"])
+            review = pk.read_json(self.root, plan["correction_of"]["path"])
+            if review.get("director_verdict") != "450VIDEO_REJECTED":
+                raise RunwayError("Third request must retain actual Director rejection")
         _, uri = self._media(plan["image"], "image/png")
         if len(uri) > 2_500_000:
             # Gen4.5 documented2MB unencoded PNG envelope, unlike Aleph5MBURI.
