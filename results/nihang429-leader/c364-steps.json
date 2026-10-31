@@ -1,0 +1,143 @@
+[
+  {
+    "id": "static440",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440"
+    ],
+    "acceptance": "Transferred hand pose/source evidence only; elbow90degree/right hand/whole leader/Director AV remain pending.",
+    "native_recipe": {
+      "path": "results/nihang440-grip/c364-static440-recipe.json",
+      "sha256": "618d1d0f739c314ef9b3cec0b8790d815b65f762adf4e1c03558f31c2f436abc"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader429-c362-target439/scene.blend",
+      "sha256": "aeff215c17d04101a6e97dfcfbef4538fb899e390cc8a5102c7b0cdf3f161842"
+    }
+  },
+  {
+    "id": "source440",
+    "kind": "proof",
+    "depends_on": [
+      "static440"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440"
+    ],
+    "acceptance": "Transferred hand pose/source evidence only; elbow90degree/right hand/whole leader/Director AV remain pending.",
+    "native_recipe": {
+      "path": "results/nihang440-grip/c364-source440-recipe.json",
+      "sha256": "618d1d0f739c314ef9b3cec0b8790d815b65f762adf4e1c03558f31c2f436abc"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader429-c363-transfer440/scene.blend",
+      "sha256": "7c6bc2cbedd2282ed6e0a818ad118a3a8c69426422ad19caa8ab94d9ec9fc702"
+    }
+  },
+  {
+    "id": "contact440",
+    "kind": "proof",
+    "depends_on": [
+      "source440"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440"
+    ],
+    "acceptance": "Transferred hand pose/source evidence only; elbow90degree/right hand/whole leader/Director AV remain pending.",
+    "native_recipe": {
+      "path": "results/nihang440-grip/c364-contact440-recipe.json",
+      "sha256": "5994171f41a0212990ad8ff448cef7169c1135a4aecc6e79c19a74786935459d"
+    }
+  },
+  {
+    "id": "edge440",
+    "kind": "proof",
+    "depends_on": [
+      "source440"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440"
+    ],
+    "acceptance": "Transferred hand pose/source evidence only; elbow90degree/right hand/whole leader/Director AV remain pending.",
+    "native_recipe": {
+      "path": "results/nihang440-grip/c364-edge440-recipe.json",
+      "sha256": "e5265ad75c269cd85b0237eec96eaaf814716127f46baca35ed26a75419d7568"
+    }
+  },
+  {
+    "id": "chain440",
+    "kind": "proof",
+    "depends_on": [
+      "source440"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440"
+    ],
+    "acceptance": "Transferred hand pose/source evidence only; elbow90degree/right hand/whole leader/Director AV remain pending.",
+    "native_recipe": {
+      "path": "results/nihang440-grip/c364-chain440-recipe.json",
+      "sha256": "b2715a9993ee945aa964d5ab42540fef68e7e2cf5339879994443d28202d50df"
+    }
+  },
+  {
+    "id": "phase440",
+    "kind": "proof",
+    "depends_on": [
+      "source440",
+      "contact440",
+      "edge440",
+      "chain440"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440"
+    ],
+    "acceptance": "Transferred hand pose/source evidence only; elbow90degree/right hand/whole leader/Director AV remain pending.",
+    "native_recipe": {
+      "path": "results/nihang440-grip/c364-phase440-recipe.json",
+      "sha256": "934681154b5fdeed206035a43a445ee57335d4833ee43a4db22a36f3f63cb3dd"
+    }
+  }
+]

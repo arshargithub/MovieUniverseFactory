@@ -1,0 +1,3 @@
+#363 technical evidence failure,364 remedy
+
+Actual363contact303/333/350/367inspected: grouped inward digits and opposed thumb remain consistent on shaft, with connected cuff/wrist. Numerical140frame preservation and six skin samples pass. Edge diagnostic failed source-persistence because its recipe selected303while source is saved333; snapshots explicitly record333versus303. This is a control recipe mistake, not evidence of new authored anatomy drift. Retain its failed native record and charge363; no replay/free retry. New364read-only evidence uses selected333andincludes333in each frame set. Saved363transfer native remains transport-reviewed only until revealing controls complete.

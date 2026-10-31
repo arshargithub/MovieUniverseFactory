@@ -1,0 +1,60 @@
+{
+  "status": "AWAITING_DIRECTOR_AV",
+  "owner": "director",
+  "scope": "Only corrected spear-grip at actual action speed; diagnostic close camera, not a proposed film shot or whole leader delivery.",
+  "candidate": {
+    "clip": {
+      "path": "results/nihang440-grip/grip-24fps.mp4",
+      "sha256": "eecbcbcb83e5e7fa4a8c04bf4c52e46c86381e11ccf1bb03ac4f9eec059e807f"
+    },
+    "native": {
+      "path": ".runtime/factory-native/leader429-c365-preview_source440/scene.blend",
+      "sha256": "94eb1dc300b5fc94609845c910d3f90d359c86da977320223731b0cd49fc4547"
+    },
+    "manifest": {
+      "path": "results/nihang440-grip/PREVIEW_MANIFEST.json",
+      "sha256": "6bd011755818057ca2647da886356a03a4c8396caac49759d218d8311544fe23"
+    }
+  },
+  "agent_checks": {
+    "static_source_form": "PASS scoped362",
+    "sampled_moving_poses": "PASS scoped364",
+    "all_native_preview_frame_regions": "PASS inspected",
+    "source_persistence": "PASS",
+    "encoding_frame_order_count_rate_decode": "PASS",
+    "continuous_AV": "NOT_RUN pending Director"
+  },
+  "pending_human_judgments": [
+    "Does the spear-hand clasp remain believable during actual-speed playback?"
+  ],
+  "open_visible_defects": [],
+  "outside_scope_known_unresolved": [
+    {
+      "item": "Raised spear elbow target",
+      "status": "PENDING90degreeDirector440",
+      "evidence": {
+        "path": "results/nihang440-grip/ELBOW_PENDING.json",
+        "sha256": "1aaf88267409f67478aa7e332a6f28ee5cac4e8117018f9fa29687a3b56efe14"
+      }
+    },
+    {
+      "item": "Opposite rein hand",
+      "status": "FAIL_UNRESOLVED",
+      "evidence": {
+        "path": "results/nihang429-leader/m3-source-right340.jpg",
+        "sha256": "551b13540e1f8c795df973cb32605795b488d6bed24d5fcf9e648223f11ba029"
+      }
+    },
+    {
+      "item": "Whole leader appearance/performance/flag",
+      "status": "NOT_QUALIFIED; prior failures retained"
+    }
+  ],
+  "technical_limits": [
+    "Radial vertex contact approximation and six skin samples, not exact collision-volume certification",
+    "Diagnostic320square4sampleCPUprofile; no release-profile or general rig promotion",
+    "Strict legacy307delivery/replay remains unchanged; this is313manual scoped review, not a successful strict deliver receipt"
+  ],
+  "production_approved": false,
+  "remaining_scope_authority": "One unused440cycle; original task/history/375ceiling unchanged. No automatic budget reset or new resources."
+}

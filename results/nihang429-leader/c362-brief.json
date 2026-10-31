@@ -367,7 +367,7 @@
     "version": 1
   },
   "intent": "HL2b: credible coupled spear grasp, correcting thumb/palm/finger contact and preserving natural arm support.",
-  "knowledge_digest": "6ccfeeddeb877fa806e1ae493a3e4447d11d9cd987c61fae9e2fc7856db675a7",
+  "knowledge_digest": "a8978b8db8ac34503999e927c39e279b2323a9d8ed0e23724c760b0543681d90",
   "knowledge_mapping": {
     "anatomy": {
       "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
@@ -733,7 +733,7 @@
       ]
     }
   },
-  "knowledge_task": "results/nihang439-grasp/c362-handoff-knowledge-task.json",
+  "knowledge_task": "results/nihang440-grip/c362-knowledge-task.json",
   "offline_only": false,
   "open_decisions": [],
   "production_contract397": {
@@ -2996,6 +2996,18 @@
     "results/nihang439-grasp/c362-handoff-knowledge-task.json": {
       "path": "results/nihang439-grasp/c362-handoff-knowledge-task.json",
       "sha256": "ffc0d71a5f0cc7a37d2ed80beb1691c2ead3f36d83ba1018ecc29855d3b4579e"
+    },
+    "results/nihang440-grip/DIRECTOR.md": {
+      "path": "results/nihang440-grip/DIRECTOR.md",
+      "sha256": "7416c7512566d835f6c998743386ac7e1d8be5bf4265ef6c45bc0a77070bbf04"
+    },
+    "results/nihang440-grip/SCOPE.md": {
+      "path": "results/nihang440-grip/SCOPE.md",
+      "sha256": "0f342b76d743bef642f28c0d4b47666b0063b93d18f2ea800bbe7d3fb6b200ff"
+    },
+    "results/nihang440-grip/c362-knowledge-task.json": {
+      "path": "results/nihang440-grip/c362-knowledge-task.json",
+      "sha256": "cc9e363d3456429c9f1fa23a9f679c00c34ed04951c92f3b4654866faa0c09db"
     }
   },
   "strategy": "Positive native-rest static whole grasp first: explicit inward finger flexion/adduction and thumb-base opposition, actual revealing skin and shaft views; collision only veto. Transfer only after static form qualifies.",

@@ -1,0 +1,51 @@
+{
+  "id": "leader429-c363-edge440",
+  "task": "sikh335-supporting-appearance",
+  "step": "edge440",
+  "cycle": 363,
+  "fingerprint": "d16795040ee42572d269ff592369012337b5efb06b94b539e7d477267e5b4c56",
+  "parent": {
+    "path": ".runtime/factory-native/leader429-c363-transfer440/scene.blend",
+    "sha256": "7c6bc2cbedd2282ed6e0a818ad118a3a8c69426422ad19caa8ab94d9ec9fc702"
+  },
+  "job_digest": "105bcf925c7b33db591e101bb78bd25356d806fa3a2c3e1ad6cb99a46f803b4b",
+  "handler_digest": "cbf799eb3b3d55902d9a5dc93005cd4eb3aafa643695d16ef6eea6734cacd189",
+  "status": "FAILED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader429-c363-edge440/snapshot.json",
+      "sha256": "c55d1e8f106639af99cce570fd727c625c9adee5664b4c78f299569c592e8dc8"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader429-c363-edge440/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader429-c363-edge440/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/leader429-c363-edge440/frame.png",
+      "sha256": "02511ec2810c6870d6a60b9dcea3158947699380dc1400626ff77ab0f4f8aca1"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/leader429-c363-edge440/frames.json",
+      "sha256": "c95dec19795a7afcf3cfbe2a6c6335212ca82d05e3e31b17c7993d9ad8459faf"
+    },
+    "frame_303": {
+      "path": ".runtime/factory-native/leader429-c363-edge440/frame.png",
+      "sha256": "02511ec2810c6870d6a60b9dcea3158947699380dc1400626ff77ab0f4f8aca1"
+    },
+    "frame_350": {
+      "path": ".runtime/factory-native/leader429-c363-edge440/frame-0350.png",
+      "sha256": "c32e5dc9614a65665a4eed019b74ad506ea2e0a21198b846efc71d8834074e64"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/nihang440-grip/c363-edge440-recipe-v2.json",
+    "sha256": "c40551b015c89d776c83612ea8e6b661ed19e9b4b10e71a2228adb74b26ce24a"
+  },
+  "error": "Blocked: NATIVE_SELECTED_STATE_DRIFT"
+}

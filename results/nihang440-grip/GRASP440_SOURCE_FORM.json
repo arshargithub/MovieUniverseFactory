@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "guard": "GRASP440_SOURCE_FORM",
+  "definition": {
+    "form": 1e-05
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grasp440.py",
+    "sha256": "b383256f5ecd57594506cfa244faf0635172567c5bf0fa3db1f7321b978933d5"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "2cd82a428720ea49f6896971fb78405452a3a8e90c944e430a693bf163c1efac"
+  },
+  "checks": {
+    "closed_exact_source": true,
+    "qualified_native_input_required": true,
+    "both_critical_contracts_required": true,
+    "guard_definition_bound": true,
+    "original_base_bake_unchanged": true
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/grip440-transfer-qualified/stdout.log",
+    "sha256": "1b1d72d26f023a09b12277f0b21dc72e366a88d11d2ff6e22a3058cd811804bb"
+  },
+  "limits": "Software admission and evidence controls only; actual transfer/source restore/contact not yet run."
+}
