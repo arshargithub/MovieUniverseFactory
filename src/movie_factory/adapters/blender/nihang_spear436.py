@@ -3,6 +3,11 @@ import importlib.util,json,math,time
 from pathlib import Path
 import numpy as np
 BOUNDS=[(-.04,.015),(-.035,.015)]+[(.6,1.6),(.25,1.65),(.05,1.)]*4+[(.35,.95)]
+GUARD_DEFINITION={'pose':1e-5,'frozen':1e-5,'pole':1e-5,'horse':0}
+
+def failure_tools():
+    spec=importlib.util.spec_from_file_location('mf_failure438',Path(__file__).parents[2]/'failure_recovery438.py')
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module
 
 def validate(e):
     if set(e)!={'kind','target','seed'} or e['kind']!='mounted_spear436_skinfit' or e['target']!='mounted leader':raise ValueError('SPEAR436_FIELDS')
@@ -16,6 +21,7 @@ def load(name):
 
 def run(bpy,out,edit):
     validate(edit)
+    failure=failure_tools();context=failure.native_context(out,__file__)
     scene=load('nihang_support').select_production_scene(bpy);rig=bpy.data.objects['MF coherent Nihang rig'];body=bpy.data.objects['MF coherent Nihang body'];horse=bpy.data.objects['horse.rig'];pole=bpy.data.objects['LEADER spear world contact owner'];shaft=bpy.data.objects['leader spear shaft'];bones=rig.data.bones;names=list(bones.keys());frames=list(range(252,392));hand_names=[n for n in names if n.endswith('.L') and n.startswith(('wrist','finger','metacarpal'))];changed=['upperarm01.L','upperarm02.L','lowerarm01.L','lowerarm02.L']+hand_names;support=load('nihang_support');align=load('nihang_spear434');fk=load('nihang_spear435');replace=load('nihang_plant431').replace_curves
     if rig.get('spear436_fit'):raise ValueError('SPEAR436_REAPPLY')
     across=(bones['finger2-1.L'].head_local-bones['finger5-1.L'].head_local).normalized();long=(bones['finger3-1.L'].head_local-bones['wrist.L'].head_local).normalized();palm=-across.cross(long).normalized()
@@ -69,6 +75,10 @@ def run(bpy,out,edit):
                 for direction in [-1,1]:
                     trial=best.copy();trial[i]=np.clip(trial[i]+direction*step[i],*BOUNDS[i]);score,row=evaluate(trial)
                     if score<best_score:best,best_score,best_row=trial,score,row
+    # A rejected bake must not erase the final actual numeric fit or search history.
+    checkpoint=out/'skin436-checkpoint.json'
+    failure.atomic_json(checkpoint,dict(schema=1,qualified=False,context=context,phase='fit_complete_before_bake',
+        parameters=parameters(best),vector=list(map(float,best)),score=float(best_score),history=history))
     desired={};pose_records=[]
     for f in frames:
         desired[f],pose=fk.pose_matrices(saved[f]['bones'],bones,parameters(best),support,align);pose_records.append(dict(frame=f,**pose))
@@ -80,13 +90,27 @@ def run(bpy,out,edit):
             previous=q.copy();values.append((loc,q,scale))
         rig.pose.bones[n].rotation_mode='QUATERNION';prefix=rig.pose.bones[n].path_from_id()+'.'
         for i,prop in enumerate(('location','rotation_quaternion','scale')):replace(rig,prefix+prop,[r[i] for r in values],frames,bpy)
-    error=0.;frozen=0.;pole_error=0.
+    error=0.;frozen=0.;pole_error=0.;worst=dict(pose=None,frozen=None,pole=None)
     for f in frames:
         scene.frame_set(f);bpy.context.view_layer.update()
-        if sig()!=saved[f]['horse']:raise ValueError('SPEAR436_HORSE_CHANGED')
+        if sig()!=saved[f]['horse']:
+            import hashlib
+            failure.write_guard(out,context,'SPEAR436_PRESERVATION','post_bake',dict(horse=dict(value=1,threshold=0,
+                frame=f,entity='horse.rig',space='exact float32 matrix signature',
+                expected=hashlib.sha256(saved[f]['horse']).hexdigest(),actual=hashlib.sha256(sig()).hexdigest())))
+            raise ValueError('SPEAR436_HORSE_CHANGED')
         for n in names:
             m=rig.pose.bones[n].matrix;error=max(error,max(abs(m[i][j]-desired[f][n][i][j]) for i in range(4) for j in range(4)))
+            worst['pose']=failure.maximum(worst['pose'],failure.matrix_error(m,desired[f][n],f,n))
             if n not in changed:frozen=max(frozen,max(abs(m[i][j]-saved[f]['bones'][n][i][j]) for i in range(4) for j in range(4)))
+            if n not in changed:worst['frozen']=failure.maximum(worst['frozen'],failure.matrix_error(m,saved[f]['bones'][n],f,n))
         pole_error=max(pole_error,max(abs(pole.matrix_world[i][j]-saved[f]['pole'][i][j]) for i in range(4) for j in range(4)))
+        worst['pole']=failure.maximum(worst['pole'],failure.matrix_error(pole.matrix_world,saved[f]['pole'],f,pole.name))
+    metrics={k:dict(v,threshold=GUARD_DEFINITION[k],space='native matrix entries, original maximum-absolute-entry guard') for k,v in worst.items()}
+    import hashlib
+    metrics['horse']=dict(value=0,threshold=0,frame=frames[-1],entity='horse.rig',space='exact float32 signatures across140frames',
+        expected=hashlib.sha256(saved[frames[-1]]['horse']).hexdigest(),actual=hashlib.sha256(sig()).hexdigest())
+    failure.write_guard(out,context,'SPEAR436_PRESERVATION','post_bake',metrics,
+        checkpoint=dict(path=checkpoint.name,sha256=__import__('hashlib').sha256(checkpoint.read_bytes()).hexdigest()))
     if max(error,frozen,pole_error)>1e-5:raise ValueError('SPEAR436_PRESERVATION')
     rig['spear436_fit']=1;scene.frame_set(333);bpy.context.view_layer.update();load('nihang_hand433').run(bpy,out,dict(kind='mounted_hand433_control',target='mounted leader',state='inspect',side='BOTH'));report=dict(scope='Actual-skin numeric fit candidate. Direction/joint/thumb/reference/context/phase review still required; no artistic or whole-grasp acceptance.',source_spear_radius=radius,search=dict(evaluations=len(history),fixed_sweeps=8,history=history,best=best_row),parameters=parameters(best),frames=pose_records,max_pose_error=error,max_frozen_error=frozen,max_pole_error=pole_error,changed_bones=changed);(out/'skin436.json').write_text(json.dumps(report,indent=2)+'\n');return dict(report='skin436.json',surface_report='hand433.json',scope=report['scope'])

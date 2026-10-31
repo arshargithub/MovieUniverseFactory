@@ -29,7 +29,9 @@ def timeout_limit(recipe):
 
 def engine_digest():
     folder = Path(__file__).parent / 'adapters/blender'
-    return pk.digest({str(p.relative_to(folder)): pk.file_hash(p) for p in sorted(folder.glob('*.py'))})
+    files={str(p.relative_to(folder)): pk.file_hash(p) for p in sorted(folder.glob('*.py'))}
+    files['shared/failure_recovery438.py']=pk.file_hash(Path(__file__).with_name('failure_recovery438.py'))
+    return pk.digest(files)
 
 
 def check_capability(capability, job):
@@ -38,6 +40,8 @@ def check_capability(capability, job):
     require(not entry['used'] and entry['digest'] == pk.digest(job), 'NATIVE_CAPABILITY_REPLAY_OR_SUBSTITUTION')
     entry['controller']._fresh(entry['state'])
     current = entry['controller'].state(entry['state']['task'])
+    from .failure_recovery438 import validate_policy
+    validate_policy(entry['controller'].root,current['brief'])
     with closing(entry['controller'].connect()) as con:
         from . import production_governance as gov
         gov.guard(con,current,allow_existing=True,root=entry['controller'].root)
@@ -53,6 +57,9 @@ def check_capability(capability, job):
 class Bridge:
     def __init__(self, controller):
         self.c = controller
+        from .failure_recovery438 import install
+        with closing(controller.connect()) as con:
+            install(con)
         with closing(controller.connect()) as con:
             con.executescript('''
                 CREATE TABLE IF NOT EXISTS native_runs (
@@ -141,6 +148,9 @@ class Bridge:
             if dep in previous:
                 prior_reviews[dep] = self.review(previous[dep]['id'])
         pc.native_operation(self.c.root, state, step, recipe_data, previous, prior_reviews, parent=parent)
+        from .failure_recovery438 import native_admission
+        with closing(self.c.connect()) as con:
+            native_admission(self.c.root,con,state,step,recipe_data or {})
         from . import work_units
         work_units.native(state, recipe_data)
         require(step not in previous, 'NATIVE_STEP_ALREADY_ATTEMPTED_REPLAN_REQUIRED')
@@ -179,6 +189,7 @@ class Bridge:
             require(False, 'NATIVE_ADMISSION_CHANGED')
         with self.c.transaction() as con:
             current = self.c._state(con,task)
+            native_admission(self.c.root,con,current,step,recipe_data or {},record_id=run_id)
             retro.guard(con,current)
             retro.check_proofs(self.c.root,con,current)
             retro_sequence = retro.snapshot(con,task)['sequence']

@@ -88,6 +88,12 @@ def replay(history, base=None):
         elif k == 'task_profile':
             s['tasks'][d['task']]['profile'] = d['profile']
             s['tasks'][d['task']]['profile_authority'] = d['authority']
+        elif k == 'feature_scope438':
+            task=s['tasks'][d['task']]
+            task.setdefault('scope_history438',[]).append(dict(features=task['features'],
+                historical_age=task['historical_age'],authority=task['authority']))
+            task.update(features=d['features'],historical_age=d['historical_floor'],
+                        scope438=dict(d,recorded_sequence=e['seq']))
         elif k == 'milestone':
             s['nodes'][d['node']]['completion_proofs'] = d['proofs']
         elif k == 'effect':
@@ -235,6 +241,11 @@ def task_progress(s, task):
     capability=next(n for n in ancestors(s,t['node']) if s['nodes'][n]['kind']=='capability')
     peers={k:v for k,v in s['tasks'].items() if capability in ancestors(s,v['node'])}
     lineage_cycles=[v for v in s['cycles'].values() if v['task'] in peers]
+    # Projection only: original cycles, charges, proofs and old feature labels stay immutable.
+    scope=t.get('scope438')
+    if scope:
+        lineage_cycles=[dict(v,features=scope['cycle_features'][v['id']])
+                        if v['id'] in scope['cycle_features'] else v for v in lineage_cycles]
     ages = {f:max(x['historical_age'].get(f,0) for x in peers.values()) for f in t['features']}
     result_ages = dict(ages)
     proof_stamps={}
@@ -285,6 +296,38 @@ def task_progress(s, task):
                 blocked_features=[f for f, n in ages.items() if n >= t['profile']['stop_after']],
                 proof_stamps=proof_stamps,investment_review_required=due,
                 scope_review_required=any(n >= 2 for n in failures.values()))
+
+
+def reconcile_feature_scope(root, con, state, ident, data):
+    """Explicit human-backed scope projection; never an allowance/proof reset."""
+    rc.binding(root,data['authority']);approval=pk.read_json(root,data['authority']['path'])
+    need(approval.get('decision')=='approve_feature_scope_reconciliation' and
+         approval.get('assignment')==data['assignment'],'SCOPE438_EXACT_APPROVAL')
+    rc.binding(root,approval['human_source'])
+    a=data['assignment'];s=snapshot(con);task=s['tasks'][state['task']]
+    need(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'ACTIVE_JOB')
+    need(a['task']==state['task'] and a['governance_digest']==pk.digest(s),'SCOPE438_STALE')
+    need(a['old_features']==task['features'] and a['features'] and
+         len(set(a['features']))==len(a['features']),'SCOPE438_FEATURES')
+    capability=next(n for n in ancestors(s,task['node']) if s['nodes'][n]['kind']=='capability')
+    peers={k for k,v in s['tasks'].items() if capability in ancestors(s,v['node'])}
+    cycles={k:v for k,v in s['cycles'].items() if v['task'] in peers}
+    need(set(a['cycle_features'])==set(cycles) and set(a['cycle_evidence'])==set(cycles),
+         'SCOPE438_COMPLETE_HISTORY_REQUIRED')
+    for k,features in a['cycle_features'].items():
+        need(isinstance(features,list) and set(features)<=set(a['features']),'SCOPE438_CYCLE_FEATURES')
+        item=a['cycle_evidence'][k]
+        need(item.get('reason') and item.get('binding'),'SCOPE438_CYCLE_EVIDENCE')
+        rc.binding(root,item['binding'])
+    need(set(a['historical_floor'])==set(a['features']) and
+         all(integer(x) for x in a['historical_floor'].values()),'SCOPE438_HISTORY_FLOOR')
+    need(a.get('unknowns') and a.get('protected_domains') and a.get('scope_reason'),
+         'SCOPE438_LIMITATIONS_REQUIRED')
+    need(a['conservation']==dict(original_limit=state['max_corrections'],
+         remaining_allocation=task['remaining_allocation'],cycles_digest=pk.digest(s['cycles']),
+         proofs_digest=pk.digest(s['proofs']),retirements_digest=pk.digest(s['retirements'])),
+         'SCOPE438_CONSERVATION')
+    return append(con,ident,'feature_scope438',dict(a,authority=data['authority']))
 
 
 def guard(con, state, *, operation='construction', allow_existing=False, recipe_digest=None, root=None, recipe_binding=None):

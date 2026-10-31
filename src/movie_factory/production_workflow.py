@@ -1058,7 +1058,8 @@ class Controller:
         """
         from . import production_governance as gov
         require(action in {'node', 'migrate', 'scope_review', 'retire', 'invalidate',
-                           'exception', 'rebind', 'allocation', 'task_allocation', 'profile', 'milestone'}, 'GOV397_ACTION')
+                           'exception', 'rebind', 'allocation', 'task_allocation', 'profile', 'milestone',
+                           'feature_scope438'}, 'GOV397_ACTION')
         with self.transaction() as con:
             state = self._public(self._state(con, task))
             request_digest=pk.digest(dict(task=task,action=action,data=data))
@@ -1077,6 +1078,7 @@ class Controller:
             elif action == 'task_allocation': gov.amend_task_allocation(self.root, con, state, event_id, data)
             elif action == 'profile': gov.amend_profile(self.root, con, state, event_id, data)
             elif action == 'milestone': gov.milestone(self.root, con, event_id, data)
+            elif action == 'feature_scope438': gov.reconcile_feature_scope(self.root,con,state,event_id,data)
             else:
                 rc.binding(self.root, data['authority'])
                 require(nonempty(data.get('reason')), 'GOV397_INVALIDATION_REASON')
@@ -1090,6 +1092,45 @@ class Controller:
         with closing(self.connect()) as con:
             s = gov.snapshot(con, full=full)
         return gov.task_progress(s, task)
+
+    def handoff438(self, task, reason, evidence, event_id, *, independent_actions=()):
+        """Supported-interface check plus a required procedural chat receipt.
+
+        It cannot intercept arbitrary assistant messages or infer artistic truth.
+        """
+        from .failure_recovery438 import handoff
+        from . import production_governance as gov
+        from .native_admission import Bridge
+        for item in evidence.values(): rc.binding(self.root,item)
+        state=self.state(task);bridge=Bridge(self);runs=bridge.runs(state)
+        progress=self.governance_status(task)
+        pending=list(independent_actions)
+        if progress['remaining'] and not progress['blocked_features'] and not progress['retirement']:
+            for step in state.get('planning_artifacts',{}).get('STRATEGIZING',{}).get('steps',[]):
+                if step['id'] in runs:continue
+                if all(d in runs and (bridge.review(runs[d]['id']) or {}).get('verdict')=='PASS'
+                       for d in step['depends_on']):pending.append(step['id'])
+        complete=state['stage']=='COMPLETE'
+        director_av=state['stage'] in {'READY_FOR_DIRECTOR','READY_FOR_DIRECTOR_AV'}
+        if reason in {'director_review','material_decision'}:
+            proposals=[pk.read_json(self.root,b['path']) for b in evidence.values() if b['path'].endswith('.json')]
+            if reason=='director_review':
+                director_av=director_av or any(x.get('status')=='AWAITING_DIRECTOR_AV' and
+                    not x.get('open_visible_defects',[]) and x.get('candidate') for x in proposals)
+            else:
+                require(any(x.get('owner')=='director' and x.get('consequence') and
+                    len(x.get('alternatives',[]))>=2 and x.get('recommendation') for x in proposals),
+                    'HANDOFF438_MATERIAL_DECISION_EVIDENCE')
+        result=handoff(reason,progress,evidence=evidence,internal_actions=pending,
+                       complete=complete,director_av=director_av)
+        result.update(task=task,cycle=state['cycle'],progress=progress)
+        with self.transaction() as con:
+            con.execute('CREATE TABLE IF NOT EXISTS handoff_receipts438 (id TEXT PRIMARY KEY,payload TEXT NOT NULL)')
+            encoded=json.dumps(result,sort_keys=True)
+            old=con.execute('SELECT payload FROM handoff_receipts438 WHERE id=?',(event_id,)).fetchone()
+            require(not old or old[0]==encoded,'HANDOFF438_ID_CONFLICT')
+            if not old:con.execute('INSERT INTO handoff_receipts438 VALUES(?,?)',(event_id,encoded))
+        return result
 
     def production_scorecard(self, *, window=10):
         """Read-only canonical investment + explicitly captured operating data."""

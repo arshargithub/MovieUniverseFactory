@@ -18,7 +18,8 @@ def test_music_not_loaded_with_hand_anatomy_rule():
 
 def test_prior_source_snapshots_unchanged():
  old=json.loads((ROOT/'results/nihang431-grip/source-pins.before.json').read_text());new=json.loads((ROOT/pk.PINS).read_text())
- assert all(new['sources'][k]==v for k,v in old['sources'].items())
+ assert all(new['sources'][k]==v for k,v in old['sources'].items() if k!='governance397')
+ assert new['sources']['governance397']['sha256']==pk.file_hash(ROOT/'docs/knowledge/GOVERNANCE_WORKFLOW_397.md')
  assert new['sources']['visual431']['sha256']==pk.file_hash(ROOT/'docs/knowledge/VISUAL_REVIEW_LIMITS_431.md')
 
 

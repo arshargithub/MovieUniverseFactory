@@ -92,6 +92,8 @@ def validate(root, brief, steps=None, *, required=False):
     d = brief.get('production_contract397')
     need(d is not None or not required, 'STAGE_CONTRACT_REQUIRED')
     if d is None: return None
+    from .failure_recovery438 import validate_policy
+    validate_policy(root, brief)
     need(d.get('version') == 1 and text(d.get('family')) and text(d.get('capability')),
          'CONTRACT_VERSION_LINEAGE')
     criteria = rc.unique(d.get('criteria', []))
