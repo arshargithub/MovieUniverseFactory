@@ -1,0 +1,39 @@
+{
+  "observed_utc": "2026-10-31T20:18:37.873003+00:00",
+  "api_credits": 645,
+  "usd_per_api_credit": 0.01,
+  "api_balance_usd": 6.45,
+  "api_aleph2_tier_limits": {
+    "maxConcurrentGenerations": 1,
+    "maxDailyGenerations": 50
+  },
+  "web_workspace": {
+    "plan": "Free",
+    "credits": 500,
+    "video_models_available": false
+  },
+  "price": {
+    "model": "aleph2",
+    "credits_per_second": 28,
+    "minimum_per_output": 56,
+    "format": "standard MP4; excludes optional format/upscale/image costs",
+    "source": "https://docs.dev.runwayml.com/guides/pricing/"
+  },
+  "scenarios": [
+    {
+      "outputs": 5,
+      "seconds_per_output": 4,
+      "total_credits": 560,
+      "remaining": 85,
+      "sufficient": true
+    },
+    {
+      "outputs": 5,
+      "seconds_per_output": 5,
+      "total_credits": 700,
+      "shortfall": 55,
+      "sufficient": false
+    }
+  ],
+  "scope": "Funds check only: no generation, spending authorization, reservations, top-up or subscription. API model tier listing is not an executed editing/export qualification. Exact complete shot durations still to be selected; do not trim action merely to fit funds."
+}
