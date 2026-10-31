@@ -25,8 +25,10 @@ def validate(brief):
     if discipline=='appearance':
         proof=unit.get('appearance_proof',{})
         poses,views=proof.get('poses'),proof.get('views')
-        source_only = (unit.get('phase') == 'source_form' and
-                       brief.get('production_contract397', {}).get('scope', {}).get('current_child') == 'source_form')
+        scope = brief.get('production_contract397', {}).get('scope', {})
+        current = next((x for x in scope.get('children', []) if x.get('id') == scope.get('current_child')), {})
+        source_only = (unit.get('phase') == scope.get('current_child') and
+                       (unit.get('phase') == 'source_form' or current.get('proof_kind') == 'target_form'))
         if source_only:
             contract = brief['production_contract397']
             require(all(not ({'pose_form','continuous','finish'} & set(op.get('produces',[])))
