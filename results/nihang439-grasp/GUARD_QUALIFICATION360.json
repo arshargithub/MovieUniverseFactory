@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "guard": "GRASP439_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "pole": 1e-05,
+    "horse": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grasp439.py",
+    "sha256": "915f8d76ae72b289f4b84e221a906631c75cc02fa4900deb6f833f96b550c9ce"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "abd5b402a82949d2ff00139b03bbc2459c060c8b2ab887f5a87d99243c2e8fee"
+  },
+  "checks": {
+    "closed_parameters": true,
+    "critical_contract_required": true,
+    "guard_source_binding": true,
+    "actual_matrix_diagnostics": true,
+    "achieved_parent_reconstruction": true,
+    "static_not_motion": true,
+    "palm_metric_coordinate_invariant": true,
+    "pose_function_identical": true
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/grasp439-palm-qualified/stdout.log",
+    "sha256": "37deb43dc082151f45fc05957d7a5d627937b5c5f56459494c6e1846fbb5faf1"
+  },
+  "limits": "89softwaretests; new palm/native/visual evidence not yet run."
+}

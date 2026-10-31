@@ -1,0 +1,37 @@
+{
+  "parameters": {
+    "shift": [
+      -0.005,
+      -0.00795
+    ],
+    "angles": [
+      [
+        0.9180623342651026,
+        0.558571099429237,
+        0.6764774750673168
+      ],
+      [
+        1.1347283833765616,
+        0.6186107024103,
+        0.7288540653455988
+      ],
+      [
+        1.1449973564671767,
+        0.4608596765314137,
+        0.7229347199856018
+      ],
+      [
+        0.953737573245764,
+        0.2748109844950517,
+        0.6536634745032375
+      ]
+    ]
+  },
+  "question": "Can one explicit modest enlargement of the seated enclosing arc remove residual0.1\u20131.4mmthreshold excess without reopening a claw?",
+  "hypothesis": "361placement brought thumb/palm within bound but finger cavity remains slightly small. Exact precomputed pad-envelope refinement plus0.5mmseating margin may clear remaining vertices while retaining natural full grasp.",
+  "test": "One exact static target and unchanged numeric/actual revealing checks only; no variants. Observe all digits/palm, then contact/palm/dorsal/edge/whole forearm. Hypothesis not yet tested.",
+  "failure_response": "Reject and stop this exception if any metric/form/support failure. No automatic variant, new cycle grant, relaxed check or native motion propagation.",
+  "scope_rationale": "One bounded static-grasp finishing experiment using existing remaining allowance; cumulative20stop requires Director exception before admission/construction.",
+  "counterexample": "Small envelope widening may open a finger gap or move palm contact past its bound; actual output can still reject it.",
+  "reason": "Planning-only candidate after cumulative20method stop. No new authority inferred from earlier generic20cycle grant; exact construction waits for Director-approved exception."
+}

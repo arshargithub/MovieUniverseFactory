@@ -1,0 +1,78 @@
+{
+  "verdict": "FAIL",
+  "observation": "361actual contact and opposing palm inspected. Fixed intrinsic hand shape retains grouped inward fingers and opposed thumb; unlike355open claw. Seating change brings thumb minimum+0.75mm and palm/web\u22122.45mm within3mmdeep-penetration test. Four fingers remain\u22123.09/\u22123.33/\u22123.85/\u22124.36mm:1/4/9/12deep vertices. Reject whole static grasp; do not relax threshold, qualify motion or propagate. Original numeric reconstruction/frozen/pole/horse checks pass at333only. Cumulative grasp feature age20has reached adopted stop; no new hand construction without exact exception.",
+  "comparison": "Actual positive physical-grip references and355negative. Current full grasp remains outside declared3mmcontact bound; visual improvement is retained without acceptance.",
+  "open_defects": [
+    "Residual four-digit shaft penetration; static grasp unqualified"
+  ],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader429-c361-contact439/snapshot.json",
+      "sha256": "66cf6e0684832dc063d45735f2ab33b26ebe3ec5fb7e734fe0d503d0613ec660"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader429-c361-contact439/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader429-c361-contact439/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/leader429-c361-contact439/frame.png",
+      "sha256": "f10276276a6f820c7c633732f472a23f3d849c276fd79ad6f1248803a0ad3b24"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/leader429-c361-contact439/frames.json",
+      "sha256": "81c75ebbe96c5001a32735d9fca89896fbe396ad559e778f06fb90423a09a216"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/leader429-c361-contact439/frame.png",
+      "sha256": "f10276276a6f820c7c633732f472a23f3d849c276fd79ad6f1248803a0ad3b24"
+    },
+    "skin": {
+      "path": ".runtime/factory-native/leader429-c361-target439/hand433.json",
+      "sha256": "c7d8398057495813d0e5678f4675136da75f00b5a71096c3ddc9756b7807a6f7"
+    },
+    "palm": {
+      "path": ".runtime/factory-native/leader429-c361-target439/grasp439.json",
+      "sha256": "a788499484b15001bc501682744325d7ff62886a586cb083720dd9ea179330c3"
+    }
+  },
+  "run_digest": "059f271e2fad5dd6334883aca3adf4518e3adc838ff67ba7efe3cde4dd9dd3de",
+  "proof_kinds397": [],
+  "cycle_disposition": {
+    "category": "art_rejected",
+    "observation": "361actual contact and opposing palm inspected. Fixed intrinsic hand shape retains grouped inward fingers and opposed thumb; unlike355open claw. Seating change brings thumb minimum+0.75mm and palm/web\u22122.45mm within3mmdeep-penetration test. Four fingers remain\u22123.09/\u22123.33/\u22123.85/\u22124.36mm:1/4/9/12deep vertices. Reject whole static grasp; do not relax threshold, qualify motion or propagate. Original numeric reconstruction/frozen/pole/horse checks pass at333only. Cumulative grasp feature age20has reached adopted stop; no new hand construction without exact exception."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "FAIL",
+      "observation": "Component does not qualify full static grasp. Numeric preservation succeeded separately; no frozen-scene regression."
+    },
+    "geography": {
+      "status": "FAIL",
+      "observation": "Component does not qualify full static grasp. Numeric preservation succeeded separately; no frozen-scene regression."
+    },
+    "bridge": {
+      "status": "FAIL",
+      "observation": "Component does not qualify full static grasp. Numeric preservation succeeded separately; no frozen-scene regression."
+    },
+    "leader": {
+      "status": "FAIL",
+      "observation": "Component does not qualify full static grasp. Numeric preservation succeeded separately; no frozen-scene regression."
+    },
+    "reuse": {
+      "status": "FAIL",
+      "observation": "Component does not qualify full static grasp. Numeric preservation succeeded separately; no frozen-scene regression."
+    },
+    "director_av": {
+      "status": "FAIL",
+      "observation": "Component does not qualify full static grasp. Numeric preservation succeeded separately; no frozen-scene regression."
+    },
+    "performance429": {
+      "status": "FAIL",
+      "observation": "Component does not qualify full static grasp. Numeric preservation succeeded separately; no frozen-scene regression."
+    }
+  }
+}

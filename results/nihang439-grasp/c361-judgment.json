@@ -1,0 +1,35 @@
+{
+  "observation": "361actual contact and opposing palm inspected. Fixed intrinsic hand shape retains grouped inward fingers and opposed thumb; unlike355open claw. Seating change brings thumb minimum+0.75mm and palm/web\u22122.45mm within3mmdeep-penetration test. Four fingers remain\u22123.09/\u22123.33/\u22123.85/\u22124.36mm:1/4/9/12deep vertices. Reject whole static grasp; do not relax threshold, qualify motion or propagate. Original numeric reconstruction/frozen/pole/horse checks pass at333only. Cumulative grasp feature age20has reached adopted stop; no new hand construction without exact exception.",
+  "statuses": {
+    "preservation": "PASS",
+    "leader": "FAIL",
+    "performance429": "FAIL"
+  },
+  "meta": {
+    "__worker__": "PASS",
+    "__requirements__": "FAIL",
+    "__allowance__": "NOT_TESTED"
+  },
+  "evidence": {
+    "contact": {
+      "path": ".runtime/factory-native/leader429-c361-contact439/frame.png",
+      "sha256": "f10276276a6f820c7c633732f472a23f3d849c276fd79ad6f1248803a0ad3b24"
+    },
+    "palm_view": {
+      "path": ".runtime/factory-native/leader429-c361-palm439/frame.png",
+      "sha256": "a061cf588388565a5124feac6f6aa34072f7b22ca07776ba9ced33d18ba95f2b"
+    },
+    "skin": {
+      "path": ".runtime/factory-native/leader429-c361-target439/hand433.json",
+      "sha256": "c7d8398057495813d0e5678f4675136da75f00b5a71096c3ddc9756b7807a6f7"
+    },
+    "palm": {
+      "path": ".runtime/factory-native/leader429-c361-target439/grasp439.json",
+      "sha256": "a788499484b15001bc501682744325d7ff62886a586cb083720dd9ea179330c3"
+    },
+    "guard": {
+      "path": ".runtime/factory-native/leader429-c361-target439/guard-receipt438.json",
+      "sha256": "357ccbc1d4f71d040a90f11d633cf64c9a50276a509bffe4c16d8f6d6f812bc4"
+    }
+  }
+}

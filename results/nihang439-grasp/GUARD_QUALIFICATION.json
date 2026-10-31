@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "guard": "GRASP439_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "pole": 1e-05,
+    "horse": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grasp439.py",
+    "sha256": "6b676246d97fb2f021d74a06b7e1e47a8a13a35277cc5690d40b8b5a8e054401"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "abd5b402a82949d2ff00139b03bbc2459c060c8b2ab887f5a87d99243c2e8fee"
+  },
+  "checks": {
+    "closed_parameters": true,
+    "critical_contract_required": true,
+    "guard_source_binding": true,
+    "storage_failure_explicit": true,
+    "actual_matrix_diagnostics": true,
+    "achieved_parent_reconstruction": true,
+    "static_not_temporal_pass": true
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/grasp439-qualified-handler/stdout.log",
+    "sha256": "230f9736388e238c1390b9d371dad8f19771156184fff03f251cd81dfb38a843"
+  },
+  "limits": "88softwaretests; actual pose/skin/preservation and anatomy still require native evidence."
+}

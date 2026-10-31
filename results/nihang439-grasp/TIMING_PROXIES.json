@@ -1,0 +1,119 @@
+{
+  "scope": "Actual runner/worker duration receipts, not total creative/CPU/GPU time. Within recorded work interval; no additive efficiency claim.",
+  "runs": [
+    {
+      "run": "leader429-c357-target439",
+      "ok": false,
+      "runner_elapsed_seconds": 0.6335149579972494,
+      "worker_total_seconds": null,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c357-target439/runner-status.json",
+        "sha256": "bbdf3eb1cf81a8d61071abb9ec7e2b58836cabc9e03119321eb30a1e6ea7381b"
+      }
+    },
+    {
+      "run": "leader429-c358-target439",
+      "ok": true,
+      "runner_elapsed_seconds": 9.01562825000292,
+      "worker_total_seconds": 8.114178541000001,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c358-target439/runner-status.json",
+        "sha256": "5abad635491ba4e661bbf4b4eb6c1538033e06e317cf6b0427fcdc1941d0a29f"
+      }
+    },
+    {
+      "run": "leader429-c359-contact439",
+      "ok": true,
+      "runner_elapsed_seconds": 25.32423120799649,
+      "worker_total_seconds": 24.255256042000838,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c359-contact439/runner-status.json",
+        "sha256": "8195f38abe105b2b331e68936cecccf0281744f9144edf3df18d3668d9e0e4d6"
+      }
+    },
+    {
+      "run": "leader429-c359-palm439",
+      "ok": true,
+      "runner_elapsed_seconds": 4.492178916996636,
+      "worker_total_seconds": 3.7689269580005202,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c359-palm439/runner-status.json",
+        "sha256": "046e3708d660426d9de6e3882c15b74cf579ad8f3a0c85aea4a2b297b51f8d9e"
+      }
+    },
+    {
+      "run": "leader429-c359-target439",
+      "ok": true,
+      "runner_elapsed_seconds": 8.612725833001605,
+      "worker_total_seconds": 7.87054504200205,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c359-target439/runner-status.json",
+        "sha256": "7dfb6561853d1f3a3ea27fb89e627761029200e5c547217dd16fd4250b47b230"
+      }
+    },
+    {
+      "run": "leader429-c360-contact439",
+      "ok": true,
+      "runner_elapsed_seconds": 25.306431250006426,
+      "worker_total_seconds": 24.169521832998726,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c360-contact439/runner-status.json",
+        "sha256": "91b0a17d36ee020ea05ca471c0823a644e8c1cb2f98fdbdb82be6b66580dc8ac"
+      }
+    },
+    {
+      "run": "leader429-c360-edge439",
+      "ok": true,
+      "runner_elapsed_seconds": 4.585773124999832,
+      "worker_total_seconds": 3.7556952919985633,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c360-edge439/runner-status.json",
+        "sha256": "7be30a709e10da8ad53e178a5d1869b806c02b6b55361da4a0ba5706d8cc79cc"
+      }
+    },
+    {
+      "run": "leader429-c360-target439",
+      "ok": true,
+      "runner_elapsed_seconds": 8.589516375002859,
+      "worker_total_seconds": 7.89825070900406,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c360-target439/runner-status.json",
+        "sha256": "b5da2ec7b1b120a65144f2f089b92770281969e50d5a60c318f1a99171c00a20"
+      }
+    },
+    {
+      "run": "leader429-c361-contact439",
+      "ok": true,
+      "runner_elapsed_seconds": 24.94214508299774,
+      "worker_total_seconds": 23.826973959003226,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c361-contact439/runner-status.json",
+        "sha256": "d03ecf8f8798d3324e56a50dd92c54f63885850cfa64eeb031cdf1145f1826dc"
+      }
+    },
+    {
+      "run": "leader429-c361-palm439",
+      "ok": true,
+      "runner_elapsed_seconds": 4.4472757920011645,
+      "worker_total_seconds": 3.7574286670060246,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c361-palm439/runner-status.json",
+        "sha256": "e51c82bae6ecd2f4a87c071909abc15c1eb32b5bc896284df056f55684e523d5"
+      }
+    },
+    {
+      "run": "leader429-c361-target439",
+      "ok": true,
+      "runner_elapsed_seconds": 8.575516541997786,
+      "worker_total_seconds": 7.88586366600066,
+      "receipt": {
+        "path": ".runtime/factory-native/leader429-c361-target439/runner-status.json",
+        "sha256": "8c2d60e38f7a72ec52c0fa98958e753886c6e5366f90db3fa9100cbaccf1aaf7"
+      }
+    }
+  ],
+  "runner_elapsed_sum": 124.52493733300071,
+  "worker_elapsed_sum": 115.30264070901467,
+  "tokens": null,
+  "capture_gap": "Operating activity started after bootstrap/initial handler preparation; that earlier wall time is not reliably captured."
+}

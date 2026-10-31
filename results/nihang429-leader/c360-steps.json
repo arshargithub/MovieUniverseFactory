@@ -1,0 +1,134 @@
+[
+  {
+    "acceptance": "Static333whole-left-grasp only; palm/dorsal/edge/contact/arm proof. Not motion or complete actor.",
+    "depends_on": [],
+    "id": "target439",
+    "kind": "proof",
+    "native_parent": {
+      "path": ".runtime/factory-native/leader429-c339-m2_source/scene.blend",
+      "sha256": "04becba983c57d7a6696970bfbc20e7499b4a7b53420557db9aa3f1b6f54cab2"
+    },
+    "native_recipe": {
+      "path": "results/nihang439-grasp/c360-target439-recipe.json",
+      "sha256": "70e5f229a6ef0919587b135c6d2de85e09a9e542913d086143a9e4951e8ea8ff"
+    },
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429"
+    ]
+  },
+  {
+    "acceptance": "Static333whole-left-grasp only; palm/dorsal/edge/contact/arm proof. Not motion or complete actor.",
+    "depends_on": [
+      "target439"
+    ],
+    "id": "contact439",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/nihang439-grasp/c360-contact439-recipe.json",
+      "sha256": "cdc9afdc8d28634ad369187272361ea963ba2c62f9fcfe9c04facca8dd0a0934"
+    },
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429"
+    ]
+  },
+  {
+    "acceptance": "Static333whole-left-grasp only; palm/dorsal/edge/contact/arm proof. Not motion or complete actor.",
+    "depends_on": [
+      "target439"
+    ],
+    "id": "palm439",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/nihang439-grasp/c360-palm439-recipe.json",
+      "sha256": "60b61f1f6e87ec67bc4975801bbe7dd280d8fe2d05266e1f2009deb29b9b9bb1"
+    },
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429"
+    ]
+  },
+  {
+    "acceptance": "Static333whole-left-grasp only; palm/dorsal/edge/contact/arm proof. Not motion or complete actor.",
+    "depends_on": [
+      "target439"
+    ],
+    "id": "dorsal439",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/nihang439-grasp/c360-dorsal439-recipe.json",
+      "sha256": "cd98b0f7b6de07b72fed007a67f8bd119ba94ca5d3ff26a96b9b680afadc152d"
+    },
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429"
+    ]
+  },
+  {
+    "acceptance": "Static333whole-left-grasp only; palm/dorsal/edge/contact/arm proof. Not motion or complete actor.",
+    "depends_on": [
+      "target439"
+    ],
+    "id": "edge439",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/nihang439-grasp/c360-edge439-recipe.json",
+      "sha256": "d855771271403387f66a70c980dc37fe6e4e2b5bee8bdb765ea04d9cdf4fe5c0"
+    },
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429"
+    ]
+  },
+  {
+    "acceptance": "Static333whole-left-grasp only; palm/dorsal/edge/contact/arm proof. Not motion or complete actor.",
+    "depends_on": [
+      "target439",
+      "contact439",
+      "palm439",
+      "dorsal439",
+      "edge439"
+    ],
+    "id": "chain439",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/nihang439-grasp/c360-chain439-recipe.json",
+      "sha256": "5635345d291f0571d2b976c0d938c48131442c400b8d11aca091604dad89707e"
+    },
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429"
+    ]
+  }
+]

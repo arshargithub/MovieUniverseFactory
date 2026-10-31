@@ -1,0 +1,9 @@
+"""Technical target availability only; explicitly not hand-form qualification."""
+import json
+from pathlib import Path
+from movie_factory import production_workflow as wf,production_knowledge as pk
+from movie_factory.native_admission import Bridge
+R=Path.cwd();D=R/'results/nihang439-grasp';T='sikh335-supporting-appearance';C=wf.Controller(R,'.runtime/factory-entry.sqlite3');s=C.state(T);B=Bridge(C);run=B.runs(s)['target439'];bind=lambda p:dict(path=p,sha256=pk.file_hash(R/p));folder=Path(run['artifacts']['native']['path']).parent;guard=json.loads((R/folder/'guard-receipt438.json').read_text());assert not guard['failed'];assert all(row['value']<=row['threshold'] for row in guard['metrics'].values());data=json.loads((R/folder/'grasp439.json').read_text());assert data['horse_exact']
+note='Actual numeric reconstruction/frozen/pole/horse checks pass; derivative exists. This PASS is transport availability only. Static hand/contact not qualified: measured shaft intersections must be resolved; planned revealing images are internal diagnosis of positive form before re-alignment, not a ready hand/actor.'
+v=dict(verdict='PASS',observation=note,comparison='Actual unchanged1e-5pose/frozen/pole and exact-horse guards; no comparison of numeric success to artistic readiness.',open_defects=[],evidence={**run['artifacts'], 'guard':bind(str(folder/'guard-receipt438.json')),'shape':bind(str(folder/'grasp439.json')),'skin':bind(str(folder/'hand433.json'))},run_digest=pk.digest(run),proof_kinds397=['transport'],cycle_disposition=dict(category='causal_control_only',observation=note),requirement_outcomes={q['id']:dict(status='PASS' if q['id']=='preservation' else 'NOT_TESTED',observation=note) for q in s['brief']['requirements']})
+B.record_review(T,'target439',v);(D/f'c{s["cycle"]}-transport-review.json').write_text(json.dumps(v,indent=2));print('Target technical availability only; no art/whole-grasp pass.')

@@ -1,0 +1,3 @@
+#439 bounded static-grasp construction review
+
+Whole-hand native-rest FK, explicit four digit flexion/adduction and thumb-base/MCP/IPdirections replace collision-only optimization. Only left hand/support poses in a derivative; no mesh/weights/prop/horse/tail/camera edits, external scripts or optimization loops. Static333first; transfer252..391is a separately planned phase, never automatically inferred from static form. Actual exposed views and source-preservation guards veto.88focused tests passed; actual native/art validation still pending. Original failed435/436targets remain negative evidence. Guard thresholds1e-5and exact horse remain unchanged;438writer used before rejection.

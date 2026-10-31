@@ -1,0 +1,36 @@
+{
+  "role": "diagnostic",
+  "observation": "Native static target and unchanged guards returned. Actual skin penetrates shaft13.5\u201317.6mm; positive pose is not qualified. Planned context recipe was malformed (nihang_render cannot select view); rejected before native reservation. No render or visual progress claimed. Correct payload preflight and use whole-grasp tangent enclosure, with thumb opposition, not clearance-only optimization.",
+  "statuses": {
+    "preservation": "PASS",
+    "leader": "FAIL",
+    "performance429": "FAIL"
+  },
+  "meta": {
+    "__worker__": "PASS",
+    "__requirements__": "FAIL",
+    "__allowance__": "NOT_TESTED"
+  },
+  "evidence": {
+    "run": {
+      "path": "results/nihang429-leader/c358/target439-run.json",
+      "sha256": "0428150992cf228981f6ed3350d1db0a6d902243482c4bfdbe1676ddcb698850"
+    },
+    "guard": {
+      "path": ".runtime/factory-native/leader429-c358-target439/guard-receipt438.json",
+      "sha256": "2824c5d39f5a2004032a24c9baacdf6679157c5b9db9d891c5a13f48e49693ec"
+    },
+    "skin": {
+      "path": ".runtime/factory-native/leader429-c358-target439/hand433.json",
+      "sha256": "bef5b8d41508c886265be409989629e7b9e9830d9297585b56f34307f44cafb2"
+    },
+    "payload": {
+      "path": "results/nihang439-grasp/c358-contact439-recipe.json",
+      "sha256": "a88e0a422bea467d8a826364226c9596f3e63ab0814e4e769200081acd303fdf"
+    },
+    "failure": {
+      "path": ".runtime/context-hygiene/runs/grasp439-c358-contact/stderr.log",
+      "sha256": "059f7eb8983e5aee3e6ca15d19f388ffb244cfcf6c94a76da7540cb5a5e65912"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "role": "technical",
+  "observation": "Blender crashed in Metal backend startup before worker Python or source load. No authored candidate or artistic test. Actual crash stack preserved. Next fresh counted cycle uses identical static target via admitted launcher outside sandbox; no native replay/recovery-budget renewal.",
+  "statuses": {},
+  "meta": {
+    "__worker__": "FAIL",
+    "__requirements__": "NOT_TESTED",
+    "__allowance__": "NOT_TESTED"
+  },
+  "evidence": {
+    "run": {
+      "path": "results/nihang429-leader/c357/target439-run.json",
+      "sha256": "c9082188b967b4015310394a4ffacfbdbdbdaa54d0fa805bb230b5e5c85aed73"
+    },
+    "startup": {
+      "path": ".runtime/factory-native/leader429-c357-target439/.worker_runtime/temp/blender.crash.txt",
+      "sha256": "4654b8baf89efc78daf9bda08d6a842b1e88a34c6df5cc20df601e6f8a7d7496"
+    }
+  }
+}
