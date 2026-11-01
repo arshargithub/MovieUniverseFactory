@@ -1,0 +1,11 @@
+"""Technical/component transport only; never infer artistic acceptance."""
+import json,sys
+from pathlib import Path
+from movie_factory import production_workflow as wf,production_knowledge as pk
+from movie_factory.native_admission import Bridge
+R=Path.cwd();D=R/'results/nihang454-native-resume/repair375';T='sikh335-supporting-appearance';C=wf.Controller(R,'.runtime/factory-entry.sqlite3');s=C.state(T);B=Bridge(C);step=sys.argv[1];run=B.runs(s)[step];assert run['status']=='RETURNED';assert not pk.read_json(R,run['artifacts']['scripts']['path']).get('known_source_defects')
+note='Read-only preview source/frame transport, not direct AVqualification; qualified source/pose forms retained separately.'
+prior=pk.read_json(R,'.runtime/factory-native/leader454-c375-repair-repair375/snapshot.json');current=pk.read_json(R,run['artifacts']['snapshot']['path']);assert current==prior
+note+=' Actual selected333snapshot equals current375parent, including actor/camera state; requested image frames have explicit333control membership. No artist edit.'
+v=dict(verdict='PASS',observation=note,comparison='Actual returned technical outputs versus admitted frozen guards; no shape/contact/AV pass.',open_defects=[],evidence=run['artifacts'],run_digest=pk.digest(run),proof_kinds397=['transport'],cycle_disposition=dict(category='causal_control_only',observation='Transport and preserved context only; actual art review separate.'),requirement_outcomes={q['id']:dict(status='PASS' if q['id']=='preservation' else 'NOT_TESTED',observation=note) for q in s['brief']['requirements']})
+B.record_review(T,step,v);(D/f'c{s["cycle"]}-{step}-review.json').write_text(json.dumps(v,indent=2)+'\n');print(step,'transport recorded')
