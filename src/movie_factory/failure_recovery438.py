@@ -188,11 +188,23 @@ def install(con):
 def native_admission(root, con, state, step, recipe, *, record_id=None):
     """Called by the bridge, never a recovery bypass of its governance guard."""
     kinds = {e.get('kind') for e in recipe.get('edits', [])}
-    required = bool(kinds & {'mounted_rein_transition454_repair','mounted_right_support454','mounted_rein441_pose','mounted_spear436_skinfit', 'mounted_grasp439_pose', 'mounted_grasp440_transfer'})
+    required = bool(kinds & {'mounted_flag455_refresh','mounted_spear455_station','mounted_rein_transition454_repair','mounted_right_support454','mounted_rein441_pose','mounted_spear436_skinfit', 'mounted_grasp439_pose', 'mounted_grasp440_transfer'})
     policy = validate_policy(root, state['brief'])
     need(not required or policy is not None, 'CRITICAL_GUARD_CONTRACT_REQUIRED')
     if policy is None:
         return None
+    if 'mounted_flag455_refresh' in kinds:
+        from .adapters.blender import nihang_flag455 as h
+        guards={g['id']:g for g in policy['guards']}
+        for ident,definition in [(h.SOURCE_GUARD,h.SOURCE_DEFINITION),(h.GUARD,h.DEFINITION)]:
+            need(ident in guards and guards[ident]['definition']==definition,'GUARD_DEFINITION_CHANGED')
+            need(guards[ident]['handler']['path']=='src/movie_factory/adapters/blender/nihang_flag455.py' and guards[ident]['writer']['path']=='src/movie_factory/failure_recovery438.py','WRONG_GUARD_IMPLEMENTATION')
+    if 'mounted_spear455_station' in kinds:
+        from .adapters.blender import nihang_spear455 as h
+        guards={g['id']:g for g in policy['guards']}
+        for ident,definition in [(h.STATION_SOURCE,h.STATION_SOURCE_DEFINITION),(h.STATION_GUARD,h.STATION_DEFINITION)]:
+            need(ident in guards and guards[ident]['definition']==definition,'GUARD_DEFINITION_CHANGED')
+            need(guards[ident]['handler']['path']=='src/movie_factory/adapters/blender/nihang_spear455.py' and guards[ident]['writer']['path']=='src/movie_factory/failure_recovery438.py','WRONG_GUARD_IMPLEMENTATION')
     if 'mounted_rein_transition454_repair' in kinds:
         from .adapters.blender import nihang_repair454 as repair,nihang_support454 as support,nihang_rein441 as rein
         guards={g['id']:g for g in policy['guards']}

@@ -1047,7 +1047,7 @@ class Controller:
             return state
         return self._change(task,event_id,'retrospective:'+action,data,apply)
 
-    def note_unmeasured_historical_scope(self, task, brief, outcome_event, evidence, event_id):
+    def note_unmeasured_historical_scope(self, task, brief, outcome_event, evidence, event_id, *, keys=None):
         """Close a missing meta-scope observation, never award a historical PASS.
 
         A completed older plan can have real outcomes but no __requirements__
@@ -1060,6 +1060,8 @@ class Controller:
         require(bool(evidence), 'HISTORICAL_SCOPE_EVIDENCE')
         old = pk.read_json(self.root, brief['path'])
         digest = pk.digest(old)
+        asked=['__requirements__'] if keys is None else keys
+        require(isinstance(asked,list) and bool(asked) and len(set(asked))==len(asked) and all(nonempty(k) for k in asked),'HISTORICAL_SCOPE_KEYS')
         def apply(con):
             state = self._state(con, task)
             value = retro.fresh(con, state)
@@ -1068,21 +1070,26 @@ class Controller:
             actual = next((e for e in history if e['id'] == outcome_event and e['kind'] == 'outcome'), None)
             require(actual is not None and actual['data']['plan'] == digest,
                     'HISTORICAL_SCOPE_NO_ACTUAL_OUTCOME')
-            require(any(x['key'] == '__requirements__' and x['plan'] == digest and
-                        x['effect_required'] and 'result' not in x
-                        for x in value['interventions'].values()), 'HISTORICAL_SCOPE_NO_OPEN_TRIAL')
+            pending={x['key'] for x in value['interventions'].values() if x['plan']==digest and
+                     x['effect_required'] and 'result' not in x and x['key'] in asked}
+            require(pending==set(asked),'HISTORICAL_SCOPE_NO_OPEN_TRIAL')
+            # Never overwrite a measured historical outcome with NOT_TESTED.
+            for event in history:
+                if event['kind']=='outcome' and event['data'].get('plan')==digest:
+                    require(not any(x.get('requirement') in asked for x in event['data'].get('observations',[])),
+                            'HISTORICAL_SCOPE_ALREADY_MEASURED')
             from copy import deepcopy
             scoped = deepcopy(state)
             scoped['brief'] = old
             retro.outcome(con, scoped, event_id + ':observation', dict(
                 role='technical', attempt='historical-scope:' + outcome_event,
-                observations=[dict(requirement='__requirements__', status='NOT_TESTED',
-                                   observation='Meta-scope effectiveness was not measured before replanning; no artistic success inferred.')],
+                observations=[dict(requirement=key,status='NOT_TESTED',
+                                   observation='This exact historical trial was not measured before replanning; no success or failure inferred.') for key in asked],
                 evidence=dict(evidence, exact_historical_brief=brief),
                 historical_source_outcome=outcome_event))
             return state
         return self._change(task, event_id, 'note_unmeasured_historical_scope',
-                            [brief, outcome_event, evidence], apply)
+                            ([brief,outcome_event,evidence] if keys is None else [brief,outcome_event,evidence,asked]), apply)
 
     def retrospective_batch(self, task, items, event_id):
         """Atomic shared-response processing; each original item/event survives."""

@@ -221,6 +221,16 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CAUSAL_EXPORT_IS_TRANSPORT_ONLY')
     elif kinds == {'mounted_rein_transition454_repair'}:
         need(op['class']=='integration' and set(op['requires'])=={'target_form'} and op['produces']==['transport'], 'REPAIR454_QUALIFIED_STATIC_SOURCE_REQUIRED')
+    elif kinds == {'mounted_flag455_refresh'}:
+        need(op['class']=='integration' and set(op['requires'])=={'pose_form'} and op['produces']==['transport'], 'FLAG455_QUALIFIED_POSE_BEFORE_REFRESH')
+    elif kinds == {'mounted_spear455_station'}:
+        phase=recipe['edits'][0]['phase']
+        if phase=='transfer':
+            need(op['class']=='integration' and set(op['requires'])=={'target_form'} and op['produces']==['transport'], 'STATION455_QUALIFIED_FORM_BEFORE_TRANSFER')
+        else:
+            need(op['class']=='target' and set(op['requires'])<= {'transport'} and op['produces']==['transport'], 'STATION455_STATIC_TARGET_NOT_ART_PASS')
+    elif kinds == {'mounted_spear455_inspect'}:
+        need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'SPEAR455_READONLY_DIAGNOSTIC_ONLY')
     elif kinds == {'mounted_hand454_transition_inspect'}:
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'TRANSITION454_READONLY_DIAGNOSTIC_ONLY')
     elif kinds == {'mounted_right_support454'}:

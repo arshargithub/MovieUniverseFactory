@@ -110,6 +110,30 @@ class Bridge:
         for dependency in run.get('dependencies', {}).values():
             rc.binding(self.c.root, dependency)
 
+    def reviewed_pose_input455(self, state, step, parent):
+        """Read-only render reuse only: valid same-task canonical pose + native review.
+
+        Dispatch still validates routing, all source bindings, retirement, budgets,
+        operation contracts and the actual worker. No authoring exception.
+        """
+        from . import production_governance as gov
+        with closing(self.c.connect()) as con:
+            canonical=gov.snapshot(con)
+            inputs=state['brief'].get('production_contract397',{}).get('input_proofs',[])
+            matches=[]
+            for item in inputs:
+                if item.get('kind')!='pose_form' or item.get('artifact')!=parent or step not in item.get('consumer_steps',[]):continue
+                proof=canonical.get('proofs',{}).get(item.get('id'),{})
+                if proof.get('task')!=state['task'] or not proof.get('valid') or proof.get('conditions')!=item.get('conditions') or proof.get('conditions',{}).get('proof_kind')!='pose_form' or proof.get('conditions',{}).get('native')!=parent:continue
+                if parent not in proof.get('evidence',{}).values():continue
+                matches.append(item)
+            if len(matches)!=1:return False
+            records=[json.loads(row[0]) for row in con.execute('SELECT record FROM native_runs WHERE task=? AND cycle<?',(state['task'],state['cycle']))]
+        sources=[r for r in records if r.get('artifacts',{}).get('native')==parent]
+        if len(sources)!=1:return False
+        self.qualified(sources[0])
+        return sources[0]
+
     def dispatch(self, task, step, run_id, *, parent, blender_bin, timeout=300, recipe=None):
         """Registered inspection or bound no-edit persistence/render control."""
         from .task_router import DATABASE
@@ -168,9 +192,12 @@ class Bridge:
             admitted.extend(run.get('artifacts', {}).values())
         require(parent in admitted, 'UNBOUND_NATIVE_INPUT')
         require(Path(parent['path']).suffix == '.blend', 'INSPECT_REQUIRES_NATIVE')
+        render_source_run=None
         if recipe_data and recipe_data['operation'] in {'nihang_render','nihang_frames'}:
-            require(any(parent == previous[d].get('artifacts', {}).get('native')
-                        for d in steps[step]['depends_on']), 'RENDER_REQUIRES_REVIEWED_NATIVE')
+            render_source_run=next((previous[d] for d in steps[step]['depends_on']
+                                   if previous[d].get('artifacts',{}).get('native')==parent),None)
+            if render_source_run is None:render_source_run=self.reviewed_pose_input455(state,step,parent)
+            require(bool(render_source_run),'RENDER_REQUIRES_REVIEWED_NATIVE')
         require(re.fullmatch(r'[a-zA-Z0-9_-]{1,96}', run_id) is not None, 'NATIVE_RUN_ID')
         output = rc.path(self.c.root, '.runtime/factory-native/' + run_id)
         require(not output.exists(), 'NATIVE_OUTPUT_EXISTS')
@@ -268,8 +295,9 @@ class Bridge:
                                         'NATIVE_IMAGE_PROFILE')
                             record['artifacts']['frame_'+str(row['frame'])]={'path':str(image.relative_to(self.c.root)),
                                                                           'sha256':row['sha256']}
-                    source_run = next(previous[d] for d in steps[step]['depends_on']
-                                      if previous[d].get('artifacts', {}).get('native') == parent)
+                    source_run=render_source_run
+                    require(bool(source_run),'RENDER_REQUIRES_REVIEWED_NATIVE')
+                    self.qualified(source_run)
                     before = pk.read_json(self.c.root, source_run['artifacts']['snapshot']['path'])
                     after = json.loads(snapshot.read_text())
                     require(before == after, 'NATIVE_SELECTED_STATE_DRIFT')
