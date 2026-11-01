@@ -1,0 +1,282 @@
+[
+  {
+    "id": "flag455",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/flag455-recipe.json",
+      "sha256": "cb3b5bd5e66453e778b3e1cc04506da61973806ed34005fa66e283039a71bdc9"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader455-c380-arm-transfer455/scene.blend",
+      "sha256": "e134dd46ea890ad809a0b8303e5db41651279f67a17b229bb2f7c6eb61577d92"
+    }
+  },
+  {
+    "id": "flagfront455",
+    "kind": "proof",
+    "depends_on": [
+      "flag455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/flagfront455-recipe.json",
+      "sha256": "7a37515cc5cd6239f734ec7ceeb6650e56748d576f6526144ebf61c09cc0ad34"
+    }
+  },
+  {
+    "id": "flagreverse455",
+    "kind": "proof",
+    "depends_on": [
+      "flag455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/flagreverse455-recipe.json",
+      "sha256": "27f64f4359972e9a117df7dc48cc493faab4966f65911a160f122712e3f90e5c"
+    }
+  },
+  {
+    "id": "match425455",
+    "kind": "proof",
+    "depends_on": [
+      "flag455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/match425455-recipe.json",
+      "sha256": "dfc3be19c1d246354f650c4cd15eef5d32b480d4f9c3cd0a199e4a6c9f58678c"
+    }
+  },
+  {
+    "id": "integration455",
+    "kind": "proof",
+    "depends_on": [
+      "flag455",
+      "flagfront455",
+      "flagreverse455",
+      "match425455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/integration455-recipe.json",
+      "sha256": "f208708ad773358c204e80458e8a9e78572bae02253ca412361122b118cb3088"
+    }
+  },
+  {
+    "id": "full455_0",
+    "kind": "proof",
+    "depends_on": [
+      "flag455",
+      "integration455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/full455_0-recipe.json",
+      "sha256": "c2ca0eec10e8ad44cd46c95c78360a7552f5009ed06be2a0087bf55cc23d3900"
+    }
+  },
+  {
+    "id": "full455_1",
+    "kind": "proof",
+    "depends_on": [
+      "flag455",
+      "integration455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/full455_1-recipe.json",
+      "sha256": "652be026dc2a4efd8143d1c89a063213137bc7e21a895d9be2c701f83fcea024"
+    }
+  },
+  {
+    "id": "full455_2",
+    "kind": "proof",
+    "depends_on": [
+      "flag455",
+      "integration455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/full455_2-recipe.json",
+      "sha256": "004c7463551bbba847cdfc136ca2920d50101a8241a76464bc9f5670c661a5a2"
+    }
+  },
+  {
+    "id": "full455_3",
+    "kind": "proof",
+    "depends_on": [
+      "flag455",
+      "integration455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/full455_3-recipe.json",
+      "sha256": "08cf0b31070f7291b72bae74e57473a6b5f8816f76e556617734e516f7baec9b"
+    }
+  },
+  {
+    "id": "full455_4",
+    "kind": "proof",
+    "depends_on": [
+      "flag455",
+      "integration455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/full455_4-recipe.json",
+      "sha256": "ba7d476c3f88c52ccf34941dec1ac8f4abb168ca9b0b4acf511c0efbe9db3071"
+    }
+  },
+  {
+    "id": "full455_5",
+    "kind": "proof",
+    "depends_on": [
+      "flag455",
+      "integration455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/full455_5-recipe.json",
+      "sha256": "b693bd5d70804be22da80314dbc24d11c64971b67e51eb5e1018cadb59346bb3"
+    }
+  },
+  {
+    "id": "full455_6",
+    "kind": "proof",
+    "depends_on": [
+      "flag455",
+      "integration455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/full455_6-recipe.json",
+      "sha256": "cea35aeb600e14e9a725f0dbad01f86084a3f271f6b3c7db7cbc80c57547d31a"
+    }
+  },
+  {
+    "id": "full455_7",
+    "kind": "proof",
+    "depends_on": [
+      "flag455",
+      "integration455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/full455_7-recipe.json",
+      "sha256": "cc284a5ddf275925b4fd1acb27af15ad65962cae44490f082f2e31f4daac346c"
+    }
+  },
+  {
+    "id": "full455_8",
+    "kind": "proof",
+    "depends_on": [
+      "flag455",
+      "integration455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Known-source receipt,189current-input solver frames/original pin/stretch guards,140actor/horse/pole signatures; flag/reverse and intended whole-action phases before full clip.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/full455_8-recipe.json",
+      "sha256": "9f54c7e58205983364e36d90a98acc364e977d757da2b22af17ffc3152115c0a"
+    }
+  }
+]

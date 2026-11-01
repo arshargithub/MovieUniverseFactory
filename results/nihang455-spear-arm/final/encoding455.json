@@ -1,0 +1,41 @@
+{
+  "candidate": {
+    "path": "results/nihang455-spear-arm/final/rearing-current-hands-arm455.mp4",
+    "sha256": "c3d603ac94623aae3f4bd44c727573b29ce934403d18b3ba2188f3a1c156a52e"
+  },
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 432,
+        "height": 768,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "140"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_read_frames": "274"
+      }
+    ],
+    "format": {
+      "duration": "5.833333"
+    }
+  },
+  "audio_source": {
+    "path": ".runtime/art-direction/sikh426-tail/rear-tail-review-with-music.mp4",
+    "sha256": "77b8201753fd12aacfa4e2f1884c935450e626eff7cdd06c4e53a438e1e3aeb4"
+  },
+  "audio_use": "Existing full-rear audio stream only, copied; oldvideo never reused.",
+  "manifest": {
+    "path": "results/nihang455-spear-arm/final/native-frame-index455.json",
+    "sha256": "a33a5f9500e671646d32bae840d197a33035896a14d38ac2cfb071bb9e950027"
+  },
+  "full_decode": "PASS",
+  "scope": "Technical media validation, not perceptualAVpass."
+}

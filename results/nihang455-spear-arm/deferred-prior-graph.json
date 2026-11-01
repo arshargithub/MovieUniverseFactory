@@ -1,0 +1,140 @@
+{
+  "scope": {
+    "changes": [
+      {
+        "domain": "right_support_timing",
+        "control": "one_fixed_earlier_c2_difference_with_same_form_transfer"
+      }
+    ],
+    "children": [
+      {
+        "id": "HR-support454",
+        "criteria": [
+          "rein_grasp441"
+        ],
+        "depends_on": [],
+        "operation_ids": [
+          "support454",
+          "palm454",
+          "dorsal454",
+          "edge454",
+          "contact454",
+          "reverse454"
+        ],
+        "proof_kind": "target_form",
+        "question": "Does one supported wrist displacement remove confirmed apex overlap while keeping actual local fist?",
+        "acceptance": "Actual opposing/context hand and support with geometry/guard evidence; no motion inference."
+      },
+      {
+        "id": "HR-repair375",
+        "criteria": [
+          "rein_transfer454"
+        ],
+        "depends_on": [
+          "HR-support454"
+        ],
+        "operation_ids": [
+          "repair375",
+          "contact375",
+          "edge375",
+          "reverse375",
+          "phase375",
+          "probe375",
+          "preview375_0",
+          "preview375_1",
+          "preview375_2",
+          "preview375_3",
+          "preview375_4"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Does earlier support remove actual rise penetration while preserving the qualified fist and accepted action?",
+        "acceptance": "Same qualified333rein fist stays supported and clear through the corrected rise/rear/descent: actual301..352geometry,140source guards and revealing hand/cuff/arm poses. No direct AV/whole-leader pass."
+      }
+    ],
+    "coupling_counterexample": "Skin can clear shaft while thumb intersects index or grip looks limp; actual anatomy/context veto numerical success.",
+    "current_child": "HR-repair375",
+    "decision": "split",
+    "discriminator": "Actual318..321mesh clearance after source/frozen guards, unchanged333form and complete contact/edge/reverse arm controls. Source333probe before dense preview.",
+    "evidence": {
+      "authority": {
+        "path": "results/nihang439-grasp/DIRECTOR.md",
+        "sha256": "1621f13b96d194193c3d6ccd259b9872811ce7157d2e817068cf68674bc982a3"
+      },
+      "complete_deferred_graph": {
+        "path": "results/workflow438-recovery/DEFERRED_GRAPH354.json",
+        "sha256": "d2f48400f793c78fa6573fd21f39388d527d752a468ed9a23f8a0d046efbd85a"
+      },
+      "failure": {
+        "path": "results/workflow438-recovery/ART_REJECTION355.md",
+        "sha256": "a9a360aa1e963259dd54ff64cbea27eebb6320891714aff302290800d42a16c9"
+      },
+      "failure441": {
+        "path": "results/nihang441-rein/REJECTION366.md",
+        "sha256": "7bab76dfe16b5ccb8f49fa050705b4dbf5d31e6491129d6120a5f06457be8e34"
+      },
+      "qualification": {
+        "path": "results/nihang439-grasp/GUARD_QUALIFICATION.json",
+        "sha256": "7aa1ad85acf105d106be176285587a81d66ca17885be18cb24b1c20d1fc0a30d"
+      },
+      "clearance454": {
+        "path": "results/nihang454-native-resume/clearance369/GEOMETRY_FINDING.json",
+        "sha256": "9209d3c41510c1f87e21dde402d70211b6b25de70f412c166dab152fd97c3901"
+      },
+      "transition_finding": {
+        "path": "results/nihang454-native-resume/transition374/FINDING.json",
+        "sha256": "1e6681f468e11ea15c9aa35cee8c2692a979fa3505208ac32551ef2774c27c39"
+      }
+    },
+    "failure_next": "Stop at375with actual retained progress/failure evidence; no new variant or ceiling reset.",
+    "first_operation": "repair375",
+    "invariants": [
+      {
+        "condition": "Horse80 and accepted430tail,425camera/audio untouched.",
+        "owner": "director"
+      }
+    ],
+    "necessary_coupling": "Hand local form remains fixed while wrist/elbow support and distal reins move together. Body/left spear and horse unchanged.",
+    "prerequisites": [
+      "Valid370static target_form",
+      "374measured21.337mmtransition penetration",
+      "Reviewed fixed integration/87tests",
+      "Final original375slot"
+    ],
+    "question": "Does earlier support remove actual rise penetration while preserving the qualified fist and accepted action?",
+    "smaller_proof": "318..321geometry/complete contact before all finishing.",
+    "success_next": "Retain repaired pose proof then finish actual-speed hand preview within same coherent unit; Director313AVpending."
+  },
+  "input_proofs": [
+    {
+      "id": "leader454-c370-support-reverse454:0",
+      "kind": "target_form",
+      "child": "HR-support454",
+      "conditions": {
+        "child": "HR-support454",
+        "child_criteria_digest": "8373fc9b5f330cb0e1b50df507daa76a840f3007c1b6d56b62279622f8f489a6",
+        "child_digest": "73540a3300a9cc13bc1308164bd83ec1adfbb4f88293ecfb227244400bd3b79f",
+        "child_reference_digest": "763a36af43e2ccd3f9a5048ab30d1c8359067b574954dbe1229a7e4792e31c83",
+        "native": {
+          "path": ".runtime/factory-native/leader454-c370-support-support454/scene.blend",
+          "sha256": "05a1b30e2814aab0ca3d5036ffa2b019fe54b4e22a9e1496c696bcf72739b238"
+        },
+        "pending": [
+          "Existing441finger transfer and phase checks",
+          "Director313full-speed AV",
+          "Separate90degree spear elbow",
+          "Remaining leader finish"
+        ],
+        "profile": "Actual palm/dorsal/edge/colour/reverse333;140preservation guards and six evaluated clearance controls.",
+        "proof_kind": "target_form",
+        "scope": "Only complete static333supported right rein-grasp on370derivative of improved367fist; no motion/whole-leader acceptance."
+      },
+      "artifact": {
+        "path": ".runtime/factory-native/leader454-c370-support-support454/scene.blend",
+        "sha256": "05a1b30e2814aab0ca3d5036ffa2b019fe54b4e22a9e1496c696bcf72739b238"
+      },
+      "consumer_steps": [
+        "repair375"
+      ]
+    }
+  ]
+}

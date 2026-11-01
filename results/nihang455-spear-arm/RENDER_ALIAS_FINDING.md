@@ -1,0 +1,5 @@
+#455render-profile boundary caught internally
+
+The extended252..391diagnostic camera alias initially reused425camera parameters but did not enter the425EEVEErender branch. Its380phase images are thus Cycles diagnostics, useful only for connected-arm pose/source checks. They are not a same-profile movie-image comparison and cannot be reused as final425footage.379343form used the real425EEVEEview.
+
+Before final381renders, explicitly route the alias through the identical425EEVEE/persistent-data/landmark branch, preserve the original425range and actual movie camera, test the branch, update known source bindings through normal replan and requalify changed handler. No alteration while380jobs/reviews are in progress. Match one shared333frame under original425and newalias at same source/profile; require exact RGB/camera equality before dense rendering. This is a render-method correction, not a change to the accepted visual language or Director's camera. Do not solve it by timing interpolation, low-fps duplication or a production-style claim from diagnosticframes.

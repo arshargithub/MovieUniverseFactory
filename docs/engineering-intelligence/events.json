@@ -3163,6 +3163,40 @@
       "engineering_cost_usd": null,
       "exact_net_work_seconds": null,
       "experiment_provider_calls": 0
+    },
+    {
+      "event_id": "native455-supported-arm-outcome-20261101",
+      "event_type": "engineering_outcome",
+      "recorded_date": "2026-11-01",
+      "reported_model": null,
+      "reported_reasoning_effort": null,
+      "runtime_verified": false,
+      "policy_default": "Sol6.1High under359/360; no escalation or separate runtime call.",
+      "scope": "Supported raised spear arm; constant grip station, local hand and accepted horse/action preservation; current-pole flag refresh; full source-bound preview.",
+      "failure_class": [
+        "curve_query_type",
+        "stale_cloth_input",
+        "cross_cycle_render_parent",
+        "post_return_parent_lookup",
+        "historical_trial_closure",
+        "eevee_repeat_noise",
+        "audio_packet_shortest_video_truncation"
+      ],
+      "outcome": "Scoped343static and140pose/source/image review retained; full140frame H264/AAC preview. Both current local hand corrections incorporated. Flag rebaked against current pole under existing solver guards. StrictRGB0 failures preserved and transport-only repeat proxy calibrated to1LSB/64pixels; no artistic threshold lowered. DirectorAV and wholeleader approval pending.",
+      "evidence": [
+        "results/nihang455-spear-arm/HANDOFF.json",
+        "results/nihang455-spear-arm/FORWARD_LEARNINGS.md",
+        "results/nihang455-spear-arm/RENDER_REPEAT_CALIBRATION385.md",
+        "results/nihang455-spear-arm/ACCOUNTING.json"
+      ],
+      "implementation_commits": [
+        "4bcfacaa",
+        "5b52f133"
+      ],
+      "engineering_subscription_usage": null,
+      "engineering_cost_usd": null,
+      "exact_net_work_seconds": null,
+      "experiment_provider_calls": 0
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",

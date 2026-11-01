@@ -1,0 +1,33 @@
+{
+  "status": "PASS_CALIBRATED_SOURCE_PROFILE",
+  "max_rgb": 0,
+  "different_pixels": 0,
+  "max_camera_entry_delta": 0.0,
+  "same_original425_fresh_repeat_max_rgb": 1,
+  "strict_current_pair_status": "FAIL_RETAINED1LSB2PIXELREPEATVARIANCE",
+  "reference_alias_status": "EXACT0_TO_RETAINED_ORIGINAL425",
+  "first_rendered_frame": 333,
+  "source": {
+    "path": ".runtime/factory-native/leader455-c381-arm-flag455/scene.blend",
+    "sha256": "e4fe22fe7eafb28cb78200dab5806eda899905a84b3d67c9493614e03516ca78"
+  },
+  "observation": "Measuredsame-viewEEVEEvariancecalibratespixelproxyonly. Native/source/camera/profile/PNGhashguardsunchanged. Noartisticpass.",
+  "calibration": {
+    "path": "results/nihang455-spear-arm/RENDER_REPEAT_CALIBRATION385.md",
+    "sha256": "c0bd75ffad3a27ce52edf6bff91fa3186a106baadcc92b3da2d60fcd182cb003"
+  },
+  "evidence": [
+    {
+      "path": ".runtime/factory-native/leader455-c381-arm-match425455/frame.png",
+      "sha256": "d63697e79f8f1c160d54d27ab2135f94808475c2a45fe02a785a61d9d492da7c"
+    },
+    {
+      "path": ".runtime/factory-native/leader455-c385-arm-probe382/frame.png",
+      "sha256": "6959307f25dd519fb9993cdf06c5b2111fe4e884d510405ed6060cea7f0c51df"
+    },
+    {
+      "path": ".runtime/factory-native/leader455-c385-arm-profile425382/frame.png",
+      "sha256": "8efcde8fbc0c100f01d90b1e302ce9b4f2cfcb063bb5120e02f68ea2b7b5e353"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual343complete left arm has a supported bent elbow and joined shoulder/forearm silhouette in direct/reverse and intended425views. Wrist follows the prior local hand orientation without an extreme bend; cuff remains continuous and hand visibly encloses shaft in the actual direct/reverse controls. Clay A/edge show unchanged local digit form, not independent contact certification.333is unchanged source and remains uncorrected at this static stage.140native preservation guards pass. No moving-pose, cloth-cache, whole-leader or AVpass.",
+  "comparison": "Current375source333versus authored343direct/reverse/edge/whole-shot; Director17/18.3reference supports bent commanding arm, not exact photographic angle/style. Guard numeric90degrees corroborates, does not replace visible anatomy.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader455-c379-arm-form455/snapshot.json",
+      "sha256": "66cf6e0684832dc063d45735f2ab33b26ebe3ec5fb7e734fe0d503d0613ec660"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader455-c379-arm-form455/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader455-c379-arm-form455/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/leader455-c379-arm-form455/frame.png",
+      "sha256": "3debaeb665a5828c0b3fd7b1595a704bf6013c2e44350ae4a8c7e7a3700b1f79"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/leader455-c379-arm-form455/frames.json",
+      "sha256": "b526015d92329477a1a794e8dbd7997b072d68dfb64197a39d3fa73020de501d"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/leader455-c379-arm-form455/frame.png",
+      "sha256": "3debaeb665a5828c0b3fd7b1595a704bf6013c2e44350ae4a8c7e7a3700b1f79"
+    },
+    "frame_343": {
+      "path": ".runtime/factory-native/leader455-c379-arm-form455/frame-0343.png",
+      "sha256": "467b6ff701de10ac3651dbc6de14a71f46fa27a664b562aaf872b58d6baeaf9a"
+    },
+    "inspection": {
+      "path": "results/nihang455-spear-arm/FORM343_ASSESSMENT.json",
+      "sha256": "18f12b8f158e677886fa372b6b21992c7b14f3c9a53c57962289fa8ecbdae1cc"
+    }
+  },
+  "run_digest": "54057a7b9aa23ae9b8140dbc7bf1a7b43132988b2e529e58fb458138a9a08597",
+  "proof_kinds397": [
+    "transport",
+    "target_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "leader"
+      ],
+      "feature": "leader-grasp-anatomy",
+      "proof_kind": "target_form",
+      "conditions": {
+        "scope": "Constant-0.1562922822m spear-station complete left-arm form at343only. No moving pose, cloth-cache, wholeleader or AVpass.",
+        "native": {
+          "path": ".runtime/factory-native/leader455-c379-arm-target455/scene.blend",
+          "sha256": "7c8f733f5efe2c070b8c5b6b1289a90c6d5c58d6eb18bc456fe14c860bb436f0"
+        },
+        "profile": "Actual343direct/reverse/grip/edge/intended views plus140preservation frames.",
+        "pending": [
+          "Qualified same-station transfer",
+          "Flag cache refresh",
+          "Director313fullspeedAV"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "leader",
+          "status": "PASS",
+          "observation": "Actual343complete left arm has a supported bent elbow and joined shoulder/forearm silhouette in direct/reverse and intended425views. Wrist follows the prior local hand orientation without an extreme bend; cuff remains continuous and hand visibly encloses shaft in the actual direct/reverse controls. Clay A/edge show unchanged local digit form, not independent contact certification.333is unchanged source and remains uncorrected at this static stage.140native preservation guards pass. No moving-pose, cloth-cache, whole-leader or AVpass.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_333",
+                "frame_343",
+                "direct455:frame",
+                "direct455:frame_333",
+                "direct455:frame_343",
+                "reverse455:frame",
+                "reverse455:frame_333",
+                "reverse455:frame_343",
+                "grip455:frame",
+                "grip455:frame_333",
+                "grip455:frame_343",
+                "edge455:frame",
+                "edge455:frame_333",
+                "edge455:frame_343",
+                "target_patch"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-form455/frame.png",
+            "sha256": "3debaeb665a5828c0b3fd7b1595a704bf6013c2e44350ae4a8c7e7a3700b1f79"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-form455/frame.png",
+            "sha256": "3debaeb665a5828c0b3fd7b1595a704bf6013c2e44350ae4a8c7e7a3700b1f79"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-form455/frame-0343.png",
+            "sha256": "467b6ff701de10ac3651dbc6de14a71f46fa27a664b562aaf872b58d6baeaf9a"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "direct455:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-direct455/frame.png",
+            "sha256": "378f8f9b29553c4af99aee3f7a392cc7d3762d641924117ff60e9a8ef4de5087"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "direct455:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-direct455/frame.png",
+            "sha256": "378f8f9b29553c4af99aee3f7a392cc7d3762d641924117ff60e9a8ef4de5087"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "direct455:frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-direct455/frame-0343.png",
+            "sha256": "bacfb293090335906417aacce016cadf568628593228847c9708151ca3ff4894"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "reverse455:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-reverse455/frame.png",
+            "sha256": "5ded1df346c7a9d844b40912b2370727aaddb83242b2530d9c5a6574517feef4"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "reverse455:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-reverse455/frame.png",
+            "sha256": "5ded1df346c7a9d844b40912b2370727aaddb83242b2530d9c5a6574517feef4"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "reverse455:frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-reverse455/frame-0343.png",
+            "sha256": "95364e074695ab7dd9a149c320247937f68448e6bf1fa64f31867cfe2edbebe6"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "grip455:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-grip455/frame.png",
+            "sha256": "7aa541294833416e6c2c29fca94515630643502c9d7ac70f53a9525f48ee0e40"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "grip455:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-grip455/frame.png",
+            "sha256": "7aa541294833416e6c2c29fca94515630643502c9d7ac70f53a9525f48ee0e40"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "grip455:frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-grip455/frame-0343.png",
+            "sha256": "15f4f02b14d0edb5a4e0d0fad0a0a43dd32e32b27958994a8b7ffdd410a619f5"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "edge455:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-edge455/frame.png",
+            "sha256": "e4894c54a7b66b65ef5cb3f680147b7572f3f35986eec84b3963776837581cbe"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "edge455:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-edge455/frame.png",
+            "sha256": "e4894c54a7b66b65ef5cb3f680147b7572f3f35986eec84b3963776837581cbe"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "edge455:frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-edge455/frame-0343.png",
+            "sha256": "3f0a29f733fdc15ee68e8e5992babd2bfc604dbac0cf144125be29d0b7efed62"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "image",
+          "observation": "Actual343whole-arm/direct/reverse/grip/edge/intended image inspected.333is unchanged source control; no motion or flag qualification."
+        },
+        "target_patch": {
+          "binding": {
+            "path": ".runtime/factory-native/leader455-c379-arm-target455/patch-evidence.json",
+            "sha256": "e09ce6aa3574c06e05c51adf779af57d1507c3d5861c07a78fd0177821a44b9e"
+          },
+          "candidate_digest": "1be251b2d6e524a1be0ea410391ec904cb169daa6d2023271d508d397f589016",
+          "mode": "technical",
+          "observation": "Actual source-bound343target and140preservation guard evidence. Static form only, no AV."
+        }
+      }
+    }
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "One343source form only. It cannot enter moving footage until integration."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual343complete left arm has a supported bent elbow and joined shoulder/forearm silhouette in direct/reverse and intended425views. Wrist follows the prior local hand orientation without an extreme bend; cuff remains continuous and hand visibly encloses shaft in the actual direct/reverse controls. Clay A/edge show unchanged local digit form, not independent contact certification.333is unchanged source and remains uncorrected at this static stage.140native preservation guards pass. No moving-pose, cloth-cache, whole-leader or AVpass."
+    },
+    "leader": {
+      "status": "PASS",
+      "observation": "Actual343complete left arm has a supported bent elbow and joined shoulder/forearm silhouette in direct/reverse and intended425views. Wrist follows the prior local hand orientation without an extreme bend; cuff remains continuous and hand visibly encloses shaft in the actual direct/reverse controls. Clay A/edge show unchanged local digit form, not independent contact certification.333is unchanged source and remains uncorrected at this static stage.140native preservation guards pass. No moving-pose, cloth-cache, whole-leader or AVpass."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual343complete left arm has a supported bent elbow and joined shoulder/forearm silhouette in direct/reverse and intended425views. Wrist follows the prior local hand orientation without an extreme bend; cuff remains continuous and hand visibly encloses shaft in the actual direct/reverse controls. Clay A/edge show unchanged local digit form, not independent contact certification.333is unchanged source and remains uncorrected at this static stage.140native preservation guards pass. No moving-pose, cloth-cache, whole-leader or AVpass."
+    },
+    "ownership455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual343complete left arm has a supported bent elbow and joined shoulder/forearm silhouette in direct/reverse and intended425views. Wrist follows the prior local hand orientation without an extreme bend; cuff remains continuous and hand visibly encloses shaft in the actual direct/reverse controls. Clay A/edge show unchanged local digit form, not independent contact certification.333is unchanged source and remains uncorrected at this static stage.140native preservation guards pass. No moving-pose, cloth-cache, whole-leader or AVpass."
+    }
+  }
+}

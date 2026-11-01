@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "guard": "SPEAR455_STATION_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "pole": 1e-05,
+    "horse": 0,
+    "segments": 1e-05,
+    "local_hand": 1e-05,
+    "outside": 1e-05,
+    "static_form": 1e-05,
+    "target_valid": 0,
+    "flag_data": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_spear455.py",
+    "sha256": "1d753cc9d1ff0eef60de9248ecadd6b263e751ca5a353434a24677af85d94780"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "c0b22869f95687aa1739d7e462ce7437473295e36aa1007f94f422298ebc4d94"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/spear455-station-tests3/stdout.log",
+    "sha256": "024f84c4e558572164fca695ba8f0f36e1e5b22e793afeb06acac970e3b8c217"
+  },
+  "checks": {
+    "exact_source": true,
+    "closed_phase": true,
+    "rigid_lengths": true,
+    "qualified_transfer": true,
+    "unchanged_thresholds": true,
+    "source_and_post_guard_before_abort": true
+  },
+  "limitations": "Code/offline qualification; actual skin/pose/native/AVnot qualified."
+}

@@ -1,0 +1,374 @@
+{
+  "outcome": "admit",
+  "issues": [],
+  "checks": {
+    "grounding": {
+      "status": "PASS",
+      "observation": "Exact455grant/current375source and preserved hand/horse history, source-phase correction and source-excerpt selection reconciled. No old rejected hand or other donor as target.",
+      "comparison": "Actual3811LSBfailure and exact camera/source; in-scope fresh333firstdiscriminator, not artisticprogress.",
+      "source_ids": [
+        "director455",
+        "references",
+        "controls"
+      ]
+    },
+    "expert_coverage": {
+      "status": "PASS",
+      "observation": "Render/evaluation reproducibility, editorial exact source/clock/framecoverage, efficient valid-frame reuse. Physicalarm/clothalreadyqualified; no reauthoring.",
+      "comparison": "Actual3811LSBfailure and exact camera/source; in-scope fresh333firstdiscriminator, not artisticprogress.",
+      "source_ids": [
+        "director455",
+        "references",
+        "controls"
+      ]
+    },
+    "film_alignment": {
+      "status": "PASS",
+      "observation": "Original80horse/rear,430tail,425camera/light/audio and current local grasps retain same-film quality. No costume/identity or principal/crowd construction.",
+      "comparison": "Actual3811LSBfailure and exact camera/source; in-scope fresh333firstdiscriminator, not artisticprogress.",
+      "source_ids": [
+        "director455",
+        "references",
+        "controls"
+      ]
+    },
+    "preferences": {
+      "status": "PASS",
+      "observation": "Natural commanding arm near90degrees and full current rearing coverage; no repeated isolated-hand handoff or exactimage chasing.",
+      "comparison": "Actual3811LSBfailure and exact camera/source; in-scope fresh333firstdiscriminator, not artisticprogress.",
+      "source_ids": [
+        "director455",
+        "references",
+        "controls"
+      ]
+    },
+    "reference_roles": {
+      "status": "PASS",
+      "observation": "Known Director/native/style roles remain. Current actual381source is form/performance source; original425333is renderercontrol, not new artisticreference.",
+      "comparison": "Actual3811LSBfailure and exact camera/source; in-scope fresh333firstdiscriminator, not artisticprogress.",
+      "source_ids": [
+        "director455",
+        "references",
+        "controls"
+      ]
+    },
+    "method": {
+      "status": "PASS",
+      "observation": "Qualified381source unchanged. Reviewed canonical same-task pose/native reuse through existing Bridge; no current-cycle resave needed. Qualified381source unchanged. Fresh425333versusalias333first-frame control, then333firstineveryactualnativechunk and exactrepeatcomparison. Reuse sevenother381phaseimages plusfreshprobe, finish all140frameswithoriginalaudio. No artistedit.",
+      "comparison": "Actual3811LSBfailure and exact camera/source; in-scope fresh333firstdiscriminator, not artisticprogress.",
+      "source_ids": [
+        "director455",
+        "references",
+        "controls"
+      ]
+    },
+    "interfaces": {
+      "status": "PASS",
+      "observation": "Exact same381native,333firstsourceclock, original425/aliascamera/EEVEE/resolution/samples. Full140frames/source snapshots and existingaudio clock; noartistdatachange.",
+      "comparison": "Actual3811LSBfailure and exact camera/source; in-scope fresh333firstdiscriminator, not artisticprogress.",
+      "source_ids": [
+        "director455",
+        "references",
+        "controls"
+      ]
+    },
+    "efficient_quality": {
+      "status": "PASS",
+      "observation": "Fresh pairedcontrol first; then actual source-identicalframes only. No Pashtun/fullSikh rerender or pixelnoise hiding.",
+      "comparison": "Actual3811LSBfailure and exact camera/source; in-scope fresh333firstdiscriminator, not artisticprogress.",
+      "source_ids": [
+        "director455",
+        "references",
+        "controls"
+      ]
+    },
+    "authority": {
+      "status": "PASS",
+      "observation": "Same385ceiling and currentflagposeproof; no new authority, authoring or thresholdrelaxation.",
+      "comparison": "Actual3811LSBfailure and exact camera/source; in-scope fresh333firstdiscriminator, not artisticprogress.",
+      "source_ids": [
+        "director455",
+        "references",
+        "controls"
+      ]
+    }
+  },
+  "strongest_counterexample": "1LSBdifferencecouldbeEEVEEnondeterminismratherthanframehistory. Compare freshoriginal425againstretainedoriginal425as well as alias; do not blindpatchcamera or relabelaFAIL. Preserve allfailedcontrols.",
+  "unit_scope_challenge": {
+    "unit_digest": "693d311780e47d82b063c071e803ba68d4abbe50239f4be7f3927ca05aae8687",
+    "counterexample": "A forearm-only angle edit hides hand sliding or source scale. Full leader appearance would dilute this causal reach test.",
+    "checks": {
+      "independent_outcome": {
+        "status": "PASS",
+        "observation": "One read-only source/profile/clock discriminator before actual fullrender; arm/flag/horse/style are frozen. Numeric0control is not a whole-film artisticpass.",
+        "evidence": [
+          {
+            "path": "results/nihang455-spear-arm/DIRECTOR.md",
+            "sha256": "b757b11ef51778083e72cfce5151b69bbcb07a1d4b9bd28dd448a6a80eb9cda6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/STRATEGY.md",
+            "sha256": "b99de068e3a5088ddae886d5d02fd97a4646bef32f6bd69e249dd3293534b1a6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/HANDLER_REVIEW.md",
+            "sha256": "cda04808e021aa0cabbaf2223859e45e3c80599a116bd95cd1b7fd97e3d3fc60"
+          },
+          {
+            "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+            "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+          },
+          {
+            "path": "results/nihang454-native-resume/KNOWLEDGE_PHASE_RECONCILIATION.md",
+            "sha256": "72d97d0057b48def4cf8b018db40138006e64040fd6624ee6344eeec3e59a5b4"
+          }
+        ]
+      },
+      "coupled_context": {
+        "status": "PASS",
+        "observation": "One read-only source/profile/clock discriminator before actual fullrender; arm/flag/horse/style are frozen. Numeric0control is not a whole-film artisticpass.",
+        "evidence": [
+          {
+            "path": "results/nihang455-spear-arm/DIRECTOR.md",
+            "sha256": "b757b11ef51778083e72cfce5151b69bbcb07a1d4b9bd28dd448a6a80eb9cda6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/STRATEGY.md",
+            "sha256": "b99de068e3a5088ddae886d5d02fd97a4646bef32f6bd69e249dd3293534b1a6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/HANDLER_REVIEW.md",
+            "sha256": "cda04808e021aa0cabbaf2223859e45e3c80599a116bd95cd1b7fd97e3d3fc60"
+          },
+          {
+            "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+            "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+          },
+          {
+            "path": "results/nihang454-native-resume/KNOWLEDGE_PHASE_RECONCILIATION.md",
+            "sha256": "72d97d0057b48def4cf8b018db40138006e64040fd6624ee6344eeec3e59a5b4"
+          }
+        ]
+      },
+      "positive_target": {
+        "status": "PASS",
+        "observation": "One read-only source/profile/clock discriminator before actual fullrender; arm/flag/horse/style are frozen. Numeric0control is not a whole-film artisticpass.",
+        "evidence": [
+          {
+            "path": "results/nihang455-spear-arm/DIRECTOR.md",
+            "sha256": "b757b11ef51778083e72cfce5151b69bbcb07a1d4b9bd28dd448a6a80eb9cda6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/STRATEGY.md",
+            "sha256": "b99de068e3a5088ddae886d5d02fd97a4646bef32f6bd69e249dd3293534b1a6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/HANDLER_REVIEW.md",
+            "sha256": "cda04808e021aa0cabbaf2223859e45e3c80599a116bd95cd1b7fd97e3d3fc60"
+          },
+          {
+            "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+            "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+          },
+          {
+            "path": "results/nihang454-native-resume/KNOWLEDGE_PHASE_RECONCILIATION.md",
+            "sha256": "72d97d0057b48def4cf8b018db40138006e64040fd6624ee6344eeec3e59a5b4"
+          }
+        ]
+      },
+      "causal_test": {
+        "status": "PASS",
+        "observation": "One read-only source/profile/clock discriminator before actual fullrender; arm/flag/horse/style are frozen. Numeric0control is not a whole-film artisticpass.",
+        "evidence": [
+          {
+            "path": "results/nihang455-spear-arm/DIRECTOR.md",
+            "sha256": "b757b11ef51778083e72cfce5151b69bbcb07a1d4b9bd28dd448a6a80eb9cda6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/STRATEGY.md",
+            "sha256": "b99de068e3a5088ddae886d5d02fd97a4646bef32f6bd69e249dd3293534b1a6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/HANDLER_REVIEW.md",
+            "sha256": "cda04808e021aa0cabbaf2223859e45e3c80599a116bd95cd1b7fd97e3d3fc60"
+          },
+          {
+            "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+            "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+          },
+          {
+            "path": "results/nihang454-native-resume/KNOWLEDGE_PHASE_RECONCILIATION.md",
+            "sha256": "72d97d0057b48def4cf8b018db40138006e64040fd6624ee6344eeec3e59a5b4"
+          }
+        ]
+      },
+      "interfaces": {
+        "status": "PASS",
+        "observation": "One read-only source/profile/clock discriminator before actual fullrender; arm/flag/horse/style are frozen. Numeric0control is not a whole-film artisticpass.",
+        "evidence": [
+          {
+            "path": "results/nihang455-spear-arm/DIRECTOR.md",
+            "sha256": "b757b11ef51778083e72cfce5151b69bbcb07a1d4b9bd28dd448a6a80eb9cda6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/STRATEGY.md",
+            "sha256": "b99de068e3a5088ddae886d5d02fd97a4646bef32f6bd69e249dd3293534b1a6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/HANDLER_REVIEW.md",
+            "sha256": "cda04808e021aa0cabbaf2223859e45e3c80599a116bd95cd1b7fd97e3d3fc60"
+          },
+          {
+            "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+            "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+          },
+          {
+            "path": "results/nihang454-native-resume/KNOWLEDGE_PHASE_RECONCILIATION.md",
+            "sha256": "72d97d0057b48def4cf8b018db40138006e64040fd6624ee6344eeec3e59a5b4"
+          }
+        ]
+      }
+    }
+  },
+  "reference_challenge": {
+    "readiness_digest": "ee7da5ae87de681bbdfca682f411670c67e3c075000c2c216977a8f8b0cd55b9",
+    "checks": {
+      "command": {
+        "status": "PASS",
+        "observation": "No new artisticreference required for reproducibility. Exact original425/actual381native provide sourcecontrols; all Director/physical/style reference roles retained.",
+        "counterexample": "Different source/renderer could mimic tinychanges; actual provenance/camera/engine are mandatory with fresh-control images.",
+        "evidence": [
+          {
+            "path": "results/nihang455-spear-arm/DIRECTOR.md",
+            "sha256": "b757b11ef51778083e72cfce5151b69bbcb07a1d4b9bd28dd448a6a80eb9cda6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/STRATEGY.md",
+            "sha256": "b99de068e3a5088ddae886d5d02fd97a4646bef32f6bd69e249dd3293534b1a6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/HANDLER_REVIEW.md",
+            "sha256": "cda04808e021aa0cabbaf2223859e45e3c80599a116bd95cd1b7fd97e3d3fc60"
+          },
+          {
+            "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+            "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+          },
+          {
+            "path": "results/nihang454-native-resume/KNOWLEDGE_PHASE_RECONCILIATION.md",
+            "sha256": "72d97d0057b48def4cf8b018db40138006e64040fd6624ee6344eeec3e59a5b4"
+          }
+        ]
+      },
+      "grasp": {
+        "status": "PASS",
+        "observation": "No new artisticreference required for reproducibility. Exact original425/actual381native provide sourcecontrols; all Director/physical/style reference roles retained.",
+        "counterexample": "Different source/renderer could mimic tinychanges; actual provenance/camera/engine are mandatory with fresh-control images.",
+        "evidence": [
+          {
+            "path": "results/nihang455-spear-arm/DIRECTOR.md",
+            "sha256": "b757b11ef51778083e72cfce5151b69bbcb07a1d4b9bd28dd448a6a80eb9cda6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/STRATEGY.md",
+            "sha256": "b99de068e3a5088ddae886d5d02fd97a4646bef32f6bd69e249dd3293534b1a6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/HANDLER_REVIEW.md",
+            "sha256": "cda04808e021aa0cabbaf2223859e45e3c80599a116bd95cd1b7fd97e3d3fc60"
+          },
+          {
+            "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+            "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+          },
+          {
+            "path": "results/nihang454-native-resume/KNOWLEDGE_PHASE_RECONCILIATION.md",
+            "sha256": "72d97d0057b48def4cf8b018db40138006e64040fd6624ee6344eeec3e59a5b4"
+          }
+        ]
+      },
+      "look": {
+        "status": "PASS",
+        "observation": "No new artisticreference required for reproducibility. Exact original425/actual381native provide sourcecontrols; all Director/physical/style reference roles retained.",
+        "counterexample": "Different source/renderer could mimic tinychanges; actual provenance/camera/engine are mandatory with fresh-control images.",
+        "evidence": [
+          {
+            "path": "results/nihang455-spear-arm/DIRECTOR.md",
+            "sha256": "b757b11ef51778083e72cfce5151b69bbcb07a1d4b9bd28dd448a6a80eb9cda6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/STRATEGY.md",
+            "sha256": "b99de068e3a5088ddae886d5d02fd97a4646bef32f6bd69e249dd3293534b1a6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/HANDLER_REVIEW.md",
+            "sha256": "cda04808e021aa0cabbaf2223859e45e3c80599a116bd95cd1b7fd97e3d3fc60"
+          },
+          {
+            "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+            "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+          },
+          {
+            "path": "results/nihang454-native-resume/KNOWLEDGE_PHASE_RECONCILIATION.md",
+            "sha256": "72d97d0057b48def4cf8b018db40138006e64040fd6624ee6344eeec3e59a5b4"
+          }
+        ]
+      },
+      "ownership": {
+        "status": "PASS",
+        "observation": "No new artisticreference required for reproducibility. Exact original425/actual381native provide sourcecontrols; all Director/physical/style reference roles retained.",
+        "counterexample": "Different source/renderer could mimic tinychanges; actual provenance/camera/engine are mandatory with fresh-control images.",
+        "evidence": [
+          {
+            "path": "results/nihang455-spear-arm/DIRECTOR.md",
+            "sha256": "b757b11ef51778083e72cfce5151b69bbcb07a1d4b9bd28dd448a6a80eb9cda6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/STRATEGY.md",
+            "sha256": "b99de068e3a5088ddae886d5d02fd97a4646bef32f6bd69e249dd3293534b1a6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/HANDLER_REVIEW.md",
+            "sha256": "cda04808e021aa0cabbaf2223859e45e3c80599a116bd95cd1b7fd97e3d3fc60"
+          },
+          {
+            "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+            "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+          },
+          {
+            "path": "results/nihang454-native-resume/KNOWLEDGE_PHASE_RECONCILIATION.md",
+            "sha256": "72d97d0057b48def4cf8b018db40138006e64040fd6624ee6344eeec3e59a5b4"
+          }
+        ]
+      },
+      "arm_support455": {
+        "status": "PASS",
+        "observation": "No new artisticreference required for reproducibility. Exact original425/actual381native provide sourcecontrols; all Director/physical/style reference roles retained.",
+        "counterexample": "Different source/renderer could mimic tinychanges; actual provenance/camera/engine are mandatory with fresh-control images.",
+        "evidence": [
+          {
+            "path": "results/nihang455-spear-arm/DIRECTOR.md",
+            "sha256": "b757b11ef51778083e72cfce5151b69bbcb07a1d4b9bd28dd448a6a80eb9cda6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/STRATEGY.md",
+            "sha256": "b99de068e3a5088ddae886d5d02fd97a4646bef32f6bd69e249dd3293534b1a6"
+          },
+          {
+            "path": "results/nihang455-spear-arm/HANDLER_REVIEW.md",
+            "sha256": "cda04808e021aa0cabbaf2223859e45e3c80599a116bd95cd1b7fd97e3d3fc60"
+          },
+          {
+            "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+            "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+          },
+          {
+            "path": "results/nihang454-native-resume/KNOWLEDGE_PHASE_RECONCILIATION.md",
+            "sha256": "72d97d0057b48def4cf8b018db40138006e64040fd6624ee6344eeec3e59a5b4"
+          }
+        ]
+      }
+    }
+  },
+  "input_digest": "f043e698da5dd47b85a39c7afba8f4ea68356a45e6b9e374e344891467969fe1"
+}

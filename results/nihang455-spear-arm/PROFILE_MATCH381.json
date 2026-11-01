@@ -1,0 +1,18 @@
+{
+  "status": "FAIL_EXACT_RGB_PENDING_ORDER_CONTROL",
+  "max_rgb": 1,
+  "different_pixels": 39,
+  "total_pixels": 331776,
+  "max_camera_entry_delta": 0.0,
+  "observation": "Only1LSB at39pixels; actual camera matrices match exactly. Integration333follows otherframes, original425333is first. Hypothesis: frame-order dependent evaluation/EEVEEhistory. Do not silently label0orrelaxnativeguards. Source arm/cloth poses remain scoped positive; finalmedia must consume fresh333firstprofile control before denserender.",
+  "evidence": [
+    {
+      "path": ".runtime/factory-native/leader455-c381-arm-integration455/frame.png",
+      "sha256": "deee0fe67ff823777ff9d0d2e8389c11f3ff0bf02acd6eb30ba1ff732c39d9a3"
+    },
+    {
+      "path": ".runtime/factory-native/leader455-c381-arm-match425455/frame.png",
+      "sha256": "d63697e79f8f1c160d54d27ab2135f94808475c2a45fe02a785a61d9d492da7c"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "target455",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455"
+    ],
+    "acceptance": "Actual343skin/cuff/elbow/whole-grasp from direct and reverse whole-arm and intended425views;140frame source/preservation guards. Static target is not motion.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/target455-recipe.json",
+      "sha256": "cab110b5a5710c7bfb67ce9f2858ba2a4af918f79f6aa20c737ad92f01fd0a53"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader454-c375-repair-repair375/scene.blend",
+      "sha256": "2c13e374d62919a70bde9bc9e9cba2da301094d70bb1a5a4570e5bff1a1daafa"
+    }
+  },
+  {
+    "id": "direct455",
+    "kind": "proof",
+    "depends_on": [
+      "target455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455"
+    ],
+    "acceptance": "Actual343skin/cuff/elbow/whole-grasp from direct and reverse whole-arm and intended425views;140frame source/preservation guards. Static target is not motion.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/direct455-recipe.json",
+      "sha256": "78e6af24a960722ec0a84d90ae56ce96557b354df6c73489431cf4a6af294354"
+    }
+  },
+  {
+    "id": "reverse455",
+    "kind": "proof",
+    "depends_on": [
+      "target455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455"
+    ],
+    "acceptance": "Actual343skin/cuff/elbow/whole-grasp from direct and reverse whole-arm and intended425views;140frame source/preservation guards. Static target is not motion.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/reverse455-recipe.json",
+      "sha256": "659707964f75c6852d4b97bf468204d7432c2b220eeec39927d0bb2e22dee485"
+    }
+  },
+  {
+    "id": "grip455",
+    "kind": "proof",
+    "depends_on": [
+      "target455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455"
+    ],
+    "acceptance": "Actual343skin/cuff/elbow/whole-grasp from direct and reverse whole-arm and intended425views;140frame source/preservation guards. Static target is not motion.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/grip455-recipe.json",
+      "sha256": "9f93960817468e21df91723101a4b676c58a18b8d6f5d4f559c1776835ad8e3e"
+    }
+  },
+  {
+    "id": "edge455",
+    "kind": "proof",
+    "depends_on": [
+      "target455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455"
+    ],
+    "acceptance": "Actual343skin/cuff/elbow/whole-grasp from direct and reverse whole-arm and intended425views;140frame source/preservation guards. Static target is not motion.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/edge455-recipe.json",
+      "sha256": "07fd453318819dc94e87e8c33fadcc77e88f9dd3d0fd48450bd4831f28da163b"
+    }
+  },
+  {
+    "id": "form455",
+    "kind": "proof",
+    "depends_on": [
+      "target455",
+      "direct455",
+      "reverse455",
+      "grip455",
+      "edge455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455"
+    ],
+    "acceptance": "Actual343skin/cuff/elbow/whole-grasp from direct and reverse whole-arm and intended425views;140frame source/preservation guards. Static target is not motion.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/form455-recipe.json",
+      "sha256": "d10516691dec966f1d094690fd151a4c0f4f3cf1af621f22f72d47ab6df0240b"
+    }
+  }
+]

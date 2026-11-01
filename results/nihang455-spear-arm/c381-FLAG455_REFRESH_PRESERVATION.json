@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "guard": "FLAG455_REFRESH_PRESERVATION",
+  "definition": {
+    "actor": 0,
+    "horse": 0,
+    "pole": 0,
+    "new_cache": 0,
+    "pins": 0.006,
+    "stretch": 1.7
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_flag455.py",
+    "sha256": "b01983bd41bd93f270bc9a3732cb8dd98e19a701e3c58f0517b0a2e68fd436d2"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "43bf38f4fc111e8a03ee13f79181cd2a6bdd2a4710efb0de43b9cd08b215a2e7"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/spear455-final-profile-tests/stdout.log",
+    "sha256": "d473f440b2bb9778f5868da18ba96713e26436d270cdb4a6f7cda5335f721f94"
+  },
+  "checks": {
+    "known_source": true,
+    "qualified_pose": true,
+    "receipt_before_invalidation": true,
+    "current_cache_digest": true,
+    "protected_signatures": true,
+    "original_solver_limits": true
+  },
+  "limitations": "Code/offline qualification; solver/art/AVstill require actual outputs."
+}

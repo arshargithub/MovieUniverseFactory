@@ -1,0 +1,78 @@
+[
+  {
+    "id": "transfer455",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455"
+    ],
+    "acceptance": "140native source/pose/length/localhand/frozen/horse/pole guards, unchanged qualified343form; revealing direct/reverse full-arm phase images and actual full-action intended view.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/transfer455-recipe.json",
+      "sha256": "a97d7d08aeca0fb3dbdd7430b589f1cf1edc18f6d462c3f80f3434027256fcc3"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader455-c379-arm-target455/scene.blend",
+      "sha256": "7c8f733f5efe2c070b8c5b6b1289a90c6d5c58d6eb18bc456fe14c860bb436f0"
+    }
+  },
+  {
+    "id": "leftphase455",
+    "kind": "proof",
+    "depends_on": [
+      "transfer455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455"
+    ],
+    "acceptance": "140native source/pose/length/localhand/frozen/horse/pole guards, unchanged qualified343form; revealing direct/reverse full-arm phase images and actual full-action intended view.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/leftphase455-recipe.json",
+      "sha256": "9d1743c6d567bf20ce530f4c68898a77120005d50e97d03bb2b048d098d4fb1b"
+    }
+  },
+  {
+    "id": "reversephase455",
+    "kind": "proof",
+    "depends_on": [
+      "transfer455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455"
+    ],
+    "acceptance": "140native source/pose/length/localhand/frozen/horse/pole guards, unchanged qualified343form; revealing direct/reverse full-arm phase images and actual full-action intended view.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/reversephase455-recipe.json",
+      "sha256": "e67529badd17d76d550a37c8bb69c6cc4551eac9469cea8b9d71ce7867f93165"
+    }
+  },
+  {
+    "id": "pose455",
+    "kind": "proof",
+    "depends_on": [
+      "transfer455",
+      "leftphase455",
+      "reversephase455"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455"
+    ],
+    "acceptance": "140native source/pose/length/localhand/frozen/horse/pole guards, unchanged qualified343form; revealing direct/reverse full-arm phase images and actual full-action intended view.",
+    "native_recipe": {
+      "path": "results/nihang455-spear-arm/pose455-recipe.json",
+      "sha256": "f208708ad773358c204e80458e8a9e78572bae02253ca412361122b118cb3088"
+    }
+  }
+]
