@@ -1169,6 +1169,12 @@ class Controller:
         if reason in {'director_review','material_decision'}:
             proposals=[pk.read_json(self.root,b['path']) for b in evidence.values() if b['path'].endswith('.json')]
             if reason=='director_review':
+                # Director456: every newly submitted video needs frame-exact
+                # review metadata. Historical receipts/files remain unchanged.
+                from .review_metadata456 import validate_queue
+                for proposal in proposals:
+                    if proposal.get('status') == 'AWAITING_DIRECTOR_AV':
+                        validate_queue(self.root, proposal)
                 director_av=director_av or any(x.get('status')=='AWAITING_DIRECTOR_AV' and
                     not x.get('open_visible_defects',[]) and x.get('candidate') for x in proposals)
             else:
