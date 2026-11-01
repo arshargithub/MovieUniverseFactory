@@ -1,0 +1,82 @@
+[
+  {
+    "id": "flag457",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Current input/cache digest,189solverframes and actual direct/reverse/film cloth poses before fullmovie frame rendering.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c391-flag457-recipe.json",
+      "sha256": "02797ee0d299daaa7a12203820ada3fb0b0b34403d05e00b4e61f4586d6bac8e"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader457-c389-transfer457/scene.blend",
+      "sha256": "e2cc3d4733013483a0719618cd9305d3dee2562e8a771e47c985bae059e18553"
+    }
+  },
+  {
+    "id": "clothA",
+    "kind": "proof",
+    "depends_on": [
+      "flag457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Current input/cache digest,189solverframes and actual direct/reverse/film cloth poses before fullmovie frame rendering.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c391-clothA-recipe.json",
+      "sha256": "fdc1ad42bc3ae60169c5920698430b7f166a1367092800dfe5376e4cad5b5ff2"
+    }
+  },
+  {
+    "id": "clothB",
+    "kind": "proof",
+    "depends_on": [
+      "flag457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Current input/cache digest,189solverframes and actual direct/reverse/film cloth poses before fullmovie frame rendering.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c391-clothB-recipe.json",
+      "sha256": "18923632c216066aac628222cc2f424bd0ea8a5f835e57b6bdc39551e6008c0e"
+    }
+  },
+  {
+    "id": "clothFilm",
+    "kind": "proof",
+    "depends_on": [
+      "flag457",
+      "clothA",
+      "clothB"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Current input/cache digest,189solverframes and actual direct/reverse/film cloth poses before fullmovie frame rendering.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c391-clothFilm-recipe.json",
+      "sha256": "502d361b83e4fb00f72b3f5af3533280d03eb683d41060e04f84068b27cecff3"
+    }
+  }
+]

@@ -1,0 +1,3 @@
+# Reviewed bounded source selection
+
+The inherited98-source excerpt packet was47,951bytes before new457authority. Read the full Native334guide, including entry, qualified operation envelope, recovery and limitations. Keep its immutable full binding/status/statement/scope; select exact lines11–22(entry/bridge/reopen sequence) rather than11–29(which also begins old numeric-demonstration detail). The full guide remains mandatory and was read; no original instructions, failures, history or other required source is removed. This is explicit evidence excerpt selection under330, not silent rule truncation or a higher cap.

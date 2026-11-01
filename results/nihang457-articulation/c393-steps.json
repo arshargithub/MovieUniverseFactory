@@ -1,0 +1,184 @@
+[
+  {
+    "id": "profile457",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Same current source and camera/profile, actual first/middle/last and every frame indexed; DirectorAVpending.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c393-profile457-recipe.json",
+      "sha256": "dfc3be19c1d246354f650c4cd15eef5d32b480d4f9c3cd0a199e4a6c9f58678c"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader457-c392-source457/scene.blend",
+      "sha256": "dbdddb7ffb55119b122c5b7531be65dcb2407a0b292ab8e5862469e8aca3c8d3"
+    }
+  },
+  {
+    "id": "probe457",
+    "kind": "proof",
+    "depends_on": [
+      "profile457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Same current source and camera/profile, actual first/middle/last and every frame indexed; DirectorAVpending.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c393-probe457-recipe.json",
+      "sha256": "93bff601ea3620be5515059df6c525d52550ac18eb6a9b0ed769aad17e7cead8"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader457-c392-source457/scene.blend",
+      "sha256": "dbdddb7ffb55119b122c5b7531be65dcb2407a0b292ab8e5862469e8aca3c8d3"
+    }
+  },
+  {
+    "id": "full457_0",
+    "kind": "proof",
+    "depends_on": [
+      "probe457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Same current source and camera/profile, actual first/middle/last and every frame indexed; DirectorAVpending.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c393-full457_0-recipe.json",
+      "sha256": "7741020c509ae12422b54550a9fd30c963577ddb78b053181f35cf8e22421bce"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader457-c392-source457/scene.blend",
+      "sha256": "dbdddb7ffb55119b122c5b7531be65dcb2407a0b292ab8e5862469e8aca3c8d3"
+    }
+  },
+  {
+    "id": "full457_1",
+    "kind": "proof",
+    "depends_on": [
+      "probe457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Same current source and camera/profile, actual first/middle/last and every frame indexed; DirectorAVpending.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c393-full457_1-recipe.json",
+      "sha256": "e6313b0fbda98f1f74ccbb156063e28fcf6fd0e90c81a081d485b0c0abaf529c"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader457-c392-source457/scene.blend",
+      "sha256": "dbdddb7ffb55119b122c5b7531be65dcb2407a0b292ab8e5862469e8aca3c8d3"
+    }
+  },
+  {
+    "id": "full457_2",
+    "kind": "proof",
+    "depends_on": [
+      "probe457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Same current source and camera/profile, actual first/middle/last and every frame indexed; DirectorAVpending.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c393-full457_2-recipe.json",
+      "sha256": "501dcae1e2489c197b2de3393bc6355979b34b69c4e5c07a2175a02a0c961f0d"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader457-c392-source457/scene.blend",
+      "sha256": "dbdddb7ffb55119b122c5b7531be65dcb2407a0b292ab8e5862469e8aca3c8d3"
+    }
+  },
+  {
+    "id": "full457_3",
+    "kind": "proof",
+    "depends_on": [
+      "probe457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Same current source and camera/profile, actual first/middle/last and every frame indexed; DirectorAVpending.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c393-full457_3-recipe.json",
+      "sha256": "b710de96f91e4f91f1350fedce8f7e0ef4bc5502a980c50315e1dffcf50ed487"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader457-c392-source457/scene.blend",
+      "sha256": "dbdddb7ffb55119b122c5b7531be65dcb2407a0b292ab8e5862469e8aca3c8d3"
+    }
+  },
+  {
+    "id": "full457_4",
+    "kind": "proof",
+    "depends_on": [
+      "probe457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Same current source and camera/profile, actual first/middle/last and every frame indexed; DirectorAVpending.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c393-full457_4-recipe.json",
+      "sha256": "4c12f240cf2a51e974ae974bc1ec8130e5f8a9c75e21b85ecb7082ab0a5a567b"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader457-c392-source457/scene.blend",
+      "sha256": "dbdddb7ffb55119b122c5b7531be65dcb2407a0b292ab8e5862469e8aca3c8d3"
+    }
+  },
+  {
+    "id": "full457_5",
+    "kind": "proof",
+    "depends_on": [
+      "probe457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Same current source and camera/profile, actual first/middle/last and every frame indexed; DirectorAVpending.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c393-full457_5-recipe.json",
+      "sha256": "5bbb9897fdc714c6bfb4eb0dca3d844209474bdb7404ff450f905f87551222e4"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader457-c392-source457/scene.blend",
+      "sha256": "dbdddb7ffb55119b122c5b7531be65dcb2407a0b292ab8e5862469e8aca3c8d3"
+    }
+  }
+]

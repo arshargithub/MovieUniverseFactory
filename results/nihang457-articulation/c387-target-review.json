@@ -1,0 +1,197 @@
+{
+  "verdict": "PASS",
+  "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone.",
+  "comparison": "Compared with actual386wholechain/source333, physical neutral loaded hand/grip references, and current native guards. Broader face/clothes/left performance not qualified.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader457-c387-targetFilm/snapshot.json",
+      "sha256": "af263a9d0a963ae7fb1b205e150cf481d7313a54a8da9fe2dd4826a04aabee87"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader457-c387-targetFilm/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader457-c387-targetFilm/script-diagnostics.json",
+      "sha256": "20c620154879c1c8cc8624b95f139fd2065c939c607ed754d5c600e72e485bff"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/leader457-c387-targetFilm/frame.png",
+      "sha256": "82f31748436eb0b6b1b34b18e7ef2ca6ccecfdb5ea7dbc99b5656749ee850ae0"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/leader457-c387-targetFilm/frames.json",
+      "sha256": "0e5985a1e9357c1acf80dac9191021de708d97f168d950020a6e91745e79ba87"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/leader457-c387-targetFilm/frame.png",
+      "sha256": "82f31748436eb0b6b1b34b18e7ef2ca6ccecfdb5ea7dbc99b5656749ee850ae0"
+    },
+    "inspection": {
+      "path": "results/nihang457-articulation/c387-target-ASSESSMENT.json",
+      "sha256": "d01cc3a303a6d2860a2464e07d9617bea9f9ffbb7345f08f1633306345963604"
+    }
+  },
+  "run_digest": "781e4baaba99d01dd8f4fa66a0078e51ae6a3527c5ed6eb8691d7dbb8d46289d",
+  "proof_kinds397": [
+    "transport",
+    "target_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "leader"
+      ],
+      "feature": "leader-grasp-anatomy",
+      "proof_kind": "target_form",
+      "conditions": {
+        "unit": "wrist457",
+        "scope": "Right wrist/forearm and retained local closed fist at333only. Left spear arm remains deferred/rejected; no moving pose or wholeleader/AVapproval.",
+        "native": {
+          "path": ".runtime/factory-native/leader457-c387-target457/scene.blend",
+          "sha256": "61e1f2431cf952bb8391de0739ee77779f742b8cefca053209ac2444a36f72a5"
+        },
+        "profile": "Current381derived333; direct/reverse wholechain, bare hand-edge detail and actual425filmview.140preservation rows; static333horse clearance.",
+        "pending": [
+          "Director313fullspeedAV",
+          "Final combined leader review",
+          "Broader leader/crowd finish"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "leader",
+          "status": "PASS",
+          "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_333",
+                "targetA:frame",
+                "targetA:frame_333",
+                "targetB:frame",
+                "targetB:frame_333",
+                "targetDetail:frame",
+                "targetDetail:frame_333",
+                "authored_native"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader457-c387-targetFilm/frame.png",
+            "sha256": "82f31748436eb0b6b1b34b18e7ef2ca6ccecfdb5ea7dbc99b5656749ee850ae0"
+          },
+          "candidate_digest": "cf34e5c282477d0af883a7e424f81c996bf5065658db42c9996f9c5d51cb6393",
+          "mode": "image",
+          "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+        },
+        "frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader457-c387-targetFilm/frame.png",
+            "sha256": "82f31748436eb0b6b1b34b18e7ef2ca6ccecfdb5ea7dbc99b5656749ee850ae0"
+          },
+          "candidate_digest": "cf34e5c282477d0af883a7e424f81c996bf5065658db42c9996f9c5d51cb6393",
+          "mode": "image",
+          "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+        },
+        "targetA:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader457-c387-targetA/frame.png",
+            "sha256": "d23c97280709527cbd22348f828cf7717baec3728f2aef92b2037024c94ad4bb"
+          },
+          "candidate_digest": "cf34e5c282477d0af883a7e424f81c996bf5065658db42c9996f9c5d51cb6393",
+          "mode": "image",
+          "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+        },
+        "targetA:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader457-c387-targetA/frame.png",
+            "sha256": "d23c97280709527cbd22348f828cf7717baec3728f2aef92b2037024c94ad4bb"
+          },
+          "candidate_digest": "cf34e5c282477d0af883a7e424f81c996bf5065658db42c9996f9c5d51cb6393",
+          "mode": "image",
+          "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+        },
+        "targetB:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader457-c387-targetB/frame.png",
+            "sha256": "fd61f4501daba2eb71bde30ce2101390d28599a7741440b023454b0ecc801fbf"
+          },
+          "candidate_digest": "cf34e5c282477d0af883a7e424f81c996bf5065658db42c9996f9c5d51cb6393",
+          "mode": "image",
+          "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+        },
+        "targetB:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader457-c387-targetB/frame.png",
+            "sha256": "fd61f4501daba2eb71bde30ce2101390d28599a7741440b023454b0ecc801fbf"
+          },
+          "candidate_digest": "cf34e5c282477d0af883a7e424f81c996bf5065658db42c9996f9c5d51cb6393",
+          "mode": "image",
+          "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+        },
+        "targetDetail:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader457-c387-targetDetail/frame.png",
+            "sha256": "0d2f987ccf459f907f53cbc8aa653a4c00af88287ab3ab1d2832764718243a9a"
+          },
+          "candidate_digest": "cf34e5c282477d0af883a7e424f81c996bf5065658db42c9996f9c5d51cb6393",
+          "mode": "image",
+          "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+        },
+        "targetDetail:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader457-c387-targetDetail/frame.png",
+            "sha256": "0d2f987ccf459f907f53cbc8aa653a4c00af88287ab3ab1d2832764718243a9a"
+          },
+          "candidate_digest": "cf34e5c282477d0af883a7e424f81c996bf5065658db42c9996f9c5d51cb6393",
+          "mode": "image",
+          "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+        },
+        "authored_native": {
+          "binding": {
+            "path": ".runtime/factory-native/leader457-c387-target457/scene.blend",
+            "sha256": "61e1f2431cf952bb8391de0739ee77779f742b8cefca053209ac2444a36f72a5"
+          },
+          "candidate_digest": "cf34e5c282477d0af883a7e424f81c996bf5065658db42c9996f9c5d51cb6393",
+          "mode": "technical",
+          "observation": "Actual saved derivative matching inspected controls; scoped proof only."
+        }
+      }
+    }
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Right wrist/forearm and retained local closed fist at333only. Left spear arm remains deferred/rejected; no moving pose or wholeleader/AVapproval."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+    },
+    "leader": {
+      "status": "PASS",
+      "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+    },
+    "ownership455": {
+      "status": "PASS",
+      "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Direct and reverse show a continuous forearm-to-hand line rather than source38.85degree palm/forearm bend. Target3.10degrees; closed fist/thumb shape preserved locally1.68e-6. Bare-edge hand shows no backward wrist hook. Forearm/cuff stay connected. Reins still enter/exit enclosed grip; horse clearance has0consistentdeepinteriors and5.8mmnearestsurface. Film333right hand is partly occluded by horse, so dedicated chain views supply anatomy evidence; no visibility-based art pass from film alone."
+    }
+  }
+}

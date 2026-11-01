@@ -1,0 +1,103 @@
+[
+  {
+    "id": "source457",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "A333probe must actually frame the pennant and ties; then303/314/333/343/367direct/reverse and intendedfilm views, original391physics guards and exact source persistence.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c392-source457-recipe.json",
+      "sha256": "77ac8a61b00d590f4f08f38a50c36594eac3731644ae3135b0b47bff06ca6708"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader457-c391-flag457/scene.blend",
+      "sha256": "346b0798728003cc1f3d544717970db1d079e1643dc3146ac28bb8d9269742e7"
+    }
+  },
+  {
+    "id": "clothProbe",
+    "kind": "proof",
+    "depends_on": [
+      "source457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "A333probe must actually frame the pennant and ties; then303/314/333/343/367direct/reverse and intendedfilm views, original391physics guards and exact source persistence.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c392-clothProbe-recipe.json",
+      "sha256": "de61a4b84d6a4556747bc83ad29d241adf8e2fae7fe03da2ee437b0bb90d726e"
+    }
+  },
+  {
+    "id": "clothA",
+    "kind": "proof",
+    "depends_on": [
+      "source457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "A333probe must actually frame the pennant and ties; then303/314/333/343/367direct/reverse and intendedfilm views, original391physics guards and exact source persistence.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c392-clothA-recipe.json",
+      "sha256": "7a37515cc5cd6239f734ec7ceeb6650e56748d576f6526144ebf61c09cc0ad34"
+    }
+  },
+  {
+    "id": "clothB",
+    "kind": "proof",
+    "depends_on": [
+      "source457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "A333probe must actually frame the pennant and ties; then303/314/333/343/367direct/reverse and intendedfilm views, original391physics guards and exact source persistence.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c392-clothB-recipe.json",
+      "sha256": "27f64f4359972e9a117df7dc48cc493faab4966f65911a160f122712e3f90e5c"
+    }
+  },
+  {
+    "id": "clothFilm",
+    "kind": "proof",
+    "depends_on": [
+      "source457",
+      "clothA",
+      "clothB",
+      "clothProbe",
+      "clothProbe"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "A333probe must actually frame the pennant and ties; then303/314/333/343/367direct/reverse and intendedfilm views, original391physics guards and exact source persistence.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c392-clothFilm-recipe.json",
+      "sha256": "502d361b83e4fb00f72b3f5af3533280d03eb683d41060e04f84068b27cecff3"
+    }
+  }
+]

@@ -1,0 +1,1828 @@
+{
+  "input_digest": "f483dfb592108e0886709e14ba56ab0e67d494d29af9dbfa8853c3b6e5185a18",
+  "outcome": "complete",
+  "artifact": {
+    "requirements": [
+      {
+        "criterion": "Exact accepted80horse geometry/rig/rearing and430tail,425camera/light/geography, soundtrack and protected masters unchanged. Leader-only motion/appearance may vary under428microtasks.",
+        "director_av": false,
+        "id": "preservation",
+        "modes": [
+          "technical",
+          "authority"
+        ]
+      },
+      {
+        "criterion": "Purposeful gather, lift and command with coordinated shoulder/elbow/forearm; no phase-locked90degree elbow or horizontal forearm throughout. Current right wrist and local left grip preserved.",
+        "director_av": false,
+        "id": "leader",
+        "modes": [
+          "image",
+          "technical"
+        ]
+      },
+      {
+        "criterion": "Director reviews full qualified action276..367with current corrections,456frame metadata and existing audio. No unsupported diagnostic pre-roll or oldvideo substitution.",
+        "director_av": true,
+        "id": "director_av",
+        "modes": [
+          "direct_motion",
+          "direct_audio"
+        ]
+      },
+      {
+        "criterion": "Current381native actual bone/rest/palm/forearm matrices and ownership, sourceclock/boundary and cache provenance acquired without edits before authoring.",
+        "director_av": false,
+        "id": "ownership455",
+        "modes": [
+          "technical"
+        ]
+      },
+      {
+        "criterion": "Current-input tied flag under original solver/guards, with actual pose/clearance evidence. Unchanged source flag may be preserved only while pole input stays identical.",
+        "director_av": false,
+        "id": "flag455",
+        "modes": [
+          "image",
+          "technical"
+        ]
+      }
+    ],
+    "beats": [
+      {
+        "audience_read": "The commanding spear arm looks naturally bent and supported while the accepted horse rear retains its power.",
+        "framing": "Accepted425whole-mounted shot plus revealing arm/shaft/cuff controls; final complete rear, not only hand closeup.",
+        "id": "exchange",
+        "lenses": {
+          "anatomy_contact": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455"
+            ],
+            "why": "Actual shoulder\u2013wrist distance determines elbow angle at fixed segment lengths; preserve whole local grip and contact station."
+          },
+          "animation_physics": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455"
+            ],
+            "why": "Fixed shaft-local station avoids a sliding clenched hand; test every action frame and preserve accepted horse/right hand."
+          },
+          "camera_editorial": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455"
+            ],
+            "why": "Worst complete-arm and reverse views precede full shot; full-rear review must include current hand corrections."
+          },
+          "effects_environment": {
+            "applies": false,
+            "requirements": [],
+            "why": "No FX/environment work."
+          },
+          "production_reuse": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455"
+            ],
+            "why": "Use current375source, preserve valid scoped proofs/history, reuse exact rendered controls and execution-phase packets."
+          },
+          "sound_music": {
+            "applies": false,
+            "requirements": [],
+            "why": "Audio unchanged; AV not tested."
+          },
+          "story_performance": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455"
+            ],
+            "why": "Preserve commanding permission cue and powerful accepted rear; natural arm support serves character authority."
+          }
+        }
+      }
+    ],
+    "derivations": {
+      "director_av": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance"
+        ],
+        "derivation": "Director reviews complete rearing shot with current hand and arm corrections, original action/camera and existing audio; no old full-shot substitution or inferred AVapproval.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435"
+        ]
+      },
+      "leader": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance"
+        ],
+        "derivation": "Raised spear arm has a natural approximately90-degree elbow, supported wrist/cuff and intact whole local grasp on the shaft. Current right grip and accepted horse preserved. Whole-arm and temporal proof, not isolated angle.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435"
+        ]
+      },
+      "preservation": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance"
+        ],
+        "derivation": "Exact accepted80horse geometry/rig/rearing and430tail,425camera/light/geography, soundtrack and protected masters unchanged. Leader-only motion/appearance may vary under428microtasks.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435"
+        ]
+      },
+      "ownership455": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance"
+        ],
+        "derivation": "Actual arm/shaft ownership, lengths, axis, source scale and140frame fixed-station reach, flag cache provenance and restored333source. Diagnostic only, not arm form acceptance.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435"
+        ]
+      },
+      "flag455": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance"
+        ],
+        "derivation": "Tied pennant uses actual current pole motion, visibly remains attached without explosive stretch/face interference; actor/horse/arm preserved. Full-speed DirectorAVpending.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435"
+        ]
+      }
+    },
+    "context_mapping": {
+      "direction": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "learnings": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "film_language": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director_preferences": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "references": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "controls": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "constraints": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "cast_findings": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "audit348": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "reconciliation351": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy352": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy353": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "lessons352": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy354": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "retro354": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "lessons353": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy357": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "lessons354": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy358": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "lessons357": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy361": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "lessons358": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "routing360": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy362": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "lessons361": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "audit363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "structural111": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "causal363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "cloth363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director374": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy374": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "carry373": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "form_failure365": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director375": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "carry374": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director376": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "carry375": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director379": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "reference378": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "target379": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director380": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director381": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "target381": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director383": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy383": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "carry381": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director384": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy384": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "refs384": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director386": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "scope386": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "effects386": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "audit385": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy386": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director387": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "closure226": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director390": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "strategy390": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director402": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director404": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director409": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director411": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director412": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "progress412": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "nano_reassessment412": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director416": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director-extra25": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director424": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "continuity423": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "rear_approval423": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "camera_handler424": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director425": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "handler425": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director426": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "tail426_followup": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "tail426_reuse": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "tail426_handler": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "tail426_build_handler": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director429": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "tail430": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "micro428": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "audit427": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "handler429": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director431grip": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director432both": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "visual431": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "hand433": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director433wrist": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director438": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director439": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "grasp439": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "learn438": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director440": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director441": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director454": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director455": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      },
+      "director457": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455"
+        ],
+        "reason": "Apply retained authority/reference/lesson in its original scope; current457unit and456known failures decide what is frozen versus revalidated."
+      }
+    },
+    "knowledge_mapping": {
+      "anatomy": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "animal_coordination": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "anticipation": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_contact": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_deformation": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_performance": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_reference": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_reuse": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_staging": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_surface": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "authority": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "cache_safety": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "construction_interfaces": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "crowd_support": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "current_state": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "drainage_use": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "economics": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "look": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "motion": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "render_profile": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "representation": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "reuse_envelope": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "rights": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "secondary": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "sikh_cloth": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "sikh_geography": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "sikh_motion": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "sikh_scope": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "stopping": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "strategy": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "vehicle_response": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "versioning": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "visual_gate": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      }
+    },
+    "reference_readiness": {
+      "decisions": {
+        "command": {
+          "decision": "reuse_existing",
+          "reason": "Actual native source/neutral and independent labelled palmar publisher preview ground technical anatomical correspondence only. Corrected grip/contact still not qualified.",
+          "references": [
+            {
+              "coverage": {
+                "hoist": "Reference16.3..18.3raised spear; actual current314..367controls",
+                "plant": "M1exact303/305invariant",
+                "support": "Same fixed horse/current seat and hand source"
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                }
+              ],
+              "excluded_authority": "No unobserved rear construction, exact likeness, captions or arbitrary simulation qualification.",
+              "governs": "command",
+              "id": "mounted_performance429",
+              "observation": "Actual supplied plant\u2192raised spear through rear, paired with338qualified plant source. Current M2test asks whether retained recovery/attention already reads; no new reference deficit observed.",
+              "origin": "director",
+              "provenance": "Existing local Director/accepted source bound and inspected; no new provider.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Recipient inventory or visible proof exposes a missing reference/view, invalid old cache or unresolved owner.",
+          "status": "sufficient"
+        },
+        "grasp": {
+          "decision": "reuse_existing",
+          "reason": "Real grasp/anatomy visual controls plus independently verified native Rpalmar correspondence define hand target; primary equitation guidance adds rein routing, not film identity.",
+          "references": [
+            {
+              "coverage": {
+                "enclosure": "Hammer photo shows four fingers wrapping around one shaft.",
+                "thumb": "Thumb lies across and closes index side; no separated pointing thumb.",
+                "wrist": "Whole hand/palm and forearm visible around handle."
+              },
+              "evidence": [
+                {
+                  "path": "results/nihang431-grip/reference/hammer-grip.jpg",
+                  "sha256": "e8134d9ca9d7069c7c5a1846937b749c4f66f207921869ca55d88bda3140c1ab"
+                },
+                {
+                  "path": "results/nihang431-grip/reference/greenough-rod.jpg",
+                  "sha256": "9eaf6eb2bd26cc668cc5f1f10049dafb14e8c546ec20dacce0c9bf14bc7ddc17"
+                }
+              ],
+              "excluded_authority": "No identity, lighting, skin texture or photorealistic film-style authority.",
+              "governs": "grasp",
+              "id": "power435",
+              "observation": "Hammer/anatomy define finger/thumb enclosure; Rdonor native curvature and mirrored landmarks resolve palm side. Primary USEF/4-H rein routing reviewed in441strategy. Actual new Rimages still required.",
+              "origin": "image_search",
+              "provenance": "George Hodan CC0 hammer photo; NGA public-domain Greenough study, retained435source manifest.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Ambiguous anatomical side/contact cannot be resolved from these revealing source controls.",
+          "status": "sufficient"
+        },
+        "look": {
+          "decision": "reuse_existing",
+          "reason": "Actual native source/neutral and independent labelled palmar publisher preview ground technical anatomical correspondence only. Corrected grip/contact still not qualified.",
+          "references": [
+            {
+              "coverage": {
+                "cloth": "Reference gathered waist/chola/lap and supporting mount.",
+                "film": "Actual accepted Pashtun7.5s inspected in427; directional surface hierarchy, not identity/lighting.",
+                "head": "Actual8s/25s wrapped crown/beard and current comparison."
+              },
+              "evidence": [
+                {
+                  "path": "results/nihang427-audit/leader-reference-current.jpg",
+                  "sha256": "c85eeae5116e9676f1fcc8b2775da683040b3c713107e4a709a6df2f6bd21b84"
+                }
+              ],
+              "excluded_authority": "No unobserved rear construction, exact likeness, captions or arbitrary simulation qualification.",
+              "governs": "look",
+              "id": "leader_design429",
+              "observation": "{'head': 'Actual8s/25s wrapped crown/beard and current comparison.', 'cloth': 'Reference gathered waist/chola/lap and supporting mount.', 'film': 'Actual accepted Pashtun7.5s inspected in427; directional surface hierarchy, not identity/lighting.'}",
+              "origin": "accepted_asset",
+              "provenance": "Existing local Director/accepted source bound and inspected; no new provider.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Recipient inventory or visible proof exposes a missing reference/view, invalid old cache or unresolved owner.",
+          "status": "sufficient"
+        },
+        "ownership": {
+          "decision": "reuse_existing",
+          "reason": "Actual native source/neutral and independent labelled palmar publisher preview ground technical anatomical correspondence only. Corrected grip/contact still not qualified.",
+          "references": [
+            {
+              "coverage": {
+                "clock": "Current276..367 action, actual selected333 state and retained source hashes.",
+                "source": "Exact current source with accepted body/tail and existing coherent rig; fixed diagnostic will resolve current owner unknown."
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/factory-native/tail426-c329-tail-target/scene.blend",
+                  "sha256": "ec00536b22b80a272a95e94231f68f270992dd11052d9b406915f27ce2d35eaa"
+                }
+              ],
+              "excluded_authority": "No unobserved rear construction, exact likeness, captions or arbitrary simulation qualification.",
+              "governs": "ownership",
+              "id": "tail_accepted430",
+              "observation": "{'source': 'Exact current source with accepted body/tail and existing coherent rig; fixed diagnostic will resolve current owner unknown.', 'clock': 'Current276..367 action, actual selected333 state and retained source hashes.'}",
+              "origin": "accepted_asset",
+              "provenance": "Existing local Director/accepted source bound and inspected; no new provider.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Recipient inventory or visible proof exposes a missing reference/view, invalid old cache or unresolved owner.",
+          "status": "sufficient"
+        },
+        "arm_support455": {
+          "decision": "reuse_existing",
+          "status": "sufficient",
+          "reason": "Director video shows bent supported arm and coordinated spear command; Director specifies approximate right angle. Native geometry supplies actual lengths/reach, not a photo-derived metric.",
+          "reopen_when": "Whole-arm or wrist support is ambiguous in these controls or reference does not cover the proposed grip/phase.",
+          "references": [
+            {
+              "id": "leader_reference429",
+              "origin": "director",
+              "observation": "At17.0and18.3seconds the leader keeps a visibly bent supported arm through rear/recovery and the spear signal; hand/arm/shaft read together. No exact joint angle inferred from perspective.",
+              "coverage": {
+                "whole_arm": "Visible upper arm/forearm bend, not a detached hand pose.",
+                "grip": "Closed hand remains related to shaft.",
+                "phase": "Raised rear and recovery/permission phases shown."
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                },
+                {
+                  "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+                  "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+                },
+                {
+                  "path": "results/nihang455-spear-arm/references/reference-18.3.jpg",
+                  "sha256": "45f260e70e98144289e1a4c560d493ddd6d48f860baa1c011d59835f92d56756"
+                }
+              ],
+              "provenance": "Director-supplied reference-b.mov; exact still timestamps extracted locally, no generated physical authority.",
+              "rights_use": "reference_only",
+              "governs": "arm_support455",
+              "excluded_authority": "No actor identity, photorealistic style, lighting or precise 3Dangle measurement."
+            }
+          ]
+        }
+      },
+      "scope": {
+        "id": "leader429",
+        "kind": "production",
+        "needs": [
+          {
+            "coverage": [
+              "source",
+              "clock"
+            ],
+            "critical": true,
+            "id": "ownership",
+            "purpose": "technical_validation",
+            "question": "Which actual controls/visible owners and caches does the current source use?"
+          },
+          {
+            "coverage": [
+              "plant",
+              "hoist",
+              "support"
+            ],
+            "critical": true,
+            "id": "command",
+            "purpose": "motion_mechanics",
+            "question": "How does a skilled mounted leader plant/recover/hoist and absorb the action?"
+          },
+          {
+            "coverage": [
+              "head",
+              "cloth",
+              "film"
+            ],
+            "critical": true,
+            "id": "look",
+            "purpose": "design",
+            "question": "What visible construction and same-film quality should this leader reach?"
+          },
+          {
+            "coverage": [
+              "enclosure",
+              "thumb",
+              "wrist"
+            ],
+            "critical": true,
+            "id": "grasp",
+            "purpose": "physical_form",
+            "question": "How must fingers and thumb oppose/enclose a cylindrical shaft with natural joints?"
+          },
+          {
+            "id": "arm_support455",
+            "purpose": "physical_form",
+            "question": "What makes the raised commanding arm supported, with a bent elbow and intact grip?",
+            "critical": true,
+            "coverage": [
+              "whole_arm",
+              "grip",
+              "phase"
+            ]
+          }
+        ],
+        "version": 1
+      },
+      "version": 1
+    },
+    "reference_mapping": {
+      "preservation": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ],
+      "leader": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ],
+      "director_av": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ],
+      "ownership455": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ],
+      "flag455": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS_CALIBRATED_SOURCE_PROFILE",
+  "source": {
+    "path": ".runtime/factory-native/leader457-c392-source457/scene.blend",
+    "sha256": "dbdddb7ffb55119b122c5b7531be65dcb2407a0b292ab8e5862469e8aca3c8d3"
+  },
+  "max_camera_entry_delta": 0.0,
+  "max_rgb": 1,
+  "different_pixels": 64,
+  "strict_equal": false,
+  "controls": [
+    {
+      "path": ".runtime/factory-native/leader457-c393-profile457/frame.png",
+      "sha256": "74579a5410999cae00201801d0b1675832a3fd99efc4788405e2e09258f336ee"
+    },
+    {
+      "path": ".runtime/factory-native/leader457-c393-probe457/frame.png",
+      "sha256": "5abc9e65d16f9b0628af39aabd305ac72cc07de30bd390b13d298565a5ce1acb"
+    }
+  ],
+  "profile": {
+    "engine": "BLENDER_EEVEE",
+    "width": 432,
+    "height": 768,
+    "samples": 4
+  },
+  "calibration": "Retained4551LSB64pixelrepeat allowance; source/camera/profile exact. Raw strict result preserved.",
+  "limitations": "Technical alias/repeat test only; actual control images must be inspected before full batches. Not an artistic/AV/release pass."
+}

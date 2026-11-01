@@ -1,0 +1,70 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual admitted native output transport only; no anatomy/wholeleader/AVpass.",
+  "comparison": "Actual admitted outputs and closed source/preservation guards; artistic criterion not tested here.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader457-c389-targetA/snapshot.json",
+      "sha256": "af263a9d0a963ae7fb1b205e150cf481d7313a54a8da9fe2dd4826a04aabee87"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader457-c389-targetA/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader457-c389-targetA/script-diagnostics.json",
+      "sha256": "20c620154879c1c8cc8624b95f139fd2065c939c607ed754d5c600e72e485bff"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/leader457-c389-targetA/frame.png",
+      "sha256": "346e9073161f2efe0a003e522c7fc78d3b2ff79bc7395bf7117f81002550dd80"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/leader457-c389-targetA/frames.json",
+      "sha256": "89f046ee8e719048ff88f1de7fa4448562e7c4af5ef9a5a9b064701fc9ec7c2b"
+    },
+    "frame_310": {
+      "path": ".runtime/factory-native/leader457-c389-targetA/frame-0310.png",
+      "sha256": "b3e999d7cab31ab63f412d1d995b30d5c3e482f80829a075cde305bfa1e066ce"
+    },
+    "frame_324": {
+      "path": ".runtime/factory-native/leader457-c389-targetA/frame-0324.png",
+      "sha256": "c9df52271e74101ab0cda302f8df5f67feaca1619357c61b88c07a89c816fbbb"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/leader457-c389-targetA/frame.png",
+      "sha256": "346e9073161f2efe0a003e522c7fc78d3b2ff79bc7395bf7117f81002550dd80"
+    }
+  },
+  "run_digest": "a8ac71f8895ff6b3d3c5245c86fccddbcf0b4083da3e59fab85b39bcba614941",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport only, actual visual proof separate."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual admitted native output transport only; no anatomy/wholeleader/AVpass."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual admitted native output transport only; no anatomy/wholeleader/AVpass."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual admitted native output transport only; no anatomy/wholeleader/AVpass."
+    },
+    "ownership455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual admitted native output transport only; no anatomy/wholeleader/AVpass."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual admitted native output transport only; no anatomy/wholeleader/AVpass."
+    }
+  }
+}

@@ -1,0 +1,180 @@
+[
+  {
+    "id": "target457",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual310/324/333connected arm/shaft from both sides and film, then allphase images/metrics/contact before flag rebake.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c389-target457-recipe.json",
+      "sha256": "2530fab1c873bde64c80a8ba8c20a927965c8ed4260cfe896efcde10dae80c65"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader457-c388-transfer457/scene.blend",
+      "sha256": "e319d6d86edc247e3e72d7873fa3a18f739fec7240325ebadf584c22193ff857"
+    }
+  },
+  {
+    "id": "targetA",
+    "kind": "proof",
+    "depends_on": [
+      "target457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual310/324/333connected arm/shaft from both sides and film, then allphase images/metrics/contact before flag rebake.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c389-targetA-recipe.json",
+      "sha256": "d548a589e86424c611e8602e2a5749e1211ac8691fb5fefe106a571bc43e1862"
+    }
+  },
+  {
+    "id": "targetB",
+    "kind": "proof",
+    "depends_on": [
+      "target457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual310/324/333connected arm/shaft from both sides and film, then allphase images/metrics/contact before flag rebake.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c389-targetB-recipe.json",
+      "sha256": "198af02bf45fe002448439af9a247c8ae443793c3ade6ac03d4ec242c7ef4e3e"
+    }
+  },
+  {
+    "id": "targetDetail",
+    "kind": "proof",
+    "depends_on": [
+      "target457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual310/324/333connected arm/shaft from both sides and film, then allphase images/metrics/contact before flag rebake.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c389-targetDetail-recipe.json",
+      "sha256": "646c7b9ad9d1849814dc871b638ed24b2a7622adb0283b86a106ca35d920506c"
+    }
+  },
+  {
+    "id": "targetFilm",
+    "kind": "proof",
+    "depends_on": [
+      "target457",
+      "targetA",
+      "targetB",
+      "targetDetail"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual310/324/333connected arm/shaft from both sides and film, then allphase images/metrics/contact before flag rebake.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c389-targetFilm-recipe.json",
+      "sha256": "455f4412e480d35c991665107d5822dc61c0edb43366af6db1181c7c318b1aee"
+    }
+  },
+  {
+    "id": "transfer457",
+    "kind": "proof",
+    "depends_on": [
+      "targetFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual310/324/333connected arm/shaft from both sides and film, then allphase images/metrics/contact before flag rebake.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c389-transfer457-recipe.json",
+      "sha256": "23190846a226db7cdf3553f37a73c2961f11e18a68eab84c0f073fee5da5fed2"
+    }
+  },
+  {
+    "id": "poseA",
+    "kind": "proof",
+    "depends_on": [
+      "transfer457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual310/324/333connected arm/shaft from both sides and film, then allphase images/metrics/contact before flag rebake.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c389-poseA-recipe.json",
+      "sha256": "76596b8f2ee22ba7755b035ba3aca207eb5a94f64a188f3c115eb8c6472b1cb9"
+    }
+  },
+  {
+    "id": "poseB",
+    "kind": "proof",
+    "depends_on": [
+      "transfer457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual310/324/333connected arm/shaft from both sides and film, then allphase images/metrics/contact before flag rebake.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c389-poseB-recipe.json",
+      "sha256": "c92584a1d0efdbb866d423897515732d34224ead37e98faad14fb7b855ee469d"
+    }
+  },
+  {
+    "id": "poseFilm",
+    "kind": "proof",
+    "depends_on": [
+      "transfer457",
+      "poseA",
+      "poseB"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual310/324/333connected arm/shaft from both sides and film, then allphase images/metrics/contact before flag rebake.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c389-poseFilm-recipe.json",
+      "sha256": "997257685e00c6b45e5d422b98a3595f7f36d083154ed0bfbe7782c9c122a690"
+    }
+  }
+]

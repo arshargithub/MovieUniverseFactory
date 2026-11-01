@@ -1,0 +1,41 @@
+{
+  "candidate": {
+    "path": "results/nihang457-articulation/final/rearing-current-hands-arm457-clean.mp4",
+    "sha256": "4224d5f989f7e2d8eca9ccce92567ff36e77416314ea938cd00e06fe8c2fb70d"
+  },
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 432,
+        "height": 768,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "92"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_read_frames": "180"
+      }
+    ],
+    "format": {
+      "duration": "3.833333"
+    }
+  },
+  "audio_source": {
+    "path": ".runtime/art-direction/sikh426-tail/rear-tail-review-with-music.mp4",
+    "sha256": "77b8201753fd12aacfa4e2f1884c935450e626eff7cdd06c4e53a438e1e3aeb4"
+  },
+  "audio_use": "Existing426audio only; source252clock trimmed1.0s for276start. ReencodedAAC192k; no new mix or oldvideo.",
+  "manifest": {
+    "path": "results/nihang457-articulation/final/native-frame-index457.json",
+    "sha256": "242b9c98e3b33124423fc90cbf3db8bcb86efe3f1ba44c2583bc249855b000b4"
+  },
+  "full_decode": "PASS",
+  "scope": "Technical media validation, not perceptualAVpass."
+}

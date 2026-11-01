@@ -1,0 +1,3 @@
+# Flag rebuild ownership failure at390
+
+390 flag rebuild failed before saving a candidate because it assumed unsuffixed tie object names. Actual455solver receipt names0.001/1.001/2.001: orphan Curve datablocks acquired suffixes on prior replacement. Source389native/pose proof is unchanged. This is an implementation ownership-lookup error, not a new cloth/anatomy failure or startup recovery. Match exactly3owned numbered Curve ties with permitted Blender suffixes and validate before deletion; original solver/pin/stretch/actor guards unchanged.23focused tests pass. Use ordinary391within395; no refund/reset/new spend/model.

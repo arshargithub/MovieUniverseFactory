@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual admitted native output transport only; no anatomy/wholeleader/AVpass. Actual source/pose/frozen/localgrasp/horse/contact guards pass. Skin/art/AVnot inferred.",
+  "comparison": "Actual admitted outputs and closed source/preservation guards; artistic criterion not tested here.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader457-c389-target457/snapshot.json",
+      "sha256": "af263a9d0a963ae7fb1b205e150cf481d7313a54a8da9fe2dd4826a04aabee87"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader457-c389-target457/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader457-c389-target457/script-diagnostics.json",
+      "sha256": "8090c35b56c2f1fc8dd4e308ee0840f8daef7ec023be1ee01d203a63c13c129f"
+    },
+    "native": {
+      "path": ".runtime/factory-native/leader457-c389-target457/scene.blend",
+      "sha256": "1ad4d49b9be1920d1f727e300cbd4b514f90c083b8355a9926e16053e025a77b"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/leader457-c389-target457/patch-evidence.json",
+      "sha256": "50ada76ddf7d2c6bd245d010bac69f8fc21935f50510d3743b50a90473e967de"
+    }
+  },
+  "run_digest": "5ce935b6401a9aea8520470865de0036a931b1f53971df2e79add02d8ce26780",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Transport only, actual visual proof separate."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual admitted native output transport only; no anatomy/wholeleader/AVpass. Actual source/pose/frozen/localgrasp/horse/contact guards pass. Skin/art/AVnot inferred."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual admitted native output transport only; no anatomy/wholeleader/AVpass. Actual source/pose/frozen/localgrasp/horse/contact guards pass. Skin/art/AVnot inferred."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual admitted native output transport only; no anatomy/wholeleader/AVpass. Actual source/pose/frozen/localgrasp/horse/contact guards pass. Skin/art/AVnot inferred."
+    },
+    "ownership455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual admitted native output transport only; no anatomy/wholeleader/AVpass. Actual source/pose/frozen/localgrasp/horse/contact guards pass. Skin/art/AVnot inferred."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual admitted native output transport only; no anatomy/wholeleader/AVpass. Actual source/pose/frozen/localgrasp/horse/contact guards pass. Skin/art/AVnot inferred."
+    }
+  }
+}

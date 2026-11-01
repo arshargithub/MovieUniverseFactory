@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "guard": "LIFT457_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_lift457.py",
+    "sha256": "eeff05d19f670098d70c20f597dd0c15db99fc5bc375e788719052644fed942d"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "0994c17013a04655a8700aeded22009aab0412061b42d6df05e7bb1676dcb8bb"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/articulation457-supported-wrist-tests/stdout.log",
+    "sha256": "e7f4ea93b7fa366413ae7b7f0b618285c35c2f2037f9bd71fa29548f9eb898ad"
+  },
+  "checks": {
+    "closed_recipe": true,
+    "typed_proof_order": true,
+    "source_guard": true,
+    "actual_guards_before_abort": true
+  },
+  "limitations": "Code/offline qualification; native skin/temporal/contact/AVstill unqualified."
+}

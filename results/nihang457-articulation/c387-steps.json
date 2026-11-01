@@ -1,0 +1,180 @@
+[
+  {
+    "id": "target457",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333whole wrist/forearm/hand in direct/reverse/detail/film; then140guardframes and276..367phase/contact coverage.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c387-target457-recipe.json",
+      "sha256": "65536aa047af68238c8e04890ed3f24fbf75bd0c29d78d49dea5b6075c2e89ae"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader455-c381-arm-flag455/scene.blend",
+      "sha256": "e4fe22fe7eafb28cb78200dab5806eda899905a84b3d67c9493614e03516ca78"
+    }
+  },
+  {
+    "id": "targetA",
+    "kind": "proof",
+    "depends_on": [
+      "target457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333whole wrist/forearm/hand in direct/reverse/detail/film; then140guardframes and276..367phase/contact coverage.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c387-targetA-recipe.json",
+      "sha256": "05192fd3f06852f27e3363eb7a4e2327c0ff2f284e3e079f3bd55084dde80d19"
+    }
+  },
+  {
+    "id": "targetB",
+    "kind": "proof",
+    "depends_on": [
+      "target457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333whole wrist/forearm/hand in direct/reverse/detail/film; then140guardframes and276..367phase/contact coverage.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c387-targetB-recipe.json",
+      "sha256": "42487055c0d65af4464d9360c77bd62915dd1a221fced29ddaaa73c9c7946531"
+    }
+  },
+  {
+    "id": "targetDetail",
+    "kind": "proof",
+    "depends_on": [
+      "target457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333whole wrist/forearm/hand in direct/reverse/detail/film; then140guardframes and276..367phase/contact coverage.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c387-targetDetail-recipe.json",
+      "sha256": "a920a38c19191fe107c0089c57c52bc224516bd20476e8d74ec92da9affed53e"
+    }
+  },
+  {
+    "id": "targetFilm",
+    "kind": "proof",
+    "depends_on": [
+      "target457",
+      "targetA",
+      "targetB",
+      "targetDetail"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333whole wrist/forearm/hand in direct/reverse/detail/film; then140guardframes and276..367phase/contact coverage.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c387-targetFilm-recipe.json",
+      "sha256": "92b2beb7a6ef3d34f1cbd4f37ed9eff073f60cbea2b33f0a540aea3cd8e129de"
+    }
+  },
+  {
+    "id": "transfer457",
+    "kind": "proof",
+    "depends_on": [
+      "targetFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333whole wrist/forearm/hand in direct/reverse/detail/film; then140guardframes and276..367phase/contact coverage.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c387-transfer457-recipe.json",
+      "sha256": "b95a1f13d31ed98ad6ebc52b40665f3f2961c0c0a94a3d35a486c970f7a4489c"
+    }
+  },
+  {
+    "id": "poseA",
+    "kind": "proof",
+    "depends_on": [
+      "transfer457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333whole wrist/forearm/hand in direct/reverse/detail/film; then140guardframes and276..367phase/contact coverage.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c387-poseA-recipe.json",
+      "sha256": "34e86b8d113704ceb46657e4273f7352dbf192cb3dc2a40401aff917719ff548"
+    }
+  },
+  {
+    "id": "poseB",
+    "kind": "proof",
+    "depends_on": [
+      "transfer457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333whole wrist/forearm/hand in direct/reverse/detail/film; then140guardframes and276..367phase/contact coverage.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c387-poseB-recipe.json",
+      "sha256": "c6db7b5b0247ef87c2a43d0b867fcb073e8f943028a0dff32a58f8937b6c2161"
+    }
+  },
+  {
+    "id": "poseFilm",
+    "kind": "proof",
+    "depends_on": [
+      "transfer457",
+      "poseA",
+      "poseB"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333whole wrist/forearm/hand in direct/reverse/detail/film; then140guardframes and276..367phase/contact coverage.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/c387-poseFilm-recipe.json",
+      "sha256": "e391309bab5305a74e513ff115fca66b0bfa1c1affd5fb55e164a4da5457d7de"
+    }
+  }
+]

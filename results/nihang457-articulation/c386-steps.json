@@ -1,0 +1,80 @@
+[
+  {
+    "id": "inspect457",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual current381right whole forearm/wrist/hand from direct/reverse and film333, with all140source/rest rows and exact restored333state. Diagnostic source proof only.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/inspect457-recipe.json",
+      "sha256": "c152b226b14f072e80fa56148e2d1f5e94383239ae658910b1a3c5fba231cf3e"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader455-c381-arm-flag455/scene.blend",
+      "sha256": "e4fe22fe7eafb28cb78200dab5806eda899905a84b3d67c9493614e03516ca78"
+    }
+  },
+  {
+    "id": "wrist457",
+    "kind": "proof",
+    "depends_on": [
+      "inspect457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source wrist/forearm views, diagnostic only, known defects remain.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/wrist457-recipe.json",
+      "sha256": "bb48f31540130a8fdefafc93966be688b4ad8ff5e34d96a0fbaa831e14046812"
+    }
+  },
+  {
+    "id": "reverse457",
+    "kind": "proof",
+    "depends_on": [
+      "inspect457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source wrist/forearm views, diagnostic only, known defects remain.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/reverse457-recipe.json",
+      "sha256": "1ac127c539c654e8c34762064a47d577d1224600c46fd48a55d0347dc4a3aaf1"
+    }
+  },
+  {
+    "id": "film457",
+    "kind": "proof",
+    "depends_on": [
+      "inspect457"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source wrist/forearm views, diagnostic only, known defects remain.",
+    "native_recipe": {
+      "path": "results/nihang457-articulation/film457-recipe.json",
+      "sha256": "52bd398c9aef707a82c549dc4dc86d45197789d04d6ef16bbe38552accd15a8f"
+    }
+  }
+]

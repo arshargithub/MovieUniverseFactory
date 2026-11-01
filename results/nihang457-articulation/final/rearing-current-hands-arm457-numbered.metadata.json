@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/nihang457-articulation/final/rearing-current-hands-arm457-clean.mp4",
+    "sha256": "4224d5f989f7e2d8eca9ccce92567ff36e77416314ea938cd00e06fe8c2fb70d"
+  },
+  "frame_map": {
+    "path": "results/nihang457-articulation/final/native-frame-index457.json",
+    "sha256": "242b9c98e3b33124423fc90cbf3db8bcb86efe3f1ba44c2583bc249855b000b4"
+  },
+  "candidate": {
+    "path": "results/nihang457-articulation/final/rearing-current-hands-arm457-numbered.mp4",
+    "sha256": "ad167d7b3c2785ab7cd047116b9c07bde1c8d419576267ce7874c1cb0c42a56e"
+  },
+  "clip_id": "NIHANG457",
+  "revision": "c394",
+  "status": "DIRECTOR AV PENDING",
+  "fps": "24",
+  "frame_count": 92,
+  "picture_size": [
+    432,
+    768
+  ],
+  "gutter_pixels": 64,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 91,
+      "offset": 276,
+      "source_id": ".runtime/factory-native/leader457-c392-source457/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "visual_label_evidence": {
+    "path": "results/nihang457-articulation/final/labelcheck457.jpg",
+    "sha256": "1d61fb7634d3155a049c8cc22c6d2acda6ea75d0096889822dabd2353d286892"
+  },
+  "observed_labels": [
+    {
+      "clip_frame": 0,
+      "source_frame": 276,
+      "fps": 24,
+      "revision": "c394",
+      "legible": true,
+      "picture_obscured": false
+    },
+    {
+      "clip_frame": 46,
+      "source_frame": 322,
+      "fps": 24,
+      "revision": "c394",
+      "legible": true,
+      "picture_obscured": false
+    },
+    {
+      "clip_frame": 91,
+      "source_frame": 367,
+      "fps": 24,
+      "revision": "c394",
+      "legible": true,
+      "picture_obscured": false
+    }
+  ]
+}

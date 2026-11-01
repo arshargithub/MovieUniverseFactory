@@ -1,0 +1,107 @@
+{
+  "status": "AWAITING_DIRECTOR_AV",
+  "owner": "director",
+  "scope": "Corrected right rein wrist, articulated left spear command, current-input flag and qualified opening through full rear276..367. Existing accepted horse/tail/camera/audio retained. Broader leader appearance is unfinished.",
+  "candidate": {
+    "clip": {
+      "path": "results/nihang457-articulation/final/rearing-current-hands-arm457-numbered.mp4",
+      "sha256": "ad167d7b3c2785ab7cd047116b9c07bde1c8d419576267ce7874c1cb0c42a56e"
+    },
+    "native": {
+      "path": ".runtime/factory-native/leader457-c392-source457/scene.blend",
+      "sha256": "dbdddb7ffb55119b122c5b7531be65dcb2407a0b292ab8e5862469e8aca3c8d3"
+    },
+    "manifest": {
+      "path": "results/nihang457-articulation/final/native-frame-index457.json",
+      "sha256": "242b9c98e3b33124423fc90cbf3db8bcb86efe3f1ba44c2583bc249855b000b4"
+    }
+  },
+  "review_metadata": [
+    {
+      "path": "results/nihang457-articulation/final/rearing-current-hands-arm457-numbered.metadata.json",
+      "sha256": "757c14b3228b2696cdf637d1274db505aca9c350162277459fa26f4a47292ac5"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "preservation",
+      "criterion": "Exact accepted80horse geometry/rig/rearing and430tail,425camera/light/geography, soundtrack and protected masters unchanged. Leader-only motion/appearance may vary under428microtasks.",
+      "director_av": false
+    },
+    {
+      "id": "leader",
+      "criterion": "Retain actual qualified wrist and coordinated spear poses; no new actor shape/performance changes.",
+      "director_av": false
+    },
+    {
+      "id": "director_av",
+      "criterion": "Director reviews full qualified action276..367with current corrections,456frame metadata and existing audio. No unsupported diagnostic pre-roll or oldvideo substitution.",
+      "director_av": true
+    },
+    {
+      "id": "ownership455",
+      "criterion": "Current381native actual bone/rest/palm/forearm matrices and ownership, sourceclock/boundary and cache provenance acquired without edits before authoring.",
+      "director_av": false
+    },
+    {
+      "id": "flag455",
+      "criterion": "Current-input tied flag under original solver/guards, with actual pose/clearance evidence. Unchanged source flag may be preserved only while pole input stays identical.",
+      "director_av": false
+    }
+  ],
+  "protected": {
+    "horse": {
+      "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+      "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44"
+    },
+    "Pashtun": {
+      "path": ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4",
+      "sha256": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b"
+    },
+    "audio": {
+      "path": ".runtime/art-direction/sikh426-tail/rear-tail-review-with-music.mp4",
+      "sha256": "77b8201753fd12aacfa4e2f1884c935450e626eff7cdd06c4e53a438e1e3aeb4"
+    },
+    "tail": "Approved430preserved through frozen horse signatures; not newly animated.",
+    "camera": "Provisional425camera/light/profile exact in current original/alias controls.",
+    "current_poses": {
+      "right_wrist": {
+        "path": ".runtime/factory-native/leader457-c388-transfer457/scene.blend",
+        "sha256": "e319d6d86edc247e3e72d7873fa3a18f739fec7240325ebadf584c22193ff857"
+      },
+      "spear_arm": {
+        "path": ".runtime/factory-native/leader457-c389-transfer457/scene.blend",
+        "sha256": "e2cc3d4733013483a0719618cd9305d3dee2562e8a771e47c985bae059e18553"
+      }
+    }
+  },
+  "agent_checks": {
+    "wrist": "Actual318/333targets,33phaseimages,92evaluated contact frames clear,140protected/segment/localfist checks.",
+    "spear": "Actual310/324/333targets and33phaseimages; changing elbow/forearm per phase, shaft/localgrasp/horse/rightarm preserved140frames.",
+    "flag": "391original solver/current pole hash, original pin/stretch limits;392read-only copy matched state/dependencies and actual probe plus15dedicated/reverse/film images.",
+    "frames": "All92actual current-native frames inspected as timed image/source/continuity evidence; no direct motion verdict.",
+    "encoding": "92frames24fpsH264/AAC full decode, current-source frame map and visually checked metadata gutter.",
+    "audio": "Existing426audio only, trimmed1s to match276start; listening NOT_RUN.",
+    "fullspeed_AV": "NOT_RUN; Director313pending"
+  },
+  "pending_human_judgments": [
+    "Does the opening stay continuous and the wrist/grasp look natural at full speed?",
+    "Does the spear command now feel coordinated through gather, lift and settling hold?",
+    "Do the refreshed flag, accepted horse action and existing audio work together at normal playback speed?"
+  ],
+  "open_visible_defects": [],
+  "outside_scope_known_unresolved": [
+    "Broader leader face/attention, chola/wardrobe/saddle fidelity",
+    "Crowd and principal Sikh character completion",
+    "Complete Sikh/trailer integration and final release review"
+  ],
+  "technical_limits": [
+    "432x768four-sample review preview, not a release master.",
+    "Image/phase/source checks are not direct audiovisual judgment.",
+    "Scoped EEVEErepeat allowance1LSB/64pixels; strict equality differences retained.",
+    "Legacy307capsule remains stale/blocked and has not been repinned.",
+    "Same-agent visual judgment remains fallible; no independent vision qualification claimed."
+  ],
+  "production_approved": false,
+  "correction_ceiling": 395
+}

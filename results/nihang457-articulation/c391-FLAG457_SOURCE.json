@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "guard": "FLAG457_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_flag457.py",
+    "sha256": "6a90796548195bc6d13bf5d226530cdfa20474f610936dc24e444781b7892d57"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "0994c17013a04655a8700aeded22009aab0412061b42d6df05e7bb1676dcb8bb"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/articulation457-flag-ownership-tests/stdout.log",
+    "sha256": "80695829e79ecb8018f48492ad87ce64065a712ecace8589d1821fdd72788f16"
+  },
+  "checks": {
+    "closed_recipe": true,
+    "typed_proof_order": true,
+    "source_guard": true,
+    "actual_guards_before_abort": true
+  },
+  "limitations": "Code/offline qualification; native skin/temporal/contact/AVstill unqualified."
+}
