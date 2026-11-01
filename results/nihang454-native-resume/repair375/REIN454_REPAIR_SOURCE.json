@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "guard": "REIN454_REPAIR_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_repair454.py",
+    "sha256": "1d97acd229de449661be9d9ba55e422e1bd5cf847afc439558af6445cbb22e6c"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "1e1c2b2acdd4cf951cb451800a99c748bb4fe12a50205855dc1bffce2835b438"
+  },
+  "tests": {
+    "path": "results/nihang454-native-resume/repair375/tests.log",
+    "sha256": "b78a7cf9b7e2cdde280ddbbd61aa83c64738f560af8c8841f78da56104a0280f"
+  },
+  "checks": {
+    "exact_source": true,
+    "one_difference_only": true,
+    "source_form_before_transfer": true,
+    "original_thresholds": true,
+    "private_supported_source_only": true,
+    "critical_evidence_before_abort": true
+  },
+  "limitations": "Reviewed code/offline tests, not native contact/art qualification."
+}

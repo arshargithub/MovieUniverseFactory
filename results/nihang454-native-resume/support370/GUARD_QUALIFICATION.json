@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "guard": "REIN454_SUPPORT_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "pole": 1e-05,
+    "horse": 0,
+    "rein_prefix": 1e-05,
+    "arm_lengths": 1e-05,
+    "local_hand": 1e-05,
+    "outside_window": 1e-05,
+    "target_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_support454.py",
+    "sha256": "074bf1a51f7f3cd858fefd6883a3408406d26475d645b6b026e8359e282b725f"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "1da78570cd94052c33148cc3109a171aa10487e188ac10e610ad151dab485179"
+  },
+  "checks": {
+    "closed_scope": true,
+    "local_hand_preserved": true,
+    "one_time_support": true,
+    "arm_lengths": true,
+    "outside_window": true,
+    "frozen_left_horse_pole_prefix": true,
+    "checkpoint_before_abort": true
+  },
+  "tests": {
+    "path": "results/nihang454-native-resume/support370/tests.log",
+    "sha256": "bc7d853dd6897f845b5c6a690cfa77694c960830383ec9b44203e7153f8f0d13"
+  },
+  "limitations": "Reviewed code/offline tests only; actual shape/clearance/motion not yet qualified."
+}

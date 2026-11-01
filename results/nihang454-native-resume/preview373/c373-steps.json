@@ -1,0 +1,177 @@
+[
+  {
+    "id": "preview_source454r2",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Read-only source/frame transport; human AV/whole leader not passed.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/preview373/preview_source454r2-recipe.json",
+      "sha256": "ac8905cd74d1eab2203ce1f6cced5edee09ee18781a69b565f2ebd1bc9458127"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader454-c371-transfer-transfer454/scene.blend",
+      "sha256": "d82b6062445d34336cbc4e0a669eec74b15811a247da77ad26b0b3ab9db226b0"
+    }
+  },
+  {
+    "id": "preview454r2_probe",
+    "kind": "proof",
+    "depends_on": [
+      "preview_source454r2"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Read-only source/frame transport; human AV/whole leader not passed.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/preview373/preview454r2_probe-recipe.json",
+      "sha256": "8c1928c5f35c6e1501282f7000dc01eb4b99ec3a53a01966baa8dc536a63f52a"
+    }
+  },
+  {
+    "id": "preview454r2_0",
+    "kind": "proof",
+    "depends_on": [
+      "preview_source454r2",
+      "preview454r2_probe"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Read-only source/frame transport; human AV/whole leader not passed.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/preview373/preview454r2_0-recipe.json",
+      "sha256": "dd5ef4b9138802831902d88e30849e3b6334f7a91a5945245df8052db668f283"
+    }
+  },
+  {
+    "id": "preview454r2_1",
+    "kind": "proof",
+    "depends_on": [
+      "preview_source454r2",
+      "preview454r2_probe"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Read-only source/frame transport; human AV/whole leader not passed.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/preview373/preview454r2_1-recipe.json",
+      "sha256": "b1fef7627d2b29e9e03bdd3f381485a243d0ce6070c1be80f80648026d46a146"
+    }
+  },
+  {
+    "id": "preview454r2_2",
+    "kind": "proof",
+    "depends_on": [
+      "preview_source454r2",
+      "preview454r2_probe"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Read-only source/frame transport; human AV/whole leader not passed.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/preview373/preview454r2_2-recipe.json",
+      "sha256": "284dadb063fb92494af575dc6bfc6ea908efcb054a6e0cdea456b8171903925e"
+    }
+  },
+  {
+    "id": "preview454r2_3",
+    "kind": "proof",
+    "depends_on": [
+      "preview_source454r2",
+      "preview454r2_probe"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Read-only source/frame transport; human AV/whole leader not passed.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/preview373/preview454r2_3-recipe.json",
+      "sha256": "7fc1dac428e68476f7f03cbe1f019e96e130bbaa02fb3e02742cfb0871a2ba74"
+    }
+  },
+  {
+    "id": "preview454r2_4",
+    "kind": "proof",
+    "depends_on": [
+      "preview_source454r2",
+      "preview454r2_probe"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Read-only source/frame transport; human AV/whole leader not passed.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/preview373/preview454r2_4-recipe.json",
+      "sha256": "5f8c31aa6c45a5f90a102b716af13dbc818a9fd8d351fe60916f5fb358fe857a"
+    }
+  }
+]

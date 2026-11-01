@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "guard": "REIN454_SUPPORT_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "pole": 1e-05,
+    "horse": 0,
+    "rein_prefix": 1e-05,
+    "arm_lengths": 1e-05,
+    "local_hand": 1e-05,
+    "outside_window": 1e-05,
+    "target_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_support454.py",
+    "sha256": "cd5ac72a9f5e73dd78481b2ac34fc4f7b4dc65468f960f3d886edab7d97dc78e"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "1e1c2b2acdd4cf951cb451800a99c748bb4fe12a50205855dc1bffce2835b438"
+  },
+  "tests": {
+    "path": "results/nihang454-native-resume/repair375/tests.log",
+    "sha256": "b78a7cf9b7e2cdde280ddbbd61aa83c64738f560af8c8841f78da56104a0280f"
+  },
+  "checks": {
+    "exact_source": true,
+    "one_difference_only": true,
+    "source_form_before_transfer": true,
+    "original_thresholds": true,
+    "private_supported_source_only": true,
+    "critical_evidence_before_abort": true
+  },
+  "limitations": "Reviewed code/offline tests, not native contact/art qualification."
+}

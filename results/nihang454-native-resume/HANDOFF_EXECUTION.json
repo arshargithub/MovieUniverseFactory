@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "reason": "director_review",
+  "evidence": {
+    "queue": {
+      "path": "results/nihang454-native-resume/AV_QUEUE.json",
+      "sha256": "0a62a7e127795cf6c7780b365efa4dc05cc3055329f7110f1df0612081ace78b"
+    },
+    "report": {
+      "path": "results/nihang454-native-resume/README.md",
+      "sha256": "7d8703f100f49d9a7cb552d7c7219725dfa72a641506d917f7a5083f8b9a49f1"
+    },
+    "knowledge": {
+      "path": "results/nihang454-native-resume/handoff-knowledge-gate.json",
+      "sha256": "9bc9cbbed81abf80b26b66e696750d89c341579c77d38ee18dcc5a15e460cfd9"
+    },
+    "phase_reconciliation": {
+      "path": "results/nihang454-native-resume/KNOWLEDGE_PHASE_RECONCILIATION.md",
+      "sha256": "72d97d0057b48def4cf8b018db40138006e64040fd6624ee6344eeec3e59a5b4"
+    },
+    "accounting": {
+      "path": "results/nihang454-native-resume/ACCOUNTING.json",
+      "sha256": "bf6b613f4738707c8ef73e05b486f77ef7504e56dd67a11bf2a67ed7924c47b3"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh335-supporting-appearance",
+  "cycle": 375,
+  "progress": {
+    "task": "sikh335-supporting-appearance",
+    "decision": "CONTINUE_WITHIN_AUTHORITY",
+    "spent": 110,
+    "historical_slots": 261,
+    "remaining": 1,
+    "feature_age": {
+      "leader-grasp-anatomy": 0
+    },
+    "completed_result_age": {
+      "leader-grasp-anatomy": 0
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "leader-grasp-anatomy": 1
+    },
+    "lineage": [
+      "leader-finish429",
+      "nihang-form",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "leader-finish429": 44,
+      "nihang-form": 110,
+      "trailer01": 110,
+      "release01": 110
+    },
+    "retirement": [],
+    "warnings": [],
+    "blocked_features": [],
+    "proof_stamps": {
+      "leader-grasp-anatomy": "leader454-c375-repair-phase375:0"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  }
+}

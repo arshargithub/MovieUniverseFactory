@@ -1,0 +1,282 @@
+[
+  {
+    "id": "repair375",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Current repaired right-contact pose/source evidence; no direct AV or whole-leader pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/repair375/repair375-recipe.json",
+      "sha256": "2ece131182021531be189743ec3048cb74060df1a8a81e587ed60755de002e6c"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader454-c370-support-support454/scene.blend",
+      "sha256": "05a1b30e2814aab0ca3d5036ffa2b019fe54b4e22a9e1496c696bcf72739b238"
+    }
+  },
+  {
+    "id": "contact375",
+    "kind": "proof",
+    "depends_on": [
+      "repair375"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Current repaired right-contact pose/source evidence; no direct AV or whole-leader pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/repair375/contact375-recipe.json",
+      "sha256": "43a28f24c669ae936bd4077c5417d19f17294205af56a8bd8dac23c2c6e82a04"
+    }
+  },
+  {
+    "id": "edge375",
+    "kind": "proof",
+    "depends_on": [
+      "repair375"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Current repaired right-contact pose/source evidence; no direct AV or whole-leader pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/repair375/edge375-recipe.json",
+      "sha256": "a92c46db365e12f102a748a035e4a8be9bd48843a1d02f776e5b551acc607dd9"
+    }
+  },
+  {
+    "id": "reverse375",
+    "kind": "proof",
+    "depends_on": [
+      "repair375"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Current repaired right-contact pose/source evidence; no direct AV or whole-leader pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/repair375/reverse375-recipe.json",
+      "sha256": "b76221cd069b1a489cf4431d9f0de4b7dc82a0eb042e2a280254f95c156b1f3c"
+    }
+  },
+  {
+    "id": "phase375",
+    "kind": "proof",
+    "depends_on": [
+      "repair375",
+      "contact375",
+      "edge375",
+      "reverse375"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Current repaired right-contact pose/source evidence; no direct AV or whole-leader pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/repair375/phase375-recipe.json",
+      "sha256": "0d1d9a994689413910f23d9b537a39c0fb28a7f2d28d940ee8aaf96d768a6876"
+    }
+  },
+  {
+    "id": "probe375",
+    "kind": "proof",
+    "depends_on": [
+      "repair375",
+      "phase375"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Current repaired right-contact pose/source evidence; no direct AV or whole-leader pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/repair375/probe375-recipe.json",
+      "sha256": "1d99ca63dea142cdb97a3a668b3e351a4a3c01025a6a40436eeddc2fd29a4400"
+    }
+  },
+  {
+    "id": "preview375_0",
+    "kind": "proof",
+    "depends_on": [
+      "repair375",
+      "phase375",
+      "probe375"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Current repaired right-contact pose/source evidence; no direct AV or whole-leader pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/repair375/preview375_0-recipe.json",
+      "sha256": "78b5e1cf4a7bf8dd97dad33bf3742aa4125387d850eba8f660d6c3feb2fa3736"
+    }
+  },
+  {
+    "id": "preview375_1",
+    "kind": "proof",
+    "depends_on": [
+      "repair375",
+      "phase375",
+      "probe375"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Current repaired right-contact pose/source evidence; no direct AV or whole-leader pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/repair375/preview375_1-recipe.json",
+      "sha256": "bd859161e8b397803e6f4edacc35a0560b548d112e4f2fdff647fc7804df2108"
+    }
+  },
+  {
+    "id": "preview375_2",
+    "kind": "proof",
+    "depends_on": [
+      "repair375",
+      "phase375",
+      "probe375"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Current repaired right-contact pose/source evidence; no direct AV or whole-leader pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/repair375/preview375_2-recipe.json",
+      "sha256": "8a1c3e759c2d8f581bc7e65bc2daf3e3850442481e4e6d8e991504494f28f3cb"
+    }
+  },
+  {
+    "id": "preview375_3",
+    "kind": "proof",
+    "depends_on": [
+      "repair375",
+      "phase375",
+      "probe375"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Current repaired right-contact pose/source evidence; no direct AV or whole-leader pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/repair375/preview375_3-recipe.json",
+      "sha256": "103db64542b0b336221ace86a586e1ffea2b8bcbea78bfbbcced1225f22c7647"
+    }
+  },
+  {
+    "id": "preview375_4",
+    "kind": "proof",
+    "depends_on": [
+      "repair375",
+      "phase375",
+      "probe375"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Current repaired right-contact pose/source evidence; no direct AV or whole-leader pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/repair375/preview375_4-recipe.json",
+      "sha256": "7c78a0211d9f1bfb23894a9ab33143b2b7cf8dde5505d13c4bbe4298773fa188"
+    }
+  }
+]

@@ -1,0 +1,22 @@
+"""Closed authored support window; not a native anatomical qualification."""
+import pytest
+from movie_factory.adapters.blender.nihang_rein441 import validate, support_weight454
+from test_rein441 import edit
+
+
+def test_bounded_support_and_unmodified_default():
+    assert validate(edit())
+    e=edit();e['support_shift']=[-.11,0,.025];assert validate(e)
+    for bad in ([True,0,0],[float('nan'),0,0],[.16,0,0],[.15,.15,0],[0,0]):
+        e=edit();e['support_shift']=bad
+        with pytest.raises(ValueError):validate(e)
+
+
+def test_peak_window_is_bounded_and_eases_to_source():
+    assert support_weight454(314)==support_weight454(350)==0
+    assert support_weight454(333)==1
+    assert all(0<=support_weight454(f)<=1 for f in range(252,392))
+    assert all(support_weight454(f)<=support_weight454(f+1) for f in range(314,333))
+    assert all(support_weight454(f)>=support_weight454(f+1) for f in range(333,350))
+    assert support_weight454(314+.001)<1e-10
+    assert support_weight454(350-.001)<1e-10

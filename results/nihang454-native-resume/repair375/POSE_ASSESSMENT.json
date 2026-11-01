@@ -1,0 +1,75 @@
+{
+  "status": "PASS_SCOPED_POSES",
+  "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd.",
+  "comparison": "Actual native matched negative hand431/340 and371/373transition; physical grasp/native palmar correspondence and qualified370static333form; accepted source horse/left hand/scene preserved.",
+  "open_blocking_visible_defects": [],
+  "inspected": {
+    "contact": [
+      303,
+      314,
+      318,
+      319,
+      320,
+      321,
+      333,
+      350,
+      367
+    ],
+    "edge": [
+      318,
+      320,
+      333
+    ],
+    "reverse_arm": [
+      318,
+      333,
+      350
+    ],
+    "intended": [
+      303,
+      318,
+      320,
+      333,
+      350,
+      367
+    ]
+  },
+  "optional_polish": [
+    {
+      "item": "Angular distal rein polyline",
+      "visibility_test": "Not separately legible in current intended425sampled film frames; obvious in diagnostic closeup.",
+      "reopening": "Closer prop coverage or physical-response failure visible at speed."
+    }
+  ],
+  "evidence": [
+    {
+      "path": "results/nihang454-native-resume/repair375/contact-grid375.jpg",
+      "sha256": "8e455e3de68cf962becdc90bcdb52f6b383b787192a96621bcaafdfa072b864d"
+    },
+    {
+      "path": "results/nihang454-native-resume/repair375/edge-grid375.jpg",
+      "sha256": "916024379215d5fef21d4bb775b9480fb80c4b503a9458d7561b61867037159b"
+    },
+    {
+      "path": "results/nihang454-native-resume/repair375/reverse-grid375.jpg",
+      "sha256": "31a58143a24037b529197413ce90268dc6a21ea1fa63aa1d081a506250bffd82"
+    },
+    {
+      "path": "results/nihang454-native-resume/repair375/phase-grid375.jpg",
+      "sha256": "26b149184aa95539179054bfaae3ea7dfb40883caa1e8862830f934c44b33a04"
+    },
+    {
+      "path": "results/nihang454-native-resume/repair375/GEOMETRY_FINDING.json",
+      "sha256": "1259e011d9791ee0a196cef5171c0a68ce345f44eab65742472d5021af236d65"
+    },
+    {
+      "path": "results/nihang454-native-resume/repair375/contact-transition-progress375.jpg",
+      "sha256": "5064094e5fd6956b6bafb1572ef6187f0ab18e0216efd1348f83c6070f2eb701"
+    }
+  ],
+  "pending": [
+    "Director313fullspeed contact credibility",
+    "Raised left spear elbow and dependent shaft/flag interfaces",
+    "Whole leader/crowd/sequence completion"
+  ]
+}

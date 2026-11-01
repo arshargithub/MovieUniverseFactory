@@ -1,0 +1,3 @@
+# Complete rein grasp366 rejected
+
+Complete367coupled grasp remains unqualified: actual palmar/dorsal/edge controls confirm grouped inward fingers and smaller thumb cavity with real reins. Actual colour and true right-arm views show the hand meeting the horse chest silhouette; ordinary occlusion versus penetration is not resolved. No aggregate target_form or motion pass. Retain the improved static hand shape; next is a narrow actual geometry clearance diagnostic before changing wrist/arm support. Original375ceiling, four existing367–370slots, accepted left spear/horse/tail/camera/audio and all prior failures preserved.

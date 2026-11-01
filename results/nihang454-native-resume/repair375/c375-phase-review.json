@@ -1,0 +1,410 @@
+{
+  "verdict": "PASS",
+  "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd.",
+  "comparison": "Actual native matched negative hand431/340 and371/373transition; physical grasp/native palmar correspondence and qualified370static333form; accepted source horse/left hand/scene preserved.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader454-c375-repair-phase375/snapshot.json",
+      "sha256": "66cf6e0684832dc063d45735f2ab33b26ebe3ec5fb7e734fe0d503d0613ec660"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader454-c375-repair-phase375/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader454-c375-repair-phase375/script-diagnostics.json",
+      "sha256": "b842416dfc28d33412267f3d6034e272bbbe7b38e3c9c7453ecec16ba2adac37"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame.png",
+      "sha256": "6a0d546adab843682d25a94d01e6faa70dfbdcc62b1c1874c6235f397b6cdc10"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/leader454-c375-repair-phase375/frames.json",
+      "sha256": "3eba6aba9f1fd4b8a862884826ee65a87dcbeb18e3bb793bd2ecda323550a36a"
+    },
+    "frame_303": {
+      "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame-0303.png",
+      "sha256": "f0a27a705d3a307d77805c0437e4d0aab182a5f0fcb6213a6853a39e4060c7fa"
+    },
+    "frame_318": {
+      "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame-0318.png",
+      "sha256": "0e093f07939142ad39bc55e23793c76f823b2420e10b970657dfa9d4de046414"
+    },
+    "frame_320": {
+      "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame-0320.png",
+      "sha256": "9ba835cc0573667de52b4a8b94d023f491b37889d2a0e836e70a16b5a5dba3a6"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame.png",
+      "sha256": "6a0d546adab843682d25a94d01e6faa70dfbdcc62b1c1874c6235f397b6cdc10"
+    },
+    "frame_350": {
+      "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame-0350.png",
+      "sha256": "690da5038736e7803679fd7ab15995a04500cb3a3428482c58e378205449fefb"
+    },
+    "frame_367": {
+      "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame-0367.png",
+      "sha256": "fbacf92e7023257560667b26363028151f207b778bfdc47e9c601a21551e5fe8"
+    },
+    "inspection": {
+      "path": "results/nihang454-native-resume/repair375/POSE_ASSESSMENT.json",
+      "sha256": "8fa29c9af3fd7f7982db2972e6ef62c1804b6dc05dd34fc221291546aea4063b"
+    },
+    "geometry": {
+      "path": "results/nihang454-native-resume/repair375/GEOMETRY_FINDING.json",
+      "sha256": "1259e011d9791ee0a196cef5171c0a68ce345f44eab65742472d5021af236d65"
+    }
+  },
+  "run_digest": "241e7a5f5f14d92b718f3df820d8a011256592d447ff24d7d4b2cff50c28d725",
+  "proof_kinds397": [
+    "transport",
+    "pose_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "rein_transfer454"
+      ],
+      "feature": "leader-grasp-anatomy",
+      "proof_kind": "pose_form",
+      "conditions": {
+        "scope": "Corrected375right rein-grasp supported contact sampled poses only; no raised left elbow, whole-leader or directAVpass.",
+        "native": {
+          "path": ".runtime/factory-native/leader454-c375-repair-repair375/scene.blend",
+          "sha256": "2c13e374d62919a70bde9bc9e9cba2da301094d70bb1a5a4570e5bff1a1daafa"
+        },
+        "profile": "52geometry frames301..352,140source guards and current contact/edge/reverse/intended poses.",
+        "pending": [
+          "Director313fullspeedAV",
+          "Raised left spear elbow",
+          "Remaining leader/crowd finish"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "rein_transfer454",
+          "status": "PASS",
+          "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd.",
+          "cells": [
+            {
+              "id": "scoped",
+              "status": "PASS",
+              "evidence": [
+                "frame",
+                "frame_303",
+                "frame_318",
+                "frame_320",
+                "frame_333",
+                "frame_350",
+                "frame_367",
+                "contact375:frame",
+                "contact375:frame_303",
+                "contact375:frame_314",
+                "contact375:frame_318",
+                "contact375:frame_319",
+                "contact375:frame_320",
+                "contact375:frame_321",
+                "contact375:frame_333",
+                "contact375:frame_350",
+                "contact375:frame_367",
+                "edge375:frame",
+                "edge375:frame_318",
+                "edge375:frame_320",
+                "edge375:frame_333",
+                "reverse375:frame",
+                "reverse375:frame_318",
+                "reverse375:frame_333",
+                "reverse375:frame_350",
+                "repair_patch"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame.png",
+            "sha256": "6a0d546adab843682d25a94d01e6faa70dfbdcc62b1c1874c6235f397b6cdc10"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame-0303.png",
+            "sha256": "f0a27a705d3a307d77805c0437e4d0aab182a5f0fcb6213a6853a39e4060c7fa"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "frame_318": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame-0318.png",
+            "sha256": "0e093f07939142ad39bc55e23793c76f823b2420e10b970657dfa9d4de046414"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "frame_320": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame-0320.png",
+            "sha256": "9ba835cc0573667de52b4a8b94d023f491b37889d2a0e836e70a16b5a5dba3a6"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame.png",
+            "sha256": "6a0d546adab843682d25a94d01e6faa70dfbdcc62b1c1874c6235f397b6cdc10"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "frame_350": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame-0350.png",
+            "sha256": "690da5038736e7803679fd7ab15995a04500cb3a3428482c58e378205449fefb"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-phase375/frame-0367.png",
+            "sha256": "fbacf92e7023257560667b26363028151f207b778bfdc47e9c601a21551e5fe8"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "contact375:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-contact375/frame.png",
+            "sha256": "b4d90797fab7a55c52f0dfc66b3164e89e7e561fec4e4dd33ca3e004988f2bd5"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "contact375:frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-contact375/frame-0303.png",
+            "sha256": "c55f389197c3baee031812d1fe184df826c03f9f6312babcd387a657a34c7f51"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "contact375:frame_314": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-contact375/frame-0314.png",
+            "sha256": "60e644d792a8556f21099af7052b9cd50f0563db9bc9ff87743309dbe2911763"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "contact375:frame_318": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-contact375/frame-0318.png",
+            "sha256": "59eae1c9bb28564ded25ccb30d1bf8459364648fd6d18bf560d953de8a0bc9bb"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "contact375:frame_319": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-contact375/frame-0319.png",
+            "sha256": "a8f764bbb0716ffc4000ab3ada35c415da451361c56183b1310547e007587bbe"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "contact375:frame_320": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-contact375/frame-0320.png",
+            "sha256": "4a687e6ee47f04f0e1d4495161f80f7a116f7b097056ca0f4471d3c28c8b95aa"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "contact375:frame_321": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-contact375/frame-0321.png",
+            "sha256": "da242e3cd48b097db2c73a4e9c23566a97f806f92c81ae837486eb9abfaad11b"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "contact375:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-contact375/frame.png",
+            "sha256": "b4d90797fab7a55c52f0dfc66b3164e89e7e561fec4e4dd33ca3e004988f2bd5"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "contact375:frame_350": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-contact375/frame-0350.png",
+            "sha256": "4dfb3b99fc317522d9f32ba55d16973d90a4c191ac017dd09c0a32fc806efa7a"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "contact375:frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-contact375/frame-0367.png",
+            "sha256": "4c44ec77a50a5c1b8c1d3d155a736a077ca7821b1085577deb30a8d3bd003faa"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "edge375:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-edge375/frame.png",
+            "sha256": "023244019ef3aa8435300ead2bf19bb61ed6ea4f1f1a9ad4e15abda6f9326c8e"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "edge375:frame_318": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-edge375/frame-0318.png",
+            "sha256": "250b9503d61a7c313d5d5a8ba8b3013ecdc72ae5da5e69e85ce35a939d937d51"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "edge375:frame_320": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-edge375/frame-0320.png",
+            "sha256": "15b5765201d1d5111e9a2a57f90981d38a3b5a2053a5f2c6cdbaa1045c25f150"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "edge375:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-edge375/frame.png",
+            "sha256": "023244019ef3aa8435300ead2bf19bb61ed6ea4f1f1a9ad4e15abda6f9326c8e"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "reverse375:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-reverse375/frame.png",
+            "sha256": "0032d97a33cf412b3ab92f5ff272e8625bf79698a55b25586060087a79e6fb2e"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "reverse375:frame_318": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-reverse375/frame-0318.png",
+            "sha256": "6036ee7e883da64c2ade5af5594db1bb9fbd33f0d32ba02885d31aff4859c1af"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "reverse375:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-reverse375/frame.png",
+            "sha256": "0032d97a33cf412b3ab92f5ff272e8625bf79698a55b25586060087a79e6fb2e"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "reverse375:frame_350": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-reverse375/frame-0350.png",
+            "sha256": "1aa18fdaf8edbf691790a90ec3fe25d853b9a4cc880a671db199a239b7a90fd5"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "image",
+          "observation": "Actual current contact/edge/reverse/intended frame inspected under the scoped pose criterion; no direct AV."
+        },
+        "repair_patch": {
+          "binding": {
+            "path": ".runtime/factory-native/leader454-c375-repair-repair375/patch-evidence.json",
+            "sha256": "5b5ce9794c7a2d1f4114de581533961aa9f91ab79b937e8cee2e8a4bfd078f12"
+          },
+          "candidate_digest": "bcb3260e577db1b1362040ab1a99a1934ad6d4f980ce905dc547bcb461bcd022",
+          "mode": "technical",
+          "observation": "Actual source-bound native integration evidence with guarded support and transfer. Reviewed52-framequery and pose assessment bound separately in main review; no AVinference."
+        }
+      }
+    }
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Scoped pose proof permits dependent read-only playback. Cycle outcome waits for remaining evidence; AVpending."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd."
+    },
+    "geography": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd."
+    },
+    "bridge": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd."
+    },
+    "reuse": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd."
+    },
+    "performance429": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd."
+    },
+    "grip_transfer440": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd."
+    },
+    "rein_grasp441": {
+      "status": "NOT_TESTED",
+      "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd."
+    },
+    "rein_transfer454": {
+      "status": "PASS",
+      "observation": "Inspected actual375contact303/314/318/319/320/321/333/350/367, exposed edge318/320/333, reverse whole-arm318/333/350 and intended425framing303/318/320/333/350/367. Fingers curl inward around the rein grip with a whole opposed thumb; the earlier backward-finger pose is absent. Actual318..321hand remains visibly outside the horse rather than merging into it. Reverse views show a bent supported arm, continuous wrist/cuff and no detached palm or conspicuous acute wrist kink. Local333form is retained. Actual52closed/unambiguous hand/horse mesh queries301..352have no vertices inside deeper than3mm, minimum sampled clearance25.234mm; query calibration passes. Original140-frame support/transfer guards pass, with horse/pole/frozen/prefix exact or within unchanged thresholds; maximum441pose error5.268e-6. Coarse angular rein endpoint geometry is conspicuous in diagnostic contact closeups; at the inspected current425film frames it is not separately readable. Defer that geometry to closer coverage or a visible physical-response failure; no new rein simulation qualification. Current proof covers right grasp/support/contact sampled poses only. It does not pass fullspeedAV, raised left spear elbow, whole-leader appearance or the crowd."
+    }
+  }
+}

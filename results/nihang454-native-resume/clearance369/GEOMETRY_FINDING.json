@@ -1,0 +1,180 @@
+{
+  "hand_pose_maxdiff": 0.0,
+  "tolerance": 1e-05,
+  "calibration": [
+    {
+      "point": [
+        0.13,
+        0.17,
+        0.19
+      ],
+      "expected_inside": true,
+      "counts": [
+        1,
+        1,
+        1
+      ],
+      "actual_inside": true
+    },
+    {
+      "point": [
+        2,
+        0.2,
+        0.3
+      ],
+      "expected_inside": false,
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "actual_inside": false
+    }
+  ],
+  "rows": [
+    {
+      "frame": 294,
+      "hand_vertices": 6462,
+      "horse_vertices": 89774,
+      "closed_manifold": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "ambiguous_vertices": 0,
+      "consistent_inside_over_3mm": 0,
+      "nearest_surface_m": 0.31263014674186707,
+      "deepest": []
+    },
+    {
+      "frame": 303,
+      "hand_vertices": 6462,
+      "horse_vertices": 89774,
+      "closed_manifold": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "ambiguous_vertices": 0,
+      "consistent_inside_over_3mm": 0,
+      "nearest_surface_m": 0.24872826039791107,
+      "deepest": []
+    },
+    {
+      "frame": 314,
+      "hand_vertices": 6462,
+      "horse_vertices": 89774,
+      "closed_manifold": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "ambiguous_vertices": 0,
+      "consistent_inside_over_3mm": 0,
+      "nearest_surface_m": 0.08822643756866455,
+      "deepest": []
+    },
+    {
+      "frame": 333,
+      "hand_vertices": 6462,
+      "horse_vertices": 89774,
+      "closed_manifold": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "ambiguous_vertices": 0,
+      "consistent_inside_over_3mm": 4929,
+      "nearest_surface_m": 1.0662403155947686e-06,
+      "deepest": [
+        {
+          "vertex": 42451,
+          "depth_m": 0.06232094019651413,
+          "point": [
+            7.704028129577637,
+            -29.070297241210938,
+            5.172373294830322
+          ],
+          "nearest": [
+            7.761711597442627,
+            -29.050485610961914,
+            5.185180187225342
+          ]
+        },
+        {
+          "vertex": 20679,
+          "depth_m": 0.06219346076250076,
+          "point": [
+            7.705048561096191,
+            -29.071250915527344,
+            5.169873237609863
+          ],
+          "nearest": [
+            7.762613773345947,
+            -29.05147933959961,
+            5.18265438079834
+          ]
+        },
+        {
+          "vertex": 20680,
+          "depth_m": 0.06207497790455818,
+          "point": [
+            7.704649448394775,
+            -29.072486877441406,
+            5.173496246337891
+          ],
+          "nearest": [
+            7.763696670532227,
+            -29.059083938598633,
+            5.187174320220947
+          ]
+        },
+        {
+          "vertex": 20678,
+          "depth_m": 0.06203712150454521,
+          "point": [
+            7.703822612762451,
+            -29.06821060180664,
+            5.1714863777160645
+          ],
+          "nearest": [
+            7.7615966796875,
+            -29.049238204956055,
+            5.183766841888428
+          ]
+        },
+        {
+          "vertex": 2727,
+          "depth_m": 0.06195564940571785,
+          "point": [
+            7.704775333404541,
+            -29.069068908691406,
+            5.168884754180908
+          ],
+          "nearest": [
+            7.762120723724365,
+            -29.049373626708984,
+            5.18161678314209
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 350,
+      "hand_vertices": 6462,
+      "horse_vertices": 89774,
+      "closed_manifold": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "ambiguous_vertices": 0,
+      "consistent_inside_over_3mm": 0,
+      "nearest_surface_m": 0.23548762500286102,
+      "deepest": []
+    },
+    {
+      "frame": 367,
+      "hand_vertices": 6462,
+      "horse_vertices": 89774,
+      "closed_manifold": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "ambiguous_vertices": 0,
+      "consistent_inside_over_3mm": 0,
+      "nearest_surface_m": 0.2595781683921814,
+      "deepest": []
+    }
+  ],
+  "conclusion": "Confirmed333penetration, not ordinary occlusion; local fist shape improved but fixed wrist support fails. No pose correction yet."
+}

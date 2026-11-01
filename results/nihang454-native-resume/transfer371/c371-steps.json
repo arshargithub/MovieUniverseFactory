@@ -1,0 +1,127 @@
+[
+  {
+    "id": "transfer454",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Supported moving-grasp pose evidence only, no whole-leader/direct AV.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/transfer371/transfer454-recipe.json",
+      "sha256": "ed27426e670ebaeaa7123d8869eda5d6076b8342a7698f318ad34bc003a2c922"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader454-c370-support-support454/scene.blend",
+      "sha256": "05a1b30e2814aab0ca3d5036ffa2b019fe54b4e22a9e1496c696bcf72739b238"
+    }
+  },
+  {
+    "id": "moving_contact454",
+    "kind": "proof",
+    "depends_on": [
+      "transfer454"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Supported moving-grasp pose evidence only, no whole-leader/direct AV.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/transfer371/moving_contact454-recipe.json",
+      "sha256": "d77730e07f76579c39c5937d084e262708f128807d69622a2cbd8e2b4f780436"
+    }
+  },
+  {
+    "id": "moving_edge454",
+    "kind": "proof",
+    "depends_on": [
+      "transfer454"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Supported moving-grasp pose evidence only, no whole-leader/direct AV.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/transfer371/moving_edge454-recipe.json",
+      "sha256": "9db8983c4e5ad57caf138e2b751e3409a88706ecc41c0dd0f005244a6f2f996a"
+    }
+  },
+  {
+    "id": "moving_reverse454",
+    "kind": "proof",
+    "depends_on": [
+      "transfer454"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Supported moving-grasp pose evidence only, no whole-leader/direct AV.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/transfer371/moving_reverse454-recipe.json",
+      "sha256": "089f61225ce375027c6699257858e2596a22227a4eaec4113b48af72f67a581d"
+    }
+  },
+  {
+    "id": "phase454",
+    "kind": "proof",
+    "depends_on": [
+      "transfer454",
+      "moving_contact454",
+      "moving_edge454",
+      "moving_reverse454"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "rein_transfer454"
+    ],
+    "acceptance": "Supported moving-grasp pose evidence only, no whole-leader/direct AV.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/transfer371/phase454-recipe.json",
+      "sha256": "0024224086d73c3595da7d724bc3b6a7c42b152ba1524d2a9e35b9d3abde7004"
+    }
+  }
+]

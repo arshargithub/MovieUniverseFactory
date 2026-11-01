@@ -1,0 +1,52 @@
+[
+  {
+    "id": "clearance454",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "hand_clearance454"
+    ],
+    "acceptance": "Read-only geometry/visual diagnosis; no automatic anatomy or motion pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/clearance368/clearance454-recipe.json",
+      "sha256": "c76a271540893ff2162144116232a03f157644ac111a19cabc3f9c0df1000bf5"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader454-c367-r1-right_target441/scene.blend",
+      "sha256": "e0621b790d6dba5424b6a492a78ba5c9012ea8aee8697193f49f1671835e1cb6"
+    }
+  },
+  {
+    "id": "reverse454",
+    "kind": "proof",
+    "depends_on": [
+      "clearance454"
+    ],
+    "requirements": [
+      "preservation",
+      "geography",
+      "bridge",
+      "leader",
+      "reuse",
+      "director_av",
+      "performance429",
+      "grip_transfer440",
+      "rein_grasp441",
+      "hand_clearance454"
+    ],
+    "acceptance": "Read-only geometry/visual diagnosis; no automatic anatomy or motion pass.",
+    "native_recipe": {
+      "path": "results/nihang454-native-resume/clearance368/reverse454-recipe.json",
+      "sha256": "5bd1880fd9a7639190a7ea51c8a6f68e5aab13e308754f6b4f68ccaa149271a6"
+    }
+  }
+]

@@ -1,0 +1,150 @@
+{
+  "scope": {
+    "changes": [
+      {
+        "control": "qualified_source_every_native_frame",
+        "domain": "read_only_motion_coverage"
+      }
+    ],
+    "children": [
+      {
+        "acceptance": "Actual opposing/context hand and support with geometry/guard evidence; no motion inference.",
+        "criteria": [
+          "rein_grasp441"
+        ],
+        "depends_on": [],
+        "id": "HR-support454",
+        "operation_ids": [
+          "support454",
+          "palm454",
+          "dorsal454",
+          "edge454",
+          "contact454",
+          "reverse454"
+        ],
+        "proof_kind": "target_form",
+        "question": "Does one supported wrist displacement remove confirmed apex overlap while keeping actual local fist?"
+      },
+      {
+        "acceptance": "Qualified supported right rein grasp retains inward MCPflexion, opposed thumb, rein enclosure and connected wrist/cuff through plant/rise/apex/descent/recovery. Sampled moving poses only, no direct AV or whole-leader pass.",
+        "criteria": [
+          "rein_transfer454"
+        ],
+        "depends_on": [
+          "HR-support454"
+        ],
+        "id": "HR-transfer441",
+        "operation_ids": [
+          "transfer454",
+          "moving_contact454",
+          "moving_edge454",
+          "moving_reverse454",
+          "phase454"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Does the actual supported source hand remain credible through existing action?"
+      },
+      {
+        "acceptance": "Actual every-frame coverage/continuity transport; human AV stays pending, no continuous self-pass.",
+        "criteria": [
+          "rein_transfer454",
+          "director_av"
+        ],
+        "depends_on": [
+          "HR-transfer441"
+        ],
+        "id": "HR-preview454",
+        "operation_ids": [
+          "preview_source454r2",
+          "preview454r2_probe",
+          "preview454r2_0",
+          "preview454r2_1",
+          "preview454r2_2",
+          "preview454r2_3",
+          "preview454r2_4"
+        ],
+        "proof_kind": "transport",
+        "question": "Does the supported moving grasp remain credible through the complete action in actual contact coverage?"
+      }
+    ],
+    "coupling_counterexample": "Skin can clear shaft while thumb intersects index or grip looks limp; actual anatomy/context veto numerical success.",
+    "current_child": "HR-preview454",
+    "decision": "split",
+    "discriminator": "Actual333snapshot equality and2frameprobe before remaining batches; recipe preflight selects/includes333. Then all74native rear-window frames and decoded24fpscontact clip. Human AV remains pending.",
+    "evidence": {
+      "authority": {
+        "path": "results/nihang439-grasp/DIRECTOR.md",
+        "sha256": "1621f13b96d194193c3d6ccd259b9872811ce7157d2e817068cf68674bc982a3"
+      },
+      "clearance454": {
+        "path": "results/nihang454-native-resume/clearance369/GEOMETRY_FINDING.json",
+        "sha256": "9209d3c41510c1f87e21dde402d70211b6b25de70f412c166dab152fd97c3901"
+      },
+      "complete_deferred_graph": {
+        "path": "results/workflow438-recovery/DEFERRED_GRAPH354.json",
+        "sha256": "d2f48400f793c78fa6573fd21f39388d527d752a468ed9a23f8a0d046efbd85a"
+      },
+      "failure": {
+        "path": "results/workflow438-recovery/ART_REJECTION355.md",
+        "sha256": "a9a360aa1e963259dd54ff64cbea27eebb6320891714aff302290800d42a16c9"
+      },
+      "failure441": {
+        "path": "results/nihang441-rein/REJECTION366.md",
+        "sha256": "7bab76dfe16b5ccb8f49fa050705b4dbf5d31e6491129d6120a5f06457be8e34"
+      },
+      "qualification": {
+        "path": "results/nihang439-grasp/GUARD_QUALIFICATION.json",
+        "sha256": "7aa1ad85acf105d106be176285587a81d66ca17885be18cb24b1c20d1fc0a30d"
+      }
+    },
+    "failure_next": "Withhold known visible failures, preserve qualified native and diagnose exact first failed frame under original limits.",
+    "first_operation": "preview_source454r2",
+    "invariants": [
+      {
+        "condition": "Horse80 and accepted430tail,425camera/audio untouched.",
+        "owner": "director"
+      }
+    ],
+    "necessary_coupling": "Hand local form remains fixed while wrist/elbow support and distal reins move together. Body/left spear and horse unchanged.",
+    "prerequisites": [
+      "Actual371pose_form",
+      "Accepted425camera and426context/audio",
+      "Original375ceiling/history"
+    ],
+    "question": "Does the corrected hand/arm remain credible in the affected timed shot?",
+    "smaller_proof": "Fresh-open333and existing phase controls precede all74native frames.",
+    "success_next": "Queue scoped Director313AVwith exact hashes and intended425phase context, then separate remaining leader/elbow unit."
+  },
+  "input_proofs": [
+    {
+      "artifact": {
+        "path": ".runtime/factory-native/leader454-c371-transfer-transfer454/scene.blend",
+        "sha256": "d82b6062445d34336cbc4e0a669eec74b15811a247da77ad26b0b3ab9db226b0"
+      },
+      "child": "HR-transfer441",
+      "conditions": {
+        "child": "HR-transfer441",
+        "child_criteria_digest": "ed0190d5c76f32b9f65f89b718edea55a2402c956b9b054945bb6eba944b007b",
+        "child_digest": "795ed724cf7f8e583d2c86d5d4cc605ad8381ef1d2ab7fe7d3a1fddafa2bb185",
+        "child_reference_digest": "763a36af43e2ccd3f9a5048ab30d1c8359067b574954dbe1229a7e4792e31c83",
+        "native": {
+          "path": ".runtime/factory-native/leader454-c371-transfer-transfer454/scene.blend",
+          "sha256": "d82b6062445d34336cbc4e0a669eec74b15811a247da77ad26b0b3ab9db226b0"
+        },
+        "pending": [
+          "Director313actual fullspeed review",
+          "90degree spear elbow",
+          "Remaining leader finish/crowd"
+        ],
+        "profile": "Actual contact/edge/reverse plus intended phase frames and140preservation guards, six geometry controls.",
+        "proof_kind": "pose_form",
+        "scope": "Supported right rein-grasp sampled phase/contact poses only on actual371transfer. No90degree spear elbow, whole-leader or AVpass."
+      },
+      "consumer_steps": [
+        "preview_source454r2"
+      ],
+      "id": "leader454-c371-transfer-phase454:0",
+      "kind": "pose_form"
+    }
+  ]
+}

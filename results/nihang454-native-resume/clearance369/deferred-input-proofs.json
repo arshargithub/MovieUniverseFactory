@@ -1,0 +1,36 @@
+{
+  "reason": "Unused prior HL-transfer proof metadata; current readonly diagnostic child has no artistic proof prerequisites. Original proof remains in canonical history and prior brief.",
+  "proofs": [
+    {
+      "artifact": {
+        "path": ".runtime/factory-native/leader429-c364-source440/scene.blend",
+        "sha256": "08d4ab15b607771af31f6457294281de489fe7d813d95f9a5a27901d75dd5eb1"
+      },
+      "child": "HL-transfer",
+      "conditions": {
+        "child": "HL-transfer",
+        "child_criteria_digest": "1e0fde5b5832d99a0118fbb2f94f98ccaa8e710406563e7927dd80f53718ba0c",
+        "child_digest": "16d0889cb16b62a0bbfc7ddffcdab5aa52317d7075ce04f3bc4f960e01c4dfda",
+        "child_reference_digest": "763a36af43e2ccd3f9a5048ab30d1c8359067b574954dbe1229a7e4792e31c83",
+        "native": {
+          "path": ".runtime/factory-native/leader429-c364-source440/scene.blend",
+          "sha256": "08d4ab15b607771af31f6457294281de489fe7d813d95f9a5a27901d75dd5eb1"
+        },
+        "pending": [
+          "Actual full-speed grip playback",
+          "Elbow90degree requirement",
+          "Opposite rein hand",
+          "Remaining leader appearance/performance"
+        ],
+        "profile": "Current contact/edge/arm controls and eight intended frames;140native bone/pole/horse guards, six skin controls.",
+        "proof_kind": "pose_form",
+        "scope": "Left spear-grip sampled phase pose/contact only on actual363transfer, no elbow-angle/right-hand/whole-leader/AV pass."
+      },
+      "consumer_steps": [
+        "right_target441"
+      ],
+      "id": "leader429-c364-phase440:0",
+      "kind": "pose_form"
+    }
+  ]
+}

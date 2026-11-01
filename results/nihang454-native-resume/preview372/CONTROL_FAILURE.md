@@ -1,0 +1,3 @@
+#372preview selected-state failure
+
+372read-only preview rejected by actual selected-state guard: batch requested252while qualified native is saved333. Worker completed and rendered16frames but these remain unqualified. No hand/horse pose correction failed or changed. Existing440/365alreadydocumented correct333selection; this is an avoidable application/preflight miss, not missing reference or artistic limit. Retain failed372and335.29secondsworker, no retry/reset/startup recovery.373ordinaryreplan selects333andincludes333in everybatch,2frameprobe first, then74critical rearing frames matching earlier accepted grip-review scope.

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "guard": "REIN441_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "pole": 1e-05,
+    "horse": 0,
+    "rein_prefix": 1e-05
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_rein441.py",
+    "sha256": "2543d38d8bbba7f3fbd49bce4b503fa72b299e71cca60d6ac0bb8d1b8a877451"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "1da78570cd94052c33148cc3109a171aa10487e188ac10e610ad151dab485179"
+  },
+  "checks": {
+    "closed_right_scope": true,
+    "qualified_static_parent": true,
+    "same_source_form_check": true,
+    "frozen_supported_arm": true,
+    "no_old_action_restore": true,
+    "unchanged_thresholds": true
+  },
+  "tests": {
+    "path": "results/nihang454-native-resume/support370/tests.log",
+    "sha256": "bc7d853dd6897f845b5c6a690cfa77694c960830383ec9b44203e7153f8f0d13"
+  },
+  "limitations": "Reviewed established handler/offline regressions; actual supported transfer remains unrun, no animation judgment."
+}

@@ -1,0 +1,7 @@
+#454 startup recovery — pending Director decision
+
+The admitted367worker exits−11during Metal device initialization before Python or source scene load. The existing verifier confirms the exact closed run, unchanged engine/recipe/parent and absent native/image output. No artistic result exists. This is not an anatomy failure or a reason to change pose parameters.
+
+Safest next action is one source-bound additional startup recovery,3→4for this existing task only; keep367charged and all three historical recoveries, original375artistic ceiling, four-slot package and no-progress exception. No retry before explicit approval. Recovery must use the canonical controller, exact closed failure and unchanged recipe, not raw Blender or a renamed task. Launch the same admitted bridge outside the restricted tool environment. The usual automatic retry prohibition remains.
+
+Implementation, if approved: task-specific immutable authority bound to this failure and current recovery count; default3cap unchanged for all other tasks. The fourth use must be exact failure/recipe scope and expire after one. Reject missing approval, wrong task/count/run, changed artistic target, post-Python failure, repeated use and a fifth attempt. Retain all source hashes and independent numerical/visual proof gates. Re-run existing recovery negative controls and targeted new permission tests before native use. Native authoring remains unqualified until actual views pass.

@@ -1,0 +1,188 @@
+{
+  "scope": {
+    "changes": [
+      {
+        "control": "native_rest_whole_grasp",
+        "domain": "right_digits_metacarpals"
+      },
+      {
+        "control": "ring_little_entry_thumb_exit",
+        "domain": "distal_reins"
+      }
+    ],
+    "children": [
+      {
+        "acceptance": "Static333whole-left-grasp only; palm/dorsal/edge/contact/arm proof. Not motion or complete actor.",
+        "criteria": [
+          "performance429"
+        ],
+        "depends_on": [],
+        "id": "source_form",
+        "operation_ids": [
+          "target439",
+          "contact439",
+          "palm439",
+          "dorsal439",
+          "edge439",
+          "chain439"
+        ],
+        "proof_kind": "target_form",
+        "question": "Natural complete333grasp?"
+      },
+      {
+        "acceptance": "Actual full phase grasp/support/frozen checks; Director full-speed AV separate.",
+        "criteria": [
+          "grip_transfer440"
+        ],
+        "depends_on": [
+          "source_form"
+        ],
+        "id": "HL-transfer",
+        "operation_ids": [
+          "static440",
+          "source440",
+          "contact440",
+          "edge440",
+          "chain440",
+          "phase440"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Qualified form remains natural in movement?"
+      },
+      {
+        "acceptance": "Verified actual palm/joints/prop/support.",
+        "criteria": [
+          "leader"
+        ],
+        "depends_on": [
+          "HL-transfer"
+        ],
+        "id": "HR",
+        "operation_ids": [
+          "hr_target",
+          "hr_proof"
+        ],
+        "proof_kind": "pose_form",
+        "question": "Natural opposite rein grip?"
+      },
+      {
+        "acceptance": "Actual chronological74frames, source snapshot/dependencies unchanged, no retiming/interpolation and no whole-leader claims.",
+        "criteria": [
+          "grip_transfer440"
+        ],
+        "depends_on": [
+          "HL-transfer"
+        ],
+        "id": "grip_preview440",
+        "operation_ids": [
+          "preview_source440",
+          "preview440_0",
+          "preview440_1",
+          "preview440_2",
+          "preview440_3",
+          "preview440_4"
+        ],
+        "proof_kind": "transport",
+        "question": "Can the actual qualified moving-grasp source be presented at unchanged24fps for scoped Director judgment?"
+      },
+      {
+        "acceptance": "Actual anatomy/strap/support from opposing views; no static-to-motion inference.",
+        "criteria": [
+          "rein_grasp441"
+        ],
+        "depends_on": [
+          "HL-transfer"
+        ],
+        "id": "HR-source441",
+        "operation_ids": [
+          "right_target441",
+          "right_contact441",
+          "right_palm441",
+          "right_dorsal441",
+          "right_edge441",
+          "right_chain441"
+        ],
+        "proof_kind": "target_form",
+        "question": "Natural static right rein grasp?"
+      }
+    ],
+    "coupling_counterexample": "Skin can clear shaft while thumb intersects index or grip looks limp; actual anatomy/context veto numerical success.",
+    "current_child": "HR-source441",
+    "decision": "split",
+    "discriminator": "Actual333rein-inclusive Rpalmar/dorsal/edge plus coloured contact and true Rarm support; compare thumb aperture with366negative and verify inward native hinge direction.",
+    "evidence": {
+      "authority": {
+        "path": "results/nihang439-grasp/DIRECTOR.md",
+        "sha256": "1621f13b96d194193c3d6ccd259b9872811ce7157d2e817068cf68674bc982a3"
+      },
+      "complete_deferred_graph": {
+        "path": "results/workflow438-recovery/DEFERRED_GRAPH354.json",
+        "sha256": "d2f48400f793c78fa6573fd21f39388d527d752a468ed9a23f8a0d046efbd85a"
+      },
+      "failure": {
+        "path": "results/workflow438-recovery/ART_REJECTION355.md",
+        "sha256": "a9a360aa1e963259dd54ff64cbea27eebb6320891714aff302290800d42a16c9"
+      },
+      "failure441": {
+        "path": "results/nihang441-rein/REJECTION366.md",
+        "sha256": "7bab76dfe16b5ccb8f49fa050705b4dbf5d31e6491129d6120a5f06457be8e34"
+      },
+      "qualification": {
+        "path": "results/nihang439-grasp/GUARD_QUALIFICATION.json",
+        "sha256": "7aa1ad85acf105d106be176285587a81d66ca17885be18cb24b1c20d1fc0a30d"
+      }
+    },
+    "failure_next": "Reject actual thumb/strap/contact failure, preserve366/367history and reassess causal scope under remaining375limits.",
+    "first_operation": "right_target441",
+    "invariants": [
+      {
+        "condition": "Horse80 and accepted430tail,425camera/audio untouched.",
+        "owner": "director"
+      }
+    ],
+    "necessary_coupling": "The actual rein must pass inside the newly inward fist; retaining the failed hand endpoint would invalidate the hand/prop form. Only the distal third is changed, prefix and wrist frozen.",
+    "prerequisites": [
+      "Director441spear approval",
+      "Actual364pose_form",
+      "Independent Rpalmar frame and known431negative",
+      "Reviewed441handler44tests",
+      "Remaining original375authority"
+    ],
+    "question": "Can forward whole-thumb opposition close the now-correct inward rein grasp, with actual unoccluded prop evidence?",
+    "smaller_proof": "Complete333right hand with prop/support, opposite sides.",
+    "success_next": "Consume actual static target_form into moving contact proof; then supported90-degree spear elbow."
+  },
+  "input_proofs": [
+    {
+      "artifact": {
+        "path": ".runtime/factory-native/leader429-c364-source440/scene.blend",
+        "sha256": "08d4ab15b607771af31f6457294281de489fe7d813d95f9a5a27901d75dd5eb1"
+      },
+      "child": "HL-transfer",
+      "conditions": {
+        "child": "HL-transfer",
+        "child_criteria_digest": "1e0fde5b5832d99a0118fbb2f94f98ccaa8e710406563e7927dd80f53718ba0c",
+        "child_digest": "16d0889cb16b62a0bbfc7ddffcdab5aa52317d7075ce04f3bc4f960e01c4dfda",
+        "child_reference_digest": "763a36af43e2ccd3f9a5048ab30d1c8359067b574954dbe1229a7e4792e31c83",
+        "native": {
+          "path": ".runtime/factory-native/leader429-c364-source440/scene.blend",
+          "sha256": "08d4ab15b607771af31f6457294281de489fe7d813d95f9a5a27901d75dd5eb1"
+        },
+        "pending": [
+          "Actual full-speed grip playback",
+          "Elbow90degree requirement",
+          "Opposite rein hand",
+          "Remaining leader appearance/performance"
+        ],
+        "profile": "Current contact/edge/arm controls and eight intended frames;140native bone/pole/horse guards, six skin controls.",
+        "proof_kind": "pose_form",
+        "scope": "Left spear-grip sampled phase pose/contact only on actual363transfer, no elbow-angle/right-hand/whole-leader/AV pass."
+      },
+      "consumer_steps": [
+        "right_target441"
+      ],
+      "id": "leader429-c364-phase440:0",
+      "kind": "pose_form"
+    }
+  ]
+}

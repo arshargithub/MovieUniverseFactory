@@ -1,0 +1,3 @@
+#454 diagnostic integration review
+
+Reviewed query is closed to existinghorseandmountedleaderdata, sixfixedframes, actualRskinweights and pureevaluatedmeshes. It uses Blender BVH plus bounded raycasts; no network, filesysteminput, embedded code, geometrywrites or keyframes. Temporary evaluated mesh handles are cleared. Frame restored by existing433inspect. Cube controls must pass before query. Open/nonmanifold or raydisagreement is recorded, not coerced to clearance. Reverse camera is a fixed additional supported-arm view and ephemeral, never saved as a scene change.47offline scope/grasp/recovery regressions pass; actual geometry evidence remains unrun. This diagnostic does not repair a grip or qualify motion.
