@@ -1,5 +1,29 @@
 # Character asset learning and review contract
 
+## Exchange460 — changing angles did not repair the arm performance
+
+The Director rejected457–458after an actual reference/current comparison. An older
+spear solver targeted90degrees; later small path offsets changed the lift elbow
+only to78–104degrees and forearm elevation to0–15degrees. The reference ground tap
+instead visibly extends the spear arm downward, and its rein support has a more
+open reach. wrist457fixed wrist alignment/clearance while preserving the rein
+elbow near90degrees outside its short clearance interval. Those measurements did
+not prove natural arm support or reference fidelity. See the source-bound
+[audit460](../../results/nihang460-arm-review-failure/AUDIT.md).
+
+Existing positive-reference and original-intent rules were insufficiently applied:
+the actual plant was omitted from the discriminating static targets; numerical
+variation and an inherited “retain qualified poses” criterion propagated a false
+artistic premise. Actual frame viewing and technical tests did not prevent the
+wrong judgment. The arm-performance recommendation is withdrawn and related
+admission proofs invalidated; original measurements and accepted horse/tail/camera
+remain preserved. No motion/audio capability excuse applies to this frame-visible
+failure. New targets must establish the task-specific whole-arm silhouette before
+interpolation/cache work. Reference-linked phase/arm acceptance cells and the394
+negative control are proposed in the audit; no new global numerical angle rule or
+independent visual qualification is claimed.
+
+
 ## Exchange271 — visual admission and shared-world failure
 
 The Sikh270/17 foundation recommendation is withdrawn after Director rejection. Read the [specific critique, negative control and mandatory admission contract](SIKH_FOUNDATION_REJECTION_271.md) before new principal-character work. Retrieval supplied the quality rules; the agent nevertheless relabeled a blocked result as an identity choice. Require approved individual direction, production look and accepted co-star evidence together; independent design/ensemble/technical/performance verdicts; whole-form proof before detail; and a final check that the handoff recommendation agrees with the gate. No noise, fiber count, clean reopen or relative improvement compensates for a doll-like face, attached-looking groom or shell-like turban. Preserve technical substrates without promoting their failed artistic realization. Do not simplify the accepted character to make the weaker one fit. This adds a mandatory manual review relationship, not an automatic artistic judge.

@@ -1,0 +1,113 @@
+{
+  "status": "DIRECTOR_REJECTED_ARM_PERFORMANCE",
+  "observations": [
+    {
+      "frame": 276,
+      "spear_actual_elbow_internal_deg": 100.80458389621403,
+      "spear_actual_forearm_world_elevation_deg": -4.305476579330122,
+      "rein_source_internal_elbow_deg": 91.29535065020447,
+      "rein_current_same_joint_positions_as_source": true,
+      "rein_current_angle_if_proven_equal": 91.29535065020447
+    },
+    {
+      "frame": 303,
+      "spear_actual_elbow_internal_deg": 98.57691461687102,
+      "spear_actual_forearm_world_elevation_deg": -11.27390095483054,
+      "rein_source_internal_elbow_deg": 86.1024626066011,
+      "rein_current_same_joint_positions_as_source": true,
+      "rein_current_angle_if_proven_equal": 86.1024626066011
+    },
+    {
+      "frame": 310,
+      "spear_actual_elbow_internal_deg": 68.23307691794676,
+      "spear_actual_forearm_world_elevation_deg": -3.144036719872451,
+      "rein_source_internal_elbow_deg": 89.6520250138737,
+      "rein_current_same_joint_positions_as_source": false,
+      "rein_current_angle_if_proven_equal": null
+    },
+    {
+      "frame": 314,
+      "spear_actual_elbow_internal_deg": 78.45332213374029,
+      "spear_actual_forearm_world_elevation_deg": -0.007359834110212434,
+      "rein_source_internal_elbow_deg": 89.6988405533795,
+      "rein_current_same_joint_positions_as_source": false,
+      "rein_current_angle_if_proven_equal": null
+    },
+    {
+      "frame": 318,
+      "spear_actual_elbow_internal_deg": 84.00635734653649,
+      "spear_actual_forearm_world_elevation_deg": 5.3980775592915515,
+      "rein_source_internal_elbow_deg": 89.75297594572751,
+      "rein_current_same_joint_positions_as_source": false,
+      "rein_current_angle_if_proven_equal": null
+    },
+    {
+      "frame": 324,
+      "spear_actual_elbow_internal_deg": 94.23226672279728,
+      "spear_actual_forearm_world_elevation_deg": 11.9227344696451,
+      "rein_source_internal_elbow_deg": 90.69730536237819,
+      "rein_current_same_joint_positions_as_source": false,
+      "rein_current_angle_if_proven_equal": null
+    },
+    {
+      "frame": 333,
+      "spear_actual_elbow_internal_deg": 103.7590638450671,
+      "spear_actual_forearm_world_elevation_deg": 15.358099055202937,
+      "rein_source_internal_elbow_deg": 91.51956700655411,
+      "rein_current_same_joint_positions_as_source": true,
+      "rein_current_angle_if_proven_equal": 91.51956700655411
+    },
+    {
+      "frame": 343,
+      "spear_actual_elbow_internal_deg": 99.33605865149889,
+      "spear_actual_forearm_world_elevation_deg": 6.6354043456489435,
+      "rein_source_internal_elbow_deg": 89.66081914066594,
+      "rein_current_same_joint_positions_as_source": true,
+      "rein_current_angle_if_proven_equal": 89.66081914066594
+    },
+    {
+      "frame": 367,
+      "spear_actual_elbow_internal_deg": 91.134887514056,
+      "spear_actual_forearm_world_elevation_deg": 9.371202429012817,
+      "rein_source_internal_elbow_deg": 90.22487613071344,
+      "rein_current_same_joint_positions_as_source": true,
+      "rein_current_angle_if_proven_equal": 90.22487613071344
+    }
+  ],
+  "convention": "Internal elbow angle:180straight,90right angle. Rig-space source joint angles are not projected reference angles. Rein values during303..333support interval are source-only, not asserted current.",
+  "evidence": [
+    {
+      "path": ".runtime/factory-native/leader457-c386-inspect457/spear455-inspect.json",
+      "sha256": "504fe28b01c5876409310ed1dc5e99f3fd41a56075b80fc795510b5ca33d9ec7"
+    },
+    {
+      "path": ".runtime/factory-native/leader457-c389-transfer457/lift457.json",
+      "sha256": "b7ed01e6fb89e660b30c28064cf186783b203fb0245fd944be6d68400e81bf8e"
+    },
+    {
+      "path": "src/movie_factory/adapters/blender/nihang_wrist457.py",
+      "sha256": "27f47fc4975b12ae09433b112b4d0ecee82c63e591f9d6f1bbcfa130f7edb333"
+    },
+    {
+      "path": "src/movie_factory/adapters/blender/nihang_lift457.py",
+      "sha256": "eeff05d19f670098d70c20f597dd0c15db99fc5bc375e788719052644fed942d"
+    },
+    {
+      "path": "src/movie_factory/adapters/blender/nihang_spear455.py",
+      "sha256": "f042cbe18c6e3e898b51fa77cfdeae820b9bb0f1477fc2b7ca20ad784bfd097e"
+    },
+    {
+      "path": "results/nihang459-comparison/reference-current-side-by-side.mp4",
+      "sha256": "3a9cf8f4ab9333e8ec24bb5f9d5edc3c2603743022c8cb854518686b07bb5713"
+    },
+    {
+      "path": "results/nihang457-articulation/final/rearing-current-hands-arm457-numbered.mp4",
+      "sha256": "ad167d7b3c2785ab7cd047116b9c07bde1c8d419576267ce7874c1cb0c42a56e"
+    },
+    {
+      "path": "results/nihang460-arm-review-failure/reference-arm-phases.jpg",
+      "sha256": "7a082690c172434574b58dcbc2c7ad1773a228b980545abbfdb4d82b0d2dd0d8"
+    }
+  ],
+  "reference": "Original supplied reference reused. Actual471/480/489/498/510/549frames inspected;15.7/16.0/16.3/16.6/17.0/18.3s. No exact3Delbow measurement inferred from2Dvideo."
+}
