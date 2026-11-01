@@ -1,0 +1,36 @@
+{
+  "goals": [
+    "correct reference-led arm task poses",
+    "calibrate review on known negatives and prospective new target"
+  ],
+  "historical_negative": {
+    "claims": 4,
+    "manually_rejected": 4,
+    "director_known_labels": true,
+    "independent_or_blind": false,
+    "gate": "active-calibration-gate.json"
+  },
+  "prospective_target": {
+    "cycle": 396,
+    "claim": "spear_plant",
+    "agent_verdict": "PASS_SCOPED_IMAGES",
+    "evidence": "c396/ASSESSMENT.json",
+    "director_verdict": "PENDING",
+    "scope": "Static plant301/303/305only; rightarm/hoist/interpolation excluded"
+  },
+  "additional_findings": [
+    {
+      "kind": "planning_false_positive_prevented",
+      "finding": "Predicted324/333forearmremained6\u20139degrees above horizontal despite larger elbow changes. Hoist admission withheld pending coupledshaft translation repair.",
+      "evidence": "HOIST_PRE_ADMISSION_REASSESSMENT.md"
+    },
+    {
+      "kind": "dependency_failure_prevented",
+      "finding": "457flag refresher only admits455cache but current392already refreshed. Strict463cache-lineage integration needed before costly native attempt.",
+      "evidence": "FLAG_PRE_ADMISSION_NOTE.md"
+    }
+  ],
+  "limitation": "No measured general sensitivity/specificity, no unseen-case performance claim, no autonomous vision qualification. Softwareforces provenance/coverage/knownblockingdisposition; actual semantic judgment remains fallible.",
+  "as_of_cycle": 396,
+  "record_role": "Immutable early calibration snapshot, not a live task counter; final report follows integrated proof."
+}

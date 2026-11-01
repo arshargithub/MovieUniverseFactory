@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "guard": "FLAG457_PRESERVATION",
+  "definition": {
+    "actor": 0,
+    "horse": 0,
+    "pole": 0,
+    "new_cache": 0,
+    "pins": 0.006,
+    "stretch": 1.7
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_flag457.py",
+    "sha256": "c4bd19b67fddd447df8bd1652b52c604b8e171897b5ea714548f48e8d9815792"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "822dbebdbca304ebeea55108aa8e01d00b4ad15a46aa9412a7530c5f7ffb6cc9"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/arms463-dependency-preflight/stdout.log",
+    "sha256": "bfbc2564790979ef89dd6d1c0c0b0a567ef844dd21b83f807731742fcb824f66"
+  },
+  "checks": {
+    "closed_recipe": true,
+    "strict_lineage": true,
+    "original_solver_limits": true
+  },
+  "limitations": "Code/source contract only; actual solver and art must still qualify."
+}

@@ -1,0 +1,289 @@
+[
+  {
+    "id": "flag463",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-flag463-recipe.json",
+      "sha256": "d598f2fd047b24366ba1edf3cbc380d508d7251bf75449720fbdef00b9b470e3"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader463-c401-author463/scene.blend",
+      "sha256": "8ffe488f7fe732fe696e03c2106e3d09f18f53ce6a3a9510ecbe287be000d323"
+    }
+  },
+  {
+    "id": "clothProbe",
+    "kind": "proof",
+    "depends_on": [
+      "flag463"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-clothProbe-recipe.json",
+      "sha256": "de61a4b84d6a4556747bc83ad29d241adf8e2fae7fe03da2ee437b0bb90d726e"
+    }
+  },
+  {
+    "id": "clothA",
+    "kind": "proof",
+    "depends_on": [
+      "flag463",
+      "clothProbe"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-clothA-recipe.json",
+      "sha256": "446295ebf73c8f2a41bafe8a9cd905be9f2514a913040d5c2b0d7f59b2f26225"
+    }
+  },
+  {
+    "id": "clothB",
+    "kind": "proof",
+    "depends_on": [
+      "flag463",
+      "clothProbe"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-clothB-recipe.json",
+      "sha256": "90a53b808f01f341d1728412a6ae0dbcb97c770b0be1776f5cd53a0a71e08352"
+    }
+  },
+  {
+    "id": "clothFilm",
+    "kind": "proof",
+    "depends_on": [
+      "flag463",
+      "clothProbe",
+      "clothA",
+      "clothB"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-clothFilm-recipe.json",
+      "sha256": "066e56b53d190050376ddfbf35980bd95f6af0690297ec8f74793c13fe1f0a85"
+    }
+  },
+  {
+    "id": "source463",
+    "kind": "proof",
+    "depends_on": [
+      "clothFilm",
+      "flag463"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-source463-recipe.json",
+      "sha256": "2a7b15f2f85a0b7c6c59888177eb19e7801c7b42d8da2ac3f2666997d29cfef6"
+    }
+  },
+  {
+    "id": "profile463",
+    "kind": "proof",
+    "depends_on": [
+      "source463"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-profile463-recipe.json",
+      "sha256": "92b2beb7a6ef3d34f1cbd4f37ed9eff073f60cbea2b33f0a540aea3cd8e129de"
+    }
+  },
+  {
+    "id": "full463_0",
+    "kind": "proof",
+    "depends_on": [
+      "source463",
+      "profile463"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-full463_0-recipe.json",
+      "sha256": "8861cc3f2483c1b3925f49fe75fa7947f3dc5f2b03c5dff2c6e968c12f96c212"
+    }
+  },
+  {
+    "id": "full463_1",
+    "kind": "proof",
+    "depends_on": [
+      "source463",
+      "profile463",
+      "full463_0"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-full463_1-recipe.json",
+      "sha256": "af8c0287cabfa278888096cdebac0dcc5af302b52d504fe8ee9a6e3a69657ee1"
+    }
+  },
+  {
+    "id": "full463_2",
+    "kind": "proof",
+    "depends_on": [
+      "source463",
+      "profile463",
+      "full463_0"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-full463_2-recipe.json",
+      "sha256": "adc7cc1259ae4244b6319cf8309cb34a8f034f245d0c5d22c9a10b8b5e8d6442"
+    }
+  },
+  {
+    "id": "full463_3",
+    "kind": "proof",
+    "depends_on": [
+      "source463",
+      "profile463",
+      "full463_0"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-full463_3-recipe.json",
+      "sha256": "994b3fba2bab763f9dc217daeccc8488dbc3e625bfcc0bf8221a24063c260b30"
+    }
+  },
+  {
+    "id": "full463_4",
+    "kind": "proof",
+    "depends_on": [
+      "source463",
+      "profile463",
+      "full463_0"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-full463_4-recipe.json",
+      "sha256": "95e250aa5978e52f36366ba3d868250e7eede4bb1e71c1faaa847defc441a6a5"
+    }
+  },
+  {
+    "id": "full463_5",
+    "kind": "proof",
+    "depends_on": [
+      "source463",
+      "profile463",
+      "full463_0"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-full463_5-recipe.json",
+      "sha256": "1bccf75c7bc942c1321ce3bf93b077b7002825848fd0581289fe8ec1919f0874"
+    }
+  },
+  {
+    "id": "full463_6",
+    "kind": "proof",
+    "depends_on": [
+      "source463",
+      "profile463",
+      "full463_0"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual333flag probe with exact same-frame source snapshot/dependencies, then dedicated/reverse/film checks before profile and all92pictures. Keep current paired arm claims and actual motion/AV limitations.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c404-full463_6-recipe.json",
+      "sha256": "8ac383d31d492c17e1da1bf7788b19961dc21a6ea59fe70e8178cba6e249b286"
+    }
+  }
+]

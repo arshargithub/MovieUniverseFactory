@@ -1,0 +1,263 @@
+{
+  "verdict": "PASS",
+  "observation": "The new low hand/open elbow closes the specific old plant shelf defect in actual film and two revealing views. Nine actual images inspected. Reference-plane/wardrobe differences explicitly bounded.",
+  "comparison": "Matched reference489groundtap vs actual303and301/305revealing/reverse/film controls; numeric rigid/frozen/grasp/tip checks are secondary.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader463-c396-viewFilm/snapshot.json",
+      "sha256": "5e621caf1affe08d6d23bf81a6f7f6f66c54a91e54d3c400d32f12ade582137a"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader463-c396-viewFilm/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader463-c396-viewFilm/script-diagnostics.json",
+      "sha256": "5bfd0f7cad437143efd40ce1403cbbaaa25fb76d89caec4a6649cfc410d7eaa6"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/leader463-c396-viewFilm/frame.png",
+      "sha256": "706c2699e0a8931c3c4b4795ce95c270830e0a2d24c622a6fa00f3efc988b758"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/leader463-c396-viewFilm/frames.json",
+      "sha256": "a61bb30a51092df72ee94ac58b67ffa924eeacfe1f996fb0ddb512989c85ad46"
+    },
+    "frame_301": {
+      "path": ".runtime/factory-native/leader463-c396-viewFilm/frame-0301.png",
+      "sha256": "85830b20ce9de81be2ac3c4853edae739cb4b562a224e577fd5538f961817469"
+    },
+    "frame_303": {
+      "path": ".runtime/factory-native/leader463-c396-viewFilm/frame.png",
+      "sha256": "706c2699e0a8931c3c4b4795ce95c270830e0a2d24c622a6fa00f3efc988b758"
+    },
+    "frame_305": {
+      "path": ".runtime/factory-native/leader463-c396-viewFilm/frame-0305.png",
+      "sha256": "f1a763162e4c94b6c89269da71ac125f54303192d18bf95abe28f9944b493d48"
+    },
+    "inspection": {
+      "path": "results/workflow463-outcome-review/c396/ASSESSMENT.json",
+      "sha256": "be0092c546e0d817689f2b7720469e3af2a4dba7c35761941e82fa8bcf887640"
+    }
+  },
+  "run_digest": "b52aa7377560d9d0b964eb5bf728a6898f6315c674534d6791043cb6b2332cf4",
+  "proof_kinds397": [
+    "transport",
+    "target_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "leader"
+      ],
+      "feature": "leader-grasp-anatomy",
+      "proof_kind": "target_form",
+      "conditions": {
+        "unit": "plant463",
+        "scope": "Left spear ground-tap task pose only,301/303/305; right arm unchanged/unqualified, no motion or broader wardrobe pass.",
+        "native": {
+          "path": ".runtime/factory-native/leader463-c396-author463/scene.blend",
+          "sha256": "c7c602b5cb6e9faed6d88ce81eaef1686c8d7c9b8c979e15997d7d2eced1d73e"
+        },
+        "pending": [
+          "Director313AV",
+          "Broader leader finish"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "leader",
+          "status": "PASS",
+          "observation": "The new low hand/open elbow closes the specific old plant shelf defect in actual film and two revealing views. Nine actual images inspected. Reference-plane/wardrobe differences explicitly bounded.",
+          "cells": [
+            {
+              "id": "spear_plant",
+              "status": "PASS",
+              "comparison463": {
+                "claim": "spear_plant",
+                "manifest": {
+                  "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+                  "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+                },
+                "reference_frame": 489,
+                "candidate_frame": 303,
+                "view": "leader_fullrear455",
+                "reference_source": {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                },
+                "reference_image": {
+                  "path": "results/workflow463-outcome-review/calibration-spear_plant-reference.jpg",
+                  "sha256": "327e54cb4040783eb7f7cb7b3a588c9e4ce1f5d2fff12d8d544bf40201a5e23c"
+                },
+                "paired_image": {
+                  "path": "results/workflow463-outcome-review/c396/plant-reference-new-pair.jpg",
+                  "sha256": "ee4da2832e8c49d299a922776cc0cd4ec29e640b29354793d0c96fd3180504a2"
+                },
+                "candidate_sample": {
+                  "path": "results/workflow463-outcome-review/c396/viewFilm-303-sample.json",
+                  "sha256": "14b5d1b1c31913caa5d9f6acabd48b413ac022076760983bb8be7af973d526cc"
+                },
+                "observed": "At the ground tap the new arm reaches down from the shoulder to a low hand, with a modest elbow bend instead of the old horizontal forearm. Actual301/303/305and revealing/reverse views were inspected; local fist/pole attachment remains consistent.",
+                "largest_mismatch": "Shaft is more canted and the hand is somewhat forward of the reference; the reference has a lower/lateral hand and nearly vertical pole. Exact3Dangle is not recoverable from the different view. The new pose achieves the low open task reach; no full action claim.",
+                "projection_limits": "Reference is a different camera/horse phase and low resolution. Diagnostic arm views reveal wrist/elbow; static samples do not qualify interpolation. Broader coat/underarm appearance remains unfinished; side coat irregularity visible, no global body/wardrobe qualification.",
+                "mismatch_status": "optional",
+                "candidate_image": "frame"
+              },
+              "evidence": [
+                "frame",
+                "native463"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-viewFilm/frame.png",
+            "sha256": "706c2699e0a8931c3c4b4795ce95c270830e0a2d24c622a6fa00f3efc988b758"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_301": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-viewFilm/frame-0301.png",
+            "sha256": "85830b20ce9de81be2ac3c4853edae739cb4b562a224e577fd5538f961817469"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-viewFilm/frame.png",
+            "sha256": "706c2699e0a8931c3c4b4795ce95c270830e0a2d24c622a6fa00f3efc988b758"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_305": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-viewFilm/frame-0305.png",
+            "sha256": "f1a763162e4c94b6c89269da71ac125f54303192d18bf95abe28f9944b493d48"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewA:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-viewA/frame.png",
+            "sha256": "528efca1e2d33440f6312eb85af0f6cc845a953e755952adf7b48b0a2909a621"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewA:frame_301": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-viewA/frame-0301.png",
+            "sha256": "02e487895fabfb39e0834b3c21d342285e179cc9ede845ec6d4e6b5708f89aa3"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewA:frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-viewA/frame.png",
+            "sha256": "528efca1e2d33440f6312eb85af0f6cc845a953e755952adf7b48b0a2909a621"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewA:frame_305": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-viewA/frame-0305.png",
+            "sha256": "fe84883e4535be7c7222a9637401fbcacf3ed0f2ae2270ae0a2705da84533dff"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewB:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-viewB/frame.png",
+            "sha256": "6f9a39db2686ae67b49f6ca8be6d8559069805ba04e6e1c42bd15ca2c4d9b2b8"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewB:frame_301": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-viewB/frame-0301.png",
+            "sha256": "57d40a83777ee80bb0c3f8b74ea154ec201e9a2a20f9cf7ad4e6842e15814a23"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewB:frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-viewB/frame.png",
+            "sha256": "6f9a39db2686ae67b49f6ca8be6d8559069805ba04e6e1c42bd15ca2c4d9b2b8"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewB:frame_305": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-viewB/frame-0305.png",
+            "sha256": "06ba15d3b37cbbcdd9bf99596b82c0cc8bdd39b54e9c4f929b6c0997a05a4e95"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "native463": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c396-author463/scene.blend",
+            "sha256": "c7c602b5cb6e9faed6d88ce81eaef1686c8d7c9b8c979e15997d7d2eced1d73e"
+          },
+          "candidate_digest": "bb5afb1a64db6963b8e64455314e021e22c7399623c431309df8014455c3b5c1",
+          "mode": "technical",
+          "observation": "Exact authored derivative, not an artistic verdict."
+        }
+      }
+    }
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Left spear ground-tap task pose only,301/303/305; right arm unchanged/unqualified, no motion or broader wardrobe pass."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "No new proof claimed outside the current causal unit; source/ownership guard only."
+    },
+    "leader": {
+      "status": "PASS",
+      "observation": "The new low hand/open elbow closes the specific old plant shelf defect in actual film and two revealing views. Nine actual images inspected. Reference-plane/wardrobe differences explicitly bounded."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "No new proof claimed outside the current causal unit; source/ownership guard only."
+    },
+    "ownership455": {
+      "status": "PASS",
+      "observation": "No new proof claimed outside the current causal unit; source/ownership guard only."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "No new proof claimed outside the current causal unit; source/ownership guard only."
+    }
+  }
+}

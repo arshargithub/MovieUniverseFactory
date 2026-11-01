@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "guard": "ARMS463_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_arms463.py",
+    "sha256": "69e46e836485c65982fe1a8a1fb64c1af6acac950e3bea36d4133c53f4c6a588"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "822dbebdbca304ebeea55108aa8e01d00b4ad15a46aa9412a7530c5f7ffb6cc9"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/arms463-qualified-handler/stdout.log",
+    "sha256": "6b0bee29f9e54c4f1e6b503728a597fb4b234bc9a85f0783f74989a89474f3c5"
+  },
+  "checks": {
+    "closed_recipe": true,
+    "rigid_segments": true,
+    "source_phase": true,
+    "persist_before_abort": true
+  },
+  "limitations": "Code/numerical tests only; actual native skin and art not qualified."
+}

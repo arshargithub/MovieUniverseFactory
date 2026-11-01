@@ -1,0 +1,27 @@
+{
+  "status": "AWAITING_DIRECTOR_PROFILE_DECISION",
+  "owner": "director",
+  "task": "sikh335-supporting-appearance",
+  "cycle": 404,
+  "prior_profile": {
+    "context_bytes": 65536,
+    "review_after": 10,
+    "stop_after": 20
+  },
+  "profile": {
+    "context_bytes": 67584,
+    "review_after": 10,
+    "stop_after": 20
+  },
+  "consequence": "Actual404CHALLENGING packet is65629bytes,93over65536. Existing reserved404unit cannot be admitted until its transport fits the approved profile.",
+  "alternatives": [
+    "Approve this task-only66KiB context profile; continue the same reserved unit.",
+    "Keep64KiB; integrated production remains blocked pending an admitted replanning path."
+  ],
+  "recommendation": "Task-only66KiB. No change to existing404reservation,405labelceiling, allocations, quality, model, spending or retirement/history.",
+  "rule": {
+    "path": "docs/knowledge/GOVERNANCE_WORKFLOW_397.md",
+    "quote": "profiles may differ only with a bound exact Director-approved profile."
+  },
+  "request": "Asynchronous profile request pending; no approval inferred."
+}

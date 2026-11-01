@@ -1,0 +1,19 @@
+{
+  "status": "FAIL_SIMULATION_BOUNDARY",
+  "qualified_new_art": false,
+  "evidence": {
+    "diagnosis": {
+      "path": "results/workflow463-outcome-review/FRAME_BOUNDARY402.md",
+      "sha256": "33eae678d95287bc68ef9e64b2d3af862fcb5d350fb659e163bd0999b02879ab"
+    },
+    "failure": {
+      "path": ".runtime/factory-native/leader463-c402-flag463/flag363-failed-solve.json",
+      "sha256": "d5f6979cc56b7be4b24e68b63f6881c030882797df361e956c6c9a12488f50a7"
+    },
+    "worker": {
+      "path": ".runtime/factory-native/leader463-c402-flag463/worker-status.json",
+      "sha256": "c507321fea1843d023167111b23d8d4ef58b6ef994faeea3ee6b8442d1c432d5"
+    }
+  },
+  "reservation": "Retained/charged; canonical worker failure already closed it. No reset."
+}

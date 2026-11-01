@@ -1,0 +1,122 @@
+[
+  {
+    "id": "author463",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual reference-paired target/phase cells in revealing and film views, full chain/shaft/rein/horse interfaces and numeric/skin controls; preserve exact previously passed target values.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c401-author463-recipe.json",
+      "sha256": "87a9d7b94206759a6a710c35417f6025b1e8a21076004e681dcb5b8afeebfa3e"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader463-c400-author463/scene.blend",
+      "sha256": "0fffdd2755073e364cc3826a946508d38d295edc73c700f439708922fc0a50c0"
+    }
+  },
+  {
+    "id": "viewR",
+    "kind": "proof",
+    "depends_on": [
+      "author463"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual reference-paired target/phase cells in revealing and film views, full chain/shaft/rein/horse interfaces and numeric/skin controls; preserve exact previously passed target values.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c401-viewR-recipe.json",
+      "sha256": "d034de730d80e1a5ee8c7db5679f0ab638c09deb6a424d1d9ea9253036b24e69"
+    }
+  },
+  {
+    "id": "viewRB",
+    "kind": "proof",
+    "depends_on": [
+      "author463"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual reference-paired target/phase cells in revealing and film views, full chain/shaft/rein/horse interfaces and numeric/skin controls; preserve exact previously passed target values.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c401-viewRB-recipe.json",
+      "sha256": "bc9b8bbe7bd66acb4bebf87f55c5eacfd6d2617fb157408c39b1167a3787a194"
+    }
+  },
+  {
+    "id": "viewL",
+    "kind": "proof",
+    "depends_on": [
+      "author463"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual reference-paired target/phase cells in revealing and film views, full chain/shaft/rein/horse interfaces and numeric/skin controls; preserve exact previously passed target values.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c401-viewL-recipe.json",
+      "sha256": "29aba64fcc2ea3efd1c8e3032498697ddde1e8b06c20f13d88724b0b2bc77ab7"
+    }
+  },
+  {
+    "id": "viewLB",
+    "kind": "proof",
+    "depends_on": [
+      "author463"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual reference-paired target/phase cells in revealing and film views, full chain/shaft/rein/horse interfaces and numeric/skin controls; preserve exact previously passed target values.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c401-viewLB-recipe.json",
+      "sha256": "c65df3975facf5887462e4a73b1b6d5274eabab8b586835e90705ef11de452b9"
+    }
+  },
+  {
+    "id": "viewFilm",
+    "kind": "proof",
+    "depends_on": [
+      "author463",
+      "viewR",
+      "viewRB",
+      "viewL",
+      "viewLB"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual reference-paired target/phase cells in revealing and film views, full chain/shaft/rein/horse interfaces and numeric/skin controls; preserve exact previously passed target values.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c401-viewFilm-recipe.json",
+      "sha256": "ae898e2c0a9f86e910b94ad5e85e1b1f4a7075359c80310fd6f36c85fb7c0700"
+    }
+  }
+]

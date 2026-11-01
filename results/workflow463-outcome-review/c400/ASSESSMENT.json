@@ -1,0 +1,203 @@
+{
+  "status": "PASS_SCOPED_IMAGES",
+  "native": {
+    "path": ".runtime/factory-native/leader463-c400-author463/scene.blend",
+    "sha256": "0fffdd2755073e364cc3826a946508d38d295edc73c700f439708922fc0a50c0"
+  },
+  "scope": "Lstatic targets276/294/303/310/314/324/333/343/350/367and six proved Rtargets only. No moving/intermediate-R, current flag or fullleader qualification.",
+  "qualified_frames_per_region": {
+    "spear_arm": [
+      276,
+      294,
+      303,
+      310,
+      314,
+      324,
+      333,
+      343,
+      350,
+      367
+    ],
+    "rein_arm": [
+      276,
+      303,
+      324,
+      333,
+      343,
+      367
+    ]
+  },
+  "unqualified_intervals": {
+    "rein_intermediates": [
+      294,
+      310,
+      314,
+      350
+    ],
+    "motion": "All interpolation/continuous performance pending401",
+    "flag": "Hidden stale cache; refresh after pose proof"
+  },
+  "observation": "Actual ten L/LB/film target controls and six qualified R/RB targets inspected. Original reference downstroke was previously omitted and is now represented by raised276/lowering294/low303targets. Old Rintermediates explicitly rejected and excluded, not protected.",
+  "comparison": "Four individual actual reference/candidate pairs plus revealing/reverse/film controls, original441/456/471 aspect-preserved preparatory reference and source/segment/hand/horse guards. These are static task-pose proofs only.",
+  "open_defects": [],
+  "outside_scope": [
+    "Rintermediates and complete botharm moving transfer",
+    "Refreshed tied flag",
+    "Broader face/wardrobe/saddle/crowd finish",
+    "Director313AV"
+  ],
+  "cells": [
+    {
+      "id": "spear_plant",
+      "status": "PASS",
+      "comparison463": {
+        "claim": "spear_plant",
+        "manifest": {
+          "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+          "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+        },
+        "reference_frame": 489,
+        "candidate_frame": 303,
+        "view": "leader_fullrear455",
+        "reference_source": {
+          "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+          "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+        },
+        "reference_image": {
+          "path": "results/workflow463-outcome-review/calibration-spear_plant-reference.jpg",
+          "sha256": "327e54cb4040783eb7f7cb7b3a588c9e4ce1f5d2fff12d8d544bf40201a5e23c"
+        },
+        "paired_image": {
+          "path": "results/workflow463-outcome-review/c400/spear_plant-pair.jpg",
+          "sha256": "2e3fb8e9c5502ea7cf43eb7f9d7b4dd1d94ef93190119af4eab3610a48ed5beb"
+        },
+        "candidate_binding": {
+          "path": ".runtime/factory-native/leader463-c400-viewFilm/frame.png",
+          "sha256": "497265054f805e4da3bb4a69e7117ba018884cf7c127d60f26c492cdef9d1502"
+        },
+        "candidate_sample": {
+          "path": "results/workflow463-outcome-review/c400/viewFilm-303-sample.json",
+          "sha256": "0f14ed08b7743cbe75b56b2ad252f52433824df6f13fbddceeef7bebb32b80d1"
+        },
+        "observed": "At303 the spear hand is low beside the thigh, with an open elbow and a descending forearm. Direct and reverse303, plus film303, preserve the qualified396ground task pose.276raised preparation and294lowering now precede it.",
+        "largest_mismatch": "Our pole is canted farther forward than the reference vertical pole; the low open task reach is present. Exact3Dreference angle is not established.",
+        "projection_limits": "Film303 is distant. Actual L/LBcontrols reveal elbow/wrist/grasp. This static target does not qualify the downstroke interpolation.",
+        "mismatch_status": "optional"
+      }
+    },
+    {
+      "id": "rein_support",
+      "status": "PASS",
+      "comparison463": {
+        "claim": "rein_support",
+        "manifest": {
+          "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+          "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+        },
+        "reference_frame": 471,
+        "candidate_frame": 276,
+        "view": "rein441_R_chain",
+        "reference_source": {
+          "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+          "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+        },
+        "reference_image": {
+          "path": "results/workflow463-outcome-review/calibration-rein_support-reference.jpg",
+          "sha256": "77ebe2853ec68a4a142e52aaee822c194d4fc469c7da7fb4e2ae6d7c761dcdb3"
+        },
+        "paired_image": {
+          "path": "results/workflow463-outcome-review/c400/rein_support-pair.jpg",
+          "sha256": "173355263e49273de6020af6f1662c70c498b20a0f7540698e32642bc8470e1e"
+        },
+        "candidate_binding": {
+          "path": ".runtime/factory-native/leader463-c400-viewR/frame-0276.png",
+          "sha256": "f2a9f9cc414c59e24414488b69545ea317e870cab8ed14c8a6e76690fc7fb17d"
+        },
+        "candidate_sample": {
+          "path": "results/workflow463-outcome-review/c400/viewR-276-sample.json",
+          "sha256": "a57adf996b93765aa58f99e0db36a8cef9ff919a1223fcbd91dc602b559d177e"
+        },
+        "observed": "Actual276/303/324/333/343/367R and RB targets show an open rein reach, modest elbow bend and forearm-aligned wrist, not the old right-angle bracket.333reverse shows the hand outside the horse.",
+        "largest_mismatch": "The new support hand is lower and more forward than the partly hidden reference hand. This is a functional open support target, not an exact3Dcopy.",
+        "projection_limits": "R294/310/314/350 remain old untransferred poses and are explicitly FAIL/pending401; no pose_form or continuous motion is claimed here.",
+        "mismatch_status": "optional"
+      }
+    },
+    {
+      "id": "spear_hoist",
+      "status": "PASS",
+      "comparison463": {
+        "claim": "spear_hoist",
+        "manifest": {
+          "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+          "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+        },
+        "reference_frame": 510,
+        "candidate_frame": 324,
+        "view": "leader_left_chain434",
+        "reference_source": {
+          "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+          "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+        },
+        "reference_image": {
+          "path": "results/workflow463-outcome-review/calibration-spear_hoist-reference.jpg",
+          "sha256": "d9befb92b82821808616b9bcb5309e1783b29b9d08069d056f48a6012350a61c"
+        },
+        "paired_image": {
+          "path": "results/workflow463-outcome-review/c400/spear_hoist-pair.jpg",
+          "sha256": "a85f5f6bbb1c138a7d5dd7466f80c280b91eb8ad89cbf26256d83039ccc782e8"
+        },
+        "candidate_binding": {
+          "path": ".runtime/factory-native/leader463-c400-viewL/frame-0324.png",
+          "sha256": "efefd971f4c0d44fc7ea580df5010df2a1df7d41f51c412784e9064119635edc"
+        },
+        "candidate_sample": {
+          "path": "results/workflow463-outcome-review/c400/viewL-324-sample.json",
+          "sha256": "e2f182b65c32a32902244a92df04e7b7fc744f2a89169603611d407e35cebf78"
+        },
+        "observed": "Actual324 and333L/LB images show a hand raised toward face height and a diagonally rising forearm. Shoulder, elbow and shaft positions change together from the extended plant; the old horizontal shelf is absent at these hoist targets.",
+        "largest_mismatch": "Reference arm is more lateral and its pole more vertical. Our different camera/horse orientation changes projection; the proposed command stays a purposeful ground-to-raised task action.",
+        "projection_limits": "Horse obscures part of the face/upper arm at crest in the frozen film view. Lreverse exposes the changing arm and aligned wrist; static samples alone do not qualify timing.",
+        "mismatch_status": "optional"
+      }
+    },
+    {
+      "id": "arm_settle",
+      "status": "PASS",
+      "comparison463": {
+        "claim": "arm_settle",
+        "manifest": {
+          "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+          "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+        },
+        "reference_frame": 549,
+        "candidate_frame": 367,
+        "view": "leader_left_chain434",
+        "reference_source": {
+          "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+          "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+        },
+        "reference_image": {
+          "path": "results/workflow463-outcome-review/calibration-arm_settle-reference.jpg",
+          "sha256": "b00d31befe301aeaae5b1abd8c795aa570688e90f4f84dc32664f1cad1cb09f5"
+        },
+        "paired_image": {
+          "path": "results/workflow463-outcome-review/c400/arm_settle-pair.jpg",
+          "sha256": "bab4926c6901df5265de13cf432ac1519524775be2fbb2fd87631e63f111ecf7"
+        },
+        "candidate_binding": {
+          "path": ".runtime/factory-native/leader463-c400-viewL/frame-0367.png",
+          "sha256": "1bd75417c64e9ee0f48c1af7a27c7bd3f4bd2a672d953a77cddf19ced56d9438"
+        },
+        "candidate_sample": {
+          "path": "results/workflow463-outcome-review/c400/viewL-367-sample.json",
+          "sha256": "c2b2faab84cc27c1cd0fce03c3a63642aeebe705ee5a910c0c7249b99451ed0d"
+        },
+        "observed": "At367 the spear remains raised with a diagonal forearm and a soft bend, after lower303 and higher324/333poses. Direct/reverse views retain a coherent fist/shaft grasp without the previous fixed90degree forearm shelf.",
+        "largest_mismatch": "Reference rider has a somewhat higher/lateral shoulder and more vertical spear. Current held command pose preserves our task-pose direction within a different camera.",
+        "projection_limits": "Only the Lsettling target and separately qualified R367target are covered. R350and all interpolation remain unqualified until401; broader clothing/face/saddle and human fullspeed AV are not passed.",
+        "mismatch_status": "optional"
+      }
+    }
+  ]
+}

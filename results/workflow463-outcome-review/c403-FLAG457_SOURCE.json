@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "guard": "FLAG457_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_flag457.py",
+    "sha256": "50504881a1081d6e1e54c4c6aa3b6d9e5226f86cf97f5e9fc3483ddb8f0677e1"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "822dbebdbca304ebeea55108aa8e01d00b4ad15a46aa9412a7530c5f7ffb6cc9"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/arms463-clock-final-tests/stdout.log",
+    "sha256": "1d0396c77a56ff497a63a7cf8ae72cd66aa3dcad67479bbe7ed450457a324ab8"
+  },
+  "checks": {
+    "closed_recipe": true,
+    "strict_lineage": true,
+    "original_solver_limits": true,
+    "prepared_clock": true
+  },
+  "limitations": "Code/source contract only; actual solver and art must still qualify."
+}

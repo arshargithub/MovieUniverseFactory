@@ -1,0 +1,82 @@
+[
+  {
+    "id": "author463",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303plant beside reference480/489, full shoulder/elbow/wrist/shaft in film and revealing reverse; separately inspect other hand and frozen horse. Required outcome cells must be individually judged; full-speedAVpending.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c395-author463-recipe.json",
+      "sha256": "effaca53322755a8f15bdb11e652c4cc0b2e9f229ca50c5f2114b807abe6a4fa"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader457-c392-source457/scene.blend",
+      "sha256": "dbdddb7ffb55119b122c5b7531be65dcb2407a0b292ab8e5862469e8aca3c8d3"
+    }
+  },
+  {
+    "id": "viewA",
+    "kind": "proof",
+    "depends_on": [
+      "author463"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303plant beside reference480/489, full shoulder/elbow/wrist/shaft in film and revealing reverse; separately inspect other hand and frozen horse. Required outcome cells must be individually judged; full-speedAVpending.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c395-viewA-recipe.json",
+      "sha256": "f8938ab1a394162daac61d0f03d499343da9aedfebde9b1d4c9873aab27bc6a5"
+    }
+  },
+  {
+    "id": "viewB",
+    "kind": "proof",
+    "depends_on": [
+      "author463"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303plant beside reference480/489, full shoulder/elbow/wrist/shaft in film and revealing reverse; separately inspect other hand and frozen horse. Required outcome cells must be individually judged; full-speedAVpending.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c395-viewB-recipe.json",
+      "sha256": "a3d24e6370c258b2b2e34347244ff8edc077fd702592032937c6eed52831fb7b"
+    }
+  },
+  {
+    "id": "viewFilm",
+    "kind": "proof",
+    "depends_on": [
+      "author463",
+      "viewA",
+      "viewB"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303plant beside reference480/489, full shoulder/elbow/wrist/shaft in film and revealing reverse; separately inspect other hand and frozen horse. Required outcome cells must be individually judged; full-speedAVpending.",
+    "native_recipe": {
+      "path": "results/workflow463-outcome-review/c395-viewFilm-recipe.json",
+      "sha256": "51485e45605604f0547b297911cd08ae408a70a88dd9ebf2fce3cff4e704f0f4"
+    }
+  }
+]

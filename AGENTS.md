@@ -213,6 +213,15 @@ task source decisions before treating historical pending fields as current.
 
 ## Adopted397 integrated governance
 
+Director463 adopts the bounded outcome-preserving review correction. For new
+substantial production correction read `docs/knowledge/OUTCOME_REVIEW_463.md`.
+Preserve original outcome assertions through micro-proofs and integration;
+require actual reference/candidate paired phase evidence and claim-specific
+verdicts. Generic/shared PASS generation cannot qualify art. Technical measures
+and viewing frames do not prove natural performance; known frame-visible
+failures block handoff even while Director313AV is pending. Legacy receipts,
+history, limits and accepted masters remain preserved.
+
 Read `docs/knowledge/GOVERNANCE_WORKFLOW_397.md` for covered production admission,
 review, retrospectives, effort/progress accounting and method retirement.
 Canonical397 migration preserves original counters and artistic failures.

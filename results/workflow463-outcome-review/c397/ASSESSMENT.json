@@ -1,0 +1,57 @@
+{
+  "status": "PASS_SCOPED_IMAGES",
+  "native": {
+    "path": ".runtime/factory-native/leader463-c397-author463/scene.blend",
+    "sha256": "2fae82267aed57c94c039faf4ec174dce29adcef310afcf0039efd064a1df3fd"
+  },
+  "scope": "Right rein-arm static support targets276/303/324/333/343/367only; left plant retained, left hoist/motion/cloth unqualified.",
+  "observation": "The tested rein arm now has an open elbow/downward forearm and an aligned wrist. Actual full-chain/reverse/film images and returned hand/horse-clearance rows inspected; no visible new wrist kink or hand penetration in these targets.",
+  "comparison": "Positive reference471support function, revealing whole-arm/hand actualframes and intendedfilm. Source/segment/fist/reinprefix/frozen guards secondary; fullmovingproof still required.",
+  "open_defects": [],
+  "outside_scope": [
+    "Left command hoist and botharminterpolation",
+    "Fullleader wardrobe/face/saddle finish",
+    "Currentinputflag",
+    "Director313AV"
+  ],
+  "cells": [
+    {
+      "id": "rein_support",
+      "status": "PASS",
+      "comparison463": {
+        "claim": "rein_support",
+        "manifest": {
+          "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+          "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+        },
+        "reference_frame": 471,
+        "candidate_frame": 276,
+        "view": "rein441_R_chain",
+        "reference_source": {
+          "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+          "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+        },
+        "reference_image": {
+          "path": "results/workflow463-outcome-review/calibration-rein_support-reference.jpg",
+          "sha256": "77ebe2853ec68a4a142e52aaee822c194d4fc469c7da7fb4e2ae6d7c761dcdb3"
+        },
+        "paired_image": {
+          "path": "results/workflow463-outcome-review/c397/rein-reference-new-pair.jpg",
+          "sha256": "95ceafcb594f423c5ba2b9f68b662c46b4a8ea8692163e027600167cf7863ea7"
+        },
+        "candidate_binding": {
+          "path": ".runtime/factory-native/leader463-c397-viewA/frame-0276.png",
+          "sha256": "e65bfafe5a211deaeadb82895ca101c1991d361642c339f65e99610912221663"
+        },
+        "candidate_sample": {
+          "path": "results/workflow463-outcome-review/c397/viewA-276-sample.json",
+          "sha256": "82e003f67855068b55f88d0b8f85435a9141401c5ae801f0602fc52167408c8f"
+        },
+        "observed": "Actual276/303/324/333/343/367show a downward-forward open rein reach with soft elbow bend and wrist aligned to the forearm. Both revealing views show the fist outside the horse through crest and landing, rather than the old right-angle bracket. All18actual target images inspected.",
+        "largest_mismatch": "The reference support hand is partly occluded and its horse/neck orientation differs; the new reach is somewhat lower and more open. Its task function and soft elbow/wrist read naturally in the revealing views; no exact3Dcopy claim.",
+        "projection_limits": "Film crest hides part of the arm behind the horse. Direct/reverse target images and actualclearance checks supply the missing interface; only six static poses qualify here, not interpolation or fullspeed performance. Old left lift remains intentionally unqualified until nextunit.",
+        "mismatch_status": "optional"
+      }
+    }
+  ]
+}

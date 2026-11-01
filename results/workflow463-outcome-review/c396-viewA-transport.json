@@ -1,0 +1,70 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification.",
+  "comparison": "Actual source-bound numerical guard and saved-output controls only.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader463-c396-viewA/snapshot.json",
+      "sha256": "5e621caf1affe08d6d23bf81a6f7f6f66c54a91e54d3c400d32f12ade582137a"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader463-c396-viewA/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader463-c396-viewA/script-diagnostics.json",
+      "sha256": "5bfd0f7cad437143efd40ce1403cbbaaa25fb76d89caec4a6649cfc410d7eaa6"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/leader463-c396-viewA/frame.png",
+      "sha256": "528efca1e2d33440f6312eb85af0f6cc845a953e755952adf7b48b0a2909a621"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/leader463-c396-viewA/frames.json",
+      "sha256": "c9f57fe1162eb7e423e381e60e78b0990bb1b02d76ff42cb5a4310b5ce83bd16"
+    },
+    "frame_301": {
+      "path": ".runtime/factory-native/leader463-c396-viewA/frame-0301.png",
+      "sha256": "02e487895fabfb39e0834b3c21d342285e179cc9ede845ec6d4e6b5708f89aa3"
+    },
+    "frame_303": {
+      "path": ".runtime/factory-native/leader463-c396-viewA/frame.png",
+      "sha256": "528efca1e2d33440f6312eb85af0f6cc845a953e755952adf7b48b0a2909a621"
+    },
+    "frame_305": {
+      "path": ".runtime/factory-native/leader463-c396-viewA/frame-0305.png",
+      "sha256": "fe84883e4535be7c7222a9637401fbcacf3ed0f2ae2270ae0a2705da84533dff"
+    }
+  },
+  "run_digest": "65b8dc7b7d2c0e434fdf78febe2d80cd4a65f922be10bdb3b10bb2b9ffb66c92",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification."
+    },
+    "ownership455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification."
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "spear_plant": {
+    "candidate": {
+      "step": "viewFilm",
+      "image": {
+        "path": ".runtime/factory-native/leader463-c401-viewFilm/frame.png",
+        "sha256": "f1e1f5ad13f5f0e842201a5fb376ba9f54e07f85d62ab9f3684a181deabda61c"
+      },
+      "sample": {
+        "path": "results/workflow463-outcome-review/c401/viewFilm-303-sample.json",
+        "sha256": "d9416d12f3514b0db6ff1202e28c3bda0ec7db33171729764f9cb82fe04ea69c"
+      },
+      "frame": 303,
+      "view": "leader_fullrear455"
+    },
+    "reference_image": {
+      "path": "results/workflow463-outcome-review/calibration-spear_plant-reference.jpg",
+      "sha256": "327e54cb4040783eb7f7cb7b3a588c9e4ce1f5d2fff12d8d544bf40201a5e23c"
+    },
+    "paired_image": {
+      "path": "results/workflow463-outcome-review/c401/spear_plant-pair.jpg",
+      "sha256": "3dccc4366c003fe49a0967a9581408e23e9b99d26cfa379706aa253fd225ac61"
+    }
+  },
+  "rein_support": {
+    "candidate": {
+      "step": "viewR",
+      "image": {
+        "path": ".runtime/factory-native/leader463-c401-viewR/frame-0276.png",
+        "sha256": "652ec1fcc33984e8f80ecf6fac2b272d63ccc013acdc593a1ef7a7c0605521a9"
+      },
+      "sample": {
+        "path": "results/workflow463-outcome-review/c401/viewR-276-sample.json",
+        "sha256": "a354d1c50a9b8b08640d439a97c6ede6783c14abfb06217f2af87eab1348340b"
+      },
+      "frame": 276,
+      "view": "rein441_R_chain"
+    },
+    "reference_image": {
+      "path": "results/workflow463-outcome-review/calibration-rein_support-reference.jpg",
+      "sha256": "77ebe2853ec68a4a142e52aaee822c194d4fc469c7da7fb4e2ae6d7c761dcdb3"
+    },
+    "paired_image": {
+      "path": "results/workflow463-outcome-review/c401/rein_support-pair.jpg",
+      "sha256": "173355263e49273de6020af6f1662c70c498b20a0f7540698e32642bc8470e1e"
+    }
+  },
+  "spear_hoist": {
+    "candidate": {
+      "step": "viewL",
+      "image": {
+        "path": ".runtime/factory-native/leader463-c401-viewL/frame-0324.png",
+        "sha256": "4e730a4b8dc49874377bbfef73fac9c26d113ec2977523250cb7036d1e6d15da"
+      },
+      "sample": {
+        "path": "results/workflow463-outcome-review/c401/viewL-324-sample.json",
+        "sha256": "29c984755f7363c6384ba05be46a9603708ce876c628b289e0bff30d8cb58cf7"
+      },
+      "frame": 324,
+      "view": "leader_left_chain434"
+    },
+    "reference_image": {
+      "path": "results/workflow463-outcome-review/calibration-spear_hoist-reference.jpg",
+      "sha256": "d9befb92b82821808616b9bcb5309e1783b29b9d08069d056f48a6012350a61c"
+    },
+    "paired_image": {
+      "path": "results/workflow463-outcome-review/c401/spear_hoist-pair.jpg",
+      "sha256": "a85f5f6bbb1c138a7d5dd7466f80c280b91eb8ad89cbf26256d83039ccc782e8"
+    }
+  },
+  "arm_settle": {
+    "candidate": {
+      "step": "viewL",
+      "image": {
+        "path": ".runtime/factory-native/leader463-c401-viewL/frame-0367.png",
+        "sha256": "d24265c688886a2811f13d72410bc4716f09f7b9b9dc9e049f5267f70c0e5543"
+      },
+      "sample": {
+        "path": "results/workflow463-outcome-review/c401/viewL-367-sample.json",
+        "sha256": "8b373ddb4f2a7165957f21dcfe2aacd6ba76a9ed6de6ea2ae2aeb69cd16cd866"
+      },
+      "frame": 367,
+      "view": "leader_left_chain434"
+    },
+    "reference_image": {
+      "path": "results/workflow463-outcome-review/calibration-arm_settle-reference.jpg",
+      "sha256": "b00d31befe301aeaae5b1abd8c795aa570688e90f4f84dc32664f1cad1cb09f5"
+    },
+    "paired_image": {
+      "path": "results/workflow463-outcome-review/c401/arm_settle-pair.jpg",
+      "sha256": "bab4926c6901df5265de13cf432ac1519524775be2fbb2fd87631e63f111ecf7"
+    }
+  }
+}

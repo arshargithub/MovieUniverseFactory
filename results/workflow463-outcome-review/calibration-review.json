@@ -1,0 +1,201 @@
+{
+  "evidence": {
+    "spear_plant": {
+      "binding": {
+        "path": ".runtime/factory-native/leader457-c394-full457_1/frame-0303.png",
+        "sha256": "939d493c32dfce5e890e5672a0e245e691ad9086714309e2a10621c589b9edd9"
+      },
+      "candidate_digest": "e68fa3ae0ecd94a19b406c4821b24ae2a197330d89da1be8a0fec9ef2c2030a9",
+      "mode": "image",
+      "observation": "Reference tap arm visibly reaches down/open. Candidate hand remains high with bent shelf-like support; source303elbow98.58deg and forearm-11.27deg."
+    },
+    "rein_support": {
+      "binding": {
+        "path": ".runtime/factory-native/leader457-c394-full457_0/frame-0276.png",
+        "sha256": "0c6f39a61370571eeaeefb22360055db5f11cff1c886cf36cf8e52367396869e"
+      },
+      "candidate_digest": "e68fa3ae0ecd94a19b406c4821b24ae2a197330d89da1be8a0fec9ef2c2030a9",
+      "mode": "image",
+      "observation": "Reference support reaches naturally toward withers; candidate standing rein elbow91.30deg remains a rigid bracket despite neutralized wrist."
+    },
+    "spear_hoist": {
+      "binding": {
+        "path": ".runtime/factory-native/leader457-c394-full457_3/frame-0324.png",
+        "sha256": "29ca9f9e1e8dafbd236c23feaebecaf162af14e89b1ac1aa90f7dc09a178fab2"
+      },
+      "candidate_digest": "e68fa3ae0ecd94a19b406c4821b24ae2a197330d89da1be8a0fec9ef2c2030a9",
+      "mode": "image",
+      "observation": "Reference hoist changes whole-arm task pose. Candidate324elbow94.23deg/forearm11.92deg remains an adjusted version of the rejected shelf; metrics do not prove reference coordination."
+    },
+    "arm_settle": {
+      "binding": {
+        "path": ".runtime/factory-native/leader457-c394-full457_6/frame-0367.png",
+        "sha256": "3b4262a1f5085765380eed28785f3858f944492a911536e44d88ac207e1f68ce"
+      },
+      "candidate_digest": "e68fa3ae0ecd94a19b406c4821b24ae2a197330d89da1be8a0fec9ef2c2030a9",
+      "mode": "image",
+      "observation": "Candidate367rein elbow90.22deg and spear91.13deg/forearm9.37deg retain bracket-like supports. Accepted horse and numericcontact do not close actor performance."
+    }
+  },
+  "contract_checks397": [
+    {
+      "id": "leader",
+      "status": "FAIL",
+      "observation": "Four explicit frame-visible arm mismatches remain; measurements of variation did not close them.",
+      "cells": [
+        {
+          "id": "spear_plant",
+          "status": "FAIL",
+          "evidence": [
+            "spear_plant"
+          ],
+          "comparison463": {
+            "claim": "spear_plant",
+            "manifest": {
+              "path": "results/workflow463-outcome-review/outcome-contract.json",
+              "sha256": "029dec6f51f8c60aa83f14df27f1d7e4987845eaea7e3c1711b0fd233409eec5"
+            },
+            "reference_frame": 489,
+            "candidate_frame": 303,
+            "view": "leader_fullrear455",
+            "reference_source": {
+              "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+              "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+            },
+            "reference_image": {
+              "path": "results/workflow463-outcome-review/calibration-spear_plant-reference.jpg",
+              "sha256": "327e54cb4040783eb7f7cb7b3a588c9e4ce1f5d2fff12d8d544bf40201a5e23c"
+            },
+            "candidate_image": "spear_plant",
+            "paired_image": {
+              "path": "results/workflow463-outcome-review/calibration-spear_plant-pair.jpg",
+              "sha256": "121b5a2396aa16ab6a992788602b108c70b3b4fbe5b5e3bc40462a375ae17689"
+            },
+            "candidate_sample": {
+              "path": "results/workflow463-outcome-review/calibration-spear_plant-sample.json",
+              "sha256": "cae0ac76da189acd639be618be3f659ca5e9de01492f1b8fd23f23e052e9004d"
+            },
+            "observed": "Reference tap arm visibly reaches down/open. Candidate hand remains high with bent shelf-like support; source303elbow98.58deg and forearm-11.27deg.",
+            "largest_mismatch": "Low hand, near-extended elbow and grounded shaft, without high bent-arm shelf.",
+            "projection_limits": "Different camera/proportions and referenceblur; no exact reference3Dangles inferred. This known-history calibration is not independent judgment.",
+            "mismatch_status": "blocking"
+          }
+        },
+        {
+          "id": "rein_support",
+          "status": "FAIL",
+          "evidence": [
+            "rein_support"
+          ],
+          "comparison463": {
+            "claim": "rein_support",
+            "manifest": {
+              "path": "results/workflow463-outcome-review/outcome-contract.json",
+              "sha256": "029dec6f51f8c60aa83f14df27f1d7e4987845eaea7e3c1711b0fd233409eec5"
+            },
+            "reference_frame": 471,
+            "candidate_frame": 276,
+            "view": "leader_fullrear455",
+            "reference_source": {
+              "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+              "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+            },
+            "reference_image": {
+              "path": "results/workflow463-outcome-review/calibration-rein_support-reference.jpg",
+              "sha256": "77ebe2853ec68a4a142e52aaee822c194d4fc469c7da7fb4e2ae6d7c761dcdb3"
+            },
+            "candidate_image": "rein_support",
+            "paired_image": {
+              "path": "results/workflow463-outcome-review/calibration-rein_support-pair.jpg",
+              "sha256": "fe6c81793fc0e3ab5fbda640ee4e54b39309e3364d35839509d67e1d5e84c389"
+            },
+            "candidate_sample": {
+              "path": "results/workflow463-outcome-review/calibration-rein_support-sample.json",
+              "sha256": "ded30000cd736beed673e6b04b589390be045c3d72e669ed4df0f0ff3b05d5cb"
+            },
+            "observed": "Reference support reaches naturally toward withers; candidate standing rein elbow91.30deg remains a rigid bracket despite neutralized wrist.",
+            "largest_mismatch": "Open forward/downward reach with responsive elbow and neutral wrist, no fixed90degree bracket.",
+            "projection_limits": "Different camera/proportions and referenceblur; no exact reference3Dangles inferred. This known-history calibration is not independent judgment.",
+            "mismatch_status": "blocking"
+          }
+        },
+        {
+          "id": "spear_hoist",
+          "status": "FAIL",
+          "evidence": [
+            "spear_hoist"
+          ],
+          "comparison463": {
+            "claim": "spear_hoist",
+            "manifest": {
+              "path": "results/workflow463-outcome-review/outcome-contract.json",
+              "sha256": "029dec6f51f8c60aa83f14df27f1d7e4987845eaea7e3c1711b0fd233409eec5"
+            },
+            "reference_frame": 510,
+            "candidate_frame": 324,
+            "view": "leader_fullrear455",
+            "reference_source": {
+              "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+              "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+            },
+            "reference_image": {
+              "path": "results/workflow463-outcome-review/calibration-spear_hoist-reference.jpg",
+              "sha256": "d9befb92b82821808616b9bcb5309e1783b29b9d08069d056f48a6012350a61c"
+            },
+            "candidate_image": "spear_hoist",
+            "paired_image": {
+              "path": "results/workflow463-outcome-review/calibration-spear_hoist-pair.jpg",
+              "sha256": "98e967823771206c7c0717111a976588e32423fdfab704636e2ca03a10c36a06"
+            },
+            "candidate_sample": {
+              "path": "results/workflow463-outcome-review/calibration-spear_hoist-sample.json",
+              "sha256": "d5d84ded89212b3a07aa45489bf3db37a6a785f44918bb529a43f2a02ba4f6e7"
+            },
+            "observed": "Reference hoist changes whole-arm task pose. Candidate324elbow94.23deg/forearm11.92deg remains an adjusted version of the rejected shelf; metrics do not prove reference coordination.",
+            "largest_mismatch": "Purposeful coordinated shoulder/elbow/forearm/shaft hoist; changes task pose rather than preserving horizontal forearm.",
+            "projection_limits": "Different camera/proportions and referenceblur; no exact reference3Dangles inferred. This known-history calibration is not independent judgment.",
+            "mismatch_status": "blocking"
+          }
+        },
+        {
+          "id": "arm_settle",
+          "status": "FAIL",
+          "evidence": [
+            "arm_settle"
+          ],
+          "comparison463": {
+            "claim": "arm_settle",
+            "manifest": {
+              "path": "results/workflow463-outcome-review/outcome-contract.json",
+              "sha256": "029dec6f51f8c60aa83f14df27f1d7e4987845eaea7e3c1711b0fd233409eec5"
+            },
+            "reference_frame": 549,
+            "candidate_frame": 367,
+            "view": "leader_fullrear455",
+            "reference_source": {
+              "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+              "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+            },
+            "reference_image": {
+              "path": "results/workflow463-outcome-review/calibration-arm_settle-reference.jpg",
+              "sha256": "b00d31befe301aeaae5b1abd8c795aa570688e90f4f84dc32664f1cad1cb09f5"
+            },
+            "candidate_image": "arm_settle",
+            "paired_image": {
+              "path": "results/workflow463-outcome-review/calibration-arm_settle-pair.jpg",
+              "sha256": "52f746772f7661e40e2131e828f604243355ee6340fcdbfc0130e9dd40585356"
+            },
+            "candidate_sample": {
+              "path": "results/workflow463-outcome-review/calibration-arm_settle-sample.json",
+              "sha256": "66d2c146e67323c88778157e92acec447562a29b8297f15ffbef5ff0d44edb54"
+            },
+            "observed": "Candidate367rein elbow90.22deg and spear91.13deg/forearm9.37deg retain bracket-like supports. Accepted horse and numericcontact do not close actor performance.",
+            "largest_mismatch": "Both arms absorb/support landing and settle into commanding support without contact/wrist or boundary failure.",
+            "projection_limits": "Different camera/proportions and referenceblur; no exact reference3Dangles inferred. This known-history calibration is not independent judgment.",
+            "mismatch_status": "blocking"
+          }
+        }
+      ]
+    }
+  ]
+}

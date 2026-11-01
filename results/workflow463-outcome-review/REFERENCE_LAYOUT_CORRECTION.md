@@ -1,0 +1,3 @@
+# Diagnostic layout correction
+
+The two original3panel upperbody diagnostic crops used direct resize from150x220to200x440, stretching vertically. They are retained as historical evidence, and are not valid for proportional/angle inference. Original full video, extracted frames, and the earlier paired control reference images remain unchanged. New `*-aspect.jpg` panels preserve150:220aspect via ImageOps.contain. Re-inspection confirms the qualitative441raised hand→456downstroke→471lowhold finding. No exact3Dreferenceangles were used as acceptance thresholds. The398planning failure remains; use corrected panels for new reasoning. Native source numerical elbow/forearm values were independent of those panels.

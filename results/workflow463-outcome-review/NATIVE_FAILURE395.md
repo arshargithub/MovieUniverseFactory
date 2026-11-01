@@ -1,0 +1,3 @@
+# Preserved failure395
+
+The registered patch dispatcher called arms463.run(bpy,out,edit) in a scope with no variable `out`. Worker returned NameError before mutation or output. This was an implementation failure, not a pose rejection and not a startup failure. Cycle395 remains charged. Dispatcher now passes diagnostic_dir and retains returned support evidence consistently with adjacent handlers. A mocked dispatch test checks actual apply path/arguments/returned report.31focused tests pass. Same fixed plant recipe/source retried only through396fresh planning and guards; no extra grant or recovery exception.

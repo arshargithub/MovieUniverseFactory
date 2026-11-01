@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Original solver numerical limits and current-input digest pass; actual flag/face/AV unjudged.",
+  "comparison": "Actual source-bound numerical guard and saved-output controls only.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader463-c403-flag463/snapshot.json",
+      "sha256": "820ddc09c0cec71df04a0fe5aa19af5f94181193af7f664d23ccba2db242d787"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader463-c403-flag463/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader463-c403-flag463/script-diagnostics.json",
+      "sha256": "3d4447ada20edb99a20cfa53c09035b8b73709841bc3e66751073ed70d08accc"
+    },
+    "native": {
+      "path": ".runtime/factory-native/leader463-c403-flag463/scene.blend",
+      "sha256": "8dee305bb893264ff5f7c92cf876d658886840be471029f07d9e059ae92f35e6"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/leader463-c403-flag463/patch-evidence.json",
+      "sha256": "4d9eb2fdd61cb4bb4f7c3566f3c386a79dd3d8e27095ee505c30ad501adb573d"
+    }
+  },
+  "run_digest": "5444787eaf389b5de0ec1d3e5a8c3f846a79f470670724fba3634b60d1eef5ec",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Original solver numerical limits and current-input digest pass; actual flag/face/AV unjudged."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Original solver numerical limits and current-input digest pass; actual flag/face/AV unjudged."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Original solver numerical limits and current-input digest pass; actual flag/face/AV unjudged."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Original solver numerical limits and current-input digest pass; actual flag/face/AV unjudged."
+    },
+    "ownership455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Original solver numerical limits and current-input digest pass; actual flag/face/AV unjudged."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Original solver numerical limits and current-input digest pass; actual flag/face/AV unjudged."
+    }
+  }
+}

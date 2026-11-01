@@ -1,0 +1,827 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual ten L/LB/film target controls and six qualified R/RB targets inspected. Original reference downstroke was previously omitted and is now represented by raised276/lowering294/low303targets. Old Rintermediates explicitly rejected and excluded, not protected.",
+  "comparison": "Four individual actual reference/candidate pairs plus revealing/reverse/film controls, original441/456/471 aspect-preserved preparatory reference and source/segment/hand/horse guards. These are static task-pose proofs only.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/snapshot.json",
+      "sha256": "5e621caf1affe08d6d23bf81a6f7f6f66c54a91e54d3c400d32f12ade582137a"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/script-diagnostics.json",
+      "sha256": "5bfd0f7cad437143efd40ce1403cbbaaa25fb76d89caec4a6649cfc410d7eaa6"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/frame.png",
+      "sha256": "497265054f805e4da3bb4a69e7117ba018884cf7c127d60f26c492cdef9d1502"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/frames.json",
+      "sha256": "a169bff205c9b2cd9fefb9f6bd0192b8d260c2c04e6e703902763743b4db36d7"
+    },
+    "frame_276": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0276.png",
+      "sha256": "1de255483684f6b21ffe6f227965d74c5e7f91e62b39100d979d53f16f9a004e"
+    },
+    "frame_294": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0294.png",
+      "sha256": "bde8e946b96cc37cbb02794104a1aced69e1d227d57f7aabc5b6304e45260622"
+    },
+    "frame_303": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/frame.png",
+      "sha256": "497265054f805e4da3bb4a69e7117ba018884cf7c127d60f26c492cdef9d1502"
+    },
+    "frame_310": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0310.png",
+      "sha256": "1aafd60c8e9e2ab9d94efe6b0ed224c73b0a5cd8f6cb651a066d8125317a7126"
+    },
+    "frame_314": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0314.png",
+      "sha256": "052913e4d34b57ed56b7f3b2e4737e2fe58c6fca39cffa24fa73eb5069a3b8f2"
+    },
+    "frame_324": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0324.png",
+      "sha256": "baf9761277d4a723f5576bcd812a5968ff9f794cae348bca406f4a119a0fb1a3"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0333.png",
+      "sha256": "6487f5fba76c44edf6c0e4bf9cc66af6390370411bf0fa0f6c6c0e561bf14f3a"
+    },
+    "frame_343": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0343.png",
+      "sha256": "41c4eda8898e8059ade00dfed56eeec9bc0fbdf4f257ece86216931c21c0f246"
+    },
+    "frame_350": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0350.png",
+      "sha256": "a87640ec8b8331ace263e6fc3d11fd3282f9747191fa83d75b71dc531a3a9df0"
+    },
+    "frame_367": {
+      "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0367.png",
+      "sha256": "defdc5ca0fe0d4e0ca8598cb623118804b8942e0598a6c825edeae0203d95701"
+    },
+    "inspection": {
+      "path": "results/workflow463-outcome-review/c400/ASSESSMENT.json",
+      "sha256": "53ea9ea03754149292aad745b6b96b7f2ed986d1b930b027c66f04f286c12f65"
+    }
+  },
+  "run_digest": "d6243dfc8db177dcf1f74eda68aa6d899153863842eee7221a33e0cff99eb9f3",
+  "proof_kinds397": [
+    "transport",
+    "target_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "leader"
+      ],
+      "feature": "leader-grasp-anatomy",
+      "proof_kind": "target_form",
+      "conditions": {
+        "unit": "hoist463",
+        "scope": "Lstatic targets276/294/303/310/314/324/333/343/350/367and six proved Rtargets only. No moving/intermediate-R, current flag or fullleader qualification.",
+        "native": {
+          "path": ".runtime/factory-native/leader463-c400-author463/scene.blend",
+          "sha256": "0fffdd2755073e364cc3826a946508d38d295edc73c700f439708922fc0a50c0"
+        },
+        "qualified_frames_per_region": {
+          "spear_arm": [
+            276,
+            294,
+            303,
+            310,
+            314,
+            324,
+            333,
+            343,
+            350,
+            367
+          ],
+          "rein_arm": [
+            276,
+            303,
+            324,
+            333,
+            343,
+            367
+          ]
+        },
+        "unqualified_intervals": {
+          "rein_intermediates": [
+            294,
+            310,
+            314,
+            350
+          ],
+          "motion": "All interpolation/continuous performance pending401",
+          "flag": "Hidden stale cache; refresh after pose proof"
+        },
+        "pending": [
+          "Director313AV",
+          "Broader leader finish"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "leader",
+          "status": "PASS",
+          "observation": "Actual ten L/LB/film target controls and six qualified R/RB targets inspected. Original reference downstroke was previously omitted and is now represented by raised276/lowering294/low303targets. Old Rintermediates explicitly rejected and excluded, not protected.",
+          "cells": [
+            {
+              "id": "spear_plant",
+              "status": "PASS",
+              "comparison463": {
+                "claim": "spear_plant",
+                "manifest": {
+                  "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+                  "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+                },
+                "reference_frame": 489,
+                "candidate_frame": 303,
+                "view": "leader_fullrear455",
+                "reference_source": {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                },
+                "reference_image": {
+                  "path": "results/workflow463-outcome-review/calibration-spear_plant-reference.jpg",
+                  "sha256": "327e54cb4040783eb7f7cb7b3a588c9e4ce1f5d2fff12d8d544bf40201a5e23c"
+                },
+                "paired_image": {
+                  "path": "results/workflow463-outcome-review/c400/spear_plant-pair.jpg",
+                  "sha256": "2e3fb8e9c5502ea7cf43eb7f9d7b4dd1d94ef93190119af4eab3610a48ed5beb"
+                },
+                "candidate_sample": {
+                  "path": "results/workflow463-outcome-review/c400/viewFilm-303-sample.json",
+                  "sha256": "0f14ed08b7743cbe75b56b2ad252f52433824df6f13fbddceeef7bebb32b80d1"
+                },
+                "observed": "At303 the spear hand is low beside the thigh, with an open elbow and a descending forearm. Direct and reverse303, plus film303, preserve the qualified396ground task pose.276raised preparation and294lowering now precede it.",
+                "largest_mismatch": "Our pole is canted farther forward than the reference vertical pole; the low open task reach is present. Exact3Dreference angle is not established.",
+                "projection_limits": "Film303 is distant. Actual L/LBcontrols reveal elbow/wrist/grasp. This static target does not qualify the downstroke interpolation.",
+                "mismatch_status": "optional",
+                "candidate_image": "frame"
+              },
+              "evidence": [
+                "frame",
+                "native463"
+              ]
+            },
+            {
+              "id": "rein_support",
+              "status": "PASS",
+              "comparison463": {
+                "claim": "rein_support",
+                "manifest": {
+                  "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+                  "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+                },
+                "reference_frame": 471,
+                "candidate_frame": 276,
+                "view": "rein441_R_chain",
+                "reference_source": {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                },
+                "reference_image": {
+                  "path": "results/workflow463-outcome-review/calibration-rein_support-reference.jpg",
+                  "sha256": "77ebe2853ec68a4a142e52aaee822c194d4fc469c7da7fb4e2ae6d7c761dcdb3"
+                },
+                "paired_image": {
+                  "path": "results/workflow463-outcome-review/c400/rein_support-pair.jpg",
+                  "sha256": "173355263e49273de6020af6f1662c70c498b20a0f7540698e32642bc8470e1e"
+                },
+                "candidate_sample": {
+                  "path": "results/workflow463-outcome-review/c400/viewR-276-sample.json",
+                  "sha256": "a57adf996b93765aa58f99e0db36a8cef9ff919a1223fcbd91dc602b559d177e"
+                },
+                "observed": "Actual276/303/324/333/343/367R and RB targets show an open rein reach, modest elbow bend and forearm-aligned wrist, not the old right-angle bracket.333reverse shows the hand outside the horse.",
+                "largest_mismatch": "The new support hand is lower and more forward than the partly hidden reference hand. This is a functional open support target, not an exact3Dcopy.",
+                "projection_limits": "R294/310/314/350 remain old untransferred poses and are explicitly FAIL/pending401; no pose_form or continuous motion is claimed here.",
+                "mismatch_status": "optional",
+                "candidate_image": "viewR:frame_276"
+              },
+              "evidence": [
+                "viewR:frame_276",
+                "native463"
+              ]
+            },
+            {
+              "id": "spear_hoist",
+              "status": "PASS",
+              "comparison463": {
+                "claim": "spear_hoist",
+                "manifest": {
+                  "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+                  "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+                },
+                "reference_frame": 510,
+                "candidate_frame": 324,
+                "view": "leader_left_chain434",
+                "reference_source": {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                },
+                "reference_image": {
+                  "path": "results/workflow463-outcome-review/calibration-spear_hoist-reference.jpg",
+                  "sha256": "d9befb92b82821808616b9bcb5309e1783b29b9d08069d056f48a6012350a61c"
+                },
+                "paired_image": {
+                  "path": "results/workflow463-outcome-review/c400/spear_hoist-pair.jpg",
+                  "sha256": "a85f5f6bbb1c138a7d5dd7466f80c280b91eb8ad89cbf26256d83039ccc782e8"
+                },
+                "candidate_sample": {
+                  "path": "results/workflow463-outcome-review/c400/viewL-324-sample.json",
+                  "sha256": "e2f182b65c32a32902244a92df04e7b7fc744f2a89169603611d407e35cebf78"
+                },
+                "observed": "Actual324 and333L/LB images show a hand raised toward face height and a diagonally rising forearm. Shoulder, elbow and shaft positions change together from the extended plant; the old horizontal shelf is absent at these hoist targets.",
+                "largest_mismatch": "Reference arm is more lateral and its pole more vertical. Our different camera/horse orientation changes projection; the proposed command stays a purposeful ground-to-raised task action.",
+                "projection_limits": "Horse obscures part of the face/upper arm at crest in the frozen film view. Lreverse exposes the changing arm and aligned wrist; static samples alone do not qualify timing.",
+                "mismatch_status": "optional",
+                "candidate_image": "viewL:frame_324"
+              },
+              "evidence": [
+                "viewL:frame_324",
+                "native463"
+              ]
+            },
+            {
+              "id": "arm_settle",
+              "status": "PASS",
+              "comparison463": {
+                "claim": "arm_settle",
+                "manifest": {
+                  "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+                  "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+                },
+                "reference_frame": 549,
+                "candidate_frame": 367,
+                "view": "leader_left_chain434",
+                "reference_source": {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                },
+                "reference_image": {
+                  "path": "results/workflow463-outcome-review/calibration-arm_settle-reference.jpg",
+                  "sha256": "b00d31befe301aeaae5b1abd8c795aa570688e90f4f84dc32664f1cad1cb09f5"
+                },
+                "paired_image": {
+                  "path": "results/workflow463-outcome-review/c400/arm_settle-pair.jpg",
+                  "sha256": "bab4926c6901df5265de13cf432ac1519524775be2fbb2fd87631e63f111ecf7"
+                },
+                "candidate_sample": {
+                  "path": "results/workflow463-outcome-review/c400/viewL-367-sample.json",
+                  "sha256": "c2b2faab84cc27c1cd0fce03c3a63642aeebe705ee5a910c0c7249b99451ed0d"
+                },
+                "observed": "At367 the spear remains raised with a diagonal forearm and a soft bend, after lower303 and higher324/333poses. Direct/reverse views retain a coherent fist/shaft grasp without the previous fixed90degree forearm shelf.",
+                "largest_mismatch": "Reference rider has a somewhat higher/lateral shoulder and more vertical spear. Current held command pose preserves our task-pose direction within a different camera.",
+                "projection_limits": "Only the Lsettling target and separately qualified R367target are covered. R350and all interpolation remain unqualified until401; broader clothing/face/saddle and human fullspeed AV are not passed.",
+                "mismatch_status": "optional",
+                "candidate_image": "viewL:frame_367"
+              },
+              "evidence": [
+                "viewL:frame_367",
+                "native463"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewFilm/frame.png",
+            "sha256": "497265054f805e4da3bb4a69e7117ba018884cf7c127d60f26c492cdef9d1502"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_276": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0276.png",
+            "sha256": "1de255483684f6b21ffe6f227965d74c5e7f91e62b39100d979d53f16f9a004e"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_294": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0294.png",
+            "sha256": "bde8e946b96cc37cbb02794104a1aced69e1d227d57f7aabc5b6304e45260622"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewFilm/frame.png",
+            "sha256": "497265054f805e4da3bb4a69e7117ba018884cf7c127d60f26c492cdef9d1502"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_310": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0310.png",
+            "sha256": "1aafd60c8e9e2ab9d94efe6b0ed224c73b0a5cd8f6cb651a066d8125317a7126"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_314": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0314.png",
+            "sha256": "052913e4d34b57ed56b7f3b2e4737e2fe58c6fca39cffa24fa73eb5069a3b8f2"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_324": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0324.png",
+            "sha256": "baf9761277d4a723f5576bcd812a5968ff9f794cae348bca406f4a119a0fb1a3"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0333.png",
+            "sha256": "6487f5fba76c44edf6c0e4bf9cc66af6390370411bf0fa0f6c6c0e561bf14f3a"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0343.png",
+            "sha256": "41c4eda8898e8059ade00dfed56eeec9bc0fbdf4f257ece86216931c21c0f246"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_350": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0350.png",
+            "sha256": "a87640ec8b8331ace263e6fc3d11fd3282f9747191fa83d75b71dc531a3a9df0"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewFilm/frame-0367.png",
+            "sha256": "defdc5ca0fe0d4e0ca8598cb623118804b8942e0598a6c825edeae0203d95701"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewL:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewL/frame.png",
+            "sha256": "1506822436cd892ff96904fb83448e1e1104298fdb62bc1a4c1969b10c8786fa"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewL:frame_276": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewL/frame-0276.png",
+            "sha256": "101124c69ce5fc2df1120d9670c8545bb950cffdc35d18c256dec3c04e9c12e0"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewL:frame_294": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewL/frame-0294.png",
+            "sha256": "d2ecf83680ded7c0b222974b304f37e716024eed8a5fd95345f73d9cef6a6961"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewL:frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewL/frame.png",
+            "sha256": "1506822436cd892ff96904fb83448e1e1104298fdb62bc1a4c1969b10c8786fa"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewL:frame_310": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewL/frame-0310.png",
+            "sha256": "a8a27945fc7dac608e6aeaa441500b73fdd1d7f3015e1c645390e41f348f506a"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewL:frame_314": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewL/frame-0314.png",
+            "sha256": "473f55b4d3e780b5bc28be1efdb4a7f4c70fae833c45f5ede6ba7c2c6d5a0ffd"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewL:frame_324": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewL/frame-0324.png",
+            "sha256": "efefd971f4c0d44fc7ea580df5010df2a1df7d41f51c412784e9064119635edc"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewL:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewL/frame-0333.png",
+            "sha256": "b22c395a378df069c42c1d9297786a548fd43c5569800a905a287e42f476cbc0"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewL:frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewL/frame-0343.png",
+            "sha256": "c1796bbad0752c586dd80917ab8ff03788ba7e8ebe1f7e6f410cb64bdb63c89a"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewL:frame_350": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewL/frame-0350.png",
+            "sha256": "24db7bdad990de9f0915461a1fcfd2133c715bd66c9f5cdd7a7246eb20491dfc"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewL:frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewL/frame-0367.png",
+            "sha256": "1bd75417c64e9ee0f48c1af7a27c7bd3f4bd2a672d953a77cddf19ced56d9438"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewLB:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewLB/frame.png",
+            "sha256": "428af2e4518d4ba30e995fc068a94afdc56beb20fdef1f482696f0b3a15e3b6d"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewLB:frame_276": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewLB/frame-0276.png",
+            "sha256": "ef58ff161fbda7b9a15d6baf676fd4729971c3e3a91152bf37c41c2aa95cd37d"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewLB:frame_294": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewLB/frame-0294.png",
+            "sha256": "bd4da12a70a4afa18072a34b9b03be1d02a378f258b3c0149046fd417cf07f37"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewLB:frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewLB/frame.png",
+            "sha256": "428af2e4518d4ba30e995fc068a94afdc56beb20fdef1f482696f0b3a15e3b6d"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewLB:frame_310": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewLB/frame-0310.png",
+            "sha256": "896a078ecb943a122aa2d0a8bec6960cf1befc3abf428b815d0ddf1914f63a7a"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewLB:frame_314": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewLB/frame-0314.png",
+            "sha256": "c818872d1acaee80dc33a629b9b5b9b1536690c2987b86cd605b5d4ab1f89f33"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewLB:frame_324": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewLB/frame-0324.png",
+            "sha256": "75b177ba9cbf19e645ccf53dcd796c609345f7dc17c89233d727aa0e4cb5ae2e"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewLB:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewLB/frame-0333.png",
+            "sha256": "8075dffd72a0783cdef69e85d4e7e6c98c5460b5a6b877155c4ffed74090adc6"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewLB:frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewLB/frame-0343.png",
+            "sha256": "48209a8f179b2759f631db8873e08e81c1dc0bd3041a843ba1db6c2cfdca48b1"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewLB:frame_350": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewLB/frame-0350.png",
+            "sha256": "c46317024fe7e03660a25127aa4359e3c3123d60b78d1c52038c5077f8e3aedf"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewLB:frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewLB/frame-0367.png",
+            "sha256": "ffacedcf6a11b36e07a2bc8d08c980f62fd879c7040428c15081312ea99f39c4"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewR:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewR/frame.png",
+            "sha256": "90754be857b441439d50fc8fedd8b73164d7dcb2aad4b7e0c0200714996f12fc"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewR:frame_276": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewR/frame-0276.png",
+            "sha256": "f2a9f9cc414c59e24414488b69545ea317e870cab8ed14c8a6e76690fc7fb17d"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewR:frame_294": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewR/frame-0294.png",
+            "sha256": "fb1f2ae0d2eaa0b2235315f89cd69c82eacc280e27bb26563fac9c90834b2c43"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewR:frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewR/frame.png",
+            "sha256": "90754be857b441439d50fc8fedd8b73164d7dcb2aad4b7e0c0200714996f12fc"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewR:frame_310": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewR/frame-0310.png",
+            "sha256": "8d6c80cff3ee06bf349d09f685fccaad219ad57d5693c5b2dda025541a542d05"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewR:frame_314": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewR/frame-0314.png",
+            "sha256": "2b756cfff30838a60cdc6d5b30c27a4b4288179c77ee427ed409adc15216ca9b"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewR:frame_324": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewR/frame-0324.png",
+            "sha256": "ebe52b51cb2068ac8ec8479b0da15bc49c8d9643c65b5bddecf6bfaed57bd299"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewR:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewR/frame-0333.png",
+            "sha256": "10b3ff48ac12d0e072f29bd4d36951981a6be650b969ced056a6aa1d70d67c84"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewR:frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewR/frame-0343.png",
+            "sha256": "7b21946df6532811a333d9a848d4894e495606f1df2a4b6a93208cec20b5ea72"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewR:frame_350": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewR/frame-0350.png",
+            "sha256": "8335d397bc0025010c142f816e26d7f28cae2e8fc191831ac30ab9057248604c"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewR:frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewR/frame-0367.png",
+            "sha256": "4930d24e2f84f6daa957b48cb2958e159cc89d6e50e5fa1f6787e0bfaa575fa7"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewRB:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewRB/frame.png",
+            "sha256": "663e2e3e99ac54f625b9210083c69e254a45f6ab7dea78b97748c21b6a6b85e9"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewRB:frame_276": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewRB/frame-0276.png",
+            "sha256": "c34722059b55158acc010ca62811602a79d0a92fbb4677c94717ca8d103da9eb"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewRB:frame_294": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewRB/frame-0294.png",
+            "sha256": "9c94cf70657ce25d4b6444ebe41a1b17d0dbc23d930c4cefdde582c8b8ffc8c7"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewRB:frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewRB/frame.png",
+            "sha256": "663e2e3e99ac54f625b9210083c69e254a45f6ab7dea78b97748c21b6a6b85e9"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewRB:frame_310": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewRB/frame-0310.png",
+            "sha256": "201c995b9f2a371031b98dda3e21248d569e123b49ec9e196e004230e4060a1d"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewRB:frame_314": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewRB/frame-0314.png",
+            "sha256": "b229cf976da8275c9935ec25861062fa1f1600e62b5a54b7d93404ac26bfed78"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewRB:frame_324": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewRB/frame-0324.png",
+            "sha256": "b45b8310d6589a1fec24d2c271197541599ce70214013384043da9c2f00732f6"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewRB:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewRB/frame-0333.png",
+            "sha256": "026f2b79e76c3cbb8f9b5babb8aab2ade9e63eeb8a343439f27a3b1052dc8d57"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewRB:frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewRB/frame-0343.png",
+            "sha256": "f0c1e111bebf8b235a6e8df74c3402ebd7a9b2d74bc905023453bf4a50414e85"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewRB:frame_350": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewRB/frame-0350.png",
+            "sha256": "0ca767c485e679ae470795800ee8f30ac4d9017034f706566867358c5502608e"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewRB:frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-viewRB/frame-0367.png",
+            "sha256": "dbbb8259f1f25212e7644d5529af513e303f65c0f4e3004e3a84691a4e3fc0a8"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "native463": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c400-author463/scene.blend",
+            "sha256": "0fffdd2755073e364cc3826a946508d38d295edc73c700f439708922fc0a50c0"
+          },
+          "candidate_digest": "7070e4d68c502a0f935e9f16d94ddb4489dd1fd9d22a5516f1bd33cb221a8c4a",
+          "mode": "technical",
+          "observation": "Exact authored derivative, not an artistic verdict."
+        }
+      }
+    }
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Lstatic targets276/294/303/310/314/324/333/343/350/367and six proved Rtargets only. No moving/intermediate-R, current flag or fullleader qualification."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "No new proof claimed outside the current causal unit; source/ownership guard only."
+    },
+    "leader": {
+      "status": "PASS",
+      "observation": "Actual ten L/LB/film target controls and six qualified R/RB targets inspected. Original reference downstroke was previously omitted and is now represented by raised276/lowering294/low303targets. Old Rintermediates explicitly rejected and excluded, not protected."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "No new proof claimed outside the current causal unit; source/ownership guard only."
+    },
+    "ownership455": {
+      "status": "PASS",
+      "observation": "No new proof claimed outside the current causal unit; source/ownership guard only."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "No new proof claimed outside the current causal unit; source/ownership guard only."
+    }
+  }
+}

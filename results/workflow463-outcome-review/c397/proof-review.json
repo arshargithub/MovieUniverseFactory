@@ -1,0 +1,356 @@
+{
+  "verdict": "PASS",
+  "observation": "The tested rein arm now has an open elbow/downward forearm and an aligned wrist. Actual full-chain/reverse/film images and returned hand/horse-clearance rows inspected; no visible new wrist kink or hand penetration in these targets.",
+  "comparison": "Positive reference471support function, revealing whole-arm/hand actualframes and intendedfilm. Source/segment/fist/reinprefix/frozen guards secondary; fullmovingproof still required.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader463-c397-viewFilm/snapshot.json",
+      "sha256": "5e621caf1affe08d6d23bf81a6f7f6f66c54a91e54d3c400d32f12ade582137a"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader463-c397-viewFilm/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader463-c397-viewFilm/script-diagnostics.json",
+      "sha256": "5bfd0f7cad437143efd40ce1403cbbaaa25fb76d89caec4a6649cfc410d7eaa6"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/leader463-c397-viewFilm/frame.png",
+      "sha256": "ac4eeda65541714958c8aea01615f5b62af4117366b8001315b654e24f9a384b"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/leader463-c397-viewFilm/frames.json",
+      "sha256": "1d38b87fc4feee817bd1cd6020e01cdb91cfeae2ad57d524e47a46486f21f8bf"
+    },
+    "frame_276": {
+      "path": ".runtime/factory-native/leader463-c397-viewFilm/frame-0276.png",
+      "sha256": "1db872bde90ab24458b84cab96e8cc5055ed9d8e024c253fea027e3c16b19e6f"
+    },
+    "frame_303": {
+      "path": ".runtime/factory-native/leader463-c397-viewFilm/frame.png",
+      "sha256": "ac4eeda65541714958c8aea01615f5b62af4117366b8001315b654e24f9a384b"
+    },
+    "frame_324": {
+      "path": ".runtime/factory-native/leader463-c397-viewFilm/frame-0324.png",
+      "sha256": "585f20bde06f3171e9b483719ad7b43d5767327616b13bec351815803d5d4c47"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/leader463-c397-viewFilm/frame-0333.png",
+      "sha256": "33e799ae053b056ae7c1d9474cdf06e2bd9cefa1efc2f3f91d88d617dc5379aa"
+    },
+    "frame_343": {
+      "path": ".runtime/factory-native/leader463-c397-viewFilm/frame-0343.png",
+      "sha256": "9f1f153046395911ee3d383edb1d027f4cfdabb55ae2fdd113aadf4e2455faf9"
+    },
+    "frame_367": {
+      "path": ".runtime/factory-native/leader463-c397-viewFilm/frame-0367.png",
+      "sha256": "b951856b847e42f4622b127eadf738799f26cf65b2e4f7bb73b0f2a255f5ea42"
+    },
+    "inspection": {
+      "path": "results/workflow463-outcome-review/c397/ASSESSMENT.json",
+      "sha256": "837db4090d3e7bf7cf73ac51539baee318c95930237e1d19d542a2844e378c36"
+    }
+  },
+  "run_digest": "eee22d9f5be8e8560691d9fd924e53103d233d5eb2dc2f966ad08b808f75c548",
+  "proof_kinds397": [
+    "transport",
+    "target_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "leader"
+      ],
+      "feature": "leader-grasp-anatomy",
+      "proof_kind": "target_form",
+      "conditions": {
+        "unit": "rein463",
+        "scope": "Right rein-arm static support targets276/303/324/333/343/367only; left plant retained, left hoist/motion/cloth unqualified.",
+        "native": {
+          "path": ".runtime/factory-native/leader463-c397-author463/scene.blend",
+          "sha256": "2fae82267aed57c94c039faf4ec174dce29adcef310afcf0039efd064a1df3fd"
+        },
+        "pending": [
+          "Director313AV",
+          "Broader leader finish"
+        ]
+      },
+      "contract_checks397": [
+        {
+          "id": "leader",
+          "status": "PASS",
+          "observation": "The tested rein arm now has an open elbow/downward forearm and an aligned wrist. Actual full-chain/reverse/film images and returned hand/horse-clearance rows inspected; no visible new wrist kink or hand penetration in these targets.",
+          "cells": [
+            {
+              "id": "rein_support",
+              "status": "PASS",
+              "comparison463": {
+                "claim": "rein_support",
+                "manifest": {
+                  "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+                  "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+                },
+                "reference_frame": 471,
+                "candidate_frame": 276,
+                "view": "rein441_R_chain",
+                "reference_source": {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                },
+                "reference_image": {
+                  "path": "results/workflow463-outcome-review/calibration-rein_support-reference.jpg",
+                  "sha256": "77ebe2853ec68a4a142e52aaee822c194d4fc469c7da7fb4e2ae6d7c761dcdb3"
+                },
+                "paired_image": {
+                  "path": "results/workflow463-outcome-review/c397/rein-reference-new-pair.jpg",
+                  "sha256": "95ceafcb594f423c5ba2b9f68b662c46b4a8ea8692163e027600167cf7863ea7"
+                },
+                "candidate_sample": {
+                  "path": "results/workflow463-outcome-review/c397/viewA-276-sample.json",
+                  "sha256": "82e003f67855068b55f88d0b8f85435a9141401c5ae801f0602fc52167408c8f"
+                },
+                "observed": "Actual276/303/324/333/343/367show a downward-forward open rein reach with soft elbow bend and wrist aligned to the forearm. Both revealing views show the fist outside the horse through crest and landing, rather than the old right-angle bracket. All18actual target images inspected.",
+                "largest_mismatch": "The reference support hand is partly occluded and its horse/neck orientation differs; the new reach is somewhat lower and more open. Its task function and soft elbow/wrist read naturally in the revealing views; no exact3Dcopy claim.",
+                "projection_limits": "Film crest hides part of the arm behind the horse. Direct/reverse target images and actualclearance checks supply the missing interface; only six static poses qualify here, not interpolation or fullspeed performance. Old left lift remains intentionally unqualified until nextunit.",
+                "mismatch_status": "optional",
+                "candidate_image": "viewA:frame_276"
+              },
+              "evidence": [
+                "viewA:frame_276",
+                "native463"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": {
+        "frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewFilm/frame.png",
+            "sha256": "ac4eeda65541714958c8aea01615f5b62af4117366b8001315b654e24f9a384b"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_276": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewFilm/frame-0276.png",
+            "sha256": "1db872bde90ab24458b84cab96e8cc5055ed9d8e024c253fea027e3c16b19e6f"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewFilm/frame.png",
+            "sha256": "ac4eeda65541714958c8aea01615f5b62af4117366b8001315b654e24f9a384b"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_324": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewFilm/frame-0324.png",
+            "sha256": "585f20bde06f3171e9b483719ad7b43d5767327616b13bec351815803d5d4c47"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewFilm/frame-0333.png",
+            "sha256": "33e799ae053b056ae7c1d9474cdf06e2bd9cefa1efc2f3f91d88d617dc5379aa"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewFilm/frame-0343.png",
+            "sha256": "9f1f153046395911ee3d383edb1d027f4cfdabb55ae2fdd113aadf4e2455faf9"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewFilm/frame-0367.png",
+            "sha256": "b951856b847e42f4622b127eadf738799f26cf65b2e4f7bb73b0f2a255f5ea42"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewA:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewA/frame.png",
+            "sha256": "11aca001817dd527806a627ca11091773004b0d1390e6631b26b03e1c7c91b00"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewA:frame_276": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewA/frame-0276.png",
+            "sha256": "e65bfafe5a211deaeadb82895ca101c1991d361642c339f65e99610912221663"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewA:frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewA/frame.png",
+            "sha256": "11aca001817dd527806a627ca11091773004b0d1390e6631b26b03e1c7c91b00"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewA:frame_324": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewA/frame-0324.png",
+            "sha256": "64411fe178181277fbcd70919bcb504bb677ec72706e1eba959a7ee258a8f97f"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewA:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewA/frame-0333.png",
+            "sha256": "45dd10619609a285d2914760a14ae5b6faa648905e74efe8332f3a5fac639652"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewA:frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewA/frame-0343.png",
+            "sha256": "f4dcd55b7954945320d834e18e243ae5b943bf735e2fcb42c9ca705f0f0b3911"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewA:frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewA/frame-0367.png",
+            "sha256": "8a4ecae5dc38db5fd77fd627c2f638b05a180c0a811242d7db073bba940cc0b4"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewB:frame": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewB/frame.png",
+            "sha256": "983ff662812667ed4843f4b2c739d97c52b5ca531cb4ecba1bdeecd6d7f8b225"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewB:frame_276": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewB/frame-0276.png",
+            "sha256": "c03f0ad46a04ecb49d6268b567a559e15a5648c131d1b2c0febf4c9940058763"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewB:frame_303": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewB/frame.png",
+            "sha256": "983ff662812667ed4843f4b2c739d97c52b5ca531cb4ecba1bdeecd6d7f8b225"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewB:frame_324": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewB/frame-0324.png",
+            "sha256": "31f8b522a8d7ed877985f5285d9c8b5568fb33a5ff5d655515938120167c7478"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewB:frame_333": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewB/frame-0333.png",
+            "sha256": "9658e866b35ff8e7adbd9597fa861166bf13aaf8b0f48130a21417dd90ee5c0f"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewB:frame_343": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewB/frame-0343.png",
+            "sha256": "88ff57ae9254e86764554014f7787ffb170335b38ff9e77851e604f3ab8caa3f"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "viewB:frame_367": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-viewB/frame-0367.png",
+            "sha256": "1c17219b5b7865402f369a66ccdef693cb91045c58f95816fe6f27ec78f0e9b6"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "image",
+          "observation": "Actual native output; specific compared feature is in the individual outcome cell."
+        },
+        "native463": {
+          "binding": {
+            "path": ".runtime/factory-native/leader463-c397-author463/scene.blend",
+            "sha256": "2fae82267aed57c94c039faf4ec174dce29adcef310afcf0039efd064a1df3fd"
+          },
+          "candidate_digest": "7ff57bf4a8308b70569badabac6ad0496149e8167c973cb2f887e92911eb66fa",
+          "mode": "technical",
+          "observation": "Exact authored derivative, not an artistic verdict."
+        }
+      }
+    }
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Right rein-arm static support targets276/303/324/333/343/367only; left plant retained, left hoist/motion/cloth unqualified."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "No new proof claimed outside the current causal unit; source/ownership guard only."
+    },
+    "leader": {
+      "status": "PASS",
+      "observation": "The tested rein arm now has an open elbow/downward forearm and an aligned wrist. Actual full-chain/reverse/film images and returned hand/horse-clearance rows inspected; no visible new wrist kink or hand penetration in these targets."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "No new proof claimed outside the current causal unit; source/ownership guard only."
+    },
+    "ownership455": {
+      "status": "PASS",
+      "observation": "No new proof claimed outside the current causal unit; source/ownership guard only."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "No new proof claimed outside the current causal unit; source/ownership guard only."
+    }
+  }
+}

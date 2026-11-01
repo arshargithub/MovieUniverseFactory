@@ -1,0 +1,47 @@
+{
+  "id": "leader463-c403-clothProbe",
+  "task": "sikh335-supporting-appearance",
+  "step": "clothProbe",
+  "cycle": 403,
+  "fingerprint": "ef4b6c20881db879edbfaae18ed928d1d468e48049ab2ec2eed4840ef5783311",
+  "parent": {
+    "path": ".runtime/factory-native/leader463-c403-flag463/scene.blend",
+    "sha256": "8dee305bb893264ff5f7c92cf876d658886840be471029f07d9e059ae92f35e6"
+  },
+  "job_digest": "2a5c57e1967c54f9990aeb742cf691d096db5d1b9545eca528e32c71d4145605",
+  "handler_digest": "31df1e372e8ab733af506369169de3e10d8d60dd23796c67458e63b2910bf36a",
+  "status": "FAILED",
+  "timeout_seconds": 1200,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader463-c403-clothProbe/snapshot.json",
+      "sha256": "cb9f8f3b701a30f30b065dfd971a8cf71a2ecd9e4610620f161aac150a238fbf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader463-c403-clothProbe/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader463-c403-clothProbe/script-diagnostics.json",
+      "sha256": "ec11ee08bd4b02865217264a736b30eb658c20e02283e6b3974c3a97f2bf90c2"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/leader463-c403-clothProbe/frame.png",
+      "sha256": "c6ea9056b436a0642d485688deb9b95407bbf692fc36e6563941d02c5a582187"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/leader463-c403-clothProbe/frames.json",
+      "sha256": "4fc100e1dc3cde39141f60f08e8988d17f506f151171dba314aa36a07a98c2e3"
+    },
+    "frame_333": {
+      "path": ".runtime/factory-native/leader463-c403-clothProbe/frame.png",
+      "sha256": "c6ea9056b436a0642d485688deb9b95407bbf692fc36e6563941d02c5a582187"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/workflow463-outcome-review/c403-clothProbe-recipe.json",
+    "sha256": "de61a4b84d6a4556747bc83ad29d241adf8e2fae7fe03da2ee437b0bb90d726e"
+  },
+  "error": "Blocked: NATIVE_SELECTED_STATE_DRIFT"
+}

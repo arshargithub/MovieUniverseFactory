@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "authority": {
+    "path": "results/workflow463-outcome-review/DIRECTOR.md",
+    "sha256": "0e4e9f057fbf5fc0799d2e0eaa48967cd0a92fba1ae7674628aafc0101e22306"
+  },
+  "anchors": [
+    {
+      "id": "director460",
+      "source": {
+        "path": "results/nihang460-arm-review-failure/DIRECTOR.md",
+        "sha256": "bcd66a24701be41a589729c9486770d7293e4bb38a1a2b134342fddc4ee08e39"
+      },
+      "source_excerpt": "Reference spear arm nearly straight at ground tap; rein elbow straighter.",
+      "assertion": "Reference-led both-arm performance: a low, near-extended spear arm at ground tap; an open responsive rein reach; coordinated shoulder/elbow/forearm in the hoist and landing, without a persistent shelf-like forearm or fixed right-angle arm."
+    }
+  ],
+  "claims": [
+    {
+      "id": "spear_plant",
+      "anchor": "director460",
+      "criterion": "leader",
+      "cell": "spear_plant",
+      "phase": "ground tap/loading",
+      "subject": "spear arm",
+      "positive_feature": "Low hand, near-extended elbow and grounded shaft, without high bent-arm shelf.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        480,
+        489
+      ],
+      "candidate_frames": [
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307
+      ],
+      "views": [
+        "leader_left_chain434",
+        "leader_left_chain434_reverse",
+        "leader_fullrear455"
+      ]
+    },
+    {
+      "id": "rein_support",
+      "anchor": "director460",
+      "criterion": "leader",
+      "cell": "rein_support",
+      "phase": "load/crest/landing",
+      "subject": "rein arm",
+      "positive_feature": "Open forward/downward reach with responsive elbow and neutral wrist, no fixed90degree bracket.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        471,
+        480,
+        510,
+        549
+      ],
+      "candidate_frames": [
+        276,
+        294,
+        303,
+        310,
+        314,
+        318,
+        324,
+        333,
+        343,
+        350,
+        367
+      ],
+      "views": [
+        "leader_right_chain434",
+        "leader_right_chain434_reverse",
+        "leader_fullrear455"
+      ]
+    },
+    {
+      "id": "spear_hoist",
+      "anchor": "director460",
+      "criterion": "leader",
+      "cell": "spear_hoist",
+      "phase": "rise/command",
+      "subject": "spear arm",
+      "positive_feature": "Purposeful coordinated shoulder/elbow/forearm/shaft hoist; changes task pose rather than preserving horizontal forearm.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        498,
+        510
+      ],
+      "candidate_frames": [
+        314,
+        318,
+        324,
+        333,
+        343
+      ],
+      "views": [
+        "leader_left_chain434",
+        "leader_left_chain434_reverse",
+        "leader_fullrear455"
+      ]
+    },
+    {
+      "id": "arm_settle",
+      "anchor": "director460",
+      "criterion": "leader",
+      "cell": "arm_settle",
+      "phase": "landing/settle",
+      "subject": "both arms",
+      "positive_feature": "Both arms absorb/support landing and settle into commanding support without contact/wrist or boundary failure.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        549
+      ],
+      "candidate_frames": [
+        343,
+        350,
+        358,
+        367
+      ],
+      "views": [
+        "leader_fullrear455",
+        "leader_left_chain434",
+        "leader_right_chain434"
+      ]
+    }
+  ]
+}

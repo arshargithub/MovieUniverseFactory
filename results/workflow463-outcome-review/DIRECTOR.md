@@ -1,0 +1,3 @@
+Director463: "go ahead and then keep working on the fix for both arms. approving10additionalcyclesifyouneedthem"
+
+Approves final462boundedreview-contractrepair and subsequent reference-ledreconstruction of spearplant/hoist and rein support on existing sikh335-supporting-appearance. Preserve horse80/tail430/camera425/audio/localfingerform; no newspend/model/provider/installation/upload. Historical460STOP, allproofinvalidations/cyclecharges retained; admit an exact finite new reference-pose assignment before native work, not generic revival of offset457. Ten extra cycles395→405; one previouslyunused slot395 is not refunded or duplicated.

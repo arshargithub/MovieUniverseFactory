@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "guard": "ARMS463_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "horse": 0,
+    "local_hand": 1e-05,
+    "segments": 1e-05,
+    "pole": 1e-05,
+    "static_form": 1e-05,
+    "plant_tip": 1e-05,
+    "rein_prefix": 1e-05
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_arms463.py",
+    "sha256": "a9e3c48821109a20698eb706a7ab235b5c872eaa08bc10cf61fed54cf40814e3"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "822dbebdbca304ebeea55108aa8e01d00b4ad15a46aa9412a7530c5f7ffb6cc9"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/arms463-reference-prelude/stdout.log",
+    "sha256": "5b234572df8b4628c4be86fa07568749dd686824c64f072fd3bb65c38ead8e6c"
+  },
+  "checks": {
+    "closed_recipe": true,
+    "rigid_segments": true,
+    "source_phase": true,
+    "persist_before_abort": true
+  },
+  "limitations": "Code/numerical tests only; actual native skin and art not qualified."
+}
