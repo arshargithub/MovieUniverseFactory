@@ -31,10 +31,14 @@ def load(name):
 
 
 def run(bpy,out,e):
+    return _run(bpy,out,e)
+
+
+def _run(bpy,out,e,*,weight_fn=weight,allow_supported=False):
     validate(e)
     from mathutils import Matrix,Vector
     scene=load('nihang_support').select_production_scene(bpy);rig=bpy.data.objects['MF coherent Nihang rig'];horse=bpy.data.objects['horse.rig'];pole=bpy.data.objects['LEADER spear world contact owner'];bones=rig.data.bones
-    if rig.get('right_support454'):raise ValueError('SUPPORT454_REAPPLY')
+    if rig.get('right_support454') and not allow_supported:raise ValueError('SUPPORT454_REAPPLY')
     if rig.get('rein441_phase')!='static':raise ValueError('SUPPORT454_STATIC_GRASP_SOURCE')
     failure=load('nihang_spear436').failure_tools();context=failure.native_context(out,__file__)
     names=list(bones.keys());hand=[n for n in names if n.endswith('.R') and n.startswith(('wrist','finger','metacarpal'))];changed=sorted(set(hand)|set(ARM));frames=list(range(252,392));saved={};desired={}
@@ -43,9 +47,9 @@ def run(bpy,out,e):
     def sig():return np.asarray([horse.matrix_world[:]]+[p.matrix[:] for p in horse.pose.bones],dtype='<f4').tobytes()
     for f in frames:
         scene.frame_set(f);bpy.context.view_layer.update();old={n:rig.pose.bones[n].matrix.copy() for n in names};paths=[[o.matrix_world@Vector(p.co[:3]) for p in o.data.splines[0].points] for o in reins]
-        saved[f]=dict(bones=old,horse=sig(),pole=pole.matrix_world.copy(),paths=paths,world=rig.matrix_world.copy());mats={n:m.copy() for n,m in old.items()};delta=Vector(e['delta'])*weight(f)
+        saved[f]=dict(bones=old,horse=sig(),pole=pole.matrix_world.copy(),paths=paths,world=rig.matrix_world.copy());mats={n:m.copy() for n,m in old.items()};delta=Vector(e['delta'])*weight_fn(f)
         for n in hand:mats[n].translation+=delta
-        if weight(f):
+        if weight_fn(f):
             s,elbow,w=[old[n].translation for n in ('upperarm01.R','lowerarm01.R','wrist.R')];nw=mats['wrist.R'].translation
             try:ne=Vector(load('nihang_support').bend_joint(s,nw,(elbow-s).length,(w-elbow).length,elbow-s))
             except ValueError as error:
@@ -83,7 +87,7 @@ def run(bpy,out,e):
             actual=rig.pose.bones[n].matrix
             key='pose' if n in changed else 'frozen';expected=desired[f][n] if n in changed else old[n]
             track(key,failure.matrix_error(actual,expected,f,n))
-            if weight(f)==0 and n in changed:track('outside_window',failure.matrix_error(actual,old[n],f,n))
+            if weight_fn(f)==0 and n in changed:track('outside_window',failure.matrix_error(actual,old[n],f,n))
         track('pole',failure.matrix_error(pole.matrix_world,saved[f]['pole'],f,pole.name))
         wi=rig.pose.bones['wrist.R'].matrix.inverted();oi=old['wrist.R'].inverted()
         for n in hand:track('local_hand',failure.matrix_error(wi@rig.pose.bones[n].matrix,oi@old[n],f,n))
@@ -96,7 +100,7 @@ def run(bpy,out,e):
                 actual_point=o.matrix_world@Vector(o.data.splines[0].points[i].co[:3]);expected_point=path[i]
                 track('rein_prefix',dict(value=(actual_point-expected_point).length,frame=f,entity=o.name+':'+str(i),expected=list(expected_point),actual=list(actual_point)))
         track('target_valid',dict(value=0.,frame=f,entity='right arm analytic support',expected='reachable nondegenerate support',actual='analytic solve completed'))
-        if f in {294,303,314,333,350,367}:samples.append(dict(frame=f,weight=weight(f),world=tuple(rig.matrix_world@rig.pose.bones['wrist.R'].head),source_wrist=list(old['wrist.R'].translation),target_wrist=list(rig.pose.bones['wrist.R'].matrix.translation)))
+        if f in {294,303,314,333,350,367}:samples.append(dict(frame=f,weight=weight_fn(f),world=tuple(rig.matrix_world@rig.pose.bones['wrist.R'].head),source_wrist=list(old['wrist.R'].translation),target_wrist=list(rig.pose.bones['wrist.R'].matrix.translation)))
     metrics={k:dict(v,threshold=GUARD_DEFINITION[k],space='rig/world units, matrix entries; horse exact signatures') for k,v in worst.items()}
     failure.write_guard(out,context,GUARD_ID,'post_bake',metrics)
     if any(worst[k]['value']>GUARD_DEFINITION[k] for k in worst):raise ValueError('SUPPORT454_PRESERVATION')

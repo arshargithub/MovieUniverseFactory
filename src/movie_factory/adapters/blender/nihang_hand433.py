@@ -71,7 +71,7 @@ def ray_counts454(tree,p):
     return counts
 
 
-def horse_clearance454(bpy,scene):
+def horse_clearance454(bpy,scene,frames=(294,303,314,333,350,367)):
     """Read-only evaluated geometry diagnostic; never an automatic contact pass."""
     from mathutils import Vector
     from mathutils.bvhtree import BVHTree
@@ -91,7 +91,7 @@ def horse_clearance454(bpy,scene):
             g.name.startswith(('wrist','finger','metacarpal'))}
     if not groups:raise ValueError('CLEARANCE454_HAND_GROUPS')
     rows=[]
-    for f in [294,303,314,333,350,367]:
+    for f in frames:
         scene.frame_set(f);bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get()
         ev=horse.evaluated_get(dg);mesh=ev.to_mesh()
         try:

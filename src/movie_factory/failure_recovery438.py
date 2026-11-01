@@ -188,11 +188,17 @@ def install(con):
 def native_admission(root, con, state, step, recipe, *, record_id=None):
     """Called by the bridge, never a recovery bypass of its governance guard."""
     kinds = {e.get('kind') for e in recipe.get('edits', [])}
-    required = bool(kinds & {'mounted_right_support454','mounted_rein441_pose','mounted_spear436_skinfit', 'mounted_grasp439_pose', 'mounted_grasp440_transfer'})
+    required = bool(kinds & {'mounted_rein_transition454_repair','mounted_right_support454','mounted_rein441_pose','mounted_spear436_skinfit', 'mounted_grasp439_pose', 'mounted_grasp440_transfer'})
     policy = validate_policy(root, state['brief'])
     need(not required or policy is not None, 'CRITICAL_GUARD_CONTRACT_REQUIRED')
     if policy is None:
         return None
+    if 'mounted_rein_transition454_repair' in kinds:
+        from .adapters.blender import nihang_repair454 as repair,nihang_support454 as support,nihang_rein441 as rein
+        guards={g['id']:g for g in policy['guards']}
+        for ident,definition,path in [(repair.SOURCE_GUARD,repair.SOURCE_DEFINITION,'nihang_repair454.py'),(support.GUARD_ID,support.GUARD_DEFINITION,'nihang_support454.py'),('REIN441_PRESERVATION',rein.GUARD_DEFINITION,'nihang_rein441.py')]:
+            need(ident in guards and guards[ident]['definition']==definition,'GUARD_DEFINITION_CHANGED')
+            need(guards[ident]['handler']['path']=='src/movie_factory/adapters/blender/'+path and guards[ident]['writer']['path']=='src/movie_factory/failure_recovery438.py','WRONG_GUARD_IMPLEMENTATION')
     if 'mounted_right_support454' in kinds:
         from .adapters.blender.nihang_support454 import GUARD_ID,GUARD_DEFINITION
         guards={g['id']:g for g in policy['guards']}
