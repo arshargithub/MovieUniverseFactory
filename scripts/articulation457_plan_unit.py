@@ -4,10 +4,11 @@ from pathlib import Path
 from movie_factory import production_workflow as wf,production_knowledge as pk,production_governance as gov,expert_planning as ep,failure_recovery438 as fr
 from movie_factory.adapters.blender import nihang_wrist457 as wrist,nihang_lift457 as lift,nihang_flag457 as flag
 R=Path.cwd();D=Path('results/nihang457-articulation');T='sikh335-supporting-appearance';C=wf.Controller(R,'.runtime/factory-entry.sqlite3');s=C.state(T);n=s['cycle']+1;assert n<=395
-unit=sys.argv[1];assert unit in {'wrist','lift','flag','finish'};bind=lambda p:dict(path=str(p),sha256=pk.file_hash(R/p));b=pk.read_json(R,D/f'c{s["cycle"]}-brief.json');src=copy.deepcopy(s['direction']['context_sources']);changed={'src/movie_factory/adapters/blender/nihang_patch.py','src/movie_factory/production_contracts.py','src/movie_factory/failure_recovery438.py','src/movie_factory/adapters/blender/nihang_wrist457.py','tests/test_wrist457.py'}
+unit=sys.argv[1];assert unit in {'wrist','lift','flag','finish'};bind=lambda p:dict(path=str(p),sha256=pk.file_hash(R/p));b=pk.read_json(R,D/f'c{s["cycle"]}-brief.json');src=copy.deepcopy(s['direction']['context_sources']);changed={'src/movie_factory/adapters/blender/nihang_patch.py','src/movie_factory/production_contracts.py','src/movie_factory/failure_recovery438.py','src/movie_factory/adapters/blender/nihang_wrist457.py','tests/test_wrist457.py','src/movie_factory/adapters/blender/nihang_flag457.py','tests/test_flag457_ownership.py'}
 for k,v in b['source_bindings'].items():
  if pk.file_hash(R/v['path'])!=v['sha256']:assert v['path'] in changed,v['path'];b['source_bindings'][k]=bind(v['path'])
-code=['results/nihang457-articulation/COLLISION387.md','results/nihang457-articulation/SOURCE386_ASSESSMENT.md','results/nihang457-articulation/wrist-neutral-hypothesis.json','src/movie_factory/adapters/blender/nihang_wrist457.py','src/movie_factory/adapters/blender/nihang_lift457.py','src/movie_factory/adapters/blender/nihang_flag457.py',*changed,'tests/test_wrist457.py','tests/test_lift457.py','.runtime/context-hygiene/runs/articulation457-supported-wrist-tests/stdout.log']
+testlog='.runtime/context-hygiene/runs/articulation457-flag-ownership-tests/stdout.log' if n>=391 else '.runtime/context-hygiene/runs/articulation457-supported-wrist-tests/stdout.log'
+code=['results/nihang457-articulation/COLLISION387.md','results/nihang457-articulation/SOURCE386_ASSESSMENT.md','results/nihang457-articulation/wrist-neutral-hypothesis.json','src/movie_factory/adapters/blender/nihang_wrist457.py','src/movie_factory/adapters/blender/nihang_lift457.py','src/movie_factory/adapters/blender/nihang_flag457.py',*changed,'tests/test_wrist457.py','tests/test_lift457.py',testlog]
 review=D/f'HANDLER_REVIEW{n}.md';review.write_text('''#457coordinated authoring review
 
 Closed typed phases only. Wrist target uses forearm/rest-relative orientation,
@@ -29,7 +30,11 @@ Static and moving wrist/command components are one causal unit per outcome;
 their component art qualifications remain explicit serial prerequisites within
 the same plan. This keeps meaningful micro-units without turning each diagnostic
 component into a fresh correction. No Directorhandoff between components.
-''');code.append(str(review))
+''');
+if n>=391:
+ review.write_text(review.read_text()+'\n390actual failure: prior455solver receipt names ties0.001/1.001/2.001 because curve datablocks survived earlier object replacement. New resolver accepts exactly three numbered owned Curve ties with optional three-digit Blender suffix, rejects duplicates/missing/foreign parents, and validates before deletion. No physics thresholds/pose targets changed.23focused tests pass. Existing immutable389pose asset/canonical proof is retained; old engine render jobs are not newly qualified. New flag derivative must recheck all140actor/horse/pole signatures and current-engine images. This is supported handler repair within original395, not a free startup retry.\n')
+ code.append('results/nihang457-articulation/FAILURE390.md')
+code.append(str(review))
 for p in code:b['source_bindings'][p]=bind(p)
 kt=pk.read_json(R,b['knowledge_task']);kt.update(id=f'articulation457-{unit}{n}',phase='execution',intent=f'{unit} causal proof after actual386ownership; same457grant through395.',query='Whole wrist forearm fist contact coordinated spear lift elbow phase cloth source replay')
 for p,h in kt['inputs'].items():
@@ -91,7 +96,7 @@ guards=[]
 if unit!='finish':
  h={'wrist':wrist,'lift':lift,'flag':flag}[unit];file='src/movie_factory/adapters/blender/nihang_'+unit+'457.py'
  for ident,definition in [(h.SOURCE_GUARD,h.SOURCE_DEFINITION),(h.GUARD,h.DEFINITION)]:
-  p=D/(f'c{n}-'+ident+'.json');proof=dict(status='PASS',guard=ident,definition=definition,handler=bind(file),writer=bind('src/movie_factory/failure_recovery438.py'),tests=bind('.runtime/context-hygiene/runs/articulation457-supported-wrist-tests/stdout.log'),checks=dict(closed_recipe=True,typed_proof_order=True,source_guard=True,actual_guards_before_abort=True),limitations='Code/offline qualification; native skin/temporal/contact/AVstill unqualified.');p.write_text(json.dumps(proof,indent=2)+'\n');b['source_bindings'][str(p)]=bind(p);guards.append(dict(id=ident,definition=definition,handler=proof['handler'],writer=proof['writer'],qualification=bind(p)))
+  p=D/(f'c{n}-'+ident+'.json');proof=dict(status='PASS',guard=ident,definition=definition,handler=bind(file),writer=bind('src/movie_factory/failure_recovery438.py'),tests=bind(testlog),checks=dict(closed_recipe=True,typed_proof_order=True,source_guard=True,actual_guards_before_abort=True),limitations='Code/offline qualification; native skin/temporal/contact/AVstill unqualified.');p.write_text(json.dumps(proof,indent=2)+'\n');b['source_bindings'][str(p)]=bind(p);guards.append(dict(id=ident,definition=definition,handler=proof['handler'],writer=proof['writer'],qualification=bind(p)))
  d['failure_policy438']=dict(version=1,scope_digest=fr.scope_digest(b),authority=bind(D/'DIRECTOR.md'),purpose='production',guards=guards)
 else:d.pop('failure_policy438',None)
 needed={x['binding']['path'] for x in src}|{x['native_recipe']['path'] for x in steps}

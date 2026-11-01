@@ -1,5 +1,5 @@
 """Rebuild inherited455flag against qualified457pole, under original solver limits."""
-import importlib.util,json,hashlib
+import importlib.util,json,hashlib,re
 from pathlib import Path
 import numpy as np
 KIND='mounted_flag457_refresh'
@@ -14,9 +14,27 @@ def validate(e):
 def load(name):
     s=importlib.util.spec_from_file_location('flag457_'+name,Path(__file__).with_name(name+'.py'));m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 
+def tie_names(rows):
+    """Resolve exactly three owned ties, including Blender datablock suffixes."""
+    found={}
+    for row in rows:
+        match=re.fullmatch(r'363 pole tie ([012])(?:\.\d{3})?',row['name'])
+        if not match or row['type']!='CURVE' or row['parent']!='LEADER spear world contact owner':
+            raise ValueError('FLAG457_TIE_OWNERSHIP')
+        index=int(match[1])
+        if index in found:raise ValueError('FLAG457_TIE_DUPLICATE')
+        found[index]=row['name']
+    if set(found)!={0,1,2}:raise ValueError('FLAG457_TIE_COVERAGE')
+    return [found[i] for i in range(3)]
+
 def run(bpy,out,e):
     validate(e);fail=load('nihang_spear436').failure_tools();ctx=fail.native_context(out,__file__);scene=load('nihang_support').select_production_scene(bpy);rig=bpy.data.objects['MF coherent Nihang rig'];horse=bpy.data.objects['horse.rig'];pole=bpy.data.objects['LEADER spear world contact owner'];name='MF363 physically solved tied pennant';text=bpy.data.texts.get('MF363 cloth provenance DATA.json');old=json.loads(text.as_string()) if text else {};ok=rig.get('lift457_phase')=='transfer' and old.get('pole_matrix_sha256')==OLD and scene.get('flag363')==1 and name in scene.objects and not scene.get('flag457_refreshed')
-    fail.write_guard(out,ctx,SOURCE_GUARD,'before_invalidation',dict(source_valid=dict(value=int(not ok),threshold=0,frame=333,entity='qualified457lift + inherited455cache',expected=OLD,actual=old.get('pole_matrix_sha256'),space='source/phase contract; Bridge pose_form required')))
+    rows=[dict(name=o.name,type=o.type,parent=o.parent.name if o.parent else None) for o in scene.objects if o.name.startswith('363 pole tie ')]
+    tie_error=None
+    try:ties=tie_names(rows)
+    except ValueError as error:ties=[];tie_error=str(error)
+    ok=ok and tie_error is None
+    fail.write_guard(out,ctx,SOURCE_GUARD,'before_invalidation',dict(source_valid=dict(value=int(not ok),threshold=0,frame=333,entity='qualified457lift + inherited455cache and three owned ties',expected=OLD,actual=dict(pole_digest=old.get('pole_matrix_sha256'),ties=rows,tie_error=tie_error),space='source/phase contract; Bridge pose_form required')))
     if not ok:raise ValueError('FLAG457_SOURCE')
     sig=lambda ob:hashlib.sha256(np.asarray([ob.matrix_world[:]]+[p.matrix[:] for p in ob.pose.bones],dtype='<f4').tobytes()).hexdigest()
     before={};mats=[]
@@ -25,12 +43,13 @@ def run(bpy,out,e):
         if 252<=f<=391:before[f]=(sig(rig),sig(horse),np.asarray(pole.matrix_world,dtype='<f4').tobytes())
     current=hashlib.sha256(np.asarray(mats,dtype='<f8').tobytes()).hexdigest()
     if current==OLD:raise ValueError('FLAG457_INPUT_NOT_CHANGED')
-    for n in [name,*['363 pole tie '+str(i) for i in range(3)]]:
+    removed=[]
+    for n in [name,*ties]:
         ob=bpy.data.objects.get(n)
         if ob is None or ob not in list(scene.objects):raise ValueError('FLAG457_EXPECTED_OBJECT:'+n)
-        bpy.data.objects.remove(ob,do_unlink=True)
+        removed.append(dict(name=n,type=ob.type,parent=ob.parent.name if ob.parent else None));bpy.data.objects.remove(ob,do_unlink=True)
     text.name='MF457 retained previous455cloth provenance DATA.json';scene['flag363']=0
-    fail.atomic_json(out/'flag457-invalidation.json',dict(context=ctx,old=old,current_digest=current,source_preserved=ctx['source']))
+    fail.atomic_json(out/'flag457-invalidation.json',dict(context=ctx,old=old,current_digest=current,removed=removed,source_preserved=ctx['source']))
     result=load('nihang_flag363').run(bpy,out);new=json.loads(bpy.data.texts['MF363 cloth provenance DATA.json'].as_string());worst=dict(actor=0,horse=0,pole=0,new_cache=int(new['pole_matrix_sha256']!=current),pins=max(r['pin_error'] for r in result['records']),stretch=max(r['maximum_edge_stretch'] for r in result['records']))
     for f,rows in before.items():
         scene.frame_set(f);bpy.context.view_layer.update();worst['actor']=max(worst['actor'],int(sig(rig)!=rows[0]));worst['horse']=max(worst['horse'],int(sig(horse)!=rows[1]));worst['pole']=max(worst['pole'],int(np.asarray(pole.matrix_world,dtype='<f4').tobytes()!=rows[2]))
