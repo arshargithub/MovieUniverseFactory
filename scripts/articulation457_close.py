@@ -4,6 +4,7 @@ from pathlib import Path
 from movie_factory import production_workflow as wf,production_knowledge as pk,production_governance as gov,retrospective as rt
 from movie_factory.native_admission import Bridge
 R=Path.cwd();D=R/'results/nihang457-articulation';O=D/'final';T='sikh335-supporting-appearance';C=wf.Controller(R,'.runtime/factory-entry.sqlite3');s=C.state(T);assert s['cycle']==394 and s['max_corrections']==395;B=Bridge(C);runs=B.runs(s);bind=lambda p:dict(path=str(p.relative_to(R)),sha256=pk.file_hash(p))
+assert not s['brief'].get('outcome_review463'), 'Use individual paired outcome463 judgments; legacy shared-PASS helper is historical only.'
 review=json.loads((D/'FRAME_REVIEW457.json').read_text());assert review['status']=='PASS_SCOPED_TIMED_IMAGES' and review['inspected_frames']==list(range(276,368)) and not review['open_visible_defects']
 for p in review['evidence']:assert pk.file_hash(R/p['path'])==p['sha256']
 encoding=json.loads((O/'encoding457.json').read_text());index=json.loads((O/'native-frame-index457.json').read_text());dups=json.loads((O/'duplicate-controls457.json').read_text());assert len(index['frames'])==92 and index['fps']==24 and [x['frame'] for x in index['frames']]==list(range(276,368));assert all(x['max_rgb']<=1 and x['different_pixels']<=64 and x['camera_delta']==0 for x in dups)

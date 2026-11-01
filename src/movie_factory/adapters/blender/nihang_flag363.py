@@ -26,14 +26,18 @@ def pole_topology(segments=20,rings=32):
  cf += [tuple(reversed(range(segments))),tuple(range(rings*segments,(rings+1)*segments))]
  return cp,cf
 
-def _solve(bpy,out,*,wind_strength,collisions,self_collision,diagnostic=False,reinforced=False,mesh_collider=False,wind_direction=(1,.35,.1),impulse_clamp=0.):
+def clock_frames(final_frame=418):
+ if type(final_frame) is not int or final_frame not in {391,418}:raise ValueError('FLAG363_CLOCK_SCOPE')
+ return list(range(230,final_frame+1))
+
+def _solve(bpy,out,*,wind_strength,collisions,self_collision,diagnostic=False,reinforced=False,mesh_collider=False,wind_direction=(1,.35,.1),impulse_clamp=0.,final_frame=418):
  from mathutils import Vector,Matrix
  scene=bpy.context.scene;shaft=bpy.data.objects['LEADER spear world contact owner']
  if not scene.get('performance363') or scene.get('flag363'):raise ValueError('FLAG363_FINAL_CLOCK_REQUIRED')
- points,faces,pins=topology();frames=list(range(230,419));matrices={}
+ points,faces,pins=topology();frames=clock_frames(final_frame);matrices={}
  for f in frames:
   scene.frame_set(max(252,f));bpy.context.view_layer.update();matrices[f]=shaft.matrix_world.copy()
- temp=bpy.data.scenes.new('MF363 editable final-clock flag solver');temp.render.fps=24;temp.frame_start=230;temp.frame_end=418;temp.gravity=(0,0,-9.81)
+ temp=bpy.data.scenes.new('MF363 editable final-clock flag solver');temp.render.fps=24;temp.frame_start=230;temp.frame_end=final_frame;temp.gravity=(0,0,-9.81)
  def obj(name,p,faces):
   data=bpy.data.meshes.new(name);data.from_pydata(p,[],faces);data.update();ob=bpy.data.objects.new(name,data);temp.collection.objects.link(ob);return ob
  def goals(ob,rows,coords):
@@ -68,7 +72,7 @@ def _solve(bpy,out,*,wind_strength,collisions,self_collision,diagnostic=False,re
  # Sample actual between-frame collider vertices against the same material
  # world-goal interpolant before adding CLOTH. Integer agreement is insufficient.
  clocks=[]
- for f in range(252,418):
+ for f in range(252,final_frame):
   for u in (.25,.5,.75):
    temp.frame_set(f,subframe=u);bpy.context.view_layer.update();ev=pole.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh();actual=np.array([ev.matrix_world@v.co for v in me.vertices]);ev.to_mesh_clear();expected=np.array([(1-u)*(matrices[f]@Vector(p))+u*(matrices[f+1]@Vector(p)) for p in cp]);clocks.append(dict(frame=f+u,maximum_vertex_error=float(np.max(np.linalg.norm(actual-expected,axis=1)))))
  clock_report=dict(mesh_collider=mesh_collider,maximum_error=max(x['maximum_vertex_error'] for x in clocks),minimum_quaternion_dot=min([float(np.dot(a,b)) for a,b in zip(quaternions,quaternions[1:])],default=None),frames=clocks)
@@ -78,7 +82,7 @@ def _solve(bpy,out,*,wind_strength,collisions,self_collision,diagnostic=False,re
  bpy.ops.object.effector_add(type='WIND',location=matrices[252].translation)
  wind=bpy.context.object;wind.name='MF363 physical breeze';wind.rotation_euler=Vector(wind_direction).to_track_quat('Z','Y').to_euler();wind.field.strength=wind_strength
  mod=cloth.modifiers.new('Actual moving-pole CLOTH363','CLOTH');s=mod.settings;s.quality=20;s.mass=.001;s.tension_stiffness=80;s.compression_stiffness=80;s.shear_stiffness=50;s.bending_stiffness=.18;s.air_damping=4;s.vertex_group_mass=pin.name;s.pin_stiffness=1
- mod.collision_settings.impulse_clamp=impulse_clamp;mod.collision_settings.collision_quality=12;mod.collision_settings.use_collision=collisions;mod.collision_settings.distance_min=.002;mod.collision_settings.use_self_collision=self_collision;mod.collision_settings.self_distance_min=.003;mod.collision_settings.vertex_group_object_collisions=attachment.name if reinforced else '';mod.point_cache.frame_start=230;mod.point_cache.frame_end=418
+ mod.collision_settings.impulse_clamp=impulse_clamp;mod.collision_settings.collision_quality=12;mod.collision_settings.use_collision=collisions;mod.collision_settings.distance_min=.002;mod.collision_settings.use_self_collision=self_collision;mod.collision_settings.self_distance_min=.003;mod.collision_settings.vertex_group_object_collisions=attachment.name if reinforced else '';mod.point_cache.frame_start=230;mod.point_cache.frame_end=final_frame
  edges=sorted({tuple(sorted((a,b))) for face in faces for a,b in zip(face,(*face[1:],face[0]))});ei=np.asarray(edges);rest=np.linalg.norm(points[ei[:,0]]-points[ei[:,1]],axis=1);solved=[];records=[]
  try:
   for f,goal in zip(frames,worldgoals):
@@ -109,14 +113,15 @@ def _solve(bpy,out,*,wind_strength,collisions,self_collision,diagnostic=False,re
    a=j/11*math.tau;p.co=(.0065+.0255*math.cos(a),.019*math.sin(a),z,1)
   ob=bpy.data.objects.new(curve.name,curve);scene.collection.objects.link(ob);ob.parent=shaft;ob.matrix_parent_inverse=Matrix.Identity(4);curve.materials.append(material);ties.append(ob.name)
  np.savez_compressed(out/'flag363-cache.npz',frames=frames,local_points=np.asarray(solved),pole_matrices=np.asarray([matrices[f] for f in frames]),rest=points,faces=faces,pins=pins)
- provenance=dict(solver='Blender CLOTH',pole_matrix_sha256=hashlib.sha256(np.asarray([matrices[f] for f in frames],dtype='<f8').tobytes()).hexdigest(),fps=24,frames=[230,418],pins=pins,settings=dict(collider_rings=32,collider_vertices=len(cp),wind_direction=list(wind_direction),impulse_clamp=float(mod.collision_settings.impulse_clamp),shared_worldvertex_collider=mesh_collider,reinforced_hem=reinforced,attachment_excluded_vertices=len(excluded),collision_iterations=int(mod.collision_settings.collision_quality),pole_outer=float(pole.collision.thickness_outer),pole_inner=float(pole.collision.thickness_inner),tie_offset=.032,quality=int(s.quality),mass=float(s.mass),discrete_total_mass=float(s.mass)*len(points),tension=80,compression=80,shear=50,bending=.18,air_damping=4,wind_strength=3),solver_scene=temp.name,cache='flag363-cache.npz',final_render='Pole-local sampled shape cache, matching exact final-clock pole matrices; solver inputs and scene retained for editing. Any pole/action edit requires rebake; this cache is not reusable on changed motion.')
+ provenance=dict(solver='Blender CLOTH',pole_matrix_sha256=hashlib.sha256(np.asarray([matrices[f] for f in frames],dtype='<f8').tobytes()).hexdigest(),fps=24,frames=[230,final_frame],input_source_frames=[252,final_frame],pins=pins,settings=dict(collider_rings=32,collider_vertices=len(cp),wind_direction=list(wind_direction),impulse_clamp=float(mod.collision_settings.impulse_clamp),shared_worldvertex_collider=mesh_collider,reinforced_hem=reinforced,attachment_excluded_vertices=len(excluded),collision_iterations=int(mod.collision_settings.collision_quality),pole_outer=float(pole.collision.thickness_outer),pole_inner=float(pole.collision.thickness_inner),tie_offset=.032,quality=int(s.quality),mass=float(s.mass),discrete_total_mass=float(s.mass)*len(points),tension=80,compression=80,shear=50,bending=.18,air_damping=4,wind_strength=3),solver_scene=temp.name,cache='flag363-cache.npz',final_render='Pole-local sampled shape cache, matching exact final-clock pole matrices; solver inputs and scene retained for editing. Any pole/action edit requires rebake; this cache is not reusable on changed motion.')
  text=bpy.data.texts.new('MF363 cloth provenance DATA.json');text.write(json.dumps(provenance,indent=2));scene['flag363']=1;scene.frame_set(314);bpy.context.view_layer.update()
  report=dict(**provenance,records=records,ties=ties,free_tip_local_span=np.ptp(np.asarray(solved)[:,-1],axis=0).tolist(),scope='Actual solver/cache and pins proof; intended-framing cloth silhouette, face/pole clearance and full-speed Director judgment remain required.')
  (out/'flag363.json').write_text(json.dumps(report,indent=2)+'\n');return report
 
 
-def run(bpy,out):
- return _solve(bpy,out,wind_strength=3.,collisions=True,self_collision=True,reinforced=False,mesh_collider=True)
+def run(bpy,out,*,final_frame=418):
+ clock_frames(final_frame)
+ return _solve(bpy,out,wind_strength=3.,collisions=True,self_collision=True,reinforced=False,mesh_collider=True,final_frame=final_frame)
 
 def control(bpy,out):
  reports=[]

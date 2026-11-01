@@ -18,12 +18,22 @@ _ACTIVE = {}
 BLENDER_BIN = '/Applications/Blender.app/Contents/MacOS/Blender'
 
 
-def timeout_limit(recipe):
-    """370: finite39-frame contact cache only; every other operation keeps600s."""
+def timeout_limit(recipe, *, task=None, unit=None):
+    """370 cache and task-scoped463 review renders; all other calls keep600s."""
     if (isinstance(recipe, dict) and recipe.get('operation') == 'nihang_patch'
             and recipe.get('edits') == [dict(kind='mounted_padcontact369',
                                             target='fitted saddle blanket292', mode='envelope')]):
         return 1200
+    if (task == 'sikh335-supporting-appearance'
+            and unit in {'plant463','rein463','hoist463','transfer463','flag463','finish463'}
+            and isinstance(recipe, dict) and recipe.get('operation') == 'nihang_frames'
+            and recipe.get('view') in {'leader_left_chain434','leader_left_chain434_reverse',
+                'rein441_R_chain','rein441_R_reverse_chain','leader_fullrear455',
+                'flag363','flag363_reverse','shot425_leader'}
+            and recipe.get('width') == 432 and recipe.get('height') in {432,768}
+            and recipe.get('samples') == 4 and isinstance(recipe.get('frames'),list)
+            and 1 <= len(recipe['frames']) <= 16):
+        return 1200  # Local fixed-profile review frames; no grant/retry/spend change.
     return 600
 
 
@@ -165,7 +175,7 @@ class Bridge:
                 require('render' in state['routing']['request']['operations'], 'UNROUTED_RENDER')
         else:
             require(not steps[step].get('native_recipe'), 'NATIVE_RECIPE_REQUIRED')
-        require(timeout <= timeout_limit(recipe_data), 'NATIVE_TIMEOUT_BOUND')
+        require(timeout <= timeout_limit(recipe_data, task=task, unit=state.get('brief',{}).get('work_unit',{}).get('id')), 'NATIVE_TIMEOUT_BOUND')
         previous = self.runs(state)
         from . import production_governance as gov
         with closing(self.c.connect()) as con:
@@ -377,10 +387,13 @@ class Bridge:
                 require(sub.get('proof_kind') in verdict.get('proof_kinds397',[]), 'SUBPROOF_KIND397')
                 child_conditions = pc.child_proof(state['brief']['production_contract397'],
                                                   sub['criteria'], sub['proof_kind'],state['brief']['references'])
+                from .outcome_review463 import proof_conditions
+                outcome_conditions = proof_conditions(state['brief'], sub['criteria'], sub)
                 gov.record_proof(self.c.root,con,state,'subproof:'+run['id']+':'+str(index),
                     dict(id=run['id']+':'+str(index),task=task,cycle=state['cycle'],feature=sub['feature'],
                          validated_contract=pk.digest(state['brief']['production_contract397']),
-                         conditions=dict(sub['conditions'],proof_kind=sub['proof_kind'], **child_conditions),
+                         conditions=dict(sub['conditions'],proof_kind=sub['proof_kind'],
+                                         **child_conditions, **outcome_conditions),
                          evidence={**proof_artifacts,'source_native':run['parent'],
                                    **{k:e['binding'] for k,e in sub['evidence'].items()}}))
         return verdict

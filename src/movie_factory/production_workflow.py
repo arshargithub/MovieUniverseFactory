@@ -785,6 +785,8 @@ class Controller:
             retro.fresh(con,state)
             require(state['route'] == 'production', 'WRONG_ROUTE')
             require(not con.execute('SELECT 1 FROM heavy_job WHERE task=?', (task,)).fetchone(), 'JOB_STILL_ACTIVE')
+            from . import outcome_review463 as outcome
+            outcome.reconcile(self.root, state.get('brief', {}), brief, decision)
             validate_brief(self.root, brief, state['route'], state.get('mode', 'offline'))
             # Direction and its reviewed knowledge packet may change together.
             # Serial reground+revise used two correction slots and could not
@@ -1175,6 +1177,8 @@ class Controller:
                 for proposal in proposals:
                     if proposal.get('status') == 'AWAITING_DIRECTOR_AV':
                         validate_queue(self.root, proposal)
+                        from . import outcome_review463 as outcome
+                        outcome.handoff(self.root, state['brief'], proposal)
                 director_av=director_av or any(x.get('status')=='AWAITING_DIRECTOR_AV' and
                     not x.get('open_visible_defects',[]) and x.get('candidate') for x in proposals)
             else:

@@ -551,6 +551,22 @@ def dependencies(bpy, root):
             'not arbitrary node paths or complete simulation-cache closure'}
 
 
+def snapshot_frame463(recipe, loaded_frame, prepared_end=None):
+    """Snapshot read-only463 sources at their loaded baseline, not a picture time.
+
+    Requested frame/view/image content is unchanged. Legacy sources retain their
+    existing behavior. A scoped cache cannot silently support later pictures.
+    """
+    if prepared_end is None or recipe['operation']!='nihang_frames':
+        return recipe['frame']
+    if prepared_end!=391 or not 252<=loaded_frame<=prepared_end:
+        raise ValueError('FLAG463_SOURCE_CLOCK')
+    frames=recipe.get('frames',[recipe['frame']])
+    if any(not 252<=f<=prepared_end for f in frames):
+        raise ValueError('FLAG463_PICTURE_OUTSIDE_PREPARED_CLOCK')
+    return loaded_frame
+
+
 def run(out, job):
     import bpy
     recipe = validate(job['recipe'])
@@ -559,7 +575,9 @@ def run(out, job):
     if parent == (out / 'scene.blend').resolve() or not parent.is_relative_to(root):
         raise ValueError('NIHANG_PARENT_BOUNDARY')
     bpy.ops.wm.open_mainfile(filepath=str(parent), load_ui=False, use_scripts=False)
-    state = selected_state(bpy, recipe['frame'])
+    source_scene=bpy.context.scene
+    prepared=source_scene.get('flag463_valid_end') if source_scene.get('flag463_refreshed')==1 else None
+    state = selected_state(bpy, snapshot_frame463(recipe,source_scene.frame_current,prepared))
     diagnostics = script_diagnostics(bpy)
     (out / 'script-diagnostics.json').write_text(json.dumps(diagnostics, indent=2) + '\n')
     if diagnostics['blocked_drivers']:

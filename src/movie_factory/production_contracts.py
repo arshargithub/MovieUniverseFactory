@@ -92,6 +92,12 @@ def validate(root, brief, steps=None, *, required=False):
     d = brief.get('production_contract397')
     need(d is not None or not required, 'STAGE_CONTRACT_REQUIRED')
     if d is None: return None
+    from . import outcome_review463 as outcome
+    outcome.contract(root, brief)
+    for proof in d.get('input_proofs', []):
+        if proof.get('requires_outcome_claims463'):
+            outcome.compatible_proof(brief, proof.get('conditions', {}),
+                                     proof['requires_outcome_claims463'])
     from .failure_recovery438 import validate_policy
     validate_policy(root, brief)
     need(d.get('version') == 1 and text(d.get('family')) and text(d.get('capability')),
@@ -221,6 +227,13 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CAUSAL_EXPORT_IS_TRANSPORT_ONLY')
     elif kinds == {'mounted_rein_transition454_repair'}:
         need(op['class']=='integration' and set(op['requires'])=={'target_form'} and op['produces']==['transport'], 'REPAIR454_QUALIFIED_STATIC_SOURCE_REQUIRED')
+    elif kinds == {'mounted_arms463'}:
+        phase=recipe['edits'][0]['phase']
+        need(state['brief'].get('outcome_review463'), 'ARMS463_PAIRED_OUTCOME_REQUIRED')
+        if phase=='transfer':
+            need(op['class']=='integration' and set(op['requires'])=={'target_form'} and op['produces']==['transport'], 'ARMS463_TARGET_BEFORE_TRANSFER')
+        else:
+            need(op['class']=='target' and set(op['requires'])<= {'transport','target_form'} and op['produces']==['transport'], 'ARMS463_TARGET_NOT_ART_PROOF')
     elif kinds == {'mounted_lift457'}:
         phase=recipe['edits'][0]['phase']
         need(op['produces']==['transport'], 'LIFT457_NOT_ART_PASS')
@@ -322,6 +335,8 @@ def native_review(state, step, run, verdict):
 def review(root, brief, candidate, result, *, subset=None):
     d = brief.get('production_contract397')
     if d is None: return [], [], []
+    from . import outcome_review463 as outcome
+    outcome.review(root, brief, candidate, result, subset=subset)
     criteria = rc.unique(d['criteria'])
     if subset is not None: criteria = {k: criteria[k] for k in subset}
     checks = rc.unique(result.get('contract_checks397', []))
