@@ -4,6 +4,7 @@ from pathlib import Path
 import numpy as np
 KIND='mounted_spear455_inspect'
 SOURCE_SHA='2c13e374d62919a70bde9bc9e9cba2da301094d70bb1a5a4570e5bff1a1daafa'
+CURRENT455_SHA='e4fe22fe7eafb28cb78200dab5806eda899905a84b3d67c9493614e03516ca78'
 FRAMES=tuple(range(252,392))
 
 def validate(e):
@@ -35,7 +36,7 @@ def feasibility(row,offset):
 
 def run(bpy,out,e):
     validate(e);failure=load('nihang_spear436').failure_tools();context=failure.native_context(out,__file__)
-    if context['source']['sha256']!=SOURCE_SHA:raise ValueError('SPEAR455_WRONG_SOURCE')
+    if context['source']['sha256'] not in {SOURCE_SHA,CURRENT455_SHA}:raise ValueError('SPEAR455_WRONG_SOURCE')
     scene=load('nihang_support').select_production_scene(bpy);rig=bpy.data.objects['MF coherent Nihang rig'];horse=bpy.data.objects['horse.rig'];pole=bpy.data.objects['LEADER spear world contact owner'];shaft=bpy.data.objects['leader spear shaft'];saved=scene.frame_current
     if saved!=333:raise ValueError('SPEAR455_SOURCE_CLOCK')
     from mathutils import Vector
@@ -47,7 +48,9 @@ def run(bpy,out,e):
         report['rig_scale_singular_values']=np.linalg.svd(np.asarray(rig.matrix_world)[:3,:3],compute_uv=False).tolist()
         for f in FRAMES:
             scene.frame_set(f);bpy.context.view_layer.update();get=lambda n:list(rig.pose.bones[n].matrix.translation);axis_world=(pole.matrix_world.to_3x3()@Vector((0,0,1))).normalized();axis_rig=rig.matrix_world.inverted().to_3x3()@axis_world
-            row=dict(frame=f,shoulder=get('upperarm01.L'),elbow=get('lowerarm01.L'),wrist=get('wrist.L'),axis_rig_per_world_m=list(axis_rig),pole_world=[list(r) for r in pole.matrix_world],rig_world=[list(r) for r in rig.matrix_world],hand_matrix=[list(r) for r in rig.pose.bones['wrist.L'].matrix]);row['source_angle']=angle_degrees(row['shoulder'],row['elbow'],row['wrist']);report['rows'].append(row)
+            row=dict(frame=f,shoulder=get('upperarm01.L'),elbow=get('lowerarm01.L'),wrist=get('wrist.L'),axis_rig_per_world_m=list(axis_rig),pole_world=[list(r) for r in pole.matrix_world],rig_world=[list(r) for r in rig.matrix_world],hand_matrix=[list(r) for r in rig.pose.bones['wrist.L'].matrix]);row['source_angle']=angle_degrees(row['shoulder'],row['elbow'],row['wrist'])
+            row['arms457']={n:dict(matrix=[list(r) for r in rig.pose.bones[n].matrix],head=list(rig.pose.bones[n].head),tail=list(rig.pose.bones[n].tail),rest=[list(r) for r in rig.data.bones[n].matrix_local]) for n in rig.data.bones.keys() if n.startswith(('upperarm','lowerarm','wrist','finger','metacarpal'))}
+            report['rows'].append(row)
         report['candidates']=[]
         for f in [333,343]:
             row=next(x for x in report['rows'] if x['frame']==f)

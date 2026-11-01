@@ -221,6 +221,21 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CAUSAL_EXPORT_IS_TRANSPORT_ONLY')
     elif kinds == {'mounted_rein_transition454_repair'}:
         need(op['class']=='integration' and set(op['requires'])=={'target_form'} and op['produces']==['transport'], 'REPAIR454_QUALIFIED_STATIC_SOURCE_REQUIRED')
+    elif kinds == {'mounted_lift457'}:
+        phase=recipe['edits'][0]['phase']
+        need(op['produces']==['transport'], 'LIFT457_NOT_ART_PASS')
+        if phase=='transfer':
+            need(op['class']=='integration' and set(op['requires'])=={'target_form'}, 'LIFT457_FORM_BEFORE_TRANSFER')
+        else:
+            need(op['class']=='target' and set(op['requires'])=={'pose_form'}, 'LIFT457_RETAINED_WRIST_POSE_REQUIRED')
+    elif kinds == {'mounted_flag457_refresh'}:
+        need(op['class']=='integration' and set(op['requires'])=={'pose_form'} and op['produces']==['transport'], 'FLAG457_POSE_BEFORE_CLOTH')
+    elif kinds == {'mounted_wrist457'}:
+        phase=recipe['edits'][0]['phase']
+        if phase=='transfer':
+            need(op['class']=='integration' and set(op['requires'])=={'target_form'} and op['produces']==['transport'], 'WRIST457_FORM_BEFORE_TRANSFER')
+        else:
+            need(op['class']=='target' and set(op['requires'])<= {'transport'} and op['produces']==['transport'], 'WRIST457_STATIC_ONLY_TARGET')
     elif kinds == {'mounted_flag455_refresh'}:
         need(op['class']=='integration' and set(op['requires'])=={'pose_form'} and op['produces']==['transport'], 'FLAG455_QUALIFIED_POSE_BEFORE_REFRESH')
     elif kinds == {'mounted_spear455_station'}:
