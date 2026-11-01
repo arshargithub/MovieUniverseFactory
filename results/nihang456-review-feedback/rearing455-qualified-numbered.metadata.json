@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/nihang456-review-feedback/qualified-action455.mp4",
+    "sha256": "fbc98885864d10919eb8b156729428952d833fef0a27ece3bfb5d61580317d52"
+  },
+  "frame_map": {
+    "path": "results/nihang456-review-feedback/qualified-action-map.json",
+    "sha256": "9fa43c2088737966a8467ceaca6c0ecc75d6aa2793d7530735b6b19076bdceff"
+  },
+  "candidate": {
+    "path": "results/nihang456-review-feedback/rearing455-qualified-numbered.mp4",
+    "sha256": "fad89d441631353a170a73a619cb2c5ac0ad588f792b65681deae4a605a46ded"
+  },
+  "clip_id": "NIHANG-REAR",
+  "revision": "arm455",
+  "status": "WRIST-ARM-OPEN",
+  "fps": "24",
+  "frame_count": 92,
+  "picture_size": [
+    432,
+    768
+  ],
+  "gutter_pixels": 64,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 91,
+      "offset": 276,
+      "source_id": ".runtime/factory-native/leader455-c381-arm-flag455/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "visual_label_evidence": "results/nihang456-review-feedback/qualified-metadata-check.jpg",
+  "visual_label_observation": "Decoded clip0/source276/time0, clip38/source314/time1.583s and clip91/source367/time3.792s checked; legible three-line gutter outside picture; source mapping correct."
+}

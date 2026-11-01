@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/nihang455-spear-arm/final/rearing-current-hands-arm455.mp4",
+    "sha256": "c3d603ac94623aae3f4bd44c727573b29ce934403d18b3ba2188f3a1c156a52e"
+  },
+  "frame_map": {
+    "path": "results/nihang455-spear-arm/final/native-frame-index455.json",
+    "sha256": "a33a5f9500e671646d32bae840d197a33035896a14d38ac2cfb071bb9e950027"
+  },
+  "candidate": {
+    "path": "results/nihang456-review-feedback/rearing455-numbered.mp4",
+    "sha256": "e92f51fb009b2cfda888e0089df1ec2e537556d088ed19218c23d2871d510a1f"
+  },
+  "clip_id": "NIHANG-REAR",
+  "revision": "arm455",
+  "status": "KNOWN-ISSUES",
+  "fps": "24",
+  "frame_count": 140,
+  "picture_size": [
+    432,
+    768
+  ],
+  "gutter_pixels": 64,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 139,
+      "offset": 252,
+      "source_id": ".runtime/factory-native/leader455-c381-arm-flag455/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "visual_label_evidence": "results/nihang456-review-feedback/metadata-check.jpg",
+  "visual_label_observation": "Viewed decoded clip0/source252/time0, clip24/source276/time1.000s and clip139/source391/time5.792s. All three metadata lines legible below unchanged picture; clean input unchanged."
+}

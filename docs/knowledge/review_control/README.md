@@ -1,5 +1,10 @@
 # Scoped review control — exchange307
 
+**Current456 review export rule:** every Director-review video, including progress
+and failure audits, carries frame numbers and technical metadata. Follow
+[Director-review video metadata](../DIRECTOR_REVIEW_METADATA_456.md). Keep clean
+masters; new438 video handoffs require a verified, bound annotated derivative.
+
 This is a local admission boundary, not an automated art critic or a replacement
 for the existing knowledge bridge. [307 results](../../../results/review307/REVIEW.md).
 The current Sikh305 candidate is **blocked**, not ready for Director review.

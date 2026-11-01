@@ -3197,6 +3197,32 @@
       "engineering_cost_usd": null,
       "exact_net_work_seconds": null,
       "experiment_provider_calls": 0
+    },
+    {
+      "event_id": "director456-motion-review-escape",
+      "event_type": "engineering_outcome",
+      "recorded_date": "2026-11-01",
+      "reported_model": null,
+      "reported_reasoning_effort": null,
+      "runtime_verified": false,
+      "policy_default": "Sol6.1High; no model escalation or separate runtime call.",
+      "scope": "Director456feedback on455boundary/wrist/lockedelbow; reviewmetadata export/enforcement and read-only diagnosis.",
+      "failure_class": [
+        "newly_exposed_boundary",
+        "phase_locked_articulation",
+        "wrist_chain_review_omission"
+      ],
+      "outcome": "Directorrejects455performance. 275\u2192276sourcepole jump0.0997m; airborne/command elbow locked90degrees314..367.380/381poseproofsinvalidated,379staticretained. Numbered clean-picture derivatives decode;83tests PASS, not art qualification. No native corrections;385ceiling reached; pending10cyclegrant.",
+      "evidence": [
+        "results/nihang456-review-feedback/CURRENT.json",
+        "results/nihang456-review-feedback/motion-diagnosis.json",
+        "docs/knowledge/DIRECTOR_REVIEW_METADATA_456.md"
+      ],
+      "implementation_commits": [],
+      "engineering_subscription_usage": null,
+      "engineering_cost_usd": null,
+      "exact_net_work_seconds": null,
+      "experiment_provider_calls": 0
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",

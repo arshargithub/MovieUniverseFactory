@@ -1,0 +1,68 @@
+{
+  "status": "KNOWN_FAILURES_RECORDED_METADATA_COMPLETE_NATIVE_GRANT_PENDING",
+  "authority": {
+    "path": "results/nihang456-review-feedback/DIRECTOR.md",
+    "sha256": "72617f4c2422c18140b737ffcc7f946ec6863c31a0306ed5ae09da0cfc7e2c42"
+  },
+  "defects": [
+    {
+      "id": "D456-boundary",
+      "status": "CONFIRMED",
+      "frames": [
+        275,
+        276
+      ],
+      "disposition": "Review-export range now starts at qualified276standing; original failed fullrange retained. No accepted horse edits or retiming. Actual movie editorial425294..367unchanged."
+    },
+    {
+      "id": "D456-rein-wrist",
+      "status": "OPEN",
+      "cause": "Hand/contact-only review omitted wrist-to-forearm alignment; preserved localform does not qualify chain anatomy."
+    },
+    {
+      "id": "D456-locked-elbow",
+      "status": "CONFIRMED_OPEN",
+      "frames": [
+        314,
+        367
+      ],
+      "cause": "Constant shaft station plus inherited shoulder/prop trajectories yields effectively90degree elbow throughout phase; wholeclip range and static343proof missed phase rigidity."
+    }
+  ],
+  "corrections_executed": "Deterministic metadata export and correct qualified review range only; no native edits/renders.",
+  "pending_authority": {
+    "task": "sikh335-supporting-appearance",
+    "cycle": 385,
+    "max_corrections": 385,
+    "requested_additional": 10,
+    "governance_residual_allocation": 1,
+    "residual_note": "Residual allocation cannot override original385ceiling or authorize cycle386."
+  },
+  "next": {
+    "order": [
+      "right wrist/forearm/contact proof",
+      "coordinated spear-arm movement proof",
+      "dependent flag and full action integration"
+    ],
+    "frozen": [
+      "accepted horse/action",
+      "approved tail",
+      "body anatomy",
+      "camera",
+      "environment",
+      "music/mix",
+      "local fingerform except demonstrated contact necessity"
+    ],
+    "method_assumptions_reopened": [
+      "shaft/grip path may need change for natural elbow movement; preserve ground slam and command landmarks, not incidental frozen pole path"
+    ],
+    "exit": "Continuous action, no wrist kink, phase-appropriate elbow/forearm/shoulder contributions and correct grip; frame-boundary/skin/contact controls, actual view/reverse and fresh dependent cloth before DirectorAV."
+  },
+  "proof_invalidations": [
+    "leader455-c380-arm-pose455:0",
+    "leader455-c381-arm-integration455:0"
+  ],
+  "retained": "Static343supported bend proof379 and numeric preservation/flag guard history retained; no new artistic approval.",
+  "policy": "docs/knowledge/DIRECTOR_REVIEW_METADATA_456.md",
+  "tests": "83focused regression tests PASS; real140and92frame metadata exports decode and visible labels checked; no AVquality claim."
+}
