@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "guard": "SPEAR469_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "horse": 0,
+    "segments": 1e-05,
+    "local_hand": 1e-05,
+    "grasp": 1e-05,
+    "outside": 1e-05,
+    "reins": 1e-05,
+    "flag_actor": 0,
+    "flag_horse": 0,
+    "flag_pole": 0,
+    "new_cache": 0,
+    "pins": 0.006,
+    "stretch": 1.7
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_spear469.py",
+    "sha256": "07b4c836e468a9d80c54e0a9f2dda0d74bd2115028c8f7c9c52b53c767d71f46"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "0cd6c4df45ecbc9009ffab4724aab3ae9a7f5ef781aa50131c569f5f0d122318"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/spear469-handler-tests/stdout.log",
+    "sha256": "84caf03da206fe8ec460ada10e4d1c65def39212320d0756a761e16b9120fe54"
+  },
+  "checks": {
+    "closed_payload": true,
+    "exact_source": true,
+    "frozen_right_horse": true,
+    "original_flag_solver_limits": true,
+    "no_art_self_qualification": true
+  },
+  "scope": "Reviewed code/tests only; actual native guards/images still required."
+}

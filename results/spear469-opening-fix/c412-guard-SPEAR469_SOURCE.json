@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "guard": "SPEAR469_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_spear469.py",
+    "sha256": "944f4c7707e40c4f1dd0e1d7a3adc75615c107f96701aa2ff874b941e5d54bc6"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "0cd6c4df45ecbc9009ffab4724aab3ae9a7f5ef781aa50131c569f5f0d122318"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/spear469-B-tests/stdout.log",
+    "sha256": "469d476200163289603f1eed36b696b4ab56f470ed9438311afa797b8ae4d934"
+  },
+  "checks": {
+    "closed_payload": true,
+    "exact_source": true,
+    "frozen_right_horse": true,
+    "original_flag_solver_limits": true,
+    "no_art_self_qualification": true
+  },
+  "scope": "Reviewed code/tests only; actual native guards/images still required."
+}

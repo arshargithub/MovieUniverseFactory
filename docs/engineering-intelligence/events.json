@@ -3294,6 +3294,24 @@
       ],
       "implementation_tests": "124passed; no audiovisual qualification",
       "usage_tokens": null
+    },
+    {
+      "event_id": "director469-spear-opening-internal-failure",
+      "event_type": "engineering_outcome",
+      "recorded_date": "2026-11-02",
+      "reported_model": null,
+      "reported_reasoning_effort": null,
+      "runtime_verified": false,
+      "policy_default": "Sol6.1High; no separate LLM/provider calls or escalation.",
+      "scope": "Opening spear carry correction within existing five slots.410planning repair;411native candidate rejected internally;412fixed alternative prepared but blocked.",
+      "outcome": "Corrected timing alone retained raised/outward starting carry. No review-ready clip. Historical feature stop enforced; exact one-cycle exception proposed with three slots remaining.",
+      "implementation_tests": "72focused tests pass; Bhandler not native-validated. No AV qualification.",
+      "evidence": [
+        "results/spear469-opening-fix/RETRO469.json",
+        "results/spear469-opening-fix/C411_REJECTION.json",
+        "results/spear469-opening-fix/STOP_STATE.json"
+      ],
+      "usage_tokens": null
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",
