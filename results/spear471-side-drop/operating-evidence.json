@@ -1,0 +1,127 @@
+{
+  "events": [
+    {
+      "id": "spear471-director-reject412",
+      "utc": "2026-11-02T19:37:42.055189+00:00",
+      "action": "retrospective:outcome"
+    },
+    {
+      "id": "spear471-revise413",
+      "utc": "2026-11-02T19:39:39.675938+00:00",
+      "action": "revise"
+    },
+    {
+      "id": "spear471-c413-grounding",
+      "utc": "2026-11-02T19:39:59.185626+00:00",
+      "action": "submit:planner"
+    },
+    {
+      "id": "spear471-c413-deriving",
+      "utc": "2026-11-02T19:40:05.444605+00:00",
+      "action": "submit:planner"
+    },
+    {
+      "id": "spear471-c413-strategizing",
+      "utc": "2026-11-02T19:40:13.665071+00:00",
+      "action": "submit:planner"
+    },
+    {
+      "id": "spear471-c413-challenge",
+      "utc": "2026-11-02T19:40:22.310837+00:00",
+      "action": "submit:reviewer"
+    },
+    {
+      "id": "spear471-c413-__planning__-response",
+      "utc": "2026-11-02T19:40:22.904936+00:00",
+      "action": "retrospective:response"
+    },
+    {
+      "id": "spear471-c413-__planning__-admit",
+      "utc": "2026-11-02T19:40:27.977696+00:00",
+      "action": "retrospective:admit"
+    },
+    {
+      "id": "spear471-c413-__requirements__-response",
+      "utc": "2026-11-02T19:40:28.484888+00:00",
+      "action": "retrospective:response"
+    },
+    {
+      "id": "spear471-c413-__requirements__-admit",
+      "utc": "2026-11-02T19:40:34.371462+00:00",
+      "action": "retrospective:admit"
+    },
+    {
+      "id": "spear471-c413-director_av-response",
+      "utc": "2026-11-02T19:40:34.875723+00:00",
+      "action": "retrospective:response"
+    },
+    {
+      "id": "spear471-c413-director_av-admit",
+      "utc": "2026-11-02T19:40:39.743891+00:00",
+      "action": "retrospective:admit"
+    },
+    {
+      "id": "spear471-c413-geography-response",
+      "utc": "2026-11-02T19:40:40.266284+00:00",
+      "action": "retrospective:response"
+    },
+    {
+      "id": "spear471-c413-geography-admit",
+      "utc": "2026-11-02T19:40:44.924919+00:00",
+      "action": "retrospective:admit"
+    },
+    {
+      "id": "spear471-c413-leader-response",
+      "utc": "2026-11-02T19:40:45.583989+00:00",
+      "action": "retrospective:response"
+    },
+    {
+      "id": "spear471-c413-leader-admit",
+      "utc": "2026-11-02T19:40:50.259908+00:00",
+      "action": "retrospective:admit"
+    },
+    {
+      "id": "native-acquire:spear471-c413-inspect471",
+      "utc": "2026-11-02T19:41:17.473477+00:00",
+      "action": "job:acquire"
+    },
+    {
+      "id": "native-release:spear471-c413-inspect471",
+      "utc": "2026-11-02T19:41:25.651289+00:00",
+      "action": "job:release"
+    }
+  ],
+  "worker": {
+    "command": [
+      "/Applications/Blender.app/Contents/MacOS/Blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "7",
+      "--python",
+      "/Volumes/MovieFactorySSD/MovieUniverseFactory/src/movie_factory/adapters/blender/worker.py",
+      "--",
+      "--job",
+      "/Volumes/MovieFactorySSD/MovieUniverseFactory/.runtime/factory-native/spear471-c413-inspect471/job.json"
+    ],
+    "elapsed": 0.9445455000095535,
+    "environment_names": [
+      "BLENDER_USER_CONFIG",
+      "BLENDER_USER_DATAFILES",
+      "BLENDER_USER_SCRIPTS",
+      "HOME",
+      "LANG",
+      "LC_ALL",
+      "PATH",
+      "TMPDIR",
+      "XDG_CACHE_HOME"
+    ],
+    "error": "Worker did not produce status",
+    "exit_code": -11,
+    "isolation_mode": "trusted_structured_operations",
+    "ok": false,
+    "os_sandbox": false
+  },
+  "scope": "Exact event timestamps/worker envelope; no inferred pure render, tokens or Director idle. Approval wait begins after async question, no native job active."
+}

@@ -1,0 +1,4 @@
+#471/472 continuation
+Director rejects412plant, wants slower drop beside hip into ground strike then faster rear/hoist. Wrong303freeze removed.413has been reserved and admitted with same470remaining authority. Native attempt failed beforePython/scene load; no actual candidate or visible progress produced. Exact startup recovery approval pending via async question.
+50focused tests pass; trusted new closed handler/critical guards are not native/art qualification. Failed413retained, no refund. Max420/remaining6; three additional charges remain in reconciled470exception. Source scene412may be reused only for retained other domains, not accepted spear performance.
+Next: approved exact startup retry outside restricted environment, source proposal,303plant left/reverse/film FIRST, then continuous275..318paired with original450..505. Never return a static carry change as fixing trajectory/tempo.

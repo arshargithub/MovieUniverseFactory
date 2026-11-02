@@ -1,0 +1,28 @@
+{
+  "run_id": "spear471-c413-inspect471",
+  "cycle": 413,
+  "status": "VERIFIED_BEFORE_PYTHON_SCENE_LOAD",
+  "evidence": {
+    "runner": {
+      "path": ".runtime/factory-native/spear471-c413-inspect471/runner-status.json",
+      "sha256": "a4a23955e54e000f200f4b2121c3ab3395c22efaa391d000b50f76618e7dc836"
+    },
+    "job": {
+      "path": ".runtime/factory-native/spear471-c413-inspect471/job.json",
+      "sha256": "d4c303d3eff1bb6de06c92ba5cbacfbe05c5f006d816b37222acdf1da92db73c"
+    },
+    "stdout": {
+      "path": ".runtime/factory-native/spear471-c413-inspect471/stdout.log",
+      "sha256": "73aa2808a33e9d806e7855b264e4dfd054e08eb8df1e61cb6435765b68cde03a"
+    },
+    "crash": {
+      "path": ".runtime/factory-native/spear471-c413-inspect471/.worker_runtime/temp/blender.crash.txt",
+      "sha256": "84d5da80f018a13d4f6c8f67dcfb2b11933421921a334659cca7d0a9bdbdd10d"
+    }
+  },
+  "no_artistic_candidate": true,
+  "reason": "Same known Metal/WM_init native startup crash; no handler execution or pose changes.",
+  "technical_recoveries": 4,
+  "old_authority": "results/nihang454-native-resume/startup-allowance.json",
+  "scope": "Pending one exact413startup recovery; old367approval expired on departure from exact recipe set. No retry authorized by this receipt."
+}

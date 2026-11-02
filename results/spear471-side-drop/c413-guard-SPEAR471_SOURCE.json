@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "guard": "SPEAR471_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_spear471.py",
+    "sha256": "d5a0239179aee11a0db4790664e734da9c3566399233353bb3b4ce0ef0528a99"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "5117349c0c3c748a3815c5b3f682ed3d539cd220d6cbb9dfbb4cc7e3dfbe4443"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/spear471-final-handler-tests/stdout.log",
+    "sha256": "3b5960f73f508ce0ee733a8205fb1870d1a7a6ffa0e6438ab1b03bef1167ac87"
+  },
+  "checks": {
+    "closed_payload": true,
+    "exact_source": true,
+    "actual_hand_side_ground": true,
+    "frozen_right_horse": true,
+    "original_flag_solver_limits": true,
+    "no_art_self_qualification": true
+  },
+  "scope": "Reviewed code/math tests, native and motion not yet qualified."
+}

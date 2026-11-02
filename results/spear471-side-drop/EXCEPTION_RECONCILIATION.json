@@ -1,0 +1,67 @@
+{
+  "decision": "approve_governance_exception",
+  "task": "sikh335-supporting-appearance",
+  "human_source": {
+    "path": "results/spear471-side-drop/DIRECTOR.md",
+    "sha256": "3487619c9d93a702b2959d25207dbae5ca24cf5f30c8e1f6d963e0dd2a3d364a"
+  },
+  "prior_approval": {
+    "path": "results/spear470-continuation/DIRECTOR.md",
+    "sha256": "e253a431b70970e17a3c4dba99bd68144f40d1e6e793d91f848f62ae8c264706"
+  },
+  "timing": {
+    "path": "results/spear471-side-drop/TIMING472.md",
+    "sha256": "e13272c6648fccd737d31030ab688591e9bad04632fe47e7e4f8f11f00f37141"
+  },
+  "assignment": {
+    "node": "leader-finish429",
+    "limit": 4,
+    "acknowledges_retirement": true,
+    "operations": [
+      "construction",
+      "native_transport",
+      "key_pose_render",
+      "motion_preview",
+      "review"
+    ],
+    "recipes": [
+      "df7110e515733a22c184b587daa280a08f87e5812dd3732bd4c2097cdedcccb5",
+      "4020811acf4a00b43f8fd20e800d1b809d96fc700ec10d4d8db6e065ba8c89bb",
+      "e68ee204675748212f7bd91333794f6c6eb7009590ac6f710f943dc5df3f9381",
+      "43ab6867ff6d5cd7420dd281e3bd343506af9ec29dcf8a443ae647d353728e29",
+      "e122e440ea116e27b8d9a7893b2b2a917c88c747e5226f5ee5d31872d6eb72c8",
+      "f0277a1919bc90e66c8f3fb5047545065d79da218dd4f5ef55947b8206feab31",
+      "e87e545a4eae2b2dbcf84222abc13640e46923afb14b04f64eafcc73718d817c",
+      "c7d2d320aa44d28550cb60214f7bff90a7edd5137d46c67152dd069ce0a71484",
+      "09dcff9766fa2a1478c3fed61e47977e60492562d2aa1630521bfbef53f9eec2",
+      "4d0902a22958fcc1001ef43d9d066f096d3abb387effd15164858960201fb01d",
+      "5fdc7f62e6a4993fe7d6827717b59144858714fc647f500fe803fd3ab0840f15",
+      "9215e6336ee7e9208b36d9df3f9eed41a1b16a7683c0da949d83c9b6fddca6a3",
+      "20a60799d3acd7f175deb18e2c531f9bd57a4dfdb903c949b50bf4e9bfa031e9",
+      "4d04a0380260b546df66411ccd3c8794121bb75da12280a6ec13f786d593f86d"
+    ],
+    "new_variants": false,
+    "renew_automatically": false,
+    "scope": "471/472specific side-drop/tempo correction of rejected412, same four remaining470scoped cycles. Reconciles wrong agent303freeze; new exact fixed recipes; no increase/reset.",
+    "expiry": "Four remaining470charges or completed side-drop proof. No automatic variants/renewal.",
+    "evidence": {
+      "rejection": {
+        "path": "results/spear469-opening-fix/C411_REJECTION.json",
+        "sha256": "e38b8468b5413b5d58b21c11b57f5265a17fb7fdc89c944e79a475a00ee47b58"
+      },
+      "strategy": {
+        "path": "results/spear469-opening-fix/STRATEGY_B.md",
+        "sha256": "0985fc8635f268c8de7a817fb358d674a3bcf5a49b1fcdbfd8c502c361ee3cb6"
+      },
+      "handler": {
+        "path": "results/spear469-opening-fix/HANDLER_REVIEW_B.md",
+        "sha256": "cd7e402465c79410eff1bde5b8f46030fea27f512686ce9801514b005b0f06a3"
+      },
+      "tests": {
+        "path": ".runtime/context-hygiene/runs/spear469-B-tests/stdout.log",
+        "sha256": "469d476200163289603f1eed36b696b4ab56f470ed9438311afa797b8ae4d934"
+      }
+    },
+    "reason": "Latest specific Director feedback corrects the ongoing spear task and supersedes mistaken303freeze; preserves original no-progress state and prior failures."
+  }
+}

@@ -1,0 +1,297 @@
+[
+  {
+    "id": "inspect471",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-inspect471-recipe.json",
+      "sha256": "6fc93d2f71902b54d3b5036eed34014e07f548a41c8ddc20ec279b6d95ac7476"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/spear469-c412-carry469/scene.blend",
+      "sha256": "7bb614b81720dbfa3d1ca3b3000d7421eb274f24215ed898f0cd147f79310ae0"
+    }
+  },
+  {
+    "id": "drop471",
+    "kind": "proof",
+    "depends_on": [
+      "inspect471"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-drop471-recipe.json",
+      "sha256": "94bf8fd8330c9adf00f068345d1bedd6b2827ff64f67f5b76b2f9d4d78d3530e"
+    }
+  },
+  {
+    "id": "plantL",
+    "kind": "proof",
+    "depends_on": [
+      "drop471"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-plantL-recipe.json",
+      "sha256": "b13e32aaa9b033b01bcd9991b2b353deefc35540099b15aff4bedfdcc0c6a80a"
+    }
+  },
+  {
+    "id": "plantLB",
+    "kind": "proof",
+    "depends_on": [
+      "drop471"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-plantLB-recipe.json",
+      "sha256": "16072d4544d28dab041a2f6ec2ac2c505949202ad6b70faf1e024ebae7c470af"
+    }
+  },
+  {
+    "id": "plantFilm",
+    "kind": "proof",
+    "depends_on": [
+      "drop471"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-plantFilm-recipe.json",
+      "sha256": "4e1ddc37dc1763f45b84173ea2e1218fdac3aca4dc25f6e0ebe838a9edfa7682"
+    }
+  },
+  {
+    "id": "phaseL",
+    "kind": "proof",
+    "depends_on": [
+      "drop471",
+      "plantL",
+      "plantLB",
+      "plantFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-phaseL-recipe.json",
+      "sha256": "9238f3d120a1b3d978b9ce176eeb4fc59183c4d3021e77d2b0b1554afa0bce19"
+    }
+  },
+  {
+    "id": "phaseLB",
+    "kind": "proof",
+    "depends_on": [
+      "drop471",
+      "plantL",
+      "plantLB",
+      "plantFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-phaseLB-recipe.json",
+      "sha256": "af0fd53134d618a416d2f335ec5abb945247e94b019e0972fa73d8198a2defcd"
+    }
+  },
+  {
+    "id": "phaseFilm",
+    "kind": "proof",
+    "depends_on": [
+      "drop471",
+      "plantL",
+      "plantLB",
+      "plantFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-phaseFilm-recipe.json",
+      "sha256": "09b87646972cdea4b05894162d026083f3d34eee0a449a9e1a30ae346b22bb82"
+    }
+  },
+  {
+    "id": "fullFilm0",
+    "kind": "proof",
+    "depends_on": [
+      "drop471",
+      "phaseL",
+      "phaseLB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-fullFilm0-recipe.json",
+      "sha256": "9e8af2392167d75a782c0a3d847707d93990a3d20ace8a14a41d68330bdd96da"
+    }
+  },
+  {
+    "id": "fullFilm1",
+    "kind": "proof",
+    "depends_on": [
+      "drop471",
+      "phaseL",
+      "phaseLB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-fullFilm1-recipe.json",
+      "sha256": "887c094adc5fe731bef42ffe28f747f589f618b8dd088e4d11c4bc33c951482a"
+    }
+  },
+  {
+    "id": "fullFilm2",
+    "kind": "proof",
+    "depends_on": [
+      "drop471",
+      "phaseL",
+      "phaseLB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-fullFilm2-recipe.json",
+      "sha256": "eb0005a056db7f5030437e082c2cb4b0e05cc58c55c356775c06edbb7e2553b5"
+    }
+  },
+  {
+    "id": "fullSide0",
+    "kind": "proof",
+    "depends_on": [
+      "drop471",
+      "phaseL",
+      "phaseLB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-fullSide0-recipe.json",
+      "sha256": "94b49f4a0884ad6e76b20911c9c982ef08d5e32bcab4b2c09f12f105fc0adf3b"
+    }
+  },
+  {
+    "id": "fullSide1",
+    "kind": "proof",
+    "depends_on": [
+      "drop471",
+      "phaseL",
+      "phaseLB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-fullSide1-recipe.json",
+      "sha256": "faf3f3cd06ea263bf431aaf8ca5fa1b16a1919e62ed8a8169f4a8a6e48bdc97f"
+    }
+  },
+  {
+    "id": "fullSide2",
+    "kind": "proof",
+    "depends_on": [
+      "drop471",
+      "phaseL",
+      "phaseLB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+    "native_recipe": {
+      "path": "results/spear471-side-drop/c413-fullSide2-recipe.json",
+      "sha256": "2ce68d58febdc07ce4b827114b19b0be50ad1617843e6c26e22558732de80cb9"
+    }
+  }
+]

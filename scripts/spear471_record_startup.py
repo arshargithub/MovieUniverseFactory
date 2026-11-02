@@ -1,0 +1,9 @@
+"""Preserve startup failure and operating evidence; no retry or new authority."""
+import json,sqlite3
+from pathlib import Path
+from movie_factory import production_workflow as wf,production_knowledge as pk,native_startup_recovery as sr
+from movie_factory.native_admission import Bridge,engine_digest
+R=Path.cwd();D=R/'results/spear471-side-drop';T='sikh335-supporting-appearance';C=wf.Controller(R,'.runtime/factory-entry.sqlite3');s=C.state(T);run=Bridge(C).runs(s)['inspect471'];st=next(x for x in s['planning_artifacts']['STRATEGIZING']['steps'] if x['id']=='inspect471');ev=sr.verify(R,run,st,engine_digest());write=lambda p,x:p.write_text(json.dumps(x,indent=2)+'\n')
+write(D/'STARTUP_FAILURE.json',dict(run_id=run['id'],cycle=s['cycle'],status='VERIFIED_BEFORE_PYTHON_SCENE_LOAD',evidence=ev,no_artistic_candidate=True,reason='Same known Metal/WM_init native startup crash; no handler execution or pose changes.',technical_recoveries=s['technical_recoveries'],old_authority='results/nihang454-native-resume/startup-allowance.json',scope='Pending one exact413startup recovery; old367approval expired on departure from exact recipe set. No retry authorized by this receipt.'))
+con=sqlite3.connect('file:.runtime/factory-entry.sqlite3?mode=ro',uri=True);events=con.execute("SELECT event_id,utc,action FROM events WHERE task=? AND event_id LIKE '%spear471-%' ORDER BY seq",(T,)).fetchall();write(D/'operating-evidence.json',dict(events=[dict(id=i,utc=u,action=a) for i,u,a in events],worker=pk.read_json(R,'.runtime/factory-native/'+run['id']+'/runner-status.json'),scope='Exact event timestamps/worker envelope; no inferred pure render, tokens or Director idle. Approval wait begins after async question, no native job active.'))
+print('Startup-before-Python verified; failed413retained; no authored change, no retry.')
