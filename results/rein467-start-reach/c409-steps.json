@@ -1,0 +1,143 @@
+[
+  {
+    "id": "inspect467",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual296/303right/reverse/film openness versus408and original471/480; clearance zero, outside310+pose/reins guards and actual310/331cache controls before dense review.",
+    "native_recipe": {
+      "path": "results/rein467-start-reach/c409-inspect467-recipe.json",
+      "sha256": "3fa4b0548c30a2564b5c4ec5659b9c12bd4ae58d708b4a3193e5e527636ab9f4"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/rein466-c408-response466/scene.blend",
+      "sha256": "98f9e78f68a5bcabceab0ff32263a3fd9ce7f1e4b67130c409a715f7522dca75"
+    }
+  },
+  {
+    "id": "start467",
+    "kind": "proof",
+    "depends_on": [
+      "inspect467"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual296/303right/reverse/film openness versus408and original471/480; clearance zero, outside310+pose/reins guards and actual310/331cache controls before dense review.",
+    "native_recipe": {
+      "path": "results/rein467-start-reach/c409-start467-recipe.json",
+      "sha256": "48d7bd77ed9033edd9b4d0974a50235814f008f5bf8a9c15f12c72827ec32a51"
+    }
+  },
+  {
+    "id": "phaseR",
+    "kind": "proof",
+    "depends_on": [
+      "start467"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual296/303right/reverse/film openness versus408and original471/480; clearance zero, outside310+pose/reins guards and actual310/331cache controls before dense review.",
+    "native_recipe": {
+      "path": "results/rein467-start-reach/c409-phaseR-recipe.json",
+      "sha256": "29c6f796c9c046cbc5ebb18fa5a17badf7d0ca711095d6725601484cca72a25b"
+    }
+  },
+  {
+    "id": "phaseRB",
+    "kind": "proof",
+    "depends_on": [
+      "start467"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual296/303right/reverse/film openness versus408and original471/480; clearance zero, outside310+pose/reins guards and actual310/331cache controls before dense review.",
+    "native_recipe": {
+      "path": "results/rein467-start-reach/c409-phaseRB-recipe.json",
+      "sha256": "e45344c1c961c5cc7520e09c6d0bab3599a2402bc41e6e867c7225afd7ccebb0"
+    }
+  },
+  {
+    "id": "phaseFilm",
+    "kind": "proof",
+    "depends_on": [
+      "start467"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual296/303right/reverse/film openness versus408and original471/480; clearance zero, outside310+pose/reins guards and actual310/331cache controls before dense review.",
+    "native_recipe": {
+      "path": "results/rein467-start-reach/c409-phaseFilm-recipe.json",
+      "sha256": "783a22df510e4cdafed09ca3f7d6c099c70de2d5209dc8244b07188848ff3e05"
+    }
+  },
+  {
+    "id": "denseR",
+    "kind": "proof",
+    "depends_on": [
+      "start467",
+      "phaseR",
+      "phaseRB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual296/303right/reverse/film openness versus408and original471/480; clearance zero, outside310+pose/reins guards and actual310/331cache controls before dense review.",
+    "native_recipe": {
+      "path": "results/rein467-start-reach/c409-denseR-recipe.json",
+      "sha256": "dd573c16311320dda1f542d4767619b9abd0a59610d16d12f31970f296e79b5b"
+    }
+  },
+  {
+    "id": "denseFilm",
+    "kind": "proof",
+    "depends_on": [
+      "start467",
+      "phaseR",
+      "phaseRB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual296/303right/reverse/film openness versus408and original471/480; clearance zero, outside310+pose/reins guards and actual310/331cache controls before dense review.",
+    "native_recipe": {
+      "path": "results/rein467-start-reach/c409-denseFilm-recipe.json",
+      "sha256": "88d732229e71282bed858643f1acb7ef16c3c4b8835f7e25c2bb313f1968c2f2"
+    }
+  }
+]

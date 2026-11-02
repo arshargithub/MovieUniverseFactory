@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/rein467-start-reach/media/reference-v2-clean.mp4",
+    "sha256": "645584ba46ef38baf72377b73a5985ee19446dba32b5e665ea52ac7afbe2a3ed"
+  },
+  "frame_map": {
+    "path": "results/rein467-start-reach/media/reference-v2-map.json",
+    "sha256": "27a13b23e4463b08ce664c450af1ac3e51e550850bf4aaf075394645f39bf13b"
+  },
+  "candidate": {
+    "path": "results/rein467-start-reach/media/reference-v2-numbered.mp4",
+    "sha256": "9e405b8534cf7317eca1d74aa16cd94466ddd491659663ec68e42e20a4b4d598"
+  },
+  "clip_id": "Nihang ref",
+  "revision": "b",
+  "status": "REF 30fps crop",
+  "fps": "30",
+  "frame_count": 135,
+  "picture_size": [
+    400,
+    312
+  ],
+  "gutter_pixels": 64,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 44,
+      "offset": 471,
+      "source_id": "original-reference-b"
+    },
+    {
+      "first": 45,
+      "last": 89,
+      "offset": 426,
+      "source_id": "original-reference-b"
+    },
+    {
+      "first": 90,
+      "last": 134,
+      "offset": 381,
+      "source_id": "original-reference-b"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "label_inspection": [
+    {
+      "path": "results/rein467-start-reach/media/reference-v2-encoded0.png",
+      "sha256": "bed1775c278b179809923a6df3b4cff02805379f40dfaf657090e6632fdbd0e3"
+    },
+    {
+      "path": "results/rein467-start-reach/media/reference-v2-encoded67.png",
+      "sha256": "52a834108bc8486ffeaf44646a2be61c6819cea631b97d877123cffcca1b92e5"
+    },
+    {
+      "path": "results/rein467-start-reach/media/reference-v2-encoded134.png",
+      "sha256": "a3077eb4a5672237ae5e94cb1296100e3da7d0876453fbd6f6f83c5eb7795d24"
+    }
+  ],
+  "inspection_scope": "Actual decoded first/middle/last labels checked; frame/rate/readability only. No AV qualification."
+}

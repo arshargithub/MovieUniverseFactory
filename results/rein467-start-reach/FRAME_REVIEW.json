@@ -1,0 +1,112 @@
+{
+  "status": "NO_KNOWN_IN_SCOPE_IMAGE_BLOCKER",
+  "frames": [
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331
+  ],
+  "full_speed_motion": "AWAITING_DIRECTOR_AV",
+  "agent_checks": [
+    {
+      "region": "Initial support reach",
+      "observation": "Actual296/303right and reverse images visibly extend the initially folded elbow. All changed296..309images examined, including max-reach300: no180degree/hyperextended elbow or newly apparent skin/cuff discontinuity. Native initial elbow156.9vs408139.4; these are3Dmodel measures, not angles recovered from the reference.",
+      "comparison": "Original471/480shows open support; compare current/previous starting views and actual reference playback. Projection differs; exact elbow matching is not claimed."
+    },
+    {
+      "region": "Reach and contact",
+      "observation": "Both segment lengths and local hand form preserved. Actual296..337hand/horse query has zero consistent deep/ambiguous intersections. Reverse296/303/310and all36right/film images inspected; no new wrist-backfold/cuff separation/source-visible jump."
+    },
+    {
+      "region": "Late-state and reuse",
+      "observation": "All bones/horse/pole and rein points at/after310preserved within existing1e-5scope. New310/331film controls match the fixed camera and existing1RGB/64pixel control. Rdiagnostic camera differs at most4.77e-7and its pixels are not exact replay; late cached images retain actual408ownership. No release replay claim."
+    },
+    {
+      "region": "Reference and limits",
+      "observation": "Original video at30fps471..515is included beside24fpscandidate,3normal-speed loops each. Crop declared; no retiming or synthetic motion. Timings are not forced into phase identity. Spear/torso and full action remain unaccepted outside scope."
+    }
+  ],
+  "outside_scope": [
+    "Earlier277..295/later332..391interfaces not visually qualified.",
+    "Spear arm/torso/leader wardrobe/crowd remain unaccepted context.",
+    "No direct full-speed motion/audio or release approval."
+  ],
+  "evidence": [
+    {
+      "path": "results/rein467-start-reach/phaseR.jpg",
+      "sha256": "f612e30b94c823e6886330bad56b155be9268ba5827ed90a7792f52c6eda4b29"
+    },
+    {
+      "path": "results/rein467-start-reach/phaseRB.jpg",
+      "sha256": "8424901b0b2782b52005272282aa736f121079d3fef332b949edadb3bd1fd384"
+    },
+    {
+      "path": "results/rein467-start-reach/phaseFilm.jpg",
+      "sha256": "ac173de892b45c70b96595124931759b20d00f0942dc7e0a99e4f3b853e9bfd0"
+    },
+    {
+      "path": "results/rein467-start-reach/media/R-sheet0.jpg",
+      "sha256": "4af447c595e623a98c8ce85f8d17fb8ed4daa11483c933c8d971393594e85cbe"
+    },
+    {
+      "path": "results/rein467-start-reach/media/R-sheet1.jpg",
+      "sha256": "cd641841d5ff817266dc37c0540718b5d22aa8ee2d9f7f1d7bc262156e4ac4cc"
+    },
+    {
+      "path": "results/rein467-start-reach/media/R-sheet2.jpg",
+      "sha256": "4b316e7fbd81c619c9eb40acee27e7a007164a1547e3d40d3068704d9fc000c1"
+    },
+    {
+      "path": "results/rein467-start-reach/media/Film-sheet0.jpg",
+      "sha256": "a89d1a1dfe1264e16e477372ad600247c5d998c200e0d5355ff4319d6a5c36a6"
+    },
+    {
+      "path": "results/rein467-start-reach/media/Film-sheet1.jpg",
+      "sha256": "d0b588e592fe04991f5b715f51afbdcd4c75d6ed6a323f1761e498422bf5315e"
+    },
+    {
+      "path": "results/rein467-start-reach/media/Film-sheet2.jpg",
+      "sha256": "cf33abe83e72c31b4e26710f33076ca164266e6c2da007fee21922728e2dbd75"
+    },
+    {
+      "path": "results/rein467-start-reach/CACHE_CONTROLS.json",
+      "sha256": "698f260951dc77e00dd5f55e42918a88d9c40ce81d7c265e5a71b3b809e191f0"
+    },
+    {
+      "path": "results/rein467-start-reach/starting-comparison.jpg",
+      "sha256": "53ce9f987fa19dc4b62f05d974aa38f70acc8bb220d138146eded4db8bc6c28f"
+    }
+  ]
+}

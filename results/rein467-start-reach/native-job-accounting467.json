@@ -1,0 +1,94 @@
+{
+  "jobs": [
+    {
+      "id": "rein467-c409-inspect467",
+      "start": "2026-11-02T13:12:23.453667+00:00",
+      "end": "2026-11-02T13:12:54.538661+00:00",
+      "worker_elapsed_seconds": 19.919817875023,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/rein467-c409-inspect467/runner-status.json",
+        "sha256": "e7cd2c4f05d3d9323859d01685de82d41f8521b98b68cd634f9c26f48ed78a03"
+      },
+      "lease_elapsed_seconds": 31.084994077682495
+    },
+    {
+      "id": "rein467-c409-start467",
+      "start": "2026-11-02T13:14:11.352944+00:00",
+      "end": "2026-11-02T13:15:24.791276+00:00",
+      "worker_elapsed_seconds": 62.38870949999546,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/rein467-c409-start467/runner-status.json",
+        "sha256": "3a9f005f98474935a2223d036a8796999d0fc546e6f1848c9fa7e58a016aea3e"
+      },
+      "lease_elapsed_seconds": 73.43833208084106
+    },
+    {
+      "id": "rein467-c409-phaseR",
+      "start": "2026-11-02T13:16:10.372334+00:00",
+      "end": "2026-11-02T13:17:38.401883+00:00",
+      "worker_elapsed_seconds": 76.88707512500696,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/rein467-c409-phaseR/runner-status.json",
+        "sha256": "f90ade462fb10beec4670df7fb01eb2d107b0584447090bdb0a120c0263869bc"
+      },
+      "lease_elapsed_seconds": 88.02954888343811
+    },
+    {
+      "id": "rein467-c409-phaseRB",
+      "start": "2026-11-02T13:17:50.616825+00:00",
+      "end": "2026-11-02T13:18:58.130349+00:00",
+      "worker_elapsed_seconds": 56.143864375015255,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/rein467-c409-phaseRB/runner-status.json",
+        "sha256": "077312708fe08e02322326d635c9de309809b5fe51e4474a8dcf62075cfb3e1c"
+      },
+      "lease_elapsed_seconds": 67.51352381706238
+    },
+    {
+      "id": "rein467-c409-phaseFilm",
+      "start": "2026-11-02T13:19:10.537668+00:00",
+      "end": "2026-11-02T13:19:47.150548+00:00",
+      "worker_elapsed_seconds": 25.23173037500237,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/rein467-c409-phaseFilm/runner-status.json",
+        "sha256": "42f3a93a230b0efc1e9622202c4ddbea495262e4702d74716b7427f21aee07fd"
+      },
+      "lease_elapsed_seconds": 36.61287999153137
+    },
+    {
+      "id": "rein467-c409-denseR",
+      "start": "2026-11-02T13:21:07.189107+00:00",
+      "end": "2026-11-02T13:25:00.156474+00:00",
+      "worker_elapsed_seconds": 221.80659483300406,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/rein467-c409-denseR/runner-status.json",
+        "sha256": "67315f4ddbd4ca343770c8f50bc667ba26ed9a5be71ca07699b78f1fabe3306d"
+      },
+      "lease_elapsed_seconds": 232.9673671722412
+    },
+    {
+      "id": "rein467-c409-denseFilm",
+      "start": "2026-11-02T13:25:12.397694+00:00",
+      "end": "2026-11-02T13:26:32.918160+00:00",
+      "worker_elapsed_seconds": 69.10833950000233,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/rein467-c409-denseFilm/runner-status.json",
+        "sha256": "1eee67a6781e69d6d4fac3116906b5ef595c9bd91b4702ac802c2657e6bee8d0"
+      },
+      "lease_elapsed_seconds": 80.52046585083008
+    }
+  ],
+  "completed": 7,
+  "continuing": [],
+  "lease_sum_seconds": 610.1671118736267,
+  "lease_union_seconds": 610.1671118736267,
+  "worker_observed_sum_seconds": 531.4861315830494,
+  "scope": "Actual467jobs only. Initialplanningcapturegap; exact neteffort/tokens UNKNOWN. Canonical leases include review/admission/transport; not pure-render or CPU/GPU utilization. No inferred Director idle."
+}

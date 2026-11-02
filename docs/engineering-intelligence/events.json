@@ -3272,6 +3272,28 @@
       "implementation_tests": "122passed; structural/numeric tests do not establish natural performance.",
       "usage_tokens": null,
       "render_scope": "Actual canonical leases reported separately, not pure-render time."
+    },
+    {
+      "event_id": "director467-starting-reach-correction",
+      "event_type": "engineering_outcome",
+      "recorded_date": "2026-11-02",
+      "reported_model": null,
+      "reported_reasoning_effort": null,
+      "runtime_verified": false,
+      "policy_default": "Sol6.1High; no separate model calls/escalation/provider use.",
+      "scope": "One local initial-reach cycle409from408with preserved later source; original reference video accompanies latest cut.",
+      "outcome": "Initial elbow more open in actual native/images;156.9vs139.4degrees are model measures only. Contact/late-state guards pass. Reference30fpsandcandidate24fpskeep native speed. Performance remains Director-pending;five slots remain.",
+      "failure_class": [
+        "missed_starting_reference_pose_comparison"
+      ],
+      "evidence": [
+        "results/rein467-start-reach/DIRECTOR_FEEDBACK408.json",
+        "results/rein467-start-reach/FRAME_REVIEW.json",
+        "results/rein467-start-reach/PHASE_AV_QUEUE.json",
+        "results/rein467-start-reach/CACHE_CONTROLS.json"
+      ],
+      "implementation_tests": "124passed; no audiovisual qualification",
+      "usage_tokens": null
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",

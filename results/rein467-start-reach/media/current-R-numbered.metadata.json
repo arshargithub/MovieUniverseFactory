@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/rein467-start-reach/media/current-R-clean.mp4",
+    "sha256": "6f5a1734eeaa16cb329156102e8021d65fb8ad792fd932c01e0bf486c15fad82"
+  },
+  "frame_map": {
+    "path": "results/rein467-start-reach/media/current-R-map.json",
+    "sha256": "86c0785c830b5fd9c224c91d6ba1d2c7800ee7cd0ec2a3d8bdbb43ffe22fe883"
+  },
+  "candidate": {
+    "path": "results/rein467-start-reach/media/current-R-numbered.mp4",
+    "sha256": "21cb313f8826a60ddda5bd8392603c2fb8692d7011990d597e6b81da3a49103a"
+  },
+  "clip_id": "Nihang rein phase",
+  "revision": "409",
+  "status": "PROGRESS - AV PENDING",
+  "fps": "24",
+  "frame_count": 108,
+  "picture_size": [
+    432,
+    460
+  ],
+  "gutter_pixels": 64,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 14,
+      "offset": 296,
+      "source_id": ".runtime/factory-native/rein467-c409-start467/scene.blend"
+    },
+    {
+      "first": 15,
+      "last": 34,
+      "offset": 296,
+      "source_id": ".runtime/factory-native/rein466-c408-response466/scene.blend"
+    },
+    {
+      "first": 35,
+      "last": 35,
+      "offset": 296,
+      "source_id": ".runtime/factory-native/rein467-c409-start467/scene.blend"
+    },
+    {
+      "first": 36,
+      "last": 50,
+      "offset": 260,
+      "source_id": ".runtime/factory-native/rein467-c409-start467/scene.blend"
+    },
+    {
+      "first": 51,
+      "last": 70,
+      "offset": 260,
+      "source_id": ".runtime/factory-native/rein466-c408-response466/scene.blend"
+    },
+    {
+      "first": 71,
+      "last": 71,
+      "offset": 260,
+      "source_id": ".runtime/factory-native/rein467-c409-start467/scene.blend"
+    },
+    {
+      "first": 72,
+      "last": 86,
+      "offset": 224,
+      "source_id": ".runtime/factory-native/rein467-c409-start467/scene.blend"
+    },
+    {
+      "first": 87,
+      "last": 106,
+      "offset": 224,
+      "source_id": ".runtime/factory-native/rein466-c408-response466/scene.blend"
+    },
+    {
+      "first": 107,
+      "last": 107,
+      "offset": 224,
+      "source_id": ".runtime/factory-native/rein467-c409-start467/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "label_inspection": [
+    {
+      "path": "results/rein467-start-reach/media/current-R-encoded0.png",
+      "sha256": "c694ec9f5280cea0ceaaa1233ffc99134cc008856d49893a4c68c0a4273e5705"
+    },
+    {
+      "path": "results/rein467-start-reach/media/current-R-encoded54.png",
+      "sha256": "f43b2b70d3755c37f4aba250915ad8d1525773b37d960ba4a8266a0c35bc1a34"
+    },
+    {
+      "path": "results/rein467-start-reach/media/current-R-encoded107.png",
+      "sha256": "e1064c2c291a55019ff7ff09e1a781ccff4d80954e6a3b28aa28d72b1b23e574"
+    }
+  ],
+  "inspection_scope": "Actual decoded first/middle/last labels checked; frame/rate/readability only. No AV qualification."
+}

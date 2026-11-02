@@ -1,0 +1,306 @@
+{
+  "status": "SCOPED_REQUIREMENT_BINDINGS",
+  "scope": {
+    "allowed_domains": [
+      "Right shoulder/elbow/wrist task path and hand-end reins",
+      "Rigid local finger form and diagnostic source markers",
+      "Provisional right-arm boundary support276..391, no artistic qualification outside296..331"
+    ],
+    "appearance_proof": {
+      "interfaces": [
+        "Right shoulder/elbow/wrist/fist",
+        "Horse/bit/rein",
+        "Cuff/body",
+        "Phase entry/exit"
+      ],
+      "motion_source": {
+        "path": ".runtime/factory-native/rein466-c408-response466/scene.blend",
+        "sha256": "98f9e78f68a5bcabceab0ff32263a3fd9ce7f1e4b67130c409a715f7522dca75"
+      },
+      "poses": [
+        296,
+        303,
+        310,
+        314,
+        318,
+        324,
+        331
+      ],
+      "views": [
+        "rein441_R_chain",
+        "rein441_R_reverse_chain",
+        "leader_fullrear455"
+      ]
+    },
+    "boundaries": [
+      {
+        "consumer": "Whole left arm/grasp source then temporal transfer; both local hand forms preserved.",
+        "id": "grasp",
+        "state": [
+          "pose",
+          "velocity",
+          "contacts"
+        ]
+      },
+      {
+        "consumer": "Torso/shoulders/right support and accepted horse remain fixed; pole/flag must be explicitly revalidated if changed.",
+        "id": "body",
+        "state": [
+          "pose",
+          "velocity",
+          "contacts"
+        ]
+      },
+      {
+        "consumer": "Accepted horse/tail/camera/music unchanged.",
+        "id": "protected",
+        "state": [
+          "pose",
+          "velocity",
+          "contacts"
+        ]
+      }
+    ],
+    "calibration": {
+      "hand431": {
+        "observation": "Director431rejects exactimage. It remains negative, not agent-revalidated from same silhouette.",
+        "verdict": "FAIL"
+      },
+      "leader427": {
+        "observation": "Actual427comparison fails integrated appearance despite current facial detail; no texture-only fix or automatic control proof can close it.",
+        "verdict": "FAIL"
+      }
+    },
+    "causal_experiment": {
+      "discriminator": "Actual296/303right/reverse/film openness versus408and original471/480; clearance zero, outside310+pose/reins guards and actual310/331cache controls before dense review.",
+      "evidence": [
+        {
+          "path": "results/arms466-rein-response/DIRECTOR.md",
+          "sha256": "bf66d085988e3a8e3979f0e45891bb8fca3cb07e1a481868aa0fa159e007eefb"
+        },
+        {
+          "path": "results/arms466-rein-response/STRATEGY.md",
+          "sha256": "44bed420796490e3b6e0a7b165d61bb6d966c0a8e844d92ef251b9d29bd46f93"
+        },
+        {
+          "path": "results/workflow465-arm-rejection/AUDIT.md",
+          "sha256": "e39dbe055fd4d824f9dd5e2413edf1733a58106933e5d5667ae7947d3e665632"
+        }
+      ],
+      "failed_alternatives": [
+        "355clearance-only open claw",
+        "Retaining failed thumb base while adjusting thumb IP",
+        "366spear-template thumb aperture and generic left-chain evidence",
+        "Fixed wrist leaves62.32mmapexpenetration",
+        "391arm-chain views do not expose whole pennant; no flag art credit claimed."
+      ],
+      "failure_prediction": "Endpoint saturates or arm still behaves as fixed support despite smooth metrics.",
+      "failure_response": "Reject visible extension lock/contact or later drift; retain reference and reassess endpoint construction within remaining grant.",
+      "hypothesis": "A small smooth reach extension changes shoulder/elbow cooperation initially while preserving310+native source.",
+      "method_family": "leader-finish429",
+      "success_prediction": "Observed continuous change of reach and joint participation, preserved hand/horse/bit interfaces; fluidity remains Director pending.",
+      "unknown": "408starting reach is folded despite later support; can a local extension open it without changing later action?"
+    },
+    "cycle_window": [
+      405,
+      414
+    ],
+    "dependencies": [
+      {
+        "binding": {
+          "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+          "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44"
+        },
+        "disposition": "preserve",
+        "id": "motion80",
+        "interfaces": [
+          "pose",
+          "contacts",
+          "rearing timing"
+        ],
+        "reason": "Director-approved action is fixed."
+      },
+      {
+        "binding": {
+          "path": ".runtime/factory-native/tail426-c329-tail-target/scene.blend",
+          "sha256": "ec00536b22b80a272a95e94231f68f270992dd11052d9b406915f27ce2d35eaa"
+        },
+        "disposition": "preserve",
+        "id": "tail430",
+        "interfaces": [
+          "tail",
+          "horse source"
+        ],
+        "reason": "Director430tail accepted only in this use; no changes during leader campaign."
+      },
+      {
+        "binding": {
+          "path": ".runtime/factory-native/leader429-c332-entry_inspect/scene.blend",
+          "sha256": "8a9bdb34b5a402ea70c7a15bdae879019bc5583d4acf922ddb32d91bbc5be227"
+        },
+        "disposition": "preserve",
+        "id": "Entry0",
+        "interfaces": [
+          "actual actor source",
+          "hand/pole/garment ownership"
+        ],
+        "reason": "Canonical actual332source transport, not a guess from old component reports."
+      }
+    ],
+    "discipline": "appearance",
+    "edit_kinds": [
+      "mounted_rein466"
+    ],
+    "frozen_domains": [
+      "Accepted horse80/rear/tail430",
+      "Left arm/spear/pole and unchanged-input flag; rejected left arm not accepted",
+      "Torso/head/legs, camera425/environment/music",
+      "Face/wardrobe/crowd"
+    ],
+    "id": "rein466",
+    "negative_controls": [
+      {
+        "binding": {
+          "path": "results/nihang427-audit/leader-reference-current.jpg",
+          "sha256": "c85eeae5116e9676f1fcc8b2775da683040b3c713107e4a709a6df2f6bd21b84"
+        },
+        "expected": "FAIL",
+        "failure": "Cap-like crown, slab sash/lap and simplified mounted presence cannot qualify final leader.",
+        "id": "leader427"
+      },
+      {
+        "binding": {
+          "path": "results/nihang429-leader/m3-source-right340.jpg",
+          "sha256": "551b13540e1f8c795df973cb32605795b488d6bed24d5fcf9e648223f11ba029"
+        },
+        "expected": "FAIL",
+        "failure": "Director-rejected backward rein curl, despite prior visual PASS.",
+        "id": "hand431"
+      }
+    ],
+    "operations": [
+      "nihang_patch",
+      "nihang_frames"
+    ],
+    "phase": "loading_to_rise",
+    "positive_criteria": [
+      {
+        "comparison": "Original471..519reference mechanics, actual296..331side/reverse/film and declared originalrein_support sample cells.",
+        "failure": "Fixed direction/pose-stop-pose, wrist/contact conflict, artificial endpoint pinning or missing temporal evidence cannot pass.",
+        "id": "leader",
+        "reference_feature": "Rein support yields during neck load then follows upward drive; shoulder/elbow/forearm/wrist cooperate without held bracket."
+      }
+    ],
+    "primary_outcome": "Responsive rein arm through loading and initial rise303..324, with296..331context; original both-arm command remains unaccepted.",
+    "reference": "power435",
+    "scope_challenge": {
+      "counterexample": "A straighter single still may introduce a locked/popping elbow or move the wrist into the horse.",
+      "evidence": [
+        {
+          "path": "results/rein467-start-reach/DIRECTOR.md",
+          "sha256": "03bea4ea603d8e914fe9e334f4f3456e0f7ace84e5280ca7cdfae94a1f137a64"
+        },
+        {
+          "path": "results/rein467-start-reach/STRATEGY.md",
+          "sha256": "1a25a838a6a995fb6a290d46b55853c9705b698bc7d70289a0941e6d1aa58e8e"
+        }
+      ],
+      "observation": "Same independent rein micro-phase. Director467adds initial openness and paired playback; no acceptance of previous fluidity or spear.",
+      "status": "PASS"
+    },
+    "scope_decision": {
+      "allowance_binding": {
+        "path": "results/arms466-rein-response/DIRECTOR.md",
+        "sha256": "bf66d085988e3a8e3979f0e45891bb8fca3cb07e1a481868aa0fa159e007eefb"
+      },
+      "considered_outcomes": [
+        {
+          "criterion": "Responsive rein arm through loading and initial rise303..324, with296..331context; original both-arm command remains unaccepted.",
+          "disposition": "current",
+          "id": "rein466",
+          "reason": "One causal micro-motion"
+        },
+        {
+          "criterion": "Remaining command/appearance",
+          "disposition": "deferred",
+          "id": "spear-and-broader-leader",
+          "reason": "No automatic scope expansion"
+        }
+      ],
+      "coupled_context": "Arm, local whole grip and shaft station form one contact system. Pole path/flag can remain fixed only if reach allows.",
+      "current_child": "rein466",
+      "decision": "keep",
+      "independent_judgment": "Responsive rein arm through loading and initial rise303..324, with296..331context; original both-arm command remains unaccepted.",
+      "integration_proof": "Complete rear with incorporated hands/arm, not only grip closeup.",
+      "parent_task": "sikh335-supporting-appearance",
+      "rationale": "One visually judgeable right-arm loading-to-rise response; technical continuation data is not another accepted motion.",
+      "worst_proof": "Actual source landmarks first;324right/reverse and sevenphase images before all36side/film pictures. Compare original471..519reference loading/drive, changing reach and joint contribution; angle range alone fails."
+    },
+    "task": "sikh335-supporting-appearance",
+    "version": 2
+  },
+  "requirements": [
+    {
+      "criterion": "Exact accepted80horse geometry/rig/rearing and430tail,425camera/light/geography, soundtrack and protected masters unchanged. Leader-only motion/appearance may vary under428microtasks.",
+      "director_av": false,
+      "id": "preservation",
+      "modes": [
+        "technical",
+        "authority"
+      ]
+    },
+    {
+      "criterion": "Reference-led responsive rein support, with a visibly open starting reach and no new elbow/wrist/contact break; all continuous performance remains Director-pending.",
+      "director_av": false,
+      "id": "leader",
+      "modes": [
+        "image",
+        "technical"
+      ]
+    },
+    {
+      "criterion": "Director reviews full qualified action276..367with current corrections,456frame metadata and existing audio. No unsupported diagnostic pre-roll or oldvideo substitution.",
+      "director_av": true,
+      "id": "director_av",
+      "modes": [
+        "direct_motion",
+        "direct_audio"
+      ]
+    },
+    {
+      "criterion": "Current381native actual bone/rest/palm/forearm matrices and ownership, sourceclock/boundary and cache provenance acquired without edits before authoring.",
+      "director_av": false,
+      "id": "ownership455",
+      "modes": [
+        "technical"
+      ]
+    },
+    {
+      "criterion": "Current-input tied flag under original solver/guards, with actual pose/clearance evidence. Unchanged source flag may be preserved only while pole input stays identical.",
+      "director_av": false,
+      "id": "flag455",
+      "modes": [
+        "image",
+        "technical"
+      ]
+    }
+  ],
+  "protected": [
+    "Accepted80horse rear/body",
+    "Accepted430tail426",
+    "Provisional425camera and existing audio",
+    "All original tasks/counters/failures/retirements"
+  ],
+  "brief": {
+    "path": "results/rein467-start-reach/c409-brief.json",
+    "sha256": "aa0ad0a8e153178a87581435147fcb566cd31244bd19d02065ccb29ccab086f8"
+  },
+  "director": {
+    "path": "results/rein467-start-reach/DIRECTOR.md",
+    "sha256": "03bea4ea603d8e914fe9e334f4f3456e0f7ace84e5280ca7cdfae94a1f137a64"
+  },
+  "reference_delivery_policy": {
+    "path": "docs/knowledge/REFERENCE_PAIRED_DELIVERY_467.md",
+    "sha256": "976096ec9c3d15c0b3b29a012749cd496a51369823b5ba47e86299f64014b70f"
+  }
+}
