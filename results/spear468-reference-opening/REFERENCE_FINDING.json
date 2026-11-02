@@ -1,0 +1,36 @@
+{
+  "director_quote": "the reference doesn't stretch the arm forward holding the spear at the beginning at all.",
+  "observed_reference": {
+    "source": {
+      "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+      "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+    },
+    "sampled_frames": [
+      450,
+      460,
+      471,
+      477,
+      483,
+      489,
+      495,
+      501
+    ],
+    "sheet": {
+      "path": "results/spear468-reference-opening/reference-opening.jpg",
+      "sha256": "100158cd86158f310ef15e1e4d6cfb5df840872172aef1d679331b3a6bfe32d2"
+    },
+    "observation": "Spear is carried near torso, approximately upright, then driven downward at the plant; no preliminary forward-reaching spear gesture. Projected images do not recover exact 3D joint angles."
+  },
+  "candidate": {
+    "native": {
+      "path": ".runtime/factory-native/rein467-c409-start467/scene.blend",
+      "sha256": "70a23eb26f0324bfcb45d9fd3a88a5239f45bf9e2664a3ac56c669754e9e1c14"
+    },
+    "observation": "Inherited opening spear pose/path remains a reference mismatch.409changed only right/rein arm, not the left/spear arm. Neither complete both-arm nor spear performance was qualified."
+  },
+  "acceptance_rule": "Compact upright spear carry -> downward plant -> hoist. No preparatory forward thrust. Straighter forward/downward support requirement applies to rein arm, not spear carry. Separate arms/phase-specific comparisons required.",
+  "status": "KNOWN_SPEAR_REFERENCE_MISMATCH; NOT_FIXED",
+  "authority_reconciliation": "Initial routing intended correction under remaining cycles. Source inspection of results/arms466-rein-response/DIRECTOR.md establishes those five slots are specifically rein response, not automatic spear expansion. No native edits, charged cycles, handlers or scope amendments executed. Latest feedback records target but does not manufacture an expanded finite grant. Spear correction remains a separate pending unit; no rein acceptance inferred.",
+  "process_learning": "Inspect each arm by prop/task/phase, not generic straightening. Frozen rejected context is still a defect; never promote it through a rein-only review.",
+  "routing_followup": "Lightweight follow-up rejected CONTINUATION_SCOPE_EXPANSION; no mutation or native work followed. Initial director468-spear-opening route already includes document effect and retains existing authority. Router grants no construction authority."
+}
