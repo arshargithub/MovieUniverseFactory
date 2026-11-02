@@ -71,7 +71,20 @@ def ray_counts454(tree,p):
     return counts
 
 
-def horse_clearance454(bpy,scene,frames=(294,303,314,333,350,367),side='R'):
+def winding471(vertices,triangles,point):
+    """Independent closed oriented triangle solid-angle check; unknown stays unknown."""
+    v=np.asarray(vertices,dtype=float)[np.asarray(triangles,dtype=int)]-np.asarray(point,dtype=float)
+    lengths=np.linalg.norm(v,axis=2)
+    if not np.isfinite(lengths).all() or (lengths<1e-9).any():return dict(winding=None,inside=None)
+    a,b,c=v[:,0],v[:,1],v[:,2];la,lb,lc=lengths.T
+    numerator=np.einsum('ij,ij->i',a,np.cross(b,c))
+    denominator=la*lb*lc+np.einsum('ij,ij->i',a,b)*lc+np.einsum('ij,ij->i',b,c)*la+np.einsum('ij,ij->i',c,a)*lb
+    w=float(np.sum(2*np.arctan2(numerator,denominator))/(4*np.pi))
+    vote=False if abs(w)<1e-6 else True if abs(abs(w)-1)<1e-6 else None
+    return dict(winding=w,inside=vote)
+
+
+def horse_clearance454(bpy,scene,frames=(294,303,314,333,350,367),side='R',resolve_winding=False):
     """Read-only evaluated geometry diagnostic; never an automatic contact pass."""
     if side not in {'R','L'}:raise ValueError('CLEARANCE454_SIDE')
     from mathutils import Vector
@@ -85,6 +98,12 @@ def horse_clearance454(bpy,scene,frames=(294,303,314,333,350,367),side='R'):
         counts=ray_counts454(control,Vector(point));actual=parity454(counts)
         if actual is not expected:raise ValueError('CLEARANCE454_CALIBRATION')
         calibration.append(dict(point=point,expected_inside=expected,counts=counts,actual_inside=actual))
+    if resolve_winding:
+        faces=[(0,1,3,2),(4,6,7,5),(0,4,5,1),(2,3,7,6),(0,2,6,4),(1,5,7,3)]
+        ts=[t for a,b,c,d in faces for t in [(a,b,c),(a,c,d)]]
+        for row in calibration:
+            row['winding_control']=winding471(cube,ts,row['point'])
+            if row['winding_control']['inside'] is not row['expected_inside']:raise ValueError('WINDING471_CALIBRATION')
     scale=float(scene.unit_settings.scale_length)
     if not np.isfinite(scale) or scale<=0:raise ValueError('CLEARANCE454_SCALE')
     horse=bpy.data.objects['horse'];body=bpy.data.objects['MF coherent Nihang body']
@@ -104,28 +123,35 @@ def horse_clearance454(bpy,scene,frames=(294,303,314,333,350,367),side='R'):
                     k=tuple(sorted((a,z)));edges[k]=edges.get(k,0)+1
             manifold=all(n==2 for n in edges.values())
             tree=BVHTree.FromPolygons(vertices,faces)
+            mesh.calc_loop_triangles();triangles=[tuple(t.vertices) for t in mesh.loop_triangles] if resolve_winding else []
         finally:ev.to_mesh_clear()
         ev=body.evaluated_get(dg);mesh=ev.to_mesh(preserve_all_data_layers=True,depsgraph=dg)
         try:points=[(v.index,ev.matrix_world@v.co) for v in mesh.vertices
                     if sum(g.weight for g in v.groups if g.group in groups)>.3]
         finally:ev.to_mesh_clear()
         if not points:raise ValueError('CLEARANCE454_EVALUATED_HAND')
-        inside=[];ambiguous=0;minimum=None
+        inside=[];ambiguous=0;minimum=None;resolved=[];unresolved=0
         for index,p in points:
             nearest,normal,face,distance=tree.find_nearest(p)
             if nearest is None:raise ValueError('CLEARANCE454_EMPTY_HORSE')
             minimum=distance*scale if minimum is None else min(minimum,distance*scale)
             counts=ray_counts454(tree,p)
             vote=parity454(counts)
-            if vote is None:ambiguous+=1
-            elif vote and distance*scale>.003:
+            if vote is None:
+                ambiguous+=1
+                if resolve_winding and manifold and distance*scale>.003:
+                    w=winding471(vertices,triangles,p);vote=w['inside'];resolved.append(dict(vertex=index,ray_counts=counts,**w))
+                if vote is None:unresolved+=1
+            if vote and distance*scale>.003:
                 inside.append(dict(vertex=index,depth_m=distance*scale,point=list(p),nearest=list(nearest)))
         rows.append(dict(frame=f,hand_vertices=len(points),horse_vertices=len(vertices),
             closed_manifold=manifold,boundary_edges=sum(n==1 for n in edges.values()),
             nonmanifold_edges=sum(n>2 for n in edges.values()),ambiguous_vertices=ambiguous,
             consistent_inside_over_3mm=len(inside),nearest_surface_m=minimum,
-            deepest=sorted(inside,key=lambda x:-x['depth_m'])[:5]))
-    return dict(scope='World-meter evaluated '+side+'hand/horse query only; three agreeing ray parities. '
+            deepest=sorted(inside,key=lambda x:-x['depth_m'])[:5],
+            **(dict(winding_resolutions=resolved,unresolved_after_winding=unresolved) if resolve_winding else {})))
+    return dict(scope='World-meter evaluated '+side+'hand/horse query only; three agreeing ray parities. '+
+        ('Ambiguous points farther than3mm use independently calibrated closed-mesh solid angles; raw ray ambiguity retained. ' if resolve_winding else '')+
         'Open/nonmanifold mesh or disagreement limits inference. No anatomical/contact/art PASS.',
         source_scene_scale_length=scale,coordinate_points='Blender world units; distances use scene scale_length',calibration=calibration,rows=rows)
 

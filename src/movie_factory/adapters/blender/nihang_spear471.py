@@ -111,7 +111,12 @@ def run(bpy,out,e):
   w=q((f-276)/27)*(1-q((f-307)/17));T=Matrix.Translation(S)@Matrix.Rotation(pitch*w,4,F)@Matrix.Translation(-S)@transforms[f]
   A=M.inverted()@T@M;target={n:m.copy() for n,m in saved[f]['bones'].items()}
   for n in changed:target[n]=A@old['bones'][n]
-  desired[f]=target;poles[f]=T@old['pole']@Matrix.Translation((0,0,shift));sh,el,wr=[target[n].translation for n in ['upperarm01.L','lowerarm01.L','wrist.L']]
+  desired[f]=target
+  # The retimed source's interpolated pole/grip has small frame-local drift.
+  # Bind the new shaft to the ACTUAL frame's original grip, preserving its
+  # relation exactly instead of inheriting a fractional source-clock mismatch.
+  H=saved[f]['pole'].inverted()@M@saved[f]['bones']['wrist.L']
+  poles[f]=M@target['wrist.L']@H.inverted()@Matrix.Translation((0,0,shift));sh,el,wr=[target[n].translation for n in ['upperarm01.L','lowerarm01.L','wrist.L']]
   previews.append(dict(frame=f,sample_time=sample_time(f),shoulder=list(sh),elbow=list(el),wrist=list(wr),forward_ratio=forward_ratio(sh,el,wr),pitch_weight=w))
  if e['phase']=='inspect':
   rig['spear471_origin']=SOURCE_SHA;scene.frame_set(303);bpy.context.view_layer.update()
@@ -162,8 +167,8 @@ def run(bpy,out,e):
   records.append(dict(frame=f,sample_time=sample_time(f),wrist=list(wr),shoulder=list(sh),elbow=list(el),forward_ratio=ratio))
  cloth,provenance=h.refresh_flag(bpy,scene,rig,horse,pole,out)
  vals={k:dict(v or dict(value=0,frame=303,entity='unchanged',expected=0,actual=0),threshold=DEFINITION[k],space='rig/world matrices; dimensionless forward ratio; native/world ground units') for k,v in worst.items()};vals.update({k:dict(value=v,threshold=DEFINITION[k],frame=303,entity='Current-input flag',expected=DEFINITION[k],actual=v,space='source signatures;metres;edge ratio') for k,v in cloth.items()})
- fail.write_guard(out,ctx,GUARD,'post_authoring',vals);clearance=load('nihang_hand433').horse_clearance454(bpy,scene,[276,289,296,300,303,307,314,318],side='L')
+ fail.write_guard(out,ctx,GUARD,'post_authoring',vals);clearance=load('nihang_hand433').horse_clearance454(bpy,scene,[276,289,296,300,303,307,314,318],side='L',resolve_winding=True)
  fail.atomic_json(out/'spear471.json',dict(context=ctx,phase='drop',guard=vals,records=records,pitch_degrees=math.degrees(pitch),fixed_grip_shift=shift,prediction=prediction,cloth=provenance,clearance=clearance,scope='Slower side-drop and ground plant/hoist entry only. Horse/right/reins frozen, no art/AVapproval.'))
  if any(v['value']>v['threshold'] for v in vals.values()):raise ValueError('SPEAR471_GUARD')
- if any(r['consistent_inside_over_3mm'] or r['ambiguous_vertices'] for r in clearance['rows']):raise ValueError('SPEAR471_HAND_HORSE')
+ if any(not r['closed_manifold'] or r['consistent_inside_over_3mm'] or r['unresolved_after_winding'] for r in clearance['rows']):raise ValueError('SPEAR471_HAND_HORSE')
  rig['spear471_drop']=1;scene.frame_set(303);bpy.context.view_layer.update();return dict(report='spear471.json')
