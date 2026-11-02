@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "guard": "SPEAR471_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_spear471.py",
+    "sha256": "60d43f1ada7be6ca44c53c6999ee314b03c97bf2bbf794e4bd59defc793dd091"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "5117349c0c3c748a3815c5b3f682ed3d539cd220d6cbb9dfbb4cc7e3dfbe4443"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/spear473-winding-final/stdout.log",
+    "sha256": "62f462f823748ef60f53969243ede014eb39c138836099ff8cf919c9282b3808"
+  },
+  "checks": {
+    "closed_payload": true,
+    "exact_source": true,
+    "actual_hand_side_ground": true,
+    "frozen_right_horse": true,
+    "original_flag_solver_limits": true,
+    "no_art_self_qualification": true
+  },
+  "scope": "Reviewed414all geometric guards passing, conservative ray ambiguity unresolved. Add calibrated solid-angle discriminator on closed evaluated mesh only, keep source ray ambiguity and unknown/inside veto. Same pose/thresholds; no artpass."
+}

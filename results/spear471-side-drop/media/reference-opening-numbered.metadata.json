@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/spear471-side-drop/media/reference-opening-clean.mp4",
+    "sha256": "1218352166c308249aa87fc38c75ac4e9780979a69cbdf094036ab919380b4db"
+  },
+  "frame_map": {
+    "path": "results/spear471-side-drop/media/reference-opening-map.json",
+    "sha256": "4ee9ef828e5bc426fd62f559b3b09ec6187b58b76ad52787eca22ce4ead04ea1"
+  },
+  "candidate": {
+    "path": "results/spear471-side-drop/media/reference-opening-numbered.mp4",
+    "sha256": "08a32a0011f0fa2c0c7404e96a982494a442ed0c651b514f1170f97b7af28ca2"
+  },
+  "clip_id": "Nihang ref",
+  "revision": "b",
+  "status": "REF 30fps crop",
+  "fps": "30",
+  "frame_count": 168,
+  "picture_size": [
+    400,
+    312
+  ],
+  "gutter_pixels": 64,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 55,
+      "offset": 450,
+      "source_id": "original-reference-b"
+    },
+    {
+      "first": 56,
+      "last": 111,
+      "offset": 394,
+      "source_id": "original-reference-b"
+    },
+    {
+      "first": 112,
+      "last": 167,
+      "offset": 338,
+      "source_id": "original-reference-b"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PENDING",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged."
+}

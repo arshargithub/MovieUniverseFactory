@@ -1,0 +1,4 @@
+# Scope and review failure471
+412changed resting carry but protected the rejected303forward plant. Neither changing elbow angle nor a shorter opening proves the intended downstroke. The source video already supplied the positive motion target; missing-reference acquisition was not the cause.
+For trajectory corrections, include the original failing phase/pose as the first proof, then the entire path and its timing. A frozen-domain assumption must be checked against Director acceptance, not inherited from the previous implementation. Do not preserve rejected behavior under an “interface” label.
+413's actual native grasp veto separately caught fractional source-clock drift. Preserve that failure; binding the pole to the actual-frame original grip fixes the coordinate/time mismatch without loosening tolerance. It is not evidence of natural performance. Ground, contact, cloth, revealing views and paired normal-speed review remain required.

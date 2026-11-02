@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "guard": "SPEAR471_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "horse": 0,
+    "segments": 1e-05,
+    "local_hand": 1e-05,
+    "grasp": 1e-05,
+    "outside": 1e-05,
+    "reins": 1e-05,
+    "forward_ratio": 0.2,
+    "forward_overshoot": 0.01,
+    "side_lateral_ratio": 0.55,
+    "drop_shortfall": 1e-05,
+    "grip_shift_abs": 0.45,
+    "ground_error": 0.01,
+    "flag_actor": 0,
+    "flag_horse": 0,
+    "flag_pole": 0,
+    "new_cache": 0,
+    "pins": 0.006,
+    "stretch": 1.7
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_spear471.py",
+    "sha256": "c31b4b919fadeb9953f5ffb32174f044baec6b4140629b80c28c201ab3572143"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "5117349c0c3c748a3815c5b3f682ed3d539cd220d6cbb9dfbb4cc7e3dfbe4443"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/spear473-grasp-tests/stdout.log",
+    "sha256": "220df60cfed5a5a39c4a353c5cb31ad2242b11f203ec7b045784a96688a29f01"
+  },
+  "checks": {
+    "closed_payload": true,
+    "exact_source": true,
+    "actual_hand_side_ground": true,
+    "frozen_right_horse": true,
+    "original_flag_solver_limits": true,
+    "no_art_self_qualification": true
+  },
+  "scope": "Reviewed actual413fractional grasp failure and exact actual-framegrasp mapping correction. Same thresholds/recipe/side-dropgoal; no native/artpass yet."
+}

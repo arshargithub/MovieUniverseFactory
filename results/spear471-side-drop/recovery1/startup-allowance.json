@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "decision": "approve_startup_recoveries",
+  "task": "sikh335-supporting-appearance",
+  "cycle": 413,
+  "original_max_corrections": 420,
+  "starting_count": 4,
+  "additional_recoveries": 3,
+  "maximum_count": 7,
+  "failed_run": "spear471-c413-inspect471",
+  "recipe_sha256s": [
+    "6fc93d2f71902b54d3b5036eed34014e07f548a41c8ddc20ec279b6d95ac7476",
+    "94bf8fd8330c9adf00f068345d1bedd6b2827ff64f67f5b76b2f9d4d78d3530e",
+    "b13e32aaa9b033b01bcd9991b2b353deefc35540099b15aff4bedfdcc0c6a80a",
+    "16072d4544d28dab041a2f6ec2ac2c505949202ad6b70faf1e024ebae7c470af",
+    "4e1ddc37dc1763f45b84173ea2e1218fdac3aca4dc25f6e0ebe838a9edfa7682",
+    "9238f3d120a1b3d978b9ce176eeb4fc59183c4d3021e77d2b0b1554afa0bce19",
+    "af0fd53134d618a416d2f335ec5abb945247e94b019e0972fa73d8198a2defcd",
+    "09b87646972cdea4b05894162d026083f3d34eee0a449a9e1a30ae346b22bb82",
+    "9e8af2392167d75a782c0a3d847707d93990a3d20ace8a14a41d68330bdd96da",
+    "887c094adc5fe731bef42ffe28f747f589f618b8dd088e4d11c4bc33c951482a",
+    "eb0005a056db7f5030437e082c2cb4b0e05cc58c55c356775c06edbb7e2553b5",
+    "94b49f4a0884ad6e76b20911c9c982ef08d5e32bcab4b2c09f12f105fc0adf3b",
+    "faf3f3cd06ea263bf431aaf8ca5fa1b16a1919e62ed8a8169f4a8a6e48bdc97f",
+    "2ce68d58febdc07ce4b827114b19b0be50ad1617843e6c26e22558732de80cb9"
+  ],
+  "human_source": {
+    "path": "results/spear471-side-drop/STARTUP_APPROVAL473.md",
+    "sha256": "6c7fae2559277eb079a589f551058d6937f981ce25363d70068827f32d799461"
+  },
+  "failure": {
+    "path": "results/spear471-side-drop/STARTUP_FAILURE.json",
+    "sha256": "6f9918b6cb0ac3bf97bb03873621a85f567019736be9a8e54aae0271e7c2ea61"
+  },
+  "expires": "Three exact413recipe startups maximum; no postPythonretry, artistic reset or later cycle carryover."
+}

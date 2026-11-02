@@ -1,0 +1,22 @@
+"""One ordinary correction for actual fractional-clock grasp failure; no reset."""
+import copy,json
+from pathlib import Path
+from movie_factory import production_workflow as wf,production_knowledge as pk,expert_planning as ep,failure_recovery438 as fr,retrospective as rt,production_governance as gov
+R=Path.cwd();D=R/'results/spear471-side-drop/recovery1';O=D.parent;T='sikh335-supporting-appearance';C=wf.Controller(R,'.runtime/factory-entry.sqlite3');s=C.state(T);assert s['cycle']==413
+bind=lambda p:dict(path=str(Path(p).relative_to(R)) if Path(p).is_absolute() else str(p),sha256=pk.file_hash(Path(p) if Path(p).is_absolute() else R/p));write=lambda p,x:p.write_text(json.dumps(x,indent=2)+'\n')
+fail=bind('.runtime/factory-native/spear473-r1-c413-drop471/failure-receipt438.json');ev=dict(actual_guard=fail,handler=bind('src/movie_factory/adapters/blender/nihang_spear471.py'),tests=bind('.runtime/context-hygiene/runs/spear473-grasp-tests/stdout.log'))
+with C.connect() as con:z=rt.snapshot(con,T)
+trials={i:x for i,x in z['interventions'].items() if x['plan']==pk.digest(s['brief']) and 'result' not in x};keys={x['key'] for x in trials.values()};obs=[dict(requirement=k,status='FAIL' if k in {'leader','__worker__'} else 'NOT_TESTED',observation='Actual413guard rejected fractional source-clock shaft/grasp drift0.0018316at292. Horse/right/cloth controls pass but no saved artistic candidate. Preserve native failure; bind shaft to actual-frameoriginalgrasp without tolerance change.') for k in keys];eid='spear473-grasp413-outcome';batch=[dict(id=eid,action='outcome',data=dict(role='technical',attempt='spear473-r1-c413-drop471',observations=obs,evidence=ev))]
+for i,x in trials.items():batch.append(dict(id=eid+'-'+x['key'],action='evaluate',data=dict(key=x['key'],evaluation=dict(admission_event=i,outcome_event=eid,result='ineffective' if x['key'] in {'leader','__worker__'} else 'inconclusive',observation='Exact guard failure, no artistic result; same target/method, corrected actual-framegrasp mapping.',evidence=ev))))
+C.retrospective_batch(T,batch,eid+'-effects')
+b=copy.deepcopy(s['brief']);src=copy.deepcopy(s['direction']['context_sources']);kt=copy.deepcopy(pk.read_json(R,b['knowledge_task']));kt['id']='spear473-c414'
+paths=['src/movie_factory/adapters/blender/nihang_spear471.py','.runtime/context-hygiene/runs/spear473-grasp-tests/stdout.log',fail['path']]
+for p in paths:kt['inputs'][p]=pk.file_hash(R/p);b['source_bindings'][p]=bind(p)
+kp=D/'c414-knowledge-task.json';write(kp,kt);p=pk.task_packet(R,kt);assert p['dispatch_ready'],p['blockers'];write(D/'c414-knowledge-packet.json',p);b.update(knowledge_task=str(kp.relative_to(R)),knowledge_digest=p['packet_digest']);b['source_bindings'][str(kp.relative_to(R))]=bind(kp);next(x for x in src if x['id']=='controls')['binding']=bind(kp)
+for g in b['production_contract397']['failure_policy438']['guards']:
+ g['handler']=bind(g['handler']['path']);old=pk.read_json(R,g['qualification']['path']);old.update(handler=g['handler'],tests=ev['tests'],scope='Reviewed actual413fractional grasp failure and exact actual-framegrasp mapping correction. Same thresholds/recipe/side-dropgoal; no native/artpass yet.');qp=D/('c414-guard-'+g['id']+'.json');write(qp,old);g['qualification']=bind(qp);b['source_bindings'][str(qp.relative_to(R))]=bind(qp)
+b['production_contract397']['failure_policy438']['scope_digest']=fr.scope_digest(b);b=ep.seal_planner_response(b);write(D/'c414-brief.json',b);steps=s['planning_artifacts']['STRATEGIZING']['steps'];write(D/'c414-steps.json',steps)
+with C.connect() as con:g=gov.snapshot(con);pr=gov.task_progress(g,T);prior=g['reviews'].get(T,{})
+sc=b['production_contract397']['scope'];C.governance(T,'scope_review',dict(task=T,decision=sc['decision'],diagnostic=sc,effect_counts={k:v+prior.get('effect_counts',{}).get(k,0) for k,v in pr['ineffective_interventions'].items()},next_operation=sc['first_operation'],next_operation_binding=b['production_contract397']['operations'][0]),'spear473-scope414')
+C.revise(T,b,bind(O/'DIRECTOR.md'),'Actual413grasp veto requires exact-frame source relation, not relaxed tolerance. Same side drop/tempo/ground recipe and original470finite allowance. Preserve failed413and startup5.', 'spear473-revise414',grounding=dict(context_sources=src,reason='Same admitted side-drop method; actual fractional source sampling drift must not change source-framegrip. Preserve exact accepted horse/right and original failure history.',evidence=ev))
+print('414replanned; remainingbeforecharge',C.governance_status(T)['remaining'])

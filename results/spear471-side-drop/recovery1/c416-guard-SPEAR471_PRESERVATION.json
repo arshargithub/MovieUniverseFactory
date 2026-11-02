@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "guard": "SPEAR471_PRESERVATION",
+  "definition": {
+    "pose": 1e-05,
+    "frozen": 1e-05,
+    "horse": 0,
+    "segments": 1e-05,
+    "local_hand": 1e-05,
+    "grasp": 1e-05,
+    "outside": 1e-05,
+    "reins": 1e-05,
+    "forward_ratio": 0.2,
+    "forward_overshoot": 0.01,
+    "side_lateral_ratio": 0.55,
+    "drop_shortfall": 1e-05,
+    "grip_shift_abs": 0.45,
+    "ground_error": 0.01,
+    "pole_tilt": 0.174,
+    "flag_actor": 0,
+    "flag_horse": 0,
+    "flag_pole": 0,
+    "new_cache": 0,
+    "pins": 0.006,
+    "stretch": 1.7
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_spear471.py",
+    "sha256": "c1202c865c1dcc0151a2eea92ed4eaeb1053148c94a11717db462a7d2f6560fb"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "5117349c0c3c748a3815c5b3f682ed3d539cd220d6cbb9dfbb4cc7e3dfbe4443"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/spear473-upright-tests/stdout.log",
+    "sha256": "73ee8797fcdb50a531a264f9dbc71d1f80354d013d4b04352cf7d56221c326df"
+  },
+  "checks": {
+    "closed_payload": true,
+    "exact_source": true,
+    "actual_hand_side_ground": true,
+    "frozen_right_horse": true,
+    "original_flag_solver_limits": true,
+    "no_art_self_qualification": true
+  },
+  "scope": "Actual415film pole leaned excessively. Keep lowered hand path, rotate whole grasp/shaft upright, fit fixed station to ground. New pole-tilt guard strengthens target; wrist/cuff and full path require real images.52tests, no new native/artpass."
+}

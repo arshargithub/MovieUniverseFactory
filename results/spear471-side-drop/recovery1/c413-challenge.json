@@ -1,0 +1,392 @@
+{
+  "outcome": "admit",
+  "issues": [],
+  "checks": {
+    "grounding": {
+      "status": "PASS",
+      "observation": "Original450..505shows slower side drop, ground strike, faster release.471rejects412and corrects mistaken303freeze;472clarifies tempo. Use only four remaining470charges, same max420/history. Accepted horse/right/reins unchanged; left276..323and fixed pole station/flag may change. Earlier proofs remain historical. All33obligations retained, no new resources.",
+      "comparison": "Original reference/465failure versus proposed causal phase method; planning completeness only.",
+      "source_ids": [
+        "director471",
+        "timing472",
+        "side471",
+        "paired467",
+        "controls"
+      ]
+    },
+    "expert_coverage": {
+      "status": "PASS",
+      "observation": "Animation: slower side-drop into grounded strike, then quick release. Rigging/anatomy: endpoint, original lengths/palm plane. Contact: shaft-local grip. Camera:left/reverse/film. Cloth:changed pole invalidates cache; original solver rebuilt. Sound/look frozen.",
+      "comparison": "Original reference/465failure versus proposed causal phase method; planning completeness only.",
+      "source_ids": [
+        "director471",
+        "timing472",
+        "side471",
+        "paired467",
+        "controls"
+      ]
+    },
+    "film_alignment": {
+      "status": "PASS",
+      "observation": "Preserve accepted horse80/tail430/camera425/night/look/music; no co-star or supporting-appearance quality lowering.",
+      "comparison": "Original reference/465failure versus proposed causal phase method; planning completeness only.",
+      "source_ids": [
+        "director471",
+        "timing472",
+        "side471",
+        "paired467",
+        "controls"
+      ]
+    },
+    "preferences": {
+      "status": "PASS",
+      "observation": "Purposeful commanding action and high quality; earliest independently judgeable phase. No more fixed-bracket variants or predictable false handoff.",
+      "comparison": "Original reference/465failure versus proposed causal phase method; planning completeness only.",
+      "source_ids": [
+        "director471",
+        "timing472",
+        "side471",
+        "paired467",
+        "controls"
+      ]
+    },
+    "reference_roles": {
+      "status": "PASS",
+      "observation": "Supplied video governs mechanics, not actor/daylight/captions. Partial hand occlusion prevents exact3Dangle inference.465/404is known-negative temporal calibration.",
+      "comparison": "Original reference/465failure versus proposed causal phase method; planning completeness only.",
+      "source_ids": [
+        "director471",
+        "timing472",
+        "side471",
+        "paired467",
+        "controls"
+      ]
+    },
+    "method": {
+      "status": "PASS",
+      "observation": "Replace the wrong303forward plant, not only the resting carry. Retain original changing elbow/grip anatomy; sample left-only source289..303 across actual276..303, map shoulder parents, reorient the articulated chain toward the side and down. Use one fixed lower shaft grasp station for the take to meet ground at303, never animated fist sliding. Return left chain to source by324; retain that constant prop placement through391. Rebuild original363flag. Actual horse/right/torso/reins/camera/audio remain unchanged. This is a native hypothesis, not a claim of reference-matched motion.",
+      "comparison": "Original reference/465failure versus proposed causal phase method; planning completeness only.",
+      "source_ids": [
+        "director471",
+        "timing472",
+        "side471",
+        "paired467",
+        "controls"
+      ]
+    },
+    "interfaces": {
+      "status": "PASS",
+      "observation": "Whole left shoulder/elbow/wrist/fingers and fixed shaft station; right/reins/horse frozen; left324+returns to source, shaft uses one fixed held-station shift; newly solved pennant has source/pin/stretch and visible checks.",
+      "comparison": "Original reference/465failure versus proposed causal phase method; planning completeness only.",
+      "source_ids": [
+        "director471",
+        "timing472",
+        "side471",
+        "paired467",
+        "controls"
+      ]
+    },
+    "efficient_quality": {
+      "status": "PASS",
+      "observation": "Inspect source and worst pose, then short actual phase. No fullbeat render, wardrobe/crowd scope or repetition around a failed angle method.",
+      "comparison": "Original reference/465failure versus proposed causal phase method; planning completeness only.",
+      "source_ids": [
+        "director471",
+        "timing472",
+        "side471",
+        "paired467",
+        "controls"
+      ]
+    },
+    "authority": {
+      "status": "PASS",
+      "observation": "Latest471/472specific correction within four remaining470charges; historical stop and prior failures retained; exact recipe exception reconciled, no new grant. Runtime/defaultSol only; Director AV still required.",
+      "comparison": "Original reference/465failure versus proposed causal phase method; planning completeness only.",
+      "source_ids": [
+        "director471",
+        "timing472",
+        "side471",
+        "paired467",
+        "controls"
+      ]
+    }
+  },
+  "strongest_counterexample": "A changing elbow and C1smooth hand path can still look robotic. Reject fixed-direction support, artificial holds or pinned reach; do not substitute static pictures for fluidity.",
+  "unit_scope_challenge": {
+    "unit_digest": "0ea8e274ccd49a0d1b0eea8f8e0a2e1498401760fc7b930941a4981a2eef2f1e",
+    "counterexample": "A changing elbow and C1smooth hand path can still look robotic. Reject fixed-direction support, artificial holds or pinned reach; do not substitute static pictures for fluidity.",
+    "checks": {
+      "independent_outcome": {
+        "status": "PASS",
+        "observation": "Deliberate slower spear-hand drop DOWN BESIDE the hip into ground strike, then quicker rear/hoist entry. No forward spear reach. Preserve accepted horse and409rein; full signal not accepted.",
+        "evidence": [
+          {
+            "path": "results/spear471-side-drop/STARTUP_APPROVAL473.md",
+            "sha256": "6c7fae2559277eb079a589f551058d6937f981ce25363d70068827f32d799461"
+          },
+          {
+            "path": "results/spear471-side-drop/STRATEGY.md",
+            "sha256": "3697d7c0c8830a720fbb6a43f7e5a0e0fc83110a6fa7af659e004fa3e13c998c"
+          },
+          {
+            "path": "results/spear471-side-drop/HANDLER_REVIEW.md",
+            "sha256": "7c3ab929b238a316823f222e506fe8059058d2017fc235768369f2c12a090b13"
+          },
+          {
+            "path": "results/workflow465-arm-rejection/AUDIT.md",
+            "sha256": "e39dbe055fd4d824f9dd5e2413edf1733a58106933e5d5667ae7947d3e665632"
+          },
+          {
+            "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+            "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+          }
+        ]
+      },
+      "coupled_context": {
+        "status": "PASS",
+        "observation": "Whole left arm/grasp/shaft and dependent pennant with accepted horse/right support; later command remains unqualified.",
+        "evidence": [
+          {
+            "path": "results/spear471-side-drop/STARTUP_APPROVAL473.md",
+            "sha256": "6c7fae2559277eb079a589f551058d6937f981ce25363d70068827f32d799461"
+          },
+          {
+            "path": "results/spear471-side-drop/STRATEGY.md",
+            "sha256": "3697d7c0c8830a720fbb6a43f7e5a0e0fc83110a6fa7af659e004fa3e13c998c"
+          },
+          {
+            "path": "results/spear471-side-drop/HANDLER_REVIEW.md",
+            "sha256": "7c3ab929b238a316823f222e506fe8059058d2017fc235768369f2c12a090b13"
+          },
+          {
+            "path": "results/workflow465-arm-rejection/AUDIT.md",
+            "sha256": "e39dbe055fd4d824f9dd5e2413edf1733a58106933e5d5667ae7947d3e665632"
+          },
+          {
+            "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+            "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+          }
+        ]
+      },
+      "positive_target": {
+        "status": "PASS",
+        "observation": "Hand deliberately drops low beside hip to ground strike, then quicker release. No forward or side outstretch.",
+        "evidence": [
+          {
+            "path": "results/spear471-side-drop/STARTUP_APPROVAL473.md",
+            "sha256": "6c7fae2559277eb079a589f551058d6937f981ce25363d70068827f32d799461"
+          },
+          {
+            "path": "results/spear471-side-drop/STRATEGY.md",
+            "sha256": "3697d7c0c8830a720fbb6a43f7e5a0e0fc83110a6fa7af659e004fa3e13c998c"
+          },
+          {
+            "path": "results/spear471-side-drop/HANDLER_REVIEW.md",
+            "sha256": "7c3ab929b238a316823f222e506fe8059058d2017fc235768369f2c12a090b13"
+          },
+          {
+            "path": "results/workflow465-arm-rejection/AUDIT.md",
+            "sha256": "e39dbe055fd4d824f9dd5e2413edf1733a58106933e5d5667ae7947d3e665632"
+          },
+          {
+            "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+            "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+          }
+        ]
+      },
+      "causal_test": {
+        "status": "PASS",
+        "observation": "Actual303left/reverse/film FIRST against reference489: low hand beside hip, nearly extended arm, real butt/ground contact. Then actual275/276/289/296/307/314/318/324controls and continuous275..318film plus close side. Reject sideward outstretch, wrist/cuff/contact problems, approach snap, disappearing strike or no visible tempo contrast; no static motion qualification.",
+        "evidence": [
+          {
+            "path": "results/spear471-side-drop/STARTUP_APPROVAL473.md",
+            "sha256": "6c7fae2559277eb079a589f551058d6937f981ce25363d70068827f32d799461"
+          },
+          {
+            "path": "results/spear471-side-drop/STRATEGY.md",
+            "sha256": "3697d7c0c8830a720fbb6a43f7e5a0e0fc83110a6fa7af659e004fa3e13c998c"
+          },
+          {
+            "path": "results/spear471-side-drop/HANDLER_REVIEW.md",
+            "sha256": "7c3ab929b238a316823f222e506fe8059058d2017fc235768369f2c12a090b13"
+          },
+          {
+            "path": "results/workflow465-arm-rejection/AUDIT.md",
+            "sha256": "e39dbe055fd4d824f9dd5e2413edf1733a58106933e5d5667ae7947d3e665632"
+          },
+          {
+            "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+            "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+          }
+        ]
+      },
+      "interfaces": {
+        "status": "PASS",
+        "observation": "412inspection\u2192303side/ground proof\u2192whole hand path\u2192new flag\u2192paired normal-speed motion; no art proof from worker.",
+        "evidence": [
+          {
+            "path": "results/spear471-side-drop/STARTUP_APPROVAL473.md",
+            "sha256": "6c7fae2559277eb079a589f551058d6937f981ce25363d70068827f32d799461"
+          },
+          {
+            "path": "results/spear471-side-drop/STRATEGY.md",
+            "sha256": "3697d7c0c8830a720fbb6a43f7e5a0e0fc83110a6fa7af659e004fa3e13c998c"
+          },
+          {
+            "path": "results/spear471-side-drop/HANDLER_REVIEW.md",
+            "sha256": "7c3ab929b238a316823f222e506fe8059058d2017fc235768369f2c12a090b13"
+          },
+          {
+            "path": "results/workflow465-arm-rejection/AUDIT.md",
+            "sha256": "e39dbe055fd4d824f9dd5e2413edf1733a58106933e5d5667ae7947d3e665632"
+          },
+          {
+            "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+            "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+          }
+        ]
+      }
+    }
+  },
+  "reference_challenge": {
+    "readiness_digest": "5423eef62261f3b21ef3e3436e243439cb697b83d4833506ef0aa047dbd5de60",
+    "checks": {
+      "arm_support455": {
+        "status": "PASS",
+        "observation": "Original450/460/471compact carry and477..489downward plant inspected. No forward spear anticipation or recovered3Dangle inferred. Latest review includes source-rate reference video; identity/daylight/overall costume not adopted.",
+        "counterexample": "Named source or static pose alone did not prevent465false positive.",
+        "evidence": [
+          {
+            "path": "results/spear471-side-drop/STARTUP_APPROVAL473.md",
+            "sha256": "6c7fae2559277eb079a589f551058d6937f981ce25363d70068827f32d799461"
+          },
+          {
+            "path": "results/spear471-side-drop/STRATEGY.md",
+            "sha256": "3697d7c0c8830a720fbb6a43f7e5a0e0fc83110a6fa7af659e004fa3e13c998c"
+          },
+          {
+            "path": "results/spear471-side-drop/HANDLER_REVIEW.md",
+            "sha256": "7c3ab929b238a316823f222e506fe8059058d2017fc235768369f2c12a090b13"
+          },
+          {
+            "path": "results/workflow465-arm-rejection/AUDIT.md",
+            "sha256": "e39dbe055fd4d824f9dd5e2413edf1733a58106933e5d5667ae7947d3e665632"
+          },
+          {
+            "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+            "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+          }
+        ]
+      },
+      "command": {
+        "status": "PASS",
+        "observation": "Original450/460/471compact carry and477..489downward plant inspected. No forward spear anticipation or recovered3Dangle inferred. Latest review includes source-rate reference video; identity/daylight/overall costume not adopted.",
+        "counterexample": "Named source or static pose alone did not prevent465false positive.",
+        "evidence": [
+          {
+            "path": "results/spear471-side-drop/STARTUP_APPROVAL473.md",
+            "sha256": "6c7fae2559277eb079a589f551058d6937f981ce25363d70068827f32d799461"
+          },
+          {
+            "path": "results/spear471-side-drop/STRATEGY.md",
+            "sha256": "3697d7c0c8830a720fbb6a43f7e5a0e0fc83110a6fa7af659e004fa3e13c998c"
+          },
+          {
+            "path": "results/spear471-side-drop/HANDLER_REVIEW.md",
+            "sha256": "7c3ab929b238a316823f222e506fe8059058d2017fc235768369f2c12a090b13"
+          },
+          {
+            "path": "results/workflow465-arm-rejection/AUDIT.md",
+            "sha256": "e39dbe055fd4d824f9dd5e2413edf1733a58106933e5d5667ae7947d3e665632"
+          },
+          {
+            "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+            "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+          }
+        ]
+      },
+      "grasp": {
+        "status": "PASS",
+        "observation": "Original450/460/471compact carry and477..489downward plant inspected. No forward spear anticipation or recovered3Dangle inferred. Latest review includes source-rate reference video; identity/daylight/overall costume not adopted.",
+        "counterexample": "Named source or static pose alone did not prevent465false positive.",
+        "evidence": [
+          {
+            "path": "results/spear471-side-drop/STARTUP_APPROVAL473.md",
+            "sha256": "6c7fae2559277eb079a589f551058d6937f981ce25363d70068827f32d799461"
+          },
+          {
+            "path": "results/spear471-side-drop/STRATEGY.md",
+            "sha256": "3697d7c0c8830a720fbb6a43f7e5a0e0fc83110a6fa7af659e004fa3e13c998c"
+          },
+          {
+            "path": "results/spear471-side-drop/HANDLER_REVIEW.md",
+            "sha256": "7c3ab929b238a316823f222e506fe8059058d2017fc235768369f2c12a090b13"
+          },
+          {
+            "path": "results/workflow465-arm-rejection/AUDIT.md",
+            "sha256": "e39dbe055fd4d824f9dd5e2413edf1733a58106933e5d5667ae7947d3e665632"
+          },
+          {
+            "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+            "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+          }
+        ]
+      },
+      "look": {
+        "status": "PASS",
+        "observation": "Original450/460/471compact carry and477..489downward plant inspected. No forward spear anticipation or recovered3Dangle inferred. Latest review includes source-rate reference video; identity/daylight/overall costume not adopted.",
+        "counterexample": "Named source or static pose alone did not prevent465false positive.",
+        "evidence": [
+          {
+            "path": "results/spear471-side-drop/STARTUP_APPROVAL473.md",
+            "sha256": "6c7fae2559277eb079a589f551058d6937f981ce25363d70068827f32d799461"
+          },
+          {
+            "path": "results/spear471-side-drop/STRATEGY.md",
+            "sha256": "3697d7c0c8830a720fbb6a43f7e5a0e0fc83110a6fa7af659e004fa3e13c998c"
+          },
+          {
+            "path": "results/spear471-side-drop/HANDLER_REVIEW.md",
+            "sha256": "7c3ab929b238a316823f222e506fe8059058d2017fc235768369f2c12a090b13"
+          },
+          {
+            "path": "results/workflow465-arm-rejection/AUDIT.md",
+            "sha256": "e39dbe055fd4d824f9dd5e2413edf1733a58106933e5d5667ae7947d3e665632"
+          },
+          {
+            "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+            "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+          }
+        ]
+      },
+      "ownership": {
+        "status": "PASS",
+        "observation": "Original450/460/471compact carry and477..489downward plant inspected. No forward spear anticipation or recovered3Dangle inferred. Latest review includes source-rate reference video; identity/daylight/overall costume not adopted.",
+        "counterexample": "Named source or static pose alone did not prevent465false positive.",
+        "evidence": [
+          {
+            "path": "results/spear471-side-drop/STARTUP_APPROVAL473.md",
+            "sha256": "6c7fae2559277eb079a589f551058d6937f981ce25363d70068827f32d799461"
+          },
+          {
+            "path": "results/spear471-side-drop/STRATEGY.md",
+            "sha256": "3697d7c0c8830a720fbb6a43f7e5a0e0fc83110a6fa7af659e004fa3e13c998c"
+          },
+          {
+            "path": "results/spear471-side-drop/HANDLER_REVIEW.md",
+            "sha256": "7c3ab929b238a316823f222e506fe8059058d2017fc235768369f2c12a090b13"
+          },
+          {
+            "path": "results/workflow465-arm-rejection/AUDIT.md",
+            "sha256": "e39dbe055fd4d824f9dd5e2413edf1733a58106933e5d5667ae7947d3e665632"
+          },
+          {
+            "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+            "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+          }
+        ]
+      }
+    }
+  },
+  "input_digest": "fc86d08d440fc3a7c757d7d7a870a2002e1b5e8c677f7a3e498641b2beb7b756"
+}
