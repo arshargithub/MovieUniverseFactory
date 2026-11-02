@@ -95,7 +95,7 @@ def review(root, brief, candidate, result, subset=None):
         cells = rc.unique(checks[c['criterion']].get('cells', []))
         need(c['cell'] in cells, 'OUTCOME463_MISSING_CELL')
         cell = cells[c['cell']]
-        if cell['status'] in {'NOT_RUN', 'UNKNOWN'}:
+        if cell['status'] in {'NOT_RUN', 'UNKNOWN'} and not cell.get('comparison463'):
             continue  # Existing typed aggregate gate prevents an artistic PASS.
         p = cell.get('comparison463')
         need(isinstance(p, dict) and p.get('claim') == c['id'] and
@@ -189,3 +189,39 @@ def handoff(root, brief, queue):
         cells = rc.unique(checks[c['criterion']]['cells'])
         need(checks[c['criterion']]['status'] == 'PASS' and
              cells[c['cell']]['status'] == 'PASS', 'OUTCOME463_HANDOFF_CRITICAL_FAILURE')
+
+
+def phase_handoff(root, brief, queue):
+    """Explicit narrow human-AV review; never an integration or motion PASS."""
+    use = brief.get('outcome_review463')
+    need(use is not None and use['level'] in {'target','pose'}, 'OUTCOME466_NOT_PHASE')
+    w = brief.get('work_unit', {})
+    expected = dict(unit=w.get('id'), phase=w.get('phase'),
+                    outcome=w.get('primary_outcome'), claims=use['claims'])
+    need(all(expected.values()) and queue.get('phase_scope') == expected,
+         'OUTCOME466_SCOPE_MISMATCH')
+    need(queue.get('status') == 'AWAITING_DIRECTOR_PHASE_AV' and
+         not queue.get('open_visible_defects') and queue.get('pending_human_judgments'),
+         'OUTCOME466_PHASE_NOT_READY')
+    need(queue.get('out_of_scope_unaccepted'), 'OUTCOME466_UNACCEPTED_CONTEXT_REQUIRED')
+    b=queue.get('outcome_review463');need(b is not None,'OUTCOME466_REVIEW_REQUIRED');rc.binding(root,b)
+    r=pk.read_json(root,b['path'])
+    need(r.get('status')=='AWAITING_DIRECTOR_PHASE_AV' and
+         r.get('manifest')==use['manifest'] and r.get('clip')==queue['candidate']['clip'],
+         'OUTCOME466_BINDING')
+    review(root,brief,r['candidate'],r)
+    m=contract(root,brief);checks=rc.unique(r['contract_checks397'])
+    for c in m['claims']:
+        if c['id'] not in use['claims']:continue
+        cell=rc.unique(checks[c['criterion']]['cells'])[c['cell']]
+        need(cell['status']=='NOT_RUN' and cell.get('comparison463') and
+             cell['comparison463'].get('mismatch_status') in {'none','optional'},
+             'OUTCOME466_UNJUDGED_OR_BLOCKED')
+        for veto in c.get('measurement_vetoes',[]):
+            need(checks[veto]['status']=='PASS','OUTCOME466_MEASUREMENT_VETO')
+    poses=w.get('appearance_proof',{}).get('poses',[])
+    need(poses and r.get('frames')==list(range(min(poses),max(poses)+1)),
+         'OUTCOME466_PHASE_COVERAGE')
+    need(set(w['appearance_proof']['views']) <= set(r.get('checked_views',[])),
+         'OUTCOME466_VIEW_COVERAGE')
+

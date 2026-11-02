@@ -227,6 +227,14 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CAUSAL_EXPORT_IS_TRANSPORT_ONLY')
     elif kinds == {'mounted_rein_transition454_repair'}:
         need(op['class']=='integration' and set(op['requires'])=={'target_form'} and op['produces']==['transport'], 'REPAIR454_QUALIFIED_STATIC_SOURCE_REQUIRED')
+    elif kinds == {'mounted_rein466'}:
+        need(state['brief'].get('outcome_review463'), 'REIN466_OUTCOME_REQUIRED')
+        phase=recipe['edits'][0]['phase']
+        need(op['produces']==['transport'], 'REIN466_NOT_ART_PASS')
+        if phase=='inspect':
+            need(op['class']=='control' and not op['requires'], 'REIN466_INSPECT_ONLY')
+        else:
+            need(op['class']=='target' and set(op['requires'])=={'transport'}, 'REIN466_INSPECTION_BEFORE_RESPONSE')
     elif kinds == {'mounted_arms463'}:
         phase=recipe['edits'][0]['phase']
         need(state['brief'].get('outcome_review463'), 'ARMS463_PAIRED_OUTCOME_REQUIRED')

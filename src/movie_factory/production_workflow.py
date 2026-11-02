@@ -1179,6 +1179,11 @@ class Controller:
                         validate_queue(self.root, proposal)
                         from . import outcome_review463 as outcome
                         outcome.handoff(self.root, state['brief'], proposal)
+                    elif proposal.get('status') == 'AWAITING_DIRECTOR_PHASE_AV':
+                        validate_queue(self.root, proposal)
+                        from . import outcome_review463 as outcome
+                        outcome.phase_handoff(self.root, state['brief'], proposal)
+                        director_av=True  # Human judgment pending, no artistic proof.
                 director_av=director_av or any(x.get('status')=='AWAITING_DIRECTOR_AV' and
                     not x.get('open_visible_defects',[]) and x.get('candidate') for x in proposals)
             else:
