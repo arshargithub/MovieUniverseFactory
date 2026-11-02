@@ -227,7 +227,7 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'CAUSAL_EXPORT_IS_TRANSPORT_ONLY')
     elif kinds == {'mounted_rein_transition454_repair'}:
         need(op['class']=='integration' and set(op['requires'])=={'target_form'} and op['produces']==['transport'], 'REPAIR454_QUALIFIED_STATIC_SOURCE_REQUIRED')
-    elif kinds in ({'mounted_spear469'},{'mounted_spear471'}):
+    elif kinds in ({'mounted_spear469'},{'mounted_spear471'},{'mounted_grip474'}):
         need(state['brief'].get('outcome_review463'), 'SPEAR469_OUTCOME_REQUIRED')
         need(op['produces']==['transport'], 'SPEAR469_NOT_ART_PASS')
         if recipe['edits'][0]['phase']=='inspect':
