@@ -8,7 +8,7 @@ FRAMES=tuple(range(252,392))
 SOURCE_GUARD='SPEAR471_SOURCE';SOURCE_DEFINITION={'source_valid':0}
 GUARD='SPEAR471_PRESERVATION'
 DEFINITION=dict(pose=1e-5,frozen=1e-5,horse=0,segments=1e-5,local_hand=1e-5,grasp=1e-5,outside=1e-5,reins=1e-5,
-                forward_ratio=.2,forward_overshoot=.01,side_lateral_ratio=.55,drop_shortfall=1e-5,grip_shift_abs=.45,ground_error=.01,flag_actor=0,flag_horse=0,flag_pole=0,new_cache=0,pins=.006,stretch=1.7)
+                forward_ratio=.2,forward_overshoot=.01,side_lateral_ratio=.55,drop_shortfall=1e-5,grip_shift_abs=.45,ground_error=.01,pole_tilt=.174,flag_actor=0,flag_horse=0,flag_pole=0,new_cache=0,pins=.006,stretch=1.7)
 
 def validate(e):
  if set(e)!={'kind','target','phase'} or e['kind']!=KIND or e['target']!='mounted leader' or e['phase'] not in {'inspect','drop'}:raise ValueError('SPEAR471_SCOPE')
@@ -93,8 +93,10 @@ def run(bpy,out,e):
  if wanted>=radial or v.z>=0:raise ValueError('SPEAR471_SIDE_REACH')
  pitch=math.asin(wanted/radial)-math.atan2(v.dot(L),-v.z)
  fixedT=Matrix.Translation(S)@Matrix.Rotation(pitch,4,F)@Matrix.Translation(-S)@transforms[303]
+ fixedW=fixedT@(M@sampled[303]['bones']['wrist.L'].translation);fixedP=fixedT@sampled[303]['pole'];up=(fixedP.to_3x3()@Vector((0,0,1))).normalized().rotation_difference(Vector((0,0,1)))
+ upright=Matrix.Translation(fixedW)@up.to_matrix().to_4x4()@Matrix.Translation(-fixedW)
  def plane_error(shift):
-  P=fixedT@sampled[303]['pole']@Matrix.Translation((0,0,shift));point=min((P@v for v in bottom),key=lambda v:v.z)
+  P=upright@fixedP@Matrix.Translation((0,0,shift));point=min((P@v for v in bottom),key=lambda v:v.z)
   return point.z-ground(bpy,scene,point)-.004
  lo,hi=-.45,.45;a,b=plane_error(lo),plane_error(hi)
  if a*b>0:
@@ -111,13 +113,22 @@ def run(bpy,out,e):
   w=q((f-276)/27)*(1-q((f-307)/17));T=Matrix.Translation(S)@Matrix.Rotation(pitch*w,4,F)@Matrix.Translation(-S)@transforms[f]
   A=M.inverted()@T@M;target={n:m.copy() for n,m in saved[f]['bones'].items()}
   for n in changed:target[n]=A@old['bones'][n]
+  # Keep the pole upright through the planted side stroke. Reorient the
+  # whole closed hand around its wrist, never the fingers or the hand position.
+  # Actual cuff/wrist articulation must pass revealing views before motion.
+  preP=T@old['pole'];W=M@target['wrist.L'].translation
+  rot=(preP.to_3x3()@Vector((0,0,1))).normalized().rotation_difference(Vector((0,0,1)))
+  rot=Quaternion((1,0,0,0)).slerp(rot,w)
+  U=M.inverted()@Matrix.Translation(W)@rot.to_matrix().to_4x4()@Matrix.Translation(-W)@M
+  for n in changed:
+   if n.startswith(('wrist','finger','metacarpal')):target[n]=U@target[n]
   desired[f]=target
   # The retimed source's interpolated pole/grip has small frame-local drift.
   # Bind the new shaft to the ACTUAL frame's original grip, preserving its
   # relation exactly instead of inheriting a fractional source-clock mismatch.
   H=saved[f]['pole'].inverted()@M@saved[f]['bones']['wrist.L']
   poles[f]=M@target['wrist.L']@H.inverted()@Matrix.Translation((0,0,shift));sh,el,wr=[target[n].translation for n in ['upperarm01.L','lowerarm01.L','wrist.L']]
-  previews.append(dict(frame=f,sample_time=sample_time(f),shoulder=list(sh),elbow=list(el),wrist=list(wr),forward_ratio=forward_ratio(sh,el,wr),pitch_weight=w))
+  previews.append(dict(frame=f,sample_time=sample_time(f),shoulder=list(sh),elbow=list(el),wrist=list(wr),forward_ratio=forward_ratio(sh,el,wr),pitch_weight=w,pole_axis_world=list((poles[f].to_3x3()@Vector((0,0,1))).normalized())))
  if e['phase']=='inspect':
   rig['spear471_origin']=SOURCE_SHA;scene.frame_set(303);bpy.context.view_layer.update()
   vals={k:dict(value=0,threshold=v,frame=303,entity='Read-only inspection; authored metrics not applicable',expected=0,actual=0,space='source/pose inspection only') for k,v in DEFINITION.items()}
@@ -162,11 +173,12 @@ def run(bpy,out,e):
    initial=M.to_3x3()@(saved[276]['bones']['wrist.L'].translation-saved[276]['bones']['upperarm01.L'].translation);reach=((M@el)-(M@sh)).length+((M@wr)-(M@el)).length;over=max(0.,float(((M@wr)-(M@sh)).dot(F)-initial.dot(F)))/reach;track('forward_overshoot',dict(value=over,frame=f,entity='World horizontal forward distance beyond initial carry / reach',expected=0,actual=over))
   if 300<=f<=306:track('forward_ratio',dict(value=ratio,frame=f,entity='Actual wrist fore/aft distance / arm reach',expected='Alongside torso/hip, not forward',actual=ratio))
   if f==303:
+   axis=(pole.matrix_world.to_3x3()@Vector((0,0,1))).normalized();tilt=axis.angle(Vector((0,0,1)));track('pole_tilt',dict(value=tilt,frame=f,entity='Actual planted shaft versus gravity',expected='upright, max10degrees',actual=math.degrees(tilt)))
    F,L=axes(f);reach=((M@el)-(M@sh)).length+((M@wr)-(M@el)).length;lateral=abs(float(((M@wr)-(M@sh)).dot(L)))/reach;track('side_lateral_ratio',dict(value=lateral,frame=f,entity='Hand lateral reach at side plant',expected=.4,actual=lateral));start=saved[276]['world']@saved[276]['bones']['wrist.L'].translation;drop=(start.z-(M@wr).z)/reach;track('drop_shortfall',dict(value=max(0.,.4-drop),frame=f,entity='Visible wrist lowering normalized by arm reach',expected='at least0.4reach',actual=drop));track('grip_shift_abs',dict(value=abs(shift),frame=f,entity='One fixed shaft-local grasp placement, no animated sliding',expected='at most.45world/local shaft units',actual=shift))
    p=min((pole.matrix_world@v for v in bottom),key=lambda v:v.z);err=abs(p.z-ground(bpy,scene,p)-.004);track('ground_error',dict(value=err,frame=f,entity='Actual shaft butt / supported earth',expected=.004,actual=p.z-ground(bpy,scene,p)))
   records.append(dict(frame=f,sample_time=sample_time(f),wrist=list(wr),shoulder=list(sh),elbow=list(el),forward_ratio=ratio))
  cloth,provenance=h.refresh_flag(bpy,scene,rig,horse,pole,out)
- vals={k:dict(v or dict(value=0,frame=303,entity='unchanged',expected=0,actual=0),threshold=DEFINITION[k],space='rig/world matrices; dimensionless forward ratio; native/world ground units') for k,v in worst.items()};vals.update({k:dict(value=v,threshold=DEFINITION[k],frame=303,entity='Current-input flag',expected=DEFINITION[k],actual=v,space='source signatures;metres;edge ratio') for k,v in cloth.items()})
+ vals={k:dict(v or dict(value=0,frame=303,entity='unchanged',expected=0,actual=0),threshold=DEFINITION[k],space='rig/world matrices; dimensionless forward ratio; radians pole tilt; native/world ground units') for k,v in worst.items()};vals.update({k:dict(value=v,threshold=DEFINITION[k],frame=303,entity='Current-input flag',expected=DEFINITION[k],actual=v,space='source signatures;metres;edge ratio') for k,v in cloth.items()})
  fail.write_guard(out,ctx,GUARD,'post_authoring',vals);clearance=load('nihang_hand433').horse_clearance454(bpy,scene,[276,289,296,300,303,307,314,318],side='L',resolve_winding=True)
  fail.atomic_json(out/'spear471.json',dict(context=ctx,phase='drop',guard=vals,records=records,pitch_degrees=math.degrees(pitch),fixed_grip_shift=shift,prediction=prediction,cloth=provenance,clearance=clearance,scope='Slower side-drop and ground plant/hoist entry only. Horse/right/reins frozen, no art/AVapproval.'))
  if any(v['value']>v['threshold'] for v in vals.values()):raise ValueError('SPEAR471_GUARD')
