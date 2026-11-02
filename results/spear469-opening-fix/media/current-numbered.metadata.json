@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/spear469-opening-fix/media/current-clean.mp4",
+    "sha256": "5ddf32f7e242b5a4cb3487b2245c49a70221fb68b23ec456cb6bdb3efd31c093"
+  },
+  "frame_map": {
+    "path": "results/spear469-opening-fix/media/current-map.json",
+    "sha256": "dd3b0e28bfc966e9a61d113ff7e89b49b2b681cfde3098ce54d7b3127fd49bee"
+  },
+  "candidate": {
+    "path": "results/spear469-opening-fix/media/current-numbered.mp4",
+    "sha256": "c661e0504898776406cb8b68fcd2c1ebe13232c6a72a27ed8fab14d0e433b4d4"
+  },
+  "clip_id": "Spear opening",
+  "revision": "412",
+  "status": "PHASE REVIEW",
+  "fps": "24",
+  "frame_count": 105,
+  "picture_size": [
+    432,
+    796
+  ],
+  "gutter_pixels": 64,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 34,
+      "offset": 276,
+      "source_id": ".runtime/factory-native/spear469-c412-carry469/scene.blend"
+    },
+    {
+      "first": 35,
+      "last": 69,
+      "offset": 241,
+      "source_id": ".runtime/factory-native/spear469-c412-carry469/scene.blend"
+    },
+    {
+      "first": 70,
+      "last": 104,
+      "offset": 206,
+      "source_id": ".runtime/factory-native/spear469-c412-carry469/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PENDING",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged."
+}

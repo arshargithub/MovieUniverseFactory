@@ -1,0 +1,102 @@
+{
+  "jobs": [
+    {
+      "id": "spear469-c412-inspect469",
+      "start": "2026-11-02T18:27:57.061469+00:00",
+      "end": "2026-11-02T18:28:24.759236+00:00",
+      "worker_elapsed_seconds": 16.681767125002807,
+      "runner": {
+        "path": ".runtime/factory-native/spear469-c412-inspect469/runner-status.json",
+        "sha256": "11bffe01a89e160b50204d78615c477b51acc4eeb0ecbb11a867f4260b23894b"
+      },
+      "lease_elapsed_seconds": 27.69776701927185
+    },
+    {
+      "id": "spear469-c412-carry469",
+      "start": "2026-11-02T18:29:23.549303+00:00",
+      "end": "2026-11-02T18:30:36.804275+00:00",
+      "worker_elapsed_seconds": 62.10628900001757,
+      "runner": {
+        "path": ".runtime/factory-native/spear469-c412-carry469/runner-status.json",
+        "sha256": "17c2e10db3e606c10e940ce8570d546c3303df6138c671621ee758c70688579e"
+      },
+      "lease_elapsed_seconds": 73.25497198104858
+    },
+    {
+      "id": "spear469-c412-phaseL",
+      "start": "2026-11-02T18:32:16.366910+00:00",
+      "end": "2026-11-02T18:34:30.799174+00:00",
+      "worker_elapsed_seconds": 122.42685758299194,
+      "runner": {
+        "path": ".runtime/factory-native/spear469-c412-phaseL/runner-status.json",
+        "sha256": "a6b24118243b8a3233dd2aafa84e5d59ecfc093d3b0d44c321889ab1494771a1"
+      },
+      "lease_elapsed_seconds": 134.43226408958435
+    },
+    {
+      "id": "spear469-c412-phaseLB",
+      "start": "2026-11-02T18:35:48.349500+00:00",
+      "end": "2026-11-02T18:38:07.577782+00:00",
+      "worker_elapsed_seconds": 127.10953600000357,
+      "runner": {
+        "path": ".runtime/factory-native/spear469-c412-phaseLB/runner-status.json",
+        "sha256": "eadf5dde1523a25ca261a13b6857a7e6b8f5c9f904dc002bb41435c7bae4d601"
+      },
+      "lease_elapsed_seconds": 139.22828197479248
+    },
+    {
+      "id": "spear469-c412-phaseFilm",
+      "start": "2026-11-02T18:38:20.796386+00:00",
+      "end": "2026-11-02T18:39:15.416560+00:00",
+      "worker_elapsed_seconds": 42.54881358300918,
+      "runner": {
+        "path": ".runtime/factory-native/spear469-c412-phaseFilm/runner-status.json",
+        "sha256": "82fbb4a3acce188c86547143e92312479fad3e8c8c0362aa8c5f09579c23848d"
+      },
+      "lease_elapsed_seconds": 54.620173931121826
+    },
+    {
+      "id": "spear469-c412-fullFilm0",
+      "start": "2026-11-02T18:40:30.423281+00:00",
+      "end": "2026-11-02T18:42:07.349725+00:00",
+      "worker_elapsed_seconds": 84.75930462501128,
+      "runner": {
+        "path": ".runtime/factory-native/spear469-c412-fullFilm0/runner-status.json",
+        "sha256": "77e2caf15b84614fb6e2462b825d73fdd48f18df073130835c30c7a616dc9984"
+      },
+      "lease_elapsed_seconds": 96.9264440536499
+    },
+    {
+      "id": "spear469-c412-fullFilm1",
+      "start": "2026-11-02T18:42:20.694342+00:00",
+      "end": "2026-11-02T18:43:58.293873+00:00",
+      "worker_elapsed_seconds": 85.34350683400407,
+      "runner": {
+        "path": ".runtime/factory-native/spear469-c412-fullFilm1/runner-status.json",
+        "sha256": "2e57f1040f5ff3b22241c0fc99815f8792bc85f83961264388ceb432147ca1b6"
+      },
+      "lease_elapsed_seconds": 97.59953117370605
+    },
+    {
+      "id": "spear469-c412-fullFilm2",
+      "start": "2026-11-02T18:44:11.683103+00:00",
+      "end": "2026-11-02T18:44:56.629921+00:00",
+      "worker_elapsed_seconds": 32.76498462498421,
+      "runner": {
+        "path": ".runtime/factory-native/spear469-c412-fullFilm2/runner-status.json",
+        "sha256": "d7f312d746fa8a8b5bf33a170b9762fcbee9c1a00bdfac6af4c8a4b9471493df"
+      },
+      "lease_elapsed_seconds": 44.94681787490845
+    }
+  ],
+  "completed": 8,
+  "continuing": [],
+  "lease_sum_seconds": 668.7062520980835,
+  "lease_union_seconds": 668.7062520980835,
+  "worker_observed_sum_seconds": 573.7410593750246,
+  "rendered_outputs": 56,
+  "unique_film_frames": 35,
+  "unique_arm_controls": 14,
+  "repeat_film_controls": 7,
+  "scope": "412only. Prior411and planning410remain recorded separately. Clock/bootstrap/commit tails and tokens unknown; Director pause excluded only by explicit wait interval."
+}

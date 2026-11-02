@@ -510,3 +510,15 @@ CP-017 static exit evidence: selected170-seal03 ten views and both reopened imag
 ### CP-017 push receipt
 
 Normal main fast-forward `95fb7421d0df3442fc019c2e96f9774e08265027..fd5ca98002ae074e62c88b8c9ac514cf3b29aff0` pushed to `https://github.com/arshargithub/MovieUniverseFactory`; independent `git ls-remote origin refs/heads/main` confirms the exact final hash.29 related linear commits,105 unique changed text blobs,3,811,553 bytes checked across every intermediate committed version; scope/binary/credential-pattern checks pass. Implementation and design commits remain separate. Native assets/renders/downloads/credentials/private conversation history/unrelated `.DS_Store` excluded. Native-media off-device durability is not claimed. This post-push receipt is a scoped local design commit queued for the next scheduled batch, not part of the push it records. Next checkpoint180.
+
+
+## CP-044 — exchange470, 2026-11-02
+
+- Goal remains trailer plus episodes1and2. Accepted Pashtun20s, original horse rear80, tail430and camera425are protected; no new film-completion percentage or release approval.
+-463outcome comparisons did not eliminate judgment mistakes:465rejected robotic/locked-arm performance.466–467retained bounded rein response and a more open initial reach; natural performance remains pending.467requires original reference video beside each new Nihang cut.
+-468identified separate spear-opening anticipation.469trial411passed numerical preservation but failed visible compact carry, and was withheld. The historical feature stop was enforced; no counter/proof/history reset.
+-470explicitly recognizes retained progress plus newly discovered spear scope, grants five additional cycles and resumes the fixed closer-carry path.412uses one cycle; seven shared slots remain, four within this exact recipe exception. No automatic unrelated method restart or spending.
+-412now shows compact upright carry beside torso, then downward plant. Both arm controls and35film frames reviewed; original right/reins/horse and303+actor/pole state preserved. Changed pennant rebaked against actual pole input with original solver/limits. Director full-speed phase AV is pending, not an artistic/release PASS.
+- Eight actual native jobs closed; lease occupancy668.706s and observed worker573.741s.56renders comprise35unique film frames,14arm controls and7repeat controls. No Pashtun/full Sikh rerender. These are scoped runtime observations, not total tokens, pure render time or complete historical effort.
+- Strict repeat remains NOT_QUALIFIEDat296(six pixels differ, one exceeds1RGBlevel,max5; identical camera). Other six controlsmax1. No tolerance changed or old pixel substituted.
+- Next: opening Director review, then spear hoist/command and whole-action interfaces; broader leader/crowd remain separate. Current package: results/spear470-continuation/CURRENT.md. Next checkpoint480. Local records/commits do not establish remote protection; no push/S3operation, AWS/S3parked.

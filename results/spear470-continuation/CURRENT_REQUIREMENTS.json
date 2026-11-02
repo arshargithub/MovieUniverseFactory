@@ -1,0 +1,258 @@
+{
+  "brief": {
+    "path": "results/spear470-continuation/c412-brief.json",
+    "sha256": "17047890e693dfe63ad6d56c9920ac4eddc4dcc3f054f71f78cfd78609205c8f"
+  },
+  "direction": {
+    "path": "results/spear470-continuation/DIRECTOR.md",
+    "sha256": "e253a431b70970e17a3c4dba99bd68144f40d1e6e793d91f848f62ae8c264706"
+  },
+  "work_unit": {
+    "allowed_domains": [
+      "Left spear arm task/shaft path252..302 and dependent original363flag cache",
+      "Local fingers rigid relative wrist; diagnostic views"
+    ],
+    "appearance_proof": {
+      "interfaces": [
+        "Left whole arm/wrist/fingers/shaft",
+        "New flag input/pins/full pennant",
+        "Right409support and horse frozen",
+        "303+plant/hoist join"
+      ],
+      "motion_source": {
+        "path": ".runtime/factory-native/rein467-c409-start467/scene.blend",
+        "sha256": "70a23eb26f0324bfcb45d9fd3a88a5239f45bf9e2664a3ac56c669754e9e1c14"
+      },
+      "poses": [
+        276,
+        289,
+        296,
+        300,
+        303,
+        307,
+        310
+      ],
+      "views": [
+        "leader_left_chain434",
+        "leader_left_chain434_reverse",
+        "leader_fullrear455"
+      ]
+    },
+    "boundaries": [
+      {
+        "consumer": "Whole left arm/grasp source then temporal transfer; both local hand forms preserved.",
+        "id": "grasp",
+        "state": [
+          "pose",
+          "velocity",
+          "contacts"
+        ]
+      },
+      {
+        "consumer": "Torso/shoulders/right support and accepted horse remain fixed; pole/flag must be explicitly revalidated if changed.",
+        "id": "body",
+        "state": [
+          "pose",
+          "velocity",
+          "contacts"
+        ]
+      },
+      {
+        "consumer": "Accepted horse/tail/camera/music unchanged.",
+        "id": "protected",
+        "state": [
+          "pose",
+          "velocity",
+          "contacts"
+        ]
+      }
+    ],
+    "calibration": {
+      "hand431": {
+        "observation": "Director431rejects exactimage. It remains negative, not agent-revalidated from same silhouette.",
+        "verdict": "FAIL"
+      },
+      "leader427": {
+        "observation": "Actual427comparison fails integrated appearance despite current facial detail; no texture-only fix or automatic control proof can close it.",
+        "verdict": "FAIL"
+      }
+    },
+    "causal_experiment": {
+      "discriminator": "Actual276/289/296carry beside reference450/460/471before dense footage; inspect plant300/303and310interface from film and both arm sides. Reject forward thrust, wrist/cuff/contact or303+regression. Existing flag pin/stretch limits and fresh input hash required.",
+      "evidence": [
+        {
+          "path": "results/spear469-opening-fix/DIRECTOR.md",
+          "sha256": "2d4cf86219f2294c09bca328f7bc665d90ecf21476901ee64d73ee016b6c2588"
+        },
+        {
+          "path": "results/spear469-opening-fix/STRATEGY_B.md",
+          "sha256": "0985fc8635f268c8de7a817fb358d674a3bcf5a49b1fcdbfd8c502c361ee3cb6"
+        }
+      ],
+      "failed_alternatives": [
+        "355clearance-only open claw",
+        "Retaining failed thumb base while adjusting thumb IP",
+        "366spear-template thumb aperture and generic left-chain evidence",
+        "Fixed wrist leaves62.32mmapexpenetration",
+        "391arm-chain views do not expose whole pennant; no flag art credit claimed."
+      ],
+      "failure_prediction": "No longer reaching forward but new wrist/elbow/cuff or pole/flag discontinuity.",
+      "failure_response": "Reject and repair the opening source/representation within remaining allowance; no direct templatePASS.",
+      "hypothesis": "Applied411reassessment: move source289carry endpoint inward/back/down before the same coupled solve. Source289is negative, not a visual target. Replace only252..302left carry using source289compact shoulder-relative reach and upright shaft; smooth return to existing plant303. Solve original arm lengths/palm plane, preserve shaft-local grasp and local fingers. Rebuild original363cloth from changed pole, then source guards, revealing/reverse/film and every276..310film frame.",
+      "method_family": "leader-finish429",
+      "success_prediction": "Visible compact carry and purposeful downstroke, same303+native state and current-input flag.",
+      "unknown": "411retained a raised/outward carry. Does an inward/back/down endpoint replace the erroneous forward anticipation without disturbing plant or rein/horse?"
+    },
+    "cycle_window": [
+      412,
+      416
+    ],
+    "dependencies": [
+      {
+        "binding": {
+          "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+          "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44"
+        },
+        "disposition": "preserve",
+        "id": "motion80",
+        "interfaces": [
+          "pose",
+          "contacts",
+          "rearing timing"
+        ],
+        "reason": "Director-approved action is fixed."
+      },
+      {
+        "binding": {
+          "path": ".runtime/factory-native/tail426-c329-tail-target/scene.blend",
+          "sha256": "ec00536b22b80a272a95e94231f68f270992dd11052d9b406915f27ce2d35eaa"
+        },
+        "disposition": "preserve",
+        "id": "tail430",
+        "interfaces": [
+          "tail",
+          "horse source"
+        ],
+        "reason": "Director430tail accepted only in this use; no changes during leader campaign."
+      },
+      {
+        "binding": {
+          "path": ".runtime/factory-native/leader429-c332-entry_inspect/scene.blend",
+          "sha256": "8a9bdb34b5a402ea70c7a15bdae879019bc5583d4acf922ddb32d91bbc5be227"
+        },
+        "disposition": "preserve",
+        "id": "Entry0",
+        "interfaces": [
+          "actual actor source",
+          "hand/pole/garment ownership"
+        ],
+        "reason": "Canonical actual332source transport, not a guess from old component reports."
+      }
+    ],
+    "discipline": "appearance",
+    "edit_kinds": [
+      "mounted_spear469"
+    ],
+    "frozen_domains": [
+      "Right rein409arm/grasp and all rein curves",
+      "Accepted horse80/rear/tail430 and torso/head/legs",
+      "Both arms/pole at303+; flag may retain physically dependent follow-through",
+      "Camera425/environment/music and face/garments/crowd"
+    ],
+    "id": "spear469",
+    "negative_controls": [
+      {
+        "binding": {
+          "path": "results/nihang427-audit/leader-reference-current.jpg",
+          "sha256": "c85eeae5116e9676f1fcc8b2775da683040b3c713107e4a709a6df2f6bd21b84"
+        },
+        "expected": "FAIL",
+        "failure": "Cap-like crown, slab sash/lap and simplified mounted presence cannot qualify final leader.",
+        "id": "leader427"
+      },
+      {
+        "binding": {
+          "path": "results/nihang429-leader/m3-source-right340.jpg",
+          "sha256": "551b13540e1f8c795df973cb32605795b488d6bed24d5fcf9e648223f11ba029"
+        },
+        "expected": "FAIL",
+        "failure": "Director-rejected backward rein curl, despite prior visual PASS.",
+        "id": "hand431"
+      }
+    ],
+    "operations": [
+      "nihang_patch",
+      "nihang_frames"
+    ],
+    "phase": "carry_to_plant",
+    "positive_criteria": [
+      {
+        "comparison": "Original450/460/471carry and480/489plant versus actual276..310whole film and left/reverse controls.",
+        "failure": "Forward thrust at opening, geometry/contact/cuff failure, smooth but still robotic performance cannot pass from metrics.",
+        "id": "leader",
+        "reference_feature": "Compact upright spear beside torso before downward plant; no reaching forward first."
+      }
+    ],
+    "primary_outcome": "Compact upright spear carry beside torso, followed by a downward plant; no forward-reaching anticipation. Preserve409rein/horse and303+arm/pole motion; whole signal remains unaccepted.",
+    "reference": "power435",
+    "scope_challenge": {
+      "counterexample": "Shortening reach can produce a shelf or sudden plant; upright shaft alone does not prove natural motion.",
+      "evidence": [
+        {
+          "path": "results/spear469-opening-fix/DIRECTOR.md",
+          "sha256": "2d4cf86219f2294c09bca328f7bc665d90ecf21476901ee64d73ee016b6c2588"
+        },
+        {
+          "path": "results/spear469-opening-fix/STRATEGY_B.md",
+          "sha256": "0985fc8635f268c8de7a817fb358d674a3bcf5a49b1fcdbfd8c502c361ee3cb6"
+        }
+      ],
+      "observation": "411failed positive compact carry despite valid guards; source endpoint itself was wrong. Same causal unit, stronger target before dense motion.",
+      "status": "PASS"
+    },
+    "scope_decision": {
+      "allowance_binding": {
+        "path": "results/arms466-rein-response/DIRECTOR.md",
+        "sha256": "bf66d085988e3a8e3979f0e45891bb8fca3cb07e1a481868aa0fa159e007eefb"
+      },
+      "considered_outcomes": [
+        {
+          "criterion": "Compact upright spear carry beside torso, followed by a downward plant; no forward-reaching anticipation. Preserve409rein/horse and303+arm/pole motion; whole signal remains unaccepted.",
+          "disposition": "current",
+          "id": "spear469",
+          "reason": "Opening carry and coupled shaft/flag form one causal unit"
+        },
+        {
+          "criterion": "Crest/landing and spear hoist",
+          "disposition": "deferred",
+          "id": "later-arms",
+          "reason": "Separate remaining units, not accepted"
+        }
+      ],
+      "coupled_context": "Arm, local whole grip and shaft station form one contact system. Pole path/flag can remain fixed only if reach allows.",
+      "current_child": "spear469",
+      "decision": "keep",
+      "independent_judgment": "Compact upright spear carry beside torso, followed by a downward plant; no forward-reaching anticipation. Preserve409rein/horse and303+arm/pole motion; whole signal remains unaccepted.",
+      "integration_proof": "Complete rear with incorporated hands/arm, not only grip closeup.",
+      "parent_task": "sikh335-supporting-appearance",
+      "rationale": "Latest469explicitly authorizes the identified spear correction using same remaining five slots; no new ceiling or broader appearance work.",
+      "worst_proof": "Actual276/289/296carry beside reference450/460/471before dense footage; inspect plant300/303and310interface from film and both arm sides. Reject forward thrust, wrist/cuff/contact or303+regression. Existing flag pin/stretch limits and fresh input hash required."
+    },
+    "task": "sikh335-supporting-appearance",
+    "version": 2
+  },
+  "protected": [
+    "Accepted80horse rear/body",
+    "Accepted430tail426",
+    "Provisional425camera and existing audio",
+    "All original tasks/counters/failures/retirements"
+  ],
+  "phase_scope": {
+    "unit": "spear469",
+    "phase": "carry_to_plant",
+    "outcome": "Compact upright spear carry beside torso, followed by a downward plant; no forward-reaching anticipation. Preserve409rein/horse and303+arm/pole motion; whole signal remains unaccepted.",
+    "claims": [
+      "spear_plant"
+    ]
+  }
+}

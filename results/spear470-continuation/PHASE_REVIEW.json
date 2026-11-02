@@ -1,0 +1,140 @@
+{
+  "status": "AWAITING_DIRECTOR_PHASE_AV",
+  "manifest": {
+    "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+    "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+  },
+  "clip": {
+    "path": "results/spear469-opening-fix/media/current-numbered.mp4",
+    "sha256": "c661e0504898776406cb8b68fcd2c1ebe13232c6a72a27ed8fab14d0e433b4d4"
+  },
+  "candidate": {
+    "version": "spear470-c412-carry",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/spear469-c412-carry469/scene.blend",
+        "sha256": "7bb614b81720dbfa3d1ca3b3000d7421eb274f24215ed898f0cd147f79310ae0"
+      },
+      "clip": {
+        "path": "results/spear469-opening-fix/media/current-numbered.mp4",
+        "sha256": "c661e0504898776406cb8b68fcd2c1ebe13232c6a72a27ed8fab14d0e433b4d4"
+      }
+    }
+  },
+  "evidence": {
+    "spear303": {
+      "binding": {
+        "path": ".runtime/factory-native/spear469-c412-phaseL/frame-0303.png",
+        "sha256": "32e59ffe83c9437b9e074641f4a8d5d694c614e14c09c1dd9f2bdf421856524f"
+      },
+      "candidate_digest": "467d1864999c17a57978fd176898757d9b9b40dbc7ac4bf1ec2c1234e25c8b5e",
+      "mode": "image"
+    }
+  },
+  "contract_checks397": [
+    {
+      "id": "leader",
+      "status": "NOT_RUN",
+      "cells": [
+        {
+          "id": "spear_plant",
+          "status": "NOT_RUN",
+          "evidence": [
+            "spear303"
+          ],
+          "comparison463": {
+            "claim": "spear_plant",
+            "manifest": {
+              "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+              "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+            },
+            "reference_frame": 489,
+            "candidate_frame": 303,
+            "view": "leader_left_chain434",
+            "reference_source": {
+              "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+              "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+            },
+            "reference_image": {
+              "path": "results/spear468-reference-opening/ref489.png",
+              "sha256": "2896102d4cd65e4d56ef112aded5709744e69a232c084659cdc1c7a5a5c227af"
+            },
+            "candidate_image": "spear303",
+            "paired_image": {
+              "path": "results/spear470-continuation/reference-current303.jpg",
+              "sha256": "ded5399b334a1d706f5a8e673f27a39828dfeec499a04f0be151faae8da6aa33"
+            },
+            "candidate_sample": {
+              "path": "results/spear470-continuation/sample303.json",
+              "sha256": "0feb46e02ca2c924dbb9d67a30841ed2239343c2df8cd9cedf11fccc13feaa4c"
+            },
+            "observed": "Reference489shows a low hand with extended spear arm at the downward plant. Actual303left/reverse controls show low near-extended support and connected shaft grip. Actual276/289nowcarry the upright spear with upper arm down near torso; all35film images show the intervening lowering. Source303plant is preserved, not a new full-action acceptance.",
+            "largest_mismatch": "Different camera/body yaw and character/prop proportions prevent literal silhouette/angle matching. Reference hand pixels are small. No exact3Dangle or identity match inferred; whole-signal motion remains outside this opening unit.",
+            "projection_limits": "Original576x1024reference; declared400x312actor crop. Different camera and body yaw; no exact3Djoint angle recovered. Separate revealing/reverse and film evidence retained.",
+            "mismatch_status": "optional"
+          }
+        }
+      ]
+    }
+  ],
+  "frames": [
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310
+  ],
+  "checked_views": [
+    "leader_left_chain434",
+    "leader_left_chain434_reverse",
+    "leader_fullrear455"
+  ],
+  "frame_review": {
+    "path": "results/spear470-continuation/FRAME_REVIEW.json",
+    "sha256": "73ecef330a0ac0769c4001fd4dbfe5b53de90c744a90bef1eaebea1ad9072730"
+  },
+  "reference_crop_provenance": {
+    "source": {
+      "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+      "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+    },
+    "frame": 489,
+    "crop_pixels": [
+      100,
+      336,
+      400,
+      312
+    ],
+    "role": "Original mechanics only; different viewpoint, no exact3Dangle inference."
+  }
+}

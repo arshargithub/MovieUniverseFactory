@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/spear469-opening-fix/media/reference-opening-clean.mp4",
+    "sha256": "4d8ad16449c6273fe7ad90044c8ec3c3964849e70ac7797a34963bf156100478"
+  },
+  "frame_map": {
+    "path": "results/spear469-opening-fix/media/reference-opening-map.json",
+    "sha256": "13413b44f921aab51d32b6c24fc1ff9d7ed7c5b3bf4959aaff658cbc25e48ca8"
+  },
+  "candidate": {
+    "path": "results/spear469-opening-fix/media/reference-opening-numbered.mp4",
+    "sha256": "f032a66349170d8b47aa2c7308ea1ce3c9bd72444e7987b574f9f5054a35668b"
+  },
+  "clip_id": "Nihang ref",
+  "revision": "b",
+  "status": "REF 30fps crop",
+  "fps": "30",
+  "frame_count": 138,
+  "picture_size": [
+    400,
+    312
+  ],
+  "gutter_pixels": 64,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 45,
+      "offset": 450,
+      "source_id": "original-reference-b"
+    },
+    {
+      "first": 46,
+      "last": 91,
+      "offset": 404,
+      "source_id": "original-reference-b"
+    },
+    {
+      "first": 92,
+      "last": 137,
+      "offset": 358,
+      "source_id": "original-reference-b"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "label_inspection": [
+    {
+      "path": "results/spear469-opening-fix/media/reference-opening-encoded0.png",
+      "sha256": "03b9d8f94f54d182c8423ffa9c3a145c33e95e94fbfd5922d91c28a2591b010c"
+    },
+    {
+      "path": "results/spear469-opening-fix/media/reference-opening-encoded69.png",
+      "sha256": "f7e47a1cf3e352d01d39db684844eefb0a2e2997c8c77cbf414eb2459415e484"
+    },
+    {
+      "path": "results/spear469-opening-fix/media/reference-opening-encoded137.png",
+      "sha256": "e7381c1284bc67c4b87d8da8c917e6a146b472dbed01ea9e216c8cfea8e03822"
+    }
+  ],
+  "inspection_scope": "Actual decoded first/middle/last frame labels checked. No AV qualification."
+}

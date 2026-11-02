@@ -1,0 +1,165 @@
+[
+  {
+    "id": "inspect469",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual276/289/296carry beside reference450/460/471before dense footage; inspect plant300/303and310interface from film and both arm sides. Reject forward thrust, wrist/cuff/contact or303+regression. Existing flag pin/stretch limits and fresh input hash required.",
+    "native_recipe": {
+      "path": "results/spear469-opening-fix/c412-inspect469-recipe.json",
+      "sha256": "b620b53ae9db67a7e89742e4c0aaad0780ac858cf93744ec7d8fd922afd92ff8"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/rein467-c409-start467/scene.blend",
+      "sha256": "70a23eb26f0324bfcb45d9fd3a88a5239f45bf9e2664a3ac56c669754e9e1c14"
+    }
+  },
+  {
+    "id": "carry469",
+    "kind": "proof",
+    "depends_on": [
+      "inspect469"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual276/289/296carry beside reference450/460/471before dense footage; inspect plant300/303and310interface from film and both arm sides. Reject forward thrust, wrist/cuff/contact or303+regression. Existing flag pin/stretch limits and fresh input hash required.",
+    "native_recipe": {
+      "path": "results/spear469-opening-fix/c412-carry469-recipe.json",
+      "sha256": "478ed2c74cc4c557f8f6524b1ce9d35461188e049229ac8990c8b71a88f390d6"
+    }
+  },
+  {
+    "id": "phaseL",
+    "kind": "proof",
+    "depends_on": [
+      "carry469"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual276/289/296carry beside reference450/460/471before dense footage; inspect plant300/303and310interface from film and both arm sides. Reject forward thrust, wrist/cuff/contact or303+regression. Existing flag pin/stretch limits and fresh input hash required.",
+    "native_recipe": {
+      "path": "results/spear469-opening-fix/c412-phaseL-recipe.json",
+      "sha256": "f0212b31d02274bbc7431abf4a83dd57ccfdf1565ba6efe79a1695687c688185"
+    }
+  },
+  {
+    "id": "phaseLB",
+    "kind": "proof",
+    "depends_on": [
+      "carry469"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual276/289/296carry beside reference450/460/471before dense footage; inspect plant300/303and310interface from film and both arm sides. Reject forward thrust, wrist/cuff/contact or303+regression. Existing flag pin/stretch limits and fresh input hash required.",
+    "native_recipe": {
+      "path": "results/spear469-opening-fix/c412-phaseLB-recipe.json",
+      "sha256": "82694eb8699732989734e3b9230a22062cc3b3dbcebc631114ec4784dc949c45"
+    }
+  },
+  {
+    "id": "phaseFilm",
+    "kind": "proof",
+    "depends_on": [
+      "carry469"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual276/289/296carry beside reference450/460/471before dense footage; inspect plant300/303and310interface from film and both arm sides. Reject forward thrust, wrist/cuff/contact or303+regression. Existing flag pin/stretch limits and fresh input hash required.",
+    "native_recipe": {
+      "path": "results/spear469-opening-fix/c412-phaseFilm-recipe.json",
+      "sha256": "b1c3a8bb397dd94a716b5ca6a5a6aff45e5625337a602eb758fce2ebcc6ba9d2"
+    }
+  },
+  {
+    "id": "fullFilm0",
+    "kind": "proof",
+    "depends_on": [
+      "carry469",
+      "phaseL",
+      "phaseLB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual276/289/296carry beside reference450/460/471before dense footage; inspect plant300/303and310interface from film and both arm sides. Reject forward thrust, wrist/cuff/contact or303+regression. Existing flag pin/stretch limits and fresh input hash required.",
+    "native_recipe": {
+      "path": "results/spear469-opening-fix/c412-fullFilm0-recipe.json",
+      "sha256": "857a03a800b017d46563d4fd4f2e3e631210399c9a4fde7552534588cbb1c082"
+    }
+  },
+  {
+    "id": "fullFilm1",
+    "kind": "proof",
+    "depends_on": [
+      "carry469",
+      "phaseL",
+      "phaseLB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual276/289/296carry beside reference450/460/471before dense footage; inspect plant300/303and310interface from film and both arm sides. Reject forward thrust, wrist/cuff/contact or303+regression. Existing flag pin/stretch limits and fresh input hash required.",
+    "native_recipe": {
+      "path": "results/spear469-opening-fix/c412-fullFilm1-recipe.json",
+      "sha256": "346df8ca90ef9cc8aa4987b69ad92e72d54117c307654c906c170e8521da08c1"
+    }
+  },
+  {
+    "id": "fullFilm2",
+    "kind": "proof",
+    "depends_on": [
+      "carry469",
+      "phaseL",
+      "phaseLB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual276/289/296carry beside reference450/460/471before dense footage; inspect plant300/303and310interface from film and both arm sides. Reject forward thrust, wrist/cuff/contact or303+regression. Existing flag pin/stretch limits and fresh input hash required.",
+    "native_recipe": {
+      "path": "results/spear469-opening-fix/c412-fullFilm2-recipe.json",
+      "sha256": "3e0ae3b5669ac29f480f8b54220ac133b437293c3fc000baf6a8c9e1040e5d88"
+    }
+  }
+]
