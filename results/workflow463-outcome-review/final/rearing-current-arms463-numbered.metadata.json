@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/workflow463-outcome-review/final/rearing-current-arms463-clean.mp4",
+    "sha256": "ec686378c77df7fb432eca9b28d03753db29d626e7dca03d2e9be43df7f1aac3"
+  },
+  "frame_map": {
+    "path": "results/workflow463-outcome-review/final/native-frame-index463.json",
+    "sha256": "b6e553d9e9655500cf78b2537e3d421bd10a2b2c6b9bf4718ff6d2a4f0262ec7"
+  },
+  "candidate": {
+    "path": "results/workflow463-outcome-review/final/rearing-current-arms463-numbered.mp4",
+    "sha256": "90aa3696939e260de4a8580f4874262e20e536a457253d781efff381cce7bf10"
+  },
+  "clip_id": "Nihang-arms",
+  "revision": "463-c404",
+  "status": "Director-review-pending",
+  "fps": "24",
+  "frame_count": 92,
+  "picture_size": [
+    432,
+    768
+  ],
+  "gutter_pixels": 64,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 91,
+      "offset": 276,
+      "source_id": ".runtime/factory-native/leader463-c404-source463/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "label_evidence": [
+    {
+      "path": "results/workflow464-profile-continuation/inspection/encoded-000.png",
+      "sha256": "2cd46261fb5ed6eab07086841f6df0562296ea974fd6d13e81f97d072dbe049b"
+    },
+    {
+      "path": "results/workflow464-profile-continuation/inspection/encoded-046.png",
+      "sha256": "b7461d3f920c9d238d73bd863e5d28a1547ae0824ec389f3a2060deccda1269d"
+    },
+    {
+      "path": "results/workflow464-profile-continuation/inspection/encoded-091.png",
+      "sha256": "f0b8c5a56a24f3f4cfb10fb536a5e1ab6c8b48b2b73e67674f70b1606004d5b0"
+    }
+  ],
+  "label_observation": "Actually inspected encoded indices0,46,91: source276,322,367 and time0,1.917,3.792; gutter readable without cropping picture or labels."
+}

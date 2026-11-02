@@ -1,0 +1,41 @@
+{
+  "candidate": {
+    "path": "results/workflow463-outcome-review/final/rearing-current-arms463-clean.mp4",
+    "sha256": "ec686378c77df7fb432eca9b28d03753db29d626e7dca03d2e9be43df7f1aac3"
+  },
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 432,
+        "height": 768,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "92"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_read_frames": "180"
+      }
+    ],
+    "format": {
+      "duration": "3.833333"
+    }
+  },
+  "audio_source": {
+    "path": ".runtime/art-direction/sikh426-tail/rear-tail-review-with-music.mp4",
+    "sha256": "77b8201753fd12aacfa4e2f1884c935450e626eff7cdd06c4e53a438e1e3aeb4"
+  },
+  "audio_use": "Existing426audio only; source252clock trimmed1.0s for276start. ReencodedAAC192k; no new mix or oldvideo.",
+  "manifest": {
+    "path": "results/workflow463-outcome-review/final/native-frame-index463.json",
+    "sha256": "b6e553d9e9655500cf78b2537e3d421bd10a2b2c6b9bf4718ff6d2a4f0262ec7"
+  },
+  "full_decode": "PASS",
+  "scope": "Technical media validation, not perceptualAVpass."
+}

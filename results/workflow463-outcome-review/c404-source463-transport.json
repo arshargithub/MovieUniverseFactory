@@ -1,0 +1,54 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Read-only save matches actual qualified parent selected snapshot/dependencies.",
+  "comparison": "Actual source-bound numerical guard and saved-output controls only.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/leader463-c404-source463/snapshot.json",
+      "sha256": "820ddc09c0cec71df04a0fe5aa19af5f94181193af7f664d23ccba2db242d787"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/leader463-c404-source463/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/leader463-c404-source463/script-diagnostics.json",
+      "sha256": "ec11ee08bd4b02865217264a736b30eb658c20e02283e6b3974c3a97f2bf90c2"
+    },
+    "native": {
+      "path": ".runtime/factory-native/leader463-c404-source463/scene.blend",
+      "sha256": "9a6527b84d51ca483c9a2dabf2067c6defcfbbf5b5b193a1cfd639ac43bbc382"
+    }
+  },
+  "run_digest": "2adc491898352482af97d162b79c738aa39ad0895d7ed912ed84361b2da4408c",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Read-only save matches actual qualified parent selected snapshot/dependencies."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Read-only save matches actual qualified parent selected snapshot/dependencies."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Read-only save matches actual qualified parent selected snapshot/dependencies."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Read-only save matches actual qualified parent selected snapshot/dependencies."
+    },
+    "ownership455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Read-only save matches actual qualified parent selected snapshot/dependencies."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned outputs/source verified, no anatomical/functional/reference/AVqualification. Read-only save matches actual qualified parent selected snapshot/dependencies."
+    }
+  }
+}
