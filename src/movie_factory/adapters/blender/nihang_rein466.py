@@ -6,20 +6,23 @@ import numpy as np
 
 KIND = 'mounted_rein466'
 SOURCE_SHA = '9a6527b84d51ca483c9a2dabf2067c6defcfbbf5b5b193a1cfd639ac43bbc382'
+START_SOURCE_SHA = '98f9e78f68a5bcabceab0ff32263a3fd9ce7f1e4b67130c409a715f7522dca75'
 FRAMES = tuple(range(252, 392))
 ACTIVE = (276, 391)
 SOURCE_GUARD = 'REIN466_SOURCE'
 SOURCE_DEFINITION = {'source_valid': 0}
 GUARD = 'REIN466_PRESERVATION'
 DEFINITION = dict(pose=1e-5, frozen=1e-5, horse=0, pole=1e-5,
-                  local_hand=1e-5, segments=1e-5, outside=1e-5, rein_prefix=1e-5)
+                  local_hand=1e-5, segments=1e-5, outside=1e-5, rein_prefix=1e-5, outside_reins=1e-5)
 
 
 def validate(e):
     if (set(e) != {'kind', 'target', 'phase', 'variant'} or e['kind'] != KIND
-            or e['target'] != 'mounted leader' or e['phase'] not in {'inspect', 'response'}
-            or e['variant'] not in {'follow-a', 'follow-b', 'follow-c'}):
+            or e['target'] != 'mounted leader' or e['phase'] not in {'inspect', 'response', 'start_inspect', 'start'}
+            or e['variant'] not in {'follow-a', 'follow-b', 'follow-c', 'follow-d'}):
         raise ValueError('REIN466_SCOPE')
+    if (e['phase'] in {'start_inspect','start'}) != (e['variant']=='follow-d'):
+        raise ValueError('REIN467_PHASE_VARIANT')
     return e
 
 
@@ -84,6 +87,30 @@ def response_path(samples, variant):
     return targets
 
 
+def opening_weight(f):
+    def q(t):
+        t=float(np.clip(t,0.,1.));return t*t*t*(10.-15.*t+6.*t*t)
+    return q((f-276)/20.)*(1-q((f-296)/14.))
+
+
+def opening_path(samples):
+    """Open the existing reach locally; preserve every pose at/after310.
+
+    Elbow angle is an output of reach, not an animated target. No180degree lock.
+    """
+    result=[]
+    for row in samples:
+        sh=np.array(row['shoulder']);w=np.array(row['wrist']);weight=opening_weight(row['frame'])
+        ray=w-sh;distance=float(np.linalg.norm(ray));requested=w.copy();projection=0.
+        if weight:
+            wanted=distance+.024*weight
+            limit=(.97+.025*weight)*sum(row['lengths'])
+            projection=max(0.,wanted-limit)
+            requested=sh+ray/distance*min(wanted,limit)
+        result.append(dict(frame=row['frame'],wrist=requested.tolist(),requested=requested.tolist(),weight=weight,reach_projection=projection))
+    return result
+
+
 def elbow(s, e, w, nw):
     s,e,w,nw = [np.asarray(v,float) for v in (s,e,w,nw)]
     a,b = np.linalg.norm(e-s),np.linalg.norm(w-e)
@@ -109,12 +136,19 @@ def run(bpy,out,e):
     scene=load('nihang_support').select_production_scene(bpy)
     rig=bpy.data.objects['MF coherent Nihang rig'];horse=bpy.data.objects['horse.rig']
     pole=bpy.data.objects['LEADER spear world contact owner']
-    source_ok=(ctx['source']['sha256']==SOURCE_SHA if e['phase']=='inspect'
-               else rig.get('rein466_origin')==SOURCE_SHA and not rig.get('rein466_response'))
+    opening=e['phase'] in {'start_inspect','start'}
+    active=(276,310) if opening else ACTIVE
+    if opening:
+        source_ok=(ctx['source']['sha256']==START_SOURCE_SHA if e['phase']=='start_inspect'
+                   else rig.get('rein467_origin')==START_SOURCE_SHA and not rig.get('rein467_start'))
+        source_ok=source_ok and rig.get('rein466_response')=='follow-c'
+    else:
+        source_ok=(ctx['source']['sha256']==SOURCE_SHA if e['phase']=='inspect'
+                   else rig.get('rein466_origin')==SOURCE_SHA and not rig.get('rein466_response'))
     source_ok=source_ok and rig.get('arms463_phase')=='transfer'
     fail.write_guard(out,ctx,SOURCE_GUARD,'before_authoring',dict(source_valid=dict(
-        value=int(not source_ok),threshold=0,frame=303,entity='Current404or admitted466inspection derivative',
-        expected=SOURCE_SHA,actual=ctx['source']['sha256'],space='source lineage')))
+        value=int(not source_ok),threshold=0,frame=303,entity='Bound404/408source or admitted inspection derivative',
+        expected=START_SOURCE_SHA if opening else SOURCE_SHA,actual=ctx['source']['sha256'],space='source lineage')))
     if not source_ok:raise ValueError('REIN466_SOURCE')
     names=list(rig.data.bones.keys())
     changed=[n for n in names if n.endswith('.R') and n.startswith(('upperarm','lowerarm','wrist','finger','metacarpal'))]
@@ -132,8 +166,8 @@ def run(bpy,out,e):
         samples.append(dict(frame=f,shoulder=list(sh),elbow=list(el),wrist=list(w),bit=list(bit),
                             lengths=[(el-sh).length,(w-el).length]))
     report=dict(context=ctx,recipe=e,samples=samples,scope='Task-space phase trial only; no artistic or AV verdict.')
-    if e['phase']=='inspect':
-        rig['rein466_origin']=SOURCE_SHA
+    if e['phase'] in {'inspect','start_inspect'}:
+        rig['rein467_origin' if opening else 'rein466_origin']=START_SOURCE_SHA if opening else SOURCE_SHA
         scene.frame_set(303);bpy.context.view_layer.update()
         old=saved[303]['bones']
         error=max(fail.matrix_error(rig.pose.bones[n].matrix,old[n],303,n)['value'] for n in names)
@@ -141,7 +175,7 @@ def run(bpy,out,e):
         rein_error=max((ob.matrix_world@Vector(p.co[:3])-paths[ob.name][303-FRAMES[0]][i]).length
                        for ob in reins for i,p in enumerate(ob.data.splines[0].points))
         actual=dict(pose=error,frozen=error,horse=int(horse_sig()!=saved[303]['horse']),
-                    pole=pole_error,local_hand=error,segments=error,outside=error,rein_prefix=rein_error)
+                    pole=pole_error,local_hand=error,segments=error,outside=error,rein_prefix=rein_error,outside_reins=rein_error)
         vals={k:dict(value=v,threshold=DEFINITION[k],frame=303,entity='actual no-edit loaded baseline',
                      expected=0,actual=v,space='rig/world matrices and metres') for k,v in actual.items()}
         fail.write_guard(out,ctx,GUARD,'inspection_preservation',vals)
@@ -149,7 +183,7 @@ def run(bpy,out,e):
         fail.atomic_json(out/'rein466.json',report)
         if any(v['value']>v['threshold'] for v in vals.values()):raise ValueError('REIN466_INSPECT_DRIFT')
         return dict(report='rein466.json')
-    path=response_path(samples,e['variant']);desired={};metrics=[]
+    path=opening_path(samples) if opening else response_path(samples,e['variant']);desired={};metrics=[]
     for row,goal in zip(samples,path):
         f=row['frame'];old=saved[f]['bones'];target={n:m.copy() for n,m in old.items()}
         if goal['weight']:
@@ -179,7 +213,7 @@ def run(bpy,out,e):
         tracks=[]
         for i,f in enumerate(FRAMES):
             scene.frame_set(f);bpy.context.view_layer.update();path=paths[ob.name][i];new=[p.copy() for p in path]
-            if ACTIVE[0]<f<ACTIVE[1]:
+            if active[0]<f<active[1]:
                 mapping=rig.matrix_world@rig.pose.bones['wrist.R'].matrix@rig.data.bones['wrist.R'].matrix_local.inverted()
                 ax=(mapping.to_3x3()@across).normalized();pa=(mapping.to_3x3()@palm).normalized()
                 world=lambda n:rig.matrix_world@rig.pose.bones[n+'.R'].head
@@ -198,7 +232,7 @@ def run(bpy,out,e):
         scene.frame_set(f);bpy.context.view_layer.update();old=saved[f]['bones']
         for n in names:
             track('pose' if n in changed else 'frozen',fail.matrix_error(rig.pose.bones[n].matrix,desired[f][n],f,n))
-            if not ACTIVE[0]<f<ACTIVE[1]:track('outside',fail.matrix_error(rig.pose.bones[n].matrix,old[n],f,n))
+            if not active[0]<f<active[1]:track('outside',fail.matrix_error(rig.pose.bones[n].matrix,old[n],f,n))
         inv=rig.pose.bones['wrist.R'].matrix.inverted();oi=old['wrist.R'].inverted()
         for n in changed:
             if n.startswith(('wrist','finger','metacarpal')):track('local_hand',fail.matrix_error(inv@rig.pose.bones[n].matrix,oi@old[n],f,n))
@@ -213,12 +247,16 @@ def run(bpy,out,e):
             for k in range(start):
                 val=(ob.matrix_world@Vector(ob.data.splines[0].points[k].co[:3])-paths[ob.name][f-FRAMES[0]][k]).length
                 track('rein_prefix',dict(value=val,frame=f,entity=ob.name,expected=0,actual=val))
+            if not active[0]<f<active[1]:
+                for k,point in enumerate(ob.data.splines[0].points):
+                    val=(ob.matrix_world@Vector(point.co[:3])-paths[ob.name][f-FRAMES[0]][k]).length
+                    track('outside_reins',dict(value=val,frame=f,entity=ob.name,expected=0,actual=val))
     vals={k:dict(v or dict(value=0,frame=303,entity='unchanged',expected=0,actual=0),threshold=DEFINITION[k],space='rig/world matrices,metres; exact horse signature') for k,v in worst.items()}
     fail.write_guard(out,ctx,GUARD,'post_bake',vals)
-    report.update(guard=vals,records=metrics,prediction=prediction)
+    report.update(guard=vals,records=metrics,prediction=prediction,active_window=list(active),preserved_after_frame=310 if opening else None)
     report['clearance']=load('nihang_hand433').horse_clearance454(bpy,scene,list(range(296,338)))
     fail.atomic_json(out/'rein466.json',report)
     if any(v['value']>v['threshold'] for v in vals.values()):raise ValueError('REIN466_PRESERVATION')
-    rig['rein466_response']=e['variant']
+    rig['rein467_start' if opening else 'rein466_response']=e['variant']
     scene.frame_set(303);bpy.context.view_layer.update()
     return dict(report='rein466.json')

@@ -231,7 +231,7 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
         need(state['brief'].get('outcome_review463'), 'REIN466_OUTCOME_REQUIRED')
         phase=recipe['edits'][0]['phase']
         need(op['produces']==['transport'], 'REIN466_NOT_ART_PASS')
-        if phase=='inspect':
+        if phase in {'inspect','start_inspect'}:
             need(op['class']=='control' and not op['requires'], 'REIN466_INSPECT_ONLY')
         else:
             need(op['class']=='target' and set(op['requires'])=={'transport'}, 'REIN466_INSPECTION_BEFORE_RESPONSE')

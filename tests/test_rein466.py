@@ -75,3 +75,20 @@ def test_outward_workspace_is_continuous_not_an_angle_channel():
             assert y['wrist'][0] == pytest.approx(x['wrist'][0]-.05)
             assert y['wrist'][1:] == pytest.approx(x['wrist'][1:])
         if s['frame']<=276 or s['frame']>=391:assert y['wrist']==s['wrist']
+
+
+def test_opening_reach_preserves_the_later_path_and_joint_lengths():
+    ss=samples();out=h.opening_path(ss)
+    for a,b in zip(ss,out):
+        if a['frame']<=276 or a['frame']>=310:assert b['wrist']==a['wrist']
+        if a['frame']==296:
+            sh=np.array(a['shoulder']);assert np.linalg.norm(np.array(b['wrist'])-sh)>np.linalg.norm(np.array(a['wrist'])-sh)
+    assert h.opening_weight(296)==1 and h.opening_weight(310)==0
+    assert h.opening_weight(303)==pytest.approx(.5)
+
+
+def test_opening_recipe_cannot_use_another_phase_or_source_family():
+    for phase in ['start_inspect','start']:
+        h.validate(dict(kind=h.KIND,target='mounted leader',phase=phase,variant='follow-d'))
+        with pytest.raises(ValueError):h.validate(dict(kind=h.KIND,target='mounted leader',phase=phase,variant='follow-c'))
+    with pytest.raises(ValueError):h.validate(dict(kind=h.KIND,target='mounted leader',phase='response',variant='follow-d'))
