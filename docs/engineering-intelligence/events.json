@@ -3223,6 +3223,34 @@
       "engineering_cost_usd": null,
       "exact_net_work_seconds": null,
       "experiment_provider_calls": 0
+    },
+    {
+      "event_id": "director465-arm-performance-false-positive",
+      "event_type": "engineering_outcome",
+      "recorded_date": "2026-11-02",
+      "reported_model": null,
+      "reported_reasoning_effort": null,
+      "runtime_verified": false,
+      "policy_default": "Sol6.1High; no new separate model call or escalation.",
+      "scope": "Director465rejects exact404integrated both-arm performance; read-only source audit and canonical proof invalidation.",
+      "failure_class": [
+        "fixed_direction_support",
+        "pose_interpolation_not_performance",
+        "prospective_visual_review_false_positive",
+        "literal_angle_interpretation"
+      ],
+      "outcome": "Director rejects robotic/nonfluid motion and continued elbow lock.401/404pose/integration proofs invalidated; static/source/transport history retained. Code shows fixed shoulder-relative rein ray and narrow139..150degree elbow range, sparse held spear poses. No new native work. Cycle404,remaining0. Bounded reference-timed phase replacement proposed, not executed.",
+      "evidence": [
+        "results/workflow465-arm-rejection/DIRECTOR_VERDICT.json",
+        "results/workflow465-arm-rejection/AUDIT.md",
+        "results/workflow465-arm-rejection/actual-kinematics.json",
+        "docs/knowledge/OUTCOME_REVIEW_465_FAILURE.md"
+      ],
+      "implementation_commits": [],
+      "engineering_subscription_usage": null,
+      "engineering_cost_usd": null,
+      "exact_net_work_seconds": null,
+      "experiment_provider_calls": 0
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",

@@ -47,3 +47,12 @@ plant/rein/hoist/settle mismatches; it is not independent vision qualification
 or an accepted corrected native-arm positive. The next target proof is the
 prospective test. Preserve uncertainty and future escaped-defect observations.
 See `results/workflow463-outcome-review/IMPLEMENTATION.md` for measured scope.
+
+## Prospective calibration result465
+
+Director465rejected the current404integration for robotic movement and continued
+elbow locking. The internal readiness judgment was a false positive despite
+source/phase/schema checks.401/404pose proofs were invalidated; static/transport
+facts remain scoped. See [measured failure and carry-forward](OUTCOME_REVIEW_465_FAILURE.md).
+No reliable autonomous performance judgment or reduction in Director inputs is
+qualified by463/464.

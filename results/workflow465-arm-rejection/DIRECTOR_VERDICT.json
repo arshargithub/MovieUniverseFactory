@@ -1,0 +1,47 @@
+{
+  "status": "DIRECTOR_REJECTED",
+  "candidate": {
+    "clip": {
+      "path": "results/workflow463-outcome-review/final/rearing-current-arms463-numbered.mp4",
+      "sha256": "90aa3696939e260de4a8580f4874262e20e536a457253d781efff381cce7bf10"
+    },
+    "native": {
+      "path": ".runtime/factory-native/leader463-c404-source463/scene.blend",
+      "sha256": "9a6527b84d51ca483c9a2dabf2067c6defcfbbf5b5b193a1cfd639ac43bbc382"
+    },
+    "manifest": {
+      "path": "results/workflow463-outcome-review/final/native-frame-index463.json",
+      "sha256": "b6e553d9e9655500cf78b2537e3d421bd10a2b2c6b9bf4718ff6d2a4f0262ec7"
+    }
+  },
+  "supersedes_pending_queue": {
+    "path": "results/workflow463-outcome-review/AV_QUEUE.json",
+    "sha256": "d79c55c58bedd72d7d29d0b9206765c51ba047af3d02f1b2dc710ecba77d5082"
+  },
+  "director": {
+    "path": "results/workflow465-arm-rejection/DIRECTOR.md",
+    "sha256": "aa6063fe03b34ee6ce00f8c710388b53b043c3420995a1af88e9bb42fa60bb50"
+  },
+  "findings": [
+    {
+      "id": "arm-performance-465",
+      "status": "FAIL",
+      "observation": "Robotic/nonfluid movement; elbow remains perceptually locked regardless of nominal angle.",
+      "scope": "Both-arm integrated performance; no assumption which individual static pose is accepted."
+    }
+  ],
+  "calibration": "PROSPECTIVE_FALSE_POSITIVE_FOR_INTERNAL_REVIEW_READINESS",
+  "preserved": [
+    "Historical frame/source/transport evidence",
+    "Accepted horse80/tail430/camera425"
+  ],
+  "blocked": [
+    "Production integration of404arms",
+    "Progression to coat/crowd on an arm-pass assumption"
+  ],
+  "next": {
+    "path": "results/workflow465-arm-rejection/AUDIT.md",
+    "sha256": "e39dbe055fd4d824f9dd5e2413edf1733a58106933e5d5667ae7947d3e665632"
+  },
+  "production_approved": false
+}
