@@ -20,11 +20,21 @@ def allowance_limit(root, state, bound, *, retry=False):
     rc.binding(root, a['human_source']); rc.binding(root, a['failure'])
     need(a.get('task') == state['task'] and a.get('cycle') == state['cycle']
          and a.get('original_max_corrections') == state['max_corrections'])
-    need(a.get('starting_count') == 3 and type(a.get('additional_recoveries')) is int
-         and 1 <= a['additional_recoveries'] <= 2
-         and a.get('maximum_count') == 3 + a['additional_recoveries'])
+    # Legacy454 retains its exact3+2 envelope. Explicit473may start at the
+    # actual retained count, with its own fixed recipe-bound grant. Neither
+    # path renews automatically or applies to a later artistic cycle.
+    origin = a.get('starting_count')
+    if a.get('version', 1) == 2:
+        need(type(origin) is int and origin >= 3 and
+             type(a.get('additional_recoveries')) is int and
+             1 <= a['additional_recoveries'] <= 3 and
+             a.get('maximum_count') == origin + a['additional_recoveries'])
+    else:
+        need(origin == 3 and type(a.get('additional_recoveries')) is int
+             and 1 <= a['additional_recoveries'] <= 2
+             and a.get('maximum_count') == 3 + a['additional_recoveries'])
     count = state.get('technical_recoveries', 0)
-    need(3 <= count < a['maximum_count'] if retry else 3 < count <= a['maximum_count'])
+    need(origin <= count < a['maximum_count'] if retry else origin < count <= a['maximum_count'])
     strategy = state['planning_artifacts'].get('STRATEGIZING')
     if strategy is not None:
         recipes = [x['native_recipe'] for x in strategy['steps']]
@@ -36,7 +46,7 @@ def allowance_limit(root, state, bound, *, retry=False):
     need(failure.get('run_id') == a.get('failed_run')
          and failure.get('cycle') == state['cycle']
          and failure.get('status') == 'VERIFIED_BEFORE_PYTHON_SCENE_LOAD')
-    if count > 3:
+    if count > origin:
         prior = state['recovery_history'][-1]
         need(prior.get('startup_allowance') == bound and prior.get('verified_startup_failure') is True)
     return a['maximum_count']

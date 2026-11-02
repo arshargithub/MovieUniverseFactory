@@ -64,3 +64,18 @@ def test_reject_scope_changes_and_reuse(tmp_path,fault):
         s['recovery_history']=[dict(startup_allowance=b if fault=='unverified' else {},verified_startup_failure=fault!='unverified')]
     if fault=='changed_human':(tmp_path/'director.md').write_text('changed')
     with pytest.raises(Exception): recovery.allowance_limit(tmp_path,s,b,retry=True)
+
+
+def test_explicit473three_from_actual_count(tmp_path):
+    s,a,b=fixture(tmp_path)
+    a.update(version=2,starting_count=4,additional_recoveries=3,maximum_count=7)
+    (tmp_path/'approval.json').write_text(json.dumps(a));b['sha256']=pk.file_hash(tmp_path/'approval.json')
+    s['technical_recoveries']=4
+    assert recovery.allowance_limit(tmp_path,s,b,retry=True)==7
+    s['technical_recoveries']=5;s['recovery_history']=[dict(startup_allowance=b,verified_startup_failure=True)]
+    assert recovery.allowance_limit(tmp_path,s,b,retry=True)==7
+    s['technical_recoveries']=7
+    assert recovery.allowance_limit(tmp_path,s,b)==7
+    with pytest.raises(ValueError):recovery.allowance_limit(tmp_path,s,b,retry=True)
+    s['technical_recoveries']=5;s['recovery_history']=[dict(startup_allowance={},verified_startup_failure=True)]
+    with pytest.raises(ValueError):recovery.allowance_limit(tmp_path,s,b,retry=True)
