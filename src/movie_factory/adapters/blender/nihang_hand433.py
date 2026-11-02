@@ -71,8 +71,9 @@ def ray_counts454(tree,p):
     return counts
 
 
-def horse_clearance454(bpy,scene,frames=(294,303,314,333,350,367)):
+def horse_clearance454(bpy,scene,frames=(294,303,314,333,350,367),side='R'):
     """Read-only evaluated geometry diagnostic; never an automatic contact pass."""
+    if side not in {'R','L'}:raise ValueError('CLEARANCE454_SIDE')
     from mathutils import Vector
     from mathutils.bvhtree import BVHTree
     cube=[Vector(v) for v in [(-1,-1,-1),(-1,-1,1),(-1,1,-1),(-1,1,1),
@@ -87,7 +88,7 @@ def horse_clearance454(bpy,scene,frames=(294,303,314,333,350,367)):
     scale=float(scene.unit_settings.scale_length)
     if not np.isfinite(scale) or scale<=0:raise ValueError('CLEARANCE454_SCALE')
     horse=bpy.data.objects['horse'];body=bpy.data.objects['MF coherent Nihang body']
-    groups={g.index for g in body.vertex_groups if g.name.endswith('.R') and
+    groups={g.index for g in body.vertex_groups if g.name.endswith('.'+side) and
             g.name.startswith(('wrist','finger','metacarpal'))}
     if not groups:raise ValueError('CLEARANCE454_HAND_GROUPS')
     rows=[]
@@ -124,7 +125,7 @@ def horse_clearance454(bpy,scene,frames=(294,303,314,333,350,367)):
             nonmanifold_edges=sum(n>2 for n in edges.values()),ambiguous_vertices=ambiguous,
             consistent_inside_over_3mm=len(inside),nearest_surface_m=minimum,
             deepest=sorted(inside,key=lambda x:-x['depth_m'])[:5]))
-    return dict(scope='World-meter evaluated Rhand/horse query only; three agreeing ray parities. '
+    return dict(scope='World-meter evaluated '+side+'hand/horse query only; three agreeing ray parities. '
         'Open/nonmanifold mesh or disagreement limits inference. No anatomical/contact/art PASS.',
         source_scene_scale_length=scale,coordinate_points='Blender world units; distances use scene scale_length',calibration=calibration,rows=rows)
 
