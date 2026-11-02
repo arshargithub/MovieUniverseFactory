@@ -3251,6 +3251,27 @@
       "engineering_cost_usd": null,
       "exact_net_work_seconds": null,
       "experiment_provider_calls": 0
+    },
+    {
+      "event_id": "rein466-source-contact-and-phase-calibration",
+      "event_type": "engineering_outcome",
+      "recorded_date": "2026-11-02",
+      "reported_model": null,
+      "reported_reasoning_effort": null,
+      "runtime_verified": false,
+      "policy_default": "Sol6.1High. No separate runtime LLM calls, escalation, provider or spend.",
+      "scope": "Ten-slot rein loading-to-rise trial; preservation/contact and source-paired phase review.",
+      "outcome": "405admission failure;406hoisting and407hand/horse intersection rejected internally.408geometric/source/image checks complete; real-time fluidity pending Director. No artistic proof. Four slots charged,six remain;409unreserved consumer rebase only.",
+      "evidence": [
+        "results/arms466-rein-response/C406_REJECTION.json",
+        "results/arms466-rein-response/C407_REJECTION.json",
+        "results/arms466-rein-response/PHASE_AV_QUEUE_V2.json",
+        "results/arms466-rein-response/REVIEW_CONSUMER_REBASE.json",
+        "docs/knowledge/REIN_RESPONSE_466_LEARNINGS.md"
+      ],
+      "implementation_tests": "122passed; structural/numeric tests do not establish natural performance.",
+      "usage_tokens": null,
+      "render_scope": "Actual canonical leases reported separately, not pure-render time."
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",

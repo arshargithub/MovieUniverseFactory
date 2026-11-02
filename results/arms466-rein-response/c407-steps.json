@@ -1,0 +1,231 @@
+[
+  {
+    "id": "inspect466",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source landmarks first;324right/reverse and sevenphase images before all36side/film pictures. Compare original471..519reference loading/drive, changing reach and joint contribution; angle range alone fails.",
+    "native_recipe": {
+      "path": "results/arms466-rein-response/c407-inspect466-recipe.json",
+      "sha256": "1cd606e90734d483d5b133f42a0614d6d84726cbf20de0b0e9ee276dbebf0182"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/leader463-c404-source463/scene.blend",
+      "sha256": "9a6527b84d51ca483c9a2dabf2067c6defcfbbf5b5b193a1cfd639ac43bbc382"
+    }
+  },
+  {
+    "id": "response466",
+    "kind": "proof",
+    "depends_on": [
+      "inspect466"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source landmarks first;324right/reverse and sevenphase images before all36side/film pictures. Compare original471..519reference loading/drive, changing reach and joint contribution; angle range alone fails.",
+    "native_recipe": {
+      "path": "results/arms466-rein-response/c407-response466-recipe.json",
+      "sha256": "a089bfc02ad2eb10c936af14f94b87a086a38d76e9cfd8071ea9374bdef09f57"
+    }
+  },
+  {
+    "id": "phaseR",
+    "kind": "proof",
+    "depends_on": [
+      "response466"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source landmarks first;324right/reverse and sevenphase images before all36side/film pictures. Compare original471..519reference loading/drive, changing reach and joint contribution; angle range alone fails.",
+    "native_recipe": {
+      "path": "results/arms466-rein-response/c407-phaseR-recipe.json",
+      "sha256": "fe3c73f951da26d1f38b455232c239f504dede289a14980d4649ba168687d094"
+    }
+  },
+  {
+    "id": "phaseRB",
+    "kind": "proof",
+    "depends_on": [
+      "response466"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source landmarks first;324right/reverse and sevenphase images before all36side/film pictures. Compare original471..519reference loading/drive, changing reach and joint contribution; angle range alone fails.",
+    "native_recipe": {
+      "path": "results/arms466-rein-response/c407-phaseRB-recipe.json",
+      "sha256": "c698a933306d2723da69d01d85e67e8bc08d8e322130d2dc4aa5ce582901067b"
+    }
+  },
+  {
+    "id": "phaseFilm",
+    "kind": "proof",
+    "depends_on": [
+      "response466"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source landmarks first;324right/reverse and sevenphase images before all36side/film pictures. Compare original471..519reference loading/drive, changing reach and joint contribution; angle range alone fails.",
+    "native_recipe": {
+      "path": "results/arms466-rein-response/c407-phaseFilm-recipe.json",
+      "sha256": "541f4757779330d49cbc63795918c1a124a3e7233fb69580c99844be70e96b1a"
+    }
+  },
+  {
+    "id": "fullR0",
+    "kind": "proof",
+    "depends_on": [
+      "response466",
+      "phaseR",
+      "phaseRB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source landmarks first;324right/reverse and sevenphase images before all36side/film pictures. Compare original471..519reference loading/drive, changing reach and joint contribution; angle range alone fails.",
+    "native_recipe": {
+      "path": "results/arms466-rein-response/c407-fullR0-recipe.json",
+      "sha256": "fd97a7908d164b65288d48ae60112f0785e546d3259cae5e98b47f9fc07c64e8"
+    }
+  },
+  {
+    "id": "fullR1",
+    "kind": "proof",
+    "depends_on": [
+      "response466",
+      "phaseR",
+      "phaseRB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source landmarks first;324right/reverse and sevenphase images before all36side/film pictures. Compare original471..519reference loading/drive, changing reach and joint contribution; angle range alone fails.",
+    "native_recipe": {
+      "path": "results/arms466-rein-response/c407-fullR1-recipe.json",
+      "sha256": "23b25b83ff39eeda3b55d4894b8e9ff22f1c891601f7b899a89e34bee4c0b123"
+    }
+  },
+  {
+    "id": "fullR2",
+    "kind": "proof",
+    "depends_on": [
+      "response466",
+      "phaseR",
+      "phaseRB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source landmarks first;324right/reverse and sevenphase images before all36side/film pictures. Compare original471..519reference loading/drive, changing reach and joint contribution; angle range alone fails.",
+    "native_recipe": {
+      "path": "results/arms466-rein-response/c407-fullR2-recipe.json",
+      "sha256": "a6a412f722fcec4697c64304d1dd89cd85e3fa4e77b1131c39ca2832e086473c"
+    }
+  },
+  {
+    "id": "fullFilm0",
+    "kind": "proof",
+    "depends_on": [
+      "response466",
+      "phaseR",
+      "phaseRB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source landmarks first;324right/reverse and sevenphase images before all36side/film pictures. Compare original471..519reference loading/drive, changing reach and joint contribution; angle range alone fails.",
+    "native_recipe": {
+      "path": "results/arms466-rein-response/c407-fullFilm0-recipe.json",
+      "sha256": "a6a4fb1ccbe1e61987097c52c8fd1305245256ff86904ea764115087f6c3ba16"
+    }
+  },
+  {
+    "id": "fullFilm1",
+    "kind": "proof",
+    "depends_on": [
+      "response466",
+      "phaseR",
+      "phaseRB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source landmarks first;324right/reverse and sevenphase images before all36side/film pictures. Compare original471..519reference loading/drive, changing reach and joint contribution; angle range alone fails.",
+    "native_recipe": {
+      "path": "results/arms466-rein-response/c407-fullFilm1-recipe.json",
+      "sha256": "fd17a8aedac6c3cde6c7664171331d13ae4f30a760727404a12f085ecea7fc2d"
+    }
+  },
+  {
+    "id": "fullFilm2",
+    "kind": "proof",
+    "depends_on": [
+      "response466",
+      "phaseR",
+      "phaseRB",
+      "phaseFilm"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ],
+    "acceptance": "Actual source landmarks first;324right/reverse and sevenphase images before all36side/film pictures. Compare original471..519reference loading/drive, changing reach and joint contribution; angle range alone fails.",
+    "native_recipe": {
+      "path": "results/arms466-rein-response/c407-fullFilm2-recipe.json",
+      "sha256": "aa9b09d8e506684a5747b32fa40b198498e9fd89c6b25014c9411a63a6c73c6c"
+    }
+  }
+]

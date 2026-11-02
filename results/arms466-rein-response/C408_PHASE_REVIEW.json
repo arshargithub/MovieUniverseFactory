@@ -1,0 +1,131 @@
+{
+  "status": "AWAITING_DIRECTOR_PHASE_AV",
+  "manifest": {
+    "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+    "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+  },
+  "clip": {
+    "path": "results/arms466-rein-response/c408-media/revealing-numbered.mp4",
+    "sha256": "90a68502a74562642682b763280759233bc9d966ac2492b168d3cc2652ac206d"
+  },
+  "candidate": {
+    "version": "rein466-c408-phase-only",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/rein466-c408-response466/scene.blend",
+        "sha256": "98f9e78f68a5bcabceab0ff32263a3fd9ce7f1e4b67130c409a715f7522dca75"
+      },
+      "clip": {
+        "path": "results/arms466-rein-response/c408-media/revealing-numbered.mp4",
+        "sha256": "90a68502a74562642682b763280759233bc9d966ac2492b168d3cc2652ac206d"
+      }
+    }
+  },
+  "evidence": {
+    "rein324": {
+      "binding": {
+        "path": ".runtime/factory-native/rein466-c408-fullR1/frame-0324.png",
+        "sha256": "b436a8570d5ad95d822e98e15fe40869fd382aaa50ef78ce8b6c1a596016a0a4"
+      },
+      "candidate_digest": "451c44ea11b2cf2aa56d427037ec498ab94053705b2b40e912a34610b48b8b8a",
+      "mode": "image"
+    }
+  },
+  "contract_checks397": [
+    {
+      "id": "leader",
+      "status": "NOT_RUN",
+      "cells": [
+        {
+          "id": "rein_support",
+          "status": "NOT_RUN",
+          "evidence": [
+            "rein324"
+          ],
+          "comparison463": {
+            "claim": "rein_support",
+            "manifest": {
+              "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+              "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+            },
+            "reference_frame": 510,
+            "candidate_frame": 324,
+            "view": "rein441_R_chain",
+            "reference_source": {
+              "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+              "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+            },
+            "reference_image": {
+              "path": "results/arms466-rein-response/reference/510.png",
+              "sha256": "0dbe57c2bce8e7af40653f90908a2f75112a60c031fe0c79ffcc101f0791ff61"
+            },
+            "candidate_image": "rein324",
+            "paired_image": {
+              "path": "results/arms466-rein-response/c408-media/rein324-reference510.jpg",
+              "sha256": "062048a31fed66c305c04784207ff39e759c047aa906353bd1f2472d0c6ba991"
+            },
+            "candidate_sample": {
+              "path": "results/arms466-rein-response/c408-media/rein324-sample.json",
+              "sha256": "2138e1b999a3249c5bdfda24c31ad075181e6d4b4a16ba420cc8efe09eed9646"
+            },
+            "observed": "Actual phase images: hand yields forward/down during loading and collects as neck drives upward; whole-arm posture changes, with unchanged grip form. Dense296..331right/film and seven reverse controls were inspected. Real-time fluidity remains human-pending.",
+            "largest_mismatch": "Reference rein arm is partly obscured near apex and differs in viewing projection; no exact3Djoint trajectory is inferred. Frozen rejected spear arm and broader static torso are not qualified by this phase.",
+            "projection_limits": "Native R revealing view vs reference frontal/side phone image. Sample pair is a phase anchor, not pixel or exact-angle ground truth; full-speed comparison remains pending.",
+            "mismatch_status": "optional"
+          }
+        }
+      ]
+    }
+  ],
+  "frames": [
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331
+  ],
+  "checked_views": [
+    "rein441_R_chain",
+    "rein441_R_reverse_chain",
+    "leader_fullrear455"
+  ],
+  "frame_review": {
+    "path": "results/arms466-rein-response/C408_FRAME_REVIEW.json",
+    "sha256": "0f16c1b08971af32ed7d06c9499ef9ce46c906239dc8578edf18cace95b7fc11"
+  },
+  "numeric_clearance": {
+    "path": "results/arms466-rein-response/c408-clearance-verification.json",
+    "sha256": "639741ef9cdd424b7ab6958f0443ff88c9e9d3511f0318fc16981e9550c35248"
+  }
+}

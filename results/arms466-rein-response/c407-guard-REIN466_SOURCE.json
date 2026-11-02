@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "guard": "REIN466_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_rein466.py",
+    "sha256": "819a1b6dbb1e00da995bdc628eb3e0c889e8b6b7a9f8fe37390273ba468874ae"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "1722a245fcd0c25a1c1d455dc7122c122482bfa3dc5aeccff962216129d7ec53"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/rein466-bounded-tests/stdout.log",
+    "sha256": "b19e6cfb82509c2af643bd9761f7c6b48e70d6bc02020ee7401067e2b88e763d"
+  },
+  "checks": {
+    "closed_payload": true,
+    "solver_lengths": true,
+    "outside_phase_preserved": true,
+    "source_guard_reviewed": true,
+    "no_artistic_self_qualification": true
+  },
+  "scope": "Reviewed definition/source tests only; actual native and artistic outcomes required."
+}

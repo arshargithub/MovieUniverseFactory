@@ -1,0 +1,10 @@
+{
+  "status": "FAIL_SCOPED_IMAGES",
+  "observation": "Actual dense hand/horse clearance fails from316through331 in the phase and later333..337: up to648vertices deeper than3mm in-phase,1626at335. Frame324right view alone concealed contact. Reject bounded workspace without lateral collision allowance; no temporal/artistic approval.",
+  "evidence": [
+    ".runtime/factory-native/rein466-c407-response466/rein466.json",
+    ".runtime/factory-native/rein466-c407-phaseR/frame-0324.png"
+  ],
+  "cause": "Bit-compliance target remains too medial as horse chest rises; preservation checks never measured collision and cannot substitute for the separate clearance veto.",
+  "next": "Keep causal loading-to-rise response; add a measured lateral clearance correction before the elbow solve, test worst collision frame before rendering."
+}

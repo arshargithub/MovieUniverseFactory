@@ -1,0 +1,70 @@
+{
+  "repeats": [
+    {
+      "view": "R",
+      "frame": 303,
+      "first": {
+        "path": ".runtime/factory-native/rein466-c408-fullR0/frame.png",
+        "sha256": "0223bc9373ad33a2f970ad2445f74a18ed1449aa22d3a68f7a31b3bc5dc9d5ad"
+      },
+      "repeat": {
+        "path": ".runtime/factory-native/rein466-c408-fullR1/frame.png",
+        "sha256": "64c07019791bf631a1bc3e858f4072c81ee2d2b7f9aec5fa40cd64f7a8259ba3"
+      },
+      "max_rgb": 0,
+      "different_pixels": 0,
+      "mean_absolute_rgb": 0.0,
+      "camera_delta": 0.0
+    },
+    {
+      "view": "R",
+      "frame": 303,
+      "first": {
+        "path": ".runtime/factory-native/rein466-c408-fullR0/frame.png",
+        "sha256": "0223bc9373ad33a2f970ad2445f74a18ed1449aa22d3a68f7a31b3bc5dc9d5ad"
+      },
+      "repeat": {
+        "path": ".runtime/factory-native/rein466-c408-fullR2/frame.png",
+        "sha256": "31a9d0390f8bd484a20fe614c462eb2bd75fc3fbda2227643c8baf9a31a7e54c"
+      },
+      "max_rgb": 0,
+      "different_pixels": 0,
+      "mean_absolute_rgb": 0.0,
+      "camera_delta": 0.0
+    },
+    {
+      "view": "Film",
+      "frame": 303,
+      "first": {
+        "path": ".runtime/factory-native/rein466-c408-fullFilm0/frame.png",
+        "sha256": "8a2d8391c97d76db17e4920e5370b77b95ddc25c37fb586fb0dda5a2a23c1b93"
+      },
+      "repeat": {
+        "path": ".runtime/factory-native/rein466-c408-fullFilm1/frame.png",
+        "sha256": "3666a090d4a01dae40c88bf2c8dbd78b862bbebf4dff92bfd9274d2bdc74c857"
+      },
+      "max_rgb": 7,
+      "different_pixels": 118,
+      "mean_absolute_rgb": 0.0001537181712962963,
+      "camera_delta": 0.0
+    },
+    {
+      "view": "Film",
+      "frame": 303,
+      "first": {
+        "path": ".runtime/factory-native/rein466-c408-fullFilm0/frame.png",
+        "sha256": "8a2d8391c97d76db17e4920e5370b77b95ddc25c37fb586fb0dda5a2a23c1b93"
+      },
+      "repeat": {
+        "path": ".runtime/factory-native/rein466-c408-fullFilm2/frame.png",
+        "sha256": "155b199eea4973f7f580de825cc87f4a9d3899b9c6804564aed9b9ca3e6a00c3"
+      },
+      "max_rgb": 7,
+      "different_pixels": 72,
+      "mean_absolute_rgb": 0.00010750225051440329,
+      "camera_delta": 0.0
+    }
+  ],
+  "strict_pixel_replay": "NOT_QUALIFIED",
+  "observation": "Rdecoded303controls are identical despite file-hash variation;Film303has sparse RGBdifferences under4samples, cause not isolated. Camera/source unchanged. Exact release replay NOT_QUALIFIED; no threshold was raised or waived."
+}

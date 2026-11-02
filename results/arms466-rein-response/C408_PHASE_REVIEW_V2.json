@@ -1,0 +1,135 @@
+{
+  "status": "AWAITING_DIRECTOR_PHASE_AV",
+  "manifest": {
+    "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+    "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+  },
+  "clip": {
+    "path": "results/arms466-rein-response/c408-media/revealing-numbered.mp4",
+    "sha256": "90a68502a74562642682b763280759233bc9d966ac2492b168d3cc2652ac206d"
+  },
+  "candidate": {
+    "version": "rein466-c408-phase-only",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/rein466-c408-response466/scene.blend",
+        "sha256": "98f9e78f68a5bcabceab0ff32263a3fd9ce7f1e4b67130c409a715f7522dca75"
+      },
+      "clip": {
+        "path": "results/arms466-rein-response/c408-media/revealing-numbered.mp4",
+        "sha256": "90a68502a74562642682b763280759233bc9d966ac2492b168d3cc2652ac206d"
+      }
+    }
+  },
+  "evidence": {
+    "rein303": {
+      "binding": {
+        "path": ".runtime/factory-native/rein466-c408-fullR0/frame.png",
+        "sha256": "0223bc9373ad33a2f970ad2445f74a18ed1449aa22d3a68f7a31b3bc5dc9d5ad"
+      },
+      "candidate_digest": "451c44ea11b2cf2aa56d427037ec498ab94053705b2b40e912a34610b48b8b8a",
+      "mode": "image"
+    }
+  },
+  "contract_checks397": [
+    {
+      "id": "leader",
+      "status": "NOT_RUN",
+      "cells": [
+        {
+          "id": "rein_support",
+          "status": "NOT_RUN",
+          "evidence": [
+            "rein303"
+          ],
+          "comparison463": {
+            "claim": "rein_support",
+            "manifest": {
+              "path": "results/workflow463-outcome-review/outcome-production-contract.json",
+              "sha256": "a23ba4f2bcaf5ead9d8eca520198c09f16efbef6d75474b2422e4d5d4c06bd21"
+            },
+            "reference_frame": 480,
+            "candidate_frame": 303,
+            "view": "rein441_R_chain",
+            "reference_source": {
+              "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+              "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+            },
+            "reference_image": {
+              "path": "results/arms466-rein-response/c408-media/reference480-upper.png",
+              "sha256": "2b4c19543d2859c433266929088d31759445f6c691c8c39070a7b357db48f146"
+            },
+            "candidate_image": "rein303",
+            "paired_image": {
+              "path": "results/arms466-rein-response/c408-media/rein303-reference480.jpg",
+              "sha256": "d705b6698419c622869345dedc283d9b1050e47526ba25e160af3b081b042cc4"
+            },
+            "candidate_sample": {
+              "path": "results/arms466-rein-response/c408-media/rein303-sample.json",
+              "sha256": "bcb1396a13e76a3bcfcbf8accf94eed1b9ae836918bfec4d8e613e6353c91435"
+            },
+            "observed": "Reference loading reach is visible at480; actual303shows a downward/forward supported reach. Across actual296..331images the arm yields then collects on rise. This is a coarse mechanics comparison, not matching anatomy from small pixels or judging real-time fluidity.",
+            "largest_mismatch": "Different camera projection and slightly different point within loading. The reference rein arm is mostly hidden at crest510, so that frame cannot validate crest anatomy; retained earlier pair documents the limitation.",
+            "projection_limits": "Reference crop is a resampled display of325x305original pixels; arm detail remains limited. No exact3Djoint angles inferred. Actual side/reverse/film phase controls and Director playback are needed.",
+            "mismatch_status": "optional"
+          }
+        }
+      ]
+    }
+  ],
+  "frames": [
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331
+  ],
+  "checked_views": [
+    "rein441_R_chain",
+    "rein441_R_reverse_chain",
+    "leader_fullrear455"
+  ],
+  "frame_review": {
+    "path": "results/arms466-rein-response/C408_FRAME_REVIEW.json",
+    "sha256": "0f16c1b08971af32ed7d06c9499ef9ce46c906239dc8578edf18cace95b7fc11"
+  },
+  "numeric_clearance": {
+    "path": "results/arms466-rein-response/c408-clearance-verification.json",
+    "sha256": "639741ef9cdd424b7ab6958f0443ff88c9e9d3511f0318fc16981e9550c35248"
+  },
+  "reference_crop_provenance": {
+    "path": "results/arms466-rein-response/c408-media/reference480-crop.json",
+    "sha256": "2ca1e6b9087b7e37c40ed436b72946b6ed2252ba25104b9dbb49a69a37440089"
+  }
+}
