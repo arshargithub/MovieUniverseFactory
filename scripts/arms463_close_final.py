@@ -6,7 +6,7 @@ from movie_factory import (production_workflow as wf, production_knowledge as pk
 from movie_factory.native_admission import Bridge, validate_candidate
 from movie_factory.review_metadata456 import validate_queue
 
-R=Path.cwd();D=R/'results/workflow463-outcome-review';O=D/'final'
+R=Path.cwd();D=R/'results/workflow463-outcome-review';H=R/'results/workflow464-profile-continuation';O=D/'final'
 T='sikh335-supporting-appearance';C=wf.Controller(R,'.runtime/factory-entry.sqlite3')
 s=C.state(T);B=Bridge(C);runs=B.runs(s)
 assert s['brief']['work_unit']['id']=='finish463' and s['cycle']<=405
@@ -64,7 +64,7 @@ packet=pk.task_packet(R,pk.read_json(R,s['brief']['knowledge_task']))
 application=read(D/'KNOWLEDGE_APPLICATION463.json')
 assert set(application)=={o['id'] for o in packet['obligations']}
 evidence=[bind(D/p) for p in ['KNOWLEDGE_APPLICATION463.json','FRAME_REVIEW463.json',
-    'OUTCOME_INTEGRATED463.json','PROFILE_MATCH463.json','AV_QUEUE.json','CALIBRATION_RESULT.md']]
+    'OUTCOME_INTEGRATED463.json','PROFILE_MATCH463.json','AV_QUEUE.json']]+[bind(H/'CALIBRATION_FINAL_464.md')]
 checks=[dict(id=o['id'],kind=o['check_kind'],status='PASS',
     action_taken=application[o['id']],observation='Explicit scoped application/disposition; fullspeed Director AV remains pending.',
     evidence=evidence) for o in packet['obligations']]
@@ -101,7 +101,7 @@ for ident,intervention in retro['interventions'].items():
 C.retrospective_batch(T,batch,eid+'-effects')
 with C.transaction() as con:gov.finish_cycle(con,C._state(con,T),'PASS',eid+'-complete')
 receipt=C.handoff438(T,'director_review',dict(queue=bind(D/'AV_QUEUE.json'),
-    report=bind(D/'README.md'),knowledge=bind(D/'knowledge-gate.json'),
+    report=bind(H/'README.md'),knowledge=bind(D/'knowledge-gate.json'),
     frame_review=bind(D/'FRAME_REVIEW463.json')),eid+'-handoff')
 (D/'HANDOFF.json').write_text(json.dumps(receipt,indent=2)+'\n')
 print('Current463clip queued for Director AV. No production approval inferred.')
