@@ -1,0 +1,62 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval.",
+  "comparison": "Actual returned source/guard checks only.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/grip474-c419-poseLB/snapshot.json",
+      "sha256": "5947c19ef2f1a6acfa6bede1aa63d74efcdd76adb81d0f4431d04e5c6510c373"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/grip474-c419-poseLB/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/grip474-c419-poseLB/script-diagnostics.json",
+      "sha256": "466c86231ed849dfdaa5c3bd43a55dde818d78192eeb2be63e7f0589d24a0537"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/grip474-c419-poseLB/frame.png",
+      "sha256": "2ebeb44dd2a05501fdca8537f53b7db53c4d587768c84128ba4a56a10c68f49b"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/grip474-c419-poseLB/frames.json",
+      "sha256": "af67aa202929a7c0ebad32acfe981abf72a666a6034c730f849567362983b0d0"
+    },
+    "frame_303": {
+      "path": ".runtime/factory-native/grip474-c419-poseLB/frame.png",
+      "sha256": "2ebeb44dd2a05501fdca8537f53b7db53c4d587768c84128ba4a56a10c68f49b"
+    }
+  },
+  "run_digest": "0614eb196d8e249bc110ea9a298dc8ad9b3b51ab772b086e980231ef24f49fd0",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+    },
+    "ownership455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+    }
+  }
+}

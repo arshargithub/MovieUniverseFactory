@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "guard": "GRIP474_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip474.py",
+    "sha256": "6f1c9bb42b31f04778b1d580ff6da06476dc3fde5d7c0afd1c90c78cf6702878"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "0a5be8e4b50a1518135a8050ae678058bb9080afd600e2bc136bce2f61063bcb"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/grip474-final-tests/stdout.log",
+    "sha256": "bea412306fd75db31075e99698cc5e961db01ccfef6b6f72ae20a6e462d9a2b3"
+  },
+  "checks": {
+    "exact_source": true,
+    "closed_payload": true,
+    "neutral_wrist_actual_pose": true,
+    "actual_skin_not_capsules": true,
+    "fail_before_success": true,
+    "unqualified_diagnostic_never_art": true
+  },
+  "scope": "Reviewed code/51tests, not native/art qualification."
+}

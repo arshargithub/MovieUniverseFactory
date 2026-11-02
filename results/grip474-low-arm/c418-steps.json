@@ -1,0 +1,137 @@
+[
+  {
+    "acceptance": "Inspect actual303native rest/neutral/shaft first; actual skin penetration/contact veto, then303left/reverse/film. Reject wrong curl, floating grip, pinched thumb, wrist kink/cuff or support defect. Known failed contact may produce one UNQUALIFIED internal diagnostic image before fatal guard; cannot qualify successor. No dense motion until static target passes.",
+    "depends_on": [],
+    "id": "inspect474",
+    "kind": "proof",
+    "native_parent": {
+      "path": ".runtime/factory-native/spear473-r1-c416-drop471/scene.blend",
+      "sha256": "498fb6b097f9fda12636a538611dc944b2a75659802d3e280e82f00432c85d9b"
+    },
+    "native_recipe": {
+      "path": "results/grip474-low-arm/c418-inspect474-recipe.json",
+      "sha256": "22c3a7707eee458530a83ec88270e97644bf42e22fdc4be6cab72c1217dd68e0"
+    },
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ]
+  },
+  {
+    "acceptance": "Inspect actual303native rest/neutral/shaft first; actual skin penetration/contact veto, then303left/reverse/film. Reject wrong curl, floating grip, pinched thumb, wrist kink/cuff or support defect. Known failed contact may produce one UNQUALIFIED internal diagnostic image before fatal guard; cannot qualify successor. No dense motion until static target passes.",
+    "depends_on": [
+      "inspect474"
+    ],
+    "id": "static474",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/grip474-low-arm/c418-static474-recipe.json",
+      "sha256": "fa9464ba0ff7f4e9ed3dd4cf212b9ddccf50e0b50ed9e2b5fbe0897590b298af"
+    },
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ]
+  },
+  {
+    "acceptance": "Inspect actual303native rest/neutral/shaft first; actual skin penetration/contact veto, then303left/reverse/film. Reject wrong curl, floating grip, pinched thumb, wrist kink/cuff or support defect. Known failed contact may produce one UNQUALIFIED internal diagnostic image before fatal guard; cannot qualify successor. No dense motion until static target passes.",
+    "depends_on": [
+      "static474"
+    ],
+    "id": "poseL",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/grip474-low-arm/c418-poseL-recipe.json",
+      "sha256": "b13e32aaa9b033b01bcd9991b2b353deefc35540099b15aff4bedfdcc0c6a80a"
+    },
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ]
+  },
+  {
+    "acceptance": "Inspect actual303native rest/neutral/shaft first; actual skin penetration/contact veto, then303left/reverse/film. Reject wrong curl, floating grip, pinched thumb, wrist kink/cuff or support defect. Known failed contact may produce one UNQUALIFIED internal diagnostic image before fatal guard; cannot qualify successor. No dense motion until static target passes.",
+    "depends_on": [
+      "static474"
+    ],
+    "id": "poseLB",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/grip474-low-arm/c418-poseLB-recipe.json",
+      "sha256": "16072d4544d28dab041a2f6ec2ac2c505949202ad6b70faf1e024ebae7c470af"
+    },
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ]
+  },
+  {
+    "acceptance": "Inspect actual303native rest/neutral/shaft first; actual skin penetration/contact veto, then303left/reverse/film. Reject wrong curl, floating grip, pinched thumb, wrist kink/cuff or support defect. Known failed contact may produce one UNQUALIFIED internal diagnostic image before fatal guard; cannot qualify successor. No dense motion until static target passes.",
+    "depends_on": [
+      "static474"
+    ],
+    "id": "poseFilm",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/grip474-low-arm/c418-poseFilm-recipe.json",
+      "sha256": "4e1ddc37dc1763f45b84173ea2e1218fdac3aca4dc25f6e0ebe838a9edfa7682"
+    },
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ]
+  },
+  {
+    "acceptance": "Inspect actual303native rest/neutral/shaft first; actual skin penetration/contact veto, then303left/reverse/film. Reject wrong curl, floating grip, pinched thumb, wrist kink/cuff or support defect. Known failed contact may produce one UNQUALIFIED internal diagnostic image before fatal guard; cannot qualify successor. No dense motion until static target passes.",
+    "depends_on": [
+      "static474"
+    ],
+    "id": "posePalm",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/grip474-low-arm/c418-posePalm-recipe.json",
+      "sha256": "cb3363962d2157f64abf74b5e0ffd4264e549a1095fe363930eecf26dc6fa07f"
+    },
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ]
+  },
+  {
+    "acceptance": "Inspect actual303native rest/neutral/shaft first; actual skin penetration/contact veto, then303left/reverse/film. Reject wrong curl, floating grip, pinched thumb, wrist kink/cuff or support defect. Known failed contact may produce one UNQUALIFIED internal diagnostic image before fatal guard; cannot qualify successor. No dense motion until static target passes.",
+    "depends_on": [
+      "static474"
+    ],
+    "id": "poseEdge",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/grip474-low-arm/c418-poseEdge-recipe.json",
+      "sha256": "1113ac023ba54a096a576e3cd819053a215cb9a7a7ab4bcc3f7482a2ec8d2105"
+    },
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455"
+    ]
+  }
+]

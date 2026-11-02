@@ -1,0 +1,2 @@
+# Source-backed refinement within474
+Actual417failed15mm palm/thumb-base penetration; no target/native success. Replace thumb-web shaft seating with a32sample recorded angular seating fit around the extended index; original thresholds unchanged. Correct diagnostic API to diagnostic_camera. Preserve native-neutral wrist, endpoints, source and all prior history. No failed native parent, no restart of old rigid grasp, no additional cycle/spend allowance. Actual left/reverse/film still veto after geometry.

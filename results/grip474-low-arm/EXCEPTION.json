@@ -1,0 +1,52 @@
+{
+  "decision": "approve_governance_exception",
+  "task": "sikh335-supporting-appearance",
+  "human_source": {
+    "path": "results/grip474-low-arm/DIRECTOR.md",
+    "sha256": "c952f61615257cc04c3a35356957e0e88586d99de905624e0bca03ce62c179ac"
+  },
+  "assignment": {
+    "node": "leader-finish429",
+    "limit": 3,
+    "acknowledges_retirement": true,
+    "operations": [
+      "construction",
+      "native_transport",
+      "key_pose_render",
+      "motion_preview",
+      "review"
+    ],
+    "recipes": [
+      "1cc4808849fe0c953828532cf1084da6aa9a5fee45150810ec6f93e373053b29",
+      "ab08e48e8b2786bcfb3a5c16d3eea039e28270f9ca4691969c34c043073a2c37",
+      "e68ee204675748212f7bd91333794f6c6eb7009590ac6f710f943dc5df3f9381",
+      "43ab6867ff6d5cd7420dd281e3bd343506af9ec29dcf8a443ae647d353728e29",
+      "e122e440ea116e27b8d9a7893b2b2a917c88c747e5226f5ee5d31872d6eb72c8",
+      "a8caf27171448ca6839231def034f26e1e9f3fbf7f2154cbb44fe9f2a9ed7a04",
+      "4e84895a7f5277469b00460b13b1f1d8b70c26acb8dfaa53d275555daf544c76"
+    ],
+    "new_variants": false,
+    "renew_automatically": false,
+    "scope": "474explicitly authorizes3remaining417..419low-arm hand/wrist construction/proof cycles; new longitudinal guiding grip, old rigid-transverse method stopped. No new budget, unrelated work or automatic renewal.",
+    "expiry": "Three charged cycles or completed scope, whichever first. Future transfer requires reviewed admitted recipe on same task/limit.",
+    "evidence": {
+      "rejection": {
+        "path": "results/spear469-opening-fix/C411_REJECTION.json",
+        "sha256": "e38b8468b5413b5d58b21c11b57f5265a17fb7fdc89c944e79a475a00ee47b58"
+      },
+      "strategy": {
+        "path": "results/spear469-opening-fix/STRATEGY_B.md",
+        "sha256": "0985fc8635f268c8de7a817fb358d674a3bcf5a49b1fcdbfd8c502c361ee3cb6"
+      },
+      "handler": {
+        "path": "results/spear469-opening-fix/HANDLER_REVIEW_B.md",
+        "sha256": "cd7e402465c79410eff1bde5b8f46030fea27f512686ce9801514b005b0f06a3"
+      },
+      "tests": {
+        "path": ".runtime/context-hygiene/runs/spear469-B-tests/stdout.log",
+        "sha256": "469d476200163289603f1eed36b696b4ab56f470ed9438311afa797b8ae4d934"
+      }
+    },
+    "reason": "474exact reply approves new bounded task-relative grasp approach after417source/416failure and physical-reference reassessment. Historical stop and all failures retained."
+  }
+}
