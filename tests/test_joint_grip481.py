@@ -14,3 +14,14 @@ def test_pose_basis_handles_moving_parent_without_depsgraph_order():
  I=np.eye(4);child=I.copy();child[1,3]=2;parent=I.copy();parent[0,3]=4;posechild=parent@child;rest={'p':I,'c':child};d={'p':parent,'c':posechild};b=h.basis_for_pose(rest,d,{'p':None,'c':'p'})
  np.testing.assert_allclose(b['c'],I)
  np.testing.assert_allclose(d['p']@np.linalg.inv(rest['p'])@rest['c']@b['c'],posechild)
+
+
+def test_closed_grasp_synergy_rejects_distal_hook():
+ x=np.r_[np.zeros(3),np.tile([30.,45.,62.,0.],4)];lo=np.r_[[-25.]*3,np.tile([30.,45.,20.,-32.],4)];hi=np.r_[[25.]*3,np.tile([75.,100.,65.,32.],4)];z=h.project(x,lo,hi)
+ assert np.all(z[5::4]<=.8*z[4::4])
+
+def test_anatomical_frame_preserves_finger_direction_and_roll_plane():
+ rest=np.eye(3);p=np.array([0.,0.,1.]);n=np.array([1.,0.,0.]);y=np.array([0.,.3,.95]);y/=np.linalg.norm(y);r=h.map_frame(rest,y,p,n)
+ np.testing.assert_allclose(r[:,1],y,atol=1e-10)
+ np.testing.assert_allclose(r[:,0],n,atol=1e-10)
+ np.testing.assert_allclose(r.T@r,np.eye(3),atol=1e-10)

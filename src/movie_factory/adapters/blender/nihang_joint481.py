@@ -11,10 +11,13 @@ import numpy as np
 def project(x,lo,hi):
  x=np.clip(np.asarray(x,float),lo,hi);n=np.linalg.norm(x[:3])
  if n>28:x[:3]*=28/n
+ if len(x)==19:
+  for k in range(4):
+   j=3+k*4;pip=x[j+1];x[j]=np.clip(x[j],max(lo[j],.5*pip),min(hi[j],1.5*pip));x[j+2]=np.clip(x[j+2],max(lo[j+2],.4*pip),min(hi[j+2],.8*pip))
  return x
 
 
-def bounded_lm(fun,x,lo,hi,iterations=14):
+def bounded_lm(fun,x,lo,hi,iterations=14,progress=None):
  x=project(x,lo,hi);r=fun(x);cost=float(r@r);calls=1;history=[];damp=.01
  for it in range(iterations):
   cols=[]
@@ -32,6 +35,7 @@ def bounded_lm(fun,x,lo,hi,iterations=14):
    if cc<cost-1e-12:
     gain=cost-cc;x,r,cost=y,rr,cc;accepted=True;damp=max(.0001,damp*.5);break
   history.append(dict(iteration=it,cost=cost,accepted=accepted,parameters=x.tolist(),calls=calls))
+  if progress:progress(history[-1])
   if not accepted:damp*=8
   if (accepted and gain<1e-10) or damp>10000:break
  return x,dict(cost=cost,history=history,calls=calls)
@@ -46,7 +50,12 @@ def basis_for_pose(rest,desired,parents):
  return out
 
 
-def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm,axis,centre,radius,skin):
+def map_frame(rest,direction,palm,flex_axis):
+ rest=np.asarray(rest,float);u=rest[:,1]/np.linalg.norm(rest[:,1]);p=np.asarray(palm,float);a=np.cross(u,p);a/=np.linalg.norm(a);b=np.cross(a,u);y=np.asarray(direction,float);y/=np.linalg.norm(y);n=np.asarray(flex_axis,float);n-=y*(n@y);n/=np.linalg.norm(n);z=np.cross(n,y)
+ return np.column_stack([n,y,z])@np.column_stack([a,u,b]).T@rest
+
+
+def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm,axis,centre,radius,skin,progress=None):
  from mathutils import Matrix,Vector
  W=base['wrist.L']@bones['wrist.L'].matrix_local.inverted();wrist=M@base['wrist.L'].translation;aw=(M.to_3x3()@W.to_3x3()@(bones['finger2-1.L'].head_local-bones['finger5-1.L'].head_local)).normalized();pw=Vector(palm).normalized();lw=pw.cross(aw).normalized();basis=np.column_stack([pw,aw,lw]);az=np.asarray(axis);c=np.asarray(centre);
  def setpose(mats):
@@ -54,13 +63,14 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
    b=bones[n];kw=dict(parent_matrix=mats[b.parent.name],parent_matrix_local=b.parent.matrix_local) if b.parent else {}
    rig.pose.bones[n].matrix_basis=b.convert_local_to_pose(mats[n],b.matrix_local,invert=True,**kw)
   bpy.context.view_layer.update()
- def orient(mats,name,a,b,T):
-  rr=(M.inverted()@T@M@W@bones[name].matrix_local).to_3x3();d=M.inverted().to_3x3()@(Vector(b)-Vector(a));rot=rr.col[1].normalized().rotation_difference(d.normalized()).to_matrix()@rr;v=rot.to_4x4();v.translation=M.inverted()@Vector(a);mats[name]=v
+ def orient(mats,name,a,b,T,flex=None):
+  rr=(M.inverted()@T@M@W@bones[name].matrix_local).to_3x3();d=M.inverted().to_3x3()@(Vector(b)-Vector(a));rot=rr.col[1].normalized().rotation_difference(d.normalized()).to_matrix()@rr if flex is None else Matrix(map_frame(np.asarray(rr),list(d),list(M.inverted().to_3x3()@T.to_3x3()@pw),list(M.inverted().to_3x3()@Vector(flex))).tolist());v=rot.to_4x4();v.translation=M.inverted()@Vector(a);mats[name]=v
  def pose(x):
   rv=basis@np.radians(x[:3]);theta=float(np.linalg.norm(rv));R=Matrix.Identity(4) if theta<1e-12 else Matrix.Rotation(theta,4,Vector(rv/theta));T=Matrix.Translation(wrist)@R@Matrix.Translation(-wrist);A=M.inverted()@T@M;mats={n:(A@v if n in changed else v.copy()) for n,v in base.items()};paths={};scores={};rr={i:T@roots[i] for i in roots};nn={i:(R.to_3x3()@curlaxes[i]).normalized() for i in curlaxes};pp=(R.to_3x3()@pw).normalized()
   for j,i in enumerate(range(2,6)):
    a=x[3+j*4:6+j*4];ab=x[6+j*4];nd=(R.to_3x3()@native_dirs[i]).normalized();p=h.finger_path_fixed(rr[i],lengths[i],nd,nn[i],pp,a,ab);paths[i]=p;scores[i]=h.curl_score(p,nn[i])
-   for k in range(1,4):orient(mats,f'finger{i}-{k}.L',p[k-1],p[k],T)
+   flex=h.rotate(nn[i],pp,[math.radians(ab)])[0]
+   for k in range(1,4):orient(mats,f'finger{i}-{k}.L',p[k-1],p[k],T,flex)
   return mats,paths,scores,rr,nn,T
  keys=[str(i) for i in range(2,6)]+[f'distal{i}' for i in range(2,6)]+['palm481']
  def metrics(ss,paths):
@@ -72,10 +82,14 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
    d=pts-c;ds=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;idx=np.argsort(np.abs(ds))[:3];res.extend(.35*ds[idx]);me['gaps'][i]=float(np.min(np.abs(ds)))
   d=ss['palm481']-c;ds=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;res.extend(np.minimum(ds-.0005,0)/max(1,math.sqrt(len(ds))));me['palm_penetration']=max(0.,float(-ds.min()));pg=ds[np.argsort(np.abs(ds))[:3]];res.extend(.3*pg);me['palm_gap']=float(np.min(np.abs(ds)))
   return np.asarray(res),me
+ common=np.mean([np.asarray(native_dirs[i]) for i in range(2,6)],axis=0);common-=np.asarray(pw)*(common@pw);common/=np.linalg.norm(common);adduct=[]
+ for i in range(2,6):
+  d=np.asarray(native_dirs[i]);d=d-np.asarray(pw)*(d@pw);d/=np.linalg.norm(d);adduct.append(math.degrees(math.atan2(float(np.asarray(pw)@np.cross(d,common)),float(d@common))))
  x0=np.r_[np.zeros(3),np.tile([45.,70.,40.,0.],4)];lo=np.r_[[-25.]*3,np.tile([30.,45.,20.,-32.],4)];hi=np.r_[[25.]*3,np.tile([75.,100.,65.,32.],4)]
+ for k,a in enumerate(adduct):x0[6+k*4]=a;lo[6+k*4]=max(-32,a-8);hi[6+k*4]=min(32,a+8)
  def fun(x):
-  mats,paths,_,_,_,_=pose(x);setpose(mats);rr,me=metrics(skin(keys),paths);reg=np.r_[.001*np.radians(x[:3]),.0015*np.radians(x[3:]-x0[3:])];return np.r_[rr,reg]
- x,report=bounded_lm(fun,x0,lo,hi);wanted,paths,scores,rr,nn,T=pose(x);setpose(wanted);_,me=metrics(skin(keys),paths);report.update(parameters=x.tolist(),limits=dict(lo=lo.tolist(),hi=hi.tolist(),wrist_norm_degrees=28),actual=me,scope='Actual native skin joint fit at303; no artistic or moving qualification. Craft angle bounds are not universal anatomy.')
+  mats,paths,_,_,_,_=pose(x);setpose(mats);rr,me=metrics(skin(keys),paths);angles=x[3:].reshape(4,4)[:,:3];reg=np.r_[.001*np.radians(x[:3]),.004*np.radians(x[3:]-x0[3:]),.004*np.radians(np.diff(angles,axis=0).ravel())];return np.r_[rr,reg]
+ x,report=bounded_lm(fun,x0,lo,hi,progress=progress);wanted,paths,scores,rr,nn,T=pose(x);setpose(wanted);_,me=metrics(skin(keys),paths);report.update(parameters=x.tolist(),limits=dict(lo=lo.tolist(),hi=hi.tolist(),wrist_norm_degrees=28),actual=me,scope='Actual native skin joint fit at303; no artistic or moving qualification. Craft angle bounds are not universal anatomy.')
  # Fit the opposed thumb against the now coupled finger/palm configuration.
  routes=h.exterior_thumb_routes(rr[1],centre,axis,lengths[1],paths[2],radius);best=None
  for _,tp,route in routes[:6]:
