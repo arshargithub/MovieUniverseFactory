@@ -1,0 +1,2 @@
+#475contact refinement within five allocated cycles
+Actual420corrected native curl and produced enclosing shape, but palm8.98mm and fingers6–7mm penetrated the shaft. Expand physical palm/shaft pad and bone-chord flesh clearance, retain real contact paths and3mm veto. Actual420had24recorded candidates, correcting the narrative48miscount. No old transverse/guide restart, no budget renewal or inherited art pass.

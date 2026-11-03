@@ -1,0 +1,2 @@
+#475alternate grasp orientation after421adjacent-regression rejection
+Actual421passed contact but150.69degree additional forearm twist visibly distorted elbow/sleeve.422evaluates both undirected cross-axis grip orientations, with a forearm-torsion cost alongside actual skin/contact;48recorded candidates. Native palmar direction remains calibrated, hand/shaft still enclose. Do not preserve the bad sleeve or force any fixed elbow/wrist angle. No new grant, spending or old-guide restart.

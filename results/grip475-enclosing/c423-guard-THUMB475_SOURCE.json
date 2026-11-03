@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "guard": "THUMB475_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_thumb475.py",
+    "sha256": "119328b97e6bd05da7a2d6043a2c4b9291e6aba48d45e340d706d4cd2f7bc025"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "c68257d9d74eff648d41380869a18f2ca4b724e4d33c9f1f0cd235d006c7a80d"
+  },
+  "tests": {
+    "path": "results/grip475-enclosing/tests423.log",
+    "sha256": "e89495f8d02f02a1be52ba674e01d35e6031e1072b5ca2846bfb2be3f4eacb41"
+  },
+  "checks": {
+    "closed_payload": true,
+    "thumb_only": true,
+    "exact_segment_lengths": true,
+    "actual_skin_contact": true,
+    "no_self_volume_claim": true
+  },
+  "scope": "Reviewed code and focused tests, not art or motion."
+}

@@ -1,0 +1,11 @@
+"""Apply exact Director475 five additional cycles once, preserving all history."""
+import json
+from pathlib import Path
+from movie_factory import production_workflow as wf,production_knowledge as pk,production_allowance as pa,production_governance as gov
+R=Path.cwd();D=R/'results/grip475-enclosing';T='sikh335-supporting-appearance';C=wf.Controller(R,'.runtime/factory-entry.sqlite3');s=C.state(T);assert s['cycle']==420 and s['max_corrections']==420 and C.governance_status(T)['remaining']==0
+bind=lambda p:dict(path=str(p.relative_to(R)),sha256=pk.file_hash(p));write=lambda p,x:p.write_text(json.dumps(x,indent=2)+'\n');a=bind(D/'DIRECTOR.md');p=D/'ALLOWANCE420.json';write(p,dict(decision='approve_additional_corrections',task=T,additional_corrections=5,prior_cycle=420,prior_max_corrections=420,director_reply='approving 5 more cycles',question='474proposed specific new enclosing-grasp proof and moving drop/strike integration; Director approves five further cycles.',human_source=a));ab=bind(p);C.route_request('grip475-allowance-route420',dict(text='Apply475five additional allocated cycles for enclosing grasp and moving drop/strike integration.',operations=['code','document'],amendment_task=T,authority=ab,rationale='Specific scope/allowance amendment; not native execution or generic retired-method revival.'));pa.extend(C,T,'grip475-allowance-route420',ab,'grip475-extend-five420')
+for node in ['release01','trailer01','nihang-form','leader-finish429']:
+ with C.connect() as con:z=gov.snapshot(con)
+ old=z['nodes'][node]['limit'];p=D/f'allocation-{node}.json';write(p,dict(decision='approve_governance_allocation',node=node,old_limit=old,new_limit=old+5,human_source=a));C.governance(T,'allocation',dict(node=node,limit=old+5,authority=bind(p)),'grip475-limit-'+node)
+with C.connect() as con:z=gov.snapshot(con);old=z['tasks'][T]['remaining_allocation']
+p=D/'task-allocation.json';write(p,dict(decision='approve_task_allocation',task=T,old_allocation=old,new_allocation=old+5,human_source=a));C.governance(T,'task_allocation',dict(task=T,allocation=old+5,authority=bind(p)),'grip475-task-allocation');write(D/'ALLOWANCE_RECEIPT.json',dict(cycle=419,max_corrections=C.state(T)['max_corrections'],governance=C.governance_status(T),no_native_started=True));print('475five applied once',C.governance_status(T)['remaining'])

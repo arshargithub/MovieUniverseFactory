@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "guard": "GRIP475_PRESERVATION",
+  "definition": {
+    "frozen": 1e-05,
+    "ground_error": 0.01,
+    "horse": 0,
+    "pole_tilt": 0.174,
+    "pose": 1e-05,
+    "reins": 1e-05,
+    "segments": 1e-05,
+    "wrist_deviation": 1.05,
+    "wrist_position": 1e-05
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip475.py",
+    "sha256": "43ce56357c0c41071564c08e6ade451ccdb5ce833900c3e1698da87183e19372"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "49681b0032ff741b2b175a341a5ebe004e5b23e1bab58fa0d5ecf957498abcb0"
+  },
+  "tests": {
+    "path": "results/grip475-enclosing/tests422.log",
+    "sha256": "9f035ff6096b1b08599cdcc514703054d83a886840320fe186943d7817475f3f"
+  },
+  "checks": {
+    "closed_payload": true,
+    "actual_skin_not_capsules": true,
+    "failed_contact_fatal": true
+  },
+  "scope": "Code/numerical fit tests only; no native/art qualification."
+}

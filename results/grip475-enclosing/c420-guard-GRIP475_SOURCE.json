@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "guard": "GRIP475_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip475.py",
+    "sha256": "5d9a24de4515e666a80a884f7aef8424304bce69da1ecc4f053422a4253bf689"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "49681b0032ff741b2b175a341a5ebe004e5b23e1bab58fa0d5ecf957498abcb0"
+  },
+  "tests": {
+    "path": "results/grip475-enclosing/tests420.log",
+    "sha256": "357a2596c66fb51e0efd9f15ae2b7b8d43c38d65e6fc5980c5cb79cc6525b6e8"
+  },
+  "checks": {
+    "exact_source": true,
+    "native_curvature_calibration": true,
+    "distal_skin_not_any_joint": true,
+    "closed_payload": true,
+    "fail_before_success": true
+  },
+  "scope": "35focused code tests and handler review only; no native/art result."
+}

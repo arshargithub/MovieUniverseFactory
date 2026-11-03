@@ -1,0 +1,332 @@
+{
+  "phase": "475grant closure",
+  "cycles420through424": 5,
+  "native_jobs": 20,
+  "native_process_seconds_sum": 701.9347844560398,
+  "process": [
+    {
+      "path": ".runtime/factory-native/grip475-c420-inspect475/runner-status.json",
+      "elapsed_seconds": 27.179314374981914,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c420-static475/runner-status.json",
+      "elapsed_seconds": 98.43656745800399,
+      "ok": false,
+      "exit_code": 7
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c421-inspect475/runner-status.json",
+      "elapsed_seconds": 31.88353183300933,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c421-poseL/runner-status.json",
+      "elapsed_seconds": 48.53046262499993,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c421-poseLB/runner-status.json",
+      "elapsed_seconds": 48.94452583300881,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c421-static475/runner-status.json",
+      "elapsed_seconds": 127.84063879199675,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c422-inspect475/runner-status.json",
+      "elapsed_seconds": 28.48469108302379,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c422-poseEdge/runner-status.json",
+      "elapsed_seconds": 5.001076332991943,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c422-poseFilm/runner-status.json",
+      "elapsed_seconds": 10.17093795799883,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c422-poseL/runner-status.json",
+      "elapsed_seconds": 28.99136220800574,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c422-poseLB/runner-status.json",
+      "elapsed_seconds": 23.990453375008656,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c422-posePalm/runner-status.json",
+      "elapsed_seconds": 4.582915000006324,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c422-static475/runner-status.json",
+      "elapsed_seconds": 102.7315672080149,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c423-inspectThumb/runner-status.json",
+      "elapsed_seconds": 18.269725833000848,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c423-poseEdge/runner-status.json",
+      "elapsed_seconds": 4.638631042005727,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c423-poseFilm/runner-status.json",
+      "elapsed_seconds": 8.988418958004331,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c423-poseL/runner-status.json",
+      "elapsed_seconds": 21.939532874996075,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c423-poseLB/runner-status.json",
+      "elapsed_seconds": 24.089906374982093,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c423-posePalm/runner-status.json",
+      "elapsed_seconds": 4.424294458003715,
+      "ok": true,
+      "exit_code": 0
+    },
+    {
+      "path": ".runtime/factory-native/grip475-c423-thumb/runner-status.json",
+      "elapsed_seconds": 32.81623083399609,
+      "ok": true,
+      "exit_code": 0
+    }
+  ],
+  "lease_events": [
+    {
+      "utc": "2026-11-02T23:03:57.425423+00:00",
+      "event_id": "native-acquire:grip475-c420-inspect475",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:04:37.845732+00:00",
+      "event_id": "native-release:grip475-c420-inspect475",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:05:15.137696+00:00",
+      "event_id": "native-acquire:grip475-c420-static475",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:06:59.367097+00:00",
+      "event_id": "native-release:grip475-c420-static475",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:11:59.512052+00:00",
+      "event_id": "native-acquire:grip475-c421-inspect475",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:12:45.345543+00:00",
+      "event_id": "native-release:grip475-c421-inspect475",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:13:14.152117+00:00",
+      "event_id": "native-acquire:grip475-c421-static475",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:15:52.646249+00:00",
+      "event_id": "native-release:grip475-c421-static475",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:16:36.778543+00:00",
+      "event_id": "native-acquire:grip475-c421-poseL",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:17:41.966939+00:00",
+      "event_id": "native-release:grip475-c421-poseL",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:18:00.366311+00:00",
+      "event_id": "native-acquire:grip475-c421-poseLB",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:19:04.345564+00:00",
+      "event_id": "native-release:grip475-c421-poseLB",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:24:28.261907+00:00",
+      "event_id": "native-acquire:grip475-c422-inspect475",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:25:10.675556+00:00",
+      "event_id": "native-release:grip475-c422-inspect475",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:25:26.463703+00:00",
+      "event_id": "native-acquire:grip475-c422-static475",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:27:23.198323+00:00",
+      "event_id": "native-release:grip475-c422-static475",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:28:37.575968+00:00",
+      "event_id": "native-acquire:grip475-c422-poseL",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:29:26.206351+00:00",
+      "event_id": "native-release:grip475-c422-poseL",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:29:41.885944+00:00",
+      "event_id": "native-acquire:grip475-c422-poseLB",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:30:19.927356+00:00",
+      "event_id": "native-release:grip475-c422-poseLB",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:31:11.800961+00:00",
+      "event_id": "native-acquire:grip475-c422-poseFilm",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:31:36.425431+00:00",
+      "event_id": "native-release:grip475-c422-poseFilm",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:31:51.843855+00:00",
+      "event_id": "native-acquire:grip475-c422-poseEdge",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:32:08.362379+00:00",
+      "event_id": "native-release:grip475-c422-poseEdge",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:32:23.749209+00:00",
+      "event_id": "native-acquire:grip475-c422-posePalm",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:32:40.250786+00:00",
+      "event_id": "native-release:grip475-c422-posePalm",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:43:46.692718+00:00",
+      "event_id": "native-acquire:grip475-c423-inspectThumb",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:44:18.646281+00:00",
+      "event_id": "native-release:grip475-c423-inspectThumb",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:44:35.385443+00:00",
+      "event_id": "native-acquire:grip475-c423-thumb",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:45:22.403289+00:00",
+      "event_id": "native-release:grip475-c423-thumb",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:46:23.673834+00:00",
+      "event_id": "native-acquire:grip475-c423-poseLB",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:47:02.633968+00:00",
+      "event_id": "native-release:grip475-c423-poseLB",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:47:18.781292+00:00",
+      "event_id": "native-acquire:grip475-c423-poseL",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:47:55.338377+00:00",
+      "event_id": "native-release:grip475-c423-poseL",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:49:11.460001+00:00",
+      "event_id": "native-acquire:grip475-c423-poseEdge",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:49:28.500684+00:00",
+      "event_id": "native-release:grip475-c423-poseEdge",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:49:43.833046+00:00",
+      "event_id": "native-acquire:grip475-c423-posePalm",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:50:00.869011+00:00",
+      "event_id": "native-release:grip475-c423-posePalm",
+      "action": "job:release"
+    },
+    {
+      "utc": "2026-11-02T23:50:16.217214+00:00",
+      "event_id": "native-acquire:grip475-c423-poseFilm",
+      "action": "job:acquire"
+    },
+    {
+      "utc": "2026-11-02T23:50:39.434064+00:00",
+      "event_id": "native-release:grip475-c423-poseFilm",
+      "action": "job:release"
+    }
+  ],
+  "coverage": "PARTIAL: native runner process durations and canonical lease boundaries only. Total assistant/reasoning/administration effort, render-only duration, tokens and excluded Director idle UNKNOWN. No inferred work interval bridges gaps; planning424ran no native worker.",
+  "no_new_provider_calls_observed": true
+}

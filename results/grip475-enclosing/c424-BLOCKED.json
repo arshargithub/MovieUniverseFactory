@@ -1,0 +1,17 @@
+{
+  "status": "TECHNICAL_FAILURE",
+  "observation": "424last charged slot was reserved during planning; the CHALLENGING packet then exceeded its actual67,584-byte limit by3,011bytes (70,595total). No Blender/native dispatch occurred. Three prior transport reconciliations were already exhausted. A proposed425replan refused because424had already consumed the last allocation. No limits were bypassed, no sixth475cycle granted, no model/spend/upload.",
+  "evidence": {
+    "packet": {
+      "path": "results/grip475-enclosing/c424-overflow-diagnostic.json",
+      "sha256": "cddac1ec186c537d0dec83980a75b8fb0555c2948dfb310f59e2519627073a8d"
+    }
+  },
+  "native_run": false,
+  "artistic_failure": false,
+  "retained_progress": {
+    "path": "results/grip475-enclosing/STATIC423_REVIEW.json",
+    "sha256": "26eab987a6395392e148dfed32e52efe927b55c23bbebc7e82807109d8efc6b8"
+  },
+  "next": "One smaller moving-integration plan must fit existing packet cap before reservation; field inspection first, then static gate/transfer only if admissible. New finite authority needed. Do not increase cap or revive guide methods automatically."
+}

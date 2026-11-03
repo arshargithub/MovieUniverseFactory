@@ -1,0 +1,526 @@
+[
+  {
+    "id": "inspectField",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-inspectField-recipe.json",
+      "sha256": "918ea0c508cbad1be6faa6023084d8d204451f14b3754ec728484e1ab654f8d5"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip475-c423-thumb/scene.blend",
+      "sha256": "2f13b4c76e107bd314e94876912861f942058ba3e5276e83c197ed540f6db279"
+    }
+  },
+  {
+    "id": "formL",
+    "kind": "proof",
+    "depends_on": [
+      "inspectField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-formL-recipe.json",
+      "sha256": "b13e32aaa9b033b01bcd9991b2b353deefc35540099b15aff4bedfdcc0c6a80a"
+    }
+  },
+  {
+    "id": "formEdge",
+    "kind": "proof",
+    "depends_on": [
+      "inspectField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-formEdge-recipe.json",
+      "sha256": "1113ac023ba54a096a576e3cd819053a215cb9a7a7ab4bcc3f7482a2ec8d2105"
+    }
+  },
+  {
+    "id": "formGate",
+    "kind": "proof",
+    "depends_on": [
+      "inspectField",
+      "formL",
+      "formEdge"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-formGate-recipe.json",
+      "sha256": "16072d4544d28dab041a2f6ec2ac2c505949202ad6b70faf1e024ebae7c470af"
+    }
+  },
+  {
+    "id": "transferField",
+    "kind": "proof",
+    "depends_on": [
+      "formGate"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-transferField-recipe.json",
+      "sha256": "76a5f2dac4875d229f9bfbc9856ec4210c2fc7e732476f9ca7645b004dc81c63"
+    }
+  },
+  {
+    "id": "peekL",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-peekL-recipe.json",
+      "sha256": "30e1656fba6e1dc1f9f798aff779494eca82dbc1d6668c90cedad2f206fa4ef8"
+    }
+  },
+  {
+    "id": "peekLB",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-peekLB-recipe.json",
+      "sha256": "762c3c004ca72a8c93100eb82ea02496936239fc5544925964bbdae58d00aa63"
+    }
+  },
+  {
+    "id": "peekFilm",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-peekFilm-recipe.json",
+      "sha256": "6f49b9bf8b40fb967bae667cf6e385363b1cc9b58f79c1eee48aa780ceed25fe"
+    }
+  },
+  {
+    "id": "film0",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-film0-recipe.json",
+      "sha256": "c841fb0680c09e26b548365b92c69eac24a1c8d49cc1309da5ff2ad55daf6fce"
+    }
+  },
+  {
+    "id": "film1",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-film1-recipe.json",
+      "sha256": "ad146439826b677ad16e04652a5df30103cdce91dffda67b9747974161407ef3"
+    }
+  },
+  {
+    "id": "film2",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-film2-recipe.json",
+      "sha256": "0bd2064b6b0b5508a61ba9c9631944d1a25f43b206dc9321c1ff6f94377ccf08"
+    }
+  },
+  {
+    "id": "film3",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-film3-recipe.json",
+      "sha256": "7f1828dca575d5cd61f4dbfc4c436cf9e0e30fb1ed226ee5ca948bda5cee067e"
+    }
+  },
+  {
+    "id": "film4",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-film4-recipe.json",
+      "sha256": "3aa12a51f40c9cf25f2b7d220193489348cd22f0009a235b4ce044d819a36834"
+    }
+  },
+  {
+    "id": "film5",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-film5-recipe.json",
+      "sha256": "4b375495e23e4e45dc6611d55f2d7992afd2bc3d58d5d69a80edadb5eecdad1b"
+    }
+  },
+  {
+    "id": "film6",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-film6-recipe.json",
+      "sha256": "92d2e0347d127cd0631ef1275802ac73280d1c413e57bb4603f875b49dd73f1d"
+    }
+  },
+  {
+    "id": "film7",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-film7-recipe.json",
+      "sha256": "f6c261e426626955bc0073a23c9f5e8e5bbf1ea4c9974e312e70f60adedbd8e0"
+    }
+  },
+  {
+    "id": "film8",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-film8-recipe.json",
+      "sha256": "95675382833f0c671e119a0f50498efc8751ab6ba8a10e17a4456969b5fe8c8b"
+    }
+  },
+  {
+    "id": "reverse0",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-reverse0-recipe.json",
+      "sha256": "36cff6557ab09893f59344c5617ee545fa2ca353f0599ff1410e60ddc5e7482f"
+    }
+  },
+  {
+    "id": "reverse1",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-reverse1-recipe.json",
+      "sha256": "7e492aea0ff4daeb5a10815bf6d42f050128e77f2785d0af63a3d88103c866fe"
+    }
+  },
+  {
+    "id": "reverse2",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-reverse2-recipe.json",
+      "sha256": "ce1aee41349370641180b0795b692d5442643c556729535155061ae8089ccc9e"
+    }
+  },
+  {
+    "id": "reverse3",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-reverse3-recipe.json",
+      "sha256": "5c1ce55d8f8064150656443dbda7fbad43fa81cae23d7b0208a0518bcd84a47d"
+    }
+  },
+  {
+    "id": "reverse4",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-reverse4-recipe.json",
+      "sha256": "74687225f3d9d0c22f40d64a03d7f062a9bf20317995d4c948cc0734769b93be"
+    }
+  },
+  {
+    "id": "reverse5",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-reverse5-recipe.json",
+      "sha256": "c42a9ce0017c32fdaba2a15e822aaa5e3d4f6731c90e2b7e209ad14dbca113ce"
+    }
+  },
+  {
+    "id": "reverse6",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-reverse6-recipe.json",
+      "sha256": "c8239f54bb87898d5d5a843ccd94f808d5e11d8c0199b08dbb3948ac72976076"
+    }
+  },
+  {
+    "id": "reverse7",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-reverse7-recipe.json",
+      "sha256": "dce470554204e19a4ba571a72725c2abed24a4e08753f5a2dc6e3d1cfc8b0bf5"
+    }
+  },
+  {
+    "id": "reverse8",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Inspect140-frame reach/wrist/ground field first without changing poses. Reject inadmissible data before transfer. Reconfirm actual303static contact L/edge/reverse, then transfer and reveal252/275/289/296/303/310/318/324/333/350/367/391 before dense normal-speed paired footage.",
+    "native_recipe": {
+      "path": "results/grip475-enclosing/c424-reverse8-recipe.json",
+      "sha256": "ec398cf6b8ddd1e0b6de7b5d8161e3ba01ccd1adc660db03704d9009993502e2"
+    }
+  }
+]

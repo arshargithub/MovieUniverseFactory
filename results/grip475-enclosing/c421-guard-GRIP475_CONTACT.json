@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "guard": "GRIP475_CONTACT",
+  "definition": {
+    "distal_pad_gap": 0.015,
+    "penetration": 0.003
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip475.py",
+    "sha256": "4cec2bd4f929d79f8b7854c2098c2a115b0f6b93f8a297d777de639411f584c2"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "49681b0032ff741b2b175a341a5ebe004e5b23e1bab58fa0d5ecf957498abcb0"
+  },
+  "tests": {
+    "path": "results/grip475-enclosing/tests421.log",
+    "sha256": "fa64b094d463ad9f54683a1a1451d42f1a6f8ba583217a6c9c3c72632bd8fe9f"
+  },
+  "checks": {
+    "closed_payload": true,
+    "actual_skin_not_capsules": true,
+    "failed_contact_fatal": true
+  },
+  "scope": "Code/numerical fit tests only; no native/art qualification."
+}

@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "guard": "FIELD475_CONTACT",
+  "definition": {
+    "shaft_penetration": 0.003,
+    "hand_horse_inside": 0,
+    "ground_penetration": 0.003,
+    "wrist_bend": 1.05
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip475_field.py",
+    "sha256": "40746f075e8558d5899b853ba01122247f32a5772ab4e1b8c7a31ebd856e9cd2"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "e2e2e944fea1fc6a84928067365810d6dcd1e9b13d4236c546df6cbef1d3111a"
+  },
+  "tests": {
+    "path": "results/grip475-enclosing/tests424.log",
+    "sha256": "e283b39e1d7385449425408e32b74a2b66078ee160a14ce37c59c1f0fb41317f"
+  },
+  "checks": {
+    "closed_payload": true,
+    "numeric_field_before_authoring": true,
+    "source_form_required": true,
+    "actual_contact_veto": true,
+    "preserve_accepted": true
+  },
+  "scope": "Reviewed source/focused math/schema tests; no native or art qualification yet."
+}

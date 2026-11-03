@@ -1,0 +1,55 @@
+{
+  "status": "STATIC_TARGET_RETAINED",
+  "observation": "Actual303left, reverse, edge, palm and film images inspected: four curled fingers enclose the shaft, thumb opposes across index instead of pointing outward, with supported wrist and retained low forearm torsion/sleeve. This is a credible static target for moving transfer only. No natural-performance/flag/full leader/Director AV pass.",
+  "evidence": {
+    "L": {
+      "path": ".runtime/factory-native/grip475-c423-poseL/frame.png",
+      "sha256": "1e7e8d5a25c2987449e0ca559406b9b2ce79c309d846974c383ba4cb0399edb4"
+    },
+    "LB": {
+      "path": ".runtime/factory-native/grip475-c423-poseLB/frame.png",
+      "sha256": "e7008ec02dc28b83524bd05cc558c2854c2362f5169ac2e825bb466137603e51"
+    },
+    "Edge": {
+      "path": ".runtime/factory-native/grip475-c423-poseEdge/frame.png",
+      "sha256": "34ea339bcd5eea75689587ec5292eaf8dd30beba86bdf1be5eb207efd7a6b2e8"
+    },
+    "Palm": {
+      "path": ".runtime/factory-native/grip475-c423-posePalm/frame.png",
+      "sha256": "077dc42187687b5e0f1b2528416e6f7e465aaf748b4df0c0044b0c3d583a3828"
+    },
+    "Film": {
+      "path": ".runtime/factory-native/grip475-c423-poseFilm/frame.png",
+      "sha256": "45a88391d0e02b2cf655292d317256e2b8772e18776e99fd5c51df5bc51f88fd"
+    },
+    "native": {
+      "path": ".runtime/factory-native/grip475-c423-thumb/scene.blend",
+      "sha256": "2f13b4c76e107bd314e94876912861f942058ba3e5276e83c197ed540f6db279"
+    },
+    "actual_contact": {
+      "path": ".runtime/factory-native/grip475-c423-thumb/thumb475.json",
+      "sha256": "f8e1ed45422d06d4f7b4033be35ac6770ba7a5bdf0d4915a21ccb28ff239422c"
+    },
+    "reference": {
+      "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+      "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+    },
+    "anatomy": {
+      "path": "results/grip475-enclosing/ANATOMICAL_FRAME.json",
+      "sha256": "06bf20377753e132dc3f5478a131d9f179a270831ad9a6055d56d2e770ea0083"
+    }
+  },
+  "claims": {
+    "enclosure": "PASS static",
+    "thumb_opposition": "PASS static actual images; skin gap not self-volume proof",
+    "wrist_support": "PASS static actual context and edge",
+    "moving_grip": "NOT_RUN",
+    "full_leader": "NOT_QUALIFIED",
+    "director_av": "PENDING"
+  },
+  "remaining_failures": [
+    "Moving transfer not tested",
+    "Current flag not refreshed",
+    "Inherited underarm garment opening and whole leader clothes/face/tack outside contact unit"
+  ]
+}
