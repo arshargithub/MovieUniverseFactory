@@ -41,3 +41,9 @@ def test_splay_cannot_supply_the_flexion_plane():
  a=np.array([1.,0.,0.]);palm=np.array([0.,0.,1.]);n=np.cross(a,palm)
  bent=h.rotate(a,n,[np.radians(35)])[0]
  assert bent@palm>0 and abs(n@a)<1e-10 and abs(n@palm)<1e-10
+
+
+def test_closed_posture_control_is_explicit_and_does_not_claim_contact():
+ p,fit=h.finger_fk_fit([.05,0,.2],[0,0,0],[0,0,1],.018,[.04,.03,.02],[0,-1,0],[0,0,-1],[-1,0,0],[.007,.006,.006],closed_control=True)
+ assert fit['angles']==[55,85,45]
+ np.testing.assert_allclose(np.linalg.norm(np.diff(p,axis=0),axis=1),[.04,.03,.02],atol=1e-10)

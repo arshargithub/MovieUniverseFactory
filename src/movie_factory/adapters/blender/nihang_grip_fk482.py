@@ -27,10 +27,10 @@ def segment_radius(a,b,centre,axis):
  a,b=np.asarray(a,float),np.asarray(b,float);c=np.asarray(centre,float);n=np.asarray(axis,float);n/=np.linalg.norm(n);d=b-a;r=a-c;r-=np.sum(r*n,axis=-1)[...,None]*n;d=d-np.sum(d*n,axis=-1)[...,None]*n;t=np.clip(-np.sum(r*d,axis=-1)/np.maximum(1e-15,np.sum(d*d,axis=-1)),0,1)
  return np.linalg.norm(r+t[...,None]*d,axis=-1)
 
-def finger_fk_fit(root,centre,axis,radius,lengths,native_dir,native_axis,palm,skin_radii):
+def finger_fk_fit(root,centre,axis,radius,lengths,native_dir,native_axis,palm,skin_radii,closed_control=False):
  root,centre,axis=map(lambda v:np.asarray(v,float),(root,centre,axis));axis/=np.linalg.norm(axis);L=np.asarray(lengths,float);radii=np.asarray(skin_radii,float)
  if np.any(L<=0) or radius<=0:raise ValueError('GRIP482_LENGTH_OR_RADIUS')
- aa,bb,cc=np.meshgrid(np.arange(15,96,5),np.arange(25,106,5),np.arange(15,76,5),indexing='ij');angles=np.column_stack([aa.ravel(),bb.ravel(),cc.ravel()]);a,b,c=angles.T
+ aa,bb,cc=np.meshgrid(np.arange(15,96,5),np.arange(25,106,5),np.arange(15,76,5),indexing='ij');angles=np.column_stack([aa.ravel(),bb.ravel(),cc.ravel()]);angles=np.asarray([[55,85,45]]) if closed_control else angles;a,b,c=angles.T # Closed control is a craft prior, not photo angle measurement.
  # Broad closed-grip posture prior, not universal anatomy or reference angles.
  # Reject isolated tip/middle hooks while retaining varied load-bearing curl.
  angles=angles[(c>=.4*b)&(c<=.9*b)&(a>=.4*b)&(a<=1.6*b)];rad=np.radians(angles);best=None
@@ -137,7 +137,7 @@ def run(bpy,out,e):
  for margin in [0.,.0015,.003]:
   paths={};scores={};fits={};mats={n:v.copy() for n,v in base.items()}
   for i in range(2,6):
-   p,fit=finger_fk_fit(roots[i],centre,axis,radius,lengths[i],native_dirs[i],curlaxes[i],wp,np.array(radii[i])+margin);paths[i]=p;scores[i]=curl_score(p,curlaxes[i]);fits[i]=fit
+   p,fit=finger_fk_fit(roots[i],centre,axis,radius,lengths[i],native_dirs[i],curlaxes[i],wp,np.array(radii[i])+margin,closed_control=True);paths[i]=p;scores[i]=curl_score(p,curlaxes[i]);fits[i]=fit
    for j in range(1,4):orient(mats,f'finger{i}-{j}.L',p[j-1],p[j])
   routes=exterior_thumb_routes(roots[1],centre,axis,lengths[1],paths[2],radius)
   if not routes:trials.append(dict(margin=margin,infeasible='exterior thumb route'));continue
