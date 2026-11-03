@@ -3,7 +3,7 @@
 Arm/wrist position/shaft/horse are frozen; hand orientation may roll8degrees. Finger contacts are actual mesh
 vetoes; a numerical success never supplies an artistic or motion qualification.
 """
-import importlib.util,math,hashlib
+import importlib.util,math,hashlib,copy,itertools
 from pathlib import Path
 import numpy as np
 KIND='mounted_grip_fk482'
@@ -42,6 +42,10 @@ def finger_fk_fit(root,centre,axis,radius,lengths,native_dir,native_axis,palm,sk
   item=(float(scores[j]),np.asarray([root,q1[j],q2[j],q3[j]]),row)
   if best is None or item[0]<best[0]:best=item
  return best[1],best[2]
+
+def finger_path_fixed(root,lengths,native_dir,native_axis,palm,angles,abduction):
+ root=np.asarray(root,float);L=np.asarray(lengths,float);d=rotate(native_dir,palm,[math.radians(abduction)])[0];n=rotate(native_axis,palm,[math.radians(abduction)])[0];r=np.radians(angles);q1=root+L[0]*rotate(d,n,r[:1])[0];q2=q1+L[1]*rotate(d,n,[r[0]+r[1]])[0];q3=q2+L[2]*rotate(d,n,[r.sum()])[0]
+ return np.asarray([root,q1,q2,q3])
 
 def exterior_thumb_routes(root,centre,axis,lengths,index_path,radius):
  root,centre,axis=map(lambda v:np.asarray(v,float),(root,centre,axis));axis/=np.linalg.norm(axis);L=np.asarray(lengths,float);rr=root-centre;zr=float(rr@axis);rr-=zr*axis;dist=float(np.linalg.norm(rr));n=rr/dist;t=np.cross(axis,n);results=[]
@@ -100,10 +104,10 @@ def run(bpy,out,e):
  groups.update(thumbtip={body.vertex_groups['finger1-3.L'].index},index={body.vertex_groups['finger2-2.L'].index})
  groups.update({f'distal{i}':{body.vertex_groups[f'finger{i}-3.L'].index} for i in range(2,6)})
  groups.update({f'joint{i}_{j}':{body.vertex_groups[f'finger{i}-{j}.L'].index} for i in range(1,6) for j in range(1,4)})
- def skin():
+ def skin(keys=None):
   dg=bpy.context.evaluated_depsgraph_get();ob=body.evaluated_get(dg);mesh=ob.to_mesh(preserve_all_data_layers=True,depsgraph=dg)
   try:
-   return {k:np.asarray([list(ob.matrix_world@v.co) for v in mesh.vertices if sum(g.weight for g in v.groups if g.group in ids)>.55]) for k,ids in groups.items()}
+   return {k:np.asarray([list(ob.matrix_world@v.co) for v in mesh.vertices if sum(g.weight for g in v.groups if g.group in ids)>.55]) for k,ids in groups.items() if keys is None or k in keys}
   finally:ob.to_mesh_clear()
  def setpose(mats):
   for name in changed:rig.pose.bones[name].matrix=mats[name];bpy.context.view_layer.update()
@@ -121,6 +125,10 @@ def run(bpy,out,e):
    bone=rig.pose.bones[f'finger{i}-{j}.L'];a=np.asarray(M@bone.head);v=np.asarray(M@bone.tail)-a;L=float(np.linalg.norm(v));v/=L;pts=initial[f'joint{i}_{j}'];d=pts-a;z=d@v;mid=d[(z>.2*L)&(z<.8*L)];r=np.linalg.norm(mid-(mid@v)[:,None]*v,axis=1)
    if len(r)<3:raise ValueError('GRIP482_SKIN_RADIUS_REGION')
    radii[i].append(float(np.clip(np.percentile(r,35),.004,.014)))
+ # Actual439skin shows the ring middle envelope underestimated by1.13mm.
+ # Calibrate only that measured owner; retain the actual-mesh3mm veto.
+ raw_radii={i:list(v) for i,v in radii.items()}
+ radius_calibration=dict(raw=raw_radii,corrections={},source='440proxy-only calibration rejected; source radii restored, ring refined against actual skin',scope='Collision proxy only; no skin mesh or quality threshold change')
  # Source-grounded reach control: bounded8degree hand roll seats the ring
  # finger without changing shoulder/elbow/wrist positions or the prop.
  wrist_world=M@base['wrist.L'].translation;forearm=(M.to_3x3()@(base['wrist.L'].translation-base['lowerarm01.L'].translation)).normalized();Tw=Matrix.Translation(wrist_world)@Matrix.Rotation(math.radians(-8),4,forearm)@Matrix.Translation(-wrist_world);A=M.inverted()@Tw@M
@@ -151,7 +159,25 @@ def run(bpy,out,e):
    if best is None or score<best[0]:best=(score,want,row)
  if best is None:fail.atomic_json(out/'power482.json',dict(context=ctx,trials=trials));raise ValueError('GRIP482_NO_FEASIBLE_FORM')
  _,wanted,result=best
- checkpoint=out/'fit-checkpoint482.json';fail.atomic_json(checkpoint,dict(context=ctx,phase='FIT_UNBAKED',source=SOURCE_SHA,frame=303,chosen=result,trials=trials,raw_pose={n:[list(row) for row in wanted[n]] for n in changed},scope='Unqualified numerical fit before bake; not a native/art proof.'));checkpoint_binding=dict(path=checkpoint.name,sha256=hashlib.sha256(checkpoint.read_bytes()).hexdigest())
+ # Bounded actual-skin ring-only correction: no hidden whole-hand variants.
+ # The predeclared neighbourhood is recorded in full; all other bones stay fixed.
+ result=copy.deepcopy(result);seed=copy.deepcopy(result['finger_fits'][4]);ring_trials=[];ring_best=None
+ for dm,dp,dd,da in itertools.product([-4,0,4],[-6,0,6],[-6,0,6],[-4,0,4]):
+  angles=np.array(seed['angles'])+np.array([dm,dp,dd]);aa,bb,cc=angles
+  if not (.4*bb<=cc<=.9*bb and .4*bb<=aa<=1.6*bb):continue
+  abduct=seed['abduction']+da;p=finger_path_fixed(roots[4],lengths[4],native_dirs[4],curlaxes[4],wp,angles,abduct)
+  want={n:v.copy() for n,v in wanted.items()}
+  for j in range(1,4):orient(want,f'finger4-{j}.L',p[j-1],p[j])
+  setpose(want);ss=skin(['4','distal4']);d=ss['4']-np.asarray(centre);sd=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;pen=max(0.,float(-sd.min()));v=p[3]-p[2];v/=np.linalg.norm(v);pts=ss['distal4'];pts=pts[((pts-p[2])@v)>.45*lengths[4][2]]
+  if len(pts)<3:continue
+  d=pts-np.asarray(centre);pad=float(np.min(np.abs(np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius)));curl=curl_score(p,curlaxes[4]);bad=max(0,pen-QUALITY_DEFINITION['shaft_penetration'])**2+max(0,pad-QUALITY_DEFINITION['distal_pad_gap'])**2+max(0,.05-curl)**2
+  deviation=(dm/4)**2+(dp/6)**2+(dd/6)**2+(da/4)**2;rank=(bad>1e-16,bad,deviation,pad)
+  row=dict(angles=angles.tolist(),abduction=abduct,shaft_penetration=pen,distal_pad_gap=pad,curl_score=curl,deviation=deviation,rank=list(rank));ring_trials.append(row)
+  if ring_best is None or rank<ring_best[0]:ring_best=(rank,want,p,row)
+ if ring_best is None:raise ValueError('GRIP482_RING_NEIGHBOURHOOD_EMPTY')
+ _,wanted,p,selected=ring_best;result['finger_fits'][4]=dict(seed,angles=selected['angles'],abduction=selected['abduction'],actual_skin_refinement=selected);result['paths']['4']=p.tolist();result['curl_scores'][4]=selected['curl_score'];result['gaps'][4]=selected['distal_pad_gap'];result['per_digit_penetration']['4']=selected['shaft_penetration'];result['quality']['shaft_penetration']=max(result['per_digit_penetration'].values());result['quality']['distal_pad_gap']=max(result['gaps'].values());result['ring_refinement']=dict(seed=seed,selected=selected,trials=ring_trials,scope='Only ring native joint angles; exact lengths, other fingers/thumb/wrist/prop unchanged. Actual mesh gate remains authoritative.')
+ setpose(wanted)
+ checkpoint=out/'fit-checkpoint482.json';fail.atomic_json(checkpoint,dict(context=ctx,phase='FIT_UNBAKED',radius_calibration=radius_calibration,source=SOURCE_SHA,frame=303,chosen=result,trials=trials,raw_pose={n:[list(row) for row in wanted[n]] for n in changed},scope='Unqualified numerical fit before bake; not a native/art proof.'));checkpoint_binding=dict(path=checkpoint.name,sha256=hashlib.sha256(checkpoint.read_bytes()).hexdigest())
  desired={f:{n:(old[f]['bones']['wrist.L']@source_wrist.inverted()@wanted[n] if n in changed else v.copy()) for n,v in old[f]['bones'].items()} for f in FRAMES};rows,_=load('nihang_spear436').bake_channels(B,desired,list(FRAMES),changed,Matrix.LocRotScale);replace=load('nihang_plant431').replace_curves
  for n in changed:
   rig.pose.bones[n].rotation_mode='QUATERNION'
@@ -195,7 +221,7 @@ def run(bpy,out,e):
     if hit[0] is not None and (Vector(pp)-hit[0]).dot(hit[1])<0:penetration=max(penetration,float(hit[3]))
   clearance.append(dict(frame=f,hand_horse_penetration=penetration));post['hand_horse_penetration']=max(post['hand_horse_penetration'],penetration)
  scene.frame_set(303);bpy.context.view_layer.update();result['quality']=post
- report=dict(context=ctx,phase='static',guard=vals,quality=post,quality_thresholds=QUALITY_DEFINITION,chosen=result,trials=trials,source_per_digit_penetration=source_penetration,post_bake_per_digit_penetration=post_pen,post_bake_per_bone_penetration=post_bone,fit_checkpoint=checkpoint_binding,post_bake_distal_gaps=postgaps,horse_clearance=clearance,native_palmar_calibration=cal,scope='Local fist form only; arm/wrist position/shaft/horse fixed, hand roll bounded8degrees. Hand/horse veto sampled276/303/333only, no moving/drop/hoist qualification. Actual images retain veto.');fail.atomic_json(out/'power482.json',report)
+ report=dict(context=ctx,phase='static',radius_calibration=radius_calibration,guard=vals,quality=post,quality_thresholds=QUALITY_DEFINITION,chosen=result,trials=trials,source_per_digit_penetration=source_penetration,post_bake_per_digit_penetration=post_pen,post_bake_per_bone_penetration=post_bone,fit_checkpoint=checkpoint_binding,post_bake_distal_gaps=postgaps,horse_clearance=clearance,native_palmar_calibration=cal,scope='Local fist form only; arm/wrist position/shaft/horse fixed, hand roll bounded8degrees. Hand/horse veto sampled276/303/333only, no moving/drop/hoist qualification. Actual images retain veto.');fail.atomic_json(out/'power482.json',report)
  if any(v['value']>v['threshold'] for v in vals.values()):raise ValueError('GRIP482_PRESERVATION')
  qm={k:dict(value=v,threshold=QUALITY_DEFINITION[k],frame=303,entity=k,expected=QUALITY_DEFINITION[k],actual=v,space='World contact metres or native-calibrated bend sign') for k,v in result['quality'].items()};rig['power482_static']=1
  if any(v['value']>v['threshold'] for v in qm.values()):

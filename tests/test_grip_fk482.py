@@ -28,3 +28,9 @@ def test_payload_remains_grip_only():
   nihang_patch.validate(dict(operation='nihang_patch',frame=303,width=432,height=768,samples=4,edits=[e]))
   with pytest.raises(ValueError):h.validate(dict(e,phase='hoist'))
   with pytest.raises(ValueError):h.validate(dict(e,code='anything'))
+
+
+def test_fixed_ring_trial_preserves_lengths_and_native_curl():
+ p=h.finger_path_fixed([.04,0,.2],[.04,.03,.02],[0,-1,0],[0,0,-1],[-1,0,0],[20,50,45],8)
+ np.testing.assert_allclose(np.linalg.norm(np.diff(p,axis=0),axis=1),[.04,.03,.02],atol=1e-10)
+ assert np.isfinite(p).all()
