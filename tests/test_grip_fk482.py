@@ -21,7 +21,7 @@ def test_thumb_route_does_not_take_the_shortcut_through_the_pole():
 
 def test_payload_remains_grip_only():
  assert h.DEFINITION['wrist_position']==1e-5
- assert h.DEFINITION['wrist_rotation']<.15
+ assert h.DEFINITION['wrist_rotation']==.55  #481joint wrist/finger contact scope, actual images still veto
  assert h.QUALITY_DEFINITION['shaft_penetration']==.003
  for phase in ['inspect','static']:
   e=dict(kind=h.KIND,target='mounted leader',phase=phase);h.validate(e)

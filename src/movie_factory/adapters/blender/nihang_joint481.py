@@ -1,0 +1,88 @@
+"""Bounded actual-skin joint grip fit. No external code, solver or provider.
+
+Numerical search is a craft hypothesis, never a visual verdict. The source hand,
+shaft and arm support positions remain native inputs; all samples are evaluated
+by Blender's current modifier stack rather than a capsule skin approximation.
+"""
+import math
+import numpy as np
+
+
+def project(x,lo,hi):
+ x=np.clip(np.asarray(x,float),lo,hi);n=np.linalg.norm(x[:3])
+ if n>28:x[:3]*=28/n
+ return x
+
+
+def bounded_lm(fun,x,lo,hi,iterations=14):
+ x=project(x,lo,hi);r=fun(x);cost=float(r@r);calls=1;history=[];damp=.01
+ for it in range(iterations):
+  cols=[]
+  for j in range(len(x)):
+   y=x.copy();y[j]+=.6;y=project(y,lo,hi);delta=y[j]-x[j]
+   if abs(delta)<1e-8:
+    y=x.copy();y[j]-=.6;y=project(y,lo,hi);delta=y[j]-x[j]
+   cols.append(np.zeros_like(r) if abs(delta)<1e-8 else (fun(y)-r)/delta);calls+=1
+  J=np.column_stack(cols);A=J.T@J;g=J.T@r;di=np.maximum(np.diag(A),1e-10)
+  try:step=np.linalg.solve(A+np.diag(di*damp),-g)
+  except np.linalg.LinAlgError:step=np.linalg.lstsq(A+np.diag(di*damp),-g,rcond=None)[0]
+  cap=np.full(len(x),8.);cap[:3]=4.;step=np.clip(step,-cap,cap);accepted=False
+  for alpha in (1.,.5,.25):
+   y=project(x+alpha*step,lo,hi);rr=fun(y);calls+=1;cc=float(rr@rr)
+   if cc<cost-1e-12:
+    gain=cost-cc;x,r,cost=y,rr,cc;accepted=True;damp=max(.0001,damp*.5);break
+  history.append(dict(iteration=it,cost=cost,accepted=accepted,parameters=x.tolist(),calls=calls))
+  if not accepted:damp*=8
+  if (accepted and gain<1e-10) or damp>10000:break
+ return x,dict(cost=cost,history=history,calls=calls)
+
+
+def basis_for_pose(rest,desired,parents):
+ """Exact Blender pose basis relation; do not depend on stale parent updates."""
+ out={}
+ for n in desired:
+  p=parents[n]
+  out[n]=np.linalg.inv(rest[n])@rest[p]@np.linalg.inv(desired[p])@desired[n] if p else np.linalg.inv(rest[n])@desired[n]
+ return out
+
+
+def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm,axis,centre,radius,skin):
+ from mathutils import Matrix,Vector
+ W=base['wrist.L']@bones['wrist.L'].matrix_local.inverted();wrist=M@base['wrist.L'].translation;aw=(M.to_3x3()@W.to_3x3()@(bones['finger2-1.L'].head_local-bones['finger5-1.L'].head_local)).normalized();pw=Vector(palm).normalized();lw=pw.cross(aw).normalized();basis=np.column_stack([pw,aw,lw]);az=np.asarray(axis);c=np.asarray(centre);
+ def setpose(mats):
+  for n in changed:
+   b=bones[n];kw=dict(parent_matrix=mats[b.parent.name],parent_matrix_local=b.parent.matrix_local) if b.parent else {}
+   rig.pose.bones[n].matrix_basis=b.convert_local_to_pose(mats[n],b.matrix_local,invert=True,**kw)
+  bpy.context.view_layer.update()
+ def orient(mats,name,a,b,T):
+  rr=(M.inverted()@T@M@W@bones[name].matrix_local).to_3x3();d=M.inverted().to_3x3()@(Vector(b)-Vector(a));rot=rr.col[1].normalized().rotation_difference(d.normalized()).to_matrix()@rr;v=rot.to_4x4();v.translation=M.inverted()@Vector(a);mats[name]=v
+ def pose(x):
+  rv=basis@np.radians(x[:3]);theta=float(np.linalg.norm(rv));R=Matrix.Identity(4) if theta<1e-12 else Matrix.Rotation(theta,4,Vector(rv/theta));T=Matrix.Translation(wrist)@R@Matrix.Translation(-wrist);A=M.inverted()@T@M;mats={n:(A@v if n in changed else v.copy()) for n,v in base.items()};paths={};scores={};rr={i:T@roots[i] for i in roots};nn={i:(R.to_3x3()@curlaxes[i]).normalized() for i in curlaxes};pp=(R.to_3x3()@pw).normalized()
+  for j,i in enumerate(range(2,6)):
+   a=x[3+j*4:6+j*4];ab=x[6+j*4];nd=(R.to_3x3()@native_dirs[i]).normalized();p=h.finger_path_fixed(rr[i],lengths[i],nd,nn[i],pp,a,ab);paths[i]=p;scores[i]=h.curl_score(p,nn[i])
+   for k in range(1,4):orient(mats,f'finger{i}-{k}.L',p[k-1],p[k],T)
+  return mats,paths,scores,rr,nn,T
+ keys=[str(i) for i in range(2,6)]+[f'distal{i}' for i in range(2,6)]+['palm481']
+ def metrics(ss,paths):
+  res=[];me=dict(penetration={},gaps={},palm_penetration=0.)
+  for i in range(2,6):
+   d=ss[str(i)]-c;sd=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;res.extend(np.minimum(sd-.0005,0)/max(1,math.sqrt(len(sd))));res.extend(.8*np.minimum(np.sort(sd)[:8]-.0005,0));me['penetration'][i]=max(0.,float(-sd.min()))
+   p=paths[i];v=p[3]-p[2];v/=np.linalg.norm(v);pts=ss[f'distal{i}'];pts=pts[((pts-p[2])@v)>.45*lengths[i][2]]
+   if len(pts)<3:raise ValueError('JOINT481_DISTAL_REGION')
+   d=pts-c;ds=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;idx=np.argsort(np.abs(ds))[:3];res.extend(.35*ds[idx]);me['gaps'][i]=float(np.min(np.abs(ds)))
+  d=ss['palm481']-c;ds=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;res.extend(np.minimum(ds-.0005,0)/max(1,math.sqrt(len(ds))));me['palm_penetration']=max(0.,float(-ds.min()));pg=ds[np.argsort(np.abs(ds))[:3]];res.extend(.3*pg);me['palm_gap']=float(np.min(np.abs(ds)))
+  return np.asarray(res),me
+ x0=np.r_[np.zeros(3),np.tile([45.,70.,40.,0.],4)];lo=np.r_[[-25.]*3,np.tile([30.,45.,20.,-32.],4)];hi=np.r_[[25.]*3,np.tile([75.,100.,65.,32.],4)]
+ def fun(x):
+  mats,paths,_,_,_,_=pose(x);setpose(mats);rr,me=metrics(skin(keys),paths);reg=np.r_[.001*np.radians(x[:3]),.0015*np.radians(x[3:]-x0[3:])];return np.r_[rr,reg]
+ x,report=bounded_lm(fun,x0,lo,hi);wanted,paths,scores,rr,nn,T=pose(x);setpose(wanted);_,me=metrics(skin(keys),paths);report.update(parameters=x.tolist(),limits=dict(lo=lo.tolist(),hi=hi.tolist(),wrist_norm_degrees=28),actual=me,scope='Actual native skin joint fit at303; no artistic or moving qualification. Craft angle bounds are not universal anatomy.')
+ # Fit the opposed thumb against the now coupled finger/palm configuration.
+ routes=h.exterior_thumb_routes(rr[1],centre,axis,lengths[1],paths[2],radius);best=None
+ for _,tp,route in routes[:6]:
+  mats={n:v.copy() for n,v in wanted.items()}
+  for k in range(1,4):orient(mats,f'finger1-{k}.L',tp[k-1],tp[k],T)
+  setpose(mats);ss=skin(['1','thumbtip','index']);d=ss['1']-c;sd=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;pen=max(0.,float(-sd.min()));gap=h.load('nihang_grip479').gap(ss['thumbtip'],ss['index']);score=max(0,pen-.002)**2*1000+max(0,gap-.004)**2*100+gap*gap
+  if best is None or score<best[0]:best=(score,mats,tp,route,dict(penetration=pen,index_gap=gap))
+ if best is None:raise ValueError('JOINT481_NO_EXTERIOR_THUMB')
+ _,wanted,tp,route,tm=best;setpose(wanted);ss=skin();quality=dict(palm_contact_gap=me['palm_gap'],shaft_penetration=max([tm['penetration'],me['palm_penetration'],*me['penetration'].values()]),distal_pad_gap=max(me['gaps'].values()),index_gap=tm['index_gap'],bone_overlap=max(0.,.013-h.load('nihang_grip479').point_segment(Vector(tp[-1]),Vector(paths[2][1]),Vector(paths[2][2]))),backward_curl=max(0.,.05-min(scores.values())),hand_horse_penetration=0.,**h.load('nihang_grip479').orientation_veto(Vector(tp[-1]),Vector(tp[0]),axis,rr[2],rr[5]));result=dict(quality=quality,paths={str(k):v.tolist() for k,v in paths.items()},thumb=tp.tolist(),thumb_route=route,joint_fit=report,thumb_metrics=tm,curl_scores=scores)
+ return wanted,result,[report]
