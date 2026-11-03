@@ -1,0 +1,26 @@
+import numpy as np,pytest
+from movie_factory.adapters.blender import nihang_grip_fk482 as h,nihang_patch
+
+def test_short_pinky_can_reach_without_forcing_every_joint_on_a_circle():
+ L=[.025,.018,.023];p,fit=h.finger_fk_fit([.05,0,.2],[0,0,0],[0,0,1],.018,L,[0,-1,0],[0,0,-1],[-1,0,0],[.007,.006,.006])
+ np.testing.assert_allclose(np.linalg.norm(np.diff(p,axis=0),axis=1),L,atol=1e-9)
+ assert h.curl_score(p,[0,0,-1])>.9
+ assert max(fit['capsule_penetration'])<.003
+ assert fit['pad_prediction']<.004
+
+def test_thumb_route_does_not_take_the_shortcut_through_the_pole():
+ p=np.array([[.04,-.02,.16],[.025,-.025,.155],[.015,-.026,.155],[.0,-.025,.155]])
+ routes=h.exterior_thumb_routes([.055,.01,.2],[0,0,0],[0,0,1],[.036,.042,.032],p,.018)
+ assert routes
+ _,q,fit=routes[0];np.testing.assert_allclose(np.linalg.norm(np.diff(q,axis=0),axis=1),[.036,.042,.032],atol=1e-9)
+ assert max(fit['capsule_penetration'])<.003
+ assert min(float(h.segment_radius(a,b,[0,0,0],[0,0,1])) for a,b in zip(q[:-1],q[1:]))>.023
+ # Known rejected437thumb chord passes through the18mmshaft.
+ assert h.segment_radius([.024,-.008,0],[-.013,.009,0],[0,0,0],[0,0,1])<.018
+
+def test_payload_remains_grip_only():
+ for phase in ['inspect','static']:
+  e=dict(kind=h.KIND,target='mounted leader',phase=phase);h.validate(e)
+  nihang_patch.validate(dict(operation='nihang_patch',frame=303,width=432,height=768,samples=4,edits=[e]))
+  with pytest.raises(ValueError):h.validate(dict(e,phase='hoist'))
+  with pytest.raises(ValueError):h.validate(dict(e,code='anything'))
