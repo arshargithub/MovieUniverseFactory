@@ -1,0 +1,3 @@
+# Ring proxy hypothesis rejected440
+440ring-middle proxy+3mm removes excess shaft intersection (worst2.900mm) but ring distal contact opens12.196mm (limit4mm). Actual isolated finger result rejects the proxy-only solution. Preserve439as closer form and use bounded actual-skin ring-joint search near439within remaining grant; no global inflation, threshold change or new arm/shaft compensation.
+References remain adequate. Scalar capsule correction cannot simultaneously predict ring skin contact and distal enclosure. Change representation to directly measuring actual skin for a bounded local ring-joint neighbourhood, preserve other439digits and wrist placement. Current grant has three grip slots441..443remaining, not four; no auto-renewal.

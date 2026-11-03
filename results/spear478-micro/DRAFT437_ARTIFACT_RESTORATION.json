@@ -1,0 +1,7 @@
+{
+  "reason": "A later registry assertion and rerun accidentally overwrote two just-bound unreserved draft artifacts. Restored the original test source by reversing the exact added assertion; restored original stdout from captured actual35passed1.09s tool result. Both reconstructed byte strings independently match the original draft SHA256 exactly before write. Later actual test source/output retained separately. No threshold, code handler, target, counter or qualification changed.",
+  "original_test_sha256": "e0171387fdbb41b6a217787470da22cbfa352b196b27fb05ee6340379277812d",
+  "original_log_sha256": "8ee1fb76a9c5e537ecdf72ce3b627297822d572058c12164928d96c4bee8ceb0",
+  "later_test_sha256": "568b646919ace7d2e81e79a7f3a3a6a81eeed3cd34e538c1d075b606303e363e",
+  "later_log_sha256": "418cf2e0da4de0b668ca09ce37b8018beedaa673e98a6538f0835694896634eb"
+}

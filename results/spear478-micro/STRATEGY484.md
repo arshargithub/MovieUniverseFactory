@@ -1,0 +1,3 @@
+# Ring-middle collision calibration484
+Preserve439bounded8degree hand seating, coordinated native-axis curl and exterior thumb. Calibrate only ring-middle collision envelope joint4_2 by3mm from439actual4.128mm skin penetration. All other digit envelopes, actual skin mesh, support positions and original thresholds unchanged. Actual-mesh gates and contextual303/276/333images decide; capsule prediction cannot qualify form.
+439actual per-bone evidence isolates joint4_2. Uniform radius inflation loses distal contact. One targeted proxy correction is tested with actual-mesh contact and all views; no threshold relaxation or hand/pole compensation. Same original ten grip slots434..443, six charged and four remain. No new spend/model/grant.

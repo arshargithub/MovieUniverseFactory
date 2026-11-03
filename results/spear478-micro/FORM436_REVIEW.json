@@ -1,0 +1,28 @@
+{
+  "status": "REJECTED_INTERNAL",
+  "cycle": 436,
+  "observation": "Actual nine contact images276/303/333front/reverse/top: thumb gesture is removed, but finger enclosure remains open. Index-middle separation is much larger than ring-pinky spacing; long proximal sections and shallow curled distal sections read as loose hooks. Thumb caps proximal index rather than convincingly locking the grip. Physical power-grip photo shows a compact enclosing fist. Reject whole grip; wrist/arm/shaft/horse source preservation remains a separate numerical success.",
+  "cells": {
+    "enclosure": {
+      "status": "FAIL",
+      "largest_mismatch": "Loose index/middle hooks and finger spacing; no compact enveloping silhouette."
+    },
+    "thumb": {
+      "status": "FAIL",
+      "largest_mismatch": "Erect gesture fixed, but opposition cannot qualify against unclosed fingers."
+    },
+    "wrist": {
+      "status": "NOT_RUN",
+      "largest_mismatch": "Arm/wrist unchanged; no new moving support claim."
+    }
+  },
+  "images": {
+    "path": "results/spear478-micro/436-grip-contact-sheet.png",
+    "sha256": "5ec4ed469d9302e906e5a286287ff8f4c6588cb9b9fc9078dba101d68ddf416d"
+  },
+  "reference": {
+    "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+    "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+  },
+  "scope": "Static whole-grip rejection; no new Director handoff."
+}
