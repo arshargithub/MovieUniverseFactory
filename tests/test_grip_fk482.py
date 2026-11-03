@@ -5,6 +5,7 @@ def test_short_pinky_can_reach_without_forcing_every_joint_on_a_circle():
  L=[.025,.018,.023];p,fit=h.finger_fk_fit([.05,0,.2],[0,0,0],[0,0,1],.018,L,[0,-1,0],[0,0,-1],[-1,0,0],[.007,.006,.006])
  np.testing.assert_allclose(np.linalg.norm(np.diff(p,axis=0),axis=1),L,atol=1e-9)
  assert h.curl_score(p,[0,0,-1])>.9
+ a,b,c=fit['angles'];assert .4*b<=c<=.9*b and .4*b<=a<=1.6*b
  assert max(fit['capsule_penetration'])<.003
  assert fit['pad_prediction']<.004
 
@@ -19,6 +20,9 @@ def test_thumb_route_does_not_take_the_shortcut_through_the_pole():
  assert h.segment_radius([.024,-.008,0],[-.013,.009,0],[0,0,0],[0,0,1])<.018
 
 def test_payload_remains_grip_only():
+ assert h.DEFINITION['wrist_position']==1e-5
+ assert h.DEFINITION['wrist_rotation']<.15
+ assert h.QUALITY_DEFINITION['shaft_penetration']==.003
  for phase in ['inspect','static']:
   e=dict(kind=h.KIND,target='mounted leader',phase=phase);h.validate(e)
   nihang_patch.validate(dict(operation='nihang_patch',frame=303,width=432,height=768,samples=4,edits=[e]))
