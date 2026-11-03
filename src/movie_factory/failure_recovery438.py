@@ -188,12 +188,12 @@ def install(con):
 def native_admission(root, con, state, step, recipe, *, record_id=None):
     """Called by the bridge, never a recovery bypass of its governance guard."""
     kinds = {e.get('kind') for e in recipe.get('edits', [])}
-    required = bool(kinds & {'mounted_grip475_field','mounted_thumb475','mounted_grip475','mounted_grip474','mounted_spear471','mounted_spear469','mounted_rein466','mounted_arms463','mounted_lift457','mounted_flag457_refresh','mounted_wrist457','mounted_flag455_refresh','mounted_spear455_station','mounted_rein_transition454_repair','mounted_right_support454','mounted_rein441_pose','mounted_spear436_skinfit', 'mounted_grasp439_pose', 'mounted_grasp440_transfer'})
+    required = bool(kinds & {'mounted_grip475_field','mounted_thumb477','mounted_thumb475','mounted_grip475','mounted_grip474','mounted_spear471','mounted_spear469','mounted_rein466','mounted_arms463','mounted_lift457','mounted_flag457_refresh','mounted_wrist457','mounted_flag455_refresh','mounted_spear455_station','mounted_rein_transition454_repair','mounted_right_support454','mounted_rein441_pose','mounted_spear436_skinfit', 'mounted_grasp439_pose', 'mounted_grasp440_transfer'})
     policy = validate_policy(root, state['brief'])
     need(not required or policy is not None, 'CRITICAL_GUARD_CONTRACT_REQUIRED')
     if policy is None:
         return None
-    for kind,filename in [('mounted_grip475_field','nihang_grip475_field'),('mounted_thumb475','nihang_thumb475'),('mounted_grip475','nihang_grip475'),('mounted_grip474','nihang_grip474'),('mounted_spear471','nihang_spear471'),('mounted_spear469','nihang_spear469'),('mounted_rein466','nihang_rein466'),('mounted_arms463','nihang_arms463'),('mounted_lift457','nihang_lift457'),('mounted_flag457_refresh','nihang_flag457')]:
+    for kind,filename in [('mounted_grip475_field','nihang_grip475_field'),('mounted_thumb477','nihang_thumb477'),('mounted_thumb475','nihang_thumb475'),('mounted_grip475','nihang_grip475'),('mounted_grip474','nihang_grip474'),('mounted_spear471','nihang_spear471'),('mounted_spear469','nihang_spear469'),('mounted_rein466','nihang_rein466'),('mounted_arms463','nihang_arms463'),('mounted_lift457','nihang_lift457'),('mounted_flag457_refresh','nihang_flag457')]:
         if kind in kinds:
             import importlib
             h=importlib.import_module('.adapters.blender.'+filename,package=__package__)
@@ -206,6 +206,11 @@ def native_admission(root, con, state, step, recipe, *, record_id=None):
         guards={g['id']:g for g in policy['guards']}
         need(h.QUALITY in guards and guards[h.QUALITY]['definition']==h.QUALITY_DEFINITION,'GUARD_DEFINITION_CHANGED')
         need(guards[h.QUALITY]['handler']['path']=='src/movie_factory/adapters/blender/nihang_grip475_field.py','WRONG_GUARD_IMPLEMENTATION')
+    if 'mounted_thumb477' in kinds:
+        from .adapters.blender import nihang_thumb477 as h
+        guards={g['id']:g for g in policy['guards']}
+        need(h.QUALITY in guards and guards[h.QUALITY]['definition']==h.QUALITY_DEFINITION,'GUARD_DEFINITION_CHANGED')
+        need(guards[h.QUALITY]['handler']['path']=='src/movie_factory/adapters/blender/nihang_thumb477.py','WRONG_GUARD_IMPLEMENTATION')
     if 'mounted_thumb475' in kinds:
         from .adapters.blender import nihang_thumb475 as h
         guards={g['id']:g for g in policy['guards']}

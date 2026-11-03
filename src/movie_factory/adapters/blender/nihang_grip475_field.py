@@ -1,11 +1,36 @@
 """Prepared continuous grasp field; inspect preserves form, transfer consumes it."""
-import hashlib,importlib.util,json,math
+import base64,hashlib,importlib.util,json,math,zlib
 from pathlib import Path
 import numpy as np
-KIND='mounted_grip475_field';SOURCE_SHA='2f13b4c76e107bd314e94876912861f942058ba3e5276e83c197ed540f6db279';FRAMES=tuple(range(252,392));TEXT='475 prepared numeric grasp field DATA.json'
+KIND='mounted_grip475_field';SOURCE_SHA='9a506483a6a14533e62936e4a0b74a128b21d75adcd4c3bf601538996e2f3432';FRAMES=tuple(range(252,392));TEXT='475 prepared numeric grasp field DATA.json'
 SOURCE_GUARD='FIELD475_SOURCE';SOURCE_DEFINITION=dict(source_valid=0)
 GUARD='FIELD475_PRESERVATION';DEFINITION=dict(pose=1e-5,frozen=1e-5,horse=0,reins=1e-5,segments=1e-5,pole_pose=1e-5,arm_lengths=1e-5)
-QUALITY='FIELD475_CONTACT';QUALITY_DEFINITION=dict(shaft_penetration=.003,hand_horse_inside=0,ground_penetration=.003,wrist_bend=1.05)
+QUALITY='FIELD475_CONTACT';QUALITY_DEFINITION=dict(shaft_penetration=.003,hand_horse_inside=0,ground_penetration=.003,wrist_bend=1.05,thumb_down=0,index_down=0)
+def quat_distance(a,b):
+ a,b=np.asarray(a,float),np.asarray(b,float);a=a/np.linalg.norm(a);b=b/np.linalg.norm(b);return 2*math.acos(float(np.clip(abs(a@b),0,1)))
+
+def pack_field(data):
+ names=data['changed'];frames=data['frames'];rows=[[data['field'][str(f)]['bones'][n] for n in names]+[data['field'][str(f)]['pole']] for f in frames];arr64=np.asarray(rows,dtype='<f8');arr=arr64.astype('<f4')
+ if not np.all(np.isfinite(arr)) or not np.array_equal(arr.astype('<f8'),arr64):raise ValueError('FIELD478_NUMERIC_PRECISION')
+ raw=arr.tobytes();d={k:v for k,v in data.items() if k!='field'};d.update(codec='bounded_f32_zlib_v1',dtype='<f4',shape=list(arr.shape),matrix_sha256=hashlib.sha256(raw).hexdigest(),matrices=base64.b64encode(zlib.compress(raw,9)).decode('ascii'));text=json.dumps(d,separators=(',',':'),allow_nan=False)
+ if len(text.encode())>256000:raise ValueError('FIELD478_TEXT_BOUND')
+ return text
+
+def unpack_field(text):
+ if len(text.encode())>256000:raise ValueError('FIELD478_TEXT_BOUND')
+ d=json.loads(text);keys={'source_sha','frames','changed','records','numeric_admissible','scope','codec','dtype','shape','matrix_sha256','matrices'}
+ if set(d)!=keys or d['codec']!='bounded_f32_zlib_v1' or d['dtype']!='<f4' or d['frames']!=list(FRAMES) or type(d['numeric_admissible']) is not bool:raise ValueError('FIELD478_DATA_SCHEMA')
+ names=d['changed']
+ if not isinstance(names,list) or not 1<=len(names)<=64 or len(set(names))!=len(names) or any(not isinstance(n,str) or len(n)>64 or not n.endswith('.L') for n in names):raise ValueError('FIELD478_DATA_NAMES')
+ shape=[len(FRAMES),len(names)+1,4,4]
+ if d['shape']!=shape:raise ValueError('FIELD478_DATA_SHAPE')
+ expected=math.prod(shape)*4;packed=base64.b64decode(d['matrices'],validate=True);dec=zlib.decompressobj();raw=dec.decompress(packed,expected+1)
+ if len(raw)!=expected or not dec.eof or dec.unconsumed_tail or dec.unused_data or hashlib.sha256(raw).hexdigest()!=d['matrix_sha256']:raise ValueError('FIELD478_DATA_BYTES')
+ arr=np.frombuffer(raw,dtype='<f4').reshape(shape)
+ if not np.all(np.isfinite(arr)) or np.max(np.abs(arr))>10000:raise ValueError('FIELD478_DATA_RANGE')
+ d['field']={str(f):dict(bones={n:arr[i,j].tolist() for j,n in enumerate(names)},pole=arr[i,-1].tolist()) for i,f in enumerate(FRAMES)}
+ return d
+
 def validate(e):
  if set(e)!={'kind','target','phase'} or e['kind']!=KIND or e['target']!='mounted leader' or e['phase'] not in {'inspect','transfer'}:raise ValueError('FIELD475_SCOPE')
  return e
@@ -26,11 +51,33 @@ def twist_angle(A,B,axis):
   a=A[:,i]-D*(D@A[:,i]);b=B[:,i]-D*(D@B[:,i]);s+=D@np.cross(a,b);c+=a@b
  return math.atan2(float(s),float(c))
 
+def body_basis(left,right,pelvis):
+ """Measured shoulder/pelvis frame; never inferred from a projected elbow angle."""
+ l,r,p=map(lambda v:np.asarray(v,float),(left,right,pelvis));side=l-r;side/=np.linalg.norm(side);down=p-(l+r)/2;down-=side*(side@down);down/=np.linalg.norm(down);return np.column_stack((side,np.cross(-down,side),-down))
+
+def carried_wrist(frame,source_wrist,shoulder,basis,plant_offset):
+ """Only the rejected opening carry/drop changes; retain the exact303interface."""
+ if frame>=303:return np.asarray(source_wrist,float)
+ u=float(np.clip((frame-276)/27,0,1));drop=u*u*u*(10+u*(-15+6*u));offset=np.asarray(plant_offset,float).copy();offset[2]+=.25*(1-drop)
+ return np.asarray(shoulder,float)+np.asarray(basis,float)@offset
+
+def ground_owned(bpy,scene,point):
+ from mathutils import Vector
+ dg=bpy.context.evaluated_depsgraph_get();origin=Vector(point)+Vector((0,0,20));hits=[];eligible=[]
+ for ob in scene.objects:
+  if ob.type!='MESH' or not any(k in ob.name.lower() for k in ('hill','mound','terrain','ground','plateau','packed farm track')) or sorted(ob.dimensions)[1]<=2:continue
+  eligible.append(ob.name);ev=ob.evaluated_get(dg);inv=ev.matrix_world.inverted();direction=inv.to_3x3()@Vector((0,0,-1));direction.normalize();ok,p,n,index=ev.ray_cast(inv@origin,direction,distance=100)
+  if ok:
+   world=ev.matrix_world@p
+   if world.z<=origin.z+1e-5:hits.append((float(world.z),ob.name))
+ if not hits:raise ValueError('FIELD477_GROUND_NO_HIT:'+repr(dict(point=list(point),eligible=eligible)))
+ ground_owned.last_hit=max(hits);return ground_owned.last_hit[0]
+
 def run(bpy,out,e):
  validate(e)
  from mathutils import Matrix,Vector
- fail=load('nihang_spear436').failure_tools();ctx=fail.native_context(out,__file__);scene=load('nihang_support').select_production_scene(bpy);rig=bpy.data.objects['MF coherent Nihang rig'];B=rig.data.bones;horse=bpy.data.objects['horse.rig'];pole=bpy.data.objects['LEADER spear world contact owner'];body=bpy.data.objects['MF coherent Nihang body'];shaft=bpy.data.objects['leader spear shaft'];valid=rig.get('thumb475_static')==1 and not rig.get('field475_applied') and (ctx['source']['sha256']==SOURCE_SHA if e['phase']=='inspect' else rig.get('field475_origin')==SOURCE_SHA)
- fail.write_guard(out,ctx,SOURCE_GUARD,'source',dict(source_valid=dict(value=int(not valid),threshold=0,frame=303,entity='Exact thumb423form or unchanged field inspection',expected=SOURCE_SHA,actual=ctx['source']['sha256'],space='source')))
+ fail=load('nihang_spear436').failure_tools();ctx=fail.native_context(out,__file__);scene=load('nihang_support').select_production_scene(bpy);rig=bpy.data.objects['MF coherent Nihang rig'];B=rig.data.bones;horse=bpy.data.objects['horse.rig'];pole=bpy.data.objects['LEADER spear world contact owner'];body=bpy.data.objects['MF coherent Nihang body'];shaft=bpy.data.objects['leader spear shaft'];valid=rig.get('thumb477_static')==1 and not rig.get('field475_applied') and (ctx['source']['sha256']==SOURCE_SHA if e['phase']=='inspect' else rig.get('field475_origin')==SOURCE_SHA)
+ fail.write_guard(out,ctx,SOURCE_GUARD,'source',dict(source_valid=dict(value=int(not valid),threshold=0,frame=303,entity='Exact477thumb-up form or unchanged field inspection',expected=SOURCE_SHA,actual=ctx['source']['sha256'],space='source')))
  if not valid:raise ValueError('FIELD475_SOURCE')
  names=list(B.keys());hand=[n for n in names if n.endswith('.L') and n.startswith(('wrist','finger','metacarpal'))];arm=['upperarm01.L','upperarm02.L','lowerarm01.L','lowerarm02.L'];changed=arm+hand;reins=[o for o in bpy.data.objects if o.name.startswith('leader supported rein292')];old={}
  def hs():return np.asarray([horse.matrix_world[:]]+[p.matrix[:] for p in horse.pose.bones],dtype='<f4').tobytes()
@@ -38,11 +85,15 @@ def run(bpy,out,e):
   scene.frame_set(f);bpy.context.view_layer.update();old[f]=dict(bones={n:rig.pose.bones[n].matrix.copy() for n in names},world=rig.matrix_world.copy(),horse=hs(),pole=pole.matrix_world.copy(),reins={o.name:np.asarray([list(o.matrix_world@Vector(p.co[:3])) for p in o.data.splines[0].points]) for o in reins})
  if e['phase']=='inspect':
   t=old[303];H=t['world']@t['bones']['wrist.L'];relative={n:H.inverted()@t['world']@t['bones'][n] for n in hand};poleRel=H.inverted()@t['pole'];poleRot=t['pole'].to_quaternion();handRot=H.to_quaternion();handScale=H.to_scale();hdir=(H.inverted()@(t['world']@t['bones']['finger3-1.L'].translation)).normalized();field={};records=[]
+  def measured(r):
+   M=r['world'];b=r['bones'];sl=M@b['upperarm01.L'].translation;sr=M@b['upperarm01.R'].translation;pelvis=M@b['spine05'].translation;return np.asarray(sl),body_basis(sl,sr,pelvis)
+  sl,basis=measured(t);plant_offset=basis.T@(np.asarray(H.translation)-sl)
+  fail.atomic_json(out/'carry479.json',dict(source_frame=303,plant_offset=plant_offset.tolist(),carry_raise=.25,hold_end=276,drop_end=303,scope='Measured body-relative wrist only252..302;303and later retain previous trajectory. Elbow-circle8cm is an additional support adjustment, not total displacement after changing wrist.'))
   scene.frame_set(303);bpy.context.view_layer.update();ob=shaft.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ob.to_mesh()
   try:points=[t['pole'].inverted()@ob.matrix_world@v.co for v in me.vertices];zmin=min(p.z for p in points);butt=[p for p in points if p.z<zmin+.002]
   finally:ob.to_mesh_clear()
   for f in FRAMES:
-   scene.frame_set(f);bpy.context.view_layer.update();r=old[f];M=r['world'];base=r['bones'];q=r['pole'].to_quaternion()@poleRot.inverted()@handRot;W=M@base['wrist.L'].translation;HH=Matrix.LocRotScale(W,q,handScale);PP=HH@poleRel;p=min((PP@v for v in butt),key=lambda x:x.z);g=load('nihang_spear471').ground(bpy,scene,p);lift=max(0,g+.004-p.z);W.z+=lift;HH.translation=W;PP=HH@poleRel;nw=M.inverted()@W;s=base['upperarm01.L'].translation;oe=base['lowerarm01.L'].translation;ow=base['wrist.L'].translation;hd=(M.inverted().to_3x3()@HH.to_3x3()@hdir).normalized();
+   scene.frame_set(f);bpy.context.view_layer.update();fail.atomic_json(out/'field477-progress.json',dict(frame=f,phase='field_prepare'));r=old[f];M=r['world'];base=r['bones'];q=r['pole'].to_quaternion()@poleRot.inverted()@handRot;sl,basis=measured(r);W=Vector(carried_wrist(f,M@base['wrist.L'].translation,sl,basis,plant_offset));HH=Matrix.LocRotScale(W,q,handScale);PP=HH@poleRel;p=min((PP@v for v in butt),key=lambda x:x.z);g=ground_owned(bpy,scene,p);lift=max(0,g+.004-p.z);W.z+=lift;HH.translation=W;PP=HH@poleRel;nw=M.inverted()@W;s=base['upperarm01.L'].translation;oe=base['lowerarm01.L'].translation;ow=base['wrist.L'].translation;hd=(M.inverted().to_3x3()@HH.to_3x3()@hdir).normalized();
    try:ne=Vector(elbow_support(s,oe,ow,nw,hd))
    except ValueError as ex:
     fail.atomic_json(out/'field475.json',dict(context=ctx,phase='inspect',failed_frame=f,error=str(ex),records=records,source_shoulder=list(s),source_elbow=list(oe),source_wrist=list(ow),requested_wrist=list(nw)));raise
@@ -53,13 +104,13 @@ def run(bpy,out,e):
    neutral=mats['lowerarm01.L']@B['lowerarm01.L'].matrix_local.inverted()@B['wrist.L'].matrix_local;desiredW=M.inverted()@HH;D=(nw-ne).normalized();roll=twist_angle(np.array(neutral.to_quaternion().to_matrix()),np.array(desiredW.to_quaternion().to_matrix()),np.array(D));A=Matrix.Translation(ne)@Matrix.Rotation(roll,4,D)@Matrix.Translation(-ne)
    for n in arm[2:]:mats[n]=A@mats[n]
    for n in hand:mats[n]=M.inverted()@HH@relative[n]
-   neutral=mats['lowerarm01.L']@B['lowerarm01.L'].matrix_local.inverted()@B['wrist.L'].matrix_local;bend=neutral.to_quaternion().rotation_difference(mats['wrist.L'].to_quaternion()).angle
-   field[str(f)]=dict(bones={n:[list(a) for a in mats[n]] for n in changed},pole=[list(a) for a in PP]);records.append(dict(frame=f,lift=lift,wrist_bend=bend,forearm_roll_degrees=math.degrees(roll),elbow_displacement=(ne-oe).length))
+   neutral=mats['lowerarm01.L']@B['lowerarm01.L'].matrix_local.inverted()@B['wrist.L'].matrix_local;bend=quat_distance(neutral.to_quaternion(),mats['wrist.L'].to_quaternion())
+   field[str(f)]=dict(bones={n:[list(a) for a in mats[n]] for n in changed},pole=[list(a) for a in PP]);records.append(dict(frame=f,lift=lift,wrist_bend=bend,forearm_roll_degrees=math.degrees(roll),elbow_displacement=(ne-oe).length,ground_owner=ground_owned.last_hit[1],world_wrist=list(W),world_elbow=list(M@ne),source_elbow=list(M@oe)))
   ready=max(x['lift'] for x in records)<=.04 and max(x['wrist_bend'] for x in records)<=1.05 and max(abs(x['forearm_roll_degrees']) for x in records)<=110
-  data=dict(source_sha=SOURCE_SHA,frames=list(FRAMES),changed=changed,field=field,records=records,numeric_admissible=ready,scope='Prepared numeric field only; no posed motion/art approval. Bounded8cm elbow support,4cm ground correction; original clocks retained.');raw=json.dumps(data,separators=(',',':'));text=bpy.data.texts.get(TEXT) or bpy.data.texts.new(TEXT);text.clear();text.write(raw);rig['field475_origin']=SOURCE_SHA;rig['field475_digest']=hashlib.sha256(raw.encode()).hexdigest();scene.frame_set(303);bpy.context.view_layer.update();fail.atomic_json(out/'field475.json',dict(context=ctx,phase='inspect',numeric_admissible=ready,records=records,max_lift=max(x['lift'] for x in records),max_wrist_degrees=math.degrees(max(x['wrist_bend'] for x in records)),max_forearm_correction=max(abs(x['forearm_roll_degrees']) for x in records),scope=data['scope']));return dict(report='field475.json')
+  data=dict(source_sha=SOURCE_SHA,frames=list(FRAMES),changed=changed,field=field,records=records,numeric_admissible=ready,scope='Prepared numeric field only; no posed motion/art approval. Bounded8cm elbow support,4cm ground correction; original clocks retained.');raw=pack_field(data);text=bpy.data.texts.get(TEXT) or bpy.data.texts.new(TEXT);text.clear();text.write(raw);text.use_module=False;rig['field475_origin']=SOURCE_SHA;rig['field475_digest']=hashlib.sha256(raw.encode()).hexdigest();scene.frame_set(303);bpy.context.view_layer.update();fail.atomic_json(out/'field475.json',dict(context=ctx,phase='inspect',numeric_admissible=ready,records=records,packed_numeric_bytes=len(raw.encode()),max_lift=max(x['lift'] for x in records),max_wrist_degrees=math.degrees(max(x['wrist_bend'] for x in records)),max_forearm_correction=max(abs(x['forearm_roll_degrees']) for x in records),scope=data['scope']));return dict(report='field475.json')
  raw=bpy.data.texts[TEXT].as_string()
  if hashlib.sha256(raw.encode()).hexdigest()!=rig.get('field475_digest'):raise ValueError('FIELD475_DATA_CHANGED')
- data=json.loads(raw)
+ data=unpack_field(raw)
  if data.get('source_sha')!=SOURCE_SHA or data.get('frames')!=list(FRAMES) or data.get('changed')!=changed or data.get('numeric_admissible') is not True:raise ValueError('FIELD475_UNQUALIFIED_FIELD')
  desired={f:{n:m.copy() for n,m in old[f]['bones'].items()} for f in FRAMES}
  for f in FRAMES:
@@ -92,7 +143,7 @@ def run(bpy,out,e):
  vals={k:dict(v,threshold=DEFINITION[k],space='Actual native pose/frozen/segment or world curve') for k,v in worst.items()};fail.write_guard(out,ctx,GUARD,'post_bake',vals)
  if any(v['value']>v['threshold'] for v in vals.values()):raise ValueError('FIELD475_PRESERVATION')
  # Real evaluated hand/shaft and horse controls across every authored frame.
- groups={g.index for g in body.vertex_groups if g.name.endswith('.L') and g.name.startswith(('wrist','finger','metacarpal'))};contacts=[];maxpen=0.;maxground=0.
+ groups={g.index for g in body.vertex_groups if g.name.endswith('.L') and g.name.startswith(('wrist','finger','metacarpal'))};contacts=[];maxpen=0.;maxground=0.;thumb_down=0.;index_down=0.
  for f in FRAMES:
   scene.frame_set(f);bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get();ob=shaft.evaluated_get(dg);me=ob.to_mesh()
   try:pts=np.asarray([list(ob.matrix_world@v.co) for v in me.vertices])
@@ -100,8 +151,8 @@ def run(bpy,out,e):
   c=pts.mean(0);_,_,vt=np.linalg.svd(pts-c,full_matrices=False);ax=vt[0];d=pts-c;rad=float(np.median(np.linalg.norm(d-(d@ax)[:,None]*ax,axis=1)));ev=body.evaluated_get(dg);me=ev.to_mesh(preserve_all_data_layers=True,depsgraph=dg)
   try:hp=np.asarray([list(ev.matrix_world@v.co) for v in me.vertices if sum(g.weight for g in v.groups if g.group in groups)>.3])
   finally:ev.to_mesh_clear()
-  d=hp-c;sdf=np.linalg.norm(d-(d@ax)[:,None]*ax,axis=1)-rad;pen=max(0,float(-sdf.min()));p=Vector(pts[np.argmin(pts[:,2])]);g=load('nihang_spear471').ground(bpy,scene,p);gp=max(0,g-p.z);maxpen=max(maxpen,pen);maxground=max(maxground,gp);contacts.append(dict(frame=f,shaft_penetration=pen,ground_penetration=gp))
- clearance=load('nihang_hand433').horse_clearance454(bpy,scene,FRAMES,side='L',resolve_winding=True);inside=sum(x['consistent_inside_over_3mm']+x.get('unresolved_after_winding',0) for x in clearance['rows']);maxbend=max(x['wrist_bend'] for x in data['records']);qm={k:dict(value=v,threshold=QUALITY_DEFINITION[k],frame=max(contacts,key=lambda x:x['shaft_penetration'])['frame'],entity=k,expected=QUALITY_DEFINITION[k],actual=v,space='World metres or native radians; geometry not motion/art acceptance') for k,v in dict(shaft_penetration=maxpen,hand_horse_inside=inside,ground_penetration=maxground,wrist_bend=maxbend).items()};fail.atomic_json(out/'field475.json',dict(context=ctx,phase='transfer',guard=vals,quality=qm,contacts=contacts,clearance=clearance,records=data['records'],scope='Applied field; biological fluidity, thumb/self-contact and cloth require actual source-paired images/movie.'))
+  d=hp-c;sdf=np.linalg.norm(d-(d@ax)[:,None]*ax,axis=1)-rad;pen=max(0,float(-sdf.min()));p=Vector(pts[np.argmin(pts[:,2])]);g=ground_owned(bpy,scene,p);gp=max(0,g-p.z);maxpen=max(maxpen,pen);maxground=max(maxground,gp);actual_axis=(pole.matrix_world.to_3x3()@Vector((0,0,1))).normalized();actual_thumb=(rig.matrix_world@rig.pose.bones['finger1-3.L'].tail-rig.matrix_world@rig.pose.bones['finger1-1.L'].head).dot(actual_axis);actual_index=(rig.matrix_world@rig.pose.bones['finger2-1.L'].head-rig.matrix_world@rig.pose.bones['finger5-1.L'].head).dot(actual_axis);thumb_down=max(thumb_down,max(0,.018-actual_thumb));index_down=max(index_down,max(0,.010-actual_index));contacts.append(dict(frame=f,shaft_penetration=pen,ground_penetration=gp,thumb_up=actual_thumb,index_up=actual_index))
+ clearance=load('nihang_hand433').horse_clearance454(bpy,scene,FRAMES,side='L',resolve_winding=True);inside=sum(x['consistent_inside_over_3mm']+x.get('unresolved_after_winding',0) for x in clearance['rows']);maxbend=max(x['wrist_bend'] for x in data['records']);qm={k:dict(value=v,threshold=QUALITY_DEFINITION[k],frame=(max(data['records'],key=lambda x:x['wrist_bend'])['frame'] if k=='wrist_bend' else min(contacts,key=lambda x:x['thumb_up' if k=='thumb_down' else 'index_up'])['frame'] if k in ['thumb_down','index_down'] else max(contacts,key=lambda x:x['ground_penetration' if k=='ground_penetration' else 'shaft_penetration'])['frame']),entity=k,expected=QUALITY_DEFINITION[k],actual=v,space='World metres or native radians; geometry not motion/art acceptance') for k,v in dict(shaft_penetration=maxpen,hand_horse_inside=inside,ground_penetration=maxground,wrist_bend=maxbend,thumb_down=thumb_down,index_down=index_down).items()};fail.atomic_json(out/'field475.json',dict(context=ctx,phase='transfer',guard=vals,quality=qm,contacts=contacts,clearance=clearance,records=data['records'],scope='Applied field; biological fluidity, thumb/self-contact and cloth require actual source-paired images/movie.'))
  fail.write_guard(out,ctx,QUALITY,'actual_contacts',qm)
  if any(v['value']>v['threshold'] for v in qm.values()):raise ValueError('FIELD475_CONTACT')
  flag,provenance=load('nihang_spear469').refresh_flag(bpy,scene,rig,horse,pole,out)
