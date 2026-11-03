@@ -74,7 +74,8 @@ def engine_digest():
     from . import reference_readiness as rr, reference_acquisition as ra
     from . import production_governance as gov, production_contracts as pc, context_projection397 as cp
     from . import outcome_review463 as outcome
-    return pk.digest({m.__name__: pk.file_hash(Path(m.__file__)) for m in (wf, ep, rc, pk, ch, tr, na, retro, work_units, rr, ra, gov, pc, cp, outcome)} | {'pipeline': pk.file_hash(Path(__file__))})
+    from . import hash_validation479 as hash479
+    return pk.digest({m.__name__: pk.file_hash(Path(m.__file__)) for m in (wf, ep, rc, pk, ch, tr, na, retro, work_units, rr, ra, gov, pc, cp, outcome, hash479)} | {'pipeline': pk.file_hash(Path(__file__))})
 
 
 def input_digest(state):

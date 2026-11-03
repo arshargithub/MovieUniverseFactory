@@ -234,7 +234,7 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
             need(op['class']=='control' and not op['requires'],'FIELD475_READONLY_FIRST')
         else:
             need(op['class']=='integration' and set(op['requires'])=={'target_form'},'FIELD475_ACTUAL_FORM_REQUIRED')
-    elif kinds in ({'mounted_spear469'},{'mounted_spear471'},{'mounted_grip474'},{'mounted_grip475'},{'mounted_thumb475'},{'mounted_thumb477'}):
+    elif kinds in ({'mounted_grip479'},{'mounted_spear469'},{'mounted_spear471'},{'mounted_grip474'},{'mounted_grip475'},{'mounted_thumb475'},{'mounted_thumb477'}):
         need(state['brief'].get('outcome_review463'), 'SPEAR469_OUTCOME_REQUIRED')
         need(op['produces']==['transport'], 'SPEAR469_NOT_ART_PASS')
         if recipe['edits'][0]['phase']=='inspect':

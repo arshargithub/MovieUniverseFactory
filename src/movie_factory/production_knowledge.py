@@ -29,12 +29,13 @@ def digest(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode()).hexdigest()
 
 
+# Scope-owned digest reuse only; expected-hash comparisons remain at callers.
+from . import hash_validation479 as _hash479
+hash_checked = _hash479.checked
+clear_hash_scope = _hash479.clear
+
 def file_hash(path):
-    h = hashlib.sha256()
-    with path.open("rb") as f:
-        for block in iter(lambda: f.read(1024 * 1024), b""):
-            h.update(block)
-    return h.hexdigest()
+    return _hash479.file_hash(path)
 
 
 def safe_path(root, value):

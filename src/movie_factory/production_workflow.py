@@ -314,6 +314,7 @@ class Controller:
                      'findings': json.loads(r['state']).get('findings', {})}
                     for r in con.execute('SELECT * FROM events WHERE task=? ORDER BY seq', (task,))]
 
+    @pk.hash_checked
     def _change(self, task, event_id, action, payload, fn):
         require(nonempty(task) and nonempty(event_id), 'IDENTITY_REQUIRED')
         digest = pk.digest({'task': task, 'action': action, 'payload': payload})
@@ -417,6 +418,7 @@ class Controller:
                                'BRIEFING' if route == 'production' else 'LIGHTWEIGHT')
         return self._change(task, event_id, 'create', [route, authority, max_corrections, direction, mode, admission], apply)
 
+    @pk.hash_checked
     def _fresh(self, state):
         with closing(self.connect()) as con:
             retro.fresh(con,state)
@@ -439,6 +441,7 @@ class Controller:
         if state.get('candidate'):
             bindings(self.root, state['candidate']['artifacts'])
 
+    @pk.hash_checked
     def packet(self, task):
         """Trusted adapter only: stage-scoped ticket, not included in progress log."""
         from . import expert_planning as ep

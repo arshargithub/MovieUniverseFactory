@@ -106,6 +106,7 @@ class Bridge:
         require(row is not None, 'STEP_REVIEW_NOT_RUN')
         return json.loads(row[0])
 
+    @pk.hash_checked
     def qualified(self, run):
         require(run['status'] == 'RETURNED', 'NATIVE_JOB_NOT_SUCCESSFUL')
         require(run['handler_digest'] == engine_digest(), 'NATIVE_HANDLER_CHANGED')
@@ -144,6 +145,7 @@ class Bridge:
         self.qualified(sources[0])
         return sources[0]
 
+    @pk.hash_checked
     def dispatch(self, task, step, run_id, *, parent, blender_bin, timeout=300, recipe=None):
         """Registered inspection or bound no-edit persistence/render control."""
         from .task_router import DATABASE
@@ -241,7 +243,12 @@ class Bridge:
         _ACTIVE[id(capability)] = {'capability': capability, 'used': False, 'digest': pk.digest(job),
                                   'controller': self.c, 'state': state, 'engine': record['handler_digest'], 'retro_sequence':retro_sequence}
         try:
-            result = run_blender(job, blender_bin=blender_bin, timeout=timeout, _admission=capability)
+            # Native execution is a trust boundary: reread input bytes afterward.
+            pk.clear_hash_scope()
+            try:
+                result = run_blender(job, blender_bin=blender_bin, timeout=timeout, _admission=capability)
+            finally:
+                pk.clear_hash_scope()
             require(result.get('ok') is True, 'NATIVE_WORKER_FAILED')
             require(engine_digest() == record['handler_digest'], 'NATIVE_HANDLER_CHANGED')
             self.c._fresh(state)
@@ -330,6 +337,7 @@ class Bridge:
         self.c.job(task, run_id, 'release', 'native-release:' + run_id)
         return record
 
+    @pk.hash_checked
     def record_review(self, task, step, verdict):
         state = self.c.state(task)
         self.c._fresh(state)
