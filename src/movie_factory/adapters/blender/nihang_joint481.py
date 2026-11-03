@@ -100,3 +100,27 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
  if best is None:raise ValueError('JOINT481_NO_EXTERIOR_THUMB')
  _,wanted,tp,route,tm=best;setpose(wanted);ss=skin();quality=dict(palm_contact_gap=me['palm_gap'],shaft_penetration=max([tm['penetration'],me['palm_penetration'],*me['penetration'].values()]),distal_pad_gap=max(me['gaps'].values()),index_gap=tm['index_gap'],bone_overlap=max(0.,.013-h.load('nihang_grip479').point_segment(Vector(tp[-1]),Vector(paths[2][1]),Vector(paths[2][2]))),backward_curl=max(0.,.05-min(scores.values())),hand_horse_penetration=0.,**h.load('nihang_grip479').orientation_veto(Vector(tp[-1]),Vector(tp[0]),axis,rr[2],rr[5]));result=dict(quality=quality,paths={str(k):v.tolist() for k,v in paths.items()},thumb=tp.tolist(),thumb_route=route,joint_fit=report,thumb_metrics=tm,curl_scores=scores)
  return wanted,result,[report]
+
+
+def native_control(bpy,view):
+ """Temporary native-local finger control. Only named diagnostic render views.
+
+ No native save, action retarget or production hand replacement is performed.
+ The renderer's process is disposable; the source blend remains untouched.
+ """
+ from mathutils import Matrix,Quaternion,Vector
+ profile=view.split('_')[2]
+ if profile not in {'open','compact','full'}:raise ValueError('JOINT481_CONTROL_PROFILE')
+ scene=bpy.context.scene;rig=bpy.data.objects['MF coherent Nihang rig'];B=rig.data.bones;base={p.name:p.matrix.copy() for p in rig.pose.bones};W=base['wrist.L']@B['wrist.L'].matrix_local.inverted();M=rig.matrix_world.copy();across=(B['finger2-1.L'].head_local-B['finger5-1.L'].head_local).normalized();long=(B['finger3-1.L'].head_local-B['wrist.L'].head_local).normalized();palm=-across.cross(long).normalized();rig.animation_data_clear()
+ angles={'open':[0,0,0],'compact':[45,70,40],'full':[65,85,45]}[profile];rows=[]
+ for pb in rig.pose.bones:
+  if pb.name.endswith('.L') and pb.name.startswith(('metacarpal','finger')):pb.matrix_basis=Matrix.Identity(4)
+ for digit in range(2,6):
+  for j,angle in enumerate(angles,1):
+   name=f'finger{digit}-{j}.L';b=B[name];axis=b.matrix_local.to_3x3().col[0].normalized();direction=b.matrix_local.to_3x3().col[1].normalized();sign=1 if axis.cross(direction).dot(palm)>0 else -1;pb=rig.pose.bones[name];pb.rotation_mode='QUATERNION';pb.rotation_quaternion=Quaternion((1,0,0),sign*math.radians(angle));rows.append(dict(bone=name,native_axis='local X',degrees=sign*angle,palmar_alignment=float(axis.cross(direction).dot(palm))))
+ # The old shaft is hidden only for this canonical hand-shape diagnostic.
+ pole=bpy.data.objects['LEADER spear world contact owner']
+ for ob in [pole,*pole.children_recursive]:ob.hide_render=True
+ bpy.context.view_layer.update();wr=rig.matrix_world@rig.pose.bones['wrist.L'].head;el=rig.matrix_world@rig.pose.bones['lowerarm01.L'].head;aw=(M.to_3x3()@W.to_3x3()@across).normalized();D=(wr-el).normalized();ap=aw-D*aw.dot(D);up=Vector((0,0,1));up-=D*up.dot(D);roll=math.degrees(math.atan2(D.dot(ap.cross(up)),ap.dot(up)))
+ diag=dict(profile=profile,frame=scene.frame_current,source='Native bone-local X quaternions after resetting hand descendants to true rest articulation; original wrist retained.',scope='Four-finger canonical flexion/roll control. Thumb is in native rest, shaft hidden, no production grip/contact or moving proof.',bone_controls=rows,source_wrist=list(wr),source_elbow=list(el),closest_axial_forearm_roll_degrees=roll,across_forearm_dot=float(aw.dot(D)),across_vertical_dot=float(aw.z),native_knuckles={str(i):list(M@rig.pose.bones[f'finger{i}-1.L'].head) for i in range(2,6)})
+ rig['grip481_control']=__import__('json').dumps(diag);return diag

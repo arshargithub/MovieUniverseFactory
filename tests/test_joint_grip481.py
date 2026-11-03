@@ -25,3 +25,12 @@ def test_anatomical_frame_preserves_finger_direction_and_roll_plane():
  np.testing.assert_allclose(r[:,1],y,atol=1e-10)
  np.testing.assert_allclose(r[:,0],n,atol=1e-10)
  np.testing.assert_allclose(r.T@r,np.eye(3),atol=1e-10)
+
+
+def test_native_hand_controls_are_fixed_read_only_frame_views():
+ from movie_factory.adapters.blender import nihang_control as c
+ import pytest
+ for view in c.GRIP481_VIEWS:
+  q=dict(operation='nihang_frames',frame=303,frames=[303],view=view,width=768,height=768,samples=8);c.validate(q)
+  with pytest.raises(ValueError):c.validate(dict(q,frame=304,frames=[304]))
+  with pytest.raises(ValueError):c.validate(dict(q,samples=16))
