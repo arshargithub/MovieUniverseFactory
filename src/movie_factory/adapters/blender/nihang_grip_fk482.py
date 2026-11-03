@@ -34,11 +34,11 @@ def finger_fk_fit(root,centre,axis,radius,lengths,native_dir,native_axis,palm,sk
  # Broad closed-grip posture prior, not universal anatomy or reference angles.
  # Reject isolated tip/middle hooks while retaining varied load-bearing curl.
  angles=angles[(c>=.4*b)&(c<=.9*b)&(a>=.4*b)&(a<=1.6*b)];rad=np.radians(angles);best=None
- for abduct in [-8,-4,0,4,8]:
+ for abduct in range(-32,33,4):
   d0=rotate(native_dir,palm,[math.radians(abduct)])[0];n=rotate(native_axis,palm,[math.radians(abduct)])[0];n/=np.linalg.norm(n);q1=root+L[0]*rotate(d0,n,rad[:,0]);q2=q1+L[1]*rotate(d0,n,rad[:,0]+rad[:,1]);q3=q2+L[2]*rotate(d0,n,rad.sum(1));p0=np.broadcast_to(root,q1.shape);mins=np.column_stack([segment_radius(a,b,centre,axis) for a,b in [(p0,q1),(q1,q2),(q2,q3)]]);bad=np.maximum(0,radius+radii-.001-mins)
   pads=np.stack([q2+(q3-q2)*t for t in [.55,.8,1]],axis=1)-centre;pr=np.linalg.norm(pads-np.sum(pads*axis,axis=2)[...,None]*axis,axis=2);gap=np.min(np.abs(pr-(radius+radii[2])),axis=1)
   d=q1-p0;v=q3-p0;t=np.clip(np.sum(v*d,axis=1)/np.sum(d*d,axis=1),0,1);selfgap=np.linalg.norm(v-t[:,None]*d,axis=1);selfbad=np.maximum(0,radii[0]+radii[2]-.002-selfgap)
-  preference=np.sum((rad-np.radians([55,85,45]))**2,axis=1);scores=10000*np.sum(bad*bad,axis=1)+1000*selfbad*selfbad+gap*gap+1e-7*preference+1e-8*abduct*abduct;j=int(np.argmin(scores));row=dict(angles=angles[j].tolist(),abduction=abduct,skin_radii=radii.tolist(),capsule_penetration=bad[j].tolist(),pad_prediction=float(gap[j]),score=float(scores[j]))
+  preference=np.sum((rad-np.radians([55,85,45]))**2,axis=1);scores=10000*np.sum(bad*bad,axis=1)+1000*selfbad*selfbad+gap*gap+1e-7*preference+1e-8*abduct*abduct+1e-5*(1-abs(float(n@axis)))**2;j=int(np.argmin(scores));row=dict(angles=angles[j].tolist(),abduction=abduct,skin_radii=radii.tolist(),capsule_penetration=bad[j].tolist(),pad_prediction=float(gap[j]),score=float(scores[j]))
   item=(float(scores[j]),np.asarray([root,q1[j],q2[j],q3[j]]),row)
   if best is None or item[0]<best[0]:best=item
  return best[1],best[2]
@@ -98,7 +98,7 @@ def run(bpy,out,e):
  roots={i:M@base[f'finger{i}-1.L'].translation for i in range(1,6)};lengths={i:[(M.to_3x3()@(base[f'finger{i}-{j}.L'].to_3x3().col[1]*B[f'finger{i}-{j}.L'].length)).length for j in range(1,4)] for i in range(1,6)}
  across=(B['finger2-1.L'].head_local-B['finger5-1.L'].head_local).normalized();long=(B['finger3-1.L'].head_local-B['wrist.L'].head_local).normalized();long=(long-across*long.dot(across)).normalized();palm=-across.cross(long).normalized();cal=[];curlaxes={};native_dirs={}
  for i in range(2,6):
-  b1,b2=B[f'finger{i}-1.L'],B[f'finger{i}-2.L'];a=(b1.tail_local-b1.head_local).normalized();b=(b2.tail_local-b2.head_local).normalized();cal.append((b-a).dot(palm));curlaxes[i]=(M.to_3x3()@W.to_3x3()@a.cross(b).normalized()).normalized();native_dirs[i]=(M.to_3x3()@W.to_3x3()@a).normalized()
+  b1,b2=B[f'finger{i}-1.L'],B[f'finger{i}-2.L'];a=(b1.tail_local-b1.head_local).normalized();b=(b2.tail_local-b2.head_local).normalized();cal.append((b-a).dot(palm));curlaxes[i]=(M.to_3x3()@W.to_3x3()@a.cross(palm).normalized()).normalized();native_dirs[i]=(M.to_3x3()@W.to_3x3()@a).normalized()
  if min(cal)<.05:raise ValueError('GRIP482_PALMAR_FRAME_UNCALIBRATED')
  groups={str(i):{g.index for g in body.vertex_groups if g.name in [f'finger{i}-{j}.L' for j in range(1,4)]} for i in range(1,6)}
  groups.update(thumbtip={body.vertex_groups['finger1-3.L'].index},index={body.vertex_groups['finger2-2.L'].index})
@@ -125,8 +125,8 @@ def run(bpy,out,e):
    bone=rig.pose.bones[f'finger{i}-{j}.L'];a=np.asarray(M@bone.head);v=np.asarray(M@bone.tail)-a;L=float(np.linalg.norm(v));v/=L;pts=initial[f'joint{i}_{j}'];d=pts-a;z=d@v;mid=d[(z>.2*L)&(z<.8*L)];r=np.linalg.norm(mid-(mid@v)[:,None]*v,axis=1)
    if len(r)<3:raise ValueError('GRIP482_SKIN_RADIUS_REGION')
    radii[i].append(float(np.clip(np.percentile(r,35),.004,.014)))
- # Actual439skin shows the ring middle envelope underestimated by1.13mm.
- # Calibrate only that measured owner; retain the actual-mesh3mm veto.
+ # Native rest splay is not an anatomical flexion-plane calibration.
+ # Use palmar-plane flexion and bounded MCP adduction; actual skin veto remains.
  raw_radii={i:list(v) for i,v in radii.items()}
  radius_calibration=dict(raw=raw_radii,corrections={},source='440proxy-only calibration rejected; source radii restored, ring refined against actual skin',scope='Collision proxy only; no skin mesh or quality threshold change')
  # Source-grounded reach control: bounded8degree hand roll seats the ring

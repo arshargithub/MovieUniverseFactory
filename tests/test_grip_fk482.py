@@ -34,3 +34,10 @@ def test_fixed_ring_trial_preserves_lengths_and_native_curl():
  p=h.finger_path_fixed([.04,0,.2],[.04,.03,.02],[0,-1,0],[0,0,-1],[-1,0,0],[20,50,45],8)
  np.testing.assert_allclose(np.linalg.norm(np.diff(p,axis=0),axis=1),[.04,.03,.02],atol=1e-10)
  assert np.isfinite(p).all()
+
+
+def test_splay_cannot_supply_the_flexion_plane():
+ # Anatomical palmar flexion is perpendicular to finger-long and palm-normal.
+ a=np.array([1.,0.,0.]);palm=np.array([0.,0.,1.]);n=np.cross(a,palm)
+ bent=h.rotate(a,n,[np.radians(35)])[0]
+ assert bent@palm>0 and abs(n@a)<1e-10 and abs(n@palm)<1e-10
