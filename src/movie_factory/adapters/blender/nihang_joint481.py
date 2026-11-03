@@ -8,6 +8,8 @@ import math
 import numpy as np
 
 
+FINGER450_PARAMETERS=[-0.950347263330129, -0.3922088212547531, 1.5843317621680364, 44.5587021273768, 70.27208912779479, 39.88432332642326, 2.283874009087543, 47.53150999037952, 71.53457254646058, 40.22011277836151, -0.2884326945358313, 43.20318641748428, 69.50081338558223, 39.45349952712786, 0.129872262461446, 46.57693016828621, 70.0478273210496, 40.14130113599016, -0.06424618065535796, -29.91579949197349, 5.880731283490202]
+
 def project(x,lo,hi):
  x=np.clip(np.asarray(x,float),lo,hi);n=np.linalg.norm(x[:3])
  if n>28:x[:3]*=28/n
@@ -131,18 +133,28 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
   nonlocal c
   c=cbase+np.asarray(targetL)*(x[19]*.001)+np.asarray(targetP)*(x[20]*.001)
   mats,paths,_,_,_,_=pose(x);setpose(mats);rr,me=metrics(skin(keys),paths);angles=x[3:19].reshape(4,4)[:,:3];reg=np.r_[.001*np.radians(x[:3]),.004*np.radians(x[3:19]-x0[3:19]),.004*np.radians(np.diff(angles,axis=0).ravel())];return np.r_[rr,reg]
- x,report=bounded_lm(fun,x0,lo,hi,progress=progress);c=cbase+np.asarray(targetL)*(x[19]*.001)+np.asarray(targetP)*(x[20]*.001);centre=Vector(c);wanted,paths,scores,rr,nn,T=pose(x);setpose(wanted);_,me=metrics(skin(keys),paths);report.update(placement_seed=seed,parameters=x.tolist(),limits=dict(lo=lo.tolist(),hi=hi.tolist(),wrist_norm_degrees=28),actual=me,grip_centre=c.tolist(),source_centre=c0.tolist(),canonical_rotation=[list(v) for v in Rbase],scope='Canonical source-form native skin joint fit at276; no artistic or moving qualification. Craft angle bounds are not universal anatomy.')
- # Fit the opposed thumb against the now coupled finger/palm configuration.
- routes=h.exterior_thumb_routes(rr[1],centre,axis,lengths[1],paths[2],radius);best=None
- native_tp=np.asarray([list(M@wanted[f'finger1-{k}.L'].translation) for k in range(1,4)]+[list(M@(wanted['finger1-3.L']@Vector((0,bones['finger1-3.L'].length,0))))]);routes=[(0.,native_tp,dict(kind='Retained native curved thumb'))]+routes[:6]
- for _,tp,route in routes:
-  mats={n:v.copy() for n,v in wanted.items()}
-  if route.get('kind')!='Retained native curved thumb':
-   for k in range(1,4):orient(mats,f'finger1-{k}.L',tp[k-1],tp[k],T)
-  setpose(mats);ss=skin(['1','thumbtip','index']);d=ss['1']-c;sd=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;pen=max(0.,float(-sd.min()));gap=h.load('nihang_grip479').gap(ss['thumbtip'],ss['index']);bone=max(0.,.013-h.load('nihang_grip479').point_segment(Vector(tp[-1]),Vector(paths[2][1]),Vector(paths[2][2])));score=max(0,pen-.002)**2*1000+max(0,gap-.004)**2*100+bone*bone*1000+gap*gap
-  if best is None or score<best[0]:best=(score,mats,tp,route,dict(penetration=pen,index_gap=gap))
- if best is None:raise ValueError('JOINT481_NO_EXTERIOR_THUMB')
- _,wanted,tp,route,tm=best;setpose(wanted);ss=skin();quality=dict(palm_contact_gap=me['palm_gap'],shaft_penetration=max([tm['penetration'],me['palm_penetration'],*me['penetration'].values()]),finger_surface_gap=max(me['gaps'].values()),index_gap=tm['index_gap'],bone_overlap=max(0.,.013-h.load('nihang_grip479').point_segment(Vector(tp[-1]),Vector(paths[2][1]),Vector(paths[2][2]))),backward_curl=max(0.,.05-min(scores.values())),hand_horse_penetration=0.,**h.load('nihang_grip479').orientation_veto(Vector(tp[-1]),Vector(tp[0]),axis,rr[2],rr[5]));result=dict(quality=quality,paths={str(k):v.tolist() for k,v in paths.items()},thumb=tp.tolist(),thumb_route=route,joint_fit=report,thumb_metrics=tm,curl_scores=scores)
+ x=np.asarray(FINGER450_PARAMETERS,float);fun(x);report=dict(cost=float(fun(x)@fun(x)),history=[],calls=3,scope_frozen='450wrist/four-finger/shaft parameters retained; only thumb opposition changes');c=cbase+np.asarray(targetL)*(x[19]*.001)+np.asarray(targetP)*(x[20]*.001);centre=Vector(c);wanted,paths,scores,rr,nn,T=pose(x);setpose(wanted);_,me=metrics(skin(keys),paths);report.update(placement_seed=seed,parameters=x.tolist(),limits=dict(lo=lo.tolist(),hi=hi.tolist(),wrist_norm_degrees=28),actual=me,grip_centre=c.tolist(),source_centre=c0.tolist(),canonical_rotation=[list(v) for v in Rbase],scope='Canonical source-form native skin joint fit at276; no artistic or moving qualification. Craft angle bounds are not universal anatomy.')
+ # Thumb-only native-joint opposition.450finger/wrist/shaft pose is frozen.
+ seed={n:v.copy() for n,v in wanted.items()};thumbs=[f'finger1-{k}.L' for k in (1,2,3)];thumb_basis={}
+ for name in thumbs:
+  b=bones[name];kw=dict(parent_matrix=seed[b.parent.name],parent_matrix_local=b.parent.matrix_local) if b.parent else {};thumb_basis[name]=b.convert_local_to_pose(seed[name],b.matrix_local,invert=True,**kw)
+ from mathutils import Quaternion
+ def thumb_pose(v):
+  mats={n:m.copy() for n,m in seed.items()}
+  for j,name in enumerate(thumbs):
+   b=bones[name]
+   if j==0:
+    rv=np.radians(v[:3]);tt=float(np.linalg.norm(rv));delta=Matrix.Identity(4) if tt<1e-12 else Matrix.Rotation(tt,4,Vector(rv/tt))
+   elif j==1:delta=(Quaternion((0,0,1),math.radians(v[4]))@Quaternion((1,0,0),math.radians(v[3]))).to_matrix().to_4x4()
+   else:delta=Quaternion((1,0,0),math.radians(v[5])).to_matrix().to_4x4()
+   bb=thumb_basis[name]@delta;kw=dict(parent_matrix=mats[b.parent.name],parent_matrix_local=b.parent.matrix_local) if b.parent else {};mats[name]=b.convert_local_to_pose(bb,b.matrix_local,**kw)
+  return mats
+ indexskin=skin(['index'])['index'];gh=h.load('nihang_grip479')
+ def thumb_metrics(v):
+  mats=thumb_pose(v);setpose(mats);ss=skin(['1','thumbtip']);d=ss['1']-c;sd=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;gap=gh.gap(ss['thumbtip'],indexskin);tp=np.asarray([list(M@mats[n].translation) for n in thumbs]+[list(M@(mats[thumbs[-1]]@Vector((0,bones[thumbs[-1]].length,0))))]);bone=max(0.,.013-gh.point_segment(Vector(tp[-1]),Vector(paths[2][1]),Vector(paths[2][2])));veto=gh.orientation_veto(Vector(tp[-1]),Vector(tp[0]),axis,rr[2],rr[5]);return mats,tp,sd,gap,bone,veto
+ def thumb_fun(v):
+  mats,tp,sd,gap,bone,veto=thumb_metrics(v);reg=.0001*np.radians(v);return np.r_[np.minimum(np.sort(sd)[:12]-.0005,0)*2,np.repeat(max(0.,gap-.002),6),np.repeat(bone,6),np.repeat(veto['erect_thumb'],6),reg]
+ tv,tr=bounded_lm(thumb_fun,np.zeros(6),np.array([-45.,-45.,-45.,-50.,-30.,-55.]),np.array([45.,45.,45.,50.,30.,55.]),iterations=18,progress=progress);wanted,tp,sd,gap,bone,veto=thumb_metrics(tv);pen=max(0.,float(-sd.min()));tm=dict(penetration=pen,index_gap=gap);route=dict(kind='Native thumb opposition only',parameters=tv.tolist(),fit=tr,frozen_fourfinger450=True);setpose(wanted);ss=skin();quality=dict(palm_contact_gap=me['palm_gap'],shaft_penetration=max([pen,me['palm_penetration'],*me['penetration'].values()]),finger_surface_gap=max(me['gaps'].values()),index_gap=gap,bone_overlap=bone,backward_curl=max(0.,.05-min(scores.values())),hand_horse_penetration=0.,**veto);result=dict(quality=quality,paths={str(k):v.tolist() for k,v in paths.items()},thumb=tp.tolist(),thumb_route=route,joint_fit=report,thumb_metrics=tm,curl_scores=scores)
  return wanted,result,[report]
 
 

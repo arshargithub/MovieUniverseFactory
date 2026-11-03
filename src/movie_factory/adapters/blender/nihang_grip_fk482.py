@@ -190,7 +190,8 @@ def run(bpy,out,e):
  if any(v['value']>v['threshold'] for v in vals.values()):raise ValueError('GRIP482_PRESERVATION')
  qm={k:dict(value=v,threshold=QUALITY_DEFINITION[k],frame=ANCHOR,entity=k,expected=QUALITY_DEFINITION[k],actual=v,space='World contact metres or native-calibrated bend sign') for k,v in result['quality'].items()};rig['power482_static']=1
  if any(v['value']>v['threshold'] for v in qm.values()):
-  cam=load('nihang_control').diagnostic_camera(bpy,'grip479_reverse');scene.camera=cam;scene.render.engine='BLENDER_EEVEE';scene.render.resolution_x=scene.render.resolution_y=768;scene.render.resolution_percentage=100;scene.render.filepath=str(out/'UNQUALIFIED-power482.png');bpy.ops.render.render(write_still=True);bpy.data.objects.remove(cam,do_unlink=True)
+  for view in ['grip481_palmar','grip481_dorsal','grip481_axial']:
+   cam=load('nihang_control').diagnostic_camera(bpy,view);scene.camera=cam;scene.render.engine='BLENDER_EEVEE';scene.render.resolution_x=scene.render.resolution_y=768;scene.render.resolution_percentage=100;scene.render.filepath=str(out/('UNQUALIFIED-'+view+'.png'));bpy.ops.render.render(write_still=True);bpy.data.objects.remove(cam,do_unlink=True)
  fail.write_guard(out,ctx,QUALITY,'actual_mesh_contact',qm,checkpoint=checkpoint_binding)
  if any(v['value']>v['threshold'] for v in qm.values()):raise ValueError('GRIP482_CONTACT')
  return dict(report='power482.json')
