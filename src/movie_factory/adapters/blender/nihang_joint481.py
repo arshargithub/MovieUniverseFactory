@@ -55,6 +55,22 @@ def map_frame(rest,direction,palm,flex_axis):
  return np.column_stack([n,y,z])@np.column_stack([a,u,b]).T@rest
 
 
+def shaft_seed(surfaces,axis,base,long,palm,radius):
+ """Bounded two-dimensional shaft placement against fixed actual skin samples.
+
+ No native shape is approximated: the grid reuses one evaluated coherent fist.
+ A seed is not contact approval; final native skin and images retain all vetoes.
+ """
+ axis=np.asarray(axis,float);axis/=np.linalg.norm(axis);base=np.asarray(base,float);long=np.asarray(long,float);palm=np.asarray(palm,float);best=None
+ for a in np.arange(-30.,40.1,2.):
+  for b in np.arange(-14.,34.1,2.):
+   centre=base+long*a*.001+palm*b*.001;score=0.;worst=0.
+   for key,points in surfaces.items():
+    d=np.asarray(points,float)-centre;sd=np.linalg.norm(d-(d@axis)[:,None]*axis,axis=1)-radius;pen=max(0.,float(-sd.min()));gap=float(np.min(np.abs(sd)));score+=100*max(0.,pen-.001)**2+max(0.,gap-.003)**2;worst=max(worst,pen)
+   score+=200*max(0.,worst-.002)**2+1e-9*(a*a+b*b)
+   if best is None or score<best[0]:best=(score,float(a),float(b),worst)
+ return dict(cost=best[0],long_mm=best[1],palm_mm=best[2],maximum_penetration=best[3],scope='Seed only; no geometry approximation, native or artistic qualification.')
+
 def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm,axis,centre,radius,skin,progress=None):
  from mathutils import Matrix,Vector
  W=base['wrist.L']@bones['wrist.L'].matrix_local.inverted();wrist=M@base['wrist.L'].translation;aw=(M.to_3x3()@W.to_3x3()@(bones['finger2-1.L'].head_local-bones['finger5-1.L'].head_local)).normalized();pw=Vector(palm).normalized();lw=pw.cross(aw).normalized();basis=np.column_stack([pw,aw,lw]);az=np.asarray(axis);c=np.asarray(centre);
@@ -107,14 +123,15 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
    d=pts-c;ds=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;me['distal_gaps'][i]=float(np.min(np.abs(ds)))
   d=ss['palm481']-c;ds=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;res.extend(np.minimum(ds-.0005,0)/max(1,math.sqrt(len(ds))));me['palm_penetration']=max(0.,float(-ds.min()));pg=ds[np.argsort(np.abs(ds))[:3]];res.extend(.3*pg);me['palm_gap']=float(np.min(np.abs(ds)))
   return np.asarray(res),me
- x0=np.r_[np.zeros(3),np.tile([45.,70.,40.,0.],4),0.,0.];lo=np.r_[[-12.]*3,np.tile([30.,45.,20.,-10.],4),-30.,-8.];hi=np.r_[[12.]*3,np.tile([75.,100.,65.,10.],4),30.,20.]
+ x0=np.r_[np.zeros(3),np.tile([45.,70.,40.,0.],4),0.,0.];lo=np.r_[[-12.]*3,np.tile([30.,45.,20.,-10.],4),-30.,-14.];hi=np.r_[[12.]*3,np.tile([75.,100.,65.,10.],4),40.,34.]
  seed_mats,_,_,_,_,_=pose(x0);setpose(seed_mats);seed_palm=skin(['palm481'])['palm481'];zz=seed_palm@np.asarray(targetL);distal_palm=seed_palm[zz>=np.quantile(zz,.6)];cbase=np.mean(distal_palm,axis=0)+np.asarray(targetP)*(radius+.0005);cbase-=az*((cbase-np.asarray(centre))@az)
+ seed=shaft_seed(skin([str(i) for i in range(2,6)]+['palm481']),az,cbase,targetL,targetP,radius);x0[19:21]=[seed['long_mm'],seed['palm_mm']]
  c0=np.asarray(centre).copy()
  def fun(x):
   nonlocal c
   c=cbase+np.asarray(targetL)*(x[19]*.001)+np.asarray(targetP)*(x[20]*.001)
   mats,paths,_,_,_,_=pose(x);setpose(mats);rr,me=metrics(skin(keys),paths);angles=x[3:19].reshape(4,4)[:,:3];reg=np.r_[.001*np.radians(x[:3]),.004*np.radians(x[3:19]-x0[3:19]),.004*np.radians(np.diff(angles,axis=0).ravel())];return np.r_[rr,reg]
- x,report=bounded_lm(fun,x0,lo,hi,progress=progress);c=cbase+np.asarray(targetL)*(x[19]*.001)+np.asarray(targetP)*(x[20]*.001);centre=Vector(c);wanted,paths,scores,rr,nn,T=pose(x);setpose(wanted);_,me=metrics(skin(keys),paths);report.update(parameters=x.tolist(),limits=dict(lo=lo.tolist(),hi=hi.tolist(),wrist_norm_degrees=28),actual=me,grip_centre=c.tolist(),source_centre=c0.tolist(),canonical_rotation=[list(v) for v in Rbase],scope='Canonical source-form native skin joint fit at276; no artistic or moving qualification. Craft angle bounds are not universal anatomy.')
+ x,report=bounded_lm(fun,x0,lo,hi,progress=progress);c=cbase+np.asarray(targetL)*(x[19]*.001)+np.asarray(targetP)*(x[20]*.001);centre=Vector(c);wanted,paths,scores,rr,nn,T=pose(x);setpose(wanted);_,me=metrics(skin(keys),paths);report.update(placement_seed=seed,parameters=x.tolist(),limits=dict(lo=lo.tolist(),hi=hi.tolist(),wrist_norm_degrees=28),actual=me,grip_centre=c.tolist(),source_centre=c0.tolist(),canonical_rotation=[list(v) for v in Rbase],scope='Canonical source-form native skin joint fit at276; no artistic or moving qualification. Craft angle bounds are not universal anatomy.')
  # Fit the opposed thumb against the now coupled finger/palm configuration.
  routes=h.exterior_thumb_routes(rr[1],centre,axis,lengths[1],paths[2],radius);best=None
  native_tp=np.asarray([list(M@wanted[f'finger1-{k}.L'].translation) for k in range(1,4)]+[list(M@(wanted['finger1-3.L']@Vector((0,bones['finger1-3.L'].length,0))))]);routes=[(0.,native_tp,dict(kind='Retained native curved thumb'))]+routes[:6]

@@ -43,3 +43,11 @@ def test_canonical_grasp_marker_cannot_be_rendered_as_a_finished_shot():
  with pytest.raises(ValueError):c.source_form_use(276,dict(q,view='production'))
  with pytest.raises(ValueError):c.source_form_use(276,dict(q,frame=303,frames=[303]))
  c.source_form_use(None,dict(q,view='production'))
+
+
+def test_shaft_seed_uses_bounded_actual_surface_cavity():
+ from movie_factory.adapters.blender.nihang_joint481 import shaft_seed
+ import numpy as np
+ ang=np.linspace(0,2*np.pi,32,endpoint=False);ring=np.column_stack([.02*np.cos(ang),.02*np.sin(ang),np.zeros(len(ang))]);s=shaft_seed({'2':ring},[0,0,1],[0,0,0],[1,0,0],[0,1,0],.018)
+ assert s['maximum_penetration']<.0021
+ assert abs(s['long_mm'])<=2 and abs(s['palm_mm'])<=2
