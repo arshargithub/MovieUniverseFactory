@@ -4,6 +4,9 @@ from pathlib import Path
 from movie_factory import production_workflow as wf,production_knowledge as pk
 from movie_factory.native_admission import Bridge
 R=Path.cwd();D=R/'results/grip476-moving';T='sikh335-supporting-appearance';C=wf.Controller(R,'.runtime/factory-entry.sqlite3');s=C.state(T);B=Bridge(C);name=sys.argv[1];run=B.runs(s)[name];assert run['status']=='RETURNED';assert not pk.read_json(R,run['artifacts']['scripts']['path']).get('known_source_defects')
+operation=next(x for x in s['brief']['production_contract397']['operations'] if x['id']==name)
+if set(operation['produces'])!={'transport'}:
+ raise ValueError('GENERIC_TRANSPORT_MUST_NOT_CONSUME_TYPED_PROOF_REVIEW')
 note='Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval.'
 if name=='inspectField':
  from movie_factory.adapters.blender import nihang_grip475_field as field
