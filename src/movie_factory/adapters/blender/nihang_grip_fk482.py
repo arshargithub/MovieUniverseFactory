@@ -9,8 +9,9 @@ import numpy as np
 KIND='mounted_grip_fk482'
 SOURCE_SHA='35780644604b2203a304851f51aea226afe25788fd24b2a0fe532094d7be8b34'
 SOURCE_GUARD='GRIP482_SOURCE';SOURCE_DEFINITION=dict(source_valid=0)
-GUARD='GRIP482_PRESERVATION';DEFINITION=dict(pose=1e-5,frozen=1e-5,horse=0,reins=1e-5,pole=1e-5,segments=1e-5,wrist_position=1e-5,wrist_rotation=.55)
-QUALITY='GRIP482_CONTACT';QUALITY_DEFINITION=dict(palm_contact_gap=.006,shaft_penetration=.003,finger_surface_gap=.004,index_gap=.006,bone_overlap=0,backward_curl=0,erect_thumb=0,index_below_pinky=0,hand_horse_penetration=0)
+GUARD='GRIP482_PRESERVATION';DEFINITION=dict(pose=1e-5,frozen=1e-5,horse=0,reins=1e-5,pole_binding=1e-5,segments=1e-5,wrist_position=1e-5,wrist_rotation=1.4)
+QUALITY='GRIP482_CONTACT';QUALITY_DEFINITION=dict(wrist_bend=.65,palm_contact_gap=.006,shaft_penetration=.003,finger_surface_gap=.004,index_gap=.006,bone_overlap=0,backward_curl=0,erect_thumb=0,index_below_pinky=0,hand_horse_penetration=0)
+ANCHOR=276
 FRAMES=tuple(range(252,392))
 def validate(e):
  if set(e)!={'kind','target','phase'} or e['kind']!=KIND or e['target']!='mounted leader' or e['phase'] not in {'inspect','static'}:raise ValueError('GRIP482_SCOPE')
@@ -79,7 +80,7 @@ def run(bpy,out,e):
  from mathutils import Matrix,Vector
  h=load('nihang_grip479');fail=load('nihang_spear436').failure_tools();ctx=fail.native_context(out,__file__);scene=load('nihang_support').select_production_scene(bpy);rig=bpy.data.objects['MF coherent Nihang rig'];B=rig.data.bones;horse=bpy.data.objects['horse.rig'];pole=bpy.data.objects['LEADER spear world contact owner'];shaft=bpy.data.objects['leader spear shaft'];body=bpy.data.objects['MF coherent Nihang body']
  valid=rig.get('thumb479_static')==1 and not rig.get('power482_static') and (ctx['source']['sha256']==SOURCE_SHA if e['phase']=='inspect' else rig.get('power482_origin')==SOURCE_SHA)
- fail.write_guard(out,ctx,SOURCE_GUARD,'source',dict(source_valid=dict(value=int(not valid),threshold=0,frame=303,entity='Verified435local thumb source; whole grip rejected436',expected=SOURCE_SHA,actual=ctx['source']['sha256'],space='source')))
+ fail.write_guard(out,ctx,SOURCE_GUARD,'source',dict(source_valid=dict(value=int(not valid),threshold=0,frame=ANCHOR,entity='Verified435local thumb source; whole grip rejected436',expected=SOURCE_SHA,actual=ctx['source']['sha256'],space='source')))
  if not valid:raise ValueError('GRIP482_SOURCE')
  names=list(B.keys())
  def depth(n):
@@ -88,9 +89,9 @@ def run(bpy,out,e):
   return d
  changed=sorted([n for n in names if n.endswith('.L') and n.startswith(('wrist','metacarpal','finger'))],key=depth);reins=[o for o in bpy.data.objects if o.name.startswith('leader supported rein292')];old={}
  def hs():return np.asarray([horse.matrix_world[:]]+[p.matrix[:] for p in horse.pose.bones],dtype='<f4').tobytes()
- for f in (FRAMES if e['phase']=='static' else [303]):
+ for f in (FRAMES if e['phase']=='static' else [ANCHOR]):
   scene.frame_set(f);bpy.context.view_layer.update();old[f]=dict(bones={n:rig.pose.bones[n].matrix.copy() for n in names},world=rig.matrix_world.copy(),horse=hs(),pole=pole.matrix_world.copy(),reins={o.name:np.asarray([list(o.matrix_world@Vector(p.co[:3])) for p in o.data.splines[0].points]) for o in reins})
- scene.frame_set(303);bpy.context.view_layer.update();M=rig.matrix_world.copy();base=old[303]['bones'];source_wrist=base['wrist.L'].copy();W=base['wrist.L']@B['wrist.L'].matrix_local.inverted();axis=(pole.matrix_world.to_3x3()@Vector((0,0,1))).normalized();az=np.asarray(axis)
+ scene.frame_set(ANCHOR);bpy.context.view_layer.update();M=rig.matrix_world.copy();base=old[ANCHOR]['bones'];source_wrist=base['wrist.L'].copy();W=base['wrist.L']@B['wrist.L'].matrix_local.inverted();axis=(pole.matrix_world.to_3x3()@Vector((0,0,1))).normalized();az=np.asarray(axis)
  ev=shaft.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh()
  try:sv=np.asarray([list(ev.matrix_world@v.co) for v in me.vertices])
  finally:ev.to_mesh_clear()
@@ -129,9 +130,16 @@ def run(bpy,out,e):
   dd=source_skin[str(i)]-np.asarray(centre);sd=np.linalg.norm(dd-(dd@az)[:,None]*az,axis=1)-radius;source_penetration[str(i)]=max(0.,float(-sd.min()))
  if e['phase']=='inspect':
   rig['power482_origin']=SOURCE_SHA;fail.atomic_json(out/'power482.json',dict(context=ctx,phase='inspect',source_per_digit_penetration=source_penetration,radius=radius,axis=list(axis),centre=list(centre),body_modifiers=[dict(type=m.type,preserve_volume=getattr(m,'use_deform_preserve_volume',None)) for m in body.modifiers],roots={str(k):list(v) for k,v in roots.items()},lengths=lengths,native_palmar_calibration=cal,native_dirs={str(k):list(v) for k,v in native_dirs.items()},curl_axes={str(k):list(v) for k,v in curlaxes.items()},palm_world=list((M.to_3x3()@W.to_3x3()@palm).normalized()),source='Actual435hand and physical-grip target; no new pose.'));return dict(report='power482.json')
+ source_pole=old[ANCHOR]['pole'].copy();source_centre=centre.copy();source_axis=axis.copy();axis=Vector((0,0,1));az=np.asarray(axis)
  helper=load('nihang_joint481');wp=(M.to_3x3()@W.to_3x3()@palm).normalized();wanted,result,trials=helper.solve(bpy,load('nihang_grip_fk482'),rig,B,M,base,changed,roots,lengths,native_dirs,curlaxes,wp,axis,centre,radius,skin,progress=lambda row:fail.atomic_json(out/'joint-progress481.json',dict(context=ctx,phase='FIT_UNBAKED',**row)))
+ centre=Vector(result['joint_fit']['grip_centre']);align=source_axis.rotation_difference(axis).to_matrix().to_4x4();P=Matrix.Translation(centre-source_centre)@Matrix.Translation(source_centre)@align@Matrix.Translation(-source_centre)@source_pole
+ pole.animation_data_clear();pole.matrix_world=P;rig['grip481_source_form_only']=ANCHOR;stale=[]
+ for ob in bpy.data.objects:
+  if ob.name=='MF363 physically solved tied pennant' or ob.name.startswith('363 pole tie '):ob.hide_render=True;stale.append(ob.name)
+ scene['grip481_flag_cache_stale']=True;bpy.context.view_layer.update()
+ if (centre-source_centre).length>.2:raise ValueError('GRIP481_CANONICAL_POLE_RANGE')
  radius_calibration=dict(method='Actual native skin joint palm/finger fit, no scalar skin proxy',helper='nihang_joint481.py',prior='Closed grasp and physical photo; craft angle bounds are not universal human anatomy')
- checkpoint=out/'fit-checkpoint482.json';fail.atomic_json(checkpoint,dict(context=ctx,phase='FIT_UNBAKED',radius_calibration=radius_calibration,source=SOURCE_SHA,frame=303,chosen=result,trials=trials,raw_pose={n:[list(row) for row in wanted[n]] for n in changed},scope='Unqualified numerical fit before bake; not a native/art proof.'));checkpoint_binding=dict(path=checkpoint.name,sha256=hashlib.sha256(checkpoint.read_bytes()).hexdigest())
+ checkpoint=out/'fit-checkpoint482.json';fail.atomic_json(checkpoint,dict(context=ctx,phase='FIT_UNBAKED',radius_calibration=radius_calibration,source=SOURCE_SHA,frame=ANCHOR,chosen=result,trials=trials,raw_pose={n:[list(row) for row in wanted[n]] for n in changed},scope='Unqualified numerical fit before bake; not a native/art proof.'));checkpoint_binding=dict(path=checkpoint.name,sha256=hashlib.sha256(checkpoint.read_bytes()).hexdigest())
  desired={f:{n:(old[f]['bones']['wrist.L']@source_wrist.inverted()@wanted[n] if n in changed else v.copy()) for n,v in old[f]['bones'].items()} for f in FRAMES};rows,_=load('nihang_spear436').bake_channels(B,desired,list(FRAMES),changed,Matrix.LocRotScale);replace=load('nihang_plant431').replace_curves
  for n in changed:
   rig.pose.bones[n].rotation_mode='QUATERNION'
@@ -142,16 +150,16 @@ def run(bpy,out,e):
   for n in names:
    k='pose' if n in changed else 'frozen';worst[k]=fail.maximum(worst[k],fail.matrix_error(rig.pose.bones[n].matrix,desired[f][n],f,n))
   before=old[f]['bones']['wrist.L'];now=rig.pose.bones['wrist.L'].matrix;wp_error=(rig.matrix_world@now.translation-old[f]['world']@before.translation).length;dot=abs(now.to_quaternion().normalized().dot(before.to_quaternion().normalized()));wr=2*math.acos(min(1.,max(-1.,dot)));worst['wrist_position']=fail.maximum(worst['wrist_position'],dict(value=wp_error,frame=f,entity='Fixed wrist position',expected=0,actual=wp_error));worst['wrist_rotation']=fail.maximum(worst['wrist_rotation'],dict(value=wr,frame=f,entity='Bounded wrist orientation from source, radians',expected=math.radians(28),actual=wr))
-  worst['pole']=fail.maximum(worst['pole'],fail.matrix_error(pole.matrix_world,old[f]['pole'],f,'Shaft frozen'))
+  if f==ANCHOR:worst['pole_binding']=fail.maximum(worst['pole_binding'],fail.matrix_error(pole.matrix_world,P,f,'Canonical source-form shaft binding'))
   worst['horse']=fail.maximum(worst['horse'],dict(value=int(hs()!=old[f]['horse']),frame=f,entity='Accepted horse',expected=0,actual=0))
   for ob in reins:
    now=np.asarray([list(ob.matrix_world@Vector(p.co[:3])) for p in ob.data.splines[0].points]);v=float(np.max(np.abs(now-old[f]['reins'][ob.name])));worst['reins']=fail.maximum(worst['reins'],dict(value=v,frame=f,entity=ob.name,expected=0,actual=v))
- scene.frame_set(303);bpy.context.view_layer.update()
+ scene.frame_set(ANCHOR);bpy.context.view_layer.update()
  for i in range(1,6):
   for j in [2,3]:
-   n=f'finger{i}-{j}.L';before=(B[n].head_local-B[f'finger{i}-{j-1}.L'].head_local).length;after=(rig.pose.bones[n].head-rig.pose.bones[f'finger{i}-{j-1}.L'].head).length;worst['segments']=fail.maximum(worst['segments'],dict(value=abs(before-after),frame=303,entity=n,expected=before,actual=after))
+   n=f'finger{i}-{j}.L';before=(B[n].head_local-B[f'finger{i}-{j-1}.L'].head_local).length;after=(rig.pose.bones[n].head-rig.pose.bones[f'finger{i}-{j-1}.L'].head).length;worst['segments']=fail.maximum(worst['segments'],dict(value=abs(before-after),frame=ANCHOR,entity=n,expected=before,actual=after))
  vals={k:dict(v,threshold=DEFINITION[k],space='Native matrices/length or world curve') for k,v in worst.items()};fail.write_guard(out,ctx,GUARD,'post_bake',vals,checkpoint=checkpoint_binding)
- ss=skin(verify=True);post=dict(result['quality']);pd=ss['palm481']-np.asarray(centre);ps=np.linalg.norm(pd-(pd@az)[:,None]*az,axis=1)-radius;post_palm=max(0.,float(-ps.min()));post['palm_contact_gap']=float(np.min(np.abs(ps)));post['shaft_penetration']=post_palm;postgaps={};post_surfaces={};post_pen={};post_bone={}
+ ss=skin(verify=True);post=dict(result['quality']);wr=M@rig.pose.bones['wrist.L'].head;el=M@rig.pose.bones['lowerarm01.L'].head;mc=sum((M@rig.pose.bones[f'finger{i}-1.L'].head for i in range(2,6)),Vector())/4;post['wrist_bend']=(wr-el).angle(mc-wr);pd=ss['palm481']-np.asarray(centre);ps=np.linalg.norm(pd-(pd@az)[:,None]*az,axis=1)-radius;post_palm=max(0.,float(-ps.min()));post['palm_contact_gap']=float(np.min(np.abs(ps)));post['shaft_penetration']=post_palm;postgaps={};post_surfaces={};post_pen={};post_bone={}
  for i in range(1,6):
   dd=ss[str(i)]-np.asarray(centre);sd=np.linalg.norm(dd-(dd@az)[:,None]*az,axis=1)-radius;post_pen[str(i)]=max(0.,float(-sd.min()));post['shaft_penetration']=max(post['shaft_penetration'],post_pen[str(i)])
   if i>1:
@@ -165,7 +173,7 @@ def run(bpy,out,e):
  post['finger_surface_gap']=max(post_surfaces.values());post['index_gap']=h.gap(ss['thumbtip'],ss['index']);tip=M@rig.pose.bones['finger1-3.L'].tail;root=M@rig.pose.bones['finger1-1.L'].head;post.update(h.orientation_veto(tip,root,axis,M@rig.pose.bones['finger2-1.L'].head,M@rig.pose.bones['finger5-1.L'].head));post['bone_overlap']=max(0.,.013-h.point_segment(tip,M@rig.pose.bones['finger2-2.L'].head,M@rig.pose.bones['finger2-3.L'].head))
  from mathutils.bvhtree import BVHTree
  clearance=[]
- for f in [276,303,333]:
+ for f in [ANCHOR]:
   scene.frame_set(f);bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get();ob=bpy.data.objects['horse'].evaluated_get(dg);mesh=ob.to_mesh()
   try:tree=BVHTree.FromPolygons([ob.matrix_world@v.co for v in mesh.vertices],[list(p.vertices) for p in mesh.polygons],all_triangles=False)
   finally:ob.to_mesh_clear()
@@ -175,10 +183,12 @@ def run(bpy,out,e):
     hit=tree.find_nearest(Vector(pp))
     if hit[0] is not None and (Vector(pp)-hit[0]).dot(hit[1])<0:penetration=max(penetration,float(hit[3]))
   clearance.append(dict(frame=f,hand_horse_penetration=penetration));post['hand_horse_penetration']=max(post['hand_horse_penetration'],penetration)
- scene.frame_set(303);bpy.context.view_layer.update();result['quality']=post
- report=dict(context=ctx,phase='static',radius_calibration=radius_calibration,guard=vals,quality=post,quality_thresholds=QUALITY_DEFINITION,chosen=result,trials=trials,source_per_digit_penetration=source_penetration,skin_sampler=dict(maximum_native_error=sampler_error,vertex_count=skin_count,topology_checked=True,first_and_final_verified=True),post_bake_palm_penetration=post_palm,post_bake_per_digit_penetration=post_pen,post_bake_per_bone_penetration=post_bone,fit_checkpoint=checkpoint_binding,post_bake_surface_gaps=post_surfaces,post_bake_distal_gaps=postgaps,horse_clearance=clearance,native_palmar_calibration=cal,scope='Local fist form only; arm/wrist position/shaft/horse fixed, hand orientation bounded28degrees. Hand/horse veto sampled276/303/333only, no moving/drop/hoist qualification. Actual images retain veto.');fail.atomic_json(out/'power482.json',report)
+ scene.frame_set(ANCHOR);bpy.context.view_layer.update();result['quality']=post
+ quality_binding=dict(source_frame=ANCHOR,scope='Canonical grasp pose only; no moving/contact or flag proof outside this pose.',wrist_to_pole=[list(v) for v in (rig.matrix_world@rig.pose.bones['wrist.L'].matrix).inverted()@P],parameters=result['joint_fit']['parameters'],stale_flag=stale);fail.atomic_json(out/'grasp-binding481.json',quality_binding)
+ binding_receipt=dict(path='grasp-binding481.json',sha256=hashlib.sha256((out/'grasp-binding481.json').read_bytes()).hexdigest())
+ report=dict(context=ctx,phase='static',grasp_binding=binding_receipt,radius_calibration=radius_calibration,guard=vals,quality=post,quality_thresholds=QUALITY_DEFINITION,chosen=result,trials=trials,source_per_digit_penetration=source_penetration,skin_sampler=dict(maximum_native_error=sampler_error,vertex_count=skin_count,topology_checked=True,first_and_final_verified=True),source_form_frame=ANCHOR,canonical_pole_translation=list(centre-source_centre),stale_flag=stale,post_bake_palm_penetration=post_palm,post_bake_per_digit_penetration=post_pen,post_bake_per_bone_penetration=post_bone,fit_checkpoint=checkpoint_binding,post_bake_surface_gaps=post_surfaces,post_bake_distal_gaps=postgaps,horse_clearance=clearance,native_palmar_calibration=cal,scope='Canonical source-form grasp at276only; source arm/wrist positions/horse unchanged. Shaft centered for this pose; old pole animation and flag cache are invalid. No moving/drop/hoist or other-pose qualification. Actual images retain veto.');fail.atomic_json(out/'power482.json',report)
  if any(v['value']>v['threshold'] for v in vals.values()):raise ValueError('GRIP482_PRESERVATION')
- qm={k:dict(value=v,threshold=QUALITY_DEFINITION[k],frame=303,entity=k,expected=QUALITY_DEFINITION[k],actual=v,space='World contact metres or native-calibrated bend sign') for k,v in result['quality'].items()};rig['power482_static']=1
+ qm={k:dict(value=v,threshold=QUALITY_DEFINITION[k],frame=ANCHOR,entity=k,expected=QUALITY_DEFINITION[k],actual=v,space='World contact metres or native-calibrated bend sign') for k,v in result['quality'].items()};rig['power482_static']=1
  if any(v['value']>v['threshold'] for v in qm.values()):
   cam=load('nihang_control').diagnostic_camera(bpy,'grip479_reverse');scene.camera=cam;scene.render.engine='BLENDER_EEVEE';scene.render.resolution_x=scene.render.resolution_y=768;scene.render.resolution_percentage=100;scene.render.filepath=str(out/'UNQUALIFIED-power482.png');bpy.ops.render.render(write_still=True);bpy.data.objects.remove(cam,do_unlink=True)
  fail.write_guard(out,ctx,QUALITY,'actual_mesh_contact',qm,checkpoint=checkpoint_binding)

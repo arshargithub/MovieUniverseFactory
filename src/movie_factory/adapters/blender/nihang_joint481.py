@@ -11,7 +11,7 @@ import numpy as np
 def project(x,lo,hi):
  x=np.clip(np.asarray(x,float),lo,hi);n=np.linalg.norm(x[:3])
  if n>28:x[:3]*=28/n
- if len(x)==19:
+ if len(x)>=19:
   for k in range(4):
    j=3+k*4;pip=x[j+1];x[j]=np.clip(x[j],max(lo[j],.5*pip),min(hi[j],1.5*pip));x[j+2]=np.clip(x[j+2],max(lo[j+2],.4*pip),min(hi[j+2],.8*pip))
  return x
@@ -58,6 +58,9 @@ def map_frame(rest,direction,palm,flex_axis):
 def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm,axis,centre,radius,skin,progress=None):
  from mathutils import Matrix,Vector
  W=base['wrist.L']@bones['wrist.L'].matrix_local.inverted();wrist=M@base['wrist.L'].translation;aw=(M.to_3x3()@W.to_3x3()@(bones['finger2-1.L'].head_local-bones['finger5-1.L'].head_local)).normalized();pw=Vector(palm).normalized();lw=pw.cross(aw).normalized();basis=np.column_stack([pw,aw,lw]);az=np.asarray(axis);c=np.asarray(centre);
+ # Canonical source-form pose: align the hand's knuckle axis with the shaft
+ # and the hand-long direction with the nearly horizontal support forearm.
+ across0=(bones['finger2-1.L'].head_local-bones['finger5-1.L'].head_local).normalized();long0=(bones['finger3-1.L'].head_local-bones['wrist.L'].head_local).normalized();long0=(long0-across0*long0.dot(across0)).normalized();srcA=(M.to_3x3()@W.to_3x3()@across0).normalized();srcL=(M.to_3x3()@W.to_3x3()@long0).normalized();srcL=(srcL-srcA*srcL.dot(srcA)).normalized();srcP=-srcA.cross(srcL).normalized();forearm=(wrist-M@base['lowerarm01.L'].translation).normalized();targetA=Vector(axis).normalized();targetL=(forearm-targetA*forearm.dot(targetA)).normalized();targetP=-targetA.cross(targetL).normalized();sourceF=Matrix((srcA,srcL,srcP)).transposed();targetF=Matrix((targetA,targetL,targetP)).transposed();Rbase=(targetF@sourceF.transposed()).to_4x4()
  def setpose(mats):
   for n in changed:
    b=bones[n];kw=dict(parent_matrix=mats[b.parent.name],parent_matrix_local=b.parent.matrix_local) if b.parent else {}
@@ -73,7 +76,7 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
    b=bones[f'finger{i}-{k}.L'];axis0=b.matrix_local.to_3x3().col[0].normalized();dy=b.matrix_local.to_3x3().col[1].normalized();native_sign[(i,k)]=1 if axis0.cross(dy).dot(palm_rest)>0 else -1
  def pose(x):
   from mathutils import Quaternion
-  rv=basis@np.radians(x[:3]);theta=float(np.linalg.norm(rv));R=Matrix.Identity(4) if theta<1e-12 else Matrix.Rotation(theta,4,Vector(rv/theta));T=Matrix.Translation(wrist)@R@Matrix.Translation(-wrist);A=M.inverted()@T@M;mats={n:v.copy() for n,v in base.items()};mats['wrist.L']=A@base['wrist.L'];paths={};scores={};nn={}
+  rv=basis@np.radians(x[:3]);theta=float(np.linalg.norm(rv));R=(Matrix.Identity(4) if theta<1e-12 else Matrix.Rotation(theta,4,Vector(rv/theta)))@Rbase;T=Matrix.Translation(wrist)@R@Matrix.Translation(-wrist);A=M.inverted()@T@M;mats={n:v.copy() for n,v in base.items()};mats['wrist.L']=A@base['wrist.L'];paths={};scores={};nn={}
   for name in changed:
    if name=='wrist.L':continue
    b=bones[name];bb=Matrix.Identity(4)
@@ -104,10 +107,14 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
    d=pts-c;ds=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;me['distal_gaps'][i]=float(np.min(np.abs(ds)))
   d=ss['palm481']-c;ds=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;res.extend(np.minimum(ds-.0005,0)/max(1,math.sqrt(len(ds))));me['palm_penetration']=max(0.,float(-ds.min()));pg=ds[np.argsort(np.abs(ds))[:3]];res.extend(.3*pg);me['palm_gap']=float(np.min(np.abs(ds)))
   return np.asarray(res),me
- x0=np.r_[np.zeros(3),np.tile([45.,70.,40.,0.],4)];lo=np.r_[[-25.]*3,np.tile([30.,45.,20.,-16.],4)];hi=np.r_[[25.]*3,np.tile([75.,100.,65.,16.],4)]
+ x0=np.r_[np.zeros(3),np.tile([45.,70.,40.,0.],4),0.,0.];lo=np.r_[[-12.]*3,np.tile([30.,45.,20.,-10.],4),-30.,-8.];hi=np.r_[[12.]*3,np.tile([75.,100.,65.,10.],4),30.,20.]
+ seed_mats,_,_,_,_,_=pose(x0);setpose(seed_mats);seed_palm=skin(['palm481'])['palm481'];zz=seed_palm@np.asarray(targetL);distal_palm=seed_palm[zz>=np.quantile(zz,.6)];cbase=np.mean(distal_palm,axis=0)+np.asarray(targetP)*(radius+.0005);cbase-=az*((cbase-np.asarray(centre))@az)
+ c0=np.asarray(centre).copy()
  def fun(x):
-  mats,paths,_,_,_,_=pose(x);setpose(mats);rr,me=metrics(skin(keys),paths);angles=x[3:].reshape(4,4)[:,:3];reg=np.r_[.001*np.radians(x[:3]),.004*np.radians(x[3:]-x0[3:]),.004*np.radians(np.diff(angles,axis=0).ravel())];return np.r_[rr,reg]
- x,report=bounded_lm(fun,x0,lo,hi,progress=progress);wanted,paths,scores,rr,nn,T=pose(x);setpose(wanted);_,me=metrics(skin(keys),paths);report.update(parameters=x.tolist(),limits=dict(lo=lo.tolist(),hi=hi.tolist(),wrist_norm_degrees=28),actual=me,scope='Actual native skin joint fit at303; no artistic or moving qualification. Craft angle bounds are not universal anatomy.')
+  nonlocal c
+  c=cbase+np.asarray(targetL)*(x[19]*.001)+np.asarray(targetP)*(x[20]*.001)
+  mats,paths,_,_,_,_=pose(x);setpose(mats);rr,me=metrics(skin(keys),paths);angles=x[3:19].reshape(4,4)[:,:3];reg=np.r_[.001*np.radians(x[:3]),.004*np.radians(x[3:19]-x0[3:19]),.004*np.radians(np.diff(angles,axis=0).ravel())];return np.r_[rr,reg]
+ x,report=bounded_lm(fun,x0,lo,hi,progress=progress);c=cbase+np.asarray(targetL)*(x[19]*.001)+np.asarray(targetP)*(x[20]*.001);centre=Vector(c);wanted,paths,scores,rr,nn,T=pose(x);setpose(wanted);_,me=metrics(skin(keys),paths);report.update(parameters=x.tolist(),limits=dict(lo=lo.tolist(),hi=hi.tolist(),wrist_norm_degrees=28),actual=me,grip_centre=c.tolist(),source_centre=c0.tolist(),canonical_rotation=[list(v) for v in Rbase],scope='Canonical source-form native skin joint fit at276; no artistic or moving qualification. Craft angle bounds are not universal anatomy.')
  # Fit the opposed thumb against the now coupled finger/palm configuration.
  routes=h.exterior_thumb_routes(rr[1],centre,axis,lengths[1],paths[2],radius);best=None
  native_tp=np.asarray([list(M@wanted[f'finger1-{k}.L'].translation) for k in range(1,4)]+[list(M@(wanted['finger1-3.L']@Vector((0,bones['finger1-3.L'].length,0))))]);routes=[(0.,native_tp,dict(kind='Retained native curved thumb'))]+routes[:6]

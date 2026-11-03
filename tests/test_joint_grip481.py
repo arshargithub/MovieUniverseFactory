@@ -34,3 +34,12 @@ def test_native_hand_controls_are_fixed_read_only_frame_views():
   q=dict(operation='nihang_frames',frame=303,frames=[303],view=view,width=768,height=768,samples=8);c.validate(q)
   with pytest.raises(ValueError):c.validate(dict(q,frame=304,frames=[304]))
   with pytest.raises(ValueError):c.validate(dict(q,samples=16))
+
+
+def test_canonical_grasp_marker_cannot_be_rendered_as_a_finished_shot():
+ from movie_factory.adapters.blender import nihang_control as c
+ import pytest
+ q=dict(operation='nihang_frames',frame=276,frames=[276],view='grip481_dorsal',width=768,height=768,samples=8);c.validate(q);c.source_form_use(276,q)
+ with pytest.raises(ValueError):c.source_form_use(276,dict(q,view='production'))
+ with pytest.raises(ValueError):c.source_form_use(276,dict(q,frame=303,frames=[303]))
+ c.source_form_use(None,dict(q,view='production'))

@@ -21,7 +21,8 @@ def test_thumb_route_does_not_take_the_shortcut_through_the_pole():
 
 def test_payload_remains_grip_only():
  assert h.DEFINITION['wrist_position']==1e-5
- assert h.DEFINITION['wrist_rotation']==.55  #481joint wrist/finger contact scope, actual images still veto
+ assert h.DEFINITION['wrist_rotation']==1.4  #448canonical pose; actual wrist deviation and source-form use are separately guarded.
+ assert h.ANCHOR==276 and h.QUALITY_DEFINITION['wrist_bend']==.65
  assert h.QUALITY_DEFINITION['shaft_penetration']==.003
  assert h.QUALITY_DEFINITION['finger_surface_gap']==.004
  assert 'distal_pad_gap' not in h.QUALITY_DEFINITION  #447: tips can fold past shaft; all-skin collision stays hard.
