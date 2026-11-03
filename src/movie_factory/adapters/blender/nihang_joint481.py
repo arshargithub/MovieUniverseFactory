@@ -65,40 +65,60 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
   bpy.context.view_layer.update()
  def orient(mats,name,a,b,T,flex=None):
   rr=(M.inverted()@T@M@W@bones[name].matrix_local).to_3x3();d=M.inverted().to_3x3()@(Vector(b)-Vector(a));rot=rr.col[1].normalized().rotation_difference(d.normalized()).to_matrix()@rr if flex is None else Matrix(map_frame(np.asarray(rr),list(d),list(M.inverted().to_3x3()@T.to_3x3()@pw),list(M.inverted().to_3x3()@Vector(flex))).tolist());v=rot.to_4x4();v.translation=M.inverted()@Vector(a);mats[name]=v
+ # Native articulation is the positive446control; preserve true offsets/roll.
+ palm_rest=-((bones['finger2-1.L'].head_local-bones['finger5-1.L'].head_local).normalized().cross((bones['finger3-1.L'].head_local-bones['wrist.L'].head_local).normalized())).normalized()
+ native_sign={}
+ for i in range(2,6):
+  for k in range(1,4):
+   b=bones[f'finger{i}-{k}.L'];axis0=b.matrix_local.to_3x3().col[0].normalized();dy=b.matrix_local.to_3x3().col[1].normalized();native_sign[(i,k)]=1 if axis0.cross(dy).dot(palm_rest)>0 else -1
  def pose(x):
-  rv=basis@np.radians(x[:3]);theta=float(np.linalg.norm(rv));R=Matrix.Identity(4) if theta<1e-12 else Matrix.Rotation(theta,4,Vector(rv/theta));T=Matrix.Translation(wrist)@R@Matrix.Translation(-wrist);A=M.inverted()@T@M;mats={n:(A@v if n in changed else v.copy()) for n,v in base.items()};paths={};scores={};rr={i:T@roots[i] for i in roots};nn={i:(R.to_3x3()@curlaxes[i]).normalized() for i in curlaxes};pp=(R.to_3x3()@pw).normalized()
-  for j,i in enumerate(range(2,6)):
-   a=x[3+j*4:6+j*4];ab=x[6+j*4];nd=(R.to_3x3()@native_dirs[i]).normalized();p=h.finger_path_fixed(rr[i],lengths[i],nd,nn[i],pp,a,ab);paths[i]=p;scores[i]=h.curl_score(p,nn[i])
-   flex=h.rotate(nn[i],pp,[math.radians(ab)])[0]
-   for k in range(1,4):orient(mats,f'finger{i}-{k}.L',p[k-1],p[k],T,flex)
+  from mathutils import Quaternion
+  rv=basis@np.radians(x[:3]);theta=float(np.linalg.norm(rv));R=Matrix.Identity(4) if theta<1e-12 else Matrix.Rotation(theta,4,Vector(rv/theta));T=Matrix.Translation(wrist)@R@Matrix.Translation(-wrist);A=M.inverted()@T@M;mats={n:v.copy() for n,v in base.items()};mats['wrist.L']=A@base['wrist.L'];paths={};scores={};nn={}
+  for name in changed:
+   if name=='wrist.L':continue
+   b=bones[name];bb=Matrix.Identity(4)
+   if name.startswith('finger'):
+    i,k=map(int,name.split('.')[0].replace('finger','').split('-'))
+    if i>1:
+     angle=x[3+(i-2)*4+(k-1)];q=Quaternion((1,0,0),native_sign[(i,k)]*math.radians(angle))
+     if k==1:q=Quaternion((0,0,1),math.radians(x[6+(i-2)*4]))@q
+     bb=q.to_matrix().to_4x4()
+    else:
+     kw=dict(parent_matrix=base[b.parent.name],parent_matrix_local=b.parent.matrix_local) if b.parent else {};bb=b.convert_local_to_pose(base[name],b.matrix_local,invert=True,**kw)
+   kw=dict(parent_matrix=mats[b.parent.name],parent_matrix_local=b.parent.matrix_local) if b.parent else {};mats[name]=b.convert_local_to_pose(bb,b.matrix_local,**kw)
+  for i in range(2,6):
+   ns=[f'finger{i}-{k}.L' for k in range(1,4)];p=np.asarray([list(M@mats[n].translation) for n in ns]+[list(M@(mats[ns[-1]]@Vector((0,bones[ns[-1]].length,0))))]);paths[i]=p;d=np.diff(p,axis=0);d/=np.linalg.norm(d,axis=1)[:,None];checks=[]
+   for k in (1,2):
+    ax=(M.to_3x3()@mats[ns[k]].to_3x3().col[0]).normalized()*native_sign[(i,k+1)];cr=np.cross(d[k-1],d[k]);checks.append(float(cr@np.asarray(ax))/max(1e-9,float(np.linalg.norm(cr))))
+   scores[i]=min(checks);nn[i]=(M.to_3x3()@mats[ns[0]].to_3x3().col[0]).normalized()
+  rr={i:M@mats[f'finger{i}-1.L'].translation for i in range(1,6)}
   return mats,paths,scores,rr,nn,T
  keys=[str(i) for i in range(2,6)]+[f'distal{i}' for i in range(2,6)]+['palm481']
  def metrics(ss,paths):
-  res=[];me=dict(penetration={},gaps={},palm_penetration=0.)
+  res=[];me=dict(penetration={},gaps={},distal_gaps={},palm_penetration=0.)
   for i in range(2,6):
    d=ss[str(i)]-c;sd=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;res.extend(np.minimum(sd-.0005,0)/max(1,math.sqrt(len(sd))));res.extend(.8*np.minimum(np.sort(sd)[:8]-.0005,0));me['penetration'][i]=max(0.,float(-sd.min()))
+   surface=sd[np.argsort(np.abs(sd))[:3]];res.extend(.35*surface);me['gaps'][i]=float(np.min(np.abs(sd)))
    p=paths[i];v=p[3]-p[2];v/=np.linalg.norm(v);pts=ss[f'distal{i}'];pts=pts[((pts-p[2])@v)>.45*lengths[i][2]]
    if len(pts)<3:raise ValueError('JOINT481_DISTAL_REGION')
-   d=pts-c;ds=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;idx=np.argsort(np.abs(ds))[:3];res.extend(.35*ds[idx]);me['gaps'][i]=float(np.min(np.abs(ds)))
+   d=pts-c;ds=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;me['distal_gaps'][i]=float(np.min(np.abs(ds)))
   d=ss['palm481']-c;ds=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;res.extend(np.minimum(ds-.0005,0)/max(1,math.sqrt(len(ds))));me['palm_penetration']=max(0.,float(-ds.min()));pg=ds[np.argsort(np.abs(ds))[:3]];res.extend(.3*pg);me['palm_gap']=float(np.min(np.abs(ds)))
   return np.asarray(res),me
- common=np.mean([np.asarray(native_dirs[i]) for i in range(2,6)],axis=0);common-=np.asarray(pw)*(common@pw);common/=np.linalg.norm(common);adduct=[]
- for i in range(2,6):
-  d=np.asarray(native_dirs[i]);d=d-np.asarray(pw)*(d@pw);d/=np.linalg.norm(d);adduct.append(math.degrees(math.atan2(float(np.asarray(pw)@np.cross(d,common)),float(d@common))))
- x0=np.r_[np.zeros(3),np.tile([45.,70.,40.,0.],4)];lo=np.r_[[-25.]*3,np.tile([30.,45.,20.,-32.],4)];hi=np.r_[[25.]*3,np.tile([75.,100.,65.,32.],4)]
- for k,a in enumerate(adduct):x0[6+k*4]=a;lo[6+k*4]=max(-32,a-8);hi[6+k*4]=min(32,a+8)
+ x0=np.r_[np.zeros(3),np.tile([45.,70.,40.,0.],4)];lo=np.r_[[-25.]*3,np.tile([30.,45.,20.,-16.],4)];hi=np.r_[[25.]*3,np.tile([75.,100.,65.,16.],4)]
  def fun(x):
   mats,paths,_,_,_,_=pose(x);setpose(mats);rr,me=metrics(skin(keys),paths);angles=x[3:].reshape(4,4)[:,:3];reg=np.r_[.001*np.radians(x[:3]),.004*np.radians(x[3:]-x0[3:]),.004*np.radians(np.diff(angles,axis=0).ravel())];return np.r_[rr,reg]
  x,report=bounded_lm(fun,x0,lo,hi,progress=progress);wanted,paths,scores,rr,nn,T=pose(x);setpose(wanted);_,me=metrics(skin(keys),paths);report.update(parameters=x.tolist(),limits=dict(lo=lo.tolist(),hi=hi.tolist(),wrist_norm_degrees=28),actual=me,scope='Actual native skin joint fit at303; no artistic or moving qualification. Craft angle bounds are not universal anatomy.')
  # Fit the opposed thumb against the now coupled finger/palm configuration.
  routes=h.exterior_thumb_routes(rr[1],centre,axis,lengths[1],paths[2],radius);best=None
- for _,tp,route in routes[:6]:
+ native_tp=np.asarray([list(M@wanted[f'finger1-{k}.L'].translation) for k in range(1,4)]+[list(M@(wanted['finger1-3.L']@Vector((0,bones['finger1-3.L'].length,0))))]);routes=[(0.,native_tp,dict(kind='Retained native curved thumb'))]+routes[:6]
+ for _,tp,route in routes:
   mats={n:v.copy() for n,v in wanted.items()}
-  for k in range(1,4):orient(mats,f'finger1-{k}.L',tp[k-1],tp[k],T)
-  setpose(mats);ss=skin(['1','thumbtip','index']);d=ss['1']-c;sd=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;pen=max(0.,float(-sd.min()));gap=h.load('nihang_grip479').gap(ss['thumbtip'],ss['index']);score=max(0,pen-.002)**2*1000+max(0,gap-.004)**2*100+gap*gap
+  if route.get('kind')!='Retained native curved thumb':
+   for k in range(1,4):orient(mats,f'finger1-{k}.L',tp[k-1],tp[k],T)
+  setpose(mats);ss=skin(['1','thumbtip','index']);d=ss['1']-c;sd=np.linalg.norm(d-(d@az)[:,None]*az,axis=1)-radius;pen=max(0.,float(-sd.min()));gap=h.load('nihang_grip479').gap(ss['thumbtip'],ss['index']);bone=max(0.,.013-h.load('nihang_grip479').point_segment(Vector(tp[-1]),Vector(paths[2][1]),Vector(paths[2][2])));score=max(0,pen-.002)**2*1000+max(0,gap-.004)**2*100+bone*bone*1000+gap*gap
   if best is None or score<best[0]:best=(score,mats,tp,route,dict(penetration=pen,index_gap=gap))
  if best is None:raise ValueError('JOINT481_NO_EXTERIOR_THUMB')
- _,wanted,tp,route,tm=best;setpose(wanted);ss=skin();quality=dict(palm_contact_gap=me['palm_gap'],shaft_penetration=max([tm['penetration'],me['palm_penetration'],*me['penetration'].values()]),distal_pad_gap=max(me['gaps'].values()),index_gap=tm['index_gap'],bone_overlap=max(0.,.013-h.load('nihang_grip479').point_segment(Vector(tp[-1]),Vector(paths[2][1]),Vector(paths[2][2]))),backward_curl=max(0.,.05-min(scores.values())),hand_horse_penetration=0.,**h.load('nihang_grip479').orientation_veto(Vector(tp[-1]),Vector(tp[0]),axis,rr[2],rr[5]));result=dict(quality=quality,paths={str(k):v.tolist() for k,v in paths.items()},thumb=tp.tolist(),thumb_route=route,joint_fit=report,thumb_metrics=tm,curl_scores=scores)
+ _,wanted,tp,route,tm=best;setpose(wanted);ss=skin();quality=dict(palm_contact_gap=me['palm_gap'],shaft_penetration=max([tm['penetration'],me['palm_penetration'],*me['penetration'].values()]),finger_surface_gap=max(me['gaps'].values()),index_gap=tm['index_gap'],bone_overlap=max(0.,.013-h.load('nihang_grip479').point_segment(Vector(tp[-1]),Vector(paths[2][1]),Vector(paths[2][2]))),backward_curl=max(0.,.05-min(scores.values())),hand_horse_penetration=0.,**h.load('nihang_grip479').orientation_veto(Vector(tp[-1]),Vector(tp[0]),axis,rr[2],rr[5]));result=dict(quality=quality,paths={str(k):v.tolist() for k,v in paths.items()},thumb=tp.tolist(),thumb_route=route,joint_fit=report,thumb_metrics=tm,curl_scores=scores)
  return wanted,result,[report]
 
 

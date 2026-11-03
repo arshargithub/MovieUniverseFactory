@@ -23,6 +23,8 @@ def test_payload_remains_grip_only():
  assert h.DEFINITION['wrist_position']==1e-5
  assert h.DEFINITION['wrist_rotation']==.55  #481joint wrist/finger contact scope, actual images still veto
  assert h.QUALITY_DEFINITION['shaft_penetration']==.003
+ assert h.QUALITY_DEFINITION['finger_surface_gap']==.004
+ assert 'distal_pad_gap' not in h.QUALITY_DEFINITION  #447: tips can fold past shaft; all-skin collision stays hard.
  for phase in ['inspect','static']:
   e=dict(kind=h.KIND,target='mounted leader',phase=phase);h.validate(e)
   nihang_patch.validate(dict(operation='nihang_patch',frame=303,width=432,height=768,samples=4,edits=[e]))

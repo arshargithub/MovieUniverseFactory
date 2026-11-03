@@ -10,7 +10,7 @@ KIND='mounted_grip_fk482'
 SOURCE_SHA='35780644604b2203a304851f51aea226afe25788fd24b2a0fe532094d7be8b34'
 SOURCE_GUARD='GRIP482_SOURCE';SOURCE_DEFINITION=dict(source_valid=0)
 GUARD='GRIP482_PRESERVATION';DEFINITION=dict(pose=1e-5,frozen=1e-5,horse=0,reins=1e-5,pole=1e-5,segments=1e-5,wrist_position=1e-5,wrist_rotation=.55)
-QUALITY='GRIP482_CONTACT';QUALITY_DEFINITION=dict(palm_contact_gap=.006,shaft_penetration=.003,distal_pad_gap=.004,index_gap=.006,bone_overlap=0,backward_curl=0,erect_thumb=0,index_below_pinky=0,hand_horse_penetration=0)
+QUALITY='GRIP482_CONTACT';QUALITY_DEFINITION=dict(palm_contact_gap=.006,shaft_penetration=.003,finger_surface_gap=.004,index_gap=.006,bone_overlap=0,backward_curl=0,erect_thumb=0,index_below_pinky=0,hand_horse_penetration=0)
 FRAMES=tuple(range(252,392))
 def validate(e):
  if set(e)!={'kind','target','phase'} or e['kind']!=KIND or e['target']!='mounted leader' or e['phase'] not in {'inspect','static'}:raise ValueError('GRIP482_SCOPE')
@@ -151,17 +151,18 @@ def run(bpy,out,e):
   for j in [2,3]:
    n=f'finger{i}-{j}.L';before=(B[n].head_local-B[f'finger{i}-{j-1}.L'].head_local).length;after=(rig.pose.bones[n].head-rig.pose.bones[f'finger{i}-{j-1}.L'].head).length;worst['segments']=fail.maximum(worst['segments'],dict(value=abs(before-after),frame=303,entity=n,expected=before,actual=after))
  vals={k:dict(v,threshold=DEFINITION[k],space='Native matrices/length or world curve') for k,v in worst.items()};fail.write_guard(out,ctx,GUARD,'post_bake',vals,checkpoint=checkpoint_binding)
- ss=skin(verify=True);post=dict(result['quality']);pd=ss['palm481']-np.asarray(centre);ps=np.linalg.norm(pd-(pd@az)[:,None]*az,axis=1)-radius;post_palm=max(0.,float(-ps.min()));post['palm_contact_gap']=float(np.min(np.abs(ps)));post['shaft_penetration']=post_palm;postgaps={};post_pen={};post_bone={}
+ ss=skin(verify=True);post=dict(result['quality']);pd=ss['palm481']-np.asarray(centre);ps=np.linalg.norm(pd-(pd@az)[:,None]*az,axis=1)-radius;post_palm=max(0.,float(-ps.min()));post['palm_contact_gap']=float(np.min(np.abs(ps)));post['shaft_penetration']=post_palm;postgaps={};post_surfaces={};post_pen={};post_bone={}
  for i in range(1,6):
   dd=ss[str(i)]-np.asarray(centre);sd=np.linalg.norm(dd-(dd@az)[:,None]*az,axis=1)-radius;post_pen[str(i)]=max(0.,float(-sd.min()));post['shaft_penetration']=max(post['shaft_penetration'],post_pen[str(i)])
   if i>1:
+   post_surfaces[i]=float(np.min(np.abs(sd)))
    bone=rig.pose.bones[f'finger{i}-3.L'];a=np.asarray(M@bone.head);v=np.asarray(M@bone.tail)-a;L=float(np.linalg.norm(v));v/=L;pts=ss[f'distal{i}'];pts=pts[((pts-a)@v)>.45*L]
    if len(pts)<3:raise ValueError('GRIP482_POST_PAD_MISSING')
    dr=pts-np.asarray(centre);postgaps[i]=float(np.min(np.abs(np.linalg.norm(dr-(dr@az)[:,None]*az,axis=1)-radius)))
  for key,pts in ss.items():
   if not key.startswith('joint') or not len(pts):continue
   dr=pts-np.asarray(centre);sd=np.linalg.norm(dr-(dr@az)[:,None]*az,axis=1)-radius;post_bone[key]=max(0.,float(-sd.min()))
- post['distal_pad_gap']=max(postgaps.values());post['index_gap']=h.gap(ss['thumbtip'],ss['index']);tip=M@rig.pose.bones['finger1-3.L'].tail;root=M@rig.pose.bones['finger1-1.L'].head;post.update(h.orientation_veto(tip,root,axis,M@rig.pose.bones['finger2-1.L'].head,M@rig.pose.bones['finger5-1.L'].head));post['bone_overlap']=max(0.,.013-h.point_segment(tip,M@rig.pose.bones['finger2-2.L'].head,M@rig.pose.bones['finger2-3.L'].head))
+ post['finger_surface_gap']=max(post_surfaces.values());post['index_gap']=h.gap(ss['thumbtip'],ss['index']);tip=M@rig.pose.bones['finger1-3.L'].tail;root=M@rig.pose.bones['finger1-1.L'].head;post.update(h.orientation_veto(tip,root,axis,M@rig.pose.bones['finger2-1.L'].head,M@rig.pose.bones['finger5-1.L'].head));post['bone_overlap']=max(0.,.013-h.point_segment(tip,M@rig.pose.bones['finger2-2.L'].head,M@rig.pose.bones['finger2-3.L'].head))
  from mathutils.bvhtree import BVHTree
  clearance=[]
  for f in [276,303,333]:
@@ -175,7 +176,7 @@ def run(bpy,out,e):
     if hit[0] is not None and (Vector(pp)-hit[0]).dot(hit[1])<0:penetration=max(penetration,float(hit[3]))
   clearance.append(dict(frame=f,hand_horse_penetration=penetration));post['hand_horse_penetration']=max(post['hand_horse_penetration'],penetration)
  scene.frame_set(303);bpy.context.view_layer.update();result['quality']=post
- report=dict(context=ctx,phase='static',radius_calibration=radius_calibration,guard=vals,quality=post,quality_thresholds=QUALITY_DEFINITION,chosen=result,trials=trials,source_per_digit_penetration=source_penetration,skin_sampler=dict(maximum_native_error=sampler_error,vertex_count=skin_count,topology_checked=True,first_and_final_verified=True),post_bake_palm_penetration=post_palm,post_bake_per_digit_penetration=post_pen,post_bake_per_bone_penetration=post_bone,fit_checkpoint=checkpoint_binding,post_bake_distal_gaps=postgaps,horse_clearance=clearance,native_palmar_calibration=cal,scope='Local fist form only; arm/wrist position/shaft/horse fixed, hand orientation bounded28degrees. Hand/horse veto sampled276/303/333only, no moving/drop/hoist qualification. Actual images retain veto.');fail.atomic_json(out/'power482.json',report)
+ report=dict(context=ctx,phase='static',radius_calibration=radius_calibration,guard=vals,quality=post,quality_thresholds=QUALITY_DEFINITION,chosen=result,trials=trials,source_per_digit_penetration=source_penetration,skin_sampler=dict(maximum_native_error=sampler_error,vertex_count=skin_count,topology_checked=True,first_and_final_verified=True),post_bake_palm_penetration=post_palm,post_bake_per_digit_penetration=post_pen,post_bake_per_bone_penetration=post_bone,fit_checkpoint=checkpoint_binding,post_bake_surface_gaps=post_surfaces,post_bake_distal_gaps=postgaps,horse_clearance=clearance,native_palmar_calibration=cal,scope='Local fist form only; arm/wrist position/shaft/horse fixed, hand orientation bounded28degrees. Hand/horse veto sampled276/303/333only, no moving/drop/hoist qualification. Actual images retain veto.');fail.atomic_json(out/'power482.json',report)
  if any(v['value']>v['threshold'] for v in vals.values()):raise ValueError('GRIP482_PRESERVATION')
  qm={k:dict(value=v,threshold=QUALITY_DEFINITION[k],frame=303,entity=k,expected=QUALITY_DEFINITION[k],actual=v,space='World contact metres or native-calibrated bend sign') for k,v in result['quality'].items()};rig['power482_static']=1
  if any(v['value']>v['threshold'] for v in qm.values()):
