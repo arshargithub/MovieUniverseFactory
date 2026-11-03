@@ -1,0 +1,166 @@
+[
+  {
+    "id": "inspectField",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual native/source and specified contact/phase proof; technical success cannot qualify performance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c427-inspectField-recipe.json",
+      "sha256": "918ea0c508cbad1be6faa6023084d8d204451f14b3754ec728484e1ab654f8d5"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip476-c426-thumb/scene.blend",
+      "sha256": "9a506483a6a14533e62936e4a0b74a128b21d75adcd4c3bf601538996e2f3432"
+    }
+  },
+  {
+    "id": "formL",
+    "kind": "proof",
+    "depends_on": [
+      "inspectField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual native/source and specified contact/phase proof; technical success cannot qualify performance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c427-formL-recipe.json",
+      "sha256": "b13e32aaa9b033b01bcd9991b2b353deefc35540099b15aff4bedfdcc0c6a80a"
+    }
+  },
+  {
+    "id": "formEdge",
+    "kind": "proof",
+    "depends_on": [
+      "inspectField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual native/source and specified contact/phase proof; technical success cannot qualify performance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c427-formEdge-recipe.json",
+      "sha256": "1113ac023ba54a096a576e3cd819053a215cb9a7a7ab4bcc3f7482a2ec8d2105"
+    }
+  },
+  {
+    "id": "formGate",
+    "kind": "proof",
+    "depends_on": [
+      "inspectField",
+      "formL",
+      "formEdge"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual native/source and specified contact/phase proof; technical success cannot qualify performance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c427-formGate-recipe.json",
+      "sha256": "16072d4544d28dab041a2f6ec2ac2c505949202ad6b70faf1e024ebae7c470af"
+    }
+  },
+  {
+    "id": "transferField",
+    "kind": "proof",
+    "depends_on": [
+      "formGate"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual native/source and specified contact/phase proof; technical success cannot qualify performance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c427-transferField-recipe.json",
+      "sha256": "76a5f2dac4875d229f9bfbc9856ec4210c2fc7e732476f9ca7645b004dc81c63"
+    }
+  },
+  {
+    "id": "peekL",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual native/source and specified contact/phase proof; technical success cannot qualify performance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c427-peekL-recipe.json",
+      "sha256": "30e1656fba6e1dc1f9f798aff779494eca82dbc1d6668c90cedad2f206fa4ef8"
+    }
+  },
+  {
+    "id": "peekLB",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual native/source and specified contact/phase proof; technical success cannot qualify performance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c427-peekLB-recipe.json",
+      "sha256": "762c3c004ca72a8c93100eb82ea02496936239fc5544925964bbdae58d00aa63"
+    }
+  },
+  {
+    "id": "peekFilm",
+    "kind": "proof",
+    "depends_on": [
+      "transferField"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual native/source and specified contact/phase proof; technical success cannot qualify performance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c427-peekFilm-recipe.json",
+      "sha256": "6f49b9bf8b40fb967bae667cf6e385363b1cc9b58f79c1eee48aa780ceed25fe"
+    }
+  }
+]

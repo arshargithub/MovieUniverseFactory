@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "reason": "director_review",
+  "evidence": {
+    "queue": {
+      "path": "results/grip476-moving/PHASE_AV_QUEUE.json",
+      "sha256": "9f3762a4464cba26a70252fc7419d06000c458eb411cd9b3dd0baa20ba7877d0"
+    },
+    "frames": {
+      "path": "results/grip476-moving/DENSE_FINAL_REVIEW.json",
+      "sha256": "5cd5bd6f57c828ad61b5741f73666cbac6eb762822cbe90f9f9224f053254e7d"
+    },
+    "knowledge": {
+      "path": "results/grip476-moving/knowledge-gate-final.json",
+      "sha256": "9bc9cbbed81abf80b26b66e696750d89c341579c77d38ee18dcc5a15e460cfd9"
+    },
+    "requirements": {
+      "path": "results/grip476-moving/CURRENT_REQUIREMENTS.json",
+      "sha256": "9bb166842c1dc4a2abaee6f14e1d03980167c822a69b4bf2f72f218d073185e2"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh335-supporting-appearance",
+  "cycle": 433,
+  "progress": {
+    "task": "sikh335-supporting-appearance",
+    "decision": "CONTINUE_WITHIN_AUTHORITY",
+    "spent": 167,
+    "historical_slots": 261,
+    "remaining": 1,
+    "feature_age": {
+      "leader-grasp-anatomy": 3
+    },
+    "completed_result_age": {
+      "leader-grasp-anatomy": 3
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "leader-grasp-anatomy": 1
+    },
+    "lineage": [
+      "leader-finish429",
+      "nihang-form",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "leader-finish429": 101,
+      "nihang-form": 167,
+      "trailer01": 167,
+      "release01": 167
+    },
+    "retirement": [],
+    "warnings": [],
+    "blocked_features": [],
+    "proof_stamps": {
+      "leader-grasp-anatomy": "grip476-c430-formGate:0"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  }
+}

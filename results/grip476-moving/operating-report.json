@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "NIHANG-476",
+  "episodes": [
+    {
+      "episode_id": "grip476",
+      "lifecycle": "CLOSED",
+      "disposition": "YELLOW",
+      "calendar_elapsed_seconds": 8510.972669124603,
+      "excluded_input_wait_seconds": 0,
+      "observed_excluded_input_wait_seconds": 0,
+      "net_elapsed_seconds": 8510.972669124603,
+      "coverage_fraction": 1.0,
+      "unknown_gap_seconds": 0,
+      "uncertainties": [],
+      "jobs": [],
+      "native_jobs": [],
+      "native_job_wall_sum_seconds": 0,
+      "native_job_wall_union_seconds": 0,
+      "assistant_active_union_seconds": 8510.972669124603,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "human_review_seconds": null,
+      "phase_net_seconds": {
+        "planning": 8510.972669124603
+      },
+      "operational_proxies": {}
+    }
+  ],
+  "closed_episode_count": 1,
+  "net_episode_sum_seconds": 8510.972669124603,
+  "note": "Episode totals exclude inter-episode gaps. Job sums are process-seconds, not CPU time.",
+  "capture_limitations": "Bootstrap before start and exact thinking/render/wait partition not captured. Native process durations are separately bound in RUNNER_TIMINGS.json. Current continuous work includes technical work while jobs ran; no Director idle interval inferred. Usage/tokens unknown."
+}

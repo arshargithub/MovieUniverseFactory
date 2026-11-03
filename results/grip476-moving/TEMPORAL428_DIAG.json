@@ -1,0 +1,59 @@
+{
+  "scope": "Ranked numeric temporal diagnostics, not fluidity acceptance.",
+  "max_wrist_step_m": 0.17467514832125938,
+  "largest_wrist_angle_steps": [
+    {
+      "first": 318,
+      "second": 319,
+      "degrees": 7.900598023472285
+    },
+    {
+      "first": 319,
+      "second": 320,
+      "degrees": 7.656736510842702
+    },
+    {
+      "first": 317,
+      "second": 318,
+      "degrees": 7.593257480251405
+    },
+    {
+      "first": 316,
+      "second": 317,
+      "degrees": 6.995005518043294
+    },
+    {
+      "first": 320,
+      "second": 321,
+      "degrees": 6.668448156848781
+    }
+  ],
+  "largest_elbow_second_differences": [
+    {
+      "frame": 311,
+      "candidate_m": 0.055996411873997065,
+      "source_m": 0.043905001851319674
+    },
+    {
+      "frame": 341,
+      "candidate_m": 0.05455436796476541,
+      "source_m": 0.05414924205954787
+    },
+    {
+      "frame": 339,
+      "candidate_m": 0.04910401734457215,
+      "source_m": 0.0491786534436753
+    },
+    {
+      "frame": 344,
+      "candidate_m": 0.04259211822842408,
+      "source_m": 0.04166231827534998
+    },
+    {
+      "frame": 340,
+      "candidate_m": 0.036754296742680444,
+      "source_m": 0.0367163637735883
+    }
+  ],
+  "comment": "Actual native pose replay error\u22644.8e-6 supports prepared-versus-applied correspondence. No arbitrary numeric step threshold defines natural motion. Revealing source-paired normal-speed review remains required."
+}

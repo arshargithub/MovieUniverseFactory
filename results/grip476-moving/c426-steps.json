@@ -1,0 +1,144 @@
+[
+  {
+    "id": "inspectThumb",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual303left/reverse/edge/palm/film: thumb must visibly point toward spearhead with closed finger enclosure, credible pad contact and natural wrist. Physical photo supports cylinder enclosure only;477governs thumb-up direction. Static only, no motion acceptance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c426-inspectThumb-recipe.json",
+      "sha256": "f631eaaf8fba48e1f8981a9eb9336ede223f49cd27e6005d72c6f38326290df7"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip475-c423-thumb/scene.blend",
+      "sha256": "2f13b4c76e107bd314e94876912861f942058ba3e5276e83c197ed540f6db279"
+    }
+  },
+  {
+    "id": "thumb",
+    "kind": "proof",
+    "depends_on": [
+      "inspectThumb"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual303left/reverse/edge/palm/film: thumb must visibly point toward spearhead with closed finger enclosure, credible pad contact and natural wrist. Physical photo supports cylinder enclosure only;477governs thumb-up direction. Static only, no motion acceptance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c426-thumb-recipe.json",
+      "sha256": "8801eb2fa2d2061203805592c6ac783a36c1f1a915f3789cf744fa7ce4e829fd"
+    }
+  },
+  {
+    "id": "poseLB",
+    "kind": "proof",
+    "depends_on": [
+      "thumb"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual303left/reverse/edge/palm/film: thumb must visibly point toward spearhead with closed finger enclosure, credible pad contact and natural wrist. Physical photo supports cylinder enclosure only;477governs thumb-up direction. Static only, no motion acceptance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c426-poseLB-recipe.json",
+      "sha256": "16072d4544d28dab041a2f6ec2ac2c505949202ad6b70faf1e024ebae7c470af"
+    }
+  },
+  {
+    "id": "poseL",
+    "kind": "proof",
+    "depends_on": [
+      "thumb"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual303left/reverse/edge/palm/film: thumb must visibly point toward spearhead with closed finger enclosure, credible pad contact and natural wrist. Physical photo supports cylinder enclosure only;477governs thumb-up direction. Static only, no motion acceptance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c426-poseL-recipe.json",
+      "sha256": "b13e32aaa9b033b01bcd9991b2b353deefc35540099b15aff4bedfdcc0c6a80a"
+    }
+  },
+  {
+    "id": "poseEdge",
+    "kind": "proof",
+    "depends_on": [
+      "thumb"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual303left/reverse/edge/palm/film: thumb must visibly point toward spearhead with closed finger enclosure, credible pad contact and natural wrist. Physical photo supports cylinder enclosure only;477governs thumb-up direction. Static only, no motion acceptance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c426-poseEdge-recipe.json",
+      "sha256": "1113ac023ba54a096a576e3cd819053a215cb9a7a7ab4bcc3f7482a2ec8d2105"
+    }
+  },
+  {
+    "id": "posePalm",
+    "kind": "proof",
+    "depends_on": [
+      "thumb"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual303left/reverse/edge/palm/film: thumb must visibly point toward spearhead with closed finger enclosure, credible pad contact and natural wrist. Physical photo supports cylinder enclosure only;477governs thumb-up direction. Static only, no motion acceptance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c426-posePalm-recipe.json",
+      "sha256": "cb3363962d2157f64abf74b5e0ffd4264e549a1095fe363930eecf26dc6fa07f"
+    }
+  },
+  {
+    "id": "poseFilm",
+    "kind": "proof",
+    "depends_on": [
+      "thumb"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual303left/reverse/edge/palm/film: thumb must visibly point toward spearhead with closed finger enclosure, credible pad contact and natural wrist. Physical photo supports cylinder enclosure only;477governs thumb-up direction. Static only, no motion acceptance.",
+    "native_recipe": {
+      "path": "results/grip476-moving/c426-poseFilm-recipe.json",
+      "sha256": "4e1ddc37dc1763f45b84173ea2e1218fdac3aca4dc25f6e0ebe838a9edfa7682"
+    }
+  }
+]

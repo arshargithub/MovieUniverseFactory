@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "guard": "FIELD475_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip475_field.py",
+    "sha256": "570bb54b1c4add7dc77a32fb66acf5b685bb3bb23e1bfa0b78f3c222c7bb5b6c"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "35e161b3f42942d90e72b96e971b8f26efaa91e8edb70e3b2f73a203e272243a"
+  },
+  "tests": {
+    "path": "results/grip476-moving/tests427.log",
+    "sha256": "db9852261e408649ad318479cd5c67ca5ef8f255562bc18425d88b8c16d12d8f"
+  },
+  "checks": {
+    "closed_payload": true,
+    "terrain_objects_not_constant_floor": true,
+    "actual_thumb_index_direction": true,
+    "all_frame_contacts": true,
+    "target_form_before_transfer": true
+  },
+  "scope": "Reviewed source/focused tests only; actual field/native/render still required."
+}

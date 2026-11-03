@@ -1,0 +1,62 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval.",
+  "comparison": "Actual returned source/guard checks only.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/grip476-c426-inspectThumb/snapshot.json",
+      "sha256": "5947c19ef2f1a6acfa6bede1aa63d74efcdd76adb81d0f4431d04e5c6510c373"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/grip476-c426-inspectThumb/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/grip476-c426-inspectThumb/script-diagnostics.json",
+      "sha256": "797dfd2028c6388b7bd01d92e9dbe6e5d083c60ac9d9eb1a455a7418fdd23524"
+    },
+    "native": {
+      "path": ".runtime/factory-native/grip476-c426-inspectThumb/scene.blend",
+      "sha256": "f31564f89e367914ca1a54c69471ed36fc36dd81401b7e1e944526e74ea84125"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/grip476-c426-inspectThumb/patch-evidence.json",
+      "sha256": "73f211466e5ca4fb27789ff3f6eef568bbba98f3b1a9502ae3244a2cd4963617"
+    }
+  },
+  "run_digest": "dfaabaedd6782fdee3546400871c978e0f1837bc56f5949e8db13a5640a1942e",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+    },
+    "ownership455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+    },
+    "grasp_form475": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned source/output bindings verified; transport only, not anatomical credibility, motion or AVapproval."
+    }
+  }
+}

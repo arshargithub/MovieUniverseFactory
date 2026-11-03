@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/grip476-moving/media/final/reference-clean.mp4",
+    "sha256": "ed59e6b154e48eef362e586e528236db22f2bed99bd3f2824b5ed5e63d6e9e44"
+  },
+  "frame_map": {
+    "path": "results/grip476-moving/media/final/reference-map.json",
+    "sha256": "1ff1699029490117f39091751d59fbdf6daa385227c04819a6e5ebe479481d95"
+  },
+  "candidate": {
+    "path": "results/grip476-moving/media/final/reference-numbered.mp4",
+    "sha256": "8bee55345179ef1c196ec3a206bfb5258fc2aa54d96392cf211ae6b9791598a4"
+  },
+  "clip_id": "Original reference",
+  "revision": "450-594",
+  "status": "30FPS",
+  "fps": "30",
+  "frame_count": 145,
+  "picture_size": [
+    576,
+    340
+  ],
+  "gutter_pixels": 76,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 144,
+      "offset": 450,
+      "source_id": ".runtime/art-direction/series01-sikh256/references/reference-b.mov"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "label_inspection": [
+    {
+      "path": "results/grip476-moving/media/final/reference-label-0.png",
+      "sha256": "934f27a546caf35631d62d9c5925ec89f349d47e53c4f4365a952b899f488a78"
+    },
+    {
+      "path": "results/grip476-moving/media/final/reference-label-72.png",
+      "sha256": "a60219ba8632579cb4e58215eaf3615fe04021fba3618c4ddbcf37b19c4e4e39"
+    },
+    {
+      "path": "results/grip476-moving/media/final/reference-label-144.png",
+      "sha256": "309908c18c46f0c43471a2128f94fc4454024c5dd87907abcee289346a703045"
+    }
+  ],
+  "inspection_scope": "Actual decoded first/middle/last clocks and frame labels inspected:450/522/594at30fps. Declared active-video crop retains a lower edge of original caption, not production quotation graphics. Original scene/camera cut near end retained; no full-object visibility or exact3Dangle claim."
+}

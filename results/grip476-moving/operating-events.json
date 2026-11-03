@@ -1,0 +1,63 @@
+[
+  {
+    "episode_id": "grip476",
+    "event_id": "nihang476-start",
+    "event_type": "start",
+    "evidence_ref": "results/grip476-moving/STRATEGY.md",
+    "experiment_id": "NIHANG-476",
+    "phase": "planning",
+    "reason": "Authorized476moving contact continuation; bootstrap/setup before this timestamp not timed.",
+    "run_id": null,
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-11-03T01:32:35.889309+00:00"
+  },
+  {
+    "activity_id": "grip476-active",
+    "actor": "assistant",
+    "episode_id": "grip476",
+    "event_id": "nihang476-work-start",
+    "event_type": "work_started",
+    "evidence_ref": "results/grip476-moving/STRATEGY.md",
+    "experiment_id": "NIHANG-476",
+    "phase": "planning",
+    "reason": null,
+    "run_id": null,
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-11-03T01:32:35.889309+00:00"
+  },
+  {
+    "activity_id": "grip476-active",
+    "actor": "assistant",
+    "episode_id": "grip476",
+    "event_id": "nihang476-work-end",
+    "event_type": "work_ended",
+    "evidence_ref": "results/grip476-moving/PHASE_AV_QUEUE.json",
+    "experiment_id": "NIHANG-476",
+    "phase": "review",
+    "reason": null,
+    "run_id": null,
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-11-03T03:54:26.861978+00:00"
+  },
+  {
+    "disposition": "YELLOW",
+    "episode_id": "grip476",
+    "event_id": "nihang476-close",
+    "event_type": "close",
+    "evidence_ref": "results/grip476-moving/PHASE_AV_QUEUE.json",
+    "experiment_id": "NIHANG-476",
+    "phase": "review",
+    "reason": "Scoped source/image deliverable complete, Director phase AVpending; no production/whole leader approval. Capture gaps and native process-only timings retained.",
+    "run_id": null,
+    "schema_version": "1.0",
+    "task_id": "sikh335-supporting-appearance",
+    "turn_id": null,
+    "utc": "2026-11-03T03:54:26.861978+00:00"
+  }
+]

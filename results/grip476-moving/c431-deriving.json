@@ -1,0 +1,2461 @@
+{
+  "input_digest": "fcf26e58afb768b20d497c9b697bf61a6cadb424fe099f480a1f315706ca18a4",
+  "outcome": "complete",
+  "artifact": {
+    "requirements": [
+      {
+        "criterion": "Exact accepted80horse geometry/rig/rearing and430tail,425camera/light/geography, soundtrack and protected masters unchanged. Leader-only motion/appearance may vary under428microtasks.",
+        "director_av": false,
+        "id": "preservation",
+        "modes": [
+          "technical",
+          "authority"
+        ]
+      },
+      {
+        "criterion": "The actual thumb-up enclosing spear grasp remains credible through low side drop, ground strike and rear/hoist entry with supported wrist/forearm, responsive elbow, no contact slip or accepted-domain regression.",
+        "director_av": false,
+        "id": "leader",
+        "modes": [
+          "image",
+          "technical"
+        ]
+      },
+      {
+        "criterion": "Director reviews full qualified action276..367with current corrections,456frame metadata and existing audio. No unsupported diagnostic pre-roll or oldvideo substitution.",
+        "director_av": true,
+        "id": "director_av",
+        "modes": [
+          "direct_motion",
+          "direct_audio"
+        ]
+      },
+      {
+        "criterion": "Current381native actual bone/rest/palm/forearm matrices and ownership, sourceclock/boundary and cache provenance acquired without edits before authoring.",
+        "director_av": false,
+        "id": "ownership455",
+        "modes": [
+          "technical"
+        ]
+      },
+      {
+        "criterion": "Current-input tied flag under original solver/guards, with actual pose/clearance evidence. Unchanged source flag may be preserved only while pole input stays identical.",
+        "director_av": false,
+        "id": "flag455",
+        "modes": [
+          "image",
+          "technical"
+        ]
+      },
+      {
+        "criterion": "At frame303 the spear is enclosed by four curled fingers with the thumb visibly pointing upward toward the spearhead and a supported natural wrist; no backward/downward thumb, crushed contact or cuff torsion.",
+        "director_av": false,
+        "id": "grasp_form475",
+        "modes": [
+          "image"
+        ]
+      }
+    ],
+    "beats": [
+      {
+        "audience_read": "The actual thumb-up enclosing spear grasp remains credible through low side drop, ground strike and rear/hoist entry with supported wrist/forearm, responsive elbow, no contact slip or accepted-domain regression.",
+        "framing": "Accepted425whole-mounted shot plus revealing arm/shaft/cuff controls; final complete rear, not only hand closeup.",
+        "id": "exchange",
+        "lenses": {
+          "anatomy_contact": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455",
+              "grasp_form475"
+            ],
+            "why": "Apply anatomy_contact to moving thumb-up contact, natural complete arm support, original drop/strike/hoist tempo, source preservation and dependent flag."
+          },
+          "animation_physics": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455",
+              "grasp_form475"
+            ],
+            "why": "Apply animation_physics to moving thumb-up contact, natural complete arm support, original drop/strike/hoist tempo, source preservation and dependent flag."
+          },
+          "camera_editorial": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455",
+              "grasp_form475"
+            ],
+            "why": "Apply camera_editorial to moving thumb-up contact, natural complete arm support, original drop/strike/hoist tempo, source preservation and dependent flag."
+          },
+          "effects_environment": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455",
+              "grasp_form475"
+            ],
+            "why": "Apply effects_environment to moving thumb-up contact, natural complete arm support, original drop/strike/hoist tempo, source preservation and dependent flag."
+          },
+          "production_reuse": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455",
+              "grasp_form475"
+            ],
+            "why": "Apply production_reuse to moving thumb-up contact, natural complete arm support, original drop/strike/hoist tempo, source preservation and dependent flag."
+          },
+          "sound_music": {
+            "applies": false,
+            "requirements": [],
+            "why": "Audio unchanged; AV not tested."
+          },
+          "story_performance": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455",
+              "grasp_form475"
+            ],
+            "why": "Apply story_performance to moving thumb-up contact, natural complete arm support, original drop/strike/hoist tempo, source preservation and dependent flag."
+          }
+        }
+      }
+    ],
+    "derivations": {
+      "director_av": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance",
+          "effects_environment"
+        ],
+        "derivation": "Director reviews complete rearing shot with current hand and arm corrections, original action/camera and existing audio; no old full-shot substitution or inferred AVapproval.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435",
+          "low_staff474",
+          "grip_detail474"
+        ]
+      },
+      "flag455": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance",
+          "effects_environment"
+        ],
+        "derivation": "Tied pennant uses actual current pole motion, visibly remains attached without explosive stretch/face interference; actor/horse/arm preserved. Full-speed DirectorAVpending.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435",
+          "low_staff474",
+          "grip_detail474"
+        ]
+      },
+      "grasp_form475": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance",
+          "effects_environment"
+        ],
+        "derivation": "Director475enclosing grasp goal is decomposed into this static source-form component, not a weaker substitute for original performance.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435",
+          "low_staff474",
+          "grip_detail474"
+        ]
+      },
+      "leader": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance",
+          "effects_environment"
+        ],
+        "derivation": "476requires moving use of retained contact, with477thumb-up steering.426actual images retain correct grasp;425failed ground lookup before field metrics, so direct terrain ownership and full field are the next discriminating control.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435",
+          "low_staff474",
+          "grip_detail474"
+        ]
+      },
+      "ownership455": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance",
+          "effects_environment"
+        ],
+        "derivation": "Actual arm/shaft ownership, lengths, axis, source scale and140frame fixed-station reach, flag cache provenance and restored333source. Diagnostic only, not arm form acceptance.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435",
+          "low_staff474",
+          "grip_detail474"
+        ]
+      },
+      "preservation": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance",
+          "effects_environment"
+        ],
+        "derivation": "Exact accepted80horse geometry/rig/rearing and430tail,425camera/light/geography, soundtrack and protected masters unchanged. Leader-only motion/appearance may vary under428microtasks.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435",
+          "low_staff474",
+          "grip_detail474"
+        ]
+      }
+    },
+    "context_mapping": {
+      "direction": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "learnings": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "film_language": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director_preferences": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "references": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "controls": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "constraints": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "cast_findings": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "audit348": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "reconciliation351": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy352": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy353": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "lessons352": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy354": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "retro354": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "lessons353": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy357": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "lessons354": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy358": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "lessons357": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy361": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "lessons358": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "routing360": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy362": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "lessons361": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "audit363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "structural111": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "causal363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "cloth363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director374": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy374": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "carry373": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "form_failure365": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director375": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "carry374": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director376": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "carry375": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director379": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "reference378": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "target379": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director380": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director381": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "target381": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director383": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy383": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "carry381": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director384": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy384": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "refs384": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director386": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "scope386": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "effects386": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "audit385": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy386": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director387": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "closure226": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director390": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy390": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director402": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director404": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director409": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director411": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director412": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "progress412": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "nano_reassessment412": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director416": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director-extra25": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director424": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "continuity423": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "rear_approval423": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "camera_handler424": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director425": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "handler425": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director426": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "tail426_followup": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "tail426_reuse": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "tail426_handler": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "tail426_build_handler": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director429": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "tail430": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "micro428": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "audit427": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "handler429": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director431grip": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director432both": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "visual431": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "hand433": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director433wrist": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director438": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director439": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "grasp439": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "learn438": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director440": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director441": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director454": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director455": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director457": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director463": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "outcome463": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "rejection460": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "calibration463": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "prelude398": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director466": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "failure465": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "response466": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "response466b": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "response466c": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director467": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "start467": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "paired467": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director469": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "carry469": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "spear468": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "carry469b": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director470": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director471": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "timing472": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "side471": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "startup473": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director474": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "grip474": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "ref474": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "refine418": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "refine419": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director475": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy475": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "frame475": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "refine421": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "refine422": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "thumb475": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "field475": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director476": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "strategy476": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "thumb477": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "director477": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "field477": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "repair478": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "carry479": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      },
+      "render476": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475"
+        ],
+        "reason": "Retain source role; actual geometry/source/pose/camera and original performance have distinct authority."
+      }
+    },
+    "knowledge_mapping": {
+      "anatomy": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "animal_coordination": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "anticipation": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_contact": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_deformation": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_performance": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_reference": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_reuse": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_staging": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_surface": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "authority": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "cache_safety": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "construction_interfaces": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "crowd_support": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "current_state": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "drainage_use": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "economics": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "look": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "motion": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "render_profile": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "representation": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "reuse_envelope": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "rights": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "secondary": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "sikh_cloth": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "sikh_geography": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "sikh_motion": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "sikh_scope": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "stopping": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "strategy": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "vehicle_response": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "versioning": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "visual_gate": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      }
+    },
+    "reference_readiness": {
+      "decisions": {
+        "arm_support455": {
+          "decision": "reuse_existing",
+          "reason": "Original film governs low side hand/forearm then hoist. No universal90degree elbow, zero wrist deviation or frozen unaccepted endpoint.",
+          "references": [
+            {
+              "coverage": {
+                "grip": "Closed hand remains related to shaft.",
+                "phase": "Raised rear and recovery/permission phases shown.",
+                "whole_arm": "Visible upper arm/forearm bend, not a detached hand pose."
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                },
+                {
+                  "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+                  "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+                },
+                {
+                  "path": "results/nihang455-spear-arm/references/reference-18.3.jpg",
+                  "sha256": "45f260e70e98144289e1a4c560d493ddd6d48f860baa1c011d59835f92d56756"
+                }
+              ],
+              "excluded_authority": "No actor identity, photorealistic style, lighting or precise 3Dangle measurement.",
+              "governs": "Declared opening carry/plant mechanics only",
+              "id": "leader_reference429",
+              "observation": "Original450..501images inspected: compact spear carry then downward plant. No forward spear stretch at start. Wrist is small in frame, so no exact3Djoint-angle recovery.",
+              "origin": "director",
+              "provenance": "Director-supplied reference-b.mov; exact still timestamps extracted locally, no generated physical authority.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Whole-arm or wrist support is ambiguous in these controls or reference does not cover the proposed grip/phase.",
+          "status": "sufficient"
+        },
+        "command": {
+          "decision": "reuse_existing",
+          "reason": "Original450..505reference adequate: slower hand lowering beside hip/489ground strike, quicker rear/hoist.412agentfreeze was wrong; no exact3Dangle inference.",
+          "references": [
+            {
+              "coverage": {
+                "hoist": "Reference16.3..18.3raised spear; actual current314..367controls",
+                "plant": "M1exact303/305invariant",
+                "support": "Same fixed horse/current seat and hand source"
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                }
+              ],
+              "excluded_authority": "No unobserved rear construction, exact likeness, captions or arbitrary simulation qualification.",
+              "governs": "command",
+              "id": "mounted_performance429",
+              "observation": "Actual supplied plant\u2192raised spear through rear, paired with338qualified plant source. Current M2test asks whether retained recovery/attention already reads; no new reference deficit observed.",
+              "origin": "director",
+              "provenance": "Existing local Director/accepted source bound and inspected; no new provider.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Recipient inventory or visible proof exposes a missing reference/view, invalid old cache or unresolved owner.",
+          "status": "sufficient"
+        },
+        "grasp": {
+          "decision": "reuse_existing",
+          "reason": "Actual close physical power-grip reference plus source375native relaxed bend calibrate enclosing contact. Longitudinal-guide plate is historical negative for task fit. Actual target views still required.",
+          "references": [
+            {
+              "coverage": {
+                "enclosure": "Four curled fingers envelop shaft and thumb opposes them.",
+                "thumb": "Distinct thumb over index region, no fused or backward joint.",
+                "wrist": "Photo forearm angle is excluded; native-neutral is a control, not required zero deviation."
+              },
+              "evidence": [
+                {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                {
+                  "path": "results/grip475-enclosing/ANATOMICAL_FRAME.json",
+                  "sha256": "06bf20377753e132dc3f5478a131d9f179a270831ad9a6055d56d2e770ea0083"
+                }
+              ],
+              "excluded_authority": "No likeness/style/lighting, photograph pixels, exact arm pose or3Dangle copy.",
+              "governs": "grasp",
+              "id": "grip_detail474",
+              "observation": "Inspected physical gripping hand: shaft passes inside palm/finger channel, four curled fingers oppose distinct thumb; finger bases rather than extended tips supply load.",
+              "origin": "image_search",
+              "provenance": "https://www.modernhojoundo.com/",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Ambiguous anatomical side/contact cannot be resolved from these revealing source controls.",
+          "status": "sufficient"
+        },
+        "look": {
+          "decision": "reuse_existing",
+          "reason": "Original450..505reference adequate: slower hand lowering beside hip/489ground strike, quicker rear/hoist.412agentfreeze was wrong; no exact3Dangle inference.",
+          "references": [
+            {
+              "coverage": {
+                "cloth": "Reference gathered waist/chola/lap and supporting mount.",
+                "film": "Actual accepted Pashtun7.5s inspected in427; directional surface hierarchy, not identity/lighting.",
+                "head": "Actual8s/25s wrapped crown/beard and current comparison."
+              },
+              "evidence": [
+                {
+                  "path": "results/nihang427-audit/leader-reference-current.jpg",
+                  "sha256": "c85eeae5116e9676f1fcc8b2775da683040b3c713107e4a709a6df2f6bd21b84"
+                }
+              ],
+              "excluded_authority": "No unobserved rear construction, exact likeness, captions or arbitrary simulation qualification.",
+              "governs": "look",
+              "id": "leader_design429",
+              "observation": "{'head': 'Actual8s/25s wrapped crown/beard and current comparison.', 'cloth': 'Reference gathered waist/chola/lap and supporting mount.', 'film': 'Actual accepted Pashtun7.5s inspected in427; directional surface hierarchy, not identity/lighting.'}",
+              "origin": "accepted_asset",
+              "provenance": "Existing local Director/accepted source bound and inspected; no new provider.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Recipient inventory or visible proof exposes a missing reference/view, invalid old cache or unresolved owner.",
+          "status": "sufficient"
+        },
+        "ownership": {
+          "decision": "reuse_existing",
+          "reason": "Original450..505reference adequate: slower hand lowering beside hip/489ground strike, quicker rear/hoist.412agentfreeze was wrong; no exact3Dangle inference.",
+          "references": [
+            {
+              "coverage": {
+                "clock": "Current276..367 action, actual selected333 state and retained source hashes.",
+                "source": "Exact current source with accepted body/tail and existing coherent rig; fixed diagnostic will resolve current owner unknown."
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/factory-native/tail426-c329-tail-target/scene.blend",
+                  "sha256": "ec00536b22b80a272a95e94231f68f270992dd11052d9b406915f27ce2d35eaa"
+                }
+              ],
+              "excluded_authority": "No unobserved rear construction, exact likeness, captions or arbitrary simulation qualification.",
+              "governs": "ownership",
+              "id": "tail_accepted430",
+              "observation": "{'source': 'Exact current source with accepted body/tail and existing coherent rig; fixed diagnostic will resolve current owner unknown.', 'clock': 'Current276..367 action, actual selected333 state and retained source hashes.'}",
+              "origin": "accepted_asset",
+              "provenance": "Existing local Director/accepted source bound and inspected; no new provider.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Recipient inventory or visible proof exposes a missing reference/view, invalid old cache or unresolved owner.",
+          "status": "sufficient"
+        }
+      },
+      "scope": {
+        "id": "leader429",
+        "kind": "production",
+        "needs": [
+          {
+            "coverage": [
+              "source",
+              "clock"
+            ],
+            "critical": true,
+            "id": "ownership",
+            "purpose": "technical_validation",
+            "question": "Which actual controls/visible owners and caches does the current source use?"
+          },
+          {
+            "coverage": [
+              "plant",
+              "hoist",
+              "support"
+            ],
+            "critical": true,
+            "id": "command",
+            "purpose": "motion_mechanics",
+            "question": "How does a skilled mounted leader plant/recover/hoist and absorb the action?"
+          },
+          {
+            "coverage": [
+              "head",
+              "cloth",
+              "film"
+            ],
+            "critical": true,
+            "id": "look",
+            "purpose": "design",
+            "question": "What visible construction and same-film quality should this leader reach?"
+          },
+          {
+            "coverage": [
+              "enclosure",
+              "thumb",
+              "wrist"
+            ],
+            "critical": true,
+            "id": "grasp",
+            "purpose": "physical_form",
+            "question": "How must fingers and thumb oppose/enclose a cylindrical shaft with natural joints?"
+          },
+          {
+            "coverage": [
+              "whole_arm",
+              "grip",
+              "phase"
+            ],
+            "critical": true,
+            "id": "arm_support455",
+            "purpose": "physical_form",
+            "question": "What makes the raised commanding arm supported, with a bent elbow and intact grip?"
+          }
+        ],
+        "version": 1
+      },
+      "version": 1
+    },
+    "reference_mapping": {
+      "director_av": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ],
+      "flag455": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ],
+      "grasp_form475": [
+        "grasp"
+      ],
+      "leader": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ],
+      "ownership455": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ],
+      "preservation": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ]
+    }
+  }
+}

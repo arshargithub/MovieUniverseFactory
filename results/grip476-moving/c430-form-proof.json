@@ -1,0 +1,249 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual430303left/reverse/edge controls preserve exact reviewed thumb-up source; all3actual RGBcontrols match429. Static source-form only; moving source/cloth and complete action remain to be inspected.",
+  "comparison": "Actual paired303contact evidence and exact477thumb-up intent. Static source-form prerequisite only.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/grip476-c430-formGate/snapshot.json",
+      "sha256": "5947c19ef2f1a6acfa6bede1aa63d74efcdd76adb81d0f4431d04e5c6510c373"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/grip476-c430-formGate/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/grip476-c430-formGate/script-diagnostics.json",
+      "sha256": "d4b42b4b47ee7ae9cd40761cb502123f603be699a9f6623d3f58c355e5690414"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/grip476-c430-formGate/frame.png",
+      "sha256": "47de6725aa1fb66c6c64ad15adb1b757abb1c1e8b9f1d13791a4eda701fb1563"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/grip476-c430-formGate/frames.json",
+      "sha256": "da99cfddf840e5d0c8a078cd21ee2658a12047480d8741179784883438fe6e87"
+    },
+    "frame_303": {
+      "path": ".runtime/factory-native/grip476-c430-formGate/frame.png",
+      "sha256": "47de6725aa1fb66c6c64ad15adb1b757abb1c1e8b9f1d13791a4eda701fb1563"
+    },
+    "assessment": {
+      "path": "results/grip476-moving/FORM430_VISUAL_REVIEW.json",
+      "sha256": "afff77ddc38c061dbbc9330b74aace97a88d9424138c4f4425a99e4ee718c5d9"
+    }
+  },
+  "run_digest": "bf1ae984e516c1da5e4679232a08fa778f9e17107b601a7923d88c6fa4e2ecb8",
+  "proof_kinds397": [
+    "transport",
+    "target_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "grasp_form475"
+      ],
+      "feature": "leader-grasp-anatomy",
+      "proof_kind": "target_form",
+      "conditions": {
+        "scope": "Only unchanged303477thumb-up source form; no moving grip/full arm/cloth/whole leader/DirectorAVqualification.",
+        "native": {
+          "path": ".runtime/factory-native/grip476-c430-inspectField/scene.blend",
+          "sha256": "5ac9f4ff603125a961ed58562a5f36fad0061d592eef2920a214b7f19e70269f"
+        },
+        "profile": "Actual432left/reverse/edge303, physical enclosure reference plus exact477thumb-up intent.",
+        "pending": [
+          "Moving transfer/all-frame actual contacts/preservation",
+          "Current tied flag",
+          "All-phase revealing/film views",
+          "Director full-speed AV"
+        ]
+      },
+      "evidence": {
+        "grasp_enclosure": {
+          "binding": {
+            "path": ".runtime/factory-native/grip476-c430-formL/frame.png",
+            "sha256": "8b4087a84e991b0ac6471fee04bd2f6689e76f2e17125fe6219ddd4cf4d884fe"
+          },
+          "candidate_digest": "9d3943f27e228511646678e3d786c995cd2188e62589baf7066f51be298126d5",
+          "mode": "image",
+          "observation": "Actual left303shows four fingers wrapping the cylinder with a continuous palm/cuff. Shaft lies within the enclosing hand; no backwards-curled finger or open guide silhouette."
+        },
+        "grasp_thumb": {
+          "binding": {
+            "path": ".runtime/factory-native/grip476-c430-formGate/frame.png",
+            "sha256": "47de6725aa1fb66c6c64ad15adb1b757abb1c1e8b9f1d13791a4eda701fb1563"
+          },
+          "candidate_digest": "9d3943f27e228511646678e3d786c995cd2188e62589baf7066f51be298126d5",
+          "mode": "image",
+          "observation": "Actual reverse303shows thumb raised alongside shaft toward spearhead, distinct from the four curled fingers. Native thumb base-to-tip is42mm toward spearhead and index side55mm above pinky. No inverted hand or backward thumb silhouette in contextual left/reverse views."
+        },
+        "grasp_wrist": {
+          "binding": {
+            "path": ".runtime/factory-native/grip476-c430-formEdge/frame.png",
+            "sha256": "b61037da1a4b57c800ee6a0fa5967c7a12bab9a6b5f6de2f92948c351e24e120"
+          },
+          "candidate_digest": "9d3943f27e228511646678e3d786c995cd2188e62589baf7066f51be298126d5",
+          "mode": "image",
+          "observation": "Actual edge303and both contextual views retain connected supported wrist/cuff and low forearm torsion. No backward wrist hinge or the421gross sleeve twist. Thumb correction changed only thumb bones."
+        }
+      },
+      "contract_checks397": [
+        {
+          "id": "grasp_form475",
+          "status": "PASS",
+          "observation": "Actual430303left/reverse/edge controls preserve exact reviewed thumb-up source; all3actual RGBcontrols match429. Static source-form only; moving source/cloth and complete action remain to be inspected.",
+          "cells": [
+            {
+              "id": "enclosure",
+              "status": "PASS",
+              "evidence": [
+                "grasp_enclosure"
+              ],
+              "observation": "Actual left303shows four fingers wrapping the cylinder with a continuous palm/cuff. Shaft lies within the enclosing hand; no backwards-curled finger or open guide silhouette.",
+              "comparison463": {
+                "claim": "grasp475_enclosure",
+                "manifest": {
+                  "path": "results/grip476-moving/outcome426.json",
+                  "sha256": "741eb3d507cb5a8f8b4b19ec232313385628a7c2d3fb1eb9904541a75662da4f"
+                },
+                "reference_frame": 0,
+                "candidate_frame": 303,
+                "view": "leader_left_chain434",
+                "reference_source": {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                "reference_image": {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                "candidate_image": "grasp_enclosure",
+                "paired_image": {
+                  "path": "results/grip476-moving/c430-form/enclosure-pair.png",
+                  "sha256": "f920a77504ae07e5b32ed49c1b651a0726d8275200a2b39c50118d278872f707"
+                },
+                "candidate_sample": {
+                  "path": "results/grip476-moving/c430-form/enclosure-sample.json",
+                  "sha256": "f75eb2404ca52617d817a1c1041ea938473f1b8574690b27f31c520c08331684"
+                },
+                "observed": "Actual left303shows four fingers wrapping the cylinder with a continuous palm/cuff. Shaft lies within the enclosing hand; no backwards-curled finger or open guide silhouette.",
+                "largest_mismatch": "Photo uses a horizontal forearm and tightly clenched palm; native is lower beside hip and stylized. Different pose/surface is allowed, enclosing opposition is retained.",
+                "projection_limits": "Pole hides parts of pads in left view; reverse and isolated views were checked too. No force or volumetric self-contact simulation claim.",
+                "mismatch_status": "optional"
+              }
+            },
+            {
+              "id": "thumb",
+              "status": "PASS",
+              "evidence": [
+                "grasp_thumb"
+              ],
+              "observation": "Actual reverse303shows thumb raised alongside shaft toward spearhead, distinct from the four curled fingers. Native thumb base-to-tip is42mm toward spearhead and index side55mm above pinky. No inverted hand or backward thumb silhouette in contextual left/reverse views.",
+              "comparison463": {
+                "claim": "grasp475_thumb",
+                "manifest": {
+                  "path": "results/grip476-moving/outcome426.json",
+                  "sha256": "741eb3d507cb5a8f8b4b19ec232313385628a7c2d3fb1eb9904541a75662da4f"
+                },
+                "reference_frame": 0,
+                "candidate_frame": 303,
+                "view": "leader_left_chain434_reverse",
+                "reference_source": {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                "reference_image": {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                "candidate_image": "grasp_thumb",
+                "paired_image": {
+                  "path": "results/grip476-moving/c430-form/thumb-pair.png",
+                  "sha256": "9b179d64f0828d39faa7d9d929d0ff31982b8841f10674735d0a97ed12767a20"
+                },
+                "candidate_sample": {
+                  "path": "results/grip476-moving/c430-form/thumb-sample.json",
+                  "sha256": "992bce1945327446f896d24cdd538f2f5efebda1ff31787d792d33ad548a2df0"
+                },
+                "observed": "Actual reverse303shows thumb raised alongside shaft toward spearhead, distinct from the four curled fingers. Native thumb base-to-tip is42mm toward spearhead and index side55mm above pinky. No inverted hand or backward thumb silhouette in contextual left/reverse views.",
+                "largest_mismatch": "Physical photo governs general cylinder enclosure, its thumb curls over index; Director477instead specifies upward thumb. Distal thumb samples retain5.6mmclearance, so literal tip pressure is not qualified. At contextual/film framing there is no obvious floating thumb; four fingers/palm carry enclosing read.",
+                "projection_limits": "Contact pressure cannot be inferred from image. Isolated hand camera is hand-aligned, so screen-up differs from world-up; actual joint/world-axis annotation resolves it.",
+                "mismatch_status": "optional"
+              }
+            },
+            {
+              "id": "wrist",
+              "status": "PASS",
+              "evidence": [
+                "grasp_wrist"
+              ],
+              "observation": "Actual edge303and both contextual views retain connected supported wrist/cuff and low forearm torsion. No backward wrist hinge or the421gross sleeve twist. Thumb correction changed only thumb bones.",
+              "comparison463": {
+                "claim": "grasp475_wrist",
+                "manifest": {
+                  "path": "results/grip476-moving/outcome426.json",
+                  "sha256": "741eb3d507cb5a8f8b4b19ec232313385628a7c2d3fb1eb9904541a75662da4f"
+                },
+                "reference_frame": 0,
+                "candidate_frame": 303,
+                "view": "hand433_L_edge",
+                "reference_source": {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                "reference_image": {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                "candidate_image": "grasp_wrist",
+                "paired_image": {
+                  "path": "results/grip476-moving/c430-form/wrist-pair.png",
+                  "sha256": "749f1c75d27da1ee362a27ebdb78e2f80eb2f1237e8f7f378053e716b0795b44"
+                },
+                "candidate_sample": {
+                  "path": "results/grip476-moving/c430-form/wrist-sample.json",
+                  "sha256": "28dccffc05d2bfdad083eed6354b2d622631e141159faf667e754078c5d47d0a"
+                },
+                "observed": "Actual edge303and both contextual views retain connected supported wrist/cuff and low forearm torsion. No backward wrist hinge or the421gross sleeve twist. Thumb correction changed only thumb bones.",
+                "largest_mismatch": "Reference photo has another forearm/camera orientation. Broader inherited underarm garment opening remains outside contact proof and unaccepted.",
+                "projection_limits": "Hand-only edge view cannot by itself qualify the supporting arm; contextual left/reverse views were also inspected. No continuous performance claim.",
+                "mismatch_status": "optional"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Retain scoped actual static form; moving and broader leader unqualified."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "NOT_TESTED",
+      "observation": "Actual430303left/reverse/edge controls preserve exact reviewed thumb-up source; all3actual RGBcontrols match429. Static source-form only; moving source/cloth and complete action remain to be inspected."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual430303left/reverse/edge controls preserve exact reviewed thumb-up source; all3actual RGBcontrols match429. Static source-form only; moving source/cloth and complete action remain to be inspected."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual430303left/reverse/edge controls preserve exact reviewed thumb-up source; all3actual RGBcontrols match429. Static source-form only; moving source/cloth and complete action remain to be inspected."
+    },
+    "ownership455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual430303left/reverse/edge controls preserve exact reviewed thumb-up source; all3actual RGBcontrols match429. Static source-form only; moving source/cloth and complete action remain to be inspected."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual430303left/reverse/edge controls preserve exact reviewed thumb-up source; all3actual RGBcontrols match429. Static source-form only; moving source/cloth and complete action remain to be inspected."
+    },
+    "grasp_form475": {
+      "status": "PASS",
+      "observation": "Actual430303left/reverse/edge controls preserve exact reviewed thumb-up source; all3actual RGBcontrols match429. Static source-form only; moving source/cloth and complete action remain to be inspected."
+    }
+  }
+}

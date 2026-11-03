@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/grip476-moving/media/final/close-clean.mp4",
+    "sha256": "0f29aadc28d5af7a404a83e21decde2c7f1a17233f33d96eb50d234d4a7b19fe"
+  },
+  "frame_map": {
+    "path": "results/grip476-moving/media/final/close-map.json",
+    "sha256": "d3193d791920a3b9fdb814b1b2fa67884becc326084194b6658dcc6443f12dea"
+  },
+  "candidate": {
+    "path": "results/grip476-moving/media/final/close-numbered.mp4",
+    "sha256": "be1ad32280ed74fe5f3a2527b45c9a5e95aed2b2be3503364724e52c28ab04b1"
+  },
+  "clip_id": "Spear grip close",
+  "revision": "c430",
+  "status": "AV PENDING",
+  "fps": "24",
+  "frame_count": 116,
+  "picture_size": [
+    432,
+    432
+  ],
+  "gutter_pixels": 64,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 115,
+      "offset": 276,
+      "source_id": ".runtime/factory-native/grip476-c433-sourceRender/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "label_inspection": [
+    {
+      "path": "results/grip476-moving/media/final/close-label-0.png",
+      "sha256": "82250368dd0240f96b5b925f6526d9c00da4f377efc457807f414896b64f6f17"
+    },
+    {
+      "path": "results/grip476-moving/media/final/close-label-58.png",
+      "sha256": "87a0b75f386a6ff6d6523dbcea3713034dcee1637dc6617b629c221387a2f4d8"
+    },
+    {
+      "path": "results/grip476-moving/media/final/close-label-115.png",
+      "sha256": "ecaaac50b281bf024ddff4260756b37e1fbf6ed681a620602f21048cae796204"
+    }
+  ],
+  "inspection_scope": "Actual encoded0/58/115labels inspected: source276/334/391at24fps; full picture unobscured by gutter, titles legible. Comparison also prints original450/522/593at matching elapsed speed. No direct motion/audio approval."
+}

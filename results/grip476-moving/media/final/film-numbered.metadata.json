@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/grip476-moving/media/final/film-clean.mp4",
+    "sha256": "9cc7b79c659705009e89f77783341a00cbe639af76c02bc0b0082b972862f843"
+  },
+  "frame_map": {
+    "path": "results/grip476-moving/media/final/film-map.json",
+    "sha256": "b7454eda3c149c1daef87d698a1c9a3457e330330a512ca3df3b82d7ff32c832"
+  },
+  "candidate": {
+    "path": "results/grip476-moving/media/final/film-numbered.mp4",
+    "sha256": "531a37505530d34bc776f0aa14cb943d72f5069a0bc6ee07a7a8f73b297aa644"
+  },
+  "clip_id": "Nihang film",
+  "revision": "c430",
+  "status": "AV PENDING",
+  "fps": "24",
+  "frame_count": 116,
+  "picture_size": [
+    432,
+    768
+  ],
+  "gutter_pixels": 64,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 115,
+      "offset": 276,
+      "source_id": ".runtime/factory-native/grip476-c432-sourceRender/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "label_inspection": [
+    {
+      "path": "results/grip476-moving/media/final/film-label-01.png",
+      "sha256": "f6277512c242ab08d9b1b6f1aea3c099c920bc67aa4f64d38f13653e48fa25b9"
+    },
+    {
+      "path": "results/grip476-moving/media/final/film-label-02.png",
+      "sha256": "85ef10140d7e64a09cdc89867543974a495f1d3eaf8faf472c5d0974bec29505"
+    },
+    {
+      "path": "results/grip476-moving/media/final/film-label-03.png",
+      "sha256": "0800e46c31a1d35a59c0e7de36da7b5e86cbc7734b62a59f80da66a20cfcb97a"
+    }
+  ],
+  "inspection_scope": "Actual decoded frames0/58/115show source276/334/391at24fps; short title and all clocks legible, gutter outside complete432x768picture. Audio technical copy/decode only, no listening approval."
+}

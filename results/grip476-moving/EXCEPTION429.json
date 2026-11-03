@@ -1,0 +1,53 @@
+{
+  "decision": "approve_governance_exception",
+  "task": "sikh335-supporting-appearance",
+  "human_source": {
+    "path": "results/grip476-moving/DIRECTOR.md",
+    "sha256": "cdeab86e93af0b12b9a1b6a0de42bf5873e80509571257e8060d156f4f8c781d"
+  },
+  "assignment": {
+    "node": "leader-finish429",
+    "limit": 6,
+    "acknowledges_retirement": true,
+    "operations": [
+      "construction",
+      "native_transport",
+      "key_pose_render",
+      "motion_preview",
+      "review"
+    ],
+    "recipes": [
+      "1ffe4beeb916d033e4bf33fcf16091e2b4c0d151c22cf6c24ac665d2f344cfc1",
+      "e68ee204675748212f7bd91333794f6c6eb7009590ac6f710f943dc5df3f9381",
+      "4e84895a7f5277469b00460b13b1f1d8b70c26acb8dfaa53d275555daf544c76",
+      "43ab6867ff6d5cd7420dd281e3bd343506af9ec29dcf8a443ae647d353728e29",
+      "4c4fea95aa08bb7f15e9b54cea1f4161b8abdad1080a799336a8cd7d48f4116d",
+      "b836b4b063a7723668f15ec15dfa29298fd75d8359633e94a5d91e5a149cf1ce",
+      "c6e725c9c06a577b02446710a53ec9c6b44635614403c5936873e383ea698dd4",
+      "be0c2826025237e17b30e802167c7fee3e4db78db93e10be16b45642422f8701"
+    ],
+    "new_variants": false,
+    "renew_automatically": false,
+    "scope": "Same476grant; four slots425..428spent, six429..434remain. One measured low-side carry/drop correction and contact/cloth proofs.",
+    "expiry": "At434or scope completion; no automatic renewal.",
+    "evidence": {
+      "authority": {
+        "path": "results/grip476-moving/DIRECTOR.md",
+        "sha256": "cdeab86e93af0b12b9a1b6a0de42bf5873e80509571257e8060d156f4f8c781d"
+      },
+      "thumb_up": {
+        "path": "results/grip476-moving/THUMB_UP.md",
+        "sha256": "b7e83d9cefa85b09baa132a1f139d7042f1552544b2a035054040cbf3e086ea0"
+      },
+      "method": {
+        "path": "results/grip476-moving/CARRY479.md",
+        "sha256": "8908f33dcf9af68e26f5b58bc399eb26b1a1af98673035bb3573e6438cc712e8"
+      },
+      "failure": {
+        "path": "results/grip476-moving/MOVING428_REVIEW.json",
+        "sha256": "2d460bf218184c6c5c952df83c5d2bdb837e15464bf2b4243467ef31be14af65"
+      }
+    },
+    "reason": "Exact existing remainder; no new cycle allowance or guard/profile change."
+  }
+}

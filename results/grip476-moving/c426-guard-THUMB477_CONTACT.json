@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "guard": "THUMB477_CONTACT",
+  "definition": {
+    "shaft_penetration": 0.003,
+    "shaft_pad_gap": 0.008,
+    "thumb_down": 0,
+    "bone_overlap": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_thumb477.py",
+    "sha256": "9894f758715139073aa1d8ad0e5656cbfdaa869cbf6ac69fd97d9ddb2bbf421d"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "35e161b3f42942d90e72b96e971b8f26efaa91e8edb70e3b2f73a203e272243a"
+  },
+  "tests": {
+    "path": "results/grip476-moving/tests426.log",
+    "sha256": "89167ec9d022cef0071e7abcf3797eeda3146d9de45b31d2cd46f3883b43cee8"
+  },
+  "checks": {
+    "closed_payload": true,
+    "thumb_only": true,
+    "exact_segment_lengths": true,
+    "actual_skin_contact": true,
+    "no_self_volume_claim": true
+  },
+  "scope": "Reviewed code and focused tests, not art or motion."
+}

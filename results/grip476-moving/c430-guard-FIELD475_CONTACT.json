@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "guard": "FIELD475_CONTACT",
+  "definition": {
+    "shaft_penetration": 0.003,
+    "hand_horse_inside": 0,
+    "ground_penetration": 0.003,
+    "wrist_bend": 1.05,
+    "thumb_down": 0,
+    "index_down": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip475_field.py",
+    "sha256": "1ef5de3f13b9b260605bf8b6542f09d72a4d09bbab4633128202b4de3002b87e"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "35e161b3f42942d90e72b96e971b8f26efaa91e8edb70e3b2f73a203e272243a"
+  },
+  "tests": {
+    "path": "results/grip476-moving/tests429.log",
+    "sha256": "8df57c9b381a420da960c470cf26ad622e051d953d79e4b18b5cd1c994502f14"
+  },
+  "checks": {
+    "source_guard_retained": true,
+    "thumb_and_contact_veto_retained": true,
+    "exact_late_interface_unit_control": true,
+    "closed_review_view_range": true
+  },
+  "scope": "Code review and unit controls only; actual geometry/images/performance not passed."
+}

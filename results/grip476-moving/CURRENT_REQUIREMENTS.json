@@ -1,0 +1,266 @@
+{
+  "brief": {
+    "path": "results/grip476-moving/c433-brief.json",
+    "sha256": "821ec9c2abac879d9d48f232acd6531a8f038295a960f428cb83c51adf9e0145"
+  },
+  "authority": {
+    "path": "results/grip476-moving/DIRECTOR.md",
+    "sha256": "cdeab86e93af0b12b9a1b6a0de42bf5873e80509571257e8060d156f4f8c781d"
+  },
+  "thumb_up": {
+    "path": "results/grip476-moving/THUMB_UP.md",
+    "sha256": "b7e83d9cefa85b09baa132a1f139d7042f1552544b2a035054040cbf3e086ea0"
+  },
+  "work_unit": {
+    "allowed_domains": [
+      "Read-only review derivatives and diagnostic cameras; source animation/geometry/material/world unchanged"
+    ],
+    "appearance_proof": {
+      "interfaces": [
+        "Actual enclosing hand/shaft/wrist/cuff",
+        "Source horse/right/reins",
+        "No stale flag qualified"
+      ],
+      "motion_source": {
+        "path": ".runtime/factory-native/grip476-c426-thumb/scene.blend",
+        "sha256": "9a506483a6a14533e62936e4a0b74a128b21d75adcd4c3bf601538996e2f3432"
+      },
+      "poses": [
+        276,
+        280,
+        289,
+        296,
+        303,
+        310,
+        318,
+        324,
+        333,
+        350,
+        367,
+        391
+      ],
+      "views": [
+        "leader_left_chain434",
+        "leader_left_chain434_reverse",
+        "leader_fullrear455"
+      ]
+    },
+    "boundaries": [
+      {
+        "consumer": "Whole left arm/grasp source then temporal transfer; both local hand forms preserved.",
+        "id": "grasp",
+        "state": [
+          "pose",
+          "velocity",
+          "contacts"
+        ]
+      },
+      {
+        "consumer": "Torso/shoulders/right support and accepted horse remain fixed; pole/flag must be explicitly revalidated if changed.",
+        "id": "body",
+        "state": [
+          "pose",
+          "velocity",
+          "contacts"
+        ]
+      },
+      {
+        "consumer": "Accepted horse/tail/camera/music unchanged.",
+        "id": "protected",
+        "state": [
+          "pose",
+          "velocity",
+          "contacts"
+        ]
+      }
+    ],
+    "calibration": {
+      "hand431": {
+        "observation": "Director431rejects exactimage. It remains negative, not agent-revalidated from same silhouette.",
+        "verdict": "FAIL"
+      },
+      "leader427": {
+        "observation": "Actual427comparison fails integrated appearance despite current facial detail; no texture-only fix or automatic control proof can close it.",
+        "verdict": "FAIL"
+      }
+    },
+    "causal_experiment": {
+      "discriminator": "Read-only save/reopen current430native, render first16frames with exact matching camera/source maps; then remaining contiguous116frames at24fps. No motion PASS from decode or frames.",
+      "evidence": [
+        {
+          "path": "results/grip476-moving/DIRECTOR.md",
+          "sha256": "cdeab86e93af0b12b9a1b6a0de42bf5873e80509571257e8060d156f4f8c781d"
+        },
+        {
+          "path": "results/grip476-moving/MOVING430_REVIEW.json",
+          "sha256": "ffb6621639e4797b7911e22c1fdee24b9a1a31f6ba3a4e08f95810dcd5bde0ae"
+        }
+      ],
+      "failed_alternatives": [
+        "355clearance-only open claw",
+        "Retaining failed thumb base while adjusting thumb IP",
+        "366spear-template thumb aperture and generic left-chain evidence",
+        "Fixed wrist leaves62.32mmapexpenetration",
+        "391arm-chain views do not expose whole pennant; no flag art credit claimed."
+      ],
+      "failure_prediction": "A previously unseen hand/arm/shaft/cache defect may be revealed between peeks; do not hand off a predictable image-visible failure.",
+      "failure_response": "Preserve failure, repair only causal scoped source if needed within remaining476grant; no retiming or silent waiver.",
+      "hypothesis": "Freeze the actual transferred candidate only after inspected side-drop, grip, wrist, forearm, original flag and all-frame preservation/contact checks have no known in-scope image blocker. Produce two serial read-only rendering units: the unchanged film camera276..391at24fps, then existing reverse arm camera at24fps using the bounded named Eevee review profile. Keep actual source identities/frame maps and matched303camera control against the previous Cycles view. Director456alreadyqualified276as the standing start;252..275is diagnostic pre-roll with a retained source boundary failure and must not enter Director playback. Keep all140source-frame mechanical tests and private boundary controls, but no new acceptance of that pre-roll. No scene animation/material/lighting/wardrobe edits, optical retiming or interpolation. Eight chunks of at most16frames per view avoid oversized per-stage packets and keep one native worker. Then assemble source-paired original reference30fps, with exact source time/frame gutters and no claim that still/technical review proves full-speed fluidity. Actual original video is mechanics authority only, not actor likeness/lighting. Director judges timing, naturalness and audiovisual integration. Preserve original soundtrack for the normal-speed film derivative where it can be mapped exactly; silent mechanics comparison must be labelled. Existing costume opening, whole leader identity/clothing/horse appearance and other arm acting remain unaccepted outside these moving-grip/side-drop claims. No provider, spending, uploads, model change, new allowance or production acceptance. At completion retain unused476slots; do not burn them for polish.",
+      "method_family": "leader-finish429",
+      "success_prediction": "The actual thumb-up enclosing spear grasp remains credible through low side drop, ground strike and rear/hoist entry with supported wrist/forearm, responsive elbow, no contact slip or accepted-domain regression.",
+      "unknown": "Does the exact native candidate retain credible grip/drop throughout sampled and contiguous picture, with full-speed motion reserved for Director?"
+    },
+    "cycle_window": [
+      433,
+      434
+    ],
+    "dependencies": [
+      {
+        "binding": {
+          "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+          "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44"
+        },
+        "disposition": "preserve",
+        "id": "motion80",
+        "interfaces": [
+          "pose",
+          "contacts",
+          "rearing timing"
+        ],
+        "reason": "Director-approved action is fixed."
+      },
+      {
+        "binding": {
+          "path": ".runtime/factory-native/tail426-c329-tail-target/scene.blend",
+          "sha256": "ec00536b22b80a272a95e94231f68f270992dd11052d9b406915f27ce2d35eaa"
+        },
+        "disposition": "preserve",
+        "id": "tail430",
+        "interfaces": [
+          "tail",
+          "horse source"
+        ],
+        "reason": "Director430tail accepted only in this use; no changes during leader campaign."
+      },
+      {
+        "binding": {
+          "path": ".runtime/factory-native/leader429-c332-entry_inspect/scene.blend",
+          "sha256": "8a9bdb34b5a402ea70c7a15bdae879019bc5583d4acf922ddb32d91bbc5be227"
+        },
+        "disposition": "preserve",
+        "id": "Entry0",
+        "interfaces": [
+          "actual actor source",
+          "hand/pole/garment ownership"
+        ],
+        "reason": "Canonical actual332source transport, not a guess from old component reports."
+      }
+    ],
+    "discipline": "appearance",
+    "edit_kinds": [
+      "mounted_grip475_field"
+    ],
+    "frozen_domains": [
+      "Horse body/rig/rearing/tail, right arm/reins, torso/head/identity, camera/world/audio and original action clock",
+      "Accepted masters and original source files"
+    ],
+    "id": "grip476_native_speed_close",
+    "negative_controls": [
+      {
+        "binding": {
+          "path": "results/nihang427-audit/leader-reference-current.jpg",
+          "sha256": "c85eeae5116e9676f1fcc8b2775da683040b3c713107e4a709a6df2f6bd21b84"
+        },
+        "expected": "FAIL",
+        "failure": "Cap-like crown, slab sash/lap and simplified mounted presence cannot qualify final leader.",
+        "id": "leader427"
+      },
+      {
+        "binding": {
+          "path": "results/nihang429-leader/m3-source-right340.jpg",
+          "sha256": "551b13540e1f8c795df973cb32605795b488d6bed24d5fcf9e648223f11ba029"
+        },
+        "expected": "FAIL",
+        "failure": "Director-rejected backward rein curl, despite prior visual PASS.",
+        "id": "hand431"
+      }
+    ],
+    "operations": [
+      "nihang_save",
+      "nihang_frames"
+    ],
+    "phase": "performance",
+    "positive_criteria": [
+      {
+        "comparison": "Original reference governs action;477governs thumb-up and actual426target governs contact form. All-phase left/reverse/film plus all-frame native/skin controls.",
+        "failure": "Downward thumb, twisted wrist/sleeve, fixed shelf, contact slip, forward reach, abrupt phase snap or frozen-domain change.",
+        "id": "leader",
+        "reference_feature": "Credible thumb-up enclosing grasp throughout slower side drop/strike then faster rear/hoist, with natural supporting wrist/elbow/forearm."
+      }
+    ],
+    "primary_outcome": "The actual thumb-up enclosing spear grasp remains credible through low side drop, ground strike and rear/hoist entry with supported wrist/forearm, responsive elbow, no contact slip or accepted-domain regression.",
+    "reference": "grip_detail474",
+    "scope_challenge": {
+      "counterexample": "Mechanically valid140-frame contact and static targets can still move robotically; human AVjudgment remains pending.",
+      "evidence": [
+        {
+          "path": "results/grip476-moving/DIRECTOR.md",
+          "sha256": "cdeab86e93af0b12b9a1b6a0de42bf5873e80509571257e8060d156f4f8c781d"
+        },
+        {
+          "path": "results/grip476-moving/MOVING430_REVIEW.json",
+          "sha256": "ffb6621639e4797b7911e22c1fdee24b9a1a31f6ba3a4e08f95810dcd5bde0ae"
+        }
+      ],
+      "observation": "Static and phase native evidence exists; full-speed AV remains unjudged. Render only, no additional hand or arm variants.",
+      "status": "PASS"
+    },
+    "scope_decision": {
+      "allowance_binding": {
+        "path": "results/grip476-moving/DIRECTOR.md",
+        "sha256": "cdeab86e93af0b12b9a1b6a0de42bf5873e80509571257e8060d156f4f8c781d"
+      },
+      "considered_outcomes": [
+        {
+          "criterion": "The actual thumb-up enclosing spear grasp remains credible through low side drop, ground strike and rear/hoist entry with supported wrist/forearm, responsive elbow, no contact slip or accepted-domain regression.",
+          "disposition": "current",
+          "id": "moving_grasp477",
+          "reason": "Consumes corrected thumb-up source through whole contact action"
+        },
+        {
+          "criterion": "Actual retained thumb-up source form",
+          "disposition": "coupled",
+          "id": "source_gate477",
+          "reason": "Required typed dependency for this field transfer"
+        }
+      ],
+      "coupled_context": "Arm, local whole grip and shaft station form one contact system. Pole path/flag can remain fixed only if reach allows.",
+      "current_child": "moving_grasp477",
+      "decision": "merge",
+      "independent_judgment": "The actual thumb-up enclosing spear grasp remains credible through low side drop, ground strike and rear/hoist entry with supported wrist/forearm, responsive elbow, no contact slip or accepted-domain regression.",
+      "integration_proof": "Complete rear with incorporated hands/arm, not only grip closeup.",
+      "parent_task": "sikh335-supporting-appearance",
+      "rationale": "Rigid hand/shaft and natural arm support are inseparable moving-contact outcome. Source-form proof is an enforced prerequisite inside this one native-parent chain, not a second new artistic objective.",
+      "worst_proof": "Inspect full field first. If admissible, actual303contact-form gate precedes transfer; then inspect252/275/289/296/303/310/318/324/333/350/367/391 in left, reverse and film before full normal-speed movie."
+    },
+    "task": "sikh335-supporting-appearance",
+    "version": 2
+  },
+  "protected": [
+    "Accepted80horse rear/body",
+    "Accepted430tail426",
+    "Provisional425camera and existing audio",
+    "All original tasks/counters/failures/retirements"
+  ],
+  "phase_scope": {
+    "unit": "grip476_native_speed_close",
+    "phase": "performance",
+    "outcome": "The actual thumb-up enclosing spear grasp remains credible through low side drop, ground strike and rear/hoist entry with supported wrist/forearm, responsive elbow, no contact slip or accepted-domain regression.",
+    "claims": [
+      "spear_plant",
+      "grasp475_enclosure",
+      "grasp475_thumb",
+      "grasp475_wrist"
+    ]
+  }
+}

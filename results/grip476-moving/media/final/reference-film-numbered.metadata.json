@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/grip476-moving/media/final/reference-film-clean.mp4",
+    "sha256": "a9b58812b686a4fc175e0f5720f8c6200617c79e55f8fbc6c382dda02042f329"
+  },
+  "frame_map": {
+    "path": "results/grip476-moving/media/final/reference-film-map.json",
+    "sha256": "65c0f547aa204683e942a238b87fb47c79367ab66a8379d6794a6cfac153febf"
+  },
+  "candidate": {
+    "path": "results/grip476-moving/media/final/reference-film-numbered.mp4",
+    "sha256": "db25b54f9234aa042b08779923124909a99000c1f1ae9b7aeb1519c382fd84aa"
+  },
+  "clip_id": "Current left / Reference right",
+  "revision": "c430",
+  "status": "AV PENDING",
+  "fps": "24",
+  "frame_count": 116,
+  "picture_size": [
+    864,
+    768
+  ],
+  "gutter_pixels": 100,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 115,
+      "offset": 276,
+      "source_id": ".runtime/factory-native/grip476-c432-sourceRender/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "label_inspection": [
+    {
+      "path": "results/grip476-moving/media/final/reference-film-label-0.png",
+      "sha256": "35939bbff664dc39e14c718ffb6d2d0282511fbe85ab6aa8e3cc297c1aef1bdb"
+    },
+    {
+      "path": "results/grip476-moving/media/final/reference-film-label-58.png",
+      "sha256": "6947e0655a6dc65a479eb9d4dd8a57a7dd05307416ad179db67be539bb66ae9a"
+    },
+    {
+      "path": "results/grip476-moving/media/final/reference-film-label-115.png",
+      "sha256": "c01f2dd075ea6e576d4ad5d4836701771a3238a0ae52315a020a10e1f62325c0"
+    }
+  ],
+  "inspection_scope": "Actual encoded0/58/115labels inspected: source276/334/391at24fps; full picture unobscured by gutter, titles legible. Comparison also prints original450/522/593at matching elapsed speed. No direct motion/audio approval."
+}

@@ -1,0 +1,48 @@
+{
+  "status": "STATIC_TARGET_RETAINED",
+  "observation": "Actual429unchanged303form inspected in reverse/edge and contextual left. Exact RGB equality to428source controls in all3views, plus exact late303..391decoded field. Only initial carry changes; no moving/whole-leader/AVqualification.",
+  "cells": {
+    "enclosure": {
+      "status": "PASS",
+      "observation": "Actual left303shows four fingers wrapping the cylinder with a continuous palm/cuff. Shaft lies within the enclosing hand; no backwards-curled finger or open guide silhouette.",
+      "largest_mismatch": "Photo uses a horizontal forearm and tightly clenched palm; native is lower beside hip and stylized. Different pose/surface is allowed, enclosing opposition is retained.",
+      "projection_limits": "Pole hides parts of pads in left view; reverse and isolated views were checked too. No force or volumetric self-contact simulation claim.",
+      "mismatch_status": "optional"
+    },
+    "thumb": {
+      "status": "PASS",
+      "observation": "Actual reverse303shows thumb raised alongside shaft toward spearhead, distinct from the four curled fingers. Native thumb base-to-tip is42mm toward spearhead and index side55mm above pinky. No inverted hand or backward thumb silhouette in contextual left/reverse views.",
+      "largest_mismatch": "Physical photo governs general cylinder enclosure, its thumb curls over index; Director477instead specifies upward thumb. Distal thumb samples retain5.6mmclearance, so literal tip pressure is not qualified. At contextual/film framing there is no obvious floating thumb; four fingers/palm carry enclosing read.",
+      "projection_limits": "Contact pressure cannot be inferred from image. Isolated hand camera is hand-aligned, so screen-up differs from world-up; actual joint/world-axis annotation resolves it.",
+      "mismatch_status": "optional"
+    },
+    "wrist": {
+      "status": "PASS",
+      "observation": "Actual edge303and both contextual views retain connected supported wrist/cuff and low forearm torsion. No backward wrist hinge or the421gross sleeve twist. Thumb correction changed only thumb bones.",
+      "largest_mismatch": "Reference photo has another forearm/camera orientation. Broader inherited underarm garment opening remains outside contact proof and unaccepted.",
+      "projection_limits": "Hand-only edge view cannot by itself qualify the supporting arm; contextual left/reverse views were also inspected. No continuous performance claim.",
+      "mismatch_status": "optional"
+    }
+  },
+  "evidence": {
+    "enclosure": {
+      "path": ".runtime/factory-native/grip476-c429-formL/frame.png",
+      "sha256": "bee8cdea88b045da3452f17471753877de42302824623309094e770f02ff100f"
+    },
+    "thumb": {
+      "path": ".runtime/factory-native/grip476-c429-formGate/frame.png",
+      "sha256": "593e1ce95e5f2b2fd8f4b578f514cc6295d6c6407f0ebbd2dbbaf53d4077c80a"
+    },
+    "wrist": {
+      "path": ".runtime/factory-native/grip476-c429-formEdge/frame.png",
+      "sha256": "48e56de36f143b755d646a093ee53ef29cfcecb24fda596f57214a71f41c96b7"
+    }
+  },
+  "pixel_controls": {
+    "enclosure": "Actual exact RGBmatch to428reviewed control, same camera303.",
+    "thumb": "Actual exact RGBmatch to428reviewed control, same camera303.",
+    "wrist": "Actual exact RGBmatch to428reviewed control, same camera303."
+  },
+  "motion": "NOT_RUN / Director AVpending",
+  "whole_leader": "NOT_QUALIFIED"
+}
