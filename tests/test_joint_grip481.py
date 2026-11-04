@@ -51,3 +51,14 @@ def test_shaft_seed_uses_bounded_actual_surface_cavity():
  ang=np.linspace(0,2*np.pi,32,endpoint=False);ring=np.column_stack([.02*np.cos(ang),.02*np.sin(ang),np.zeros(len(ang))]);s=shaft_seed({'2':ring},[0,0,1],[0,0,0],[1,0,0],[0,1,0],.018)
  assert s['maximum_penetration']<.0021
  assert abs(s['long_mm'])<=2 and abs(s['palm_mm'])<=2
+
+
+def test_grip482_revealing_cameras_cannot_change_source_form_pose():
+ from movie_factory.adapters.blender import nihang_control as c
+ import pytest
+ for v in c.GRIP482_VIEWS:
+  q=dict(operation='nihang_frames',frame=276,frames=[276],view=v,width=1000,height=1000,samples=16);c.validate(q);c.source_form_use(276,q)
+  with pytest.raises(ValueError):c.validate(dict(q,frame=277,frames=[277]))
+  with pytest.raises(ValueError):c.source_form_use(276,dict(q,frames=[277]))
+  spec=c.grip482_camera_spec(v);assert spec['ortho_scale']==.18 and spec['fill_watts']==15
+ with pytest.raises(ValueError):c.grip482_camera_spec('arbitrary')
