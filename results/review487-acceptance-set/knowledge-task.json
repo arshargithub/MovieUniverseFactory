@@ -1,0 +1,25 @@
+{
+  "id": "review487-acceptance-set",
+  "operation": "knowledge",
+  "entities": [
+    "knowledge"
+  ],
+  "query": "acceptance calibration source rights human ground truth stylized hand anatomy evidence visibility duplicate controls holdout leakage",
+  "intent": "Curate source-backed rendered-hand positive candidates and retained negative/occlusion controls; labels remain pending Director judgment; no live reviewer or native edits.",
+  "phase": "execution",
+  "inputs": {
+    "AGENTS.md": "a16be30336a99ed5f221e2232e717534ffb13529910cf7afab78ac5b3f42543c",
+    "docs/knowledge/OUTPUT_REVIEW_485.md": "8ed31d257b47ab90846e4609034a38ed2e021b549de280314876e9d5d083c74d",
+    "docs/engineering-intelligence/STAGE_MODEL_ROUTING.md": "5915d56c14961e2a55c80c83ad368393c39b73b11fdfe1929eca4203244b67e0",
+    "results/review485-boundary/REPORT.md": "c54b865283aa45255282b2ea22e388caf33227c2b87b645d72ff4d20f54b7f0b",
+    "results/review486-astra-diagnostic/REPORT.md": "b1cd120ff1cb420d1388efa13e33860720d0b09c0e5f37f44de48f3592d1c736",
+    "results/review486-astra-diagnostic/assessment.json": "58c45043e596264cac5f7f093a5dbc366cfc5de84491242a5ebea06f6e5ec037",
+    "results/review487-acceptance-set/DIRECTOR487.md": "48a7cfadae3f208f16173feade1abaa9531d26e33d83d7d8ae05e7387b32ecb5",
+    "results/review487-acceptance-set/STRATEGY.md": "4688567e17f26339f4b034d4f5d2498a2b53cadeb5eb0cdbc1710b8971b72d71"
+  },
+  "open_decisions": [],
+  "execution_authority": {
+    "source": "results/review487-acceptance-set/DIRECTOR487.md",
+    "scope": "Calibration research and evidence preparation; no model call, artist grant or production qualification"
+  }
+}

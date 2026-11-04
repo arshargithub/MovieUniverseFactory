@@ -1,0 +1,35 @@
+{
+  "scope": "Curator decisions, not Director art acceptance or legal ownership certification. Only public source previews/metadata, no models downloaded.",
+  "excluded": [
+    {
+      "family": "wingit",
+      "reason": "Adult-human domain mismatch: three fingers plus thumb; robot/cartoony contour. Published polish does not confer anatomy applicability."
+    },
+    {
+      "family": "fuze",
+      "reason": "Free human-authored low-poly pose pack; useful context, but absent prop contact, coarse detail and extended thumbs do not satisfy the macro spear-grip acceptance target. All animation frames one family."
+    },
+    {
+      "family": "sintel",
+      "reason": "Inspected published stills mostly have small, gloved, open or hidden hands; no same-film-like macro enclosed grip established."
+    },
+    {
+      "family": "soda",
+      "reason": "Noncommercial licence and visually questionable finger form; excluded from commercial calibration manifest and future payload."
+    },
+    {
+      "family": "poliko",
+      "reason": "Phone pinch, not enclosing cylindrical grasp; insufficient target-critical form."
+    },
+    {
+      "family": "lito",
+      "reason": "Extremely blocky open hand; outside film/domain and wrong grasp."
+    }
+  ],
+  "admitted_candidate_families": [
+    "source-lincoln",
+    "source-artist",
+    "source-racket"
+  ],
+  "remaining_gap": "No accepted same-film macro grip or intended/revealing paired positive; no complete visible enclosure/wrist positive."
+}

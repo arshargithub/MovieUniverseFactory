@@ -1,0 +1,178 @@
+{
+  "packet_digest": "7d066b01760f9ae6c06c5b15c4c90221e8a8303ccd8ffb950a1607d4c774c014",
+  "scope": "Curation/process/technical review only, not an artistic asset or reviewer qualification.",
+  "checks": [
+    {
+      "id": "reuse_envelope",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Separated useful source reference from qualified donor reuse; no meshes downloaded or adapted.",
+      "observation": "No accepted same-film macro grip; public scan previews only.",
+      "evidence": [
+        {
+          "path": "results/review487-acceptance-set/source-screening.json",
+          "sha256": "015cc105eb944b7e9396927ffd7f80079e040b5fa894830d92d645a6ccd470b7"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Limited487to curation, code/tests and display; new examples await actual Director labels.",
+      "observation": "No model/native call, upload, spending, installation or artistic authority inferred.",
+      "evidence": [
+        {
+          "path": "results/review487-acceptance-set/DIRECTOR487.md",
+          "sha256": "48a7cfadae3f208f16173feade1abaa9531d26e33d83d7d8ae05e7387b32ecb5"
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Tested earliest source suitability and stopped broad search rather than manufacture a positive.",
+      "observation": "Concrete3family review delivered; missing full acceptance domain remains explicit.",
+      "evidence": [
+        {
+          "path": "results/review487-acceptance-set/REPORT.md",
+          "sha256": "2b2e05818860a269e3e7582d1601f319c066b4c17a5078d5f142cd4de05c140a"
+        }
+      ]
+    },
+    {
+      "id": "visual_gate",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Inspected source images directly, scoped claims to visible anatomy and retained rejected/occluded controls.",
+      "observation": "No wrist/hidden contact PASS from cut-off/hidden surfaces; browser preview NOT_RUN after security rejection.",
+      "evidence": [
+        {
+          "path": "results/review487-acceptance-set/manifest.json",
+          "sha256": "5f3671d3e91cbe7d776160d3ace7f2f8e4f38732430f3fa18139ae04bcca07e9"
+        }
+      ]
+    },
+    {
+      "id": "anticipation",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Sought source/domain/visibility/label-leakage counterexamples before an inference test.",
+      "observation": "Robot hands, gloves, weak scans, noncommercial assets and unrelated poses excluded as full positives.",
+      "evidence": [
+        {
+          "path": "results/review487-acceptance-set/source-screening.json",
+          "sha256": "015cc105eb944b7e9396927ffd7f80079e040b5fa894830d92d645a6ccd470b7"
+        }
+      ]
+    },
+    {
+      "id": "stopping",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Stopped at bound curation and actual human-label gate, with no new reviewer or anatomy cycles.",
+      "observation": "Profile remains UNQUALIFIED; pending labels block blind packet generation.",
+      "evidence": [
+        {
+          "path": "results/review487-acceptance-set/blind-packet-blocked.json",
+          "sha256": "207217a7dd2e409ce7cb83519daedf8aaee30026bf759ddb0b3088805196e751"
+        }
+      ]
+    },
+    {
+      "id": "versioning",
+      "kind": "technical",
+      "status": "PASS",
+      "action_taken": "Bound exact source images, metadata and label target scope; retained initial manifest and known controls.",
+      "observation": "Full source/domain/scope changes invalidate human target;6protected bindings match.",
+      "evidence": [
+        {
+          "path": "results/review487-acceptance-set/preservation.json",
+          "sha256": "1a03cfec1de42a6fdfaf06e123d23b2932b4045e1ff3b580e760095decf367bc"
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Used local source/test tools only; preserved prospective operating capture and unknown main usage.",
+      "observation": "No paid API, model session or native render; no savings estimate claimed.",
+      "evidence": [
+        {
+          "path": "results/review487-acceptance-set/REPORT.md",
+          "sha256": "2b2e05818860a269e3e7582d1601f319c066b4c17a5078d5f142cd4de05c140a"
+        }
+      ]
+    },
+    {
+      "id": "retrieval",
+      "kind": "technical",
+      "status": "PASS",
+      "action_taken": "Generated fresh execution packet before dispatch; manually reconciled latest485/486and487authority.",
+      "observation": "Old pilot corpus not silently repinned; manual487carry-forward source linked in release status.",
+      "evidence": [
+        {
+          "path": "results/review487-acceptance-set/knowledge-packet.json",
+          "sha256": "3ddc161680ea9dcd9ee15ea9ab1073509bacc0d043ded3afae364d991d705ba6"
+        }
+      ]
+    },
+    {
+      "id": "current_state",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Preserved canonical historical no-progress/invalid proof and updated release487entry.",
+      "observation": "453/max455and remaining2slots are not new construction authority; no reset.",
+      "evidence": [
+        {
+          "path": "results/review487-acceptance-set/preservation.json",
+          "sha256": "1a03cfec1de42a6fdfaf06e123d23b2932b4045e1ff3b580e760095decf367bc"
+        }
+      ]
+    },
+    {
+      "id": "au_reuse",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Kept original previews, credits, licence evidence and known-history controls with tested-use exclusions.",
+      "observation": "Scans are anatomy-only references, not film-qualified donors; local files not remote backup.",
+      "evidence": [
+        {
+          "path": "results/review487-acceptance-set/manifest.json",
+          "sha256": "5f3671d3e91cbe7d776160d3ace7f2f8e4f38732430f3fa18139ae04bcca07e9"
+        }
+      ]
+    },
+    {
+      "id": "au_review",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Separated inherited case verdicts from per-criterion curator expectations and unlabelled new positives.",
+      "observation": "No hand qualification, independent holdout claim, or fabricated human judgment;19dataset controls plus485regressions.",
+      "evidence": [
+        {
+          "path": "results/review487-acceptance-set/REPORT.md",
+          "sha256": "2b2e05818860a269e3e7582d1601f319c066b4c17a5078d5f142cd4de05c140a"
+        }
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "prediction": "Published/high-quality reference sources may not expose the requested human thumb/web/enclosure or match our film domain.",
+      "observation": "Robot/open/gloved/low-detail examples failed applicability; scans expose useful partial form but not film acceptance.",
+      "response": "Use explicit claim/source/domain exclusions, pending human labels and an unqualified acceptance state.",
+      "result": "resolved"
+    },
+    {
+      "prediction": "Pending labels or duplicated views could leak oracle labels or manufacture independent positive evidence.",
+      "observation": "Blind packet is blocked on real pending set; mutation tests cover labels, scope drift, duplicates and exposed families.",
+      "response": "Preserve whole families and source bindings; never send labels/credits/rationale in a blind packet.",
+      "result": "resolved"
+    }
+  ],
+  "adjacent_regressions": "67focused tests pass;6protected bindings match; no native/call changes. Existing whole-project two485baseline failures remain unresolved, full suite not rerun.",
+  "stopping_reason": "Curation outcome and concrete examples ready for the real Director label decision. Missing same-film acceptance/complete contact coverage retained; no further construction or inference authorized."
+}
