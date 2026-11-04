@@ -1,0 +1,35 @@
+{
+  "status": "STATIC_INSPECTION_ONLY",
+  "new_overhead": {
+    "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+    "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+  },
+  "retained_reverse": {
+    "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+    "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+  },
+  "reference_comparison": {
+    "path": "results/grip482-views/reference-overhead.png",
+    "sha256": "9e57593acce280b2951376eb34ea93da5075d0bf7d892129e6ff6f42e085b913"
+  },
+  "native": {
+    "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+    "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+  },
+  "source451": {
+    "path": ".runtime/factory-native/grip481-c451-gripTarget/scene.blend",
+    "sha256": "403aab08c777910adf4d318590c0201bb32ae55148d671c428feb774ce792bb3"
+  },
+  "frame": 276,
+  "pose_unchanged": true,
+  "lighting": "New overhead has temporary camera-side15Winspection fill; retained reverse uses original451lighting.",
+  "review": {
+    "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+    "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+  },
+  "knowledge_gate": {
+    "path": "results/grip482-views/knowledge-gate.json",
+    "sha256": "9bc9cbbed81abf80b26b66e696750d89c341579c77d38ee18dcc5a15e460cfd9"
+  },
+  "production_approved": false
+}

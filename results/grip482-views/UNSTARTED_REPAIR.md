@@ -1,0 +1,2 @@
+# Pre-dispatch repair accounting
+The first draft452had no native/planning reservation. Code review detected temporary fill cleanup was missing; fixed before execution. Controller.reground advances the historical correction counter, so current read-only unit is453, not452. No refund/reset or native/art candidate at452. Work-unit window already452..453; same exact four read-only recipes and one-reservation exception remain, no new allocation. Preserve initial draft/test/log and all original source/Director authority.

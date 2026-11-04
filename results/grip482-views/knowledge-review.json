@@ -1,0 +1,978 @@
+{
+  "packet_digest": "5d2a0732e046c7048b78c715a4d5dd8fd3f1d7d159ac4667e55a8bce1ef59000",
+  "checks": [
+    {
+      "id": "construction_interfaces",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Defined canonical native joint, hand/shaft/cuff frames; retained true rest offsets. Actual three-sided native images and whole-arm context inspected, not capsule approximations.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Defined canonical native joint, hand/shaft/cuff frames; retained true rest offsets. Actual three-sided native images and whole-arm context inspected, not capsule approximations.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "reuse_envelope",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Reused positive native446finger articulation and exact450contact; derivative has explicit276-only marker/binding and invalid stale flag. No general reuse envelope/whole-action acceptance.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Reused positive native446finger articulation and exact450contact; derivative has explicit276-only marker/binding and invalid stale flag. No general reuse envelope/whole-action acceptance.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "vehicle_response",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Motorcycle, rider, track and all vehicle response remain outside hand asset scope; no new vehicle motion qualification.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Motorcycle, rider, track and all vehicle response remain outside hand asset scope; no new vehicle motion qualification.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "animal_coordination",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Every accepted horse pose matrix preserved exactly252..391; current source-grip pose cannot qualify horse/leader moving coordination.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Every accepted horse pose matrix preserved exactly252..391; current source-grip pose cannot qualify horse/leader moving coordination.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "crowd_support",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. No crowd/root/garment work; no crowd readiness credit. Preserve all unchanged source actors.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: No crowd/root/garment work; no crowd readiness credit. Preserve all unchanged source actors.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "drainage_use",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. No ditch/field/trail changes or new terrain qualification. Preserve source environment.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: No ditch/field/trail changes or new terrain qualification. Preserve source environment.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. 481ten grip-only slots444..453; eight used through451, two remain. No borrowing inherited slack or drop/hoist budget; no spend/model/upload/install authority inferred.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: 481ten grip-only slots444..453; eight used through451, two remain. No borrowing inherited slack or drop/hoist budget; no spend/model/upload/install authority inferred.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Stopped coupled distorted fits after444/445; calibrated native joints446; rejected fixed303interface447, retained pre-Python failure448. Canonical449exposed placement issue;450isolated four-finger/palm contact;451thumb only.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Stopped coupled distorted fits after444/445; calibrated native joints446; rejected fixed303interface447, retained pre-Python failure448. Canonical449exposed placement issue;450isolated four-finger/palm contact;451thumb only.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "visual_gate",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Reviewed actual451palmar/dorsal/axial/context images and real-photo pairs. Supported fist at source pose only; no direct motion/audio review fabricated.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Reviewed actual451palmar/dorsal/axial/context images and real-photo pairs. Supported fist at source pose only; no direct motion/audio review fabricated.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "anticipation",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Tested backwards curl, shaft cutting through index/palm, thumb crush, hidden thumbnail confusion, unsupported wrist/cuff and misleading dorsal silhouette. Native metrics plus revealing images/overlay exposed/fixed these causal failures.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Tested backwards curl, shaft cutting through index/palm, thumb crush, hidden thumbnail confusion, unsupported wrist/cuff and misleading dorsal silhouette. Native metrics plus revealing images/overlay exposed/fixed these causal failures.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "stopping",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Stop current source-form unit after positive451static target; do not spend two remaining grip cycles polishing macro knuckles. Drop/hoist moving contact, current flag and full-speed judgment remain separate required work.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Stop current source-form unit after positive451static target; do not spend two remaining grip cycles polishing macro knuckles. Drop/hoist moving contact, current flag and full-speed judgment remain separate required work.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "versioning",
+      "kind": "technical",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Failed444..450outputs/closures retained; source435unchanged. New local handler commits037bd7b0/47421254/34abee03; no push or off-device backup claim.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Failed444..450outputs/closures retained; source435unchanged. New local handler commits037bd7b0/47421254/34abee03; no push or off-device backup claim.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. No provider spend/cloud jobs. Serial native worker and bounded14/18iteration solves, actual cached-skin sampler checked against native coordinates; no inferred token/cost savings or speed claims.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: No provider spend/cloud jobs. Serial native worker and bounded14/18iteration solves, actual cached-skin sampler checked against native coordinates; no inferred token/cost savings or speed claims.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "representation",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Native local joints/rest offsets preserve coherent hand. Earlier Cartesian/reconstructed rolls and distal-tip-only contact caused hooks. Actual-skin placement seed plus thumb-only correction produced scoped positive; no general rig qualification.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Native local joints/rest offsets preserve coherent hand. Earlier Cartesian/reconstructed rolls and distal-tip-only contact caused hooks. Actual-skin placement seed plus thumb-only correction produced scoped positive; no general rig qualification.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "anatomy",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Physical grip photo controls mechanics, generated pose references only surface guidance. Native/thumb/index chains crosschecked via revealing views/overlay; static knuckles/curl and wrist support judged at actual arm framing.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Physical grip photo controls mechanics, generated pose references only surface guidance. Native/thumb/index chains crosschecked via revealing views/overlay; static knuckles/curl and wrist support judged at actual arm framing.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Current276grasp is static only. Renderer refuses production/other-frame use of source-form marker; no motion phase or tempo acceptance.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Current276grasp is static only. Renderer refuses production/other-frame use of source-form marker; no motion phase or tempo acceptance.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "secondary",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Original pole animation/flag explicitly invalid in derivative; old pennant/ties hidden, stale marker written. Must refresh after drop/hoist trajectory; no old cache passed as current.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Original pole animation/flag explicitly invalid in derivative; old pennant/ties hidden, stale marker written. Must refresh after drop/hoist trajectory; no old cache passed as current.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Native original skin/geometry/materials and costume style preserved. No principal identity/material or film-language change, generated images not applied to final native.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Native original skin/geometry/materials and costume style preserved. No principal identity/material or film-language change, generated images not applied to final native.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "render_profile",
+      "kind": "technical",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Actual768square8sampleEevee diagnostics bound by frames.json/camera matrices; no full-sequence rerender or benchmark inference.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Actual768square8sampleEevee diagnostics bound by frames.json/camera matrices; no full-sequence rerender or benchmark inference.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "cache_safety",
+      "kind": "technical",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Returned native/reopen and snapshot/dependency comparison verified by Bridge; source-form guard prevents treating changed shaft with stale flag as animation-ready.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Returned native/reopen and snapshot/dependency comparison verified by Bridge; source-form guard prevents treating changed shaft with stale flag as animation-ready.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Native local adaptation only, original source attribution unchanged. Mechanics photo private diagnostic; generated guidance distinct role. No new external asset acquisition/provider upload or rights assumptions.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Native local adaptation only, original source attribution unchanged. Mechanics photo private diagnostic; generated guidance distinct role. No new external asset acquisition/provider upload or rights assumptions.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "current_state",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Canonical451source-form target retained; leader motion, clothes/flag, crowd and trailer remain unqualified. Original horse/rear/tail acceptance preserved.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Canonical451source-form target retained; leader motion, clothes/flag, crowd and trailer remain unqualified. Original horse/rear/tail acceptance preserved.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "au_reference",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Actual photo and exact original action reference remain bound; photo governs grasp, clip later drop/hoist. No exact3Djoint-angle claims from occluded reference pixels.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Actual photo and exact original action reference remain bound; photo governs grasp, clip later drop/hoist. No exact3Djoint-angle claims from occluded reference pixels.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "au_deformation",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Actual volume-preserving native skin inspected, including thumb/index interface and reverse/axial surfaces. Stable native sampler error below5micrometres verified; wrist/support/frozen-bone guards pass.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Actual volume-preserving native skin inspected, including thumb/index interface and reverse/axial surfaces. Stable native sampler error below5micrometres verified; wrist/support/frozen-bone guards pass.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "au_performance",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Static image evidence supplies no full-speed fluidity or acting approval. Director313AV remains required after motion integration.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Static image evidence supplies no full-speed fluidity or acting approval. Director313AV remains required after motion integration.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "au_contact",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Final actual shaft penetration0.285mm, thumb/index gap2.081mm and four-digit contact<0.362mm corroborate visible enclosure; numbers alone never supplied artistic pass. No backwards or erect thumb.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Final actual shaft penetration0.285mm, thumb/index gap2.081mm and four-digit contact<0.362mm corroborate visible enclosure; numbers alone never supplied artistic pass. No backwards or erect thumb.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "au_surface",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Actual native skin appearance reviewed under current lights; no material change or surface enhancement claims for horse/leader/clothing.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Actual native skin appearance reviewed under current lights; no material change or surface enhancement claims for horse/leader/clothing.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "au_staging",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Diagnostic semantic cameras expose hand surfaces plus whole-arm context. Production cameras/world frozen; no staging or broader-shot approval inferred.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Diagnostic semantic cameras expose hand surfaces plus whole-arm context. Production cameras/world frozen; no staging or broader-shot approval inferred.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "au_reuse",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Exported exact wrist-to-pole binding and strict276-only source asset guard. Later drop/hoist must consume/requalify binding/flag; no untested automatic motion reuse.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Exported exact wrist-to-pole binding and strict276-only source asset guard. Later drop/hoist must consume/requalify binding/flag; no untested automatic motion reuse.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "sikh_scope",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Only left spear grasp source asset; no right rein/horse/crowd/environment edits or acceptance. Underarm wardrobe issue remains unaccepted outside current scope.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Only left spear grasp source asset; no right rein/horse/crowd/environment edits or acceptance. Underarm wardrobe issue remains unaccepted outside current scope.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "sikh_cloth",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. Original costume rest/materials unchanged, hand/wrist support remains exact. Current cuff visible in whole-arm context; new shaft invalidates prior flag cache and must be re-simulated later.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: Original costume rest/materials unchanged, hand/wrist support remains exact. Current cuff visible in whole-arm context; new shaft invalidates prior flag cache and must be re-simulated later.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "sikh_motion",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. No new rearing/drop/hoist timing edits or moving qualification. Accepted horse trajectory preserved; local grasp source asset is only next-phase input.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: No new rearing/drop/hoist timing edits or moving qualification. Accepted horse trajectory preserved; local grasp source asset is only next-phase input.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    },
+    {
+      "id": "sikh_geography",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "482read-only scope: preserve451pose/assets and original references; inspect visibility before presentation. No source geography, camera, environment or moon/lighting modifications; no terrain readiness claim.",
+      "observation": "No new asset, contact/motion/audio or whole-character qualification. One new clear overhead and one retained clear reverse view selected; two mane-occluded trials explicitly rejected. Source/snapshot/dependency equality passed. Historical451finding only: No source geography, camera, environment or moon/lighting modifications; no terrain readiness claim.",
+      "evidence": [
+        {
+          "path": "results/grip482-views/VISIBILITY_REVIEW.json",
+          "sha256": "1a22953e8538a2a7041b5ca61bc8928586bc49f4ad9dc4ec81fc895176f77a41"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frames.json",
+          "sha256": "f1261fe0ad49be6cfec13cb89dc459f48f5f32f2de0caab763bfe078ef56eaee"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-source/scene.blend",
+          "sha256": "52863af898f6799fc94e6fe8e5c1644d917a73f5b50407da4671b2da5a065704"
+        }
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "prediction": "An oblique camera can be blocked by nearby horse hair even if it points at the thumb.",
+      "observation": "thumbSide and fingerSide blocked by mane; thumbHigh clear. Retained451reverse is unobstructed.",
+      "response": "Withheld failed angles; present only overhead plus retained reverse. No pose or geometry changed to manufacture a clear result.",
+      "result": "resolved"
+    },
+    {
+      "prediction": "Inspection light could leak into saved source or change production appearance.",
+      "observation": "Temporary fill removed in finally; source/render snapshot/dependency equality passed; original source hash preserved.",
+      "response": "Label temporary inspection lighting in exact metadata; no production light change or look acceptance.",
+      "result": "not_observed"
+    }
+  ],
+  "adjacent_regressions": "Camera/fill only in disposable renderer, source451native and all existing asset/pose state preserved. No new motion or cache use. Two occluded views retained as camera failures.",
+  "stopping_reason": "User can inspect the same grasp in one clearer overhead view and a full-size unobstructed reverse. Do not present occluded trials or consume unapproved extra cycles for redundant camera variants. No new artistic acceptance."
+}

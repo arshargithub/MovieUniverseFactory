@@ -1,3 +1,6 @@
+# Latest482 inspection update
+See results/grip482-views/DISPLAY_INDEX.json and RETRO.md. Same451grasp, one new clear overhead plus retained reverse. Two new camera angles occluded by mane and withheld. No new artistic pass. Current correction counter453,453read-only closed;452unreserved draft advance preserved. No original-grant capacity inferred from stale text below; consult canonical governor before next dispatch. Drop/hoist478remain separately authorized/unallocated.
+
 # Director481 closure — canonical grasp source asset
 
 Current canonical task sikh335-supporting-appearance at451, source-form target retained. Eight481grip slots444..451used; two452..453unused. Original max455/history remains; inherited pool slot not borrowed. Same router grip481-joint. No spend/model/install/upload; AWS/S3parked. No native job active. Do not rerun any prepare/allocation script.
