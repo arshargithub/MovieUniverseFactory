@@ -1,3 +1,6 @@
+# Latest484: review mechanism first
+Read results/review484-critical/CRITICAL_REVIEW.md before any further hand work. Grip proof451remains invalid; no native/cycle/spend/model changes. Proposed review-boundary and perceptual-calibration work is not implemented or qualified. Do not jump back to anatomy optimization from483method suggestion.
+
 # Latest483: static grip PASS withdrawn
 The451grasp is REJECTED/NOT_QUALIFIED. Canonical proof grip481-c451-formGate:0 invalidated append-only. Read results/grip483-review-failure/AUDIT.md and WITHDRAWAL.json before further use. All later and below positive statements are historical and superseded; source assets/history/limits unchanged. Do not consume the false proof for drop/hoist. Current483was audit only, no native edits or new cycle grant.
 
