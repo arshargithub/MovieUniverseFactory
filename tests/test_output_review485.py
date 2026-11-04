@@ -382,3 +382,75 @@ def test_same_cycle_diagnostic_view_does_not_consume_stale_artistic_authority(ca
     with pytest.raises(ValueError, match='NEW_EVIDENCE_REQUIRES_REVIEW'):
         bridge.qualified(run)
     bridge.qualified(run, revealing_only=True)  # Read-only images, never construction/art proof.
+
+
+def diagnostic_escalation(case, prompt, images):
+    from movie_factory import stage_routing as routing
+    root, c = case['root'], case['c']
+    authority = write(root, 'approved486.md', 'SYNTHETIC one Astra diagnostic only')
+    retro = write(root, 'retro486.md', 'SYNTHETIC diagnostic evidence only')
+    o.authorize_calls(c, authority, 1, 'calibration', 'diagnostic-grant')
+    scope = o.diagnostic_scope(authority, prompt, images, 'diagnostic-call', retro)
+    record = dict(id='diagnostic-only', trigger='repeated_missed_defects',
+        reason='SYNTHETIC image judgment diagnostic', evidence={retro['path']:retro['sha256']},
+        retrospective=retro, assignment=dict(task='diagnostic-call',packet_digest=routing.scope_digest(scope),
+            runner_database='.runtime/factory-entry.sqlite3',max_calls=1,
+            expected_output='SYNTHETIC image observations',success_test='SYNTHETIC controls'))
+    approval = write(root, 'approval486.json', dict(decision='approve_astra_escalation',
+        assignment=record, director_reply='SYNTHETIC approved', source=authority))
+    return dict(record, director_approval=approval)
+
+
+def test_approved_astra_diagnostic_is_one_call_and_preserves_sol_default(case, monkeypatch):
+    from movie_factory import stage_routing as routing
+    prompt = {'intent':'SYNTHETIC neutral judgment'}
+    images = [case['packet']['views'][0]['image']]
+    escalation = diagnostic_escalation(case, prompt, images)
+    calls=[]
+    class FakeAstra:
+        def __init__(self,cwd,logger,**kwargs):
+            assert kwargs == dict(expected_model=routing.ASTRA,expected_effort='high')
+            self.cwd=cwd
+        def infer(self,request):
+            routing.validate_request(request,self.cwd)
+            assert not request['runtime_route']['escalation']['assignment']['max_calls'] > 1
+            calls.append(request)
+            return dict(result={'verdict':'SYNTHETIC FAIL'},runtime=dict(model=routing.ASTRA,
+                reasoning_effort='high',new_context=True,thread_id='synthetic-astra-thread'))
+        def close(self):pass
+    monkeypatch.setattr(sr,'CodexProtocol',FakeAstra)
+    output = case['root']/'astra-response.json'
+    response = o.run_frozen(case['c'],'diagnostic-grant',prompt,images,case['root']/'astra-cwd',
+        output,'diagnostic-call',escalation=escalation)
+    assert response['result']['verdict']=='SYNTHETIC FAIL' and len(calls)==1
+    assert routing.resolve(routing.policy('general'),'reviewer',case['root'])['model']==routing.SOL
+    with pytest.raises(ValueError,match='CALL_LIMIT'):
+        o.run_frozen(case['c'],'diagnostic-grant',prompt,images,case['root']/'again',
+            case['root']/'again.json','another-call',escalation=escalation)
+
+
+def test_astra_scope_change_cannot_call_or_consume_production_authority(case):
+    prompt={'intent':'SYNTHETIC neutral judgment'};images=[case['packet']['views'][0]['image']]
+    escalation=diagnostic_escalation(case,prompt,images)
+    with pytest.raises(ValueError,match='ESCALATION_SCOPE_EXPIRED'):
+        o.run_frozen(case['c'],'diagnostic-grant',{'intent':'changed'},images,case['root']/'bad',
+            case['root']/'bad.json','diagnostic-call',escalation=escalation)
+    with pytest.raises(ValueError,match='UNREGISTERED_PRODUCTION_REVIEW'):
+        o.run_frozen(case['c'],'grant',prompt,images,case['root']/'production',
+            case['root']/'production.json','bad-production',escalation=escalation)
+    with closing(case['c'].connect()) as con:
+        assert not any(e['kind']=='call_reserved' for e in o.events(con))
+
+
+def test_escalation_local_copy_cannot_escape_neutral_directory(case):
+    prompt={'intent':'SYNTHETIC neutral judgment'};images=[case['packet']['views'][0]['image']]
+    escalation=diagnostic_escalation(case,prompt,images)
+    root=case['root'];alias='../'+root.name+'/retro486.md'
+    escalation['evidence']={alias:pk.file_hash(root/'retro486.md')}
+    approval=json.loads((root/'approval486.json').read_text())
+    approval['assignment']={k:v for k,v in escalation.items() if k!='director_approval'}
+    escalation['director_approval']=write(root,'approval486.json',approval)
+    with pytest.raises(ValueError,match='UNSAFE_PATH'):
+        o.run_frozen(case['c'],'diagnostic-grant',prompt,images,root/'neutral',
+            root/'escape-response.json','diagnostic-call',escalation=escalation)
+    assert not (root/root.name).exists()

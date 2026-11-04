@@ -180,7 +180,12 @@ class CodexProtocol:
                                 ('reasoningEffort', getattr(self, 'expected_effort', None))]:
             require(expected is None or start.get(field) == expected,
                     'RUNTIME_SETTING_MISMATCH:' + field)
-        prompt = json.dumps(request, sort_keys=True)
+        # Frozen image judgments must not see administrative escalation reasons,
+        # prior-failure evidence paths or approval history. Validate those above;
+        # keep them in runtime provenance, outside the model's visual judgment.
+        visible_request = ({'actor': request['actor'], 'frozen_review': request['frozen_review']}
+                           if 'frozen_review' in request else request)
+        prompt = json.dumps(visible_request, sort_keys=True)
         inputs = [{'type': 'text', 'text': prompt}]
         # Local image paths are controller-selected allowlisted evidence, not
         # model-provided paths. No model filesystem tool is supplied.

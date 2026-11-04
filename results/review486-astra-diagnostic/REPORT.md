@@ -108,3 +108,9 @@ then finger-form transitions, then integrate the complete grasp under the
 retained wrist and motion. Define separate micro-unit exits and preserve the
 historical no-progress stop; do not spend more anatomy cycles merely because
 one diagnostic reviewer found the defect.
+
+Final hardening after the returned diagnostic: constrain local administrative
+source copies to the neutral working directory, with an explicit path-escape
+negative control. No further inference. **336 focused tests pass** on this final
+implementation; original335-test proof and failed assertion remain preserved.
+The small hardening/regression/commit tail is outside the closed operating interval.

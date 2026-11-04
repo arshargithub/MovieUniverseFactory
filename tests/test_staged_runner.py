@@ -202,7 +202,8 @@ def test_scoped_knowledge_survives_stage_dispatch(setup):
 
 
 @pytest.mark.parametrize('selected', [routing.SOL, routing.ASTRA])
-def test_protocol_fresh_thread_no_environment_and_structured_result(selected, tmp_path):
+@pytest.mark.parametrize('frozen', [False, True])
+def test_protocol_fresh_thread_no_environment_and_structured_result(selected, frozen, tmp_path):
     proto = object.__new__(sr.CodexProtocol)
     proto.cwd, proto.mcp_off, proto.history = str(tmp_path), {'mcp_servers.fixture.enabled': False}, []
     proto.preflight = lambda: {'auth_type': 'chatgpt'}
@@ -223,7 +224,9 @@ def test_protocol_fresh_thread_no_environment_and_structured_result(selected, tm
     packet = routing_packet('reviewer')
     policy = routing.policy('general', {'reviewer': assignment(tmp_path, packet)} if selected == routing.ASTRA else {})
     route = routing.resolve(policy, 'reviewer', tmp_path, packet)
-    result = proto.infer({**packet, 'runtime_route': route, 'image_paths': ['/private/tmp/fixture.png']})
+    request = {**packet, 'runtime_route': route, 'image_paths': ['/private/tmp/fixture.png']}
+    if frozen: request['frozen_review'] = {'criterion': 'Judge visible form only'}
+    result = proto.infer(request)
     start, turn = calls[1][1], calls[2][1]
     assert start['ephemeral'] and start['environments'] == turn['environments'] == []
     assert start['dynamicTools'] == start['selectedCapabilityRoots'] == []
@@ -235,6 +238,10 @@ def test_protocol_fresh_thread_no_environment_and_structured_result(selected, tm
     assert start['model'] == turn['model'] == selected
     assert start['config']['model_reasoning_effort'] == turn['effort'] == 'high'
     assert result['runtime']['requested_route'] == route
+    if frozen:
+        visible = json.loads(turn['input'][0]['text'])
+        assert visible == {'actor':'reviewer','frozen_review':request['frozen_review']}
+        assert 'runtime_route' not in visible and 'director_approval' not in json.dumps(visible)
 
 
 def test_preflight_rejects_api_auth():

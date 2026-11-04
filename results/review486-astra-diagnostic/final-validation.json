@@ -1,0 +1,17 @@
+{
+  "scope": "Final implementation after successful diagnostic; no additional inference.",
+  "source_hashes": {
+    "src/movie_factory/output_review485.py": "abdffa1949d9fe2a41ab99b6486b9ab7adfb392d156e12e7a2e60afa0598ce02",
+    "src/movie_factory/staged_runner.py": "e4e206ece5ae169af809d6fc3d22836b887a7eb830f692802b1fc209194575c0",
+    "src/movie_factory/stage_routing.py": "b4fbe62ecb25afaa0026cbc130ee3ded4bd3acc4d526546316a178f1f1dff4f5",
+    "scripts/review486_astra.py": "b76cbcdd9832ac78ae241baf651f3922fd076c8719789ba9e3739fff0bca1e08"
+  },
+  "post_inference_delta": {
+    "file": "src/movie_factory/output_review485.py",
+    "from": "dest = cwd / b['path']; dest.parent.mkdir(parents=True, exist_ok=True)",
+    "to": "dest = rc.path(cwd, b['path']); dest.parent.mkdir(parents=True, exist_ok=True)",
+    "reason": "Constrain local approval/source copies to the neutral temporary directory; actual486paths were already within it."
+  },
+  "validation": "336focused tests pass, including neutral-directory escape negative control.",
+  "capture_gap": "This small final hardening, regression and commit tail follows the operating close; not included in captured active interval."
+}

@@ -536,11 +536,20 @@ def authorize_calls(controller, authority, maximum, purpose, event_id):
     return event_id
 
 
-def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request=None):
+def diagnostic_scope(authority, prompt, images, event_id, retrospective):
+    """486engineering assignment identity; cycle0 is not a native correction."""
+    return dict(task=event_id, actor='reviewer', stage='REVIEWING', cycle=0,
+                fingerprint=pk.digest(dict(prompt=prompt, images=images)),
+                authority=authority, retrospective=retrospective)
+
+
+def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request=None,
+               escalation=None):
     """New485assignment, not a renewal of the exhausted325campaign.
 
     Images and a bounded neutral prompt are controller-selected. No environment,
-    history, tools, keys, alternative model or API-auth fallback is supplied.
+    history, tools, keys or API-auth fallback is supplied.486permits one explicitly
+    approved Astra diagnostic, calibration-only; default remains Sol.
     """
     from . import staged_runner as sr, stage_routing
     need(len(json.dumps(prompt).encode()) <= 24000 and 1 <= len(images) <= 8, 'RUNTIME_PACKET_BOUND')
@@ -574,8 +583,25 @@ def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request
         closed = {e['data']['call'] for e in events(con) if e['kind'] == 'call_closed'}
         need(all(e['id'] in closed for e in reserved), 'UNRESOLVED_CALL')
         need(len(reserved) < grants[0]['data']['maximum'], 'CALL_LIMIT')
+        scope = None
+        route = stage_routing.resolve(stage_routing.policy('general'), 'reviewer', controller.root)
+        if escalation is not None:
+            need(request is None and grants[0]['data']['purpose'] == 'calibration'
+                 and grants[0]['data']['maximum'] == 1, 'ESCALATION_DIAGNOSTIC_ONLY')
+            scope = diagnostic_scope(grants[0]['data']['authority'], prompt, images,
+                                     event_id, escalation['retrospective'])
+            assignment = escalation['assignment']
+            need(assignment['max_calls'] == 1 and assignment['runner_database'] ==
+                 str(controller.database.relative_to(controller.root)) == '.runtime/factory-entry.sqlite3',
+                 'ESCALATION_CANONICAL_SINGLE_CALL')
+            approval = pk.read_json(controller.root, escalation['director_approval']['path'])
+            need(approval.get('source') == grants[0]['data']['authority'], 'ESCALATION_GRANT_AUTHORITY')
+            route = stage_routing.resolve(stage_routing.policy('general', {'reviewer': escalation}),
+                'reviewer', controller.root, scope, used_calls=len(reserved))
+            need(route['model'] == stage_routing.ASTRA, 'ESCALATION_SCOPE_EXPIRED')
         append(con, event_id, 'call_reserved', dict(grant=grant, prompt_digest=pk.digest(prompt), images=images,
-               request=request, packet_digest=pk.digest(packet) if packet else None))
+               request=request, packet_digest=pk.digest(packet) if packet else None,
+               runtime_route=route, diagnostic_scope=scope))
     runtime = None; started = time.monotonic()
     try:
         cwd = Path(cwd); cwd.mkdir(parents=True, exist_ok=True)
@@ -587,15 +613,29 @@ def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request
             shutil.copyfile(source, dest)
             need(pk.file_hash(dest) == b['sha256'], 'IMAGE_TRANSPORT_HASH')
             paths.append(str(dest.resolve()))
+        if escalation is not None:
+            approval = pk.read_json(controller.root, escalation['director_approval']['path'])
+            local_sources = [dict(path=p,sha256=h) for p,h in escalation['evidence'].items()]
+            local_sources += [escalation['retrospective'], escalation['director_approval'], approval['source']]
+            total_text = 0
+            for b in local_sources:
+                rc.binding(controller.root, b)
+                source = rc.path(controller.root, b['path'])
+                need(source.suffix in {'.md', '.json'} and source.stat().st_size <= 64000,
+                     'ESCALATION_LOCAL_SOURCE_BOUND')
+                total_text += source.stat().st_size
+                need(total_text <= 128000, 'ESCALATION_LOCAL_TOTAL_BOUND')
+                dest = rc.path(cwd, b['path']); dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(source, dest)
+                need(pk.file_hash(dest) == b['sha256'], 'ESCALATION_SOURCE_TRANSPORT')
         runtime = sr.CodexProtocol(cwd, lambda e: None,
-                    expected_model=stage_routing.SOL, expected_effort='high')
-        request = dict(actor='reviewer', task=event_id, runtime_route=stage_routing.resolve(
-                       stage_routing.policy('general'), 'reviewer', controller.root),
+                    expected_model=route['model'], expected_effort='high')
+        request = dict(scope or {}, actor='reviewer', task=event_id, runtime_route=route,
                        frozen_review=prompt,
                        image_paths=paths)
         response = runtime.infer(request)
         need(response['runtime'].get('new_context') is True
-             and response['runtime'].get('model') == stage_routing.SOL
+             and response['runtime'].get('model') == route['model']
              and response['runtime'].get('reasoning_effort') == 'high', 'RUNTIME_RESULT')
         output = Path(output); need(not output.exists(), 'RESPONSE_ALREADY_EXISTS')
         output.write_text(json.dumps(response, indent=2) + '\n')
