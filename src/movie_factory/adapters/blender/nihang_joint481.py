@@ -10,6 +10,19 @@ import numpy as np
 
 FINGER450_PARAMETERS=[-0.950347263330129, -0.3922088212547531, 1.5843317621680364, 44.5587021273768, 70.27208912779479, 39.88432332642326, 2.283874009087543, 47.53150999037952, 71.53457254646058, 40.22011277836151, -0.2884326945358313, 43.20318641748428, 69.50081338558223, 39.45349952712786, 0.129872262461446, 46.57693016828621, 70.0478273210496, 40.14130113599016, -0.06424618065535796, -29.91579949197349, 5.880731283490202]
 
+def enclosure_margins(path,centre,axis):
+ """Signed projected bone-loop margins; necessary enclosure, not skin approval.
+
+ The last edge closes MCP to tip as a palm-side proxy. Actual skin collision and
+ images remain independent vetoes. An exterior tangent can have zero contact
+ gap while failing this control by centimetres.
+ """
+ p=np.asarray(path,float);c=np.asarray(centre,float);n=np.asarray(axis,float);n=n/np.linalg.norm(n)
+ p=p-c;p-=np.outer(p@n,n);edges=np.roll(p,-1,axis=0)-p
+ area=float(np.sum(np.cross(p,np.roll(p,-1,axis=0))@n))
+ if abs(area)<1e-10:raise ValueError('GRIP495_DEGENERATE_ENCLOSURE')
+ return np.sign(area)*(np.cross(edges,-p)@n)/np.maximum(np.linalg.norm(edges,axis=1),1e-9)
+
 def terminal_thumb_pad(points,path):
  """Exclude the IP-joint end: its proximity cannot prove distal-pad contact."""
  points=np.asarray(points,float);path=np.asarray(path,float);v=path[3]-path[2];length=float(np.linalg.norm(v))
@@ -92,7 +105,7 @@ def shaft_seed(surfaces,axis,base,long,palm,radius):
    if best is None or score<best[0]:best=(score,float(a),float(b),worst)
  return dict(cost=best[0],long_mm=best[1],palm_mm=best[2],maximum_penetration=best[3],scope='Seed only; no geometry approximation, native or artistic qualification.')
 
-def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm,axis,centre,radius,skin,progress=None,*,native_thumb_rest=False):
+def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm,axis,centre,radius,skin,progress=None,*,native_thumb_rest=False,enclosing495=False):
  from mathutils import Matrix,Vector
  W=base['wrist.L']@bones['wrist.L'].matrix_local.inverted();wrist=M@base['wrist.L'].translation;aw=(M.to_3x3()@W.to_3x3()@(bones['finger2-1.L'].head_local-bones['finger5-1.L'].head_local)).normalized();pw=Vector(palm).normalized();lw=pw.cross(aw).normalized();basis=np.column_stack([pw,aw,lw]);az=np.asarray(axis);c=np.asarray(centre);
  # Canonical source-form pose: align the hand's knuckle axis with the shaft
@@ -151,8 +164,22 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
  def fun(x):
   nonlocal c
   c=cbase+np.asarray(targetL)*(x[19]*.001)+np.asarray(targetP)*(x[20]*.001)
-  mats,paths,_,_,_,_=pose(x);setpose(mats);rr,me=metrics(skin(keys),paths);angles=x[3:19].reshape(4,4)[:,:3];reg=np.r_[.001*np.radians(x[:3]),.004*np.radians(x[3:19]-x0[3:19]),.004*np.radians(np.diff(angles,axis=0).ravel())];return np.r_[rr,reg]
- x=np.asarray(FINGER450_PARAMETERS,float);fun(x);report=dict(cost=float(fun(x)@fun(x)),history=[],calls=3,scope_frozen='450wrist/four-finger/shaft parameters retained; only thumb opposition changes');c=cbase+np.asarray(targetL)*(x[19]*.001)+np.asarray(targetP)*(x[20]*.001);centre=Vector(c);wanted,paths,scores,rr,nn,T=pose(x);setpose(wanted);_,me=metrics(skin(keys),paths);report.update(placement_seed=seed,parameters=x.tolist(),limits=dict(lo=lo.tolist(),hi=hi.tolist(),wrist_norm_degrees=28),actual=me,grip_centre=c.tolist(),source_centre=c0.tolist(),canonical_rotation=[list(v) for v in Rbase],scope='Canonical source-form native skin joint fit at276; no artistic or moving qualification. Craft angle bounds are not universal anatomy.')
+  mats,paths,_,_,_,_=pose(x);setpose(mats);rr,me=metrics(skin(keys),paths);angles=x[3:19].reshape(4,4)[:,:3];reg=np.r_[.001*np.radians(x[:3]),.004*np.radians(x[3:19]-x0[3:19]),.004*np.radians(np.diff(angles,axis=0).ravel())]
+  enc=np.concatenate([np.array([.5,.5,.5,6.])*np.minimum(enclosure_margins(paths[i],c,az)-np.array([radius+.004]*3+[.003]),0) for i in range(2,6)]) if enclosing495 else np.zeros(0)
+  worst=12*np.maximum(np.array([me['palm_penetration'],*me['penetration'].values()])-.0015,0) if enclosing495 else np.zeros(0)
+  return np.r_[rr,enc,worst,reg]
+ x=np.asarray(FINGER450_PARAMETERS,float)
+ if enclosing495:
+  # Preserve the supported wrist exactly. Rejected four-finger/shaft placement
+  # is a method assumption, not Director-approved anatomy.
+  x0=x.copy();x0[3:19]=np.tile([35.,55.,30.,0.],4);lo[:3]=hi[:3]=x[:3]
+  _,seedpaths,_,_,_,_=pose(x0);inside=np.mean(np.concatenate(list(seedpaths.values())),axis=0);delta=inside-cbase
+  x0[19:21]=[float(delta@np.asarray(targetL))*1000,float(delta@np.asarray(targetP))*1000]
+  x,report=bounded_lm(fun,x0,lo,hi,iterations=48,progress=progress)
+  report['scope_frozen']='Wrist and arm retained;495finger/shaft enclosure fit, thumb re-opposed afterward.'
+ else:
+  fun(x);report=dict(cost=float(fun(x)@fun(x)),history=[],calls=3,scope_frozen='450wrist/four-finger/shaft parameters retained; only thumb opposition changes')
+ c=cbase+np.asarray(targetL)*(x[19]*.001)+np.asarray(targetP)*(x[20]*.001);centre=Vector(c);wanted,paths,scores,rr,nn,T=pose(x);setpose(wanted);_,me=metrics(skin(keys),paths);report.update(placement_seed=seed,parameters=x.tolist(),limits=dict(lo=lo.tolist(),hi=hi.tolist(),wrist_norm_degrees=28),actual=me,grip_centre=c.tolist(),source_centre=c0.tolist(),canonical_rotation=[list(v) for v in Rbase],scope='Canonical source-form native skin joint fit at276; no artistic or moving qualification. Craft angle bounds are not universal anatomy.')
  # Thumb-only native-joint opposition.450finger/wrist/shaft pose is frozen.
  seed={n:v.copy() for n,v in wanted.items()};thumbs=[f'finger1-{k}.L' for k in (1,2,3)];thumb_basis={};thumb_seed=np.zeros(6)
  for name in thumbs:
@@ -186,11 +213,11 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
   # Positive craft target: cap the index middle phalanx, rather than merely
   # approaching any nearby skin point. This soft prior is not visual approval
   # or a universal anatomical angle. All contact/protection vetoes remain.
-  cap_target=.5*(paths[2][1]+paths[2][2])+az*.013
+  cap_target=.5*(paths[2][1]+paths[2][2])+az*(.016 if enclosing495 else .013)
   placement=.7*(tp[-1]-cap_target) if native_thumb_rest else np.zeros(3)
-  return np.r_[np.minimum(np.sort(sd)[:12]-.0005,0)*2,np.repeat(max(0.,gap-.002),6),np.repeat(max(0.,padgap-.002),8),np.repeat(bone,6),np.repeat(veto['erect_thumb'],6),placement,reg]
+  return np.r_[np.minimum(np.sort(sd)[:12]-.0005,0)*2,np.repeat(max(0.,gap-.002),6),np.repeat(max(0.,padgap-.002),8),np.repeat(bone*(8 if enclosing495 else 1),6),np.repeat(veto['erect_thumb'],6),placement,reg]
  span=85. if native_thumb_rest else 45.;thumb_norm=85. if native_thumb_rest else 28.
- tv,tr=bounded_lm(thumb_fun,thumb_seed,np.array([-span,-span,-span,-50.,-30.,-55.]),np.array([span,span,span,50.,30.,55.]),iterations=18,progress=progress,norm_limit=thumb_norm);wanted,tp,sd,gap,bone,veto,padgap=thumb_metrics(tv);pen=max(0.,float(-sd.min()));tm=dict(penetration=pen,index_gap=gap,thumb_distal_pad_gap=padgap);route=dict(kind='Native thumb opposition only',parameters=tv.tolist(),fit=tr,frozen_fourfinger450=True,seed=thumb_seed.tolist(),thumb_rotation_norm_limit=thumb_norm);setpose(wanted);ss=skin();quality=dict(palm_contact_gap=me['palm_gap'],shaft_penetration=max([pen,me['palm_penetration'],*me['penetration'].values()]),finger_surface_gap=max(me['gaps'].values()),index_gap=gap,thumb_distal_pad_gap=padgap,bone_overlap=bone,backward_curl=max(0.,.05-min(scores.values())),hand_horse_penetration=0.,**veto);result=dict(quality=quality,paths={str(k):v.tolist() for k,v in paths.items()},thumb=tp.tolist(),thumb_route=route,joint_fit=report,thumb_metrics=tm,curl_scores=scores)
+ tv,tr=bounded_lm(thumb_fun,thumb_seed,np.array([-span,-span,-span,-50.,-30.,-55.]),np.array([span,span,span,50.,30.,55.]),iterations=18,progress=progress,norm_limit=thumb_norm);wanted,tp,sd,gap,bone,veto,padgap=thumb_metrics(tv);pen=max(0.,float(-sd.min()));tm=dict(penetration=pen,index_gap=gap,thumb_distal_pad_gap=padgap);route=dict(kind='Native thumb opposition only',parameters=tv.tolist(),fit=tr,frozen_fourfinger450=not enclosing495,seed=thumb_seed.tolist(),thumb_rotation_norm_limit=thumb_norm);setpose(wanted);ss=skin();quality=dict(palm_contact_gap=me['palm_gap'],shaft_penetration=max([pen,me['palm_penetration'],*me['penetration'].values()]),finger_surface_gap=max(me['gaps'].values()),index_gap=gap,thumb_distal_pad_gap=padgap,bone_overlap=bone,backward_curl=max(0.,.05-min(scores.values())),hand_horse_penetration=0.,**veto);result=dict(quality=quality,paths={str(k):v.tolist() for k,v in paths.items()},thumb=tp.tolist(),thumb_route=route,joint_fit=report,thumb_metrics=tm,curl_scores=scores)
  result['thumb_route']['articulation_origin']='native_rest494' if native_thumb_rest else 'inherited435'
  result['thumb_route']['qualification']='Unqualified contact fit; visible web, thumb/index separation and whole-hand anatomy require image review.'
  return wanted,result,[report]

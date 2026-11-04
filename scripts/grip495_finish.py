@@ -1,0 +1,24 @@
+import json
+from pathlib import Path
+from movie_factory import production_workflow as wf,production_knowledge as pk,retrospective as rt
+from movie_factory.hash_validation479 import scope
+R=Path.cwd();D=R/'results/grip495-enclosure';C=wf.Controller(R,'.runtime/factory-entry.sqlite3');T='sikh335-supporting-appearance'
+bind=lambda p:dict(path=p,sha256=pk.file_hash(R/p));write=lambda n,x:(D/n).write_text(json.dumps(x,indent=2)+'\n')
+with scope():
+ s=C.state(T);assert s['cycle']==463
+ note='495Director rejection confirmed: exterior shaft tangency passed old numeric and critic review.461/462coupled fits improve placement but fail actual penetration/enclosure; neither is accepted.463stopped before fitting because native spear is Curve, not Mesh. Code repair now uses copied curve bevel, preserves spline points/length, and39tests pass.24mmdiameter trial remains NOT_RUN. Three original slots461..463consumed, no refund or native retry authority inferred. No fresh critic call or spending. Show462progress and moderate-distance camera-sightline views, explicitly unqualified.'
+ ev={k:bind(p) for k,p in dict(authority='results/grip495-enclosure/DIRECTOR495.md',failure461='results/grip495-enclosure/C461_REVIEW.json',failure462='results/grip495-enclosure/C462_REVIEW.json',failure463='.runtime/factory-native/grip495-c463-gripTarget/worker-status.json',trace463='.runtime/factory-native/grip495-c463-gripTarget/stderr.log',tests='.runtime/context-hygiene/runs/grip495-curve-repair-tests/stdout.log',gallery='results/grip495-enclosure/GALLERY.json',learnings='results/grip495-enclosure/LEARNINGS.md').items()}
+ write('C463_REVIEW.json',dict(status='FAIL',classification='IMPLEMENTATION_FAULT',origin='grip495-c463-gripTarget',target_unchanged=True,thresholds_unchanged=True,observation='Curve has no vertices; corrected implementation adjusts native bevel depth and verifies evaluated radius. Same24mmtarget and quality thresholds.',evidence=ev))
+ with C.connect() as con:z=rt.snapshot(con,T)
+ pending={k:v for k,v in z['gates'].items() if v['status']=='TESTING' and v['plan']==pk.digest(s['brief'])};eid='grip495-c463-code-failure'
+ if pending:
+  C.retrospective(T,'outcome',dict(role='production',attempt='463:'+s['fingerprint'],observations=[dict(requirement=k,status='NOT_TESTED',observation=note) for k in pending],evidence=ev),eid)
+  for k,v in pending.items():C.retrospective(T,'evaluate',dict(key=k,evaluation=dict(admission_event=v['admitted_event'],outcome_event=eid,result='inconclusive',observation=note,evidence=ev)),eid+'-'+k)
+ g=C.governance_status(T)
+ write('FINAL_STATE.json',dict(task=T,cycle=463,status='BLOCKED_EXISTING_GRANT_EXHAUSTED',logical_remaining=0,governance_remaining=g['remaining'],retained_render_cycle=462,artistic_acceptance=False,motion_acceptance=False,observation=note,evidence=ev,next_package='One exact native curve-radius repair retry if Director authorizes. Exit:24mmactual shaft plus unchanged contact/preservation guards; reveal axial/palm/dorsal/shot views. Any failure remains failure; no automatic variants.'))
+ ev['assessment']=bind('results/grip495-enclosure/FINAL_STATE.json')
+ packet=pk.task_packet(R,pk.read_json(R,s['brief']['knowledge_task']))
+ review=dict(packet_digest=packet['packet_digest'],checks=[dict(id=o['id'],kind=o['check_kind'],status='NOT_RUN' if o['id']=='visual_gate' else 'PASS',action_taken='Preserve accepted interfaces and original authority; record actual failures without artistic promotion.',observation=note if o['id'] in ['visual_gate','au_contact','stopping','anticipation','strategy'] else 'Applied within static hand/shaft correction; original unrelated domains preserved and not newly qualified.',evidence=list(ev.values())) for o in packet['obligations']],hypotheses=[dict(prediction='External tangency can pass proximity.',observation='Director495and signed edge control confirm459outside grasp.',response='Add enclosure and actual multiview requirements.',result='resolved'),dict(prediction='A slimmer shaft may fit native fingers.',observation='463implementation error prevented the fit; repaired but not rerun.',response='Keep NOT_RUN and request one bounded retry.',result='unresolved')],adjacent_regressions='461/462accepted horse/reins/non-hand matrices preserved, but grip still fails. No candidate promoted;463has no corrected native.',stopping_reason='Existing490ten-cycle grant exhausted; one exact technical retry requested. Progress images are unqualified.')
+ write('knowledge-review.json',review);write('knowledge-gate.json',pk.check_review(R,packet,review))
+ handoff=C.handoff438(T,'authority_exhausted',dict(state=ev['assessment'],gallery=ev['gallery'],failure=ev['failure463']),'grip495-exhausted-handoff');write('HANDOFF.json',handoff)
+ print(json.dumps(dict(remaining=g['remaining'],handoff=handoff)))
