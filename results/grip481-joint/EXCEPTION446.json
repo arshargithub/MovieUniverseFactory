@@ -1,0 +1,47 @@
+{
+  "decision": "approve_governance_exception",
+  "task": "sikh335-supporting-appearance",
+  "human_source": {
+    "path": "results/grip481-joint/DIRECTOR481.md",
+    "sha256": "07871356090ac9e5f0e6ab1d114060843e6ac989f074076129443c4d5723ce49"
+  },
+  "assignment": {
+    "node": "leader-finish429",
+    "limit": 8,
+    "acknowledges_retirement": true,
+    "operations": [
+      "construction",
+      "native_transport",
+      "key_pose_render",
+      "motion_preview",
+      "review"
+    ],
+    "recipes": [
+      "d3f8659e2d0c5fa6f1d7188d45b5f4f84eb3c08276517564a9d9578f6a5ca2d8",
+      "075c28add45bdcf408e2a740c8d97effb05a47920da4436810770cfebb535abc",
+      "b492f20c6fcc0a3dc27c94b3b5a57d591ef990a01f2f1a445826f5d8dc4792b9",
+      "44df12722663225a21581c2dec3b3426b5970023e17b01f4378bd4251ea46995",
+      "ee79358dff7941d3d5be623c578358f76aa91be3ee5b187c3290446ded8e80fa",
+      "1dd86b081f26e13bf2b27d71fbeb7ad1a640ca5fe707f0bd6ccb736460c51b33"
+    ],
+    "new_variants": false,
+    "renew_automatically": false,
+    "scope": "481ten additional grip slots444..453: exact actual-skin joint closed-grasp/palm-contact assignment, wrist orientation<=28degrees, arm/wrist positions and shaft fixed. Original failure history and model/spend bounds retained.",
+    "expiry": "At453or grip completion; no automatic renewal or borrowing from drop/hoist.",
+    "evidence": {
+      "authority": {
+        "path": "results/grip481-joint/DIRECTOR481.md",
+        "sha256": "07871356090ac9e5f0e6ab1d114060843e6ac989f074076129443c4d5723ce49"
+      },
+      "strategy": {
+        "path": "results/grip481-joint/STRATEGY-c446.md",
+        "sha256": "759051bc02311d6352c1559ad676e3607060be75355631db1b990d4c48dcb111"
+      },
+      "failure": {
+        "path": "results/grip481-joint/RETRO445.md",
+        "sha256": "3c18073ad5e2249f27f7b6e043ea0c94bbc5280955bcb95bbbf39bb10b991683"
+      }
+    },
+    "reason": "481approves the recommended reassessed joint grasp/contact method after443closed-control failure."
+  }
+}

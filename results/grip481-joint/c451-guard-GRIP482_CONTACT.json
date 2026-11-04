@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "guard": "GRIP482_CONTACT",
+  "definition": {
+    "wrist_bend": 0.65,
+    "palm_contact_gap": 0.006,
+    "shaft_penetration": 0.003,
+    "finger_surface_gap": 0.004,
+    "index_gap": 0.006,
+    "bone_overlap": 0,
+    "backward_curl": 0,
+    "erect_thumb": 0,
+    "index_below_pinky": 0,
+    "hand_horse_penetration": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip_fk482.py",
+    "sha256": "7e09cba49bc70542ff4069a9278ad19b0671f2b873207447cf250950f8023e7e"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "0f36ac5dd955189f8faf15715674719e42d5cc4759589de292b151653bccdbae"
+  },
+  "tests": {
+    "path": "results/grip481-joint/tests-c451-v1.log",
+    "sha256": "590b02240c80ae15c0ac041f6b4181e6b698b9bc3a2adc4fe529fa464fe05bd7"
+  },
+  "checks": {
+    "closed_scope": true,
+    "source_calibrated_curl": true,
+    "distributed_power_grip_prior": true,
+    "exact_link_lengths": true,
+    "actual_distal_pad_region": true,
+    "bounded_wrist_rotation": true,
+    "wrist_position_fixed": true,
+    "actual_modifier_skin_not_proxy": true,
+    "palmar_contact_region": true,
+    "pre_bake_checkpoint_reviewed": true
+  },
+  "scope": "Reviewed handler and synthetic/registry tests only; no native/visual form qualification."
+}

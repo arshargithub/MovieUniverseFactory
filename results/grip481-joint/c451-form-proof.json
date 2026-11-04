@@ -1,0 +1,253 @@
+{
+  "verdict": "PASS",
+  "observation": "451canonical276static grasp retained: four native fingers curve inward around shaft; thumb curls over index rather than projecting as a thumbs-up or passing backwards. Actual palmar/dorsal/axial images and native joint overlay distinguish thumb from index; whole-arm context shows supported wrist and cuff. Actual shaft collision0.285mm, four-finger contact<=0.362mm, thumb-index surface gap2.081mm, forearm-hand deviation16.9degrees; no frozen-domain regression. Images, not these numbers, supply scoped form judgment. Source-pose only: no drop/hoist/moving contact, stale flag or whole-character acceptance.",
+  "comparison": "Actual three source-pose views and whole-arm context, paired with the real mechanics photo; generated guidance not factual proof.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/grip481-c451-formGate/snapshot.json",
+      "sha256": "273f9f55fcf0e4f457454d0e76bb61c41a51b15eff60e085bc68715b63593883"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/grip481-c451-formGate/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/grip481-c451-formGate/script-diagnostics.json",
+      "sha256": "437993a6fce316245a83eac5cc29bd6cc9eaef4c96f29f07b1152a71fd78a80b"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/grip481-c451-formGate/frame.png",
+      "sha256": "c047bb6f01fffad96e40e1b15eede191fe51dae18df814eefdcdd95cb8d6e90d"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/grip481-c451-formGate/frames.json",
+      "sha256": "a6fec26b5a894d6da32424f4adbf34c151bedb78ccbd8d8111785e198533c039"
+    },
+    "frame_276": {
+      "path": ".runtime/factory-native/grip481-c451-formGate/frame.png",
+      "sha256": "c047bb6f01fffad96e40e1b15eede191fe51dae18df814eefdcdd95cb8d6e90d"
+    },
+    "assessment": {
+      "path": "results/grip481-joint/FORM451_VISUAL_REVIEW.json",
+      "sha256": "2dff3ba8d894273ebbaac03144bf23dac10b34d404efa75c07d517f70d1c7549"
+    }
+  },
+  "run_digest": "93e54ea943334b1ee47ae352e617e6f67ccdd0804d33d76aea1e6ddee03fed2d",
+  "proof_kinds397": [
+    "transport",
+    "target_form"
+  ],
+  "subproofs397": [
+    {
+      "criteria": [
+        "grasp_form475"
+      ],
+      "feature": "leader-grasp-anatomy",
+      "proof_kind": "target_form",
+      "conditions": {
+        "scope": "Canonical native grasp at276only. Explicit source_form marker blocks production/moving use; old shaft animation/flag not qualified.",
+        "native": {
+          "path": ".runtime/factory-native/grip481-c451-gripTarget/scene.blend",
+          "sha256": "403aab08c777910adf4d318590c0201bb32ae55148d671c428feb774ce792bb3"
+        },
+        "binding": {
+          "path": ".runtime/factory-native/grip481-c451-gripTarget/grasp-binding481.json",
+          "sha256": "64a77dd91b53823f4a9e61be987204e7f7d2d2af37f2fce081ec6430d6dcda68"
+        },
+        "profile": "Actual276palmar/dorsal/axial + whole-arm/cuff and physical grasp reference. Original action claims/other frames remain unresolved.",
+        "pending": [
+          "Consume/requalify binding in separately authorized drop then hoist",
+          "Refresh flag for changed pole trajectory",
+          "All-phase moving contact and full-speed DirectorAV",
+          "Whole leader/garment readiness"
+        ]
+      },
+      "evidence": {
+        "grasp_enclosure": {
+          "binding": {
+            "path": ".runtime/factory-native/grip481-c451-probePalmar/frame.png",
+            "sha256": "62b07005b361658bd57655f63b1a7388e8dcaaa312c8f31955a887b1618357a8"
+          },
+          "candidate_digest": "19e5c729f548ffa651b2b74f12fd2d72d2af44e651ce412b93d2656e2aeb2a6b",
+          "mode": "image",
+          "observation": "Four separate inward-curled digits wrap the upright shaft; nail surfaces and knuckles agree with native joint orientation. Dorsal and axial controls expose the opposite surfaces; no backwards hooks or index shaft intersection remain."
+        },
+        "grasp_thumb": {
+          "binding": {
+            "path": ".runtime/factory-native/grip481-c451-formGate/frame.png",
+            "sha256": "c047bb6f01fffad96e40e1b15eede191fe51dae18df814eefdcdd95cb8d6e90d"
+          },
+          "candidate_digest": "19e5c729f548ffa651b2b74f12fd2d72d2af44e651ce412b93d2656e2aeb2a6b",
+          "mode": "image",
+          "observation": "Actual thumb chain roots at the palm and bends across the index side, with curled distal phalanx resting over index; no erect gesture, crushed thumb/index or backwards forearm. Axial joint overlay verifies which visible loop belongs to thumb versus index; unmarked images carry the verdict."
+        },
+        "grasp_wrist": {
+          "binding": {
+            "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+            "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+          },
+          "candidate_digest": "19e5c729f548ffa651b2b74f12fd2d72d2af44e651ce412b93d2656e2aeb2a6b",
+          "mode": "image",
+          "observation": "Wrist aligns with forearm without the previous strained clasp. Whole-arm/cuff context and axial view show a supported source pose, no cuff twist or wrist displacement; all non-hand bones/horse/reins remain exact to source."
+        }
+      },
+      "contract_checks397": [
+        {
+          "id": "grasp_form475",
+          "status": "PASS",
+          "observation": "451canonical276static grasp retained: four native fingers curve inward around shaft; thumb curls over index rather than projecting as a thumbs-up or passing backwards. Actual palmar/dorsal/axial images and native joint overlay distinguish thumb from index; whole-arm context shows supported wrist and cuff. Actual shaft collision0.285mm, four-finger contact<=0.362mm, thumb-index surface gap2.081mm, forearm-hand deviation16.9degrees; no frozen-domain regression. Images, not these numbers, supply scoped form judgment. Source-pose only: no drop/hoist/moving contact, stale flag or whole-character acceptance.",
+          "cells": [
+            {
+              "id": "enclosure",
+              "status": "PASS",
+              "evidence": [
+                "grasp_enclosure"
+              ],
+              "observation": "Four separate inward-curled digits wrap the upright shaft; nail surfaces and knuckles agree with native joint orientation. Dorsal and axial controls expose the opposite surfaces; no backwards hooks or index shaft intersection remain.",
+              "comparison463": {
+                "claim": "grasp475_enclosure",
+                "manifest": {
+                  "path": "results/grip481-joint/c451-outcome.json",
+                  "sha256": "2504576337002f8ca233bb768e5abe92a024f03702753550fae4c99679014862"
+                },
+                "reference_frame": 0,
+                "candidate_frame": 276,
+                "view": "grip481_palmar",
+                "reference_source": {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                "reference_image": {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                "candidate_image": "grasp_enclosure",
+                "paired_image": {
+                  "path": "results/grip481-joint/c451-form/enclosure-pair.png",
+                  "sha256": "9cbd224b878d11d8743de9c1ab14a8f508b894b1dce0ffb586d17a1f169b3508"
+                },
+                "candidate_sample": {
+                  "path": "results/grip481-joint/c451-form/enclosure-sample.json",
+                  "sha256": "5dabb5e3dbe64137c6804736daaa7c26fdea36bcf995997f4d4e1f737ff9684c"
+                },
+                "observed": "Four separate inward-curled digits wrap the upright shaft; nail surfaces and knuckles agree with native joint orientation. Dorsal and axial controls expose the opposite surfaces; no backwards hooks or index shaft intersection remain.",
+                "largest_mismatch": "Finger spacing/modelled knuckles differ from the physical hand. The other rein hand partly occludes lower palm in palmar view; dorsal and axial images expose full scoped stack.",
+                "projection_limits": "Physical photo is a different hand, scale, lighting and camera. No exact shape/angle or identity matching; contact appearance only.",
+                "mismatch_status": "optional"
+              }
+            },
+            {
+              "id": "thumb",
+              "status": "PASS",
+              "evidence": [
+                "grasp_thumb"
+              ],
+              "observation": "Actual thumb chain roots at the palm and bends across the index side, with curled distal phalanx resting over index; no erect gesture, crushed thumb/index or backwards forearm. Axial joint overlay verifies which visible loop belongs to thumb versus index; unmarked images carry the verdict.",
+              "comparison463": {
+                "claim": "grasp475_thumb",
+                "manifest": {
+                  "path": "results/grip481-joint/c451-outcome.json",
+                  "sha256": "2504576337002f8ca233bb768e5abe92a024f03702753550fae4c99679014862"
+                },
+                "reference_frame": 0,
+                "candidate_frame": 276,
+                "view": "grip481_axial",
+                "reference_source": {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                "reference_image": {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                "candidate_image": "grasp_thumb",
+                "paired_image": {
+                  "path": "results/grip481-joint/c451-form/thumb-pair.png",
+                  "sha256": "671114e07f3fa1429b5ca1b7e96adafea4c20363203be6c54a30be5394d6c71b"
+                },
+                "candidate_sample": {
+                  "path": "results/grip481-joint/c451-form/thumb-sample.json",
+                  "sha256": "5925b74dfc888a1e551121037258c950049a986e7b5d70ad55afea9cca31b1e9"
+                },
+                "observed": "Actual thumb chain roots at the palm and bends across the index side, with curled distal phalanx resting over index; no erect gesture, crushed thumb/index or backwards forearm. Axial joint overlay verifies which visible loop belongs to thumb versus index; unmarked images carry the verdict.",
+                "largest_mismatch": "Native thumb web/knuckle is more angular than the photographic hand at macro scale. At the intended arm framing it reads as a clasp, not an aberrant joint; no claim of photographic hand anatomy.",
+                "projection_limits": "Axial view is elevated relative to the physical palmar photo. The three actual views are complementary; no occluded tip position is inferred from one silhouette.",
+                "mismatch_status": "optional"
+              }
+            },
+            {
+              "id": "wrist",
+              "status": "PASS",
+              "evidence": [
+                "grasp_wrist"
+              ],
+              "observation": "Wrist aligns with forearm without the previous strained clasp. Whole-arm/cuff context and axial view show a supported source pose, no cuff twist or wrist displacement; all non-hand bones/horse/reins remain exact to source.",
+              "comparison463": {
+                "claim": "grasp475_wrist",
+                "manifest": {
+                  "path": "results/grip481-joint/c451-outcome.json",
+                  "sha256": "2504576337002f8ca233bb768e5abe92a024f03702753550fae4c99679014862"
+                },
+                "reference_frame": 0,
+                "candidate_frame": 276,
+                "view": "grip481_dorsal",
+                "reference_source": {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                "reference_image": {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                "candidate_image": "grasp_wrist",
+                "paired_image": {
+                  "path": "results/grip481-joint/c451-form/wrist-pair.png",
+                  "sha256": "6b055f37edda96cf5fe8cc33d321a37688b8e0053e2be4f095610f942d390d8b"
+                },
+                "candidate_sample": {
+                  "path": "results/grip481-joint/c451-form/wrist-sample.json",
+                  "sha256": "b22ef15161765c67f19fe8cc4adb2eb5e22dbcb475c647968dda502ea044ec36"
+                },
+                "observed": "Wrist aligns with forearm without the previous strained clasp. Whole-arm/cuff context and axial view show a supported source pose, no cuff twist or wrist displacement; all non-hand bones/horse/reins remain exact to source.",
+                "largest_mismatch": "Existing upper arm is still an unaccepted choreography pose. This source-form judgment does not qualify the arm action, source pole animation or stale flag.",
+                "projection_limits": "Physical photo supplies grasp mechanics only; it is not authority for mounted arm or wrist angle. Native body context supplies supported appearance.",
+                "mismatch_status": "optional"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Retain canonical276source grasp only. Other phases, moving use, flag and whole leader remain unqualified."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "NOT_TESTED",
+      "observation": "451canonical276static grasp retained: four native fingers curve inward around shaft; thumb curls over index rather than projecting as a thumbs-up or passing backwards. Actual palmar/dorsal/axial images and native joint overlay distinguish thumb from index; whole-arm context shows supported wrist and cuff. Actual shaft collision0.285mm, four-finger contact<=0.362mm, thumb-index surface gap2.081mm, forearm-hand deviation16.9degrees; no frozen-domain regression. Images, not these numbers, supply scoped form judgment. Source-pose only: no drop/hoist/moving contact, stale flag or whole-character acceptance."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "451canonical276static grasp retained: four native fingers curve inward around shaft; thumb curls over index rather than projecting as a thumbs-up or passing backwards. Actual palmar/dorsal/axial images and native joint overlay distinguish thumb from index; whole-arm context shows supported wrist and cuff. Actual shaft collision0.285mm, four-finger contact<=0.362mm, thumb-index surface gap2.081mm, forearm-hand deviation16.9degrees; no frozen-domain regression. Images, not these numbers, supply scoped form judgment. Source-pose only: no drop/hoist/moving contact, stale flag or whole-character acceptance."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "451canonical276static grasp retained: four native fingers curve inward around shaft; thumb curls over index rather than projecting as a thumbs-up or passing backwards. Actual palmar/dorsal/axial images and native joint overlay distinguish thumb from index; whole-arm context shows supported wrist and cuff. Actual shaft collision0.285mm, four-finger contact<=0.362mm, thumb-index surface gap2.081mm, forearm-hand deviation16.9degrees; no frozen-domain regression. Images, not these numbers, supply scoped form judgment. Source-pose only: no drop/hoist/moving contact, stale flag or whole-character acceptance."
+    },
+    "ownership455": {
+      "status": "NOT_TESTED",
+      "observation": "451canonical276static grasp retained: four native fingers curve inward around shaft; thumb curls over index rather than projecting as a thumbs-up or passing backwards. Actual palmar/dorsal/axial images and native joint overlay distinguish thumb from index; whole-arm context shows supported wrist and cuff. Actual shaft collision0.285mm, four-finger contact<=0.362mm, thumb-index surface gap2.081mm, forearm-hand deviation16.9degrees; no frozen-domain regression. Images, not these numbers, supply scoped form judgment. Source-pose only: no drop/hoist/moving contact, stale flag or whole-character acceptance."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "451canonical276static grasp retained: four native fingers curve inward around shaft; thumb curls over index rather than projecting as a thumbs-up or passing backwards. Actual palmar/dorsal/axial images and native joint overlay distinguish thumb from index; whole-arm context shows supported wrist and cuff. Actual shaft collision0.285mm, four-finger contact<=0.362mm, thumb-index surface gap2.081mm, forearm-hand deviation16.9degrees; no frozen-domain regression. Images, not these numbers, supply scoped form judgment. Source-pose only: no drop/hoist/moving contact, stale flag or whole-character acceptance."
+    },
+    "grasp_form475": {
+      "status": "PASS",
+      "observation": "451canonical276static grasp retained: four native fingers curve inward around shaft; thumb curls over index rather than projecting as a thumbs-up or passing backwards. Actual palmar/dorsal/axial images and native joint overlay distinguish thumb from index; whole-arm context shows supported wrist and cuff. Actual shaft collision0.285mm, four-finger contact<=0.362mm, thumb-index surface gap2.081mm, forearm-hand deviation16.9degrees; no frozen-domain regression. Images, not these numbers, supply scoped form judgment. Source-pose only: no drop/hoist/moving contact, stale flag or whole-character acceptance."
+    }
+  }
+}

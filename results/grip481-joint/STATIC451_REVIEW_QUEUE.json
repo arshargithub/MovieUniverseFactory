@@ -1,0 +1,42 @@
+{
+  "status": "AWAITING_DIRECTOR_STATIC_FORM_REVIEW",
+  "candidate": {
+    "path": "results/grip481-joint/grasp451-review.png",
+    "sha256": "f72ecec9c1294227b5c4a8684634091987199e407fdb902ee87376fc75a4d343"
+  },
+  "metadata": {
+    "path": "results/grip481-joint/grasp451-review.metadata.json",
+    "sha256": "0fc30eb269083365daaaacaa7c81f4ef0c0158dceec6570d89f84a068cdb4cba"
+  },
+  "native": {
+    "path": ".runtime/factory-native/grip481-c451-gripTarget/scene.blend",
+    "sha256": "403aab08c777910adf4d318590c0201bb32ae55148d671c428feb774ce792bb3"
+  },
+  "binding": {
+    "path": ".runtime/factory-native/grip481-c451-gripTarget/grasp-binding481.json",
+    "sha256": "64a77dd91b53823f4a9e61be987204e7f7d2d2af37f2fce081ec6430d6dcda68"
+  },
+  "agent_assessment": {
+    "path": "results/grip481-joint/FORM451_VISUAL_REVIEW.json",
+    "sha256": "2dff3ba8d894273ebbaac03144bf23dac10b34d404efa75c07d517f70d1c7549"
+  },
+  "typed_proof": {
+    "path": "results/grip481-joint/c451-form-proof.json",
+    "sha256": "0ee197cc8b5b731d7331e945531ef5e6842e948f93bf2b9c9424cb825edd7c75"
+  },
+  "knowledge_gate": {
+    "path": "results/grip481-joint/knowledge451-gate.json",
+    "sha256": "9bc9cbbed81abf80b26b66e696750d89c341579c77d38ee18dcc5a15e460cfd9"
+  },
+  "known_scope_limits": [
+    "One canonical source pose276only, renderer refuses production/moving use",
+    "No other-frame grip/drop/hoist/flag qualification",
+    "Current upper-arm choreography, underarm garment, whole leader/crowd remain unfinished",
+    "No direct motion/audio/DirectorAVor final release acceptance"
+  ],
+  "pending_human_judgments": [
+    "Does the static starting grasp read as a credible spear clasp at the intended shot scale?"
+  ],
+  "production_approved": false,
+  "protected_masters": {}
+}

@@ -1,0 +1,43 @@
+{
+  "status": "STATIC_TARGET_RETAINED",
+  "observation": "451canonical276static grasp retained: four native fingers curve inward around shaft; thumb curls over index rather than projecting as a thumbs-up or passing backwards. Actual palmar/dorsal/axial images and native joint overlay distinguish thumb from index; whole-arm context shows supported wrist and cuff. Actual shaft collision0.285mm, four-finger contact<=0.362mm, thumb-index surface gap2.081mm, forearm-hand deviation16.9degrees; no frozen-domain regression. Images, not these numbers, supply scoped form judgment. Source-pose only: no drop/hoist/moving contact, stale flag or whole-character acceptance.",
+  "frame": 276,
+  "cells": {
+    "enclosure": {
+      "status": "PASS",
+      "step": "probePalmar",
+      "observation": "Four separate inward-curled digits wrap the upright shaft; nail surfaces and knuckles agree with native joint orientation. Dorsal and axial controls expose the opposite surfaces; no backwards hooks or index shaft intersection remain.",
+      "largest_mismatch": "Finger spacing/modelled knuckles differ from the physical hand. The other rein hand partly occludes lower palm in palmar view; dorsal and axial images expose full scoped stack.",
+      "projection_limits": "Physical photo is a different hand, scale, lighting and camera. No exact shape/angle or identity matching; contact appearance only."
+    },
+    "thumb": {
+      "status": "PASS",
+      "step": "formGate",
+      "observation": "Actual thumb chain roots at the palm and bends across the index side, with curled distal phalanx resting over index; no erect gesture, crushed thumb/index or backwards forearm. Axial joint overlay verifies which visible loop belongs to thumb versus index; unmarked images carry the verdict.",
+      "largest_mismatch": "Native thumb web/knuckle is more angular than the photographic hand at macro scale. At the intended arm framing it reads as a clasp, not an aberrant joint; no claim of photographic hand anatomy.",
+      "projection_limits": "Axial view is elevated relative to the physical palmar photo. The three actual views are complementary; no occluded tip position is inferred from one silhouette."
+    },
+    "wrist": {
+      "status": "PASS",
+      "step": "probeDorsal",
+      "observation": "Wrist aligns with forearm without the previous strained clasp. Whole-arm/cuff context and axial view show a supported source pose, no cuff twist or wrist displacement; all non-hand bones/horse/reins remain exact to source.",
+      "largest_mismatch": "Existing upper arm is still an unaccepted choreography pose. This source-form judgment does not qualify the arm action, source pole animation or stale flag.",
+      "projection_limits": "Physical photo supplies grasp mechanics only; it is not authority for mounted arm or wrist angle. Native body context supplies supported appearance."
+    }
+  },
+  "scope": "Canonical source pose only; production/moving rendering remains guard-blocked.",
+  "evidence": {
+    "overlay": {
+      "path": "results/grip481-joint/c451-axial-joint-overlay.png",
+      "sha256": "ff8f511d5c9d6b23a6048fdb4849999a16aa3f25e7481e1e943bbe3c028a5fd9"
+    },
+    "actual": {
+      "path": ".runtime/factory-native/grip481-c451-gripTarget/power482.json",
+      "sha256": "e9a5f3b1683118eed4dc6720348e588f7598d447a786dc7afa6698d052b16e4f"
+    },
+    "binding": {
+      "path": ".runtime/factory-native/grip481-c451-gripTarget/grasp-binding481.json",
+      "sha256": "64a77dd91b53823f4a9e61be987204e7f7d2d2af37f2fce081ec6430d6dcda68"
+    }
+  }
+}

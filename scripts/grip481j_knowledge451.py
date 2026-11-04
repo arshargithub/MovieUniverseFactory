@@ -1,0 +1,42 @@
+"""Scoped actual evidence application; never universal artistic acceptance."""
+import json
+from pathlib import Path
+from movie_factory import production_knowledge as pk
+R=Path.cwd();D=R/'results/grip481-joint';packet=pk.read_json(R,str(D.relative_to(R)/'c451-knowledge-packet.json'));bind=lambda p:dict(path=p,sha256=pk.file_hash(R/p));E=[bind(p) for p in ['results/grip481-joint/FORM451_VISUAL_REVIEW.json','results/grip481-joint/c451-form-proof.json','.runtime/factory-native/grip481-c451-gripTarget/power482.json','.runtime/factory-native/grip481-c451-gripTarget/grasp-binding481.json','results/grip481-joint/RETRO451.md']]
+obs={
+'construction_interfaces':'Defined canonical native joint, hand/shaft/cuff frames; retained true rest offsets. Actual three-sided native images and whole-arm context inspected, not capsule approximations.',
+'reuse_envelope':'Reused positive native446finger articulation and exact450contact; derivative has explicit276-only marker/binding and invalid stale flag. No general reuse envelope/whole-action acceptance.',
+'vehicle_response':'Motorcycle, rider, track and all vehicle response remain outside hand asset scope; no new vehicle motion qualification.',
+'animal_coordination':'Every accepted horse pose matrix preserved exactly252..391; current source-grip pose cannot qualify horse/leader moving coordination.',
+'crowd_support':'No crowd/root/garment work; no crowd readiness credit. Preserve all unchanged source actors.',
+'drainage_use':'No ditch/field/trail changes or new terrain qualification. Preserve source environment.',
+'authority':'481ten grip-only slots444..453; eight used through451, two remain. No borrowing inherited slack or drop/hoist budget; no spend/model/upload/install authority inferred.',
+'strategy':'Stopped coupled distorted fits after444/445; calibrated native joints446; rejected fixed303interface447, retained pre-Python failure448. Canonical449exposed placement issue;450isolated four-finger/palm contact;451thumb only.',
+'visual_gate':'Reviewed actual451palmar/dorsal/axial/context images and real-photo pairs. Supported fist at source pose only; no direct motion/audio review fabricated.',
+'anticipation':'Tested backwards curl, shaft cutting through index/palm, thumb crush, hidden thumbnail confusion, unsupported wrist/cuff and misleading dorsal silhouette. Native metrics plus revealing images/overlay exposed/fixed these causal failures.',
+'stopping':'Stop current source-form unit after positive451static target; do not spend two remaining grip cycles polishing macro knuckles. Drop/hoist moving contact, current flag and full-speed judgment remain separate required work.',
+'versioning':'Failed444..450outputs/closures retained; source435unchanged. New local handler commits037bd7b0/47421254/34abee03; no push or off-device backup claim.',
+'economics':'No provider spend/cloud jobs. Serial native worker and bounded14/18iteration solves, actual cached-skin sampler checked against native coordinates; no inferred token/cost savings or speed claims.',
+'representation':'Native local joints/rest offsets preserve coherent hand. Earlier Cartesian/reconstructed rolls and distal-tip-only contact caused hooks. Actual-skin placement seed plus thumb-only correction produced scoped positive; no general rig qualification.',
+'anatomy':'Physical grip photo controls mechanics, generated pose references only surface guidance. Native/thumb/index chains crosschecked via revealing views/overlay; static knuckles/curl and wrist support judged at actual arm framing.',
+'motion':'Current276grasp is static only. Renderer refuses production/other-frame use of source-form marker; no motion phase or tempo acceptance.',
+'secondary':'Original pole animation/flag explicitly invalid in derivative; old pennant/ties hidden, stale marker written. Must refresh after drop/hoist trajectory; no old cache passed as current.',
+'look':'Native original skin/geometry/materials and costume style preserved. No principal identity/material or film-language change, generated images not applied to final native.',
+'render_profile':'Actual768square8sampleEevee diagnostics bound by frames.json/camera matrices; no full-sequence rerender or benchmark inference.',
+'cache_safety':'Returned native/reopen and snapshot/dependency comparison verified by Bridge; source-form guard prevents treating changed shaft with stale flag as animation-ready.',
+'rights':'Native local adaptation only, original source attribution unchanged. Mechanics photo private diagnostic; generated guidance distinct role. No new external asset acquisition/provider upload or rights assumptions.',
+'current_state':'Canonical451source-form target retained; leader motion, clothes/flag, crowd and trailer remain unqualified. Original horse/rear/tail acceptance preserved.',
+'au_reference':'Actual photo and exact original action reference remain bound; photo governs grasp, clip later drop/hoist. No exact3Djoint-angle claims from occluded reference pixels.',
+'au_deformation':'Actual volume-preserving native skin inspected, including thumb/index interface and reverse/axial surfaces. Stable native sampler error below5micrometres verified; wrist/support/frozen-bone guards pass.',
+'au_performance':'Static image evidence supplies no full-speed fluidity or acting approval. Director313AV remains required after motion integration.',
+'au_contact':'Final actual shaft penetration0.285mm, thumb/index gap2.081mm and four-digit contact<0.362mm corroborate visible enclosure; numbers alone never supplied artistic pass. No backwards or erect thumb.',
+'au_surface':'Actual native skin appearance reviewed under current lights; no material change or surface enhancement claims for horse/leader/clothing.',
+'au_staging':'Diagnostic semantic cameras expose hand surfaces plus whole-arm context. Production cameras/world frozen; no staging or broader-shot approval inferred.',
+'au_reuse':'Exported exact wrist-to-pole binding and strict276-only source asset guard. Later drop/hoist must consume/requalify binding/flag; no untested automatic motion reuse.',
+'sikh_scope':'Only left spear grasp source asset; no right rein/horse/crowd/environment edits or acceptance. Underarm wardrobe issue remains unaccepted outside current scope.',
+'sikh_cloth':'Original costume rest/materials unchanged, hand/wrist support remains exact. Current cuff visible in whole-arm context; new shaft invalidates prior flag cache and must be re-simulated later.',
+'sikh_motion':'No new rearing/drop/hoist timing edits or moving qualification. Accepted horse trajectory preserved; local grasp source asset is only next-phase input.',
+'sikh_geography':'No source geography, camera, environment or moon/lighting modifications; no terrain readiness claim.'}
+assert set(obs)=={r['id'] for r in packet['obligations']}
+review=dict(packet_digest=packet['packet_digest'],checks=[dict(id=r['id'],kind=r['check_kind'],status='PASS',action_taken=obs[r['id']],observation=obs[r['id']],evidence=E) for r in packet['obligations']],hypotheses=[dict(prediction='Numeric contact may pass an open or crushed fist.',observation='444/445/447/449rejected;450four-finger positiveisolated;451actual palmar/dorsal/axial and overlay show inward enclosure with curled thumb.',response='Retained static451only, no geometry/numeric-only acceptance.',result='resolved'),dict(prediction='A source grasp can be mistaken for qualified moving performance with stale flag.',observation='Marker blocks non276/production rendering; binding and stale flag stored; no motion was rendered or passed.',response='Next phases must requalify actual contact/arm/flag; preserve pending DirectorAV.',result='not_observed')],adjacent_regressions='All non-hand bones, wrist support positions, horse and reins preserved252..391. Pole derivative changes only canonical binding; old pole action/flag explicitly invalid. Body/costume/environment/source masters unchanged. No new whole-character/motion qualification.',stopping_reason='Completed canonical276source-form target with actual claim-specific paired evidence. Two481grip cycles unused; stop local static polishing. Next drop and hoist are separately authorized downstream work, not already complete.')
+(D/'knowledge451-review.json').write_text(json.dumps(review,indent=2)+'\n');gate=pk.check_review(R,packet,review);(D/'knowledge451-gate.json').write_text(json.dumps(gate,indent=2)+'\n');print(gate);raise SystemExit(0 if gate['ready_for_review'] else 2)

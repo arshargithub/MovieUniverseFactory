@@ -1,0 +1,3 @@
+#449actual grasp review
+Canonical276reaches a supported wrist (12.9degrees) and an enclosing-looking dorsal silhouette, but source-form is internally rejected: actual index distal skin penetrates17.48mm, palm12.81mm and thumb/index bone overlap5.80mm. No saved native/target-form proof. Coupled LM entered a cylinder-through-index local basin; no threshold waiver. Next isolate shaft centering from closed native fist using a bounded cached actual-skin 2D grid seed before the same local refinement, retaining all scene/arm/horse domains.
+Actual view: .runtime/factory-native/grip481-c449-gripTarget/UNQUALIFIED-power482.png. Improvement in dorsal enclosure is not target-form success.

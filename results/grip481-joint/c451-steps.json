@@ -1,0 +1,127 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "At276inspect actual hand-relative palmar/dorsal/axial and whole-arm/cuff against the physical clasp photo and labelled pose guidance. Require enclosing compact fist, curled thumb over fingers, supported wrist, no backwards curl, crushed contact or cuff twist. Actual shaft collision<=3mm, whole-digit gap<=4mm, palm/index gap<=6mm, forearm-hand deviation<=.65rad. Export verified binding and invalidate stale flag; no moving proof.",
+    "native_recipe": {
+      "path": "results/grip481-joint/c451-inspectGrip-recipe.json",
+      "sha256": "55556c5d4a57455ea4521c4299f376a179c7b225c8298bfb6be2fe9aebf323e7"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip479-c435-opposition/scene.blend",
+      "sha256": "35780644604b2203a304851f51aea226afe25788fd24b2a0fe532094d7be8b34"
+    }
+  },
+  {
+    "id": "gripTarget",
+    "kind": "proof",
+    "depends_on": [
+      "inspectGrip"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "At276inspect actual hand-relative palmar/dorsal/axial and whole-arm/cuff against the physical clasp photo and labelled pose guidance. Require enclosing compact fist, curled thumb over fingers, supported wrist, no backwards curl, crushed contact or cuff twist. Actual shaft collision<=3mm, whole-digit gap<=4mm, palm/index gap<=6mm, forearm-hand deviation<=.65rad. Export verified binding and invalidate stale flag; no moving proof.",
+    "native_recipe": {
+      "path": "results/grip481-joint/c451-gripTarget-recipe.json",
+      "sha256": "5b02ba3b63b520abdc672d820cf851caf6d2a886a572af38a2d52f264866fb3c"
+    }
+  },
+  {
+    "id": "probePalmar",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "At276inspect actual hand-relative palmar/dorsal/axial and whole-arm/cuff against the physical clasp photo and labelled pose guidance. Require enclosing compact fist, curled thumb over fingers, supported wrist, no backwards curl, crushed contact or cuff twist. Actual shaft collision<=3mm, whole-digit gap<=4mm, palm/index gap<=6mm, forearm-hand deviation<=.65rad. Export verified binding and invalidate stale flag; no moving proof.",
+    "native_recipe": {
+      "path": "results/grip481-joint/c451-probePalmar-recipe.json",
+      "sha256": "1a46b8c2aa11b49d7b0e1b829b791b84ba7685117d38e85c74b901e6e3953966"
+    }
+  },
+  {
+    "id": "probeDorsal",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "At276inspect actual hand-relative palmar/dorsal/axial and whole-arm/cuff against the physical clasp photo and labelled pose guidance. Require enclosing compact fist, curled thumb over fingers, supported wrist, no backwards curl, crushed contact or cuff twist. Actual shaft collision<=3mm, whole-digit gap<=4mm, palm/index gap<=6mm, forearm-hand deviation<=.65rad. Export verified binding and invalidate stale flag; no moving proof.",
+    "native_recipe": {
+      "path": "results/grip481-joint/c451-probeDorsal-recipe.json",
+      "sha256": "6066ee079f10538d1aeea4381d383875285e698996f72c96306e42cf4f827026"
+    }
+  },
+  {
+    "id": "context",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "At276inspect actual hand-relative palmar/dorsal/axial and whole-arm/cuff against the physical clasp photo and labelled pose guidance. Require enclosing compact fist, curled thumb over fingers, supported wrist, no backwards curl, crushed contact or cuff twist. Actual shaft collision<=3mm, whole-digit gap<=4mm, palm/index gap<=6mm, forearm-hand deviation<=.65rad. Export verified binding and invalidate stale flag; no moving proof.",
+    "native_recipe": {
+      "path": "results/grip481-joint/c451-context-recipe.json",
+      "sha256": "64906e4de83df6d8afd24e68530547312c177b737eb6391d2bba33a08e9fea7e"
+    }
+  },
+  {
+    "id": "formGate",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget",
+      "probePalmar",
+      "probeDorsal",
+      "context"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "At276inspect actual hand-relative palmar/dorsal/axial and whole-arm/cuff against the physical clasp photo and labelled pose guidance. Require enclosing compact fist, curled thumb over fingers, supported wrist, no backwards curl, crushed contact or cuff twist. Actual shaft collision<=3mm, whole-digit gap<=4mm, palm/index gap<=6mm, forearm-hand deviation<=.65rad. Export verified binding and invalidate stale flag; no moving proof.",
+    "native_recipe": {
+      "path": "results/grip481-joint/c451-formGate-recipe.json",
+      "sha256": "5859a8aa9f231bd759631fcc482bc5ee4ec42c2dfd4632d068900f49b8fb3786"
+    }
+  }
+]

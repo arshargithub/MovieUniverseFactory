@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "authority": {
+    "path": "results/workflow463-outcome-review/DIRECTOR.md",
+    "sha256": "0e4e9f057fbf5fc0799d2e0eaa48967cd0a92fba1ae7674628aafc0101e22306"
+  },
+  "anchors": [
+    {
+      "id": "director460",
+      "source": {
+        "path": "results/nihang460-arm-review-failure/DIRECTOR.md",
+        "sha256": "bcd66a24701be41a589729c9486770d7293e4bb38a1a2b134342fddc4ee08e39"
+      },
+      "source_excerpt": "Reference spear arm nearly straight at ground tap; rein elbow straighter.",
+      "assertion": "Reference-led both-arm performance: a low, near-extended spear arm at ground tap; an open responsive rein reach; coordinated shoulder/elbow/forearm in the hoist and landing, without a persistent shelf-like forearm or fixed right-angle arm."
+    },
+    {
+      "id": "grasp475",
+      "assertion": "A natural enclosing spear grip with a curled thumb above the finger stack, supported by the retained wrist; no erect thumb, backwards finger curl or crushed contact.",
+      "source": {
+        "path": "results/spear478-micro/AUTHORITY.md",
+        "sha256": "12f957cd1924ab0b5e045831743162a977c0ef4ac5c91dab7b72cc1cb36bf210"
+      },
+      "source_excerpt": "thumb should be above the fingers, not below"
+    }
+  ],
+  "claims": [
+    {
+      "id": "spear_plant",
+      "anchor": "director460",
+      "criterion": "leader",
+      "cell": "spear_plant",
+      "phase": "ground tap/loading",
+      "subject": "spear arm",
+      "positive_feature": "Slower deliberate hand lowering BESIDE hip into grounded strike, nearly extended elbow, then faster rear/hoist entry; no forward reach, sideways shelf or path discontinuity.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        450,
+        460,
+        471,
+        480,
+        489,
+        498,
+        505
+      ],
+      "candidate_frames": [
+        276,
+        289,
+        296,
+        300,
+        303,
+        307,
+        314,
+        318
+      ],
+      "views": [
+        "leader_left_chain434",
+        "leader_left_chain434_reverse",
+        "leader_fullrear455"
+      ]
+    },
+    {
+      "id": "rein_support",
+      "anchor": "director460",
+      "criterion": "leader",
+      "cell": "rein_support",
+      "phase": "load/crest/landing",
+      "subject": "rein arm",
+      "positive_feature": "Open forward/downward reach with responsive elbow and neutral wrist, no fixed90degree bracket.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        471,
+        480,
+        510,
+        549
+      ],
+      "candidate_frames": [
+        276,
+        294,
+        303,
+        310,
+        314,
+        318,
+        324,
+        333,
+        343,
+        350,
+        367
+      ],
+      "views": [
+        "rein441_R_chain",
+        "rein441_R_reverse_chain",
+        "leader_fullrear455"
+      ]
+    },
+    {
+      "id": "spear_hoist",
+      "anchor": "director460",
+      "criterion": "leader",
+      "cell": "spear_hoist",
+      "phase": "rise/command",
+      "subject": "spear arm",
+      "positive_feature": "Purposeful coordinated shoulder/elbow/forearm/shaft hoist; changes task pose rather than preserving horizontal forearm.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        498,
+        510
+      ],
+      "candidate_frames": [
+        314,
+        318,
+        324,
+        333,
+        343
+      ],
+      "views": [
+        "leader_left_chain434",
+        "leader_left_chain434_reverse",
+        "leader_fullrear455"
+      ]
+    },
+    {
+      "id": "arm_settle",
+      "anchor": "director460",
+      "criterion": "leader",
+      "cell": "arm_settle",
+      "phase": "landing/settle",
+      "subject": "both arms",
+      "positive_feature": "Both arms absorb/support landing and settle into commanding support without contact/wrist or boundary failure.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        549
+      ],
+      "candidate_frames": [
+        343,
+        350,
+        358,
+        367
+      ],
+      "views": [
+        "leader_fullrear455",
+        "leader_left_chain434",
+        "rein441_R_chain"
+      ]
+    },
+    {
+      "id": "grasp475_enclosure",
+      "criterion": "grasp_form475",
+      "cell": "enclosure",
+      "anchor": "grasp475",
+      "positive_feature": "Four fingers enclose cylinder against palm",
+      "phase": "Grip form under frozen source wrist/arm/shaft",
+      "subject": "Left spear grasp",
+      "reference": "grip_detail474",
+      "reference_binding": {
+        "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+        "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+      },
+      "reference_role": "directional_design",
+      "reference_frames": [
+        0
+      ],
+      "candidate_frames": [
+        276,
+        303,
+        333
+      ],
+      "views": [
+        "grip479_front",
+        "grip479_reverse",
+        "grip479_top",
+        "grip481_palmar",
+        "grip481_dorsal",
+        "grip481_axial"
+      ]
+    },
+    {
+      "id": "grasp475_thumb",
+      "criterion": "grasp_form475",
+      "cell": "thumb",
+      "anchor": "grasp475",
+      "positive_feature": "Curled/opposed thumb caps finger stack; thumb side above pinky, not an erect gesture or inverted hand.",
+      "phase": "Grip form under frozen source wrist/arm/shaft",
+      "subject": "Left spear grasp",
+      "reference": "grip_detail474",
+      "reference_binding": {
+        "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+        "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+      },
+      "reference_role": "directional_design",
+      "reference_frames": [
+        0
+      ],
+      "candidate_frames": [
+        276,
+        303,
+        333
+      ],
+      "views": [
+        "grip479_front",
+        "grip479_reverse",
+        "grip479_top",
+        "grip481_palmar",
+        "grip481_dorsal",
+        "grip481_axial"
+      ]
+    },
+    {
+      "id": "grasp475_wrist",
+      "criterion": "grasp_form475",
+      "cell": "wrist",
+      "anchor": "grasp475",
+      "positive_feature": "Supported nonbackward wrist/hand hinge",
+      "phase": "Grip form under frozen source wrist/arm/shaft",
+      "subject": "Left spear grasp",
+      "reference": "grip_detail474",
+      "reference_binding": {
+        "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+        "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+      },
+      "reference_role": "directional_design",
+      "reference_frames": [
+        0
+      ],
+      "candidate_frames": [
+        276,
+        303,
+        333
+      ],
+      "views": [
+        "grip479_front",
+        "grip479_reverse",
+        "grip479_top",
+        "grip481_palmar",
+        "grip481_dorsal",
+        "grip481_axial"
+      ]
+    }
+  ]
+}
