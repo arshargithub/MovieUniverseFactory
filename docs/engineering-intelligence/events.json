@@ -1,6 +1,31 @@
 {
   "events": [
     {
+      "event_id": "series01-exchange485-actual-fresh-image-review-false-pass",
+      "event_type": "engineering_review_outcome",
+      "recorded_date": "2026-11-04",
+      "reported_model": "gpt-6.1-sol",
+      "reported_reasoning_effort": "high",
+      "setting_attribution": "Actual two CodexProtocol runtime responses, not inherited chat selector",
+      "runtime_verified": true,
+      "controlled_model_comparison": false,
+      "outcome": "FRESH_SOL_PASSES_DIRECTOR_REJECTED_HAND_TWICE_DOMAIN_UNQUALIFIED",
+      "observation": "First neutral known-history control screen misses current451hand while detecting older hooked fingers and occlusion. Second four-view registered calibration also declares enclosure/thumb/wrist PASS. Scoped gate blocks art promotion. No modelling, provider spend, grant reset or Astra run. No in-domain approved macro-grip positive; no general accuracy claim.",
+      "engineering_subscription_usage": {
+        "reported_two_call_total_tokens": 36466,
+        "main_chat_tokens": null,
+        "scope": "Separate subscription runtime only; reasoning subset not added twice."
+      },
+      "engineering_cost_usd": null,
+      "new_external_paid_provider_calls": 0,
+      "evidence": [
+        "results/review485-boundary/screen-report.json",
+        "results/review485-boundary/screen-response.json",
+        "results/review485-boundary/multiview-response.json",
+        "results/review485-boundary/REPORT.md"
+      ]
+    },
+    {
       "event_id": "series01-exchange380-astra-chest-assignment-approved",
       "event_type": "escalation_approval",
       "recorded_date": "2026-10-26",

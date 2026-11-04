@@ -213,6 +213,18 @@ task source decisions before treating historical pending fields as current.
 
 ## Adopted397 integrated governance
 
+Director485 adopts the post-execution image-review boundary. Read
+`docs/knowledge/OUTPUT_REVIEW_485.md` before new artistic promotion, consumption
+of artistic prerequisites or production-media handoff. Registered frozen-image
+review observations precede technical reconciliation; only an exact current,
+scope-qualified receipt may promote art. Fresh context is not expertise: the
+actual Sol screen passed the rejected451grasp, so hand acceptance remains
+unqualified. New revealing evidence reopens only affected artifact/claim
+qualification; preserve accepted masters, failures, task limits and Director AV.
+Keep technical/progress/audit display distinct.485's bounded review assignment
+does not renew325or authorize native edits, new cycles, spending or escalation.
+Supported APIs enforce this boundary; raw chat/OStools are not intercepted.
+
 Director463 adopts the bounded outcome-preserving review correction. For new
 substantial production correction read `docs/knowledge/OUTCOME_REVIEW_463.md`.
 Preserve original outcome assertions through micro-proofs and integration;
