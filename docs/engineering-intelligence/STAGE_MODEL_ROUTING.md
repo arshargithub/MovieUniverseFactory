@@ -1,5 +1,24 @@
 # Stage model routing — Director360
 
+## Current override — Director494
+
+**Astra High is now the default for all stages and task classes, including
+planning, execution, review and retrospectives, until the Director explicitly
+requests Sol6.1 again.** Authority:
+[Director494](../../results/review492-astra-screen/DIRECTOR494.md).
+`ACTIVE_MODEL_DIRECTIVE.json` binds that original decision. The resolver validates
+its source and carries the exact directive into runtime verification. Historical
+360policies and assignment records remain readable; where no current directive
+exists they retain their historical behavior. Do not automatically return this
+workspace to Sol when an old diagnostic assignment expires.
+
+This changes model selection, not task authority, call ceilings, spending,
+privacy, native admission or artistic acceptance. No additional LLM session is
+required for deterministic work. Main-chat selection remains Director-controlled.
+The old360text below is retained as superseded default policy, not current model
+selection. The bounded494grip advisory route is separate from model selection;
+see `docs/knowledge/GRIP_ADVISORY_REVIEW_494.md`.
+
 Director359/360 adopts **Sol6.1 High for all stages and task classes**, including
 difficult3D planning, execution, review and retrospective reasoning. This
 supersedes326's automatic Astra specialist builder and earlier broad Astra

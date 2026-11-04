@@ -3399,6 +3399,50 @@
         "results/grip490-reference-led/screen-response.json",
         "results/grip490-reference-led/assessment.json"
       ]
+    },
+    {
+      "event_id": "director492-astra-anatomy-screen",
+      "event_type": "engineering_outcome",
+      "recorded_date": "2026-11-04",
+      "reported_model": "gpt-6-astra",
+      "reported_reasoning_effort": "high",
+      "runtime_verified": true,
+      "scope": "One unchanged490screen reviewer diagnostic only.",
+      "outcome": "All five outcomes match; acceptance unqualified. Assignment exhausted.",
+      "usage_tokens": 19472,
+      "evidence": [
+        "results/review492-astra-screen/response.json",
+        "results/review492-astra-screen/assessment.json"
+      ]
+    },
+    {
+      "event_id": "director493-main-chat-astra",
+      "event_type": "model_switch",
+      "recorded_date": "2026-11-04",
+      "reported_model": "gpt-6-astra",
+      "reported_reasoning_effort": "high",
+      "runtime_verified": false,
+      "scope": "Director reports switching main chat to Astra High for now; separate-runtime limits unchanged.",
+      "usage_tokens": null,
+      "evidence": [
+        "results/review492-astra-screen/DIRECTOR493.md"
+      ]
+    },
+    {
+      "event_id": "director494-astra-default",
+      "event_type": "model_policy_change",
+      "recorded_date": "2026-11-04",
+      "reported_model": "gpt-6-astra",
+      "reported_reasoning_effort": "high",
+      "runtime_verified": false,
+      "scope": "All stages until explicit Director request to switch; no new inference made for policy verification. Main chat reported Astra493.",
+      "outcome": "Source-bound routing implemented;206local enforcement regressions passed. Call and correction limits preserved; no automatic artistic qualification.",
+      "usage_tokens": null,
+      "evidence": [
+        "results/review492-astra-screen/DIRECTOR494.md",
+        "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+        ".runtime/context-hygiene/runs/review494-final-model-regression/receipt.json"
+      ]
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",

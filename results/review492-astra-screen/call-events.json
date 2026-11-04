@@ -1,0 +1,191 @@
+[
+  {
+    "seq": 19,
+    "id": "review492-call-grant",
+    "kind": "call_grant",
+    "data": {
+      "authority": {
+        "path": "results/review492-astra-screen/DIRECTOR492.md",
+        "sha256": "28825fd06a833d7573352b864ab9838aac6b712b8718ae1a5012c20991c6d070"
+      },
+      "maximum": 1,
+      "purpose": "calibration"
+    }
+  },
+  {
+    "seq": 20,
+    "id": "review492-astra-call01",
+    "kind": "call_reserved",
+    "data": {
+      "diagnostic_scope": {
+        "actor": "reviewer",
+        "authority": {
+          "path": "results/review492-astra-screen/DIRECTOR492.md",
+          "sha256": "28825fd06a833d7573352b864ab9838aac6b712b8718ae1a5012c20991c6d070"
+        },
+        "cycle": 0,
+        "fingerprint": "89679f8b416e3fbb064f0d63d6a4cb142665adbe650bb9ec067b5f07bb8b7c27",
+        "retrospective": {
+          "path": "results/grip490-reference-led/SCREEN_RESULT.md",
+          "sha256": "03bcc9e6c379f309fa297c80104359c9d1c140a5615f653b574048295239efd2"
+        },
+        "stage": "REVIEWING",
+        "task": "review492-astra-call01"
+      },
+      "grant": "review492-call-grant",
+      "images": [
+        {
+          "path": "results/review485-boundary/screen-media/C17.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": "results/review487-acceptance-set/sources/lincoln-grip.jpg",
+          "sha256": "a780d7de7f18b51abb3b532ac032c1b99bff320d1cb976f3b33639bd8fff8ebe"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C52.png",
+          "sha256": "0a7afc8b3bd0ae75f5c84b70f7014ed03862ed00b9592368557266a40c77195f"
+        },
+        {
+          "path": "results/review487-acceptance-set/sources/artist-grip.jpg",
+          "sha256": "0b926701736a5873fa9f66b02bbe12434c33a1388d68ccc74bfbed03edc14e0b"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C84.png",
+          "sha256": "d0f091d2d21169f5e3a3b5102bfe654752be36b359d0fad3d942833f181dbfc6"
+        }
+      ],
+      "packet_digest": null,
+      "prompt_digest": "035d3846f5e511610db0d2f8cac54ceb5c36c4011136928de391740a4297f85e",
+      "request": null,
+      "runtime_route": {
+        "actor": "reviewer",
+        "assignment_call": 1,
+        "effort": "high",
+        "escalation": {
+          "assignment": {
+            "expected_output": "Five original case verdicts with visible anatomy observations, blockers and uncertainty.",
+            "max_calls": 1,
+            "packet_digest": "4fc903282d528a29299a7940420f7293b941b1143f55099acc7d0d48b1ec1f15",
+            "runner_database": ".runtime/factory-entry.sqlite3",
+            "success_test": "Reject current and old malformed controls, preserve bounded accepted anatomy positives and occlusion withholding. Compare with frozen oracle outside the model prompt; no production qualification.",
+            "task": "review492-astra-call01"
+          },
+          "director_approval": {
+            "path": "results/review492-astra-screen/approval.json",
+            "sha256": "a983f4d2dccd3897d3cb761e0c199bb5232b16200d053f8c22382bae226782b3"
+          },
+          "evidence": {
+            "results/grip490-reference-led/assessment.json": "673d3cc8df3ec665bc9a5dba5ca171b3ffe04f5ed9ab70c4313773295db0feb9",
+            "results/grip490-reference-led/screen-images.json": "4f5f104e6f1787081ded7f3d8b3603ec2d24e407f283cbfcf1b608a69a55cab2",
+            "results/grip490-reference-led/screen-prompt.json": "d3b9799a7351385425dc3fc241b6d42876b701ee0237bbe8ed300abdba95f90e"
+          },
+          "id": "review492-astra-diagnostic",
+          "reason": "Director492approved one reviewer-only diagnostic after the failed490Sol control; unchanged prompt and media, no native or acceptance authority.",
+          "retrospective": {
+            "path": "results/grip490-reference-led/SCREEN_RESULT.md",
+            "sha256": "03bcc9e6c379f309fa297c80104359c9d1c140a5615f653b574048295239efd2"
+          },
+          "trigger": "repeated_missed_defects"
+        },
+        "model": "gpt-6-astra",
+        "policy_digest": "97ee357b8ac2862576f47cdc7a09602aeb5d126006506633cc81191fb154a644",
+        "reason": "Director492approved one reviewer-only diagnostic after the failed490Sol control; unchanged prompt and media, no native or acceptance authority."
+      }
+    }
+  },
+  {
+    "seq": 21,
+    "id": "review492-astra-call01:closed",
+    "kind": "call_closed",
+    "data": {
+      "call": "review492-astra-call01",
+      "elapsed_seconds": 40.86660066701006,
+      "response": {
+        "path": "results/review492-astra-screen/response.json",
+        "sha256": "f213da1a48757af528dcf09cc35b0189645432b7577b32df23decdbf50c1f878"
+      },
+      "runtime": {
+        "auth_type": "chatgpt",
+        "disabled_features": [
+          "shell_tool",
+          "apps",
+          "plugins",
+          "remote_plugin",
+          "browser_use",
+          "in_app_browser",
+          "multi_agent",
+          "memories",
+          "hooks",
+          "view_image",
+          "workspace_dependencies",
+          "goals"
+        ],
+        "environment_access_requested": false,
+        "inference_started": true,
+        "mcp_servers_disabled_count": 2,
+        "model": "gpt-6-astra",
+        "new_context": true,
+        "reasoning_effort": "high",
+        "requested_route": {
+          "actor": "reviewer",
+          "assignment_call": 1,
+          "effort": "high",
+          "escalation": {
+            "assignment": {
+              "expected_output": "Five original case verdicts with visible anatomy observations, blockers and uncertainty.",
+              "max_calls": 1,
+              "packet_digest": "4fc903282d528a29299a7940420f7293b941b1143f55099acc7d0d48b1ec1f15",
+              "runner_database": ".runtime/factory-entry.sqlite3",
+              "success_test": "Reject current and old malformed controls, preserve bounded accepted anatomy positives and occlusion withholding. Compare with frozen oracle outside the model prompt; no production qualification.",
+              "task": "review492-astra-call01"
+            },
+            "director_approval": {
+              "path": "results/review492-astra-screen/approval.json",
+              "sha256": "a983f4d2dccd3897d3cb761e0c199bb5232b16200d053f8c22382bae226782b3"
+            },
+            "evidence": {
+              "results/grip490-reference-led/assessment.json": "673d3cc8df3ec665bc9a5dba5ca171b3ffe04f5ed9ab70c4313773295db0feb9",
+              "results/grip490-reference-led/screen-images.json": "4f5f104e6f1787081ded7f3d8b3603ec2d24e407f283cbfcf1b608a69a55cab2",
+              "results/grip490-reference-led/screen-prompt.json": "d3b9799a7351385425dc3fc241b6d42876b701ee0237bbe8ed300abdba95f90e"
+            },
+            "id": "review492-astra-diagnostic",
+            "reason": "Director492approved one reviewer-only diagnostic after the failed490Sol control; unchanged prompt and media, no native or acceptance authority.",
+            "retrospective": {
+              "path": "results/grip490-reference-led/SCREEN_RESULT.md",
+              "sha256": "03bcc9e6c379f309fa297c80104359c9d1c140a5615f653b574048295239efd2"
+            },
+            "trigger": "repeated_missed_defects"
+          },
+          "model": "gpt-6-astra",
+          "policy_digest": "97ee357b8ac2862576f47cdc7a09602aeb5d126006506633cc81191fb154a644",
+          "reason": "Director492approved one reviewer-only diagnostic after the failed490Sol control; unchanged prompt and media, no native or acceptance authority."
+        },
+        "thread_id": "01a1a801-60e1-7cd0-b0d9-7e14e66a376a",
+        "turn_id": "01a1a801-6139-7b33-a81b-3b23130a4585",
+        "usage": {
+          "last": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 18359,
+            "outputTokens": 1113,
+            "reasoningOutputTokens": 516,
+            "totalTokens": 19472
+          },
+          "modelContextWindow": 258400,
+          "total": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 18359,
+            "outputTokens": 1113,
+            "reasoningOutputTokens": 516,
+            "totalTokens": 19472
+          }
+        },
+        "user_agent": "movie_factory_stage_qualification/0.166.0-alpha.5.1 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+        "web_search": "disabled"
+      },
+      "status": "RETURNED"
+    }
+  }
+]

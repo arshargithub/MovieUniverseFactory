@@ -1,0 +1,7 @@
+# Director494 — Astra High default until explicit return to Sol
+
+Question: Astra matched all five controls, including rejecting the current bad grip. I recommend resuming your ten approved grip cycles with Astra as a bounded critic (at most two further review calls), while you retain final visual acceptance of the corrected grip. This needs a grip-only exception to our current rule requiring a fully qualified automated reviewer; no new spending, extra construction cycles or broader Astra use. May I adopt that route instead of extending calibration further?
+
+Director: “i would use astra for everything for now, until I explicitly ask you to switch back to sol 6.1”
+
+Application: proceed with the proposed bounded grip-review route, with the Director's change that Astra High is now the default for planning, execution, review and retrospectives, until an explicit Director request to return to Sol6.1. Supersedes360's Sol default and per-assignment model escalation requirement while this directive is active. Main-chat selection remains Director-controlled; separate runtimes must record actual settings. This is not unlimited inference, new spending, a reset of native counters, automatic artistic qualification or removal of technical/image vetoes. Ten additional grip construction cycles and at most two further fresh critic calls remain the finite current work package. Final corrected-grip visual acceptance remains with the Director.

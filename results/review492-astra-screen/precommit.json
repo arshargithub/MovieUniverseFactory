@@ -1,0 +1,81 @@
+{
+  "scope": {
+    "task": "review492-astra-call01",
+    "actor": "reviewer",
+    "stage": "REVIEWING",
+    "cycle": 0,
+    "fingerprint": "89679f8b416e3fbb064f0d63d6a4cb142665adbe650bb9ec067b5f07bb8b7c27",
+    "authority": {
+      "path": "results/review492-astra-screen/DIRECTOR492.md",
+      "sha256": "28825fd06a833d7573352b864ab9838aac6b712b8718ae1a5012c20991c6d070"
+    },
+    "retrospective": {
+      "path": "results/grip490-reference-led/SCREEN_RESULT.md",
+      "sha256": "03bcc9e6c379f309fa297c80104359c9d1c140a5615f653b574048295239efd2"
+    }
+  },
+  "escalation": {
+    "id": "review492-astra-diagnostic",
+    "trigger": "repeated_missed_defects",
+    "reason": "Director492approved one reviewer-only diagnostic after the failed490Sol control; unchanged prompt and media, no native or acceptance authority.",
+    "evidence": {
+      "results/grip490-reference-led/screen-prompt.json": "d3b9799a7351385425dc3fc241b6d42876b701ee0237bbe8ed300abdba95f90e",
+      "results/grip490-reference-led/screen-images.json": "4f5f104e6f1787081ded7f3d8b3603ec2d24e407f283cbfcf1b608a69a55cab2",
+      "results/grip490-reference-led/assessment.json": "673d3cc8df3ec665bc9a5dba5ca171b3ffe04f5ed9ab70c4313773295db0feb9"
+    },
+    "retrospective": {
+      "path": "results/grip490-reference-led/SCREEN_RESULT.md",
+      "sha256": "03bcc9e6c379f309fa297c80104359c9d1c140a5615f653b574048295239efd2"
+    },
+    "assignment": {
+      "task": "review492-astra-call01",
+      "packet_digest": "4fc903282d528a29299a7940420f7293b941b1143f55099acc7d0d48b1ec1f15",
+      "runner_database": ".runtime/factory-entry.sqlite3",
+      "max_calls": 1,
+      "expected_output": "Five original case verdicts with visible anatomy observations, blockers and uncertainty.",
+      "success_test": "Reject current and old malformed controls, preserve bounded accepted anatomy positives and occlusion withholding. Compare with frozen oracle outside the model prompt; no production qualification."
+    },
+    "director_approval": {
+      "path": "results/review492-astra-screen/approval.json",
+      "sha256": "a983f4d2dccd3897d3cb761e0c199bb5232b16200d053f8c22382bae226782b3"
+    }
+  },
+  "authority": {
+    "path": "results/review492-astra-screen/DIRECTOR492.md",
+    "sha256": "28825fd06a833d7573352b864ab9838aac6b712b8718ae1a5012c20991c6d070"
+  },
+  "prompt": {
+    "path": "results/grip490-reference-led/screen-prompt.json",
+    "sha256": "d3b9799a7351385425dc3fc241b6d42876b701ee0237bbe8ed300abdba95f90e"
+  },
+  "images": [
+    {
+      "path": "results/review485-boundary/screen-media/C17.png",
+      "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+    },
+    {
+      "path": "results/review487-acceptance-set/sources/lincoln-grip.jpg",
+      "sha256": "a780d7de7f18b51abb3b532ac032c1b99bff320d1cb976f3b33639bd8fff8ebe"
+    },
+    {
+      "path": "results/review485-boundary/screen-media/C52.png",
+      "sha256": "0a7afc8b3bd0ae75f5c84b70f7014ed03862ed00b9592368557266a40c77195f"
+    },
+    {
+      "path": "results/review487-acceptance-set/sources/artist-grip.jpg",
+      "sha256": "0b926701736a5873fa9f66b02bbe12434c33a1388d68ccc74bfbed03edc14e0b"
+    },
+    {
+      "path": "results/review485-boundary/screen-media/C84.png",
+      "sha256": "d0f091d2d21169f5e3a3b5102bfe654752be36b359d0fad3d942833f181dbfc6"
+    }
+  ],
+  "oracle": {
+    "path": "results/grip490-reference-led/screen-oracle.json",
+    "sha256": "6f56a8ff7607d0e7e47d138c680e1e3d09e219426c331ef63a14afced5f11a5f"
+  },
+  "payload_bytes": 4466567,
+  "no_prior_labels_in_visible_prompt": true,
+  "previous_calls_preserved": true,
+  "default_after_expiry": "gpt-6.1-sol High"
+}

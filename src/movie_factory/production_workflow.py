@@ -1192,7 +1192,12 @@ class Controller:
                 # review metadata. Historical receipts/files remain unchanged.
                 from .review_metadata456 import validate_queue
                 for proposal in proposals:
-                    if proposal.get('status') == 'AWAITING_DIRECTOR_AV':
+                    if proposal.get('status') == 'AWAITING_DIRECTOR_STATIC_REVIEW':
+                        from . import output_review485
+                        with closing(self.connect()) as con:
+                            output_review485.validate_static_queue494(self.root, con, state, proposal)
+                        director_av=True  # Pending human static judgment, never art promotion.
+                    elif proposal.get('status') == 'AWAITING_DIRECTOR_AV':
                         validate_queue(self.root, proposal)
                         from . import outcome_review463 as outcome
                         outcome.handoff(self.root, state['brief'], proposal)

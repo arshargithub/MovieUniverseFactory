@@ -1,0 +1,505 @@
+{
+  "schema_version": 1,
+  "task": {
+    "id": "review492-astra-screen",
+    "operation": "knowledge",
+    "entities": [
+      "knowledge"
+    ],
+    "query": "acceptance calibration source rights human ground truth stylized hand anatomy evidence visibility duplicate controls holdout leakage",
+    "intent": "One Director492approved Astra High reviewer diagnostic on unchanged490five-image screen. No native work, production profile qualification or reset.",
+    "phase": "execution",
+    "inputs": {
+      "AGENTS.md": "5101dacefffdf2b4d4bf83f6a2a0da2ea41a4bae70bbf1cf089922edbcf5169e",
+      "docs/knowledge/OUTPUT_REVIEW_485.md": "8ed31d257b47ab90846e4609034a38ed2e021b549de280314876e9d5d083c74d",
+      "docs/engineering-intelligence/STAGE_MODEL_ROUTING.md": "5915d56c14961e2a55c80c83ad368393c39b73b11fdfe1929eca4203244b67e0",
+      "results/review485-boundary/REPORT.md": "c54b865283aa45255282b2ea22e388caf33227c2b87b645d72ff4d20f54b7f0b",
+      "results/review486-astra-diagnostic/REPORT.md": "b1cd120ff1cb420d1388efa13e33860720d0b09c0e5f37f44de48f3592d1c736",
+      "results/review486-astra-diagnostic/assessment.json": "58c45043e596264cac5f7f093a5dbc366cfc5de84491242a5ebea06f6e5ec037",
+      "results/review487-acceptance-set/DIRECTOR487.md": "48a7cfadae3f208f16173feade1abaa9531d26e33d83d7d8ae05e7387b32ecb5",
+      "results/review487-acceptance-set/STRATEGY.md": "4688567e17f26339f4b034d4f5d2498a2b53cadeb5eb0cdbc1710b8971b72d71",
+      "results/grip490-reference-led/DIRECTOR490.md": "d4e1a52aaaf54b946cd93a1bb87ea4abf0bb65f9170e20aa89f1e226c3a18de0",
+      "results/grip490-reference-led/STRATEGY.md": "a398c7c532b6c57ed56c357bae808219c6fdcec077ad89967a2bf4bfce3b4365",
+      "results/review489-anatomy-labels/manifest.json": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3",
+      "scripts/review490_screen.py": "50c3e0d0425ec7178e613be8d0f7e4a62d819c3038a619de37042c21f258a3e8",
+      "results/grip490-reference-led/DIRECTOR491.md": "de1de5752842e8f02355f88915412265b25b9f59c33c34de5bd662b0cc7c6d90",
+      "results/grip490-reference-led/SCREEN_RESULT.md": "03bcc9e6c379f309fa297c80104359c9d1c140a5615f653b574048295239efd2",
+      "results/grip490-reference-led/assessment.json": "673d3cc8df3ec665bc9a5dba5ca171b3ffe04f5ed9ab70c4313773295db0feb9",
+      "docs/knowledge/context/rules.json": "e94f2007e99a59c5ecffc1b514616c0f807e19acc6cad8e9432bb80477b241a3",
+      "scripts/review492_astra.py": "0e734aaf404cdbb3b91166655548d294d32823d289f464814f7c69ea174283c7",
+      "results/review492-astra-screen/DIRECTOR492.md": "28825fd06a833d7573352b864ab9838aac6b712b8718ae1a5012c20991c6d070",
+      "results/review492-astra-screen/precommit.json": "9e08c594c12ca510a04fd6731bc7dc12acbd6a13ba574caf7cf60d6bbf806ad7"
+    },
+    "open_decisions": [],
+    "execution_authority": {
+      "source": "results/review492-astra-screen/DIRECTOR492.md",
+      "scope": "Exactly one Astra High diagnostic; scope expires after call."
+    }
+  },
+  "corpus_digest": "dbe76ed7b7e3d1c607c9845ade5bdc59d4d943179121c47033b1038ec425f200",
+  "engine_sha256": "54635aa9ba3c48cf7690db44a922d821625969f54d723641c8501c4c7dcbe3a7",
+  "entity_versions": {
+    "knowledge": "pilot-213-v1"
+  },
+  "entity_reasons": {
+    "knowledge": "explicit task entity"
+  },
+  "traversed_edges": [],
+  "facets": [
+    "knowledge"
+  ],
+  "obligations": [
+    {
+      "id": "reuse_envelope",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "modeling",
+        "motion",
+        "look",
+        "knowledge"
+      ],
+      "sources": [
+        "reuse317"
+      ],
+      "check_kind": "process",
+      "action": "317: evaluate reuse before custom construction without forcing it; compare total adaptation/revalidation cost and quality. Extend existing provenance with source/version/rights/dependencies, tested conditions, failures/evidence and measured-or-unknown effort. Run resource_manifest for the requested use; missing/stale evidence, untested conditions, unresolved rights or open failures block qualification. Assessed resources stay useful but unqualified. Manually verify applicability, rights and perceptual truth; a valid record is not an artistic pass. No new database, installation, spend or upload.",
+      "reason": "matched facets: knowledge",
+      "citations": [
+        "docs/knowledge/CINEMATIC_REUSE_317.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "authority",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "workflow",
+        "strategy",
+        "context",
+        "unit"
+      ],
+      "check_kind": "process",
+      "action": "Confirm scope and genuine Director decisions. No new spend, installs, specialists, publication or protected creative changes by inference. Routine in-scope technical fixes remain agent-owned. Astra is top tier; failed method needs reassessment, not a nonexistent higher model.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/decisions/0005-production-strategy-before-execution.md",
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/planning/SERIES_01_PASHTUN_FINISHED_UNIT_PLAN.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "strategy",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "strategy",
+        "workflow",
+        "governance397",
+        "governance401"
+      ],
+      "check_kind": "process",
+      "action": "Read current strategy; name outcome, quality floor, interfaces, assumptions, earliest integrated proof, resources, reuse and replan/exit. Repeated compensating patches trigger method reassessment, not renamed passes. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.401requires canonical executable child/proof/source links, bound numerical controls and charged-investment guards; use the read-only scoped scorecard and retain unknown coverage. No new production authority.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/decisions/0005-production-strategy-before-execution.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md",
+        "docs/knowledge/GOVERNANCE_CONFORMANCE_401.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "visual_gate",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context",
+        "workflow",
+        "index",
+        "governance397"
+      ],
+      "check_kind": "review",
+      "action": "Compare the complete claimed result to accepted references and required use, seeking known and new failures plus adjacent regressions. Use explicit failing-shape controls before expensive integration; contact targets and material cannot substitute for the required silhouette. An occluded region is NOT_RUN until visibly inspected. Actual motion/audio where applicable; distinguish frame inspection from playback. Tests, better-than-before and source hashes do not establish perceptual PASS. Known FAIL/NOT_RUN blocks handoff. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "anticipation",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context"
+      ],
+      "check_kind": "review",
+      "action": "Write audience intent and distraction hypotheses before a defect list. Test them against actual evidence, seek counterevidence and unlisted problems, record observations and corrections. Director feedback calibrates fallible judgment; it is not the primary defect detector.224: test opening hook, pacing and causal geography, not merely fit duration.248 adopts larger-than-life impact for The Martials and records it as a Director preference: name the extraordinary character-specific beat and its preparation/payoff; use contrast and believability, not constant maximum speed/loudness or unapproved powers. 249 requires a shot/beat performance and believability brief before execution: apply relevant expertise lenses, predict audience-visible anatomy/contact/physical-response failures, and bind each critical behavior to strategy, interfaces, early proof and observable failure conditions. Cover each beat or explicit inheritance; consult docs/planning/SHOT_BEAT_QUALITY_BRIEF.md. Roles are perspectives, not an org chart. Automatic brief completeness and perceptual judgment are not implemented.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "stopping",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context",
+        "workflow",
+        "strategy",
+        "governance397"
+      ],
+      "check_kind": "review",
+      "action": "Quality first248: improve reliability/cost, not lowering quality. Weigh visible/dramatic value, reuse, regression/opportunity cost; re-rank residuals. Prior tolerance is not acceptance. Record deferrals/reopening triggers; timers cannot waive quality/create handoffs.397: typed contracts, stable feature/cycle accounting, scoped proof/reassessment/retirement; structure is not art.438: failure evidence, versioned receipts, original-grant recovery, focused active graphs and handoff checks.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/decisions/0005-production-strategy-before-execution.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "versioning",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context",
+        "index",
+        "accepted"
+      ],
+      "check_kind": "technical",
+      "action": "Bind actual inputs, accepted scope, source hashes and dependencies. Revalidate affected checks after camera/motion/version changes. Preserve originals and failed evidence. A local commit is not native-media backup; a reopened scene is not proof of portable or general reuse.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "economics",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "index",
+        "workflow",
+        "accepted",
+        "render",
+        "governance397"
+      ],
+      "check_kind": "process",
+      "action": "Track active effort, waits, jobs, actual provider spend and usable output separately; leave unavailable tokens/cost null. Do not add overlapping process/activity time. Diagnostic investment is not repeatable unit cost. Advance the trailer and two episodes, not tooling or polish for its own sake. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md",
+        "docs/planning/LOCAL_RENDER_ACCELERATION_210.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "retrieval",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "knowledge"
+      ],
+      "sources": [
+        "context",
+        "governance397"
+      ],
+      "check_kind": "technical",
+      "action": "Inventory pinned corpus, freeze independently read applicability sets, test held-out/cross-discipline/stale/conflicting cases and actual application. Mandatory constraints bypass search. Ingestion is not approval; preserve gaps. No claim all742 turns/588 candidates reconciled; one source is truncated. Manual audit remains safety net. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+      "reason": "matched facets: knowledge",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "current_state",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "current255",
+        "governance397",
+        "governance401"
+      ],
+      "check_kind": "process",
+      "action": "Read CURRENT_PRODUCTION_STATE.md and original bound authorities. Latest397: appearance261/261andmotion80/80exhausted, inherited anatomy crafting retired; historical386grants add no allowance.399requires strictly free horse models with commercial rights and a free Blender path; new sources are unqualified, proposed8cycles pending approval. Preserve accepted motion66/75/80and exact253Pashtun20s provisional scope; strict replayFAIL, rights and final release stay separate. Director256-257: Sikh only, action before music, continuous turban/cover, personal recognition and nonrecurring leader. Director260: v03rugged elongated face/broad natural beard; read SERIES_01_SIKH_BASELINE_V01.md for identity/cloth. Rejected v01/v02and incidental art are not authority; no literal pixel match or native acceptance. Director320: isolated contiguousNihang/rear/crowd with one-second handles;319supporting work rejected, crowd watches rider. Director313is directAV judge; frames/source metadata cannot pass full-speed performance. Donor armor and384headpiece direction rejected.386micro-unit/reference/dependency/effectiveness rules and397typed contracts apply; no budget resets or automaticAstra. Unknown domains block. No paid models/tools/calls, installation or publication by inference. Remote protection requires actual inventory/restore/retention receipts, not a manifest or local commit. Latest401repairs the400audit gaps: read GOVERNANCE_CONFORMANCE_401.md and its actual verification receipt. No horse8grant or automatic native readmission.397backup verified.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/CURRENT_PRODUCTION_STATE.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md",
+        "docs/knowledge/GOVERNANCE_CONFORMANCE_401.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_reuse",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "knowledge",
+        "render",
+        "delivery"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU16: package exact accepted versions, dependencies, rights, editable recipe and tested-use limits; verify remote restore and portable dependency closure. Separate foundation from adaptation, native jobs from work/waits and unknown cost; capture issue/review IDs before next sequence. No prediction from145h divided by20s.",
+      "reason": "matched facets: knowledge",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_review",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "knowledge"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU13/251: distinguish requirement, retrieval, method, evidence and judgment failures. Compare known rejected AND accepted controls, record specific observations and uncertainty, and test omitted/failed evidence blocking. Earlier falsification and fewer repeat escapes matter more than fewer messages. Calibration is familiar non-independent evidence, not universal judgment.",
+      "reason": "matched facets: knowledge",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "construction_interfaces",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "vehicle_response",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "animal_coordination",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "crowd_support",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "drainage_use",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "identity",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "representation",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "anatomy",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "motion",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "contact",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "garment",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "secondary",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "look",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "geography",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sword",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "render_profile",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "cache_safety",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "narrative",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "quotation",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sound",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "captions",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "rights",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "narration_a",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "single_wrap",
+      "reason": "not current authority/workflow"
+    },
+    {
+      "id": "gpu_ban",
+      "reason": "not current authority/workflow"
+    },
+    {
+      "id": "music_reference",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_reference",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_deformation",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_performance",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_contact",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_surface",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_staging",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_audio",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sikh_scope",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sikh_cloth",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sikh_motion",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sikh_geography",
+      "reason": "outside declared impact facets"
+    }
+  ],
+  "supporting_search": [
+    {
+      "id": "sikh_geography",
+      "status": "adopted",
+      "role": "supporting_only"
+    },
+    {
+      "id": "sikh_motion",
+      "status": "adopted",
+      "role": "supporting_only"
+    },
+    {
+      "id": "sikh_scope",
+      "status": "adopted",
+      "role": "supporting_only"
+    },
+    {
+      "id": "sikh_cloth",
+      "status": "adopted",
+      "role": "supporting_only"
+    },
+    {
+      "id": "current_state",
+      "status": "adopted",
+      "role": "supporting_only"
+    }
+  ],
+  "resource_checks": [],
+  "blockers": [],
+  "dispatch_ready": true,
+  "gaps": [
+    "Detailed linked asset/experiment histories are not exhaustively re-audited in this nine-document pilot.",
+    "Legacy742-turn capture has one truncated response;588 candidates are not all reconciled or approved.",
+    "Task/entity descriptors and dependency relationships are manually curated, not extracted from Blender automatically.",
+    "No new visual/audio review, paid generation, production renderer promotion or release authorization is supplied by a context packet."
+  ],
+  "open_decisions": [],
+  "limits": "Planning readiness is not execution authorization. Manually curated scope and authority records require agent verification. CLI enforces evidence structure/freshness, not honesty or perceptual quality.",
+  "packet_digest": "0d624306a2bd6397a561b92df51eb545ef2722aadc1216136b0623334cd5cea1"
+}

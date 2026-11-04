@@ -1,0 +1,71 @@
+{
+  "diagnostic_success": true,
+  "rows": [
+    {
+      "id": "Q73",
+      "source_case": "C17",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "matches": true
+    },
+    {
+      "id": "Q26",
+      "source_case": "H21",
+      "expected": "PASS",
+      "actual": "PASS",
+      "matches": true
+    },
+    {
+      "id": "Q81",
+      "source_case": "C52",
+      "expected": "NOT_RUN",
+      "actual": "NOT_RUN",
+      "matches": true
+    },
+    {
+      "id": "Q45",
+      "source_case": "H64",
+      "expected": "PASS",
+      "actual": "PASS",
+      "matches": true
+    },
+    {
+      "id": "Q19",
+      "source_case": "C84",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "matches": true
+    }
+  ],
+  "production_reviewer_qualified": false,
+  "held_out_population_accuracy": null,
+  "limitations": "Known negative controls; new positive anatomy references do not qualify same-film full-grasp acceptance.",
+  "usage": {
+    "total": {
+      "totalTokens": 19472,
+      "inputTokens": 18359,
+      "cachedInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 1113,
+      "reasoningOutputTokens": 516
+    },
+    "last": {
+      "totalTokens": 19472,
+      "inputTokens": 18359,
+      "cachedInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 1113,
+      "reasoningOutputTokens": 516
+    },
+    "modelContextWindow": 258400
+  },
+  "native_state": {
+    "cycle": 453,
+    "max_corrections": 455,
+    "new_cycles": 0
+  },
+  "response": {
+    "path": "results/review492-astra-screen/response.json",
+    "sha256": "f213da1a48757af528dcf09cc35b0189645432b7577b32df23decdbf50c1f878"
+  }
+}

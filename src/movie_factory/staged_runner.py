@@ -144,7 +144,7 @@ class CodexProtocol:
         require(not request.get('offline_simulation'), 'SIMULATION_CANNOT_CALL_LIVE_RUNTIME')
         route = request.get('runtime_route')
         stage_routing.validate_route(route, request['actor'])
-        if route['model'] == stage_routing.ASTRA:
+        if route['model'] == stage_routing.ASTRA or route.get('director_default'):
             stage_routing.validate_request(request, Path(self.cwd))
         preflight = self.preflight()
         models, cursor = [], None
@@ -293,7 +293,7 @@ class SerialRunner:
                 e = (json.loads(row['request']).get('runtime_route') or {}).get('escalation')
                 used += bool(e and e.get('id') == escalation['id'])
         route = stage_routing.resolve(self.routing, packet['actor'], self.root, packet, used)
-        if route['model'] == stage_routing.ASTRA:
+        if route.get('escalation'):
             require(route['escalation']['assignment']['runner_database'] == str(self.database.relative_to(self.root)),
                     'ESCALATION_RUNNER_DATABASE_MISMATCH')
         return route

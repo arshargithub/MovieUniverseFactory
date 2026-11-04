@@ -1,0 +1,30 @@
+{
+  "decision": "approve_astra_escalation",
+  "assignment": {
+    "id": "review492-astra-diagnostic",
+    "trigger": "repeated_missed_defects",
+    "reason": "Director492approved one reviewer-only diagnostic after the failed490Sol control; unchanged prompt and media, no native or acceptance authority.",
+    "evidence": {
+      "results/grip490-reference-led/screen-prompt.json": "d3b9799a7351385425dc3fc241b6d42876b701ee0237bbe8ed300abdba95f90e",
+      "results/grip490-reference-led/screen-images.json": "4f5f104e6f1787081ded7f3d8b3603ec2d24e407f283cbfcf1b608a69a55cab2",
+      "results/grip490-reference-led/assessment.json": "673d3cc8df3ec665bc9a5dba5ca171b3ffe04f5ed9ab70c4313773295db0feb9"
+    },
+    "retrospective": {
+      "path": "results/grip490-reference-led/SCREEN_RESULT.md",
+      "sha256": "03bcc9e6c379f309fa297c80104359c9d1c140a5615f653b574048295239efd2"
+    },
+    "assignment": {
+      "task": "review492-astra-call01",
+      "packet_digest": "4fc903282d528a29299a7940420f7293b941b1143f55099acc7d0d48b1ec1f15",
+      "runner_database": ".runtime/factory-entry.sqlite3",
+      "max_calls": 1,
+      "expected_output": "Five original case verdicts with visible anatomy observations, blockers and uncertainty.",
+      "success_test": "Reject current and old malformed controls, preserve bounded accepted anatomy positives and occlusion withholding. Compare with frozen oracle outside the model prompt; no production qualification."
+    }
+  },
+  "director_reply": "Approve one Astra High diagnostic",
+  "source": {
+    "path": "results/review492-astra-screen/DIRECTOR492.md",
+    "sha256": "28825fd06a833d7573352b864ab9838aac6b712b8718ae1a5012c20991c6d070"
+  }
+}

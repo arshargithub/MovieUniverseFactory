@@ -7,6 +7,7 @@ from .production_workflow import require
 SOL = 'gpt-6.1-sol'
 ASTRA = 'gpt-6-astra'
 ACTORS = ('planner', 'builder', 'reviewer')
+DIRECTIVE_PATH = 'docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json'
 TRIGGERS = {'foundational_strategy', 'unsupported_structural_assumption',
             'unresolved_diagnosis', 'contradictory_evidence', 'repeated_missed_defects'}
 SCOPE_KEYS = ('task', 'actor', 'stage', 'cycle', 'planning_step', 'planning_input_digest',
@@ -78,9 +79,40 @@ def approved(record, root):
     _source(root, a.get('source'), 'DIRECTOR_APPROVAL_SOURCE_REQUIRED')
 
 
+def active_directive(root):
+    """Explicit Director default, independent of all per-call/task budgets."""
+    path = root / DIRECTIVE_PATH
+    if not path.exists():
+        return None  # Historical360policy in workspaces with no new directive.
+    data = pk.read_json(root, DIRECTIVE_PATH)
+    require(data.get('version') == 1 and data.get('decision') == 'set_stage_model_default'
+            and data.get('model') in {SOL, ASTRA} and data.get('effort') == 'high'
+            and data.get('actors') == list(ACTORS)
+            and data.get('expiry') == 'until_explicit_director_change', 'MODEL_DIRECTIVE_SHAPE')
+    source = _source(root, data.get('human_source'), 'MODEL_DIRECTIVE_AUTHORITY')
+    require(data.get('human_excerpt') and data['human_excerpt'] in source.read_text(),
+            'MODEL_DIRECTIVE_EXCERPT')
+    return dict(binding={'path': DIRECTIVE_PATH, 'sha256': pk.file_hash(path)},
+                model=data['model'], effort=data['effort'], human_source=data['human_source'])
+
+
+def validate_directive_route(route, root):
+    current = active_directive(root)
+    require(current is not None and route.get('director_default') == current
+            and route['model'] == current['model'] and route['effort'] == current['effort'],
+            'STALE_MODEL_DIRECTIVE')
+
+
 def resolve(value, actor, root, packet=None, used_calls=0):
     validate(value)
     require(actor in ACTORS, 'ROUTING_ACTOR')
+    directive = active_directive(root)
+    if directive:
+        require(type(used_calls) is int and used_calls >= 0, 'ESCALATION_USAGE')
+        return dict(model=directive['model'], effort=directive['effort'], actor=actor,
+                    policy_digest=pk.digest(dict(policy=value,director_default=directive)),
+                    reason='explicit_director_default', escalation=None,
+                    assignment_call=None, director_default=directive)
     escalation = value['escalations'].get(actor)
     require(type(used_calls) is int and used_calls >= 0, 'ESCALATION_USAGE')
     reason = 'default_sol_high'
@@ -107,7 +139,13 @@ def validate_route(route, actor):
             and route.get('effort') == 'high' and route.get('actor') == actor
             and isinstance(route.get('policy_digest'), str) and len(route['policy_digest']) == 64,
             'EXPLICIT_RUNTIME_ROUTE_REQUIRED')
-    if route['model'] == ASTRA:
+    if route.get('director_default') is not None:
+        d=route['director_default']
+        require(isinstance(d,dict) and _binding(d.get('binding'))
+                and _binding(d.get('human_source')) and d.get('model')==route['model']
+                and d.get('effort')=='high' and route.get('escalation') is None
+                and route.get('assignment_call') is None, 'MODEL_DIRECTIVE_ROUTE')
+    elif route['model'] == ASTRA:
         policy('general', {actor: route.get('escalation')})
         call = route.get('assignment_call')
         require(type(call) is int and 1 <= call <= route['escalation']['assignment']['max_calls'], 'ESCALATION_CALL_LIMIT')
@@ -118,7 +156,9 @@ def validate_route(route, actor):
 def validate_request(request, root):
     route = request.get('runtime_route')
     validate_route(route, request['actor'])
-    if route['model'] == ASTRA:
+    if route.get('director_default') is not None:
+        validate_directive_route(route,root)
+    elif route['model'] == ASTRA:
         e = route['escalation'];a = e['assignment']
         require(a['task'] == request.get('task') and a['packet_digest'] == scope_digest(request), 'ESCALATION_SCOPE_MISMATCH')
         approved(e, root)

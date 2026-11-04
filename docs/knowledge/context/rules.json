@@ -6,7 +6,7 @@
   },
   "core": {
     "path": "AGENTS.md",
-    "sha256": "a16be30336a99ed5f221e2232e717534ffb13529910cf7afab78ac5b3f42543c"
+    "sha256": "96c1124b28f65616a07452dda312c1cadfb1db3792e9831ae4b49b598af8344b"
   },
   "topics": {
     "workflow": {
@@ -770,5 +770,19 @@
     "source": "results/workflow463-outcome-review/DIRECTOR.md",
     "scope": "Reviewed nine-line adopted outcome review addendum only; all42original rules and topic routes unchanged. Core applies universally; required deep source OUTCOME_REVIEW_463.md.",
     "review": "results/workflow463-outcome-review/CONTEXT_AMENDMENT.md"
+  },
+  "amendment491": {
+    "source": "results/grip490-reference-led/DIRECTOR491.md",
+    "preserved_core": "results/review492-astra-screen/AGENTS.before491.md",
+    "coverage": "Narrow explicit media-transfer authority in scope/authority core; all original rules unchanged, no new call or model authority.",
+    "review": "Exact five-line insertion verified against pre491Git source; no automatic repinning of unknown changes."
+  },
+  "amendment494": {
+    "source": "results/review492-astra-screen/DIRECTOR494.md",
+    "preserved_core": "results/review492-astra-screen/AGENTS.before494.md",
+    "prior_core_sha256": "5101dacefffdf2b4d4bf83f6a2a0da2ea41a4bae70bbf1cf089922edbcf5169e",
+    "new_core_sha256": "96c1124b28f65616a07452dda312c1cadfb1db3792e9831ae4b49b598af8344b",
+    "coverage": "Reviewed replacement of model-default paragraphs only. Director494 Astra High default supersedes360 until explicit change; cycles, call authority, spending, privacy, task history and artistic gates retained. Original42rules and topic routes unchanged.",
+    "review": "git diff -- AGENTS.md inspected before amendment; model routing and context regression suite required."
   }
 }

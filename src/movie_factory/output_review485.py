@@ -215,7 +215,10 @@ def observe(controller, request, result, call, event_id):
         need(response['result'] == result and response['runtime'] == calls[0]['data']['runtime'],
              'REVIEW_RESULT_REWRITTEN')
         runtime = response['runtime']
-        need(runtime.get('model') == 'gpt-6.1-sol' and runtime.get('reasoning_effort') == 'high',
+        expected_route=reserved[0]['data'].get('runtime_route')
+        expected_model=expected_route['model'] if expected_route else 'gpt-6.1-sol'
+        need(runtime.get('model') == expected_model and expected_model in {'gpt-6.1-sol','gpt-6-astra'}
+             and runtime.get('reasoning_effort') == 'high',
              'RUNTIME_SETTING')
         need(runtime.get('new_context') is True and runtime.get('thread_id')
              and runtime['thread_id'] != p['builder'], 'FRESH_CONTEXT_REQUIRED')
@@ -281,7 +284,7 @@ def register_profile(controller, report, qualification, event_id):
     """
     rc.binding(controller.root, report)
     data = pk.read_json(controller.root, report['path'])
-    need(data.get('domain') and data.get('model') == 'gpt-6.1-sol'
+    need(data.get('domain') and data.get('model') in {'gpt-6.1-sol','gpt-6-astra'}
          and isinstance(data.get('criteria_digest'), str) and len(data['criteria_digest']) == 64, 'PROFILE_DOMAIN')
     qualified = qualification is not None
     if qualified:
@@ -318,7 +321,8 @@ def seal(controller, request, event_id):
         if profiles:
             rc.binding(controller.root, profiles[-1]['data']['report'])
             profile_report = pk.read_json(controller.root, profiles[-1]['data']['report']['path'])
-            qualified = qualified and profile_report['criteria_digest'] == pk.digest(p['criteria'])
+            qualified = (qualified and profile_report['criteria_digest'] == pk.digest(p['criteria'])
+                         and profile_report['model']==obs['data']['runtime']['model'])
             if qualified:
                 rc.binding(controller.root, profiles[-1]['data']['qualification'])
         stale = any(e['kind'] == 'exposure' and e['seq'] > req['seq']
@@ -343,26 +347,30 @@ def _touches(packet, subjects, criteria):
     return bool(set(criteria) & {c['id'] for c in packet['criteria']}) and any(b in artifacts for b in subjects)
 
 
-def _receipt(root, con, pointer):
+def _receipt(root, con, pointer, *, acceptance_required=True):
     need(isinstance(pointer, dict) and set(pointer) == {'id', 'digest'}, 'POST_EXECUTION_RECEIPT_REQUIRED')
     rows = [e for e in events(con) if e['kind'] == 'receipt' and e['id'] == pointer['id']]
     need(len(rows) == 1, 'UNREGISTERED_RECEIPT')
     receipt = rows[0]['data']['receipt']
     need(pk.digest(receipt) == pointer['digest'], 'RECEIPT_TAMPERED')
-    need(receipt['qualification'] == 'QUALIFIED', 'REVIEWER_NOT_QUALIFIED')
+    if acceptance_required:
+        need(receipt['qualification'] == 'QUALIFIED', 'REVIEWER_NOT_QUALIFIED')
     need(receipt['engine'] == pk.file_hash(Path(__file__)), 'REVIEW_ENGINE_CHANGED')
     profiles = [e for e in events(con) if e['kind'] == 'profile' and e['data']['domain'] == receipt['domain']]
-    need(profiles and profiles[-1]['id'] == receipt['profile'] and profiles[-1]['data']['qualified'],
-         'CALIBRATION_CHANGED')
-    rc.binding(root, profiles[-1]['data']['report'])
-    rc.binding(root, profiles[-1]['data']['qualification'])
-    qualification = pk.read_json(root, profiles[-1]['data']['qualification']['path'])
-    rc.binding(root, qualification['human_source'])
-    profile_report = pk.read_json(root, profiles[-1]['data']['report']['path'])
-    need(profile_report['criteria_digest'] == receipt['criteria_digest'], 'CALIBRATION_SCOPE')
+    if acceptance_required:
+        need(profiles and profiles[-1]['id'] == receipt['profile'] and profiles[-1]['data']['qualified'],
+             'CALIBRATION_CHANGED')
+        rc.binding(root, profiles[-1]['data']['report'])
+        rc.binding(root, profiles[-1]['data']['qualification'])
+        qualification = pk.read_json(root, profiles[-1]['data']['qualification']['path'])
+        rc.binding(root, qualification['human_source'])
+        profile_report = pk.read_json(root, profiles[-1]['data']['report']['path'])
+        need(profile_report['criteria_digest'] == receipt['criteria_digest'], 'CALIBRATION_SCOPE')
     req = _one(con, 'request', receipt['request'])
     _fresh_packet(root, req['data']['packet'])
     observations = _one(con, 'observations', receipt['request'])
+    if acceptance_required:
+        need(profile_report['model']==observations['data']['runtime']['model'], 'CALIBRATION_MODEL')
     call = [e for e in events(con) if e['kind']=='call_closed'
             and e['data']['call']==observations['data']['call']]
     need(len(call)==1, 'REVIEW_CALL_MISSING')
@@ -373,6 +381,60 @@ def _receipt(root, con, pointer):
                  and _touches(req['data']['packet'], e['data']['subjects'], e['data']['criteria'])
                  for e in events(con)), 'NEW_EVIDENCE_REQUIRES_REVIEW')
     return receipt
+
+
+def validate_static_queue494(root, con, state, queue):
+    """Narrow human-review queue; never an artistic receipt or prerequisite."""
+    authority=queue.get('authority494');rc.binding(root,authority)
+    a=pk.read_json(root,authority['path'])
+    need(a.get('decision')=='approve_bounded_grip_static_review'
+         and a.get('task')==state['task']=='sikh335-supporting-appearance', 'STATIC494_AUTHORITY')
+    rc.binding(root,a.get('human_source'))
+    need(a.get('human_excerpt') and a['human_excerpt'] in rc.path(root,a['human_source']['path']).read_text(),
+         'STATIC494_HUMAN_SOURCE')
+    window=a.get('cycle_window',[])
+    need(len(window)==2 and all(type(n) is int for n in window)
+         and window[1]-window[0]+1==10 and window[0]<=state['cycle']<=window[1], 'STATIC494_CYCLE_WINDOW')
+    need(a.get('max_calls')==2 and a.get('criteria')==['grasp_form475'], 'STATIC494_SCOPE')
+    need(queue.get('status')=='AWAITING_DIRECTOR_STATIC_REVIEW'
+         and queue.get('task')==state['task'] and queue.get('cycle')==state['cycle']
+         and queue.get('production_approved') is False and queue.get('director_approved') is False
+         and queue.get('open_visible_defects')==[], 'STATIC494_PENDING_ONLY')
+    receipt=_receipt(root,con,queue.get('advisory_review485'),acceptance_required=False)
+    need(receipt['visual_verdict']=='PASS' and not receipt['stale_by_new_evidence']
+         and receipt['task']==state['task'] and receipt['cycle']==state['cycle']
+         and receipt['criteria']==a['criteria']
+         and receipt['contract']==pk.digest(state['brief']['production_contract397'])
+         and receipt['candidate_digest']==pk.digest(queue.get('candidate')), 'STATIC494_CANDIDATE')
+    p=_one(con,'request',receipt['request'])['data']['packet']
+    need(p['purpose']=='production', 'STATIC494_NOT_DIAGNOSTIC')
+    obs=_one(con,'observations',receipt['request'])['data']
+    need(obs['runtime']['model']=='gpt-6-astra' and obs['runtime']['reasoning_effort']=='high'
+         and not obs['runtime'].get('synthetic',False), 'STATIC494_REAL_ASTRA_REVIEW')
+    reserved=[e for e in events(con) if e['kind']=='call_reserved' and e['id']==obs['call']]
+    need(len(reserved)==1 and reserved[0]['data']['grant']==a.get('call_grant'), 'STATIC494_CALL_BINDING')
+    grants=[e for e in events(con) if e['kind']=='call_grant' and e['id']==a['call_grant']]
+    need(len(grants)==1 and grants[0]['data']['maximum']==2
+         and grants[0]['data']['purpose']=='production'
+         and grants[0]['data']['authority']==authority, 'STATIC494_CALL_AUTHORITY')
+    calls=[e for e in events(con) if e['kind']=='call_reserved' and e['data']['grant']==a['call_grant']]
+    need(len(calls)<=2, 'STATIC494_CALL_LIMIT')
+    tech=_one(con,'technical',receipt['request'])['data']['checks']
+    ids={c.get('id') for c in tech if c['status']=='PASS'}
+    need({'native_transport','protected_domains','grip_contact'}<=ids, 'STATIC494_TECHNICAL_COVERAGE')
+    return receipt
+
+
+def queue_static_review494(controller, state, candidate, pointer, authority, event_id):
+    queue=dict(status='AWAITING_DIRECTOR_STATIC_REVIEW',task=state['task'],cycle=state['cycle'],
+               candidate=candidate,advisory_review485=pointer,authority494=authority,
+               open_visible_defects=[],production_approved=False,director_approved=False)
+    with controller.transaction() as con:
+        actual=controller._state(con,state['task'])
+        need(actual['cycle']==state['cycle'] and actual['brief']==state['brief'], 'STATIC494_STALE_STATE')
+        validate_static_queue494(controller.root,con,actual,queue)
+        append(con,event_id,'human_static_queue494',queue)
+    return queue
 
 
 def validate_promotion(root, con, state, candidate, result, criteria):
@@ -599,6 +661,9 @@ def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request
             route = stage_routing.resolve(stage_routing.policy('general', {'reviewer': escalation}),
                 'reviewer', controller.root, scope, used_calls=len(reserved))
             need(route['model'] == stage_routing.ASTRA, 'ESCALATION_SCOPE_EXPIRED')
+        if route.get('director_default'):
+            # The active directive selects a model; it cannot renew a call grant.
+            stage_routing.validate_directive_route(route,controller.root)
         append(con, event_id, 'call_reserved', dict(grant=grant, prompt_digest=pk.digest(prompt), images=images,
                request=request, packet_digest=pk.digest(packet) if packet else None,
                runtime_route=route, diagnostic_scope=scope))
@@ -613,6 +678,15 @@ def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request
             shutil.copyfile(source, dest)
             need(pk.file_hash(dest) == b['sha256'], 'IMAGE_TRANSPORT_HASH')
             paths.append(str(dest.resolve()))
+        if route.get('director_default'):
+            directive=route['director_default']
+            for b in (directive['binding'],directive['human_source']):
+                source=rc.path(controller.root,b['path']);rc.binding(controller.root,b)
+                need(source.suffix in {'.md','.json'} and source.stat().st_size<=64000,
+                     'MODEL_DIRECTIVE_TRANSPORT_BOUND')
+                dest=rc.path(cwd,b['path']);dest.parent.mkdir(parents=True,exist_ok=True)
+                shutil.copyfile(source,dest)
+                need(pk.file_hash(dest)==b['sha256'],'MODEL_DIRECTIVE_TRANSPORT_HASH')
         if escalation is not None:
             approval = pk.read_json(controller.root, escalation['director_approval']['path'])
             local_sources = [dict(path=p,sha256=h) for p,h in escalation['evidence'].items()]

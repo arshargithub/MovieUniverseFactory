@@ -1,0 +1,267 @@
+{
+  "packet_digest": "0d624306a2bd6397a561b92df51eb545ef2722aadc1216136b0623334cd5cea1",
+  "checks": [
+    {
+      "id": "reuse_envelope",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Apply to completed diagnostic scope only, without production acceptance.",
+      "observation": "Used unchanged490media/prompt and existing runtime; no new donor or asset qualification.",
+      "evidence": [
+        {
+          "path": "results/review492-astra-screen/REPORT.md",
+          "sha256": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516"
+        },
+        {
+          "path": "results/review492-astra-screen/assessment.json",
+          "sha256": "371e600b3bf66ceed04200945d87fe18062b6697730337ab15e43e1e5aed310a"
+        },
+        {
+          "path": "results/review492-astra-screen/LOCAL_CHECKS.md",
+          "sha256": "950e8e2237c83677e159f8e4ddc9a5aa4ce41c2494a0c141d6db6aa3d25befb8"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Apply to completed diagnostic scope only, without production acceptance.",
+      "observation": "492exact one-call assignment consumed.491transfer authority preserved.493main-chat selection recorded separately; proposed review exception not adopted.",
+      "evidence": [
+        {
+          "path": "results/review492-astra-screen/REPORT.md",
+          "sha256": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516"
+        },
+        {
+          "path": "results/review492-astra-screen/assessment.json",
+          "sha256": "371e600b3bf66ceed04200945d87fe18062b6697730337ab15e43e1e5aed310a"
+        },
+        {
+          "path": "results/review492-astra-screen/LOCAL_CHECKS.md",
+          "sha256": "950e8e2237c83677e159f8e4ddc9a5aa4ce41c2494a0c141d6db6aa3d25befb8"
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Apply to completed diagnostic scope only, without production acceptance.",
+      "observation": "Completed precommitted comparison. Recommend bounded advisory review plus explicit human acceptance instead of open-ended calibration.",
+      "evidence": [
+        {
+          "path": "results/review492-astra-screen/REPORT.md",
+          "sha256": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516"
+        },
+        {
+          "path": "results/review492-astra-screen/assessment.json",
+          "sha256": "371e600b3bf66ceed04200945d87fe18062b6697730337ab15e43e1e5aed310a"
+        },
+        {
+          "path": "results/review492-astra-screen/LOCAL_CHECKS.md",
+          "sha256": "950e8e2237c83677e159f8e4ddc9a5aa4ce41c2494a0c141d6db6aa3d25befb8"
+        }
+      ]
+    },
+    {
+      "id": "visual_gate",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Apply to completed diagnostic scope only, without production acceptance.",
+      "observation": "All five case-level outcomes match. No new grip images or production profile; apparent agreement limited to this diagnostic.",
+      "evidence": [
+        {
+          "path": "results/review492-astra-screen/REPORT.md",
+          "sha256": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516"
+        },
+        {
+          "path": "results/review492-astra-screen/assessment.json",
+          "sha256": "371e600b3bf66ceed04200945d87fe18062b6697730337ab15e43e1e5aed310a"
+        },
+        {
+          "path": "results/review492-astra-screen/LOCAL_CHECKS.md",
+          "sha256": "950e8e2237c83677e159f8e4ddc9a5aa4ce41c2494a0c141d6db6aa3d25befb8"
+        }
+      ]
+    },
+    {
+      "id": "anticipation",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Apply to completed diagnostic scope only, without production acceptance.",
+      "observation": "Current malformed grip could be falsely accepted or positive controls over-rejected. Neither happened in this call; general reliability remains unknown.",
+      "evidence": [
+        {
+          "path": "results/review492-astra-screen/REPORT.md",
+          "sha256": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516"
+        },
+        {
+          "path": "results/review492-astra-screen/assessment.json",
+          "sha256": "371e600b3bf66ceed04200945d87fe18062b6697730337ab15e43e1e5aed310a"
+        },
+        {
+          "path": "results/review492-astra-screen/LOCAL_CHECKS.md",
+          "sha256": "950e8e2237c83677e159f8e4ddc9a5aa4ce41c2494a0c141d6db6aa3d25befb8"
+        }
+      ]
+    },
+    {
+      "id": "stopping",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Apply to completed diagnostic scope only, without production acceptance.",
+      "observation": "One call spent and assignment expired. No automatic additional Astra call or construction/profile promotion.",
+      "evidence": [
+        {
+          "path": "results/review492-astra-screen/REPORT.md",
+          "sha256": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516"
+        },
+        {
+          "path": "results/review492-astra-screen/assessment.json",
+          "sha256": "371e600b3bf66ceed04200945d87fe18062b6697730337ab15e43e1e5aed310a"
+        },
+        {
+          "path": "results/review492-astra-screen/LOCAL_CHECKS.md",
+          "sha256": "950e8e2237c83677e159f8e4ddc9a5aa4ce41c2494a0c141d6db6aa3d25befb8"
+        }
+      ]
+    },
+    {
+      "id": "versioning",
+      "kind": "technical",
+      "status": "PASS",
+      "action_taken": "Apply to completed diagnostic scope only, without production acceptance.",
+      "observation": "Frozen490prompt/media/oracle unchanged; raw492response and exact runtime preserved.491core mapping repaired from exact prior version.",
+      "evidence": [
+        {
+          "path": "results/review492-astra-screen/REPORT.md",
+          "sha256": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516"
+        },
+        {
+          "path": "results/review492-astra-screen/assessment.json",
+          "sha256": "371e600b3bf66ceed04200945d87fe18062b6697730337ab15e43e1e5aed310a"
+        },
+        {
+          "path": "results/review492-astra-screen/LOCAL_CHECKS.md",
+          "sha256": "950e8e2237c83677e159f8e4ddc9a5aa4ce41c2494a0c141d6db6aa3d25befb8"
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Apply to completed diagnostic scope only, without production acceptance.",
+      "observation": "19472runtime tokens, no native render/new spending. Main-chat usage unknown. Ten construction cycles still unused.",
+      "evidence": [
+        {
+          "path": "results/review492-astra-screen/REPORT.md",
+          "sha256": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516"
+        },
+        {
+          "path": "results/review492-astra-screen/assessment.json",
+          "sha256": "371e600b3bf66ceed04200945d87fe18062b6697730337ab15e43e1e5aed310a"
+        },
+        {
+          "path": "results/review492-astra-screen/LOCAL_CHECKS.md",
+          "sha256": "950e8e2237c83677e159f8e4ddc9a5aa4ce41c2494a0c141d6db6aa3d25befb8"
+        }
+      ]
+    },
+    {
+      "id": "retrieval",
+      "kind": "technical",
+      "status": "PASS",
+      "action_taken": "Apply to completed diagnostic scope only, without production acceptance.",
+      "observation": "Fresh knowledge packet and360/485/487sources read; finite screen cannot replace in-domain acceptance evidence.",
+      "evidence": [
+        {
+          "path": "results/review492-astra-screen/REPORT.md",
+          "sha256": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516"
+        },
+        {
+          "path": "results/review492-astra-screen/assessment.json",
+          "sha256": "371e600b3bf66ceed04200945d87fe18062b6697730337ab15e43e1e5aed310a"
+        },
+        {
+          "path": "results/review492-astra-screen/LOCAL_CHECKS.md",
+          "sha256": "950e8e2237c83677e159f8e4ddc9a5aa4ce41c2494a0c141d6db6aa3d25befb8"
+        }
+      ]
+    },
+    {
+      "id": "current_state",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Apply to completed diagnostic scope only, without production acceptance.",
+      "observation": "Native453/max455, failed451proof and historical stop unchanged; no art or release approval.",
+      "evidence": [
+        {
+          "path": "results/review492-astra-screen/REPORT.md",
+          "sha256": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516"
+        },
+        {
+          "path": "results/review492-astra-screen/assessment.json",
+          "sha256": "371e600b3bf66ceed04200945d87fe18062b6697730337ab15e43e1e5aed310a"
+        },
+        {
+          "path": "results/review492-astra-screen/LOCAL_CHECKS.md",
+          "sha256": "950e8e2237c83677e159f8e4ddc9a5aa4ce41c2494a0c141d6db6aa3d25befb8"
+        }
+      ]
+    },
+    {
+      "id": "au_reuse",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Apply to completed diagnostic scope only, without production acceptance.",
+      "observation": "Existing references reused only for bounded anatomy; no backup or full-scene reuse claim.",
+      "evidence": [
+        {
+          "path": "results/review492-astra-screen/REPORT.md",
+          "sha256": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516"
+        },
+        {
+          "path": "results/review492-astra-screen/assessment.json",
+          "sha256": "371e600b3bf66ceed04200945d87fe18062b6697730337ab15e43e1e5aed310a"
+        },
+        {
+          "path": "results/review492-astra-screen/LOCAL_CHECKS.md",
+          "sha256": "950e8e2237c83677e159f8e4ddc9a5aa4ce41c2494a0c141d6db6aa3d25befb8"
+        }
+      ]
+    },
+    {
+      "id": "au_review",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Apply to completed diagnostic scope only, without production acceptance.",
+      "observation": "Astra rejected both malformed controls and accepted both positive anatomy controls; occlusion withheld. Not an accuracy benchmark.",
+      "evidence": [
+        {
+          "path": "results/review492-astra-screen/REPORT.md",
+          "sha256": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516"
+        },
+        {
+          "path": "results/review492-astra-screen/assessment.json",
+          "sha256": "371e600b3bf66ceed04200945d87fe18062b6697730337ab15e43e1e5aed310a"
+        },
+        {
+          "path": "results/review492-astra-screen/LOCAL_CHECKS.md",
+          "sha256": "950e8e2237c83677e159f8e4ddc9a5aa4ce41c2494a0c141d6db6aa3d25befb8"
+        }
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "prediction": "Astra may repeat the current-grip false pass or reject the new positives.",
+      "observation": "Both negatives rejected; both positives accepted; occluded control withheld.",
+      "response": "Retain bounded diagnostic evidence; no profile promotion or accuracy claim.",
+      "result": "not_observed"
+    }
+  ],
+  "adjacent_regressions": "No native edits; inherited counters unchanged. Exact491core insertion only, original42rules retained;120focused tests passed.",
+  "stopping_reason": "Approved single diagnostic completed. Pending bounded human-static-review route is a separate consequential policy/model-authority decision."
+}
