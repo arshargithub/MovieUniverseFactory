@@ -243,6 +243,8 @@ class Controller:
             retro.install(con)
             from . import production_governance as gov
             gov.install(con)
+            from . import output_review485
+            output_review485.install(con)
 
     def route_request(self, request_id, request, continuation=None):
         from . import task_router as tr
@@ -543,6 +545,12 @@ class Controller:
                 state['evidence_cycles'] = 0
                 return self._stage(state, 'REVIEWING')
             findings = review_result(self.root, state['brief'], state['candidate'], result, state['fingerprint'])
+            if not findings['failures'] and not findings['missing_evidence'] and state['brief'].get('production_contract397'):
+                from . import output_review485
+                visual = {c['id'] for c in state['brief']['production_contract397']['criteria']
+                          if c['kind'] == 'judgment' and not c['human_av']}
+                if visual:
+                    output_review485.validate_promotion(self.root, con, state, state['candidate'], result, visual)
             state['review'] = result
             state['findings'] = findings
             gov.finish_cycle(con, state, 'FAIL' if findings['failures'] else
@@ -554,7 +562,11 @@ class Controller:
                     gov.record_proof(self.root, con, state, 'qualified:' + event_id + ':' + feature,
                         dict(id=event_id + ':' + feature, task=task, cycle=state['cycle'], feature=feature,
                              validated_contract=pk.digest(state['brief']['production_contract397']),
-                             conditions={'scope': state['brief']['scope'], 'candidate': pk.digest(state['candidate'])},
+                             conditions={'scope': state['brief']['scope'], 'candidate': pk.digest(state['candidate']),
+                                         'candidate_digest485': pk.digest(state['candidate']),
+                                         'criteria485': [c['id'] for c in state['brief']['production_contract397']['criteria']
+                                                         if c['kind']=='judgment' and not c['human_av']],
+                                         'output_review485': result.get('output_review485')},
                              evidence={**state['candidate']['artifacts'],
                                        **{k:v['binding'] for k,v in result['evidence'].items()}}))
             observations = [dict(requirement=r['id'],status=('NOT_TESTED' if r['status']=='NOT_RUN' else r['status']),
@@ -963,6 +975,8 @@ class Controller:
             else:
                 findings = review_result(self.root, state['brief'], state['candidate'], state['review'], state['fingerprint'])
                 require(not findings['failures'] and not findings['missing_evidence'], 'REVIEW_FAILED')
+                from . import output_review485
+                output_review485.validate_state_handoff(self.root, con, state)
             state['receipt'] = {'stage': state['stage'], 'offline_replay_only': state['offline_only'],
                                 'frozen_evidence_only': state.get('frozen_evidence_only', False),
                                 'production_approved': False, 'director_approved': False,
@@ -1187,6 +1201,10 @@ class Controller:
                         from . import outcome_review463 as outcome
                         outcome.phase_handoff(self.root, state['brief'], proposal)
                         director_av=True  # Human judgment pending, no artistic proof.
+                    if proposal.get('status') in {'AWAITING_DIRECTOR_AV','AWAITING_DIRECTOR_PHASE_AV'}:
+                        from . import output_review485
+                        with closing(self.connect()) as con:
+                            output_review485.validate_scoped_queue(self.root, con, state, proposal)
                 director_av=director_av or any(x.get('status')=='AWAITING_DIRECTOR_AV' and
                     not x.get('open_visible_defects',[]) and x.get('candidate') for x in proposals)
             else:

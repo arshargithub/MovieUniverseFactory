@@ -642,4 +642,6 @@ def record_proof(root, con, state, ident, proof):
     need(proof.get('validated_contract') == pk.digest(state['brief']['production_contract397']), 'PROOF_CONTRACT')
     need(proof.get('evidence') and proof.get('conditions'), 'PROOF_EVIDENCE')
     for b in proof['evidence'].values(): rc.binding(root, b)
+    from . import output_review485
+    output_review485.guard_record_proof(root, con, state, proof)
     return append(con, ident, 'proof', proof)

@@ -173,6 +173,15 @@ def deliver(root, review, output):
     result = assess(root, review)
     if not result['ready_for_scoped_review']:
         return result
+    database = Path(root) / '.runtime/factory-entry.sqlite3'
+    if database.is_file():
+        import sqlite3
+        from contextlib import closing
+        from . import output_review485
+        with closing(sqlite3.connect('file:' + str(database) + '?mode=ro', uri=True)) as con:
+            contract, _, _ = load(root)
+            output_review485.validate_legacy_handoff(root, con, review,
+                [r['id'] for r in contract['requirements'] if 'image' in r['modes']])
     # Receipt is immutable; every invocation revalidates, never trusts old PASS.
     dest = path(root, output)
     dest.parent.mkdir(parents=True, exist_ok=True)

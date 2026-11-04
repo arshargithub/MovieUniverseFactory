@@ -327,6 +327,9 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
         verdict = prior_reviews[dep]
         need(verdict['verdict'] == 'PASS' and not verdict['open_defects'], 'PREREQUISITE_FAILED')
         for kind in prior['produces']:
+            if kind != 'transport' and kind in op['requires']:
+                from . import output_review485
+                output_review485.require_prerequisite(root, verdict)
             if kind != 'transport':
                 need(any(k == 'frame' or k.startswith('frame_') for k in prior_runs[dep]['artifacts']),
                      'ART_PROOF_REQUIRES_NATIVE_IMAGE')

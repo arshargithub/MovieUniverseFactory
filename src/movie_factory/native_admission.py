@@ -41,6 +41,7 @@ def engine_digest():
     folder = Path(__file__).parent / 'adapters/blender'
     files={str(p.relative_to(folder)): pk.file_hash(p) for p in sorted(folder.glob('*.py'))}
     files['shared/failure_recovery438.py']=pk.file_hash(Path(__file__).with_name('failure_recovery438.py'))
+    files['shared/output_review485.py']=pk.file_hash(Path(__file__).with_name('output_review485.py'))
     return pk.digest(files)
 
 
@@ -107,7 +108,7 @@ class Bridge:
         return json.loads(row[0])
 
     @pk.hash_checked
-    def qualified(self, run):
+    def qualified(self, run, *, revealing_only=False):
         require(run['status'] == 'RETURNED', 'NATIVE_JOB_NOT_SUCCESSFUL')
         require(run['handler_digest'] == engine_digest(), 'NATIVE_HANDLER_CHANGED')
         bindings(self.c.root, run['artifacts'])
@@ -116,6 +117,12 @@ class Bridge:
         require(verdict['verdict'] == 'PASS' and not verdict['open_defects'], 'DEPENDENCY_REVIEW_FAILED')
         require(verdict['run_digest'] == pk.digest(run), 'STEP_REVIEW_STALE')
         bindings(self.c.root, verdict['evidence'])
+        if not revealing_only and any(s.get('proof_kind') in {'target_form','pose_form','continuous','finish'}
+                                      for s in verdict.get('subproofs397', [])):
+            from . import output_review485
+            with closing(self.c.connect()) as con:
+                if output_review485.policy(self.c.root, con):
+                    output_review485._receipt(self.c.root, con, verdict.get('output_review485'))
 
     def check_dependencies(self, run):
         for dependency in run.get('dependencies', {}).values():
@@ -183,7 +190,13 @@ class Bridge:
         with closing(self.c.connect()) as con:
             gov.guard(con,state,allow_existing=True,recipe_digest=pk.digest(recipe_data) if recipe_data else None,root=self.c.root,recipe_binding=recipe)
             gov.validate_plan(con,state,state['brief'],self.c.root)
+            from . import output_review485
+            output_review485.require_art_inputs(self.c.root, con, state['brief'], step)
+            evidence485 = output_review485.preflight_render(self.c.root, con, state, step, recipe_data or {})
         from . import production_contracts as pc
+        op = next(x for x in state['brief']['production_contract397']['operations'] if x['id']==step)
+        revealing_only = (recipe_data and recipe_data['operation'] in {'nihang_render','nihang_frames'}
+                          and op['class']=='control' and set(op['requires']) <= {'transport'})
         prior_reviews = {}
         for dep in steps[step]['depends_on']:
             if dep in previous:
@@ -197,7 +210,7 @@ class Bridge:
         require(step not in previous, 'NATIVE_STEP_ALREADY_ATTEMPTED_REPLAN_REQUIRED')
         for dep in steps[step]['depends_on']:
             require(dep in previous, 'DEPENDENCY_NOT_RUN')
-            self.qualified(previous[dep])
+            self.qualified(previous[dep], revealing_only=revealing_only)
         rc.binding(self.c.root, parent)
         admitted = list(state['brief']['source_bindings'].values())
         for run in previous.values():
@@ -314,7 +327,7 @@ class Bridge:
                                                                           'sha256':row['sha256']}
                     source_run=render_source_run
                     require(bool(source_run),'RENDER_REQUIRES_REVIEWED_NATIVE')
-                    self.qualified(source_run)
+                    self.qualified(source_run, revealing_only=revealing_only)
                     before = pk.read_json(self.c.root, source_run['artifacts']['snapshot']['path'])
                     after = json.loads(snapshot.read_text())
                     require(before == after, 'NATIVE_SELECTED_STATE_DRIFT')
@@ -326,6 +339,23 @@ class Bridge:
         # BaseException/process death intentionally retains RESERVED and lease.
         # Operator must establish process termination before recovery; no replay.
         with self.c.transaction() as con:
+            if record['status'] == 'RETURNED' and evidence485 is not None:
+                subjects = [parent]; current = parent; seen = set()
+                historical = [json.loads(r[0]) for r in con.execute(
+                    'SELECT record FROM native_runs WHERE task=?', (task,))]
+                while current['path'] not in seen:
+                    seen.add(current['path'])
+                    matches = [r for r in historical if r.get('status') == 'RETURNED'
+                               and r.get('artifacts', {}).get('native') == current]
+                    if len(matches) != 1 or not matches[0].get('recipe'):
+                        break
+                    previous_recipe = pk.read_json(self.c.root, matches[0]['recipe']['path'])
+                    if previous_recipe.get('operation') != 'nihang_save':
+                        break  # Authored variants are not aliases of a retained master.
+                    current = matches[0]['parent']; subjects.append(current)
+                output_review485.expose(self.c.root, con, state, subjects, evidence485['criteria'],
+                    {k:v for k,v in record['artifacts'].items() if k=='frame' or k.startswith('frame_')},
+                    'revealing485:' + run_id)
             con.execute('UPDATE native_runs SET record=? WHERE id=?', (json.dumps(record), run_id))
             retro.auto_outcome(con,state,'worker:'+run_id,
                 [dict(requirement='__worker__',status='PASS' if record['status']=='RETURNED' else 'FAIL',
@@ -368,6 +398,13 @@ class Bridge:
             for dep in rows(state['planning_artifacts']['STRATEGIZING']['steps'])[step]['depends_on']:
                 self.qualified(previous[dep])
         with self.c.transaction() as con:
+            from . import output_review485
+            if verdict['verdict'] == 'PASS':
+                for sub in verdict.get('subproofs397', []):
+                    if sub.get('proof_kind') in output_review485.ART:
+                        output_review485.validate_promotion(self.c.root, con, state,
+                            {'version':run['id'], 'artifacts':proof_artifacts},
+                            dict(sub, output_review485=verdict.get('output_review485')), set(sub['criteria']))
             old = con.execute('SELECT record FROM native_reviews WHERE run=?',(run['id'],)).fetchone()
             if old:
                 require(json.loads(old[0])==verdict,'RETRO_EVENT_CONFLICT')
@@ -401,6 +438,8 @@ class Bridge:
                     dict(id=run['id']+':'+str(index),task=task,cycle=state['cycle'],feature=sub['feature'],
                          validated_contract=pk.digest(state['brief']['production_contract397']),
                          conditions=dict(sub['conditions'],proof_kind=sub['proof_kind'],
+                                         output_review485=verdict.get('output_review485'),
+                                         criteria485=sub['criteria'], candidate_digest485=pk.digest(candidate),
                                          **child_conditions, **outcome_conditions),
                          evidence={**proof_artifacts,'source_native':run['parent'],
                                    **{k:e['binding'] for k,e in sub['evidence'].items()}}))
