@@ -1,0 +1,297 @@
+[
+  {
+    "seq": 1,
+    "id": "review485-call-grant",
+    "kind": "call_grant",
+    "data": {
+      "authority": {
+        "path": "results/review485-boundary/DIRECTOR485.md",
+        "sha256": "623b9464453acf416eb63d8a3673d07032ad68d3a51d5ff736f7107dd82b9228"
+      },
+      "maximum": 2,
+      "purpose": "calibration"
+    }
+  },
+  {
+    "seq": 2,
+    "id": "review485-screen01",
+    "kind": "call_reserved",
+    "data": {
+      "grant": "review485-call-grant",
+      "images": [
+        {
+          "path": "results/review485-boundary/screen-media/R1.png",
+          "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C17.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C84.png",
+          "sha256": "d0f091d2d21169f5e3a3b5102bfe654752be36b359d0fad3d942833f181dbfc6"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C52.png",
+          "sha256": "0a7afc8b3bd0ae75f5c84b70f7014ed03862ed00b9592368557266a40c77195f"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C09.jpg",
+          "sha256": "37ed0b0ea38213c198c9383d3bb3493788afbbf6b9346cc8bb9d88e3ab2d6727"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C31.png",
+          "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+        }
+      ],
+      "packet_digest": null,
+      "prompt_digest": "148630a1ae9c36431066a54bc7122d8e2f96a4dd49dfa8f961a76cafff4b5696",
+      "request": null
+    }
+  },
+  {
+    "seq": 3,
+    "id": "review485-screen01:closed",
+    "kind": "call_closed",
+    "data": {
+      "call": "review485-screen01",
+      "elapsed_seconds": 70.49982241599355,
+      "response": {
+        "path": "results/review485-boundary/screen-response.json",
+        "sha256": "4ca285ddccbf11b7ade05e30fa2abe6a4b2802d4ef913c38cd4a891a056b7d44"
+      },
+      "runtime": {
+        "auth_type": "chatgpt",
+        "disabled_features": [
+          "shell_tool",
+          "apps",
+          "plugins",
+          "remote_plugin",
+          "browser_use",
+          "in_app_browser",
+          "multi_agent",
+          "memories",
+          "hooks",
+          "view_image",
+          "workspace_dependencies",
+          "goals"
+        ],
+        "environment_access_requested": false,
+        "inference_started": true,
+        "mcp_servers_disabled_count": 2,
+        "model": "gpt-6.1-sol",
+        "new_context": true,
+        "reasoning_effort": "high",
+        "requested_route": {
+          "actor": "reviewer",
+          "assignment_call": null,
+          "effort": "high",
+          "escalation": null,
+          "model": "gpt-6.1-sol",
+          "policy_digest": "763f6615536c0720205be4dfd6997f08360e1cc13e04a533a63866d0d80b9d44",
+          "reason": "default_sol_high"
+        },
+        "thread_id": "01a1a796-74b3-7e81-99df-e8444d095a71",
+        "turn_id": "01a1a796-7518-7f42-a5de-b7c4198f21d1",
+        "usage": {
+          "last": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 17275,
+            "outputTokens": 2088,
+            "reasoningOutputTokens": 1494,
+            "totalTokens": 19363
+          },
+          "modelContextWindow": 475000,
+          "total": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 17275,
+            "outputTokens": 2088,
+            "reasoningOutputTokens": 1494,
+            "totalTokens": 19363
+          }
+        },
+        "user_agent": "movie_factory_stage_qualification/0.166.0-alpha.5.1 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+        "web_search": "disabled"
+      },
+      "status": "RETURNED"
+    }
+  },
+  {
+    "seq": 4,
+    "id": "review485-adopt",
+    "kind": "adopt",
+    "data": {
+      "acceptance_requires_qualified_profile": true,
+      "authority": {
+        "path": "results/review485-boundary/DIRECTOR485.md",
+        "sha256": "623b9464453acf416eb63d8a3673d07032ad68d3a51d5ff736f7107dd82b9228"
+      },
+      "fresh_context_required": true,
+      "limitation": "Supported APIs only; visual judgments remain fallible.",
+      "version": 485
+    }
+  },
+  {
+    "seq": 6,
+    "id": "review485-screen02",
+    "kind": "call_reserved",
+    "data": {
+      "grant": "review485-call-grant",
+      "images": [
+        {
+          "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+          "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+        },
+        {
+          "path": ".runtime/factory-native/grip482-c453-thumbHigh/frame.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probeDorsal/frame.png",
+          "sha256": "72fb875362a6cf29d2685c5211e06b9b3dbd4d58c61bf2c8a316c29f3dca50f9"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-probePalmar/frame.png",
+          "sha256": "62b07005b361658bd57655f63b1a7388e8dcaaa312c8f31955a887b1618357a8"
+        },
+        {
+          "path": ".runtime/factory-native/grip481-c451-context/frame.png",
+          "sha256": "e60fd291b3cb036dbf42cc3575cf5a78a4c420e38c900fa352e99ba0c4a3f0a8"
+        }
+      ],
+      "packet_digest": "e7061970f5c1fb3ba3a3626050a88f04a7cca8994a5716b6973cb8a5a8d25a60",
+      "prompt_digest": "acb1c8fedad174e3a32dbb623ee9e0189daf4c3279b425a155043387eaa6319e",
+      "request": "r485-fa8d7c7dcdca40c8dd819af8"
+    }
+  },
+  {
+    "seq": 7,
+    "id": "review485-screen02:closed",
+    "kind": "call_closed",
+    "data": {
+      "call": "review485-screen02",
+      "elapsed_seconds": 53.85690762498416,
+      "response": {
+        "path": "results/review485-boundary/multiview-response.json",
+        "sha256": "ad9ceafe9e55b0719a855098179ff31eb714406c29b6dbde1f8e54bc0311742e"
+      },
+      "runtime": {
+        "auth_type": "chatgpt",
+        "disabled_features": [
+          "shell_tool",
+          "apps",
+          "plugins",
+          "remote_plugin",
+          "browser_use",
+          "in_app_browser",
+          "multi_agent",
+          "memories",
+          "hooks",
+          "view_image",
+          "workspace_dependencies",
+          "goals"
+        ],
+        "environment_access_requested": false,
+        "inference_started": true,
+        "mcp_servers_disabled_count": 2,
+        "model": "gpt-6.1-sol",
+        "new_context": true,
+        "reasoning_effort": "high",
+        "requested_route": {
+          "actor": "reviewer",
+          "assignment_call": null,
+          "effort": "high",
+          "escalation": null,
+          "model": "gpt-6.1-sol",
+          "policy_digest": "763f6615536c0720205be4dfd6997f08360e1cc13e04a533a63866d0d80b9d44",
+          "reason": "default_sol_high"
+        },
+        "thread_id": "01a1a7a4-9b23-77c1-999e-a12f8c5c3c2c",
+        "turn_id": "01a1a7a4-9b66-74c0-8e07-76dd3f7341e8",
+        "usage": {
+          "last": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 15090,
+            "outputTokens": 2013,
+            "reasoningOutputTokens": 1396,
+            "totalTokens": 17103
+          },
+          "modelContextWindow": 475000,
+          "total": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 15090,
+            "outputTokens": 2013,
+            "reasoningOutputTokens": 1396,
+            "totalTokens": 17103
+          }
+        },
+        "user_agent": "movie_factory_stage_qualification/0.166.0-alpha.5.1 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+        "web_search": "disabled"
+      },
+      "status": "RETURNED"
+    }
+  },
+  {
+    "seq": 10,
+    "id": "review485-multiview-receipt",
+    "kind": "receipt",
+    "data": {
+      "receipt": {
+        "acceptance_profile_qualified": false,
+        "candidate_digest": "426eafef3a8b4cd93b281bdab85acc723eb147dcdb018a332177e3f8e9d9941c",
+        "contract": "aaaeec912fe442ea0bbea4975b8b9d038e80ca03cdba4919c0d66773c6e3949a",
+        "criteria": [
+          "grasp_form475"
+        ],
+        "criteria_digest": "14cf83e136961f560629e96e24fef1889856657c7613fc2014c7b857b261b94e",
+        "cycle": 453,
+        "domain": "stylized-cylindrical-hand-form",
+        "engine": "843a087b8788f3182c5063f4cdd05231cfe46030527696968b38bb775b48c213",
+        "id": "review485-multiview-receipt",
+        "observations_digest": "c22b657e239bc84f4a3ba9f11d75cc87ddc014b0ed7b774bd5568b6364f52d8a",
+        "production_approved": false,
+        "profile": null,
+        "qualification": "NOT_QUALIFIED",
+        "request": "r485-fa8d7c7dcdca40c8dd819af8",
+        "stale_by_new_evidence": false,
+        "task": "sikh335-supporting-appearance",
+        "technical_digest": "dbbde7d6bd2c2027a0797ec9c4834e7e36658f96e7febd14f5d6030f988f9577",
+        "version": 485,
+        "visual_verdict": "PASS"
+      },
+      "request": "r485-fa8d7c7dcdca40c8dd819af8"
+    }
+  },
+  {
+    "seq": 11,
+    "id": "review485-exact-multiview-authority",
+    "kind": "payload_authority",
+    "data": {
+      "authority": {
+        "path": "results/review485-boundary/MULTIVIEW_APPROVAL.md",
+        "sha256": "0ed79cdbd682edd2f028a818aa2c84bfaa90f5d02334eb1b16a379672adba17c"
+      },
+      "call": "review485-screen02",
+      "destination": "OpenAI ChatGPT-authenticated CodexProtocol Sol6.1High",
+      "payload_bytes": 4293001
+    }
+  },
+  {
+    "seq": 12,
+    "id": "review485-unqualified-hand-profile",
+    "kind": "profile",
+    "data": {
+      "domain": "stylized-cylindrical-hand-form",
+      "qualification": null,
+      "qualified": false,
+      "report": {
+        "path": "results/review485-boundary/screen-report.json",
+        "sha256": "090a047b22768f5d2e6567c26306911eddf81de900589f4e97ec142c1cd3d250"
+      }
+    }
+  }
+]

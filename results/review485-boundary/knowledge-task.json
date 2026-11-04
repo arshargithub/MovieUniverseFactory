@@ -1,0 +1,22 @@
+{
+  "id": "review485-boundary",
+  "operation": "knowledge",
+  "entities": [
+    "knowledge"
+  ],
+  "query": "post-execution output review source bindings evidence readiness critical anatomy calibration known defects",
+  "intent": "Implement and test supported-API review boundary; preserve actual model false passes and block hand acceptance, without native construction or renewal.",
+  "phase": "execution",
+  "inputs": {
+    "docs/knowledge/OUTPUT_REVIEW_485.md": "8ed31d257b47ab90846e4609034a38ed2e021b549de280314876e9d5d083c74d",
+    "AGENTS.md": "a16be30336a99ed5f221e2232e717534ffb13529910cf7afab78ac5b3f42543c",
+    "results/review484-critical/CRITICAL_REVIEW.md": "1782a084aa6c6136c32e85b1afb358986f3c1ce68dfe35bcb7d0469d8d3af709",
+    "results/review485-boundary/DIRECTOR485.md": "623b9464453acf416eb63d8a3673d07032ad68d3a51d5ff736f7107dd82b9228",
+    "results/review485-boundary/screen-report.json": "090a047b22768f5d2e6567c26306911eddf81de900589f4e97ec142c1cd3d250"
+  },
+  "open_decisions": [],
+  "execution_authority": {
+    "source": "results/review485-boundary/DIRECTOR485.md",
+    "scope": "Engineering boundary and calibration only, no native construction or hand acceptance"
+  }
+}

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/Volumes/MovieFactorySSD/MovieUniverseFactory/scripts/review485_multiview.py", line 46, in <module>
+    o.observe(c, request, response['result'], 'review485-screen02', 'review485-multiview-observations')
+  File "/Volumes/MovieFactorySSD/MovieUniverseFactory/src/movie_factory/output_review485.py", line 214, in observe
+    cells = rc.unique(result.get('cells', []))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/MovieFactorySSD/MovieUniverseFactory/src/movie_factory/review_control.py", line 43, in unique
+    raise Blocked('EMPTY_REQUIRED_ROWS')
+movie_factory.review_control.Blocked: EMPTY_REQUIRED_ROWS

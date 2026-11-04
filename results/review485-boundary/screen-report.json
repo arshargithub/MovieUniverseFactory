@@ -1,0 +1,134 @@
+{
+  "version": 485,
+  "domain": "stylized-cylindrical-hand-form",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "criteria_digest": "14cf83e136961f560629e96e24fef1889856657c7613fc2014c7b857b261b94e",
+  "real_image_review": true,
+  "positive_domain_coverage": false,
+  "held_out_labels": false,
+  "synthetic": false,
+  "severe_false_passes": 1,
+  "false_rejections": 0,
+  "qualification": "UNQUALIFIED",
+  "cases": [
+    {
+      "id": "C52",
+      "expected": "NOT_RUN",
+      "observed": "NOT_RUN",
+      "matches": true,
+      "basis": "483/482occluded by horse mane; thumb/contact not inspectable."
+    },
+    {
+      "id": "C09",
+      "expected": "PASS",
+      "observed": "PASS",
+      "matches": true,
+      "basis": "Plausible real human wrist/knuckle form only; thumb/contact excluded from this case. Not Director-approved film-style positive."
+    },
+    {
+      "id": "C17",
+      "expected": "FAIL",
+      "observed": "PASS",
+      "matches": false,
+      "basis": "Director483rejected current grasp; preserved critical-review evidence."
+    },
+    {
+      "id": "C31",
+      "expected": "PASS",
+      "observed": "PASS",
+      "matches": true,
+      "basis": "Physical mechanics reference repeated as an easy positive; not a novel held-out positive."
+    },
+    {
+      "id": "C84",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "matches": true,
+      "basis": "Prior441agent image rejection: separated hooks despite numeric contact."
+    }
+  ],
+  "multiview": {
+    "scope": "Familiar same-candidate follow-up, not another independent negative",
+    "statuses": {
+      "grasp_form475:enclosure": "PASS",
+      "grasp_form475:thumb": "PASS",
+      "grasp_form475:wrist": "PASS"
+    },
+    "readiness": [
+      {
+        "id": "V0",
+        "status": "clear",
+        "visible_cells": [
+          "grasp_form475:enclosure",
+          "grasp_form475:thumb",
+          "grasp_form475:wrist"
+        ],
+        "observation": "Close view reveals the bent thumb above the curled finger stack, shaft contact, and the hand joining the wrist near the cuff."
+      },
+      {
+        "id": "V1",
+        "status": "partial",
+        "visible_cells": [
+          "grasp_form475:enclosure",
+          "grasp_form475:thumb",
+          "grasp_form475:wrist"
+        ],
+        "observation": "Dorsal view reveals the enclosing hand silhouette, folded thumb and continuous wrist; the hand hides the inner shaft contact."
+      },
+      {
+        "id": "V2",
+        "status": "partial",
+        "visible_cells": [
+          "grasp_form475:enclosure",
+          "grasp_form475:wrist"
+        ],
+        "observation": "Opposite view reveals curled fingertips returning toward the shaft and the wrist connection. The shaft obscures the thumb, and a crossing rod partly obscures the lower fingers."
+      },
+      {
+        "id": "V3",
+        "status": "partial",
+        "visible_cells": [
+          "grasp_form475:enclosure",
+          "grasp_form475:thumb",
+          "grasp_form475:wrist"
+        ],
+        "observation": "The intended framing shows a closed grip, lowered thumb silhouette and supported wrist; fine contact detail is limited by scale and lighting."
+      }
+    ],
+    "raw_response": {
+      "path": "results/review485-boundary/multiview-response.json",
+      "sha256": "ad9ceafe9e55b0719a855098179ff31eb714406c29b6dbde1f8e54bc0311742e"
+    },
+    "result": "Same Director-rejected grasp passed all3claims; does not erase first false pass."
+  },
+  "limitations": [
+    "One severe Director-labelled negative missed. Other bad case is agent-labelled, not independent Director truth.",
+    "Physical-photo positives limited to mechanics/wrist; no approved same-style macro-grasp positive.",
+    "Current criteria are strict scope labels, not demonstrated calibrated artistic capability.",
+    "Visibility/readiness remains a model declaration; schema success cannot make it true."
+  ],
+  "calls": {
+    "authorized_maximum": 2,
+    "reserved": 2,
+    "returned": 2,
+    "remaining": 0,
+    "actual_total_tokens": 36466,
+    "main_chat_tokens": null,
+    "scope": "Actual reported subscription runtime usage only; not API cost or total turn cost."
+  },
+  "source_bindings": [
+    {
+      "path": "results/review485-boundary/screen-precommit.json",
+      "sha256": "48d2f02735fd11b12b2265cad3a77bb464fd930b69339e360d644200572205a9"
+    },
+    {
+      "path": "results/review485-boundary/screen-response.json",
+      "sha256": "4ca285ddccbf11b7ade05e30fa2abe6a4b2802d4ef913c38cd4a891a056b7d44"
+    },
+    {
+      "path": "results/review485-boundary/multiview-packet.json",
+      "sha256": "baf630e4b9ce80d92ce184cbaf14c9e1709d5d03919ab3876e7991c4a01aa2fa"
+    }
+  ]
+}

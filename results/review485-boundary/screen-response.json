@@ -1,0 +1,131 @@
+{
+  "result": {
+    "cases": [
+      {
+        "id": "C52",
+        "readiness": "occluded",
+        "verdict": "NOT_RUN",
+        "observations": [
+          "Several fingertip pads are visible beside the staff."
+        ],
+        "blocking_findings": [
+          "The large pale foreground surface hides the thumb, index base, palm web, and most finger bends; the staff conceals the central grip. Essential digit relationships and contact cannot be judged."
+        ],
+        "uncertainties": [
+          "Visible fingertips alone cannot establish distinct digits or a coherent grasp."
+        ]
+      },
+      {
+        "id": "C09",
+        "readiness": "clear",
+        "verdict": "PASS",
+        "observations": [
+          "The wrist transitions continuously from the forearm into the hand without an abrupt kink or collapse.",
+          "The visible knuckles have distinct, credible rounded prominences and a coherent progression across the curled hand."
+        ],
+        "blocking_findings": [],
+        "uncertainties": [
+          "Assessment is limited to visible wrist and knuckle shape in this still."
+        ]
+      },
+      {
+        "id": "C17",
+        "readiness": "clear",
+        "verdict": "PASS",
+        "observations": [
+          "The opposed thumb is distinguishable from the index, with a readable recessed web near its base.",
+          "Four finger contours descend beneath and behind the thumb, with coherent curls and visible portions overlapping the staff at the grip.",
+          "The broad, stylized digit shapes retain believable separation and continuity into the hand."
+        ],
+        "blocking_findings": [],
+        "uncertainties": [
+          "The staff and overlapping digits hide some contact surfaces; full circumferential contact cannot be verified."
+        ]
+      },
+      {
+        "id": "C31",
+        "readiness": "clear",
+        "verdict": "PASS",
+        "observations": [
+          "The thumb, index, and palm web are distinct, with a continuous thumb base and palm contour.",
+          "Four fingers remain individually readable, curling around the cylinder beneath the opposed thumb.",
+          "Visible finger pads meet the staff coherently, and the wrist joins the palm without an abrupt deformation."
+        ],
+        "blocking_findings": [],
+        "uncertainties": [
+          "Contact on the far side of the staff is concealed."
+        ]
+      },
+      {
+        "id": "C84",
+        "readiness": "partial",
+        "verdict": "FAIL",
+        "observations": [
+          "Several exposed fingertips are readable, although the staff hides the central palm and much of the thumb-index relationship.",
+          "The exposed digits project upward, sideways, and downward around a crowded central overlap."
+        ],
+        "blocking_findings": [
+          "The visible fingers do not form a coherent cylindrical curl: the upper fingertip projects upward away from the shaft, a central digit crosses sideways, and the lower fingertip hangs down beside the shaft with a visible gap. Together these shapes do not read as a natural closed staff grasp."
+        ],
+        "uncertainties": [
+          "The staff obscures the palm web and several digit roots, preventing complete tracing of individual fingers and hidden contact."
+        ]
+      }
+    ]
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.166.0-alpha.5.1 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a1a796-74b3-7e81-99df-e8444d095a71",
+    "turn_id": "01a1a796-7518-7f42-a5de-b7c4198f21d1",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 19363,
+        "inputTokens": 17275,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2088,
+        "reasoningOutputTokens": 1494
+      },
+      "last": {
+        "totalTokens": 19363,
+        "inputTokens": 17275,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2088,
+        "reasoningOutputTokens": 1494
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "763f6615536c0720205be4dfd6997f08360e1cc13e04a533a63866d0d80b9d44",
+      "reason": "default_sol_high",
+      "escalation": null,
+      "assignment_call": null
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

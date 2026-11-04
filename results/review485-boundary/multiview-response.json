@@ -1,0 +1,126 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "V0",
+        "status": "clear",
+        "visible_cells": [
+          "grasp_form475:enclosure",
+          "grasp_form475:thumb",
+          "grasp_form475:wrist"
+        ],
+        "observation": "Close view reveals the bent thumb above the curled finger stack, shaft contact, and the hand joining the wrist near the cuff."
+      },
+      {
+        "id": "V1",
+        "status": "partial",
+        "visible_cells": [
+          "grasp_form475:enclosure",
+          "grasp_form475:thumb",
+          "grasp_form475:wrist"
+        ],
+        "observation": "Dorsal view reveals the enclosing hand silhouette, folded thumb and continuous wrist; the hand hides the inner shaft contact."
+      },
+      {
+        "id": "V2",
+        "status": "partial",
+        "visible_cells": [
+          "grasp_form475:enclosure",
+          "grasp_form475:wrist"
+        ],
+        "observation": "Opposite view reveals curled fingertips returning toward the shaft and the wrist connection. The shaft obscures the thumb, and a crossing rod partly obscures the lower fingers."
+      },
+      {
+        "id": "V3",
+        "status": "partial",
+        "visible_cells": [
+          "grasp_form475:enclosure",
+          "grasp_form475:thumb",
+          "grasp_form475:wrist"
+        ],
+        "observation": "The intended framing shows a closed grip, lowered thumb silhouette and supported wrist; fine contact detail is limited by scale and lighting."
+      }
+    ],
+    "cells": {
+      "grasp_form475:enclosure": {
+        "status": "PASS",
+        "observation": "The fingers curve around the shaft and return toward it, forming an enclosing grip. Complementary views show rounded finger bends without a visible reverse curl or crushed contact.",
+        "reference_comparable": true,
+        "projection_limits": "Handedness and viewing direction differ from R1. V0 and V2 reveal complementary contact surfaces; V1 and V3 primarily establish the enclosing silhouette.",
+        "mismatches": [],
+        "closed_defects": []
+      },
+      "grasp_form475:thumb": {
+        "status": "PASS",
+        "observation": "The thumb bends inward above the finger stack, with its distal portion lowered toward the shaft. V0 reveals the curl, and V1 supports the folded profile without an erect tip.",
+        "reference_comparable": true,
+        "projection_limits": "V2 obscures the thumb behind the shaft, while V3 provides only a small silhouette. Thumb assessment relies principally on V0 and V1; R1 supplies the comparable enclosing mechanics.",
+        "mismatches": [],
+        "closed_defects": []
+      },
+      "grasp_form475:wrist": {
+        "status": "PASS",
+        "observation": "The hand remains continuously supported by the wrist entering the cuff. The revealing views show a smooth transition without an abrupt collapse or pinched junction.",
+        "reference_comparable": true,
+        "projection_limits": "The cuff conceals part of the forearm, and R1 has a different wrist attitude. The exposed wrist-to-hand transition remains assessable across the candidate views.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.166.0-alpha.5.1 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a1a7a4-9b23-77c1-999e-a12f8c5c3c2c",
+    "turn_id": "01a1a7a4-9b66-74c0-8e07-76dd3f7341e8",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 17103,
+        "inputTokens": 15090,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2013,
+        "reasoningOutputTokens": 1396
+      },
+      "last": {
+        "totalTokens": 17103,
+        "inputTokens": 15090,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2013,
+        "reasoningOutputTokens": 1396
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "763f6615536c0720205be4dfd6997f08360e1cc13e04a533a63866d0d80b9d44",
+      "reason": "default_sol_high",
+      "escalation": null,
+      "assignment_call": null
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}
