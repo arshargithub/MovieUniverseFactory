@@ -1,3 +1,6 @@
+# Latest483: static grip PASS withdrawn
+The451grasp is REJECTED/NOT_QUALIFIED. Canonical proof grip481-c451-formGate:0 invalidated append-only. Read results/grip483-review-failure/AUDIT.md and WITHDRAWAL.json before further use. All later and below positive statements are historical and superseded; source assets/history/limits unchanged. Do not consume the false proof for drop/hoist. Current483was audit only, no native edits or new cycle grant.
+
 # Latest482 inspection update
 See results/grip482-views/DISPLAY_INDEX.json and RETRO.md. Same451grasp, one new clear overhead plus retained reverse. Two new camera angles occluded by mane and withheld. No new artistic pass. Current correction counter453,453read-only closed;452unreserved draft advance preserved. No original-grant capacity inferred from stale text below; consult canonical governor before next dispatch. Drop/hoist478remain separately authorized/unallocated.
 
