@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "guard": "GRIP482_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip_fk482.py",
+    "sha256": "e4742279bb527104c997e0fdf16bb04cd23fc47c4e024f04376553f73a0cd54a"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "0f36ac5dd955189f8faf15715674719e42d5cc4759589de292b151653bccdbae"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/grip495-c463-tests/stdout.log",
+    "sha256": "0435423da8b4f76a38597dc61e1b2e55c4dee9f06937c47ac23ba497f312c6da"
+  },
+  "checks": {
+    "closed_recipe": true,
+    "unchanged_source": true,
+    "unchanged_collision_distances": true,
+    "unchanged_protected_domains": true,
+    "exterior_tangent_negative_control": true,
+    "shot_sightline_static_only": true,
+    "radial_fit_preserves_axial_length": true
+  },
+  "scope": "38software tests and inspected code; no artistic qualification. New enclosure guard rejects external tangency; same skin thresholds retained. No visual approval."
+}

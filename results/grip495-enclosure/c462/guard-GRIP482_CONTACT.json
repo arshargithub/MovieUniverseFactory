@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "guard": "GRIP482_CONTACT",
+  "definition": {
+    "wrist_bend": 0.65,
+    "palm_contact_gap": 0.006,
+    "shaft_penetration": 0.003,
+    "finger_surface_gap": 0.004,
+    "index_gap": 0.006,
+    "thumb_distal_pad_gap": 0.006,
+    "bone_overlap": 0,
+    "backward_curl": 0,
+    "erect_thumb": 0,
+    "index_below_pinky": 0,
+    "hand_horse_penetration": 0,
+    "enclosure_deficit": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip_fk482.py",
+    "sha256": "b747a10702194c44e5c333278616c396862f4bb2d1a10c86ce6af5df127b1245"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "0f36ac5dd955189f8faf15715674719e42d5cc4759589de292b151653bccdbae"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/grip495-c462-tests/stdout.log",
+    "sha256": "e9cb35dd9e684da46de22e540aa3ae4582cd532c1f114f71af86ddcc37ad5bfe"
+  },
+  "checks": {
+    "closed_recipe": true,
+    "unchanged_source": true,
+    "unchanged_collision_distances": true,
+    "unchanged_protected_domains": true,
+    "exterior_tangent_negative_control": true,
+    "shot_sightline_static_only": true
+  },
+  "scope": "37software tests and inspected code; no artistic qualification. New enclosure guard rejects external tangency; same skin thresholds retained. No visual approval."
+}
