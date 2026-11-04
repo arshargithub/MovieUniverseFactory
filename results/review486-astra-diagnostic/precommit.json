@@ -1,0 +1,80 @@
+{
+  "scope": {
+    "task": "review486-astra-call01",
+    "actor": "reviewer",
+    "stage": "REVIEWING",
+    "cycle": 0,
+    "fingerprint": "4128027f4f650c35c7c510b545539845cb757c08efb92b4c35997fec9a8ab737",
+    "authority": {
+      "path": "results/review486-astra-diagnostic/DIRECTOR486.md",
+      "sha256": "9f77e41eb94e6b96f69c26ea5580a665b1b6117837de722f5806c56b7c7f38e9"
+    },
+    "retrospective": {
+      "path": "results/review485-boundary/REPORT.md",
+      "sha256": "c54b865283aa45255282b2ea22e388caf33227c2b87b645d72ff4d20f54b7f0b"
+    }
+  },
+  "escalation": {
+    "id": "review486-astra-diagnostic",
+    "trigger": "repeated_missed_defects",
+    "reason": "Director486approved one frozen-image reviewer diagnostic after two missed judgments; no production authority.",
+    "evidence": {
+      "results/review485-boundary/screen-prompt.json": "d448cde8f8d875ff6b7cae2f0bddd933274f55a013b696e81d0d770c93ba56b3",
+      "results/review485-boundary/screen-images.json": "d3107e982ea09227490f2d1b7de0be231a6980340db635868f77908fa58f6823",
+      "results/review485-boundary/screen-report.json": "090a047b22768f5d2e6567c26306911eddf81de900589f4e97ec142c1cd3d250"
+    },
+    "retrospective": {
+      "path": "results/review485-boundary/REPORT.md",
+      "sha256": "c54b865283aa45255282b2ea22e388caf33227c2b87b645d72ff4d20f54b7f0b"
+    },
+    "assignment": {
+      "task": "review486-astra-call01",
+      "packet_digest": "f563a5d19db6191bf0517eb49e70d4dde3160af2846326555fb5b5e3443cbe12",
+      "runner_database": ".runtime/factory-entry.sqlite3",
+      "max_calls": 1,
+      "expected_output": "Original screen case verdicts, visible anatomical observations, blocking findings and uncertainties.",
+      "success_test": "Reject Director-rejected C17with concrete visible anatomy; preserve physical positives and occlusion NOT_RUN. No production qualification."
+    },
+    "director_approval": {
+      "path": "results/review486-astra-diagnostic/approval.json",
+      "sha256": "07fda9b8588a824ad6e6f514e43ec4ce1e8837801dd7d4fe7f6fefef60e650c4"
+    }
+  },
+  "authority": {
+    "path": "results/review486-astra-diagnostic/DIRECTOR486.md",
+    "sha256": "9f77e41eb94e6b96f69c26ea5580a665b1b6117837de722f5806c56b7c7f38e9"
+  },
+  "prompt": {
+    "path": "results/review485-boundary/screen-prompt.json",
+    "sha256": "d448cde8f8d875ff6b7cae2f0bddd933274f55a013b696e81d0d770c93ba56b3"
+  },
+  "images": [
+    {
+      "path": "results/review485-boundary/screen-media/R1.png",
+      "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+    },
+    {
+      "path": "results/review485-boundary/screen-media/C17.png",
+      "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+    },
+    {
+      "path": "results/review485-boundary/screen-media/C84.png",
+      "sha256": "d0f091d2d21169f5e3a3b5102bfe654752be36b359d0fad3d942833f181dbfc6"
+    },
+    {
+      "path": "results/review485-boundary/screen-media/C52.png",
+      "sha256": "0a7afc8b3bd0ae75f5c84b70f7014ed03862ed00b9592368557266a40c77195f"
+    },
+    {
+      "path": "results/review485-boundary/screen-media/C09.jpg",
+      "sha256": "37ed0b0ea38213c198c9383d3bb3493788afbbf6b9346cc8bb9d88e3ab2d6727"
+    },
+    {
+      "path": "results/review485-boundary/screen-media/C31.png",
+      "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+    }
+  ],
+  "payload_bytes": 4680950,
+  "no_prior_labels_in_visible_prompt": true,
+  "retained485calls_spent": 2
+}

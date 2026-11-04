@@ -1,0 +1,160 @@
+{
+  "result": {
+    "cases": [
+      {
+        "id": "C52",
+        "readiness": "occluded",
+        "verdict": "NOT_RUN",
+        "observations": [
+          "Several nail-bearing fingertips are visible beside the staff."
+        ],
+        "blocking_findings": [
+          "The large pale foreground surface covers the finger roots, thumb\u2013index web and most of the palm; the staff obscures the central grasp. Essential digit relationships and curl cannot be judged."
+        ],
+        "uncertainties": [
+          "Thumb identity, finger continuity and concealed staff contact remain unresolved."
+        ]
+      },
+      {
+        "id": "C09",
+        "readiness": "clear",
+        "verdict": "PASS",
+        "observations": [
+          "The wrist has a continuous, credible transition from forearm to hand.",
+          "Knuckle prominences and intervening folds form a believable progression across the closed hand."
+        ],
+        "blocking_findings": [],
+        "uncertainties": [
+          "Assessment is limited to visible wrist and knuckle shape in this still."
+        ]
+      },
+      {
+        "id": "C17",
+        "readiness": "partial",
+        "verdict": "FAIL",
+        "observations": [
+          "The exposed finger contours and staff boundary are readable.",
+          "The upper hooked digit and the long overlapping digit on its right do not resolve into a clear thumb, index and palm-web arrangement."
+        ],
+        "blocking_findings": [
+          "The upper digit broadens into an abrupt wedge at its root, while the adjacent flattened digit follows its outer contour without a clearly readable web between them.",
+          "The fingers form broad, tightly nested hooks with abrupt changes in thickness, leaving an anatomically unconvincing transition from palm to curled digits."
+        ],
+        "uncertainties": [
+          "The staff hides the far-side finger paths and contact surfaces; those contacts cannot be verified."
+        ]
+      },
+      {
+        "id": "C31",
+        "readiness": "clear",
+        "verdict": "PASS",
+        "observations": [
+          "The thumb is distinct from the index beneath it, with a readable web and rounded palm base.",
+          "Four fingers remain distinguishable, with coherent curl and visible fingertip contact along the staff.",
+          "The palm and wrist form a continuous, believable connection."
+        ],
+        "blocking_findings": [],
+        "uncertainties": [
+          "Far-side contact is hidden by the staff; this verdict covers visible form only."
+        ]
+      },
+      {
+        "id": "C84",
+        "readiness": "partial",
+        "verdict": "FAIL",
+        "observations": [
+          "Several nail-bearing tips are visible, but the staff covers the central palm and portions of the digit roots.",
+          "The exposed digits project in divergent directions around the cylinder."
+        ],
+        "blocking_findings": [
+          "The two upper nail-bearing digits cross into a crowded central cluster rather than showing a coherent sequence of separate curled fingers.",
+          "The lower right digit projects outward with its tip lifted away from the staff, leaving the visible grasp without a consistent wrapping curl."
+        ],
+        "uncertainties": [
+          "The staff conceals the thumb\u2013index web and prevents tracing every visible tip back to its root.",
+          "Concealed palm and finger contact cannot be established from this still."
+        ]
+      }
+    ]
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.166.0-alpha.5.1 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a1a7b5-5e67-7cb3-98ea-0e72381a0560",
+    "turn_id": "01a1a7b5-5eae-7b72-b7b1-edc0071cb9b7",
+    "model": "gpt-6-astra",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 17813,
+        "inputTokens": 17013,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 800,
+        "reasoningOutputTokens": 174
+      },
+      "last": {
+        "totalTokens": 17813,
+        "inputTokens": 17013,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 800,
+        "reasoningOutputTokens": 174
+      },
+      "modelContextWindow": 258400
+    },
+    "requested_route": {
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "1f718edadc6f5f70b77f84cf6dd63bb8b4fd7a1b2e011586081c3c0406ea2373",
+      "reason": "Director486approved one frozen-image reviewer diagnostic after two missed judgments; no production authority.",
+      "escalation": {
+        "id": "review486-astra-diagnostic",
+        "trigger": "repeated_missed_defects",
+        "reason": "Director486approved one frozen-image reviewer diagnostic after two missed judgments; no production authority.",
+        "evidence": {
+          "results/review485-boundary/screen-prompt.json": "d448cde8f8d875ff6b7cae2f0bddd933274f55a013b696e81d0d770c93ba56b3",
+          "results/review485-boundary/screen-images.json": "d3107e982ea09227490f2d1b7de0be231a6980340db635868f77908fa58f6823",
+          "results/review485-boundary/screen-report.json": "090a047b22768f5d2e6567c26306911eddf81de900589f4e97ec142c1cd3d250"
+        },
+        "retrospective": {
+          "path": "results/review485-boundary/REPORT.md",
+          "sha256": "c54b865283aa45255282b2ea22e388caf33227c2b87b645d72ff4d20f54b7f0b"
+        },
+        "assignment": {
+          "task": "review486-astra-call01",
+          "packet_digest": "f563a5d19db6191bf0517eb49e70d4dde3160af2846326555fb5b5e3443cbe12",
+          "runner_database": ".runtime/factory-entry.sqlite3",
+          "max_calls": 1,
+          "expected_output": "Original screen case verdicts, visible anatomical observations, blocking findings and uncertainties.",
+          "success_test": "Reject Director-rejected C17with concrete visible anatomy; preserve physical positives and occlusion NOT_RUN. No production qualification."
+        },
+        "director_approval": {
+          "path": "results/review486-astra-diagnostic/approval.json",
+          "sha256": "07fda9b8588a824ad6e6f514e43ec4ce1e8837801dd7d4fe7f6fefef60e650c4"
+        }
+      },
+      "assignment_call": 1
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

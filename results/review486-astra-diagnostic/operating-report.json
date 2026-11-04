@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "REVIEW-486",
+  "episodes": [
+    {
+      "episode_id": "single-astra-screen",
+      "lifecycle": "CLOSED",
+      "disposition": "GREEN",
+      "calendar_elapsed_seconds": 548.8555309772491,
+      "excluded_input_wait_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "net_elapsed_seconds": null,
+      "coverage_fraction": 0.9999856941606262,
+      "unknown_gap_seconds": 0.007851839065551758,
+      "uncertainties": [
+        "unexplained_gap"
+      ],
+      "jobs": [],
+      "native_jobs": [],
+      "native_job_wall_sum_seconds": 0,
+      "native_job_wall_union_seconds": null,
+      "assistant_active_union_seconds": 548.8476791381836,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "human_review_seconds": null,
+      "phase_net_seconds": null,
+      "operational_proxies": {}
+    }
+  ],
+  "closed_episode_count": 1,
+  "net_episode_sum_seconds": null,
+  "note": "Episode totals exclude inter-episode gaps. Job sums are process-seconds, not CPU time.",
+  "engineering_usage": {
+    "status": "UNKNOWN",
+    "observed_tokens": {
+      "input_tokens": null,
+      "cached_input_tokens": null,
+      "cache_write_input_tokens": null,
+      "output_tokens": null,
+      "reasoning_output_tokens": null,
+      "total_tokens": null
+    },
+    "category_coverage": {
+      "input_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "cached_input_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "cache_write_input_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "output_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "reasoning_output_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "total_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      }
+    },
+    "exact_attributable_tokens": null,
+    "expected_tasks": [],
+    "captured_tasks": [],
+    "missing_tasks": [],
+    "window_start": "2026-11-04T17:54:41.155040+00:00",
+    "window_end": "2026-11-04T18:03:50.010571+00:00",
+    "uncertainties": [
+      "capture_completeness_not_established"
+    ],
+    "blocks": [],
+    "token_definitions": {
+      "input_tokens": "Reported input total; cached input is a subset.",
+      "cached_input_tokens": "Subset of input; do not add to total.",
+      "cache_write_input_tokens": "Retained as reported; not added to total.",
+      "output_tokens": "Reported output total; reasoning output is a subset.",
+      "reasoning_output_tokens": "Subset of output; do not add to total.",
+      "total_tokens": "Reported total; input plus output, without subset double counting."
+    },
+    "actual_engineering_charge_usd": null,
+    "subscription": {
+      "treatment": "shared fixed overhead",
+      "allocation_usd": null
+    },
+    "api_equivalent_estimate_usd": null,
+    "account_allowance": {
+      "scope": "account-wide; not experiment token attribution",
+      "observations": []
+    }
+  },
+  "model_setting_observations": [],
+  "factory_api": {
+    "provider_calls": 0,
+    "known_api_cost_usd": 0,
+    "status": "NO_NEW_PAID_PROVIDER_API",
+    "scope": "One ChatGPT-auth subscription runtime call reported17,813tokens; monetary subscription cost and main-chat usage unknown."
+  },
+  "outcome_denominators": {
+    "closed_experiments": 1,
+    "closed_episodes": 1,
+    "technically_successful_outputs": 1,
+    "director_accepted_outputs": 0
+  },
+  "consumption_per_outcome": {
+    "closed_experiments": {
+      "net_seconds": null,
+      "engineering_tokens": null
+    },
+    "closed_episodes": {
+      "net_seconds": null,
+      "engineering_tokens": null
+    },
+    "technically_successful_outputs": {
+      "net_seconds": null,
+      "engineering_tokens": null
+    },
+    "director_accepted_outputs": {
+      "net_seconds": null,
+      "engineering_tokens": null
+    }
+  },
+  "cost_scope": "Development investment; repeatable runtime cost remains in the campaign provider records."
+}

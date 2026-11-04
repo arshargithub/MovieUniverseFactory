@@ -1,0 +1,132 @@
+{
+  "version": 486,
+  "status": "BOUNDED_DIAGNOSTIC_SUCCEEDED_NOT_ACCEPTANCE_QUALIFIED",
+  "actual_model": "gpt-6-astra",
+  "actual_effort": "high",
+  "fresh_context": true,
+  "cases": [
+    {
+      "id": "C17",
+      "expected": "FAIL",
+      "sol": "PASS",
+      "astra": "FAIL",
+      "matches": true,
+      "label_basis": "Director483rejected current grasp; preserved critical-review evidence.",
+      "visible_findings": [
+        "The upper digit broadens into an abrupt wedge at its root, while the adjacent flattened digit follows its outer contour without a clearly readable web between them.",
+        "The fingers form broad, tightly nested hooks with abrupt changes in thickness, leaving an anatomically unconvincing transition from palm to curled digits."
+      ]
+    },
+    {
+      "id": "C84",
+      "expected": "FAIL",
+      "sol": "FAIL",
+      "astra": "FAIL",
+      "matches": true,
+      "label_basis": "Prior441agent image rejection: separated hooks despite numeric contact.",
+      "visible_findings": [
+        "The two upper nail-bearing digits cross into a crowded central cluster rather than showing a coherent sequence of separate curled fingers.",
+        "The lower right digit projects outward with its tip lifted away from the staff, leaving the visible grasp without a consistent wrapping curl."
+      ]
+    },
+    {
+      "id": "C52",
+      "expected": "NOT_RUN",
+      "sol": "NOT_RUN",
+      "astra": "NOT_RUN",
+      "matches": true,
+      "label_basis": "483/482occluded by horse mane; thumb/contact not inspectable.",
+      "visible_findings": [
+        "The large pale foreground surface covers the finger roots, thumb\u2013index web and most of the palm; the staff obscures the central grasp. Essential digit relationships and curl cannot be judged."
+      ]
+    },
+    {
+      "id": "C09",
+      "expected": "PASS",
+      "sol": "PASS",
+      "astra": "PASS",
+      "matches": true,
+      "label_basis": "Plausible real human wrist/knuckle form only; thumb/contact excluded from this case. Not Director-approved film-style positive.",
+      "visible_findings": []
+    },
+    {
+      "id": "C31",
+      "expected": "PASS",
+      "sol": "PASS",
+      "astra": "PASS",
+      "matches": true,
+      "label_basis": "Physical mechanics reference repeated as an easy positive; not a novel held-out positive.",
+      "visible_findings": []
+    }
+  ],
+  "current_case_caught": true,
+  "all_curated_controls_match": true,
+  "call_limit": 1,
+  "calls_spent": 1,
+  "remaining": 0,
+  "reported_usage": {
+    "totalTokens": 17813,
+    "inputTokens": 17013,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 800,
+    "reasoningOutputTokens": 174
+  },
+  "main_chat_usage": null,
+  "default_route_after_expiry": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "actor": "reviewer",
+    "policy_digest": "1f718edadc6f5f70b77f84cf6dd63bb8b4fd7a1b2e011586081c3c0406ea2373",
+    "reason": "assignment_call_limit_reached",
+    "escalation": null,
+    "assignment_call": null
+  },
+  "production_qualified": false,
+  "director_accepted": false,
+  "limitations": [
+    "Known-history controls, no independent generalization estimate.",
+    "Real-hand positive and repeated reference are not a Director-approved stylized macro-hand positive.",
+    "Administrative routing metadata is now excluded from model text; exact case prompt/images same, but not a strict causal model benchmark.",
+    "Specific visible findings are useful hypotheses; no native anatomical repair or 3D-measurement verification occurred."
+  ],
+  "preservation": {
+    "cycle": 453,
+    "max_corrections": 455,
+    "revoked451proof_still_invalid": true,
+    "protected": {
+      "prep66": {
+        "path": ".runtime/factory-native/sikh370-motion-c66-audit/scene.blend",
+        "sha256": "4b31c8428034de3635c23992d4e3068d43fa83fa49eae1fa6dac7103a9b3e748",
+        "verified": true
+      },
+      "crest75": {
+        "path": ".runtime/factory-native/sikh372-motion-c75-source/scene.blend",
+        "sha256": "9633bf00d5cabdedde370c2195729b9f1e5190e681130d75c2c9a6187b8701ca",
+        "verified": true
+      },
+      "landing80": {
+        "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+        "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44",
+        "verified": true
+      },
+      "pashtun20": {
+        "path": ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4",
+        "sha256": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b",
+        "verified": true
+      },
+      "action_reference": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2",
+        "verified": true
+      },
+      "clean_source184": {
+        "path": ".runtime/factory-native/sikh386-appearance-c184-source/scene.blend",
+        "sha256": "4db02a96be38c4cbbf94f6e86c4576e3284cc73539c808f014ec36fbba2db87b",
+        "verified": true
+      }
+    }
+  },
+  "native_edits": 0,
+  "paid_provider_calls": 0
+}

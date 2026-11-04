@@ -1,0 +1,13 @@
+..............................................F......................... [ 86%]
+...........                                                              [100%]
+=================================== FAILURES ===================================
+_____ test_astra_scope_change_cannot_call_or_consume_production_authority ______
+tests/test_output_review485.py:438: in test_astra_scope_change_cannot_call_or_consume_production_authority
+    with pytest.raises(ValueError,match='ESCALATION_DIAGNOSTIC_ONLY'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Regex pattern did not match.
+E     Expected regex: 'ESCALATION_DIAGNOSTIC_ONLY'
+E     Actual message: 'REVIEW485_UNREGISTERED_PRODUCTION_REVIEW'
+=========================== short test summary info ============================
+FAILED tests/test_output_review485.py::test_astra_scope_change_cannot_call_or_consume_production_authority
+1 failed, 82 passed in 3.35s
