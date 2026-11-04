@@ -3443,6 +3443,34 @@
         "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
         ".runtime/context-hygiene/runs/review494-final-model-regression/receipt.json"
       ]
+    },
+    {
+      "event_id": "director494-grip-critic459",
+      "event_type": "engineering_outcome",
+      "recorded_date": "2026-11-04",
+      "reported_model": "gpt-6-astra",
+      "reported_reasoning_effort": "high",
+      "runtime_verified": true,
+      "scope": "Fresh tool-free static grip critique; no construction or autonomous acceptance.",
+      "outcome": "Enclosure/wristPASS, thumbNOT_RUN due occlusion.",
+      "usage_tokens": 20244,
+      "evidence": [
+        "results/grip494-native/c459/critic/response.json"
+      ]
+    },
+    {
+      "event_id": "director494-grip-critic460",
+      "event_type": "engineering_outcome",
+      "recorded_date": "2026-11-04",
+      "reported_model": "gpt-6-astra",
+      "reported_reasoning_effort": "high",
+      "runtime_verified": true,
+      "scope": "Fresh tool-free static grip critique; no construction or autonomous acceptance.",
+      "outcome": "All three cellsPASS; ingestion blocked UNSEEN_CANNOT_PASS for partial intended context. No accepted receipt.",
+      "usage_tokens": 20042,
+      "evidence": [
+        "results/grip494-native/c460/critic/response.json"
+      ]
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",

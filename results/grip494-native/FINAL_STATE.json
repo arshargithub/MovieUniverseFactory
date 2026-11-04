@@ -1,0 +1,38 @@
+{
+  "task": "sikh335-supporting-appearance",
+  "cycle": 460,
+  "status": "DIRECTOR_VISUAL_DECISION_REQUESTED",
+  "native_preservation": true,
+  "contact_checks": true,
+  "automated_review_accepted": false,
+  "automated_review_blocker": "REVIEW485_UNSEEN_CANNOT_PASS",
+  "director_approved": false,
+  "production_approved": false,
+  "logical_slots_used": 7,
+  "logical_slots_remaining": 3,
+  "critic_calls_used": 2,
+  "critic_calls_remaining": 0,
+  "observation": "459thumb cap is visible progress over455/458protruding-thumb failures.460no-edit save has identical snapshot and clearer elevated thumb view. Fresh Astra call2 judged enclosure/thumb/wrist PASS, but observe rejected UNSEEN_CANNOT_PASS because intended context readiness is partial. Do not alter that response, relax the guard, spend a third call or claim a qualified receipt. Candidate awaits a Director visual decision; no motion/drop/hoist acceptance.",
+  "evidence": {
+    "native": {
+      "path": ".runtime/factory-native/grip494-c460-sourceSave/scene.blend",
+      "sha256": "90932965dc696e000a55fe6a39efd127e15c9115ed394b6f24c006d9bb25f8ba"
+    },
+    "guards": {
+      "path": ".runtime/factory-native/grip494-c459-gripTarget/power482.json",
+      "sha256": "abb541cfb8a9220f775c7807b7f56939b343bfcd76dbaf81480307ab6a5ff4ab"
+    },
+    "snapshot": {
+      "path": ".runtime/factory-native/grip494-c460-sourceSave/snapshot.json",
+      "sha256": "273f9f55fcf0e4f457454d0e76bb61c41a51b15eff60e085bc68715b63593883"
+    },
+    "critic": {
+      "path": "results/grip494-native/c460/critic/response.json",
+      "sha256": "a4f452d4814fbb19c6e5a184a15b01b70157b45fecc334be7fc79aba6991afc4"
+    },
+    "gallery": {
+      "path": "results/grip494-native/review/manifest.json",
+      "sha256": "aea79a5179223f0a8cf54a7939218e435e56ec1e5308ab654fd2c5cb90fee007"
+    }
+  }
+}

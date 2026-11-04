@@ -1,0 +1,33 @@
+{
+  "cycle": 457,
+  "candidate_cycle": 455,
+  "status": "FAIL",
+  "observation": "Actual palmar/dorsal/axial views: shaft penetration is resolved, but thumb terminal segment remains nearly straight and protrudes between index/middle contours rather than resting naturally across the grip. FAIL grasp form; no advisory model call spent. Root-to-tip height veto is a stale proxy for an erect gesture, and whole-distal nearest-point contact can miss a floating terminal pad.",
+  "evidence": {
+    "palmar": {
+      "path": ".runtime/factory-native/grip494-c457-palmar/frame.png",
+      "sha256": "361976b8cde364bdb1c1a5cc378f37aa44c816d7994e2cfb6e1117d3af872ff0"
+    },
+    "dorsal": {
+      "path": ".runtime/factory-native/grip494-c457-dorsal/frame.png",
+      "sha256": "91ef0ab111a4eaee0f384442ca0108021d929e6d55adbf8423e5cc6277c35627"
+    },
+    "axial": {
+      "path": ".runtime/factory-native/grip494-c457-axial/frame.png",
+      "sha256": "2519b6c7d9cbd838198903ef94755d22fc828df503ff072d17904aecfc4912d2"
+    },
+    "contact": {
+      "path": ".runtime/factory-native/grip494-c455-gripTarget/power482.json",
+      "sha256": "0fce074eb1f09ba59df6ccad043cfd3ec36b80a1f7088ae36793798df36512eb"
+    },
+    "approved_target": {
+      "path": "results/review489-anatomy-labels/manifest.json",
+      "sha256": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3"
+    }
+  },
+  "technical_contact_pass": true,
+  "artistic_acceptance": false,
+  "thumb_ip_degrees": 0.01267,
+  "thumb_root_height_m": 0.00401,
+  "next": "Correct gesture semantics and test actual distal thumb-pad contact, holding all other articulation and source protection requirements fixed."
+}

@@ -1,0 +1,42 @@
+{
+  "owner": "director",
+  "consequence": "Decide whether this exact static grip is visually acceptable before committing it to drop and hoist motion. No automatic production qualification; future motion tests remain required.",
+  "alternatives": [
+    {
+      "id": "accept_static",
+      "description": "Accept the visible canonical grip; next work tests its preservation during the initial side drop."
+    },
+    {
+      "id": "reject_static",
+      "description": "Identify the visible objection and use remaining authorized construction scope to address it."
+    }
+  ],
+  "recommendation": "Judge this concrete improved grip now. Do not spend a third model review merely to reconcile its wider-view readiness label.",
+  "evidence": {
+    "native": {
+      "path": ".runtime/factory-native/grip494-c460-sourceSave/scene.blend",
+      "sha256": "90932965dc696e000a55fe6a39efd127e15c9115ed394b6f24c006d9bb25f8ba"
+    },
+    "guards": {
+      "path": ".runtime/factory-native/grip494-c459-gripTarget/power482.json",
+      "sha256": "abb541cfb8a9220f775c7807b7f56939b343bfcd76dbaf81480307ab6a5ff4ab"
+    },
+    "snapshot": {
+      "path": ".runtime/factory-native/grip494-c460-sourceSave/snapshot.json",
+      "sha256": "273f9f55fcf0e4f457454d0e76bb61c41a51b15eff60e085bc68715b63593883"
+    },
+    "critic": {
+      "path": "results/grip494-native/c460/critic/response.json",
+      "sha256": "a4f452d4814fbb19c6e5a184a15b01b70157b45fecc334be7fc79aba6991afc4"
+    },
+    "gallery": {
+      "path": "results/grip494-native/review/manifest.json",
+      "sha256": "aea79a5179223f0a8cf54a7939218e435e56ec1e5308ab654fd2c5cb90fee007"
+    },
+    "assessment": {
+      "path": "results/grip494-native/FINAL_STATE.json",
+      "sha256": "b4f25a911a234b20f0c4700699b87b532f10836d7b4ff61ba2096af2fa833168"
+    }
+  },
+  "automatic_review_blocked": true
+}

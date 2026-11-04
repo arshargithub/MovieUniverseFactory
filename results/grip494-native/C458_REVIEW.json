@@ -1,0 +1,25 @@
+{
+  "cycle": 458,
+  "candidate_cycle": 458,
+  "status": "FAIL",
+  "observation": "Actual458palmar image still exposes the near-straight protruding thumb between finger contours. Terminal contact passed, but opposition parameters barely changed from455; numerical contact is insufficient. Reject form. Next hypothesis adds a soft positive placement target across index, preserving other joints and all collision guards.",
+  "evidence": {
+    "palmar": {
+      "path": ".runtime/factory-native/grip494-c458-palmar/frame.png",
+      "sha256": "78242660c42f043015e311e81486216957be32e2bf4a09b72df5574349ecf204"
+    },
+    "contact": {
+      "path": ".runtime/factory-native/grip494-c458-gripTarget/power482.json",
+      "sha256": "363c1d97ec966b5917e358d8eb708601ce38b0f61df1d0517c2d80cc749b4c08"
+    },
+    "approved_target": {
+      "path": "results/review489-anatomy-labels/manifest.json",
+      "sha256": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3"
+    }
+  },
+  "technical_contact_pass": true,
+  "artistic_acceptance": false,
+  "thumb_ip_degrees": 0.93668,
+  "thumb_root_height_m": 0.00401,
+  "next": "Test soft thumb-cap placement target over index; actual revealing images veto."
+}
