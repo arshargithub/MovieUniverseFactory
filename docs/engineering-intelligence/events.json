@@ -3384,6 +3384,21 @@
         "results/spear470-continuation/REPEAT_CONTROLS_REVIEW.json"
       ],
       "usage_tokens": null
+    },
+    {
+      "event_id": "director490-sol-anatomy-screen",
+      "event_type": "engineering_outcome",
+      "recorded_date": "2026-11-04",
+      "reported_model": "gpt-6.1-sol",
+      "reported_reasoning_effort": "high",
+      "runtime_verified": true,
+      "scope": "One tool-free frozen five-image reviewer diagnostic; no native construction.",
+      "outcome": "False pass on current rejectedC17; both positives accepted, old negative rejected and occluded withheld. Unqualified.",
+      "usage_tokens": 20711,
+      "evidence": [
+        "results/grip490-reference-led/screen-response.json",
+        "results/grip490-reference-led/assessment.json"
+      ]
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",

@@ -1,0 +1,3 @@
+Director490: "ok go ahead. only come back to me for consequential decisions please, otherwise keep working on the grip. approving 10 cycles"
+
+Continue existing sikh335-supporting-appearance task after489A/B anatomy labels. Scope: bounded reviewer discrimination check followed by grip-only correction, maximum10additional correction cycles; no spend/install/cloud/publication. Preserve accepted horse/rear/tail/camera and arm motion. New evidence-led method must address486wedge/web/hooked-digit findings; no generic reset or waived failure. Use Sol High for separate calls; no new Astra assignment inferred.

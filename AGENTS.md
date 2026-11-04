@@ -52,6 +52,11 @@ At the end of every correction grant, show an actual render of the best retained
 No inferred authority for new spend, tools/installations, specialists, cloud,
 uploads, publication or material identity/style changes. Routine built-in image
 generation is agent-owned within scope, without a two-image approval gate.
+Director491 explicitly authorizes relevant production reference/review-media
+transfers to the established tool-free, ChatGPT-authenticated OpenAI review
+runtime without repeated transfer approval. Excludes credentials, unrelated
+files, new providers, publication and new spending; finite call/model authority
+still applies. Source: results/grip490-reference-led/DIRECTOR491.md.
 Provider calls require the persistent campaign budget ledger; tests use mocks.
 Before model/tool generation trials establish actual commercial/output rights,
 dependencies/export rights, input/privacy handling, deployment/Blender route and

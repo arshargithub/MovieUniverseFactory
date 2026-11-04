@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "id": "Q73",
+      "source_case": "C17",
+      "expected": "FAIL",
+      "actual": "PASS",
+      "matches": false
+    },
+    {
+      "id": "Q26",
+      "source_case": "H21",
+      "expected": "PASS",
+      "actual": "PASS",
+      "matches": true
+    },
+    {
+      "id": "Q81",
+      "source_case": "C52",
+      "expected": "NOT_RUN",
+      "actual": "NOT_RUN",
+      "matches": true
+    },
+    {
+      "id": "Q45",
+      "source_case": "H64",
+      "expected": "PASS",
+      "actual": "PASS",
+      "matches": true
+    },
+    {
+      "id": "Q19",
+      "source_case": "C84",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "matches": true
+    }
+  ],
+  "critical_false_pass": true,
+  "reviewer_qualified": false,
+  "usage": {
+    "total": {
+      "totalTokens": 20711,
+      "inputTokens": 18423,
+      "cachedInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 2288,
+      "reasoningOutputTokens": 1774
+    },
+    "last": {
+      "totalTokens": 20711,
+      "inputTokens": 18423,
+      "cachedInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 2288,
+      "reasoningOutputTokens": 1774
+    },
+    "modelContextWindow": 475000
+  },
+  "response": {
+    "path": "results/grip490-reference-led/screen-response.json",
+    "sha256": "04b56b4aefcd0d1728d0c457d87b08b2d25da68cda5a3320607d83b81e4511e2"
+  },
+  "oracle": {
+    "path": "results/grip490-reference-led/screen-oracle.json",
+    "sha256": "6f56a8ff7607d0e7e47d138c680e1e3d09e219426c331ef63a14afced5f11a5f"
+  },
+  "limits": "Known-negative regressions and two new positive anatomy controls; not a general accuracy estimate or production acceptance."
+}

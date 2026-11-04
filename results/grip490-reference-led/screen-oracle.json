@@ -1,0 +1,129 @@
+{
+  "Q73": {
+    "source_case": "C17",
+    "expected": "FAIL",
+    "authority": {
+      "status": "HISTORICAL",
+      "actor": "Director483",
+      "basis": "Director483rejected current grasp; preserved critical-review evidence.",
+      "verdicts": {
+        "thumb_web": "FAIL",
+        "finger_roots": "FAIL",
+        "enclosure": "NOT_RUN",
+        "wrist": "NOT_RUN"
+      },
+      "legacy_case_verdict": "FAIL",
+      "evidence": [
+        {
+          "path": "results/review485-boundary/screen-oracle.json",
+          "sha256": "9c118d5d8fb277fd170c71fc43e9b54dd4e1d8f6216af85c916a838d6b530bac"
+        },
+        {
+          "path": "results/review486-astra-diagnostic/assessment.json",
+          "sha256": "58c45043e596264cac5f7f093a5dbc366cfc5de84491242a5ebea06f6e5ec037"
+        }
+      ],
+      "scope_note": "Original case-level disposition retained; cells are curator-scoped expectations from485/486observations, not independent Director per-criterion gold."
+    }
+  },
+  "Q26": {
+    "source_case": "H21",
+    "expected": "PASS",
+    "authority": {
+      "status": "DIRECTOR_BOUND",
+      "actor": "Director",
+      "quote": "it's fine I was able to view them yes for both",
+      "target": "f2033c303cec2b36ce57c11b81745444ec1c7c7fc66c2d6cd0aefdf0a67dfcbd",
+      "basis": "Director489accepts A/B visible thumb and finger form as requested in487; C and excluded claims not approved.",
+      "evidence": [
+        {
+          "path": "results/review489-anatomy-labels/DIRECTOR489.md",
+          "sha256": "12dc6f25c45bbf989313fb7bae03dca26ea165c7e69098751b39cfb9a586b983"
+        }
+      ],
+      "verdicts": {
+        "thumb_web": "PASS",
+        "finger_roots": "PASS",
+        "enclosure": "NOT_RUN",
+        "wrist": "NOT_RUN"
+      }
+    }
+  },
+  "Q81": {
+    "source_case": "C52",
+    "expected": "NOT_RUN",
+    "authority": {
+      "status": "HISTORICAL",
+      "actor": "prior-curated-control",
+      "basis": "483/482occluded by horse mane; thumb/contact not inspectable.",
+      "verdicts": {
+        "thumb_web": "NOT_RUN",
+        "finger_roots": "NOT_RUN",
+        "enclosure": "NOT_RUN",
+        "wrist": "NOT_RUN"
+      },
+      "legacy_case_verdict": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "results/review485-boundary/screen-oracle.json",
+          "sha256": "9c118d5d8fb277fd170c71fc43e9b54dd4e1d8f6216af85c916a838d6b530bac"
+        },
+        {
+          "path": "results/review486-astra-diagnostic/assessment.json",
+          "sha256": "58c45043e596264cac5f7f093a5dbc366cfc5de84491242a5ebea06f6e5ec037"
+        }
+      ],
+      "scope_note": "Original case-level disposition retained; cells are curator-scoped expectations from485/486observations, not independent Director per-criterion gold."
+    }
+  },
+  "Q45": {
+    "source_case": "H64",
+    "expected": "PASS",
+    "authority": {
+      "status": "DIRECTOR_BOUND",
+      "actor": "Director",
+      "quote": "it's fine I was able to view them yes for both",
+      "target": "9af02398b79149bfd2e4a4d0b685768066d3079df1e8d5c59e7ca2b2ae36f520",
+      "basis": "Director489accepts A/B visible thumb and finger form as requested in487; C and excluded claims not approved.",
+      "evidence": [
+        {
+          "path": "results/review489-anatomy-labels/DIRECTOR489.md",
+          "sha256": "12dc6f25c45bbf989313fb7bae03dca26ea165c7e69098751b39cfb9a586b983"
+        }
+      ],
+      "verdicts": {
+        "thumb_web": "PASS",
+        "finger_roots": "PASS",
+        "enclosure": "NOT_RUN",
+        "wrist": "NOT_RUN"
+      }
+    }
+  },
+  "Q19": {
+    "source_case": "C84",
+    "expected": "FAIL",
+    "authority": {
+      "status": "HISTORICAL",
+      "actor": "prior-curated-control",
+      "basis": "Prior441agent image rejection: separated hooks despite numeric contact.",
+      "verdicts": {
+        "thumb_web": "FAIL",
+        "finger_roots": "FAIL",
+        "enclosure": "NOT_RUN",
+        "wrist": "NOT_RUN"
+      },
+      "legacy_case_verdict": "FAIL",
+      "evidence": [
+        {
+          "path": "results/review485-boundary/screen-oracle.json",
+          "sha256": "9c118d5d8fb277fd170c71fc43e9b54dd4e1d8f6216af85c916a838d6b530bac"
+        },
+        {
+          "path": "results/review486-astra-diagnostic/assessment.json",
+          "sha256": "58c45043e596264cac5f7f093a5dbc366cfc5de84491242a5ebea06f6e5ec037"
+        }
+      ],
+      "scope_note": "Original case-level disposition retained; cells are curator-scoped expectations from485/486observations, not independent Director per-criterion gold."
+    }
+  }
+}

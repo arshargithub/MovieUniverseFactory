@@ -1,0 +1,7 @@
+#490grip continuation strategy
+
+First one fresh Sol High anatomy-only screen: two Director489positive thumb/finger references and current bad, old bad, obscured controls. Exact frozen labels outside prompt, no source fame or builder success hints. Failure to reject current known bad blocks reliance on this reviewer and triggers a consequential bounded reviewer-method decision, not silent artistic qualification. Keep original485/486failures and no generalization claims.
+
+Native branch: same sikh335-supporting-appearance history,10additional grip-only corrections authorized. Sequential thumb/index/web volume, finger/palm transitions, whole grasp integration; smallest meaningful visible proof, first worst view then reverse/intended and moving interfaces. Accepted horse/rear/tail/camera/arm/shaft motion frozen; new failure evidence may require source-backed interface replan. Do not impose thumb literally upright or fixed elbow angles. Review accepted A/Bshape against486wedge/web/hooks diagnosis. Ten is a ceiling, not obligation to spend. No drop/hoist or broad anatomy scope.
+
+Before native operations reconcile stale planning engine through supported controller migration, review source drift and add source-bound490grant/finite exception without clearing history, feature age or invalid451proof. No rawBlender/SQL workaround. Calibration/readiness and native branch are separately routed. No new spend/install/upload/publication or Astra assignment.

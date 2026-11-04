@@ -1,0 +1,41 @@
+{
+  "prompt": {
+    "path": "results/grip490-reference-led/screen-prompt.json",
+    "sha256": "d3b9799a7351385425dc3fc241b6d42876b701ee0237bbe8ed300abdba95f90e"
+  },
+  "images": [
+    {
+      "path": "results/review485-boundary/screen-media/C17.png",
+      "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+    },
+    {
+      "path": "results/review487-acceptance-set/sources/lincoln-grip.jpg",
+      "sha256": "a780d7de7f18b51abb3b532ac032c1b99bff320d1cb976f3b33639bd8fff8ebe"
+    },
+    {
+      "path": "results/review485-boundary/screen-media/C52.png",
+      "sha256": "0a7afc8b3bd0ae75f5c84b70f7014ed03862ed00b9592368557266a40c77195f"
+    },
+    {
+      "path": "results/review487-acceptance-set/sources/artist-grip.jpg",
+      "sha256": "0b926701736a5873fa9f66b02bbe12434c33a1388d68ccc74bfbed03edc14e0b"
+    },
+    {
+      "path": "results/review485-boundary/screen-media/C84.png",
+      "sha256": "d0f091d2d21169f5e3a3b5102bfe654752be36b359d0fad3d942833f181dbfc6"
+    }
+  ],
+  "oracle": {
+    "path": "results/grip490-reference-led/screen-oracle.json",
+    "sha256": "6f56a8ff7607d0e7e47d138c680e1e3d09e219426c331ef63a14afced5f11a5f"
+  },
+  "authority": {
+    "path": "results/grip490-reference-led/DIRECTOR490.md",
+    "sha256": "d4e1a52aaaf54b946cd93a1bb87ea4abf0bb65f9170e20aa89f1e226c3a18de0"
+  },
+  "max_calls": 1,
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "payload_bytes": 4466567,
+  "scope": "Anatomy-only known-negative regression plus new human-positive controls; no acceptance qualification."
+}

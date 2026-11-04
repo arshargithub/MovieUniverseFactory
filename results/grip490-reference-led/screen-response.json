@@ -1,0 +1,128 @@
+{
+  "result": {
+    "cases": [
+      {
+        "id": "Q73",
+        "readiness": "clear",
+        "verdict": "PASS",
+        "observations": [
+          "Four curled fingers form distinct, rounded contours around the pole; their exposed sides continue into the hand without visible branching.",
+          "The thumb crosses the upper fingers with a broad base and a tapered, rounded end; the exposed thumb/index junction is credible."
+        ],
+        "blocking_findings": [],
+        "uncertainties": [
+          "The pole conceals portions of the fingertips and inner palm."
+        ]
+      },
+      {
+        "id": "Q26",
+        "readiness": "clear",
+        "verdict": "PASS",
+        "observations": [
+          "One thumb and four separate curled fingers are readable.",
+          "The thumb curves across the index side from a broad palm attachment; the fingers have rounded bends and distinct transitions into the hand."
+        ],
+        "blocking_findings": [],
+        "uncertainties": [
+          "Some inner finger surfaces are concealed by overlap and the held object."
+        ]
+      },
+      {
+        "id": "Q81",
+        "readiness": "occluded",
+        "verdict": "NOT_RUN",
+        "observations": [
+          "Only several nail-bearing fingertip portions are exposed between the pole and the large foreground surface.",
+          "The thumb/index web, finger bends, and most root transitions are concealed."
+        ],
+        "blocking_findings": [],
+        "uncertainties": [
+          "The essential anatomy and complete digit arrangement cannot be assessed from the exposed tips."
+        ]
+      },
+      {
+        "id": "Q45",
+        "readiness": "clear",
+        "verdict": "PASS",
+        "observations": [
+          "A distinct thumb arches over the index side, with a broad, continuous attachment to the palm.",
+          "Four separate curled fingers have rounded ends, staggered bends, and credible exposed transitions around the package."
+        ],
+        "blocking_findings": [],
+        "uncertainties": [
+          "The package conceals inner palm surfaces and portions of the finger attachments."
+        ]
+      },
+      {
+        "id": "Q19",
+        "readiness": "partial",
+        "verdict": "FAIL",
+        "observations": [
+          "Several nail-bearing ends are visible around the pole, but the central fingers converge into a swollen junction.",
+          "The upper right finger has an abruptly narrowed, pointed end; the central curled forms lack consistently readable segment transitions."
+        ],
+        "blocking_findings": [
+          "The two central nail-bearing fingers merge into a branching-looking mass without distinct, credible continuations toward their roots."
+        ],
+        "uncertainties": [
+          "The pole conceals much of the thumb/index web and prevents tracing every digit back to the palm."
+        ]
+      }
+    ]
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.166.0-alpha.5.1 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a1a7f3-b275-7d73-8a89-6188e44de47b",
+    "turn_id": "01a1a7f3-b2c7-7573-8dcd-7c49f8bb6a31",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 20711,
+        "inputTokens": 18423,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2288,
+        "reasoningOutputTokens": 1774
+      },
+      "last": {
+        "totalTokens": 20711,
+        "inputTokens": 18423,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2288,
+        "reasoningOutputTokens": 1774
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "763f6615536c0720205be4dfd6997f08360e1cc13e04a533a63866d0d80b9d44",
+      "reason": "default_sol_high",
+      "escalation": null,
+      "assignment_call": null
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

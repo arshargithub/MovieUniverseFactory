@@ -1,0 +1,127 @@
+[
+  {
+    "seq": 16,
+    "id": "review490-call-grant",
+    "kind": "call_grant",
+    "data": {
+      "authority": {
+        "path": "results/grip490-reference-led/TRANSFER_APPROVAL.json",
+        "sha256": "da37f0838e80069778159c6efd3ade3cef675b488c01fa3734d229499cbeb0f6"
+      },
+      "maximum": 1,
+      "purpose": "calibration"
+    }
+  },
+  {
+    "seq": 17,
+    "id": "review490-call01",
+    "kind": "call_reserved",
+    "data": {
+      "diagnostic_scope": null,
+      "grant": "review490-call-grant",
+      "images": [
+        {
+          "path": "results/review485-boundary/screen-media/C17.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": "results/review487-acceptance-set/sources/lincoln-grip.jpg",
+          "sha256": "a780d7de7f18b51abb3b532ac032c1b99bff320d1cb976f3b33639bd8fff8ebe"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C52.png",
+          "sha256": "0a7afc8b3bd0ae75f5c84b70f7014ed03862ed00b9592368557266a40c77195f"
+        },
+        {
+          "path": "results/review487-acceptance-set/sources/artist-grip.jpg",
+          "sha256": "0b926701736a5873fa9f66b02bbe12434c33a1388d68ccc74bfbed03edc14e0b"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C84.png",
+          "sha256": "d0f091d2d21169f5e3a3b5102bfe654752be36b359d0fad3d942833f181dbfc6"
+        }
+      ],
+      "packet_digest": null,
+      "prompt_digest": "035d3846f5e511610db0d2f8cac54ceb5c36c4011136928de391740a4297f85e",
+      "request": null,
+      "runtime_route": {
+        "actor": "reviewer",
+        "assignment_call": null,
+        "effort": "high",
+        "escalation": null,
+        "model": "gpt-6.1-sol",
+        "policy_digest": "763f6615536c0720205be4dfd6997f08360e1cc13e04a533a63866d0d80b9d44",
+        "reason": "default_sol_high"
+      }
+    }
+  },
+  {
+    "seq": 18,
+    "id": "review490-call01:closed",
+    "kind": "call_closed",
+    "data": {
+      "call": "review490-call01",
+      "elapsed_seconds": 65.02950187498936,
+      "response": {
+        "path": "results/grip490-reference-led/screen-response.json",
+        "sha256": "04b56b4aefcd0d1728d0c457d87b08b2d25da68cda5a3320607d83b81e4511e2"
+      },
+      "runtime": {
+        "auth_type": "chatgpt",
+        "disabled_features": [
+          "shell_tool",
+          "apps",
+          "plugins",
+          "remote_plugin",
+          "browser_use",
+          "in_app_browser",
+          "multi_agent",
+          "memories",
+          "hooks",
+          "view_image",
+          "workspace_dependencies",
+          "goals"
+        ],
+        "environment_access_requested": false,
+        "inference_started": true,
+        "mcp_servers_disabled_count": 2,
+        "model": "gpt-6.1-sol",
+        "new_context": true,
+        "reasoning_effort": "high",
+        "requested_route": {
+          "actor": "reviewer",
+          "assignment_call": null,
+          "effort": "high",
+          "escalation": null,
+          "model": "gpt-6.1-sol",
+          "policy_digest": "763f6615536c0720205be4dfd6997f08360e1cc13e04a533a63866d0d80b9d44",
+          "reason": "default_sol_high"
+        },
+        "thread_id": "01a1a7f3-b275-7d73-8a89-6188e44de47b",
+        "turn_id": "01a1a7f3-b2c7-7573-8dcd-7c49f8bb6a31",
+        "usage": {
+          "last": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 18423,
+            "outputTokens": 2288,
+            "reasoningOutputTokens": 1774,
+            "totalTokens": 20711
+          },
+          "modelContextWindow": 475000,
+          "total": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 18423,
+            "outputTokens": 2288,
+            "reasoningOutputTokens": 1774,
+            "totalTokens": 20711
+          }
+        },
+        "user_agent": "movie_factory_stage_qualification/0.166.0-alpha.5.1 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+        "web_search": "disabled"
+      },
+      "status": "RETURNED"
+    }
+  }
+]
