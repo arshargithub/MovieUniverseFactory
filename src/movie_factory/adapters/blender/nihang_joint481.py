@@ -10,6 +10,9 @@ import numpy as np
 
 FINGER450_PARAMETERS=[-0.950347263330129, -0.3922088212547531, 1.5843317621680364, 44.5587021273768, 70.27208912779479, 39.88432332642326, 2.283874009087543, 47.53150999037952, 71.53457254646058, 40.22011277836151, -0.2884326945358313, 43.20318641748428, 69.50081338558223, 39.45349952712786, 0.129872262461446, 46.57693016828621, 70.0478273210496, 40.14130113599016, -0.06424618065535796, -29.91579949197349, 5.880731283490202]
 
+# Retained464 fit seed; rejected result, used only as a numerical starting point.
+FINGER497_SEED=[-0.950347263330129, -0.3922088212547531, 1.5843317621680364, 38.592651984809486, 59.45767980453555, 42.291574075766505, -10.0, 45.787891336590356, 73.17987942647216, 43.1522323995017, -10.0, 41.76301768319428, 62.27869405853945, 44.19099123624246, 3.476854561890031, 33.69671873461627, 51.316995820843935, 41.04627231920547, 5.6245288340405635, 8.227516988336738, 0.09078200820647982, 0.0006648534036577558, 1.576021997452975]
+
 def enclosure_margins(path,centre,axis):
  """Signed projected bone-loop margins; necessary enclosure, not skin approval.
 
@@ -130,6 +133,15 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
   for name in changed:
    if name=='wrist.L':continue
    b=bones[name];bb=Matrix.Identity(4)
+   if enclosing495 and name in {'metacarpal3.L','metacarpal4.L'}:
+    # A power grip cups the ulnar palm; finger-only flexion is insufficient
+    # when the little finger is forced against the shaft. Native bone axes
+    # determine the inward sign. This is a bounded craft test, not a new rig.
+    axis0=b.matrix_local.to_3x3().col[0].normalized()
+    dy=b.matrix_local.to_3x3().col[1].normalized()
+    sign=1 if axis0.cross(dy).dot(palm_rest)>0 else -1
+    cup=x[21 if name=='metacarpal3.L' else 22] if len(x)==23 else 0.
+    bb=Quaternion((1,0,0),sign*math.radians(cup)).to_matrix().to_4x4()
    if name.startswith('finger'):
     i,k=map(int,name.split('.')[0].replace('finger','').split('-'))
     if i>1:
@@ -165,16 +177,21 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
   nonlocal c
   c=cbase+np.asarray(targetL)*(x[19]*.001)+np.asarray(targetP)*(x[20]*.001)
   mats,paths,_,_,_,_=pose(x);setpose(mats);rr,me=metrics(skin(keys),paths);angles=x[3:19].reshape(4,4)[:,:3];reg=np.r_[.001*np.radians(x[:3]),.004*np.radians(x[3:19]-x0[3:19]),.004*np.radians(np.diff(angles,axis=0).ravel())]
-  enc=np.concatenate([np.array([.5,.5,.5,6.])*np.minimum(enclosure_margins(paths[i],c,az)-np.array([radius+.004]*3+[.003]),0) for i in range(2,6)]) if enclosing495 else np.zeros(0)
-  worst=12*np.maximum(np.array([me['palm_penetration'],*me['penetration'].values()])-.0015,0) if enclosing495 else np.zeros(0)
-  return np.r_[rr,enc,worst,reg]
+  enc=np.concatenate([np.array([6.,6.,6.,12.])*np.minimum(enclosure_margins(paths[i],c,az)-np.array([radius+.004]*3+[.003]),0) for i in range(2,6)]) if enclosing495 else np.zeros(0)
+  worst=40*np.maximum(np.array([me['palm_penetration'],*me['penetration'].values()])-.001,0) if enclosing495 else np.zeros(0)
+  cup_prior=.002*np.radians(x[21:23]) if enclosing495 else np.zeros(0)
+  compact=.025*np.radians(angles-np.array([60.,80.,45.])) if enclosing495 else np.zeros((0,3))
+  spread=.015*np.radians(x[3:19].reshape(4,4)[:,3]) if enclosing495 else np.zeros(0)
+  return np.r_[rr,enc,worst,reg,cup_prior,compact.ravel(),spread]
  x=np.asarray(FINGER450_PARAMETERS,float)
  if enclosing495:
   # Preserve the supported wrist exactly. Rejected four-finger/shaft placement
   # is a method assumption, not Director-approved anatomy.
-  x0=x.copy();x0[3:19]=np.tile([35.,55.,30.,0.],4);lo[:3]=hi[:3]=x[:3]
+  x0=np.asarray(FINGER497_SEED,float);lo[:3]=hi[:3]=x[:3]
+  lo=np.r_[lo,0.,0.];hi=np.r_[hi,20.,25.]
   _,seedpaths,_,_,_,_=pose(x0);inside=np.mean(np.concatenate(list(seedpaths.values())),axis=0);delta=inside-cbase
-  x0[19:21]=[float(delta@np.asarray(targetL))*1000,float(delta@np.asarray(targetP))*1000]
+  # Place shaft inside the compact starting hand, then solve actual skin contact.
+  # Retain exact467 shaft placement and cupping as the starting point.
   x,report=bounded_lm(fun,x0,lo,hi,iterations=48,progress=progress)
   report['scope_frozen']='Wrist and arm retained;495finger/shaft enclosure fit, thumb re-opposed afterward.'
  else:
@@ -215,7 +232,8 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
   # or a universal anatomical angle. All contact/protection vetoes remain.
   cap_target=.5*(paths[2][1]+paths[2][2])+az*(.016 if enclosing495 else .013)
   placement=.7*(tp[-1]-cap_target) if native_thumb_rest else np.zeros(3)
-  return np.r_[np.minimum(np.sort(sd)[:12]-.0005,0)*2,np.repeat(max(0.,gap-.002),6),np.repeat(max(0.,padgap-.002),8),np.repeat(bone*(8 if enclosing495 else 1),6),np.repeat(veto['erect_thumb'],6),placement,reg]
+  safe_bone=max(0.,.014-gh.point_segment(Vector(tp[-1]),Vector(paths[2][1]),Vector(paths[2][2]))) if enclosing495 else bone
+  return np.r_[np.minimum(np.sort(sd)[:12]-.0005,0)*2,np.repeat(max(0.,gap-.002),6),np.repeat(max(0.,padgap-.002),8),np.repeat(safe_bone*(8 if enclosing495 else 1),6),np.repeat(veto['erect_thumb'],6),placement,reg]
  span=85. if native_thumb_rest else 45.;thumb_norm=85. if native_thumb_rest else 28.
  tv,tr=bounded_lm(thumb_fun,thumb_seed,np.array([-span,-span,-span,-50.,-30.,-55.]),np.array([span,span,span,50.,30.,55.]),iterations=18,progress=progress,norm_limit=thumb_norm);wanted,tp,sd,gap,bone,veto,padgap=thumb_metrics(tv);pen=max(0.,float(-sd.min()));tm=dict(penetration=pen,index_gap=gap,thumb_distal_pad_gap=padgap);route=dict(kind='Native thumb opposition only',parameters=tv.tolist(),fit=tr,frozen_fourfinger450=not enclosing495,seed=thumb_seed.tolist(),thumb_rotation_norm_limit=thumb_norm);setpose(wanted);ss=skin();quality=dict(palm_contact_gap=me['palm_gap'],shaft_penetration=max([pen,me['palm_penetration'],*me['penetration'].values()]),finger_surface_gap=max(me['gaps'].values()),index_gap=gap,thumb_distal_pad_gap=padgap,bone_overlap=bone,backward_curl=max(0.,.05-min(scores.values())),hand_horse_penetration=0.,**veto);result=dict(quality=quality,paths={str(k):v.tolist() for k,v in paths.items()},thumb=tp.tolist(),thumb_route=route,joint_fit=report,thumb_metrics=tm,curl_scores=scores)
  result['thumb_route']['articulation_origin']='native_rest494' if native_thumb_rest else 'inherited435'
