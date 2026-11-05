@@ -11,7 +11,10 @@ import numpy as np
 FINGER450_PARAMETERS=[-0.950347263330129, -0.3922088212547531, 1.5843317621680364, 44.5587021273768, 70.27208912779479, 39.88432332642326, 2.283874009087543, 47.53150999037952, 71.53457254646058, 40.22011277836151, -0.2884326945358313, 43.20318641748428, 69.50081338558223, 39.45349952712786, 0.129872262461446, 46.57693016828621, 70.0478273210496, 40.14130113599016, -0.06424618065535796, -29.91579949197349, 5.880731283490202]
 
 # Retained464 fit seed; rejected result, used only as a numerical starting point.
-FINGER497_SEED=[-0.950347263330129, -0.3922088212547531, 1.5843317621680364, 33.864077561295076, 61.6471325822021, 46.19340932937437, -15.0, 38.434693114969164, 76.81604306079176, 44.80339777388308, 0.2125667342722188, 35.405682718991464, 67.5247081432671, 36.68444728265792, -1.8308853968343026, 31.182832113388972, 54.03654613784555, 43.167422987235625, -3.8383729877534396, 10.351264572419012, 0.7167912565174793, 0.0, 0.933517727576102]
+FINGER497_SEED=[-0.950347263330129, -0.3922088212547531, 1.5843317621680364, 36.0, 61.458708113091284, 40.0, -14.924040225064251, 38.434693114969164, 76.81604306079176, 44.80339777388308, 0.2125667342722188, 35.405682718991464, 67.5247081432671, 36.68444728265792, -1.8308853968343026, 31.182832113388972, 54.03654613784555, 43.167422987235625, -3.8383729877534396, 10.351264572419012, 0.7167912565174793, 0.0, 0.933517727576102]
+INDEX499_PIP=55.0
+INDEX499_DIP=65.0
+THUMB499_FIXED=[-13.59002055006356, -26.164486127569386, -58.02104226991291, 18.0, 8.0, 25.0]
 
 def native_adduction_degrees(rest_rotation,target_direction):
  """Local-Z correction from spread rest direction toward a shared hand ray.
@@ -209,13 +212,9 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
   _,seedpaths,_,_,_,_=pose(x0);inside=np.mean(np.concatenate(list(seedpaths.values())),axis=0);delta=inside-cbase
   # Place shaft inside the compact starting hand, then solve actual skin contact.
   # Retain exact467 shaft placement and cupping as the starting point.
-  # Final498micro-trial: only index controls vary. Never let the solver move
-  # the shaft or already seated neighbouring fingers to compensate.
-  def index_fun(y):
-   trial=x0.copy();trial[3:7]=y
-   return np.r_[fun(trial),.025*np.radians(y-np.array([38.,65.,38.,-12.]))]
-  ix,report=bounded_lm(index_fun,x0[3:7],np.array([36.,60.,32.,-15.]),np.array([42.,70.,40.,-8.]),iterations=32,progress=progress,norm_limit=200)
-  x=x0.copy();x[3:7]=ix;fun(x);report.update(native_adduction_degrees=adduction,scope_frozen='498index only; exact476other fingers/shaft/wrist preserved; thumb re-opposes within477bounds')
+  # Isolated499DIP test: replay retained478, change only distal index flexion.
+  x=x0.copy();x[4]=INDEX499_PIP;x[5]=INDEX499_DIP;v=fun(x)
+  report=dict(cost=float(v@v),history=[],calls=1,native_adduction_degrees=adduction,scope_frozen='499index PIP/DIP only; exact478thumb/shaft/wrist/other fingers preserved')
   # Preserve the exact per-trial scope declared above.
  else:
   fun(x);report=dict(cost=float(fun(x)@fun(x)),history=[],calls=3,scope_frozen='450wrist/four-finger/shaft parameters retained; only thumb opposition changes')
@@ -263,7 +262,11 @@ def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm
    normal=pad_normal(mats);pad=terminal_thumb_pad(skin(['thumbtip'])['thumbtip'],tp,normal);direction=.5*(paths[2][1]+paths[2][2])-pad.mean(0);direction/=max(1e-9,np.linalg.norm(direction));orientation=np.array([.04*max(0.,.75-float(normal@direction))])
   return np.r_[orientation,np.minimum(np.sort(sd)[:12]-.0005,0)*2,np.repeat(max(0.,gap-.002),6),np.repeat(max(0.,padgap-.002),8),np.repeat(safe_bone*(8 if enclosing495 else 1),6),np.repeat(veto['erect_thumb'],6),placement,reg]
  span=85. if native_thumb_rest else 45.;thumb_norm=85. if native_thumb_rest else 28.
- tv,tr=bounded_lm(thumb_fun,thumb_seed,np.array([-span,-span,-span,18.,-8.,10.]),np.array([span,span,span,40.,8.,25.]),iterations=64,progress=progress,norm_limit=thumb_norm);wanted,tp,sd,gap,bone,veto,padgap=thumb_metrics(tv);pen=max(0.,float(-sd.min()));tm=dict(penetration=pen,index_gap=gap,thumb_distal_pad_gap=padgap);route=dict(kind='Native thumb opposition only',parameters=tv.tolist(),fit=tr,frozen_fourfinger450=not enclosing495,seed=thumb_seed.tolist(),thumb_rotation_norm_limit=thumb_norm);setpose(wanted);ss=skin();quality=dict(palm_contact_gap=me['palm_gap'],shaft_penetration=max([pen,me['palm_penetration'],*me['penetration'].values()]),finger_surface_gap=max(me['gaps'].values()),index_gap=gap,thumb_distal_pad_gap=padgap,bone_overlap=bone,backward_curl=max(0.,.05-min(scores.values())),hand_horse_penetration=0.,**veto);result=dict(quality=quality,paths={str(k):v.tolist() for k,v in paths.items()},thumb=tp.tolist(),thumb_route=route,joint_fit=report,thumb_metrics=tm,curl_scores=scores)
+ if enclosing495:
+  tv=np.asarray(THUMB499_FIXED,float);tr=dict(cost=None,history=[],calls=0,scope='Exact478thumb replay; no refit')
+ else:
+  tv,tr=bounded_lm(thumb_fun,thumb_seed,np.array([-span,-span,-span,18.,-8.,10.]),np.array([span,span,span,40.,8.,25.]),iterations=64,progress=progress,norm_limit=thumb_norm) 
+ wanted,tp,sd,gap,bone,veto,padgap=thumb_metrics(tv);pen=max(0.,float(-sd.min()));tm=dict(penetration=pen,index_gap=gap,thumb_distal_pad_gap=padgap);route=dict(kind='Native thumb opposition only',parameters=tv.tolist(),fit=tr,frozen_fourfinger450=not enclosing495,seed=thumb_seed.tolist(),thumb_rotation_norm_limit=thumb_norm);setpose(wanted);ss=skin();quality=dict(palm_contact_gap=me['palm_gap'],shaft_penetration=max([pen,me['palm_penetration'],*me['penetration'].values()]),finger_surface_gap=max(me['gaps'].values()),index_gap=gap,thumb_distal_pad_gap=padgap,bone_overlap=bone,backward_curl=max(0.,.05-min(scores.values())),hand_horse_penetration=0.,**veto);result=dict(quality=quality,paths={str(k):v.tolist() for k,v in paths.items()},thumb=tp.tolist(),thumb_route=route,joint_fit=report,thumb_metrics=tm,curl_scores=scores)
  result['thumb_pad_native_sign']=thumb_pad_sign;result['thumb_pad_world_normal']=pad_normal(wanted).tolist()
  result['thumb_route']['articulation_origin']='native_rest494' if native_thumb_rest else 'inherited435'
  result['thumb_route']['qualification']='Unqualified contact fit; visible web, thumb/index separation and whole-hand anatomy require image review.'
