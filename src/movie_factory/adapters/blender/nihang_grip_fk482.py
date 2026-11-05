@@ -221,7 +221,9 @@ def run(bpy,out,e):
  if any(v['value']>v['threshold'] for v in vals.values()):raise ValueError('GRIP482_PRESERVATION')
  qm={k:dict(value=v,threshold=QUALITY_DEFINITION[k],frame=ANCHOR,entity=k,expected=QUALITY_DEFINITION[k],actual=v,space='World contact metres or native-calibrated bend sign') for k,v in result['quality'].items()};rig['power482_static']=1
  if any(v['value']>v['threshold'] for v in qm.values()):
-  for view in ['grip481_palmar','grip481_dorsal','grip481_axial','grip482_thumb_over']+(['grip495_shot_close','grip495_shot_medium'] if e['phase']=='enclosing495' else []):
+  # Known contact failure: two revealing views suffice to reject. Full six-view
+  # coverage remains required for a retained candidate through admitted renders.
+  for view in (['grip482_thumb_over','grip481_axial'] if e['phase']=='enclosing495' else ['grip481_palmar','grip481_dorsal','grip481_axial','grip482_thumb_over']):
    old_lights={o.name for o in bpy.data.objects if o.type=='LIGHT'}
    cam=load('nihang_control').diagnostic_camera(bpy,view);scene.camera=cam;scene.render.engine='BLENDER_EEVEE';scene.render.resolution_x=scene.render.resolution_y=768;scene.render.resolution_percentage=100;scene.render.filepath=str(out/('UNQUALIFIED-'+view+'.png'));bpy.ops.render.render(write_still=True);bpy.data.objects.remove(cam,do_unlink=True)
    for ob in list(bpy.data.objects):

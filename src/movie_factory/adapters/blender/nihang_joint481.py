@@ -10,7 +10,7 @@ import numpy as np
 
 FINGER450_PARAMETERS=[-0.950347263330129, -0.3922088212547531, 1.5843317621680364, 44.5587021273768, 70.27208912779479, 39.88432332642326, 2.283874009087543, 47.53150999037952, 71.53457254646058, 40.22011277836151, -0.2884326945358313, 43.20318641748428, 69.50081338558223, 39.45349952712786, 0.129872262461446, 46.57693016828621, 70.0478273210496, 40.14130113599016, -0.06424618065535796, -29.91579949197349, 5.880731283490202]
 
-# Retained464 fit seed; rejected result, used only as a numerical starting point.
+# Retained478 supported wrist and historical rejected pose controls.
 FINGER497_SEED=[-0.950347263330129, -0.3922088212547531, 1.5843317621680364, 36.0, 61.458708113091284, 40.0, -14.924040225064251, 38.434693114969164, 76.81604306079176, 44.80339777388308, 0.2125667342722188, 35.405682718991464, 67.5247081432671, 36.68444728265792, -1.8308853968343026, 31.182832113388972, 54.03654613784555, 43.167422987235625, -3.8383729877534396, 10.351264572419012, 0.7167912565174793, 0.0, 0.933517727576102]
 INDEX499_PIP=55.0
 INDEX499_DIP=65.0
@@ -109,7 +109,7 @@ def map_frame(rest,direction,palm,flex_axis):
  return np.column_stack([n,y,z])@np.column_stack([a,u,b]).T@rest
 
 
-def shaft_seed(surfaces,axis,base,long,palm,radius):
+def shaft_seed(surfaces,axis,base,long,palm,radius,paths=None):
  """Bounded two-dimensional shaft placement against fixed actual skin samples.
 
  No native shape is approximated: the grid reuses one evaluated coherent fist.
@@ -117,13 +117,38 @@ def shaft_seed(surfaces,axis,base,long,palm,radius):
  """
  axis=np.asarray(axis,float);axis/=np.linalg.norm(axis);base=np.asarray(base,float);long=np.asarray(long,float);palm=np.asarray(palm,float);best=None
  for a in np.arange(-30.,40.1,2.):
-  for b in np.arange(-14.,34.1,2.):
+  for b in np.arange(-40. if paths is not None else -14.,34.1,2.):
    centre=base+long*a*.001+palm*b*.001;score=0.;worst=0.
    for key,points in surfaces.items():
     d=np.asarray(points,float)-centre;sd=np.linalg.norm(d-(d@axis)[:,None]*axis,axis=1)-radius;pen=max(0.,float(-sd.min()));gap=float(np.min(np.abs(sd)));score+=100*max(0.,pen-.001)**2+max(0.,gap-.003)**2;worst=max(worst,pen)
+   if paths is not None:
+    # A low collision score outside the fist is not a usable shaft seat.
+    # Projected loop containment is necessary, not proof of skin contact.
+    deficits=np.concatenate([np.minimum(enclosure_margins(path,centre,axis)-np.array([radius+.004]*3+[.003]),0) for path in paths.values()])
+    score+=10000*float(deficits@deficits)
    score+=200*max(0.,worst-.002)**2+1e-9*(a*a+b*b)
    if best is None or score<best[0]:best=(score,float(a),float(b),worst)
  return dict(cost=best[0],long_mm=best[1],palm_mm=best[2],maximum_penetration=best[3],scope='Seed only; no geometry approximation, native or artistic qualification.')
+
+def first_contact_angle(clearance, maximum, *, target=.0005, step=5.):
+ """First bracket only; never jump through a colliding branch to a later fit."""
+ start=float(clearance(0.))
+ if not math.isfinite(start):raise ValueError('GRIP500_NONFINITE_CONTACT')
+ if start<=target:return 0.,dict(start=start,final=start,bracket=False,initial_contact=True)
+ lo=0.;last=start
+ for upper in np.arange(step,maximum+step,step):
+  hi=min(float(upper),float(maximum));value=float(clearance(hi))
+  if not math.isfinite(value):raise ValueError('GRIP500_NONFINITE_CONTACT')
+  if value<=target:
+   for _ in range(8):
+    mid=(lo+hi)/2;v=float(clearance(mid))
+    if not math.isfinite(v):raise ValueError('GRIP500_NONFINITE_CONTACT')
+    if v>target:lo=mid
+    else:hi=mid
+   final=float(clearance(lo));return lo,dict(start=start,final=final,bracket=True,initial_contact=False)
+  lo=hi;last=value
+ return float(maximum),dict(start=start,final=last,bracket=False,initial_contact=False)
+
 
 def solve(bpy,h,rig,bones,M,base,changed,roots,lengths,native_dirs,curlaxes,palm,axis,centre,radius,skin,progress=None,*,native_thumb_rest=False,enclosing495=False):
  from mathutils import Matrix,Vector

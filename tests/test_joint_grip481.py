@@ -62,3 +62,22 @@ def test_grip482_revealing_cameras_cannot_change_source_form_pose():
   with pytest.raises(ValueError):c.source_form_use(276,dict(q,frames=[277]))
   spec=c.grip482_camera_spec(v);assert spec['ortho_scale']==.18 and spec['fill_watts']==15
  with pytest.raises(ValueError):c.grip482_camera_spec('arbitrary')
+
+
+def test_shaft_seed_rejects_external_low_collision_seat():
+ # Deliberately asymmetric skin sampling favors the external side without
+ # a loop constraint. The chosen seat must still be inside the bone loop.
+ path=np.array([[-.03,-.03,0],[.03,-.03,0],[.03,.03,0],[-.03,.03,0]])
+ points=np.array([[.04,y,0] for y in np.linspace(-.02,.02,16)])
+ s=h.shaft_seed({'2':points},[0,0,1],[0,0,0],[1,0,0],[0,1,0],.01,paths={'2':path})
+ c=[s['long_mm']*.001,s['palm_mm']*.001,0]
+ assert min(h.enclosure_margins(path,c,[0,0,1]))>=.014-1e-9
+
+
+def test_contact_closure_stops_at_first_crossing_not_later_safe_branch():
+ angle,report=h.first_contact_angle(lambda a:.01-.001*a if a<20 else .02,60)
+ assert 9.45<angle<9.51 and report['bracket']
+ angle,report=h.first_contact_angle(lambda a:-.001,60)
+ assert angle==0 and report['initial_contact']
+ import pytest
+ with pytest.raises(ValueError):h.first_contact_angle(lambda a:float('nan'),60)
