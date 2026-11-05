@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "local_only": true,
+  "images": [
+    {
+      "image": "grip498-0.png",
+      "http": 200,
+      "sha256": "8ce79b46f75cc63c1fb2954568582b410a5d5271f0e013f27187914bf9fae434"
+    },
+    {
+      "image": "grip498-1.png",
+      "http": 200,
+      "sha256": "c3451e7100e4b520aefa6631d1f3ec25e6afb83881fb732ebdc343a84805648a"
+    },
+    {
+      "image": "grip498-2.png",
+      "http": 200,
+      "sha256": "eae804e23192cb8f0348111b4e306825563590baed37135187f33804672d9e0d"
+    },
+    {
+      "image": "grip498-3.png",
+      "http": 200,
+      "sha256": "7736d7d846c8652d550c272e420d8bb6d05420833c2f9d3037e11ef23227c865"
+    },
+    {
+      "image": "grip498-4.png",
+      "http": 200,
+      "sha256": "5595895cbd3ef017060380e903505208d2b38a652269f6ca8442179a343f24f0"
+    },
+    {
+      "image": "grip498-5.png",
+      "http": 200,
+      "sha256": "f69c8428d85f76a5cd2d8b6db29eed09bfdcadf630e8d9db01c20b5bc4a65d24"
+    },
+    {
+      "image": "grip498-6.png",
+      "http": 200,
+      "sha256": "2e6e7fdf35d7966bbaa8bae15bd532efd2395ea3bf251c55525b6eb2994f2bdc"
+    },
+    {
+      "image": "grip498-7.png",
+      "http": 200,
+      "sha256": "1a79f70800326b0969c6ec8bf50d2165493f830e0f72477805e0bae52f8f3bb8"
+    },
+    {
+      "image": "grip498-8.png",
+      "http": 200,
+      "sha256": "0234246c7843c447e85789daafa43486ea632caad86963dab80105abba501d1f"
+    },
+    {
+      "image": "grip498-9.jpg",
+      "http": 200,
+      "sha256": "0b926701736a5873fa9f66b02bbe12434c33a1388d68ccc74bfbed03edc14e0b"
+    },
+    {
+      "image": "grip498-10.jpg",
+      "http": 200,
+      "sha256": "a780d7de7f18b51abb3b532ac032c1b99bff320d1cb976f3b33639bd8fff8ebe"
+    }
+  ],
+  "index_http": 200,
+  "index_sha256": "239c2fbecca6e0cdb8bdc28dea5921ef1cffa0462d3c7faf47468185929b3e55",
+  "scope": "HTTP and exact image byte verification; browser display checked separately.",
+  "browser": {
+    "tab": "7",
+    "url": "http://127.0.0.1:8784/?refresh=498",
+    "observed": "Thumb/index button changes title/image, actual image visible in screenshot; deliverable marked."
+  }
+}

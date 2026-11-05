@@ -1,0 +1,3 @@
+# Handoff route reconciliation
+
+The first close attempt using authority_exhausted was rejected by438because the inherited accounting has two historical slots remaining. This is correct: numeric remaining is notzero. Director498and its scoped exception endat478, so those older slots do notauthorize479/480. Use the existing method_stop route because the historical blocked feature remains and the explicit exception is exhausted. No guard change, counter reduction, new exception or allowance is made. The failed close attempt is retained here. The production evidence gate remains blocked by visual failure and unresolved hypothesis; only requested progress is displayed.

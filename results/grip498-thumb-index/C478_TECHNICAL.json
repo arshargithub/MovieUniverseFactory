@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "index_controls_before": [
+    33.864077561295076,
+    61.6471325822021,
+    46.19340932937437,
+    -15.0
+  ],
+  "index_controls_after": [
+    36.0,
+    61.458708113091284,
+    40.0,
+    -14.924040225064251
+  ],
+  "other_finger_shaft_wrist_controls_identical": true,
+  "canonical_pole_translation_identical": true,
+  "quality": {
+    "backward_curl": 0.0,
+    "bone_overlap": 0.0,
+    "enclosure_deficit": 0.0,
+    "erect_thumb": 0.0,
+    "finger_surface_gap": 0.0004427322433923041,
+    "hand_horse_penetration": 0.0,
+    "index_below_pinky": 0.0,
+    "index_gap": 0.0015549668221999436,
+    "palm_contact_gap": 2.1047698756961747e-05,
+    "shaft_penetration": 0.0028914017142009215,
+    "thumb_distal_pad_gap": 0.0015549668221999436,
+    "wrist_bend": 0.29474613070487976
+  },
+  "thresholds": {
+    "backward_curl": 0,
+    "bone_overlap": 0,
+    "enclosure_deficit": 0,
+    "erect_thumb": 0,
+    "finger_surface_gap": 0.004,
+    "hand_horse_penetration": 0,
+    "index_below_pinky": 0,
+    "index_gap": 0.006,
+    "palm_contact_gap": 0.006,
+    "shaft_penetration": 0.003,
+    "thumb_distal_pad_gap": 0.006,
+    "wrist_bend": 0.65
+  },
+  "guard": {
+    "frozen": {
+      "value": 0.0,
+      "threshold": 1e-05
+    },
+    "horse": {
+      "value": 0,
+      "threshold": 0
+    },
+    "pole_binding": {
+      "value": 1.1920928955078125e-07,
+      "threshold": 1e-05
+    },
+    "pose": {
+      "value": 4.030764102935791e-06,
+      "threshold": 1e-05
+    },
+    "reins": {
+      "value": 0.0,
+      "threshold": 1e-05
+    },
+    "segments": {
+      "value": 1.4223294536597209e-07,
+      "threshold": 1e-05
+    },
+    "wrist_position": {
+      "value": 3.0902579776801397e-06,
+      "threshold": 1e-05
+    },
+    "wrist_rotation": {
+      "value": 0.8565957980918996,
+      "threshold": 1.4
+    }
+  },
+  "limits": "Technical controls only. Thumb was re-opposed. Source-form wrist is not original moving wrist; actual moving contact and anatomy remain unqualified."
+}

@@ -1,0 +1,13 @@
+# Grant498 outcome — grip still not ready
+
+Retained native candidate:478, static frame276. Compare11slides in GALLERY.json; both moderate distances use the accepted rearing-shot sightline. Gallery verified by HTTP byte hashes and visible browser inspection. All six final views inspected; approved physical references compared.
+
+The thumb folds across the index more plausibly and the slimmer20mmshaft now sits inside the grasp. Three saved candidates476..478pass existing contact/enclosure guards. However, the index tip remains hooked/flared in revealing views; the last correction is visibly small. This is partial progress, not a finished grip.30focused software checks pass; neither those nor geometric checks establish anatomical correctness. Maximum allowed3mmskin/shaft tolerance was not reduced or hidden:478worst2.891mm. Thumb palmar-pad gap1.555mm. Other final index-trial finger/shaft/wrist controls identical to477. Wrist is the inherited canonical source-form fit, not a claim that original moving wrist orientation is untouched.
+
+Included: native rest-spread calibration, inside-palm fit penalties, actual thumb-pad selection, shaft diameter fit, thumb bend distribution, final isolated index trial. Excluded: drop/hoist, moving contact, flag reintegration, other character/horse corrections, external critic calls, spend, uploads or release. Accepted masters unchanged.
+
+Authority: ten logical slots469..478, with469source/continuation repair and9native trials470..478. No renewal or use of historical479..480slack. Current task held by method_stop after scoped exception expiry. First authority_exhausted close correctly failed because numeric slack remains; see HANDOFF_RECONCILIATION.md. Evidence gate blocks production handoff for visual failure/unresolved hypothesis. This display is required progress only.
+
+Next proposed package: index form only. Use revealing matched side/oblique controls to distinguish a joint pivot/axis problem from a skin deformation problem before another fit. Make a bounded local correction preserving478thumb/shaft/other fingers. Exit requires natural compact index enclosure in close and shot views with unchanged protection/contact checks. No broad optimizer renewal; native work needs a new finite grant. Drop and hoist remain later tasks.
+
+Operating records:36completed native job envelopes, no continuing jobs. Lease union2185.84s; observed worker sum1738.61s. These include inspection/render/fit/transport and are not pure render time or net cognitive work. Token usage unknown. Initialcapturegap and finalclosure overhead disclosed; no inferred Director idle. Local retention is not an S3backup or remote push.
