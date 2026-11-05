@@ -1,0 +1,23 @@
+{
+  "status": "FAIL",
+  "artistic_acceptance": false,
+  "observation": "# Cycle466 image observation \u2014 FAIL\nAxial and palmar renders inspected after the guarded worker rejected the candidate. The pole is closer to the palm than462, but the grip remains visibly open: fingers form widely separated hooked tips, and the little finger does not convincingly enclose the pole. Numerical reweighting from464 barely changed the visible pose. No artistic or moving-contact acceptance. Retain464 as best existing progress, not465/466 as improvements.\nNext bounded experiment: initialize a genuinely compact native grip and use a soft compact-flexion target so the contact optimizer cannot obtain low residual merely by keeping the fingers open. Keep all actual-skin and frozen-domain thresholds unchanged. Thumb objective gets a clearance safety margin; the zero-overlap guard stays unchanged.\n",
+  "evidence": {
+    "metrics": {
+      "path": ".runtime/factory-native/grip497-c466-gripTarget/power482.json",
+      "sha256": "a823bc561030197bb8ca78dfb05bb0b92620c7c8d1afeb801226000035fb0064"
+    },
+    "axial": {
+      "path": ".runtime/factory-native/grip497-c466-gripTarget/UNQUALIFIED-grip481_axial.png",
+      "sha256": "d6c26c27061ff91c27fb1e176832449e3e9365fbc388cc0787c69a9226854678"
+    },
+    "palmar": {
+      "path": ".runtime/factory-native/grip497-c466-gripTarget/UNQUALIFIED-grip481_palmar.png",
+      "sha256": "fa64c4bcffee7687b1ae90ceebd21e451abdcef89299fbefbc702678cdc696b7"
+    },
+    "dorsal": {
+      "path": ".runtime/factory-native/grip497-c466-gripTarget/UNQUALIFIED-grip481_dorsal.png",
+      "sha256": "d5260420431226334a63c026a518ef9f8d6532337276dff93015b1c8ffb0eb73"
+    }
+  }
+}

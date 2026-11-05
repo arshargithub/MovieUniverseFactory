@@ -1,0 +1,414 @@
+{
+  "outcome": "admit",
+  "issues": [],
+  "checks": {
+    "grounding": {
+      "status": "PASS",
+      "observation": "Director497 grants five grip cycles464..468 and leaves workflow unchanged. Third trial tests equal enclosure penalties and warm-start from464, target24mmshaft and final guards unchanged. Native finger/shaft coupling allowed; wrist/horse/arm/motion protected.489anatomy references retained.494Astra default; zero new critic calls/spend. Static276only.",
+      "comparison": "Admission to test only, no anatomical approval.",
+      "source_ids": [
+        "director494",
+        "strategy455",
+        "controls"
+      ]
+    },
+    "expert_coverage": {
+      "status": "PASS",
+      "observation": "Actual skin enclosure and supporting palm/finger/thumb anatomy; whole hand and forearm context.",
+      "comparison": "Admission to test only, no anatomical approval.",
+      "source_ids": [
+        "director494",
+        "strategy455",
+        "controls"
+      ]
+    },
+    "film_alignment": {
+      "status": "PASS",
+      "observation": "Retain all identity, materials, wardrobe, horse/rearing/tail, world and original camera. Physical anatomy references do not prescribe scan texture or another film style.",
+      "comparison": "Admission to test only, no anatomical approval.",
+      "source_ids": [
+        "director494",
+        "strategy455",
+        "controls"
+      ]
+    },
+    "preferences": {
+      "status": "PASS",
+      "observation": "Grip first, then separate drop then hoist. No erect thumb. No predictable failed handoff; retain actual progress at grant boundary. Final static acceptance belongs to Director.",
+      "comparison": "Admission to test only, no anatomical approval.",
+      "source_ids": [
+        "director494",
+        "strategy455",
+        "controls"
+      ]
+    },
+    "reference_roles": {
+      "status": "PASS",
+      "observation": "489two positives supply visible thumb/index/web/finger-root shape only; existing cylinder-grip photo supplies enclosure.446native control supports diagnosis;451is rejected negative. Original Nihang video remains faithful motion authority for later phases.",
+      "comparison": "Admission to test only, no anatomical approval.",
+      "source_ids": [
+        "director494",
+        "strategy455",
+        "controls"
+      ]
+    },
+    "method": {
+      "status": "PASS",
+      "observation": "Warm-start from exact464finger/shaft parameters and zero palm cupping; give every enclosure edge equal weight.465exploited cheap proximal edges, worsening little-finger enclosure10.98mm. This tests objective tradeoff with unchanged24mmpole, anatomy and final skin/enclosure thresholds. Wrist/arm and accepted motion frozen.",
+      "comparison": "Admission to test only, no anatomical approval.",
+      "source_ids": [
+        "director494",
+        "strategy455",
+        "controls"
+      ]
+    },
+    "interfaces": {
+      "status": "PASS",
+      "observation": "Worst-first axial plus palmar/dorsal/thumb-over images must show shaft inside grasp, not tangential fingertip contact. Add medium and close contextual views along accepted425camera-to-hand ray. Reject open fingers, skin penetration, fused digits, wrong wrist or missing evidence.",
+      "comparison": "Admission to test only, no anatomical approval.",
+      "source_ids": [
+        "director494",
+        "strategy455",
+        "controls"
+      ]
+    },
+    "efficient_quality": {
+      "status": "PASS",
+      "observation": "Missing palm cupping may force little-finger penetration; native articulation test, most revealing views first.",
+      "comparison": "Admission to test only, no anatomical approval.",
+      "source_ids": [
+        "director494",
+        "strategy455",
+        "controls"
+      ]
+    },
+    "authority": {
+      "status": "PASS",
+      "observation": "Five497cycles464..468, one worker, no external critic calls or spending.",
+      "comparison": "Admission to test only, no anatomical approval.",
+      "source_ids": [
+        "director494",
+        "strategy455",
+        "controls"
+      ]
+    }
+  },
+  "strongest_counterexample": "A smaller pole may still leave open fingers or crushed skin. Inspect actual axial/palm/dorsal and intended views; reject instead of weakening thresholds.",
+  "unit_scope_challenge": {
+    "unit_digest": "45abc0e1f1422e94a8a8e8654b2ced8f5999b65d3314e004c367f3eed21d3047",
+    "counterexample": "A smaller pole may still leave open fingers or crushed skin. Inspect actual axial/palm/dorsal and intended views; reject instead of weakening thresholds.",
+    "checks": {
+      "independent_outcome": {
+        "status": "PASS",
+        "observation": "A natural enclosing spear grip with a curled thumb above the finger stack, supported by the retained wrist; no erect thumb, backwards finger curl or crushed contact.",
+        "evidence": [
+          {
+            "path": "results/review492-astra-screen/DIRECTOR494.md",
+            "sha256": "8fa72c861a2423ce6c446a0d9b08c52f8cd285e73c34c1cda6c212c3476c3b75"
+          },
+          {
+            "path": "results/grip497-five-cycles/DIRECTOR497.md",
+            "sha256": "3377ac6f9231f7771b47e55123584e2cf66ac53f5e3d76fb98aadfce5c209dc0"
+          },
+          {
+            "path": "results/grip497-five-cycles/c466/STRATEGY.md",
+            "sha256": "310f77d900a475dcec82a3b5863755c6934b668b80b389ba6abc332d294d7327"
+          },
+          {
+            "path": "results/grip497-five-cycles/C465_REVIEW.json",
+            "sha256": "b15608375102bbfd33431be5808b771fac5123b9a931a6b9b1fe1d66fa6b67cf"
+          },
+          {
+            "path": "results/review489-anatomy-labels/manifest.json",
+            "sha256": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3"
+          },
+          {
+            "path": ".runtime/factory-native/grip481-c446-compactFront/frame.png",
+            "sha256": "8ead04e3f94616d2f7961725f08ea03c5263c70c206f64155259392257e85189"
+          }
+        ]
+      },
+      "coupled_context": {
+        "status": "PASS",
+        "observation": "Whole hand and pole are one static contact interface; preserve wrist and accepted motion.",
+        "evidence": [
+          {
+            "path": "results/review492-astra-screen/DIRECTOR494.md",
+            "sha256": "8fa72c861a2423ce6c446a0d9b08c52f8cd285e73c34c1cda6c212c3476c3b75"
+          },
+          {
+            "path": "results/grip497-five-cycles/DIRECTOR497.md",
+            "sha256": "3377ac6f9231f7771b47e55123584e2cf66ac53f5e3d76fb98aadfce5c209dc0"
+          },
+          {
+            "path": "results/grip497-five-cycles/c466/STRATEGY.md",
+            "sha256": "310f77d900a475dcec82a3b5863755c6934b668b80b389ba6abc332d294d7327"
+          },
+          {
+            "path": "results/grip497-five-cycles/C465_REVIEW.json",
+            "sha256": "b15608375102bbfd33431be5808b771fac5123b9a931a6b9b1fe1d66fa6b67cf"
+          },
+          {
+            "path": "results/review489-anatomy-labels/manifest.json",
+            "sha256": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3"
+          },
+          {
+            "path": ".runtime/factory-native/grip481-c446-compactFront/frame.png",
+            "sha256": "8ead04e3f94616d2f7961725f08ea03c5263c70c206f64155259392257e85189"
+          }
+        ]
+      },
+      "positive_target": {
+        "status": "PASS",
+        "observation": "Distinct rounded thumb/web and native finger roots from489, with actual shaft enclosure; no erect thumb or fused digits.",
+        "evidence": [
+          {
+            "path": "results/review492-astra-screen/DIRECTOR494.md",
+            "sha256": "8fa72c861a2423ce6c446a0d9b08c52f8cd285e73c34c1cda6c212c3476c3b75"
+          },
+          {
+            "path": "results/grip497-five-cycles/DIRECTOR497.md",
+            "sha256": "3377ac6f9231f7771b47e55123584e2cf66ac53f5e3d76fb98aadfce5c209dc0"
+          },
+          {
+            "path": "results/grip497-five-cycles/c466/STRATEGY.md",
+            "sha256": "310f77d900a475dcec82a3b5863755c6934b668b80b389ba6abc332d294d7327"
+          },
+          {
+            "path": "results/grip497-five-cycles/C465_REVIEW.json",
+            "sha256": "b15608375102bbfd33431be5808b771fac5123b9a931a6b9b1fe1d66fa6b67cf"
+          },
+          {
+            "path": "results/review489-anatomy-labels/manifest.json",
+            "sha256": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3"
+          },
+          {
+            "path": ".runtime/factory-native/grip481-c446-compactFront/frame.png",
+            "sha256": "8ead04e3f94616d2f7961725f08ea03c5263c70c206f64155259392257e85189"
+          }
+        ]
+      },
+      "causal_test": {
+        "status": "PASS",
+        "observation": "Worst-first axial plus palmar/dorsal/thumb-over images must show shaft inside grasp, not tangential fingertip contact. Add medium and close contextual views along accepted425camera-to-hand ray. Reject open fingers, skin penetration, fused digits, wrong wrist or missing evidence.",
+        "evidence": [
+          {
+            "path": "results/review492-astra-screen/DIRECTOR494.md",
+            "sha256": "8fa72c861a2423ce6c446a0d9b08c52f8cd285e73c34c1cda6c212c3476c3b75"
+          },
+          {
+            "path": "results/grip497-five-cycles/DIRECTOR497.md",
+            "sha256": "3377ac6f9231f7771b47e55123584e2cf66ac53f5e3d76fb98aadfce5c209dc0"
+          },
+          {
+            "path": "results/grip497-five-cycles/c466/STRATEGY.md",
+            "sha256": "310f77d900a475dcec82a3b5863755c6934b668b80b389ba6abc332d294d7327"
+          },
+          {
+            "path": "results/grip497-five-cycles/C465_REVIEW.json",
+            "sha256": "b15608375102bbfd33431be5808b771fac5123b9a931a6b9b1fe1d66fa6b67cf"
+          },
+          {
+            "path": "results/review489-anatomy-labels/manifest.json",
+            "sha256": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3"
+          },
+          {
+            "path": ".runtime/factory-native/grip481-c446-compactFront/frame.png",
+            "sha256": "8ead04e3f94616d2f7961725f08ea03c5263c70c206f64155259392257e85189"
+          }
+        ]
+      },
+      "interfaces": {
+        "status": "PASS",
+        "observation": "Worst-first axial plus palmar/dorsal/thumb-over images must show shaft inside grasp, not tangential fingertip contact. Add medium and close contextual views along accepted425camera-to-hand ray. Reject open fingers, skin penetration, fused digits, wrong wrist or missing evidence.",
+        "evidence": [
+          {
+            "path": "results/review492-astra-screen/DIRECTOR494.md",
+            "sha256": "8fa72c861a2423ce6c446a0d9b08c52f8cd285e73c34c1cda6c212c3476c3b75"
+          },
+          {
+            "path": "results/grip497-five-cycles/DIRECTOR497.md",
+            "sha256": "3377ac6f9231f7771b47e55123584e2cf66ac53f5e3d76fb98aadfce5c209dc0"
+          },
+          {
+            "path": "results/grip497-five-cycles/c466/STRATEGY.md",
+            "sha256": "310f77d900a475dcec82a3b5863755c6934b668b80b389ba6abc332d294d7327"
+          },
+          {
+            "path": "results/grip497-five-cycles/C465_REVIEW.json",
+            "sha256": "b15608375102bbfd33431be5808b771fac5123b9a931a6b9b1fe1d66fa6b67cf"
+          },
+          {
+            "path": "results/review489-anatomy-labels/manifest.json",
+            "sha256": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3"
+          },
+          {
+            "path": ".runtime/factory-native/grip481-c446-compactFront/frame.png",
+            "sha256": "8ead04e3f94616d2f7961725f08ea03c5263c70c206f64155259392257e85189"
+          }
+        ]
+      }
+    }
+  },
+  "reference_challenge": {
+    "readiness_digest": "f4ab7dbc54f21aabbf3ff8506b83d7b5c5bde85ddc1b63178378953197279a78",
+    "checks": {
+      "arm_support455": {
+        "status": "PASS",
+        "observation": "Source roles reconciled: current image controls discriminate visible anatomy, original clip remains motion authority; no new reference fabrication required for this first origin control.",
+        "counterexample": "Native-rest thumb fit can still converge to crushed skin or an open grip because the objective measures contact, not natural shape. The root reset is a hypothesis; actual thumb/index/palmar/dorsal views and protected-domain checks can reject it. Five-label reviewer screen is not general art qualification.",
+        "evidence": [
+          {
+            "path": "results/review492-astra-screen/DIRECTOR494.md",
+            "sha256": "8fa72c861a2423ce6c446a0d9b08c52f8cd285e73c34c1cda6c212c3476c3b75"
+          },
+          {
+            "path": "results/grip497-five-cycles/DIRECTOR497.md",
+            "sha256": "3377ac6f9231f7771b47e55123584e2cf66ac53f5e3d76fb98aadfce5c209dc0"
+          },
+          {
+            "path": "results/grip497-five-cycles/c466/STRATEGY.md",
+            "sha256": "310f77d900a475dcec82a3b5863755c6934b668b80b389ba6abc332d294d7327"
+          },
+          {
+            "path": "results/grip497-five-cycles/C465_REVIEW.json",
+            "sha256": "b15608375102bbfd33431be5808b771fac5123b9a931a6b9b1fe1d66fa6b67cf"
+          },
+          {
+            "path": "results/review489-anatomy-labels/manifest.json",
+            "sha256": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3"
+          },
+          {
+            "path": ".runtime/factory-native/grip481-c446-compactFront/frame.png",
+            "sha256": "8ead04e3f94616d2f7961725f08ea03c5263c70c206f64155259392257e85189"
+          }
+        ]
+      },
+      "command": {
+        "status": "PASS",
+        "observation": "Source roles reconciled: current image controls discriminate visible anatomy, original clip remains motion authority; no new reference fabrication required for this first origin control.",
+        "counterexample": "Native-rest thumb fit can still converge to crushed skin or an open grip because the objective measures contact, not natural shape. The root reset is a hypothesis; actual thumb/index/palmar/dorsal views and protected-domain checks can reject it. Five-label reviewer screen is not general art qualification.",
+        "evidence": [
+          {
+            "path": "results/review492-astra-screen/DIRECTOR494.md",
+            "sha256": "8fa72c861a2423ce6c446a0d9b08c52f8cd285e73c34c1cda6c212c3476c3b75"
+          },
+          {
+            "path": "results/grip497-five-cycles/DIRECTOR497.md",
+            "sha256": "3377ac6f9231f7771b47e55123584e2cf66ac53f5e3d76fb98aadfce5c209dc0"
+          },
+          {
+            "path": "results/grip497-five-cycles/c466/STRATEGY.md",
+            "sha256": "310f77d900a475dcec82a3b5863755c6934b668b80b389ba6abc332d294d7327"
+          },
+          {
+            "path": "results/grip497-five-cycles/C465_REVIEW.json",
+            "sha256": "b15608375102bbfd33431be5808b771fac5123b9a931a6b9b1fe1d66fa6b67cf"
+          },
+          {
+            "path": "results/review489-anatomy-labels/manifest.json",
+            "sha256": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3"
+          },
+          {
+            "path": ".runtime/factory-native/grip481-c446-compactFront/frame.png",
+            "sha256": "8ead04e3f94616d2f7961725f08ea03c5263c70c206f64155259392257e85189"
+          }
+        ]
+      },
+      "grasp": {
+        "status": "PASS",
+        "observation": "Source roles reconciled: current image controls discriminate visible anatomy, original clip remains motion authority; no new reference fabrication required for this first origin control.",
+        "counterexample": "Native-rest thumb fit can still converge to crushed skin or an open grip because the objective measures contact, not natural shape. The root reset is a hypothesis; actual thumb/index/palmar/dorsal views and protected-domain checks can reject it. Five-label reviewer screen is not general art qualification.",
+        "evidence": [
+          {
+            "path": "results/review492-astra-screen/DIRECTOR494.md",
+            "sha256": "8fa72c861a2423ce6c446a0d9b08c52f8cd285e73c34c1cda6c212c3476c3b75"
+          },
+          {
+            "path": "results/grip497-five-cycles/DIRECTOR497.md",
+            "sha256": "3377ac6f9231f7771b47e55123584e2cf66ac53f5e3d76fb98aadfce5c209dc0"
+          },
+          {
+            "path": "results/grip497-five-cycles/c466/STRATEGY.md",
+            "sha256": "310f77d900a475dcec82a3b5863755c6934b668b80b389ba6abc332d294d7327"
+          },
+          {
+            "path": "results/grip497-five-cycles/C465_REVIEW.json",
+            "sha256": "b15608375102bbfd33431be5808b771fac5123b9a931a6b9b1fe1d66fa6b67cf"
+          },
+          {
+            "path": "results/review489-anatomy-labels/manifest.json",
+            "sha256": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3"
+          },
+          {
+            "path": ".runtime/factory-native/grip481-c446-compactFront/frame.png",
+            "sha256": "8ead04e3f94616d2f7961725f08ea03c5263c70c206f64155259392257e85189"
+          }
+        ]
+      },
+      "look": {
+        "status": "PASS",
+        "observation": "Source roles reconciled: current image controls discriminate visible anatomy, original clip remains motion authority; no new reference fabrication required for this first origin control.",
+        "counterexample": "Native-rest thumb fit can still converge to crushed skin or an open grip because the objective measures contact, not natural shape. The root reset is a hypothesis; actual thumb/index/palmar/dorsal views and protected-domain checks can reject it. Five-label reviewer screen is not general art qualification.",
+        "evidence": [
+          {
+            "path": "results/review492-astra-screen/DIRECTOR494.md",
+            "sha256": "8fa72c861a2423ce6c446a0d9b08c52f8cd285e73c34c1cda6c212c3476c3b75"
+          },
+          {
+            "path": "results/grip497-five-cycles/DIRECTOR497.md",
+            "sha256": "3377ac6f9231f7771b47e55123584e2cf66ac53f5e3d76fb98aadfce5c209dc0"
+          },
+          {
+            "path": "results/grip497-five-cycles/c466/STRATEGY.md",
+            "sha256": "310f77d900a475dcec82a3b5863755c6934b668b80b389ba6abc332d294d7327"
+          },
+          {
+            "path": "results/grip497-five-cycles/C465_REVIEW.json",
+            "sha256": "b15608375102bbfd33431be5808b771fac5123b9a931a6b9b1fe1d66fa6b67cf"
+          },
+          {
+            "path": "results/review489-anatomy-labels/manifest.json",
+            "sha256": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3"
+          },
+          {
+            "path": ".runtime/factory-native/grip481-c446-compactFront/frame.png",
+            "sha256": "8ead04e3f94616d2f7961725f08ea03c5263c70c206f64155259392257e85189"
+          }
+        ]
+      },
+      "ownership": {
+        "status": "PASS",
+        "observation": "Source roles reconciled: current image controls discriminate visible anatomy, original clip remains motion authority; no new reference fabrication required for this first origin control.",
+        "counterexample": "Native-rest thumb fit can still converge to crushed skin or an open grip because the objective measures contact, not natural shape. The root reset is a hypothesis; actual thumb/index/palmar/dorsal views and protected-domain checks can reject it. Five-label reviewer screen is not general art qualification.",
+        "evidence": [
+          {
+            "path": "results/review492-astra-screen/DIRECTOR494.md",
+            "sha256": "8fa72c861a2423ce6c446a0d9b08c52f8cd285e73c34c1cda6c212c3476c3b75"
+          },
+          {
+            "path": "results/grip497-five-cycles/DIRECTOR497.md",
+            "sha256": "3377ac6f9231f7771b47e55123584e2cf66ac53f5e3d76fb98aadfce5c209dc0"
+          },
+          {
+            "path": "results/grip497-five-cycles/c466/STRATEGY.md",
+            "sha256": "310f77d900a475dcec82a3b5863755c6934b668b80b389ba6abc332d294d7327"
+          },
+          {
+            "path": "results/grip497-five-cycles/C465_REVIEW.json",
+            "sha256": "b15608375102bbfd33431be5808b771fac5123b9a931a6b9b1fe1d66fa6b67cf"
+          },
+          {
+            "path": "results/review489-anatomy-labels/manifest.json",
+            "sha256": "e194140371048b8657904f5ce03f9238e9fc6e9d81bf3b56b3c209ac7b91e0e3"
+          },
+          {
+            "path": ".runtime/factory-native/grip481-c446-compactFront/frame.png",
+            "sha256": "8ead04e3f94616d2f7961725f08ea03c5263c70c206f64155259392257e85189"
+          }
+        ]
+      }
+    }
+  },
+  "input_digest": "d6a3bcc85c1828c743f73f0d89d6caae2da723d31b370f7b06495f2d58df2027"
+}

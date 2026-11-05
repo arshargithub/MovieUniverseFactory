@@ -3471,6 +3471,21 @@
       "evidence": [
         "results/grip494-native/c460/critic/response.json"
       ]
+    },
+    {
+      "event_id": "director497-five-native-grip-cycles",
+      "event_type": "engineering_outcome",
+      "recorded_date": "2026-11-04",
+      "reported_model": "gpt-6-astra",
+      "reported_reasoning_effort": "high",
+      "runtime_verified": false,
+      "scope": "Main-chat approved grip construction cycles464..468; no separate LLM/runtime call or model switch.",
+      "outcome": "All5candidates fail.467partial visual progress retained. No workflow redesign, external critic call, spend or motion acceptance.",
+      "usage_tokens": null,
+      "evidence": [
+        "results/grip497-five-cycles/FINAL_STATE.json",
+        "results/grip497-five-cycles/GALLERY_VERIFIED.json"
+      ]
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",
