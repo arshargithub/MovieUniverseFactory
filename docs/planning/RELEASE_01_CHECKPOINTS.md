@@ -536,3 +536,12 @@ Normal main fast-forward `95fb7421d0df3442fc019c2e96f9774e08265027..fd5ca98002ae
 -Next checkpoint490. Continue438first-frame grip proof, remaining local grip correction as warranted, then source-paired full grip review; later independent slow forearm drop and near-eye-level hoist. No full Sikh/Pashtun rerender for hand iteration.
 
 CP-045480closure: grip slots434..443now exhausted. Actual436whole-form rejection,437/438/439/440contact failures,441numeric-pass/image-fail,442improved-plane/open-grip failure and443closed-control/contact failure preserved. Actual end-grant render GRIP480-GRANT-END.png shows source435and443against physical reference. No artistic qualification. Five-cycle reassessed joint closed-grasp/contact task recommended; do not borrow inherited pool or downstream grants. Local implementation commits only, AWS/S3parked.41current handler/registry tests pass; no AV claim.
+
+
+## CP-046 — exchange500, 2026-11-05, local checkpoint
+
+- Latest approval: ten whole static-grip slots485..494. Nine used: seven native tests, two source/planning repairs.494unspent; canonical slack is not authority. No new usable whole grip or artistic acceptance.
+- Prior482control and accepted native source/prep/apex/landing protected. Failed500methods/evidence retained; original482solve body restored.28focused tests pass after restoration.
+- Gallery500shows matched retained/rejected views plus retained close/medium shot sightline and anatomy references. Method-stop receipt, knowledge gate and actual native-job ledger preserved.
+- No paid/provider calls, upload, model switch, cloud work or full sequence render. No new remote protection is claimed. This checkpoint remains local; AWS/S3are parked and remote design batching is pending scope/privacy/ancestry review.
+- Next proposed package: static thumb/index form/weight diagnosis and bounded corrective from482, not another angle/contact sweep. Drop and hoist remain deferred. Next checkpoint510.

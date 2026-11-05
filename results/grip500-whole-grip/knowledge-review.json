@@ -1,0 +1,2292 @@
+{
+  "packet_digest": "9bd55c33a2525667a08e00c4cddba26871d17f3c33ad7d4adb371617f6a7c224",
+  "checks": [
+    {
+      "id": "construction_interfaces",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "reuse_envelope",
+      "kind": "process",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "vehicle_response",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "animal_coordination",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "crowd_support",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "drainage_use",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Nine of ten500slots used485..493:485source recovery,491planning repair, seven native trials. No better usable whole grip retained.482remains prior unqualified control. Preset fist seating and one-way first-contact closure both stopped;493reduces collisions but fails wrap/palm gap and actual images.494remains unused, no new authority or silent refund. No provider calls/spend/upload/motion integration.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Source-bound discriminating trials, geometric audit, scope reassessment and method stop retained. New corrective method remains proposal.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "visual_gate",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Current full grip visibly fails and remains unqualified.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "anticipation",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "stopping",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Nine of ten500slots used485..493:485source recovery,491planning repair, seven native trials. No better usable whole grip retained.482remains prior unqualified control. Preset fist seating and one-way first-contact closure both stopped;493reduces collisions but fails wrap/palm gap and actual images.494remains unused, no new authority or silent refund. No provider calls/spend/upload/motion integration.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "versioning",
+      "kind": "technical",
+      "status": "PASS",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Accepted native masters verified unchanged; failed derivatives and prior482control preserved.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "No provider calls, uploads or spend; actual local jobs ledger, neteffort/tokens UNKNOWN.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "representation",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "anatomy",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Current full grip visibly fails and remains unqualified.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "secondary",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "render_profile",
+      "kind": "technical",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "cache_safety",
+      "kind": "technical",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "No new asset or provider trial.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "current_state",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Nine of ten500slots used485..493:485source recovery,491planning repair, seven native trials. No better usable whole grip retained.482remains prior unqualified control. Preset fist seating and one-way first-contact closure both stopped;493reduces collisions but fails wrap/palm gap and actual images.494remains unused, no new authority or silent refund. No provider calls/spend/upload/motion integration.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "au_reference",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "au_deformation",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "au_performance",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "au_contact",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Current full grip visibly fails and remains unqualified.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "au_surface",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "au_staging",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "au_reuse",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "sikh_scope",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Static spear grip only; no crowd, face, horse, environment or motion construction.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "sikh_cloth",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "sikh_motion",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    },
+    {
+      "id": "sikh_geography",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Evidence-backed method-stop disposition; production failure retained.",
+      "observation": "Outside newly qualified scope; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip500-whole-grip/C486_REVIEW.json",
+          "sha256": "5b4b4f1b2d821bf66bd3c10be64e92f0f1c6a2cc9eac1d870c23946660c634da"
+        },
+        {
+          "path": "results/grip500-whole-grip/C487_REVIEW.json",
+          "sha256": "3fc9d2659f6764bca5000ef603ea62a9bda1319bc16b908a7e7b8a521955cddb"
+        },
+        {
+          "path": "results/grip500-whole-grip/C488_REVIEW.json",
+          "sha256": "65c0634367dfaab7dcd2334870e2cc4150c147eeee90d70609690de826ab83f1"
+        },
+        {
+          "path": "results/grip500-whole-grip/C489_REVIEW.json",
+          "sha256": "58c31d4c6f3c97779acfc5e3ead36a738647876b3b32149aad95dda77bb7fc6e"
+        },
+        {
+          "path": "results/grip500-whole-grip/C490_REVIEW.json",
+          "sha256": "3494ce19ae6dd3432b7b8a859f35b1c2dfcc8aaa50bf82f986027aa0ba0479e4"
+        },
+        {
+          "path": "results/grip500-whole-grip/C492_REVIEW.json",
+          "sha256": "94c0e92978d873f2bcdeb93b61b7e7906c1b5a45a1b7609214492170aa6a4907"
+        },
+        {
+          "path": "results/grip500-whole-grip/C493_REVIEW.json",
+          "sha256": "ba2c37f210036fc80dd58b064cd098cc2aa8ce1978ef3698ef5b14e1576bc988"
+        },
+        {
+          "path": "results/grip500-whole-grip/DIRECTOR500.md",
+          "sha256": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY.json",
+          "sha256": "6f3e30dd9142894d4a3d125911db8fadb509a4cc035812cc3ecdd976d917d44f"
+        },
+        {
+          "path": "results/grip500-whole-grip/GALLERY_VERIFIED.json",
+          "sha256": "f21b058d75095228bfd911ca39920db906ea4d8ae2063aa61af246b430feadc2"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip500-final-tests/stdout.log",
+          "sha256": "ce141df2803b1d3048563d2d257f5ece2dc55718d8d74e776cc87b114232d861"
+        },
+        {
+          "path": "results/grip500-whole-grip/LEARNINGS.md",
+          "sha256": "c40067904630daa24b36fd10a89b1c139b8c1c18d60cc0ee3d2234ff1a97e322"
+        },
+        {
+          "path": "results/grip500-whole-grip/PROTECTED_MASTERS.json",
+          "sha256": "55a7c2ea3dd7970f541718c2311671526b46a84a688b5e2ec661c263e4446ba8"
+        },
+        {
+          "path": "results/grip500-whole-grip/NEXT_PACKAGE.md",
+          "sha256": "cec8b3c81a7c03d972d0728588dc0982f93ef5774a28112edd77eb726446be7f"
+        },
+        {
+          "path": "results/grip500-whole-grip/FINAL_STATE.json",
+          "sha256": "b5cb1c05553f059b0662e2d3f835d494b9f3c93009ac484e89d019774c844797"
+        }
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "prediction": "Whole static hand/pole pose can be recovered using preset-fist seating or first-contact closure.",
+      "observation": "Seven actual trials yielded no superior usable whole grip;493contact improved but form and palm contact fail.",
+      "response": "Stop both implemented methods; preserve482and one unused slot. Changed form/weight diagnosis proposed.",
+      "result": "unresolved"
+    }
+  ],
+  "adjacent_regressions": "Rejected derivative collisions, open wrap and palm gap. Original source and accepted motion files verified unchanged. No moving claim.",
+  "stopping_reason": "Nine of ten500slots used485..493:485source recovery,491planning repair, seven native trials. No better usable whole grip retained.482remains prior unqualified control. Preset fist seating and one-way first-contact closure both stopped;493reduces collisions but fails wrap/palm gap and actual images.494remains unused, no new authority or silent refund. No provider calls/spend/upload/motion integration."
+}

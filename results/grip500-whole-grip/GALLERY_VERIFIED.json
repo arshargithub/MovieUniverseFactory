@@ -1,0 +1,39 @@
+{
+  "status": "DISPLAY_VERIFIED_NOT_ART_ACCEPTANCE",
+  "url": "http://127.0.0.1:8784/?refresh=500",
+  "checks": [
+    {
+      "source": ".runtime/factory-native/grip499-c482-thumb/frame.png",
+      "sha256_matches": true
+    },
+    {
+      "source": ".runtime/factory-native/grip500-c493-gripTarget/UNQUALIFIED-grip482_thumb_over.png",
+      "sha256_matches": true
+    },
+    {
+      "source": ".runtime/factory-native/grip499-c482-axial/frame.png",
+      "sha256_matches": true
+    },
+    {
+      "source": ".runtime/factory-native/grip500-c493-gripTarget/UNQUALIFIED-grip481_axial.png",
+      "sha256_matches": true
+    },
+    {
+      "source": ".runtime/factory-native/grip499-c482-shotClose/frame.png",
+      "sha256_matches": true
+    },
+    {
+      "source": ".runtime/factory-native/grip499-c482-shotMedium/frame.png",
+      "sha256_matches": true
+    },
+    {
+      "source": "results/review487-acceptance-set/sources/artist-grip.jpg",
+      "sha256_matches": true
+    },
+    {
+      "source": "results/review487-acceptance-set/sources/lincoln-grip.jpg",
+      "sha256_matches": true
+    }
+  ],
+  "observed": "Host HTTP200. IABtab9loaded. Clicked latest rejected thumb/index; screenshot shows actual render and REJECTED label. Contextual images are explicitly retained482, not new500."
+}

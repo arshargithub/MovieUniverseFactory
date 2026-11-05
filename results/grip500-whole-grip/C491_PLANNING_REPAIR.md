@@ -1,0 +1,1 @@
+Pre-dispatch semantic correction: chosen491method is contact-led closure, but a copied efficient-quality challenge still described the abandoned empty-fist-first method. Replan strategy/challenge; no491native candidate exists. Preserve history and count the repair within500grant.

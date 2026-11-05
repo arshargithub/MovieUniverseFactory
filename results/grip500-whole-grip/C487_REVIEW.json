@@ -1,0 +1,36 @@
+{
+  "status": "FAIL",
+  "artistic_acceptance": false,
+  "observation": "# Cycle487 \u2014 rejected boundary-limited shaft seat\nActual palmar, dorsal and axial views inspected. The shaft is closer to the grasp but visibly cuts through upper finger/thenar skin; it does not qualify. Numeric maximum skin penetration9.598mm, primarily palm, with all four fingers also intersecting. Worst point is not a small tolerance issue. Placement hits inherited palm-domain boundary exactly-14mm; actual loop minimum7.27mm versus radius10mm also fails required enclosure margins. Pose remains the same compact native fist; thumb remains naturally folded rather than erect, but contact cannot pass.\nApplied two-experiment reassessment:486outside-fist selection exposed missing loop constraint;487applies it but truncates the search at an old pose-dependent domain. Keep the coherent hand shape as diagnostic hypothesis, expand the bounded shaft-seating search toward the untested interior cavity only, retain unchanged actual skin/loop criteria. No blind finger-angle optimizer, anatomy surgery or threshold weakening. If expanded domain still fails, inspect whether the full fist simply lacks a skin cavity and adjust a coherent flexion parameter, not unrelated parts. No retained saved candidate or artistic progress proof yet. Remaining views are automatic failed evidence, not claimed inspected here.\n",
+  "evidence": {
+    "metrics": {
+      "path": ".runtime/factory-native/grip500-c487-gripTarget/power482.json",
+      "sha256": "c361411a2b9b334a1369b58cac3971ccf24c4fb8359fdf0e428ad86cfddba4f0"
+    },
+    "axial": {
+      "path": ".runtime/factory-native/grip500-c487-gripTarget/UNQUALIFIED-grip481_axial.png",
+      "sha256": "fe1732157c998c4d13493a38d0dfc28d57ea84fa9a682a7077c327becdf2c4c7"
+    },
+    "palmar": {
+      "path": ".runtime/factory-native/grip500-c487-gripTarget/UNQUALIFIED-grip481_palmar.png",
+      "sha256": "c5100c5ca01e94aa1500bd00b51c0ac92825c63c24a85cd115ca4bfae153f5c9"
+    },
+    "dorsal": {
+      "path": ".runtime/factory-native/grip500-c487-gripTarget/UNQUALIFIED-grip481_dorsal.png",
+      "sha256": "1b317cb8eb0eec05576202770ff2048ee22c12e881c9da5052acaf48e046e95d"
+    },
+    "thumb": {
+      "path": ".runtime/factory-native/grip500-c487-gripTarget/UNQUALIFIED-grip482_thumb_over.png",
+      "sha256": "12f673b73c50c30685f62dada227652df5a0ee4bb99af8f9ed5f85c6af1a2d4c"
+    },
+    "shotClose": {
+      "path": ".runtime/factory-native/grip500-c487-gripTarget/UNQUALIFIED-grip495_shot_close.png",
+      "sha256": "7611efa6e5b0b4d3027fdc6ecb557e044d2979f1972ea332c38ae25548407650"
+    },
+    "shotMedium": {
+      "path": ".runtime/factory-native/grip500-c487-gripTarget/UNQUALIFIED-grip495_shot_medium.png",
+      "sha256": "85b6baf28f1dd5faf2c1bb301d3e4595a6c6e9aba6644b67b8693dab05f8f70e"
+    }
+  },
+  "not_run_views": []
+}

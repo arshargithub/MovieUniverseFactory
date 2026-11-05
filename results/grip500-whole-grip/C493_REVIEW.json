@@ -1,0 +1,25 @@
+{
+  "status": "FAIL",
+  "artistic_acceptance": false,
+  "observation": "493 FAIL. Inspected thumb-over and shaft-axis native renders. Downstream collision checking reduced shaft penetration to1.274mm, but palm remains9.438mmaway (limit6mm) and projected enclosure deficit4.428mm. Fingers remain unevenly extended around the far side, middle/index relation is awkward and the hand does not read as a compact power grip. Axial view exposes incomplete wrap. No saved/retained production candidate, no new whole-grip visible improvement versus482. The first-contact method prevents more collisions but does not model sliding/rolling contact or coordinate adjacent joints into the required anatomical pose. This is a limitation of this implemented method, not proof no native hand can work. Two contact-led tests now failed. Stop preset-fist seating and this one-way first-contact closure family; do not spend494on an unsupported variant. Preserve482and accepted motion. One slot remains unspent.\n",
+  "evidence": {
+    "metrics": {
+      "path": ".runtime/factory-native/grip500-c493-gripTarget/power482.json",
+      "sha256": "3ae7e9d0dea72a7a9637d40fe1230e843657306d0210e16be39545d129cd0833"
+    },
+    "axial": {
+      "path": ".runtime/factory-native/grip500-c493-gripTarget/UNQUALIFIED-grip481_axial.png",
+      "sha256": "e1835edb2047466e7f2b15419468fe9901b6a3d3f476af8ad3845f6faccb2bf1"
+    },
+    "thumb": {
+      "path": ".runtime/factory-native/grip500-c493-gripTarget/UNQUALIFIED-grip482_thumb_over.png",
+      "sha256": "15fc801ee7edd767dcfa07472d1d3fe4be703bada0ca6141025e1934c5879c57"
+    }
+  },
+  "not_run_views": [
+    "palmar",
+    "dorsal",
+    "shotClose",
+    "shotMedium"
+  ]
+}
