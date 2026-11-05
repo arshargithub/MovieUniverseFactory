@@ -11,6 +11,7 @@ SOURCE_SHA='35780644604b2203a304851f51aea226afe25788fd24b2a0fe532094d7be8b34'
 SOURCE_GUARD='GRIP482_SOURCE';SOURCE_DEFINITION=dict(source_valid=0)
 GUARD='GRIP482_PRESERVATION';DEFINITION=dict(pose=1e-5,frozen=1e-5,horse=0,reins=1e-5,pole_binding=1e-5,segments=1e-5,wrist_position=1e-5,wrist_rotation=1.4)
 QUALITY='GRIP482_CONTACT';QUALITY_DEFINITION=dict(wrist_bend=.65,palm_contact_gap=.006,shaft_penetration=.003,finger_surface_gap=.004,index_gap=.006,thumb_distal_pad_gap=.006,bone_overlap=0,backward_curl=0,erect_thumb=0,index_below_pinky=0,hand_horse_penetration=0,enclosure_deficit=0)
+SHAFT_RADIUS498=.010
 ANCHOR=276
 FRAMES=tuple(range(252,392))
 def shaft_radial_fit(points,centre,axis,radius):
@@ -144,11 +145,11 @@ def run(bpy,out,e):
   rig['power482_origin']=SOURCE_SHA;fail.atomic_json(out/'power482.json',dict(context=ctx,phase='inspect',source_per_digit_penetration=source_penetration,radius=radius,axis=list(axis),centre=list(centre),body_modifiers=[dict(type=m.type,preserve_volume=getattr(m,'use_deform_preserve_volume',None)) for m in body.modifiers],roots={str(k):list(v) for k,v in roots.items()},lengths=lengths,native_palmar_calibration=cal,native_dirs={str(k):list(v) for k,v in native_dirs.items()},curl_axes={str(k):list(v) for k,v in curlaxes.items()},palm_world=list((M.to_3x3()@W.to_3x3()@palm).normalized()),source='Actual435hand and physical-grip target; no new pose.'));return dict(report='power482.json')
  shaft_fit=None
  if e['phase']=='enclosing495':
-  old_radius=radius;resize_curve_shaft(shaft,old_radius,.012);bpy.context.view_layer.update();ev=shaft.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh()
+  old_radius=radius;resize_curve_shaft(shaft,old_radius,SHAFT_RADIUS498);bpy.context.view_layer.update();ev=shaft.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh()
   try:sv=np.asarray([list(ev.matrix_world@v.co) for v in me.vertices])
   finally:ev.to_mesh_clear()
   d=sv-np.asarray(centre);radius=float(np.median(np.linalg.norm(d-np.outer(d@az,az),axis=1)))
-  if abs(radius-.012)>1e-5:raise ValueError('GRIP495_ACTUAL_SHAFT_RADIUS')
+  if abs(radius-SHAFT_RADIUS498)>1e-5:raise ValueError('GRIP495_ACTUAL_SHAFT_RADIUS')
   shaft_fit=dict(original_radius_m=old_radius,actual_radius_m=radius,scope='Local shaft fit control; spear length, tip and accepted actor anatomy unchanged. Flag remains stale.')
  source_pole=old[ANCHOR]['pole'].copy();source_centre=centre.copy();source_axis=axis.copy();axis=Vector((0,0,1));az=np.asarray(axis)
  helper=load('nihang_joint481');wp=(M.to_3x3()@W.to_3x3()@palm).normalized();wanted,result,trials=helper.solve(bpy,load('nihang_grip_fk482'),rig,B,M,base,changed,roots,lengths,native_dirs,curlaxes,wp,axis,centre,radius,skin,progress=lambda row:fail.atomic_json(out/'joint-progress481.json',dict(context=ctx,phase='FIT_UNBAKED',**row)),native_thumb_rest=e['phase'] in {'native_thumb494','enclosing495'},enclosing495=e['phase']=='enclosing495')
@@ -198,7 +199,8 @@ def run(bpy,out,e):
    margins.extend(load('nihang_joint481').enclosure_margins(pp,centre,axis).tolist())
   post['enclosure_deficit']=max(0.,.001-min(margins));result['enclosure495']=dict(minimum_margin=min(margins),margins=margins,scope='Necessary projected enclosure only; actual skin and visual checks remain required.')
  actual_thumb=[list(M@rig.pose.bones[f'finger1-{j}.L'].head) for j in range(1,4)]+[list(tip)]
- post['thumb_distal_pad_gap']=h.gap(load('nihang_joint481').terminal_thumb_pad(ss['thumbtip'],actual_thumb),ss['index'])
+ pad_normal=np.asarray((M.to_3x3()@rig.pose.bones['finger1-3.L'].matrix.to_3x3().col[2]).normalized())*result.get('thumb_pad_native_sign',1)
+ post['thumb_distal_pad_gap']=h.gap(load('nihang_joint481').terminal_thumb_pad(ss['thumbtip'],actual_thumb,pad_normal if e['phase']=='enclosing495' else None),ss['index'])
  if e['phase'] in {'native_thumb494','enclosing495'}:post['erect_thumb']=load('nihang_joint481').thumb_gesture_veto(actual_thumb,axis)
  from mathutils.bvhtree import BVHTree
  clearance=[]
@@ -219,8 +221,11 @@ def run(bpy,out,e):
  if any(v['value']>v['threshold'] for v in vals.values()):raise ValueError('GRIP482_PRESERVATION')
  qm={k:dict(value=v,threshold=QUALITY_DEFINITION[k],frame=ANCHOR,entity=k,expected=QUALITY_DEFINITION[k],actual=v,space='World contact metres or native-calibrated bend sign') for k,v in result['quality'].items()};rig['power482_static']=1
  if any(v['value']>v['threshold'] for v in qm.values()):
-  for view in ['grip481_palmar','grip481_dorsal','grip481_axial']+(['grip495_shot_close','grip495_shot_medium'] if e['phase']=='enclosing495' else []):
+  for view in ['grip481_palmar','grip481_dorsal','grip481_axial','grip482_thumb_over']+(['grip495_shot_close','grip495_shot_medium'] if e['phase']=='enclosing495' else []):
+   old_lights={o.name for o in bpy.data.objects if o.type=='LIGHT'}
    cam=load('nihang_control').diagnostic_camera(bpy,view);scene.camera=cam;scene.render.engine='BLENDER_EEVEE';scene.render.resolution_x=scene.render.resolution_y=768;scene.render.resolution_percentage=100;scene.render.filepath=str(out/('UNQUALIFIED-'+view+'.png'));bpy.ops.render.render(write_still=True);bpy.data.objects.remove(cam,do_unlink=True)
+   for ob in list(bpy.data.objects):
+    if ob.type=='LIGHT' and ob.name not in old_lights:bpy.data.objects.remove(ob,do_unlink=True)
  fail.write_guard(out,ctx,QUALITY,'actual_mesh_contact',qm,checkpoint=checkpoint_binding)
  if any(v['value']>v['threshold'] for v in qm.values()):raise ValueError('GRIP482_CONTACT')
  return dict(report='power482.json')

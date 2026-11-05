@@ -28,13 +28,14 @@ def test_shot_sightline_views_are_static_and_closed():
         with pytest.raises(ValueError):camera.validate(dict(q,frame=333,frames=[333]))
         with pytest.raises(ValueError):camera.source_form_use(276,dict(q,view='production'))
 
-def test_closed_shaft_fit_changes_radius_not_length_or_axis():
+@pytest.mark.parametrize("radius",[.010,.012,.018])
+def test_closed_shaft_fit_changes_radius_not_length_or_axis(radius):
     from movie_factory.adapters.blender.nihang_grip_fk482 import shaft_radial_fit
     a=np.array([1.,2.,3.]);a/=np.linalg.norm(a);x=np.cross(a,[1.,0,0]);x/=np.linalg.norm(x);y=np.cross(a,x);c=np.array([7.,-29.,5.])
     pts=np.array([c+a*z+.018*(np.cos(t)*x+np.sin(t)*y) for z in [-1.,1.] for t in np.linspace(0,2*np.pi,24,endpoint=False)])
-    p=shaft_radial_fit(pts,c,a,.012);d=p-c;rad=d-np.outer(d@a,a)
+    p=shaft_radial_fit(pts,c,a,radius);d=p-c;rad=d-np.outer(d@a,a)
     assert np.allclose(d@a,(pts-c)@a)
-    assert np.allclose(np.linalg.norm(rad,axis=1),.012)
+    assert np.allclose(np.linalg.norm(rad,axis=1),radius)
     assert np.allclose(p.mean(0),c)
 
 def test_native_curve_shaft_uses_bevel_not_mesh_vertices():
@@ -50,3 +51,21 @@ def test_native_curve_shaft_uses_bevel_not_mesh_vertices():
     assert shaft.data is not source
     assert shaft.data.bevel_depth==.012 and source.bevel_depth==.018
     assert shaft.data.splines==source.splines
+
+
+def test_native_spread_is_not_zero_adduction():
+    from movie_factory.adapters.blender.nihang_joint481 import native_adduction_degrees
+    a=np.radians(17.);R=np.array([[np.cos(a),-np.sin(a),0],[np.sin(a),np.cos(a),0],[0,0,1]])
+    assert native_adduction_degrees(R,[0,1,0])==pytest.approx(-17.)
+    assert native_adduction_degrees(np.eye(3),[0,1,0])==pytest.approx(0.)
+    with pytest.raises(ValueError,match='AXIS'):native_adduction_degrees(np.eye(3),[0,0,1])
+
+
+def test_thumb_nail_side_cannot_satisfy_palmar_contact():
+    from movie_factory.adapters.blender.nihang_joint481 import terminal_thumb_pad
+    from movie_factory.adapters.blender.nihang_grip479 import gap
+    path=np.array([[0,0,0],[0,0,0],[0,0,0],[.04,0,0]])
+    points=np.array([[x,y,0] for x in [.03,.035,.04] for y in [-.008,.008]])
+    target=np.array([[.035,.008,0]])
+    assert gap(terminal_thumb_pad(points,path),target)==0
+    assert gap(terminal_thumb_pad(points,path,[0,-1,0]),target)>.006
