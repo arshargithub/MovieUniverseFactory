@@ -1,0 +1,7 @@
+# Index499 local diagnostic
+
+Existing478frame276and exact render-camera metadata permit a joint overlay without another Blender run. Native solver paths agree with baked pose to micrometre-scale transport tolerance. Overlay is analytical, not an edited candidate. MCP/PIP/DIP follow the visible bends; the visible tip matches the native distal tail in this view. There is no evidence here of an extra joint or a detached skin tip. This weakens (does not globally exclude) the wrong-pivot/skin-weight hypothesis.
+
+The index distal segment is too open relative to the grasp: it continues outward instead of returning toward the palm.478reduced local DIP from46.19to40degrees, an unhelpful direction despite retained contact. Current actual PIP/DIP segment turns73.61/46.66degrees are geometry, not reference-measured anatomical targets. A pure rigid-segment diagnostic predicts adding20degrees at DIP reduces segment-to-shaft radius from20.08to15.28mm; adding30reaches12.17mm and risks skin penetration. Use20as a first local test, not a global clamp or guaranteed success. Actual skin checks and all images retain veto.
+
+First native480: exact478control replay except index DIP local40to60; no optimizer, no shaft/palm/other-finger or thumb refit. Inspect thumb-over and palm/axial then shot views, same references. If too tight, use a smaller bracket; if no shape benefit, inspect index roll/skin before any further bend changes. No rest mesh/weight surgery justified yet. Motion/drop/hoist and flag integration remain excluded.

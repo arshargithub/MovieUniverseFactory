@@ -1,0 +1,2 @@
+# Admission repair482
+The first prepare transaction rolled back at CONTEXT_SOURCE_BUDGET; subsequent stage correctly refused the unchanged481state. No native job or artistic cycle was spent. Existing grounded excerpts totaled47881bytes. Rewrote only the new method paragraph concisely, retaining current controls55/65, frozen domains,480/481failure rationale, proof and stop conditions. Detailed METHOD482 remains intact. No historical instruction was removed, no cap changed and no acceptance gate bypassed. Retry uses the same logical482.

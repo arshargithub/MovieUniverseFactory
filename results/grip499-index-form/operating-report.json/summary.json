@@ -1,0 +1,5537 @@
+{
+  "closed_episode_count": 15,
+  "consumption_per_outcome": {
+    "closed_episodes": {
+      "engineering_tokens": null,
+      "net_seconds": null
+    },
+    "closed_experiments": {
+      "engineering_tokens": null,
+      "net_seconds": null
+    },
+    "director_accepted_outputs": {
+      "engineering_tokens": null,
+      "net_seconds": null
+    },
+    "technically_successful_outputs": {
+      "engineering_tokens": null,
+      "net_seconds": null
+    }
+  },
+  "cost_scope": "Development investment; repeatable runtime cost remains in the campaign provider records.",
+  "engineering_usage": {
+    "account_allowance": {
+      "observations": [],
+      "scope": "account-wide; not experiment token attribution"
+    },
+    "actual_engineering_charge_usd": null,
+    "api_equivalent_estimate_usd": null,
+    "blocks": [],
+    "captured_tasks": [],
+    "category_coverage": {
+      "cache_write_input_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "cached_input_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "input_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "output_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "reasoning_output_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "total_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      }
+    },
+    "exact_attributable_tokens": null,
+    "expected_tasks": [
+      "sikh335-supporting-appearance"
+    ],
+    "missing_tasks": [
+      "sikh335-supporting-appearance"
+    ],
+    "observed_tokens": {
+      "cache_write_input_tokens": null,
+      "cached_input_tokens": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_output_tokens": null,
+      "total_tokens": null
+    },
+    "status": "UNKNOWN",
+    "subscription": {
+      "allocation_usd": null,
+      "treatment": "shared fixed overhead"
+    },
+    "token_definitions": {
+      "cache_write_input_tokens": "Retained as reported; not added to total.",
+      "cached_input_tokens": "Subset of input; do not add to total.",
+      "input_tokens": "Reported input total; cached input is a subset.",
+      "output_tokens": "Reported output total; reasoning output is a subset.",
+      "reasoning_output_tokens": "Subset of output; do not add to total.",
+      "total_tokens": "Reported total; input plus output, without subset double counting."
+    },
+    "uncertainties": [
+      "capture_completeness_not_established",
+      "missing_linked_tasks"
+    ],
+    "window_end": "2026-11-05T22:13:24.143208+00:00",
+    "window_start": "2026-10-29T21:10:57.130883+00:00"
+  },
+  "episodes": [
+    {
+      "assistant_active_union_seconds": 7099.6679100990295,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 7135.5677371025085,
+      "coverage_fraction": 0.9949688898870916,
+      "disposition": "YELLOW",
+      "episode_id": "camera424",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "shot424-c317-source",
+          "job_kind": "native",
+          "monotonic_seconds": 0.6808649590238929,
+          "outcome": "FAILED",
+          "utc_seconds": 2.0680651664733887
+        },
+        {
+          "job_id": "shot424-c318-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.572189041413367,
+          "outcome": "PASSED",
+          "utc_seconds": 5.747565984725952
+        },
+        {
+          "job_id": "shot424-c318-approach-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.3903193748556077,
+          "outcome": "PASSED",
+          "utc_seconds": 5.539176940917969
+        },
+        {
+          "job_id": "shot424-c318-approach-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 2.368327292148024,
+          "outcome": "FAILED",
+          "utc_seconds": 3.7292320728302
+        },
+        {
+          "job_id": "shot424-c319-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.309371457900852,
+          "outcome": "PASSED",
+          "utc_seconds": 5.468003988265991
+        },
+        {
+          "job_id": "shot424-c319-approach-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.2100652498193085,
+          "outcome": "PASSED",
+          "utc_seconds": 5.385512828826904
+        },
+        {
+          "job_id": "shot424-c319-approach-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 41.345445584040135,
+          "outcome": "PASSED",
+          "utc_seconds": 43.991678953170776
+        },
+        {
+          "job_id": "shot424-c319-bridge-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.8458071663044393,
+          "outcome": "PASSED",
+          "utc_seconds": 4.908346891403198
+        },
+        {
+          "job_id": "shot424-c319-bridge-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 36.071446541231126,
+          "outcome": "PASSED",
+          "utc_seconds": 38.696171045303345
+        },
+        {
+          "job_id": "shot424-c319-leader-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.841651333961636,
+          "outcome": "PASSED",
+          "utc_seconds": 4.901288986206055
+        },
+        {
+          "job_id": "shot424-c319-leader-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 31.195287624839693,
+          "outcome": "PASSED",
+          "utc_seconds": 33.823853969573975
+        },
+        {
+          "job_id": "shot424-c320-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.93382762465626,
+          "outcome": "PASSED",
+          "utc_seconds": 5.035584926605225
+        },
+        {
+          "job_id": "shot424-c320-leader-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.8205440840683877,
+          "outcome": "PASSED",
+          "utc_seconds": 4.891615867614746
+        },
+        {
+          "job_id": "shot424-c320-leader-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 61.29145241715014,
+          "outcome": "PASSED",
+          "utc_seconds": 64.2991828918457
+        },
+        {
+          "job_id": "shot424-c321-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.3989072502590716,
+          "outcome": "PASSED",
+          "utc_seconds": 5.607416152954102
+        },
+        {
+          "job_id": "shot424-c321-leader-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.753472125157714,
+          "outcome": "PASSED",
+          "utc_seconds": 4.9665350914001465
+        },
+        {
+          "job_id": "shot424-c321-leader-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 62.55394187476486,
+          "outcome": "PASSED",
+          "utc_seconds": 65.325838804245
+        },
+        {
+          "job_id": "shot424-c322-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.333931166213006,
+          "outcome": "PASSED",
+          "utc_seconds": 5.535384893417358
+        },
+        {
+          "job_id": "shot424-c322-leader-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.8997932500205934,
+          "outcome": "PASSED",
+          "utc_seconds": 5.145177125930786
+        },
+        {
+          "job_id": "shot424-c322-leader-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 65.37439616722986,
+          "outcome": "PASSED",
+          "utc_seconds": 68.2225730419159
+        },
+        {
+          "job_id": "shot424-c323-source",
+          "job_kind": "native",
+          "monotonic_seconds": 4.936514083761722,
+          "outcome": "PASSED",
+          "utc_seconds": 7.147554874420166
+        },
+        {
+          "job_id": "shot424-c323-leader-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.94392895931378,
+          "outcome": "PASSED",
+          "utc_seconds": 5.145005941390991
+        },
+        {
+          "job_id": "shot424-c323-leader-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 77.52456962503493,
+          "outcome": "PASSED",
+          "utc_seconds": 80.44443202018738
+        },
+        {
+          "job_id": "shot424-c323-leader-finish-294",
+          "job_kind": "native",
+          "monotonic_seconds": 461.5406253328547,
+          "outcome": "PASSED",
+          "utc_seconds": 465.0538260936737
+        },
+        {
+          "job_id": "shot424-c323-leader-finish-309",
+          "job_kind": "native",
+          "monotonic_seconds": 530.2654982497916,
+          "outcome": "PASSED",
+          "utc_seconds": 534.9264800548553
+        },
+        {
+          "job_id": "shot424-c323-leader-finish-324",
+          "job_kind": "native",
+          "monotonic_seconds": 382.04034991702065,
+          "outcome": "PASSED",
+          "utc_seconds": 385.9167809486389
+        },
+        {
+          "job_id": "shot424-c323-leader-finish-339",
+          "job_kind": "native",
+          "monotonic_seconds": 330.866018707864,
+          "outcome": "PASSED",
+          "utc_seconds": 334.21265482902527
+        },
+        {
+          "job_id": "shot424-c323-leader-finish-354",
+          "job_kind": "native",
+          "monotonic_seconds": 280.23040824988857,
+          "outcome": "PASSED",
+          "utc_seconds": 283.09423899650574
+        },
+        {
+          "job_id": "shot424-c323-approach-source",
+          "job_kind": "native",
+          "monotonic_seconds": 4.027729582972825,
+          "outcome": "PASSED",
+          "utc_seconds": 6.240607023239136
+        },
+        {
+          "job_id": "shot424-c323-approach-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 84.60483562480658,
+          "outcome": "PASSED",
+          "utc_seconds": 87.40325117111206
+        },
+        {
+          "job_id": "shot424-c323-approach-finish-84",
+          "job_kind": "native",
+          "monotonic_seconds": 410.99636379117146,
+          "outcome": "PASSED",
+          "utc_seconds": 414.0102961063385
+        },
+        {
+          "job_id": "shot424-c323-approach-finish-99",
+          "job_kind": "native",
+          "monotonic_seconds": 294.025193749927,
+          "outcome": "PASSED",
+          "utc_seconds": 296.8966281414032
+        },
+        {
+          "job_id": "shot424-c323-bridge-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.499709874857217,
+          "outcome": "PASSED",
+          "utc_seconds": 5.733066082000732
+        },
+        {
+          "job_id": "shot424-c323-bridge-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 83.58717162488028,
+          "outcome": "PASSED",
+          "utc_seconds": 86.44962096214294
+        },
+        {
+          "job_id": "shot424-c323-bridge-finish-276",
+          "job_kind": "native",
+          "monotonic_seconds": 396.4743173751049,
+          "outcome": "PASSED",
+          "utc_seconds": 399.3675231933594
+        },
+        {
+          "job_id": "shot424-c323-bridge-finish-291",
+          "job_kind": "native",
+          "monotonic_seconds": 114.89126808289438,
+          "outcome": "PASSED",
+          "utc_seconds": 117.60524106025696
+        },
+        {
+          "job_id": "shot424-encode-0",
+          "job_kind": "local_encode_or_decode",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 25.293915033340454
+        },
+        {
+          "job_id": "shot424-encode-1",
+          "job_kind": "local_encode_or_decode",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 0.4766509532928467
+        },
+        {
+          "job_id": "shot424-encode-2",
+          "job_kind": "local_encode_or_decode",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 0.8724298477172852
+        },
+        {
+          "job_id": "shot424-encode-3",
+          "job_kind": "local_encode_or_decode",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 0.8494160175323486
+        },
+        {
+          "job_id": "shot424-encode-4",
+          "job_kind": "local_encode_or_decode",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 2.13411283493042
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": 3800.6455444172025,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "shot424-c317-source",
+          "job_kind": "native",
+          "monotonic_seconds": 0.6808649590238929,
+          "outcome": "FAILED",
+          "utc_seconds": 2.0680651664733887
+        },
+        {
+          "job_id": "shot424-c318-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.572189041413367,
+          "outcome": "PASSED",
+          "utc_seconds": 5.747565984725952
+        },
+        {
+          "job_id": "shot424-c318-approach-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.3903193748556077,
+          "outcome": "PASSED",
+          "utc_seconds": 5.539176940917969
+        },
+        {
+          "job_id": "shot424-c318-approach-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 2.368327292148024,
+          "outcome": "FAILED",
+          "utc_seconds": 3.7292320728302
+        },
+        {
+          "job_id": "shot424-c319-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.309371457900852,
+          "outcome": "PASSED",
+          "utc_seconds": 5.468003988265991
+        },
+        {
+          "job_id": "shot424-c319-approach-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.2100652498193085,
+          "outcome": "PASSED",
+          "utc_seconds": 5.385512828826904
+        },
+        {
+          "job_id": "shot424-c319-approach-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 41.345445584040135,
+          "outcome": "PASSED",
+          "utc_seconds": 43.991678953170776
+        },
+        {
+          "job_id": "shot424-c319-bridge-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.8458071663044393,
+          "outcome": "PASSED",
+          "utc_seconds": 4.908346891403198
+        },
+        {
+          "job_id": "shot424-c319-bridge-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 36.071446541231126,
+          "outcome": "PASSED",
+          "utc_seconds": 38.696171045303345
+        },
+        {
+          "job_id": "shot424-c319-leader-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.841651333961636,
+          "outcome": "PASSED",
+          "utc_seconds": 4.901288986206055
+        },
+        {
+          "job_id": "shot424-c319-leader-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 31.195287624839693,
+          "outcome": "PASSED",
+          "utc_seconds": 33.823853969573975
+        },
+        {
+          "job_id": "shot424-c320-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.93382762465626,
+          "outcome": "PASSED",
+          "utc_seconds": 5.035584926605225
+        },
+        {
+          "job_id": "shot424-c320-leader-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.8205440840683877,
+          "outcome": "PASSED",
+          "utc_seconds": 4.891615867614746
+        },
+        {
+          "job_id": "shot424-c320-leader-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 61.29145241715014,
+          "outcome": "PASSED",
+          "utc_seconds": 64.2991828918457
+        },
+        {
+          "job_id": "shot424-c321-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.3989072502590716,
+          "outcome": "PASSED",
+          "utc_seconds": 5.607416152954102
+        },
+        {
+          "job_id": "shot424-c321-leader-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.753472125157714,
+          "outcome": "PASSED",
+          "utc_seconds": 4.9665350914001465
+        },
+        {
+          "job_id": "shot424-c321-leader-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 62.55394187476486,
+          "outcome": "PASSED",
+          "utc_seconds": 65.325838804245
+        },
+        {
+          "job_id": "shot424-c322-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.333931166213006,
+          "outcome": "PASSED",
+          "utc_seconds": 5.535384893417358
+        },
+        {
+          "job_id": "shot424-c322-leader-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.8997932500205934,
+          "outcome": "PASSED",
+          "utc_seconds": 5.145177125930786
+        },
+        {
+          "job_id": "shot424-c322-leader-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 65.37439616722986,
+          "outcome": "PASSED",
+          "utc_seconds": 68.2225730419159
+        },
+        {
+          "job_id": "shot424-c323-source",
+          "job_kind": "native",
+          "monotonic_seconds": 4.936514083761722,
+          "outcome": "PASSED",
+          "utc_seconds": 7.147554874420166
+        },
+        {
+          "job_id": "shot424-c323-leader-source",
+          "job_kind": "native",
+          "monotonic_seconds": 2.94392895931378,
+          "outcome": "PASSED",
+          "utc_seconds": 5.145005941390991
+        },
+        {
+          "job_id": "shot424-c323-leader-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 77.52456962503493,
+          "outcome": "PASSED",
+          "utc_seconds": 80.44443202018738
+        },
+        {
+          "job_id": "shot424-c323-leader-finish-294",
+          "job_kind": "native",
+          "monotonic_seconds": 461.5406253328547,
+          "outcome": "PASSED",
+          "utc_seconds": 465.0538260936737
+        },
+        {
+          "job_id": "shot424-c323-leader-finish-309",
+          "job_kind": "native",
+          "monotonic_seconds": 530.2654982497916,
+          "outcome": "PASSED",
+          "utc_seconds": 534.9264800548553
+        },
+        {
+          "job_id": "shot424-c323-leader-finish-324",
+          "job_kind": "native",
+          "monotonic_seconds": 382.04034991702065,
+          "outcome": "PASSED",
+          "utc_seconds": 385.9167809486389
+        },
+        {
+          "job_id": "shot424-c323-leader-finish-339",
+          "job_kind": "native",
+          "monotonic_seconds": 330.866018707864,
+          "outcome": "PASSED",
+          "utc_seconds": 334.21265482902527
+        },
+        {
+          "job_id": "shot424-c323-leader-finish-354",
+          "job_kind": "native",
+          "monotonic_seconds": 280.23040824988857,
+          "outcome": "PASSED",
+          "utc_seconds": 283.09423899650574
+        },
+        {
+          "job_id": "shot424-c323-approach-source",
+          "job_kind": "native",
+          "monotonic_seconds": 4.027729582972825,
+          "outcome": "PASSED",
+          "utc_seconds": 6.240607023239136
+        },
+        {
+          "job_id": "shot424-c323-approach-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 84.60483562480658,
+          "outcome": "PASSED",
+          "utc_seconds": 87.40325117111206
+        },
+        {
+          "job_id": "shot424-c323-approach-finish-84",
+          "job_kind": "native",
+          "monotonic_seconds": 410.99636379117146,
+          "outcome": "PASSED",
+          "utc_seconds": 414.0102961063385
+        },
+        {
+          "job_id": "shot424-c323-approach-finish-99",
+          "job_kind": "native",
+          "monotonic_seconds": 294.025193749927,
+          "outcome": "PASSED",
+          "utc_seconds": 296.8966281414032
+        },
+        {
+          "job_id": "shot424-c323-bridge-source",
+          "job_kind": "native",
+          "monotonic_seconds": 3.499709874857217,
+          "outcome": "PASSED",
+          "utc_seconds": 5.733066082000732
+        },
+        {
+          "job_id": "shot424-c323-bridge-proof",
+          "job_kind": "native",
+          "monotonic_seconds": 83.58717162488028,
+          "outcome": "PASSED",
+          "utc_seconds": 86.44962096214294
+        },
+        {
+          "job_id": "shot424-c323-bridge-finish-276",
+          "job_kind": "native",
+          "monotonic_seconds": 396.4743173751049,
+          "outcome": "PASSED",
+          "utc_seconds": 399.3675231933594
+        },
+        {
+          "job_id": "shot424-c323-bridge-finish-291",
+          "job_kind": "native",
+          "monotonic_seconds": 114.89126808289438,
+          "outcome": "PASSED",
+          "utc_seconds": 117.60524106025696
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "clock_discontinuity",
+        "missing_job_monotonic_clock",
+        "unexplained_gap"
+      ],
+      "unknown_gap_seconds": 35.899827003479004
+    },
+    {
+      "assistant_active_union_seconds": 38333.60639882088,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 38333.73362207413,
+      "coverage_fraction": 0.9999966811671802,
+      "disposition": "YELLOW",
+      "episode_id": "camera425",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "shot425-c324-source",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 6.027440071105957
+        },
+        {
+          "job_id": "shot425-c324-leader-proof",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 84.36409306526184
+        },
+        {
+          "job_id": "shot425-c324-leader-finish-294",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 220.71806383132935
+        },
+        {
+          "job_id": "shot425-c324-leader-finish-309",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 291.22094798088074
+        },
+        {
+          "job_id": "shot425-c324-leader-finish-324",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 293.3242039680481
+        },
+        {
+          "job_id": "shot425-c324-leader-finish-339",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 271.768150806427
+        },
+        {
+          "job_id": "shot425-c324-leader-finish-354",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 264.3214030265808
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "shot425-c324-source",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 6.027440071105957
+        },
+        {
+          "job_id": "shot425-c324-leader-proof",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 84.36409306526184
+        },
+        {
+          "job_id": "shot425-c324-leader-finish-294",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 220.71806383132935
+        },
+        {
+          "job_id": "shot425-c324-leader-finish-309",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 291.22094798088074
+        },
+        {
+          "job_id": "shot425-c324-leader-finish-324",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 293.3242039680481
+        },
+        {
+          "job_id": "shot425-c324-leader-finish-339",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 271.768150806427
+        },
+        {
+          "job_id": "shot425-c324-leader-finish-354",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 264.3214030265808
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "missing_job_monotonic_clock",
+        "unexplained_gap"
+      ],
+      "unknown_gap_seconds": 0.12722325325012207
+    },
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 8498.090049028397,
+      "coverage_fraction": 0.9999892460556891,
+      "disposition": "YELLOW",
+      "episode_id": "tail426",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "tail426-c327-inspect",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 28.07575511932373
+        },
+        {
+          "job_id": "tail426-c328-source",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 10.289422035217285
+        },
+        {
+          "job_id": "tail426-c328-tail-target",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 83.30834412574768
+        },
+        {
+          "job_id": "tail426-c328-tail-side",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 156.17542600631714
+        },
+        {
+          "job_id": "tail426-c328-tail-rear",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 159.0442509651184
+        },
+        {
+          "job_id": "tail426-c329-source",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 11.414785861968994
+        },
+        {
+          "job_id": "tail426-c329-tail-target",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 108.38498401641846
+        },
+        {
+          "job_id": "tail426-c329-tail-side",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 169.13773798942566
+        },
+        {
+          "job_id": "tail426-c329-tail-story",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 251.1591260433197
+        },
+        {
+          "job_id": "tail426-c329-tail-rear",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 186.58838295936584
+        },
+        {
+          "job_id": "tail426-c330-source",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 11.604537963867188
+        },
+        {
+          "job_id": "tail426-c330-tail-story",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 104.85924005508423
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-294",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 345.0938630104065
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-304",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 356.22038412094116
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-314",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 399.0494349002838
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-324",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 2185.5838208198547
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-334",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 307.5111360549927
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-344",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 301.25969314575195
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-354",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 310.807678937912
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-364",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 151.53403306007385
+        },
+        {
+          "job_id": "tail426-encode-0",
+          "job_kind": "encode",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 45.55975294113159
+        },
+        {
+          "job_id": "tail426-encode-1",
+          "job_kind": "encode",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 0.9003379344940186
+        },
+        {
+          "job_id": "tail426-encode-2",
+          "job_kind": "encode",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 1.4947278499603271
+        },
+        {
+          "job_id": "tail426-encode-3",
+          "job_kind": "encode",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 1.3513119220733643
+        },
+        {
+          "job_id": "tail426-encode-4",
+          "job_kind": "encode",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 3.062901020050049
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "tail426-c327-inspect",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 28.07575511932373
+        },
+        {
+          "job_id": "tail426-c328-source",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 10.289422035217285
+        },
+        {
+          "job_id": "tail426-c328-tail-target",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 83.30834412574768
+        },
+        {
+          "job_id": "tail426-c328-tail-side",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 156.17542600631714
+        },
+        {
+          "job_id": "tail426-c328-tail-rear",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 159.0442509651184
+        },
+        {
+          "job_id": "tail426-c329-source",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 11.414785861968994
+        },
+        {
+          "job_id": "tail426-c329-tail-target",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 108.38498401641846
+        },
+        {
+          "job_id": "tail426-c329-tail-side",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 169.13773798942566
+        },
+        {
+          "job_id": "tail426-c329-tail-story",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 251.1591260433197
+        },
+        {
+          "job_id": "tail426-c329-tail-rear",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 186.58838295936584
+        },
+        {
+          "job_id": "tail426-c330-source",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 11.604537963867188
+        },
+        {
+          "job_id": "tail426-c330-tail-story",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 104.85924005508423
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-294",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 345.0938630104065
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-304",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 356.22038412094116
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-314",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 399.0494349002838
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-324",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 2185.5838208198547
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-334",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 307.5111360549927
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-344",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 301.25969314575195
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-354",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 310.807678937912
+        },
+        {
+          "job_id": "tail426-c330-leader-finish-364",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "PASSED",
+          "utc_seconds": 151.53403306007385
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "clock_discontinuity_or_out_of_order_capture",
+        "event_outside_episode",
+        "missing_job_monotonic_clock",
+        "unexplained_gap"
+      ],
+      "unknown_gap_seconds": 0.09138798713684082
+    },
+    {
+      "assistant_active_union_seconds": 6375.824082136154,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": null,
+      "coverage_fraction": 0.9994159598133237,
+      "disposition": null,
+      "episode_id": "leader429",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "leader429-c350-target436",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": null,
+          "utc_seconds": 69.04063892364502
+        },
+        {
+          "job_id": "leader429-c353-target438",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": null,
+          "utc_seconds": 114.82722282409668
+        },
+        {
+          "job_id": "leader429-c355-target438",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": null,
+          "utc_seconds": 202.98011994361877
+        },
+        {
+          "job_id": "leader429-c355-target438-native",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": null,
+          "utc_seconds": 122.42420601844788
+        },
+        {
+          "job_id": "leader429-c355-contact438",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": null,
+          "utc_seconds": 72.50131893157959
+        }
+      ],
+      "lifecycle": "OPEN",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "leader429-c350-target436",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": null,
+          "utc_seconds": 69.04063892364502
+        },
+        {
+          "job_id": "leader429-c353-target438",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": null,
+          "utc_seconds": 114.82722282409668
+        },
+        {
+          "job_id": "leader429-c355-target438",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": null,
+          "utc_seconds": 202.98011994361877
+        },
+        {
+          "job_id": "leader429-c355-target438-native",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": null,
+          "utc_seconds": 122.42420601844788
+        },
+        {
+          "job_id": "leader429-c355-contact438",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": null,
+          "utc_seconds": 72.50131893157959
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 61411.576211214066,
+      "operational_proxies": {
+        "realization_strategy_assessment": 1
+      },
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "clock_discontinuity_or_out_of_order_capture",
+        "missing_interval_end",
+        "missing_job_monotonic_clock",
+        "missing_or_duplicate_lifecycle_boundary",
+        "unexplained_gap"
+      ],
+      "unknown_gap_seconds": 53.12837791442871
+    },
+    {
+      "assistant_active_union_seconds": 1008.9296870231628,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": null,
+      "coverage_fraction": 0.9999972266920872,
+      "disposition": "RED",
+      "episode_id": "hybrid446",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "hybrid446-close-one",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "succeeded",
+          "utc_seconds": 155.5718638896942
+        },
+        {
+          "job_id": "hybrid446-close-two",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "succeeded",
+          "utc_seconds": 78.28020000457764
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "hybrid446-close-one",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "succeeded",
+          "utc_seconds": 155.5718638896942
+        },
+        {
+          "job_id": "hybrid446-close-two",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "succeeded",
+          "utc_seconds": 78.28020000457764
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "missing_interval_end",
+        "missing_interval_start",
+        "missing_job_monotonic_clock",
+        "missing_or_duplicate_lifecycle_boundary",
+        "unexplained_gap"
+      ],
+      "unknown_gap_seconds": 0.0027980804443359375
+    },
+    {
+      "assistant_active_union_seconds": 842.6877040863037,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 842.6877040863037,
+      "coverage_fraction": 1.0,
+      "disposition": "YELLOW",
+      "episode_id": "image450",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "image450-one",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "succeeded",
+          "utc_seconds": 70.8734838962555
+        },
+        {
+          "job_id": "image450-two",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "succeeded",
+          "utc_seconds": 73.39305400848389
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "image450-one",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "succeeded",
+          "utc_seconds": 70.8734838962555
+        },
+        {
+          "job_id": "image450-two",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "succeeded",
+          "utc_seconds": 73.39305400848389
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {
+        "built_in_image_calibration451": 2
+      },
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "event_outside_episode",
+        "missing_interval_end",
+        "missing_job_monotonic_clock"
+      ],
+      "unknown_gap_seconds": 0
+    },
+    {
+      "assistant_active_union_seconds": 529.2292020320892,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 529.2292020320892,
+      "coverage_fraction": 1.0,
+      "disposition": "RED",
+      "episode_id": "image453",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "image453-provider",
+          "job_kind": "provider",
+          "monotonic_seconds": null,
+          "outcome": null,
+          "utc_seconds": 76.63635301589966
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": 0,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "missing_interval_end",
+        "missing_job_monotonic_clock"
+      ],
+      "unknown_gap_seconds": 0
+    },
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 12902.865210056305,
+      "coverage_fraction": 1.0,
+      "disposition": "YELLOW",
+      "episode_id": "native454",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "leader454-c367-r1-right_target441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 44.43807601928711
+        },
+        {
+          "job_id": "leader454-c367-r1-right_palm441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 15.108771085739136
+        },
+        {
+          "job_id": "leader454-c367-r1-right_dorsal441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 14.613386869430542
+        },
+        {
+          "job_id": "leader454-c367-r1-right_edge441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 14.336952924728394
+        },
+        {
+          "job_id": "leader454-c367-r1-right_contact441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 41.957399129867554
+        },
+        {
+          "job_id": "leader454-c367-r1-right_chain441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 40.61298108100891
+        },
+        {
+          "job_id": "leader454-c369-clearance-clearance454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.88159489631653
+        },
+        {
+          "job_id": "leader454-c369-clearance-reverse454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 41.02590990066528
+        },
+        {
+          "job_id": "leader454-c370-support-support454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 66.57999897003174
+        },
+        {
+          "job_id": "leader454-c370-support-palm454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 13.837814092636108
+        },
+        {
+          "job_id": "leader454-c370-support-dorsal454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 13.42116904258728
+        },
+        {
+          "job_id": "leader454-c370-support-edge454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 13.394890785217285
+        },
+        {
+          "job_id": "leader454-c370-support-contact454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 35.92068004608154
+        },
+        {
+          "job_id": "leader454-c370-support-reverse454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 37.28157305717468
+        },
+        {
+          "job_id": "leader454-c371-transfer-transfer454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 51.45844507217407
+        },
+        {
+          "job_id": "leader454-c371-transfer-moving_contact454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 169.33929300308228
+        },
+        {
+          "job_id": "leader454-c371-transfer-moving_edge454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.626384019851685
+        },
+        {
+          "job_id": "leader454-c371-transfer-moving_reverse454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 76.3328230381012
+        },
+        {
+          "job_id": "leader454-c371-transfer-phase454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 77.29873180389404
+        },
+        {
+          "job_id": "leader454-c372-preview-preview_source454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 13.236650943756104
+        },
+        {
+          "job_id": "leader454-c372-preview-preview454_0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 347.1479799747467
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview_source454r2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 14.954163074493408
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview454r2_probe",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 56.52038884162903
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview454r2_0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 358.37230491638184
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview454r2_1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 373.1423969268799
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview454r2_2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 377.9224181175232
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview454r2_3",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 300.3947911262512
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview454r2_4",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 241.80830192565918
+        },
+        {
+          "job_id": "leader454-c374-transition-transition454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 15.119297981262207
+        },
+        {
+          "job_id": "leader454-c375-repair-repair375",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 137.21050190925598
+        },
+        {
+          "job_id": "leader454-c375-repair-contact375",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 222.31517004966736
+        },
+        {
+          "job_id": "leader454-c375-repair-edge375",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 18.032015085220337
+        },
+        {
+          "job_id": "leader454-c375-repair-reverse375",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 84.9981598854065
+        },
+        {
+          "job_id": "leader454-c375-repair-phase375",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 53.43847298622131
+        },
+        {
+          "job_id": "leader454-c375-repair-probe375",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 58.083261013031006
+        },
+        {
+          "job_id": "leader454-c375-repair-preview375_0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 486.6317660808563
+        },
+        {
+          "job_id": "leader454-c375-repair-preview375_1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 529.1423840522766
+        },
+        {
+          "job_id": "leader454-c375-repair-preview375_2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 447.7482941150665
+        },
+        {
+          "job_id": "leader454-c375-repair-preview375_3",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 404.18074202537537
+        },
+        {
+          "job_id": "leader454-c375-repair-preview375_4",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 305.00655698776245
+        },
+        {
+          "job_id": "leader429-c367-right_target441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 5.533060073852539
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "leader454-c367-r1-right_target441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 44.43807601928711
+        },
+        {
+          "job_id": "leader454-c367-r1-right_palm441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 15.108771085739136
+        },
+        {
+          "job_id": "leader454-c367-r1-right_dorsal441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 14.613386869430542
+        },
+        {
+          "job_id": "leader454-c367-r1-right_edge441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 14.336952924728394
+        },
+        {
+          "job_id": "leader454-c367-r1-right_contact441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 41.957399129867554
+        },
+        {
+          "job_id": "leader454-c367-r1-right_chain441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 40.61298108100891
+        },
+        {
+          "job_id": "leader454-c369-clearance-clearance454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.88159489631653
+        },
+        {
+          "job_id": "leader454-c369-clearance-reverse454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 41.02590990066528
+        },
+        {
+          "job_id": "leader454-c370-support-support454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 66.57999897003174
+        },
+        {
+          "job_id": "leader454-c370-support-palm454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 13.837814092636108
+        },
+        {
+          "job_id": "leader454-c370-support-dorsal454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 13.42116904258728
+        },
+        {
+          "job_id": "leader454-c370-support-edge454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 13.394890785217285
+        },
+        {
+          "job_id": "leader454-c370-support-contact454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 35.92068004608154
+        },
+        {
+          "job_id": "leader454-c370-support-reverse454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 37.28157305717468
+        },
+        {
+          "job_id": "leader454-c371-transfer-transfer454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 51.45844507217407
+        },
+        {
+          "job_id": "leader454-c371-transfer-moving_contact454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 169.33929300308228
+        },
+        {
+          "job_id": "leader454-c371-transfer-moving_edge454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.626384019851685
+        },
+        {
+          "job_id": "leader454-c371-transfer-moving_reverse454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 76.3328230381012
+        },
+        {
+          "job_id": "leader454-c371-transfer-phase454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 77.29873180389404
+        },
+        {
+          "job_id": "leader454-c372-preview-preview_source454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 13.236650943756104
+        },
+        {
+          "job_id": "leader454-c372-preview-preview454_0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 347.1479799747467
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview_source454r2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 14.954163074493408
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview454r2_probe",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 56.52038884162903
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview454r2_0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 358.37230491638184
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview454r2_1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 373.1423969268799
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview454r2_2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 377.9224181175232
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview454r2_3",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 300.3947911262512
+        },
+        {
+          "job_id": "leader454-c373-previewr2-preview454r2_4",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 241.80830192565918
+        },
+        {
+          "job_id": "leader454-c374-transition-transition454",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 15.119297981262207
+        },
+        {
+          "job_id": "leader454-c375-repair-repair375",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 137.21050190925598
+        },
+        {
+          "job_id": "leader454-c375-repair-contact375",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 222.31517004966736
+        },
+        {
+          "job_id": "leader454-c375-repair-edge375",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 18.032015085220337
+        },
+        {
+          "job_id": "leader454-c375-repair-reverse375",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 84.9981598854065
+        },
+        {
+          "job_id": "leader454-c375-repair-phase375",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 53.43847298622131
+        },
+        {
+          "job_id": "leader454-c375-repair-probe375",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 58.083261013031006
+        },
+        {
+          "job_id": "leader454-c375-repair-preview375_0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 486.6317660808563
+        },
+        {
+          "job_id": "leader454-c375-repair-preview375_1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 529.1423840522766
+        },
+        {
+          "job_id": "leader454-c375-repair-preview375_2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 447.7482941150665
+        },
+        {
+          "job_id": "leader454-c375-repair-preview375_3",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 404.18074202537537
+        },
+        {
+          "job_id": "leader454-c375-repair-preview375_4",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 305.00655698776245
+        },
+        {
+          "job_id": "leader429-c367-right_target441",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 5.533060073852539
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "clock_discontinuity_or_out_of_order_capture",
+        "missing_job_monotonic_clock"
+      ],
+      "unknown_gap_seconds": 0
+    },
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 8108.113245010376,
+      "coverage_fraction": 1.0,
+      "disposition": "YELLOW",
+      "episode_id": "native455",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "leader455-c377-arm-inspect455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 11.62302303314209
+        },
+        {
+          "job_id": "leader455-c378-arm-inspect455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 44.66626214981079
+        },
+        {
+          "job_id": "leader455-c379-arm-target455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 42.23544406890869
+        },
+        {
+          "job_id": "leader455-c379-arm-direct455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 59.25339102745056
+        },
+        {
+          "job_id": "leader455-c379-arm-reverse455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 60.930099964141846
+        },
+        {
+          "job_id": "leader455-c379-arm-grip455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 17.493548154830933
+        },
+        {
+          "job_id": "leader455-c379-arm-edge455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 17.143578052520752
+        },
+        {
+          "job_id": "leader455-c379-arm-form455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 30.639595985412598
+        },
+        {
+          "job_id": "leader455-c380-arm-transfer455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 43.573704957962036
+        },
+        {
+          "job_id": "leader455-c380-arm-leftphase455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 281.90723395347595
+        },
+        {
+          "job_id": "leader455-c380-arm-reversephase455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 277.4848508834839
+        },
+        {
+          "job_id": "leader455-c380-arm-pose455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 387.47476601600647
+        },
+        {
+          "job_id": "leader455-c381-arm-flag455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 106.93697309494019
+        },
+        {
+          "job_id": "leader455-c381-arm-flagfront455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 264.86610198020935
+        },
+        {
+          "job_id": "leader455-c381-arm-flagreverse455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 218.28012800216675
+        },
+        {
+          "job_id": "leader455-c381-arm-match425455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 37.797683000564575
+        },
+        {
+          "job_id": "leader455-c381-arm-integration455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 141.36779689788818
+        },
+        {
+          "job_id": "leader455-c383-arm-profile425382",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 45.482128858566284
+        },
+        {
+          "job_id": "leader455-c385-arm-profile425382",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 27.39452815055847
+        },
+        {
+          "job_id": "leader455-c385-arm-probe382",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 38.033514976501465
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 115.4502739906311
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 159.17815899848938
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 166.22966480255127
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_3",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 166.88218688964844
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_4",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 173.06977701187134
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_5",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 176.7368941307068
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_6",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 147.22721910476685
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_7",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 111.9222800731659
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_8",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 102.6285879611969
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "leader455-c377-arm-inspect455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 11.62302303314209
+        },
+        {
+          "job_id": "leader455-c378-arm-inspect455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 44.66626214981079
+        },
+        {
+          "job_id": "leader455-c379-arm-target455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 42.23544406890869
+        },
+        {
+          "job_id": "leader455-c379-arm-direct455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 59.25339102745056
+        },
+        {
+          "job_id": "leader455-c379-arm-reverse455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 60.930099964141846
+        },
+        {
+          "job_id": "leader455-c379-arm-grip455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 17.493548154830933
+        },
+        {
+          "job_id": "leader455-c379-arm-edge455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 17.143578052520752
+        },
+        {
+          "job_id": "leader455-c379-arm-form455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 30.639595985412598
+        },
+        {
+          "job_id": "leader455-c380-arm-transfer455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 43.573704957962036
+        },
+        {
+          "job_id": "leader455-c380-arm-leftphase455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 281.90723395347595
+        },
+        {
+          "job_id": "leader455-c380-arm-reversephase455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 277.4848508834839
+        },
+        {
+          "job_id": "leader455-c380-arm-pose455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 387.47476601600647
+        },
+        {
+          "job_id": "leader455-c381-arm-flag455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 106.93697309494019
+        },
+        {
+          "job_id": "leader455-c381-arm-flagfront455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 264.86610198020935
+        },
+        {
+          "job_id": "leader455-c381-arm-flagreverse455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 218.28012800216675
+        },
+        {
+          "job_id": "leader455-c381-arm-match425455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 37.797683000564575
+        },
+        {
+          "job_id": "leader455-c381-arm-integration455",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 141.36779689788818
+        },
+        {
+          "job_id": "leader455-c383-arm-profile425382",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 45.482128858566284
+        },
+        {
+          "job_id": "leader455-c385-arm-profile425382",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 27.39452815055847
+        },
+        {
+          "job_id": "leader455-c385-arm-probe382",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 38.033514976501465
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 115.4502739906311
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 159.17815899848938
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 166.22966480255127
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_3",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 166.88218688964844
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_4",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 173.06977701187134
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_5",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 176.7368941307068
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_6",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 147.22721910476685
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_7",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 111.9222800731659
+        },
+        {
+          "job_id": "leader455-c385-arm-full382_8",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 102.6285879611969
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "missing_job_monotonic_clock"
+      ],
+      "unknown_gap_seconds": 0
+    },
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 9915.992644071579,
+      "coverage_fraction": 1.0,
+      "disposition": "YELLOW",
+      "episode_id": "native457",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "leader457-c386-inspect457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 47.4454779624939
+        },
+        {
+          "job_id": "leader457-c386-wrist457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 86.21871304512024
+        },
+        {
+          "job_id": "leader457-c386-reverse457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 78.52595591545105
+        },
+        {
+          "job_id": "leader457-c386-film457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 35.19825792312622
+        },
+        {
+          "job_id": "leader457-c387-target457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 72.73412299156189
+        },
+        {
+          "job_id": "leader457-c387-targetA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 45.67092180252075
+        },
+        {
+          "job_id": "leader457-c387-targetB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 44.998786211013794
+        },
+        {
+          "job_id": "leader457-c387-targetDetail",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 22.304180145263672
+        },
+        {
+          "job_id": "leader457-c387-targetFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 28.253785133361816
+        },
+        {
+          "job_id": "leader457-c387-transfer457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 130.56578612327576
+        },
+        {
+          "job_id": "leader457-c388-target457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 74.77335691452026
+        },
+        {
+          "job_id": "leader457-c388-targetA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 129.9844090938568
+        },
+        {
+          "job_id": "leader457-c388-targetB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 106.95541405677795
+        },
+        {
+          "job_id": "leader457-c388-targetDetail",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 20.007405996322632
+        },
+        {
+          "job_id": "leader457-c388-targetFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 39.4211540222168
+        },
+        {
+          "job_id": "leader457-c388-transfer457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 148.21758389472961
+        },
+        {
+          "job_id": "leader457-c388-poseA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 343.85657000541687
+        },
+        {
+          "job_id": "leader457-c388-poseB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 367.76836705207825
+        },
+        {
+          "job_id": "leader457-c388-poseFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 151.1949269771576
+        },
+        {
+          "job_id": "leader457-c389-target457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 49.47392702102661
+        },
+        {
+          "job_id": "leader457-c389-targetA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 86.92546319961548
+        },
+        {
+          "job_id": "leader457-c389-targetB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 94.4148440361023
+        },
+        {
+          "job_id": "leader457-c389-targetDetail",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 21.242461919784546
+        },
+        {
+          "job_id": "leader457-c389-targetFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 34.57575798034668
+        },
+        {
+          "job_id": "leader457-c389-transfer457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 39.37157201766968
+        },
+        {
+          "job_id": "leader457-c389-poseA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 257.8557758331299
+        },
+        {
+          "job_id": "leader457-c389-poseB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 249.61755990982056
+        },
+        {
+          "job_id": "leader457-c389-poseFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 74.22374105453491
+        },
+        {
+          "job_id": "leader457-c390-flag457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 24.557414054870605
+        },
+        {
+          "job_id": "leader457-c391-flag457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 58.51030397415161
+        },
+        {
+          "job_id": "leader457-c391-clothA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 107.44316482543945
+        },
+        {
+          "job_id": "leader457-c391-clothB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 111.9123899936676
+        },
+        {
+          "job_id": "leader457-c391-clothFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 45.042197942733765
+        },
+        {
+          "job_id": "leader457-c392-source457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 16.387008905410767
+        },
+        {
+          "job_id": "leader457-c392-clothProbe",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 39.22206401824951
+        },
+        {
+          "job_id": "leader457-c392-clothA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 109.72488307952881
+        },
+        {
+          "job_id": "leader457-c392-clothB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 109.49770402908325
+        },
+        {
+          "job_id": "leader457-c392-clothFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 45.79798102378845
+        },
+        {
+          "job_id": "leader457-c393-profile457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 24.54674506187439
+        },
+        {
+          "job_id": "leader457-c393-probe457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 35.25666880607605
+        },
+        {
+          "job_id": "leader457-c394-profile457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 24.148956060409546
+        },
+        {
+          "job_id": "leader457-c394-probe457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 35.25442099571228
+        },
+        {
+          "job_id": "leader457-c394-full457_0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 97.94467902183533
+        },
+        {
+          "job_id": "leader457-c394-full457_1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 99.11011099815369
+        },
+        {
+          "job_id": "leader457-c394-full457_2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 102.14632391929626
+        },
+        {
+          "job_id": "leader457-c394-full457_3",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 107.42086386680603
+        },
+        {
+          "job_id": "leader457-c394-full457_4",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 100.31243395805359
+        },
+        {
+          "job_id": "leader457-c394-full457_5",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 101.36447501182556
+        },
+        {
+          "job_id": "leader457-c394-full457_6",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 32.1509530544281
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "leader457-c386-inspect457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 47.4454779624939
+        },
+        {
+          "job_id": "leader457-c386-wrist457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 86.21871304512024
+        },
+        {
+          "job_id": "leader457-c386-reverse457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 78.52595591545105
+        },
+        {
+          "job_id": "leader457-c386-film457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 35.19825792312622
+        },
+        {
+          "job_id": "leader457-c387-target457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 72.73412299156189
+        },
+        {
+          "job_id": "leader457-c387-targetA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 45.67092180252075
+        },
+        {
+          "job_id": "leader457-c387-targetB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 44.998786211013794
+        },
+        {
+          "job_id": "leader457-c387-targetDetail",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 22.304180145263672
+        },
+        {
+          "job_id": "leader457-c387-targetFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 28.253785133361816
+        },
+        {
+          "job_id": "leader457-c387-transfer457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 130.56578612327576
+        },
+        {
+          "job_id": "leader457-c388-target457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 74.77335691452026
+        },
+        {
+          "job_id": "leader457-c388-targetA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 129.9844090938568
+        },
+        {
+          "job_id": "leader457-c388-targetB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 106.95541405677795
+        },
+        {
+          "job_id": "leader457-c388-targetDetail",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 20.007405996322632
+        },
+        {
+          "job_id": "leader457-c388-targetFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 39.4211540222168
+        },
+        {
+          "job_id": "leader457-c388-transfer457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 148.21758389472961
+        },
+        {
+          "job_id": "leader457-c388-poseA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 343.85657000541687
+        },
+        {
+          "job_id": "leader457-c388-poseB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 367.76836705207825
+        },
+        {
+          "job_id": "leader457-c388-poseFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 151.1949269771576
+        },
+        {
+          "job_id": "leader457-c389-target457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 49.47392702102661
+        },
+        {
+          "job_id": "leader457-c389-targetA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 86.92546319961548
+        },
+        {
+          "job_id": "leader457-c389-targetB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 94.4148440361023
+        },
+        {
+          "job_id": "leader457-c389-targetDetail",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 21.242461919784546
+        },
+        {
+          "job_id": "leader457-c389-targetFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 34.57575798034668
+        },
+        {
+          "job_id": "leader457-c389-transfer457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 39.37157201766968
+        },
+        {
+          "job_id": "leader457-c389-poseA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 257.8557758331299
+        },
+        {
+          "job_id": "leader457-c389-poseB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 249.61755990982056
+        },
+        {
+          "job_id": "leader457-c389-poseFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 74.22374105453491
+        },
+        {
+          "job_id": "leader457-c390-flag457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 24.557414054870605
+        },
+        {
+          "job_id": "leader457-c391-flag457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 58.51030397415161
+        },
+        {
+          "job_id": "leader457-c391-clothA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 107.44316482543945
+        },
+        {
+          "job_id": "leader457-c391-clothB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 111.9123899936676
+        },
+        {
+          "job_id": "leader457-c391-clothFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 45.042197942733765
+        },
+        {
+          "job_id": "leader457-c392-source457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 16.387008905410767
+        },
+        {
+          "job_id": "leader457-c392-clothProbe",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 39.22206401824951
+        },
+        {
+          "job_id": "leader457-c392-clothA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 109.72488307952881
+        },
+        {
+          "job_id": "leader457-c392-clothB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 109.49770402908325
+        },
+        {
+          "job_id": "leader457-c392-clothFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 45.79798102378845
+        },
+        {
+          "job_id": "leader457-c393-profile457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 24.54674506187439
+        },
+        {
+          "job_id": "leader457-c393-probe457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 35.25666880607605
+        },
+        {
+          "job_id": "leader457-c394-profile457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 24.148956060409546
+        },
+        {
+          "job_id": "leader457-c394-probe457",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 35.25442099571228
+        },
+        {
+          "job_id": "leader457-c394-full457_0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 97.94467902183533
+        },
+        {
+          "job_id": "leader457-c394-full457_1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 99.11011099815369
+        },
+        {
+          "job_id": "leader457-c394-full457_2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 102.14632391929626
+        },
+        {
+          "job_id": "leader457-c394-full457_3",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 107.42086386680603
+        },
+        {
+          "job_id": "leader457-c394-full457_4",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 100.31243395805359
+        },
+        {
+          "job_id": "leader457-c394-full457_5",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 101.36447501182556
+        },
+        {
+          "job_id": "leader457-c394-full457_6",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 32.1509530544281
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "missing_job_monotonic_clock"
+      ],
+      "unknown_gap_seconds": 0
+    },
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": null,
+      "coverage_fraction": 1.0,
+      "disposition": null,
+      "episode_id": "native463",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "leader463-c395-author463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 21.01473116874695
+        },
+        {
+          "job_id": "leader463-c396-author463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 63.99092698097229
+        },
+        {
+          "job_id": "leader463-c396-viewA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 90.14110493659973
+        },
+        {
+          "job_id": "leader463-c396-viewB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 92.17283391952515
+        },
+        {
+          "job_id": "leader463-c396-viewFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 50.990869998931885
+        },
+        {
+          "job_id": "leader463-c397-author463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 73.05332493782043
+        },
+        {
+          "job_id": "leader463-c397-viewA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 200.68245601654053
+        },
+        {
+          "job_id": "leader463-c397-viewB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 221.59907388687134
+        },
+        {
+          "job_id": "leader463-c397-viewFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 91.7531099319458
+        },
+        {
+          "job_id": "leader463-c398-author463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 48.59986090660095
+        },
+        {
+          "job_id": "leader463-c398-viewL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 345.14330196380615
+        },
+        {
+          "job_id": "leader463-c398-viewLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 433.7863130569458
+        },
+        {
+          "job_id": "leader463-c400-author463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 82.94419312477112
+        },
+        {
+          "job_id": "leader463-c400-viewL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 508.46580505371094
+        },
+        {
+          "job_id": "leader463-c400-viewLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 429.97497606277466
+        },
+        {
+          "job_id": "leader463-c400-viewR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 482.9628689289093
+        },
+        {
+          "job_id": "leader463-c400-viewRB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 507.5403079986572
+        },
+        {
+          "job_id": "leader463-c400-viewFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 134.14949893951416
+        },
+        {
+          "job_id": "leader463-c401-author463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 106.36942100524902
+        },
+        {
+          "job_id": "leader463-c401-viewR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 248.00543403625488
+        },
+        {
+          "job_id": "leader463-c401-viewRB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 279.1403079032898
+        },
+        {
+          "job_id": "leader463-c401-viewL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 318.56560587882996
+        },
+        {
+          "job_id": "leader463-c401-viewLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 387.5627028942108
+        },
+        {
+          "job_id": "leader463-c401-viewFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 141.84248399734497
+        },
+        {
+          "job_id": "leader463-c402-flag463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 51.127553939819336
+        },
+        {
+          "job_id": "leader463-c403-flag463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 93.08326292037964
+        },
+        {
+          "job_id": "leader463-c403-clothProbe",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 83.52145385742188
+        },
+        {
+          "job_id": "leader463-c404-flag463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 52.03093981742859
+        },
+        {
+          "job_id": "leader463-c404-clothProbe",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 33.91083288192749
+        },
+        {
+          "job_id": "leader463-c404-clothA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 102.9722650051117
+        },
+        {
+          "job_id": "leader463-c404-clothB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 105.27493906021118
+        },
+        {
+          "job_id": "leader463-c404-clothFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 40.334280014038086
+        },
+        {
+          "job_id": "leader463-c404-source463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 9.665416955947876
+        },
+        {
+          "job_id": "leader463-c404-profile463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 16.495481967926025
+        },
+        {
+          "job_id": "leader463-c404-full463_0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 90.04634714126587
+        },
+        {
+          "job_id": "leader463-c404-full463_1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 93.00345993041992
+        },
+        {
+          "job_id": "leader463-c404-full463_2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 93.1166980266571
+        },
+        {
+          "job_id": "leader463-c404-full463_3",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 93.58104085922241
+        },
+        {
+          "job_id": "leader463-c404-full463_4",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 91.3484468460083
+        },
+        {
+          "job_id": "leader463-c404-full463_5",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 92.05191898345947
+        },
+        {
+          "job_id": "leader463-c404-full463_6",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 22.499120950698853
+        }
+      ],
+      "lifecycle": "OPEN",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "leader463-c395-author463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 21.01473116874695
+        },
+        {
+          "job_id": "leader463-c396-author463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 63.99092698097229
+        },
+        {
+          "job_id": "leader463-c396-viewA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 90.14110493659973
+        },
+        {
+          "job_id": "leader463-c396-viewB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 92.17283391952515
+        },
+        {
+          "job_id": "leader463-c396-viewFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 50.990869998931885
+        },
+        {
+          "job_id": "leader463-c397-author463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 73.05332493782043
+        },
+        {
+          "job_id": "leader463-c397-viewA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 200.68245601654053
+        },
+        {
+          "job_id": "leader463-c397-viewB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 221.59907388687134
+        },
+        {
+          "job_id": "leader463-c397-viewFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 91.7531099319458
+        },
+        {
+          "job_id": "leader463-c398-author463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 48.59986090660095
+        },
+        {
+          "job_id": "leader463-c398-viewL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 345.14330196380615
+        },
+        {
+          "job_id": "leader463-c398-viewLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 433.7863130569458
+        },
+        {
+          "job_id": "leader463-c400-author463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 82.94419312477112
+        },
+        {
+          "job_id": "leader463-c400-viewL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 508.46580505371094
+        },
+        {
+          "job_id": "leader463-c400-viewLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 429.97497606277466
+        },
+        {
+          "job_id": "leader463-c400-viewR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 482.9628689289093
+        },
+        {
+          "job_id": "leader463-c400-viewRB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 507.5403079986572
+        },
+        {
+          "job_id": "leader463-c400-viewFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 134.14949893951416
+        },
+        {
+          "job_id": "leader463-c401-author463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 106.36942100524902
+        },
+        {
+          "job_id": "leader463-c401-viewR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 248.00543403625488
+        },
+        {
+          "job_id": "leader463-c401-viewRB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 279.1403079032898
+        },
+        {
+          "job_id": "leader463-c401-viewL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 318.56560587882996
+        },
+        {
+          "job_id": "leader463-c401-viewLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 387.5627028942108
+        },
+        {
+          "job_id": "leader463-c401-viewFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 141.84248399734497
+        },
+        {
+          "job_id": "leader463-c402-flag463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 51.127553939819336
+        },
+        {
+          "job_id": "leader463-c403-flag463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 93.08326292037964
+        },
+        {
+          "job_id": "leader463-c403-clothProbe",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 83.52145385742188
+        },
+        {
+          "job_id": "leader463-c404-flag463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 52.03093981742859
+        },
+        {
+          "job_id": "leader463-c404-clothProbe",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 33.91083288192749
+        },
+        {
+          "job_id": "leader463-c404-clothA",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 102.9722650051117
+        },
+        {
+          "job_id": "leader463-c404-clothB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 105.27493906021118
+        },
+        {
+          "job_id": "leader463-c404-clothFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 40.334280014038086
+        },
+        {
+          "job_id": "leader463-c404-source463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 9.665416955947876
+        },
+        {
+          "job_id": "leader463-c404-profile463",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 16.495481967926025
+        },
+        {
+          "job_id": "leader463-c404-full463_0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 90.04634714126587
+        },
+        {
+          "job_id": "leader463-c404-full463_1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 93.00345993041992
+        },
+        {
+          "job_id": "leader463-c404-full463_2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 93.1166980266571
+        },
+        {
+          "job_id": "leader463-c404-full463_3",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 93.58104085922241
+        },
+        {
+          "job_id": "leader463-c404-full463_4",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 91.3484468460083
+        },
+        {
+          "job_id": "leader463-c404-full463_5",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 92.05191898345947
+        },
+        {
+          "job_id": "leader463-c404-full463_6",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 22.499120950698853
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 27270.26454114914,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "clock_discontinuity_or_out_of_order_capture",
+        "event_outside_episode",
+        "missing_job_monotonic_clock",
+        "missing_or_duplicate_lifecycle_boundary"
+      ],
+      "unknown_gap_seconds": 0
+    },
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 5742.263562917709,
+      "coverage_fraction": 1.0,
+      "disposition": "YELLOW",
+      "episode_id": "rein466",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "rein466-c406-inspect466",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.070924997329712
+        },
+        {
+          "job_id": "rein466-c406-response466",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 81.28703594207764
+        },
+        {
+          "job_id": "rein466-c406-phaseR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 163.2406828403473
+        },
+        {
+          "job_id": "rein466-c407-inspect466",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 29.528530836105347
+        },
+        {
+          "job_id": "rein466-c407-response466",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 81.1387300491333
+        },
+        {
+          "job_id": "rein466-c407-phaseR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 173.24418210983276
+        },
+        {
+          "job_id": "rein466-c407-phaseRB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 171.14048194885254
+        },
+        {
+          "job_id": "rein466-c408-inspect466",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.335572957992554
+        },
+        {
+          "job_id": "rein466-c408-response466",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 74.3645281791687
+        },
+        {
+          "job_id": "rein466-c408-phaseR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 174.48130416870117
+        },
+        {
+          "job_id": "rein466-c408-phaseRB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 197.06235194206238
+        },
+        {
+          "job_id": "rein466-c408-phaseFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 56.48273682594299
+        },
+        {
+          "job_id": "rein466-c408-fullR0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 348.70360684394836
+        },
+        {
+          "job_id": "rein466-c408-fullR1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 415.5434060096741
+        },
+        {
+          "job_id": "rein466-c408-fullR2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 208.56655192375183
+        },
+        {
+          "job_id": "rein466-c408-fullFilm0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 115.52596712112427
+        },
+        {
+          "job_id": "rein466-c408-fullFilm1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 116.5652539730072
+        },
+        {
+          "job_id": "rein466-c408-fullFilm2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 61.09491300582886
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "rein466-c406-inspect466",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.070924997329712
+        },
+        {
+          "job_id": "rein466-c406-response466",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 81.28703594207764
+        },
+        {
+          "job_id": "rein466-c406-phaseR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 163.2406828403473
+        },
+        {
+          "job_id": "rein466-c407-inspect466",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 29.528530836105347
+        },
+        {
+          "job_id": "rein466-c407-response466",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 81.1387300491333
+        },
+        {
+          "job_id": "rein466-c407-phaseR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 173.24418210983276
+        },
+        {
+          "job_id": "rein466-c407-phaseRB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 171.14048194885254
+        },
+        {
+          "job_id": "rein466-c408-inspect466",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.335572957992554
+        },
+        {
+          "job_id": "rein466-c408-response466",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 74.3645281791687
+        },
+        {
+          "job_id": "rein466-c408-phaseR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 174.48130416870117
+        },
+        {
+          "job_id": "rein466-c408-phaseRB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 197.06235194206238
+        },
+        {
+          "job_id": "rein466-c408-phaseFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 56.48273682594299
+        },
+        {
+          "job_id": "rein466-c408-fullR0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 348.70360684394836
+        },
+        {
+          "job_id": "rein466-c408-fullR1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 415.5434060096741
+        },
+        {
+          "job_id": "rein466-c408-fullR2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 208.56655192375183
+        },
+        {
+          "job_id": "rein466-c408-fullFilm0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 115.52596712112427
+        },
+        {
+          "job_id": "rein466-c408-fullFilm1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 116.5652539730072
+        },
+        {
+          "job_id": "rein466-c408-fullFilm2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 61.09491300582886
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "missing_job_monotonic_clock"
+      ],
+      "unknown_gap_seconds": 0
+    },
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 2539.325115919113,
+      "coverage_fraction": 1.0,
+      "disposition": "YELLOW",
+      "episode_id": "rein467",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "rein467-c409-inspect467",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 31.084994077682495
+        },
+        {
+          "job_id": "rein467-c409-start467",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 73.43833208084106
+        },
+        {
+          "job_id": "rein467-c409-phaseR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 88.02954888343811
+        },
+        {
+          "job_id": "rein467-c409-phaseRB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 67.51352381706238
+        },
+        {
+          "job_id": "rein467-c409-phaseFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 36.61287999153137
+        },
+        {
+          "job_id": "rein467-c409-denseR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 232.9673671722412
+        },
+        {
+          "job_id": "rein467-c409-denseFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 80.52046585083008
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "rein467-c409-inspect467",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 31.084994077682495
+        },
+        {
+          "job_id": "rein467-c409-start467",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 73.43833208084106
+        },
+        {
+          "job_id": "rein467-c409-phaseR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 88.02954888343811
+        },
+        {
+          "job_id": "rein467-c409-phaseRB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 67.51352381706238
+        },
+        {
+          "job_id": "rein467-c409-phaseFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 36.61287999153137
+        },
+        {
+          "job_id": "rein467-c409-denseR",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 232.9673671722412
+        },
+        {
+          "job_id": "rein467-c409-denseFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 80.52046585083008
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "missing_job_monotonic_clock"
+      ],
+      "unknown_gap_seconds": 0
+    },
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 3393.8095149993896,
+      "coverage_fraction": 1.0,
+      "disposition": "YELLOW",
+      "episode_id": "spear469",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "spear469-c411-inspect469",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 28.77080798149109
+        },
+        {
+          "job_id": "spear469-c411-carry469",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 79.50781893730164
+        },
+        {
+          "job_id": "spear469-c411-phaseL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 140.81147289276123
+        },
+        {
+          "job_id": "spear469-c411-phaseLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 137.20894694328308
+        },
+        {
+          "job_id": "spear469-c412-inspect469",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 27.69776701927185
+        },
+        {
+          "job_id": "spear469-c412-carry469",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 73.25497198104858
+        },
+        {
+          "job_id": "spear469-c412-phaseL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 134.43226408958435
+        },
+        {
+          "job_id": "spear469-c412-phaseLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 139.22828197479248
+        },
+        {
+          "job_id": "spear469-c412-phaseFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 54.620173931121826
+        },
+        {
+          "job_id": "spear469-c412-fullFilm0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 96.9264440536499
+        },
+        {
+          "job_id": "spear469-c412-fullFilm1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 97.59953117370605
+        },
+        {
+          "job_id": "spear469-c412-fullFilm2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 44.94681787490845
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "spear469-c411-inspect469",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 28.77080798149109
+        },
+        {
+          "job_id": "spear469-c411-carry469",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 79.50781893730164
+        },
+        {
+          "job_id": "spear469-c411-phaseL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 140.81147289276123
+        },
+        {
+          "job_id": "spear469-c411-phaseLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 137.20894694328308
+        },
+        {
+          "job_id": "spear469-c412-inspect469",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 27.69776701927185
+        },
+        {
+          "job_id": "spear469-c412-carry469",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 73.25497198104858
+        },
+        {
+          "job_id": "spear469-c412-phaseL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 134.43226408958435
+        },
+        {
+          "job_id": "spear469-c412-phaseLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 139.22828197479248
+        },
+        {
+          "job_id": "spear469-c412-phaseFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 54.620173931121826
+        },
+        {
+          "job_id": "spear469-c412-fullFilm0",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 96.9264440536499
+        },
+        {
+          "job_id": "spear469-c412-fullFilm1",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 97.59953117370605
+        },
+        {
+          "job_id": "spear469-c412-fullFilm2",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 44.94681787490845
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 434.5566198825836,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "missing_job_monotonic_clock"
+      ],
+      "unknown_gap_seconds": 0
+    },
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 2931.839562177658,
+      "coverage_fraction": 0.41306252865821386,
+      "disposition": "RED",
+      "episode_id": "spear471",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "spear471-c413-inspect471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 8.177812099456787
+        },
+        {
+          "job_id": "spear473-r1-c413-inspect471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 31.69730496406555
+        },
+        {
+          "job_id": "spear473-r1-c413-drop471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 81.5623049736023
+        },
+        {
+          "job_id": "spear473-r1-c414-inspect471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 31.08706498146057
+        },
+        {
+          "job_id": "spear473-r1-c414-drop471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 81.47982907295227
+        },
+        {
+          "job_id": "spear473-r1-c415-inspect471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 35.91856598854065
+        },
+        {
+          "job_id": "spear473-r1-c415-drop471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 99.19251012802124
+        },
+        {
+          "job_id": "spear473-r1-c415-plantL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 49.81276988983154
+        },
+        {
+          "job_id": "spear473-r1-c415-plantLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 42.371026039123535
+        },
+        {
+          "job_id": "spear473-r1-c415-plantFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 21.882641077041626
+        },
+        {
+          "job_id": "spear473-r1-c415-phaseL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "interrupted_transport",
+          "utc_seconds": 407.35132694244385
+        },
+        {
+          "job_id": "spear473-r1-c416-inspect471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 38.093554973602295
+        },
+        {
+          "job_id": "spear473-r1-c416-drop471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 144.0458300113678
+        },
+        {
+          "job_id": "spear473-r1-c416-plantL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 57.78917694091797
+        },
+        {
+          "job_id": "spear473-r1-c416-plantLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 52.64137506484985
+        },
+        {
+          "job_id": "spear473-r1-c416-plantFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 27.929970026016235
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "spear471-c413-inspect471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 8.177812099456787
+        },
+        {
+          "job_id": "spear473-r1-c413-inspect471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 31.69730496406555
+        },
+        {
+          "job_id": "spear473-r1-c413-drop471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 81.5623049736023
+        },
+        {
+          "job_id": "spear473-r1-c414-inspect471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 31.08706498146057
+        },
+        {
+          "job_id": "spear473-r1-c414-drop471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 81.47982907295227
+        },
+        {
+          "job_id": "spear473-r1-c415-inspect471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 35.91856598854065
+        },
+        {
+          "job_id": "spear473-r1-c415-drop471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 99.19251012802124
+        },
+        {
+          "job_id": "spear473-r1-c415-plantL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 49.81276988983154
+        },
+        {
+          "job_id": "spear473-r1-c415-plantLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 42.371026039123535
+        },
+        {
+          "job_id": "spear473-r1-c415-plantFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 21.882641077041626
+        },
+        {
+          "job_id": "spear473-r1-c415-phaseL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "interrupted_transport",
+          "utc_seconds": 407.35132694244385
+        },
+        {
+          "job_id": "spear473-r1-c416-inspect471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 38.093554973602295
+        },
+        {
+          "job_id": "spear473-r1-c416-drop471",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 144.0458300113678
+        },
+        {
+          "job_id": "spear473-r1-c416-plantL",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 57.78917694091797
+        },
+        {
+          "job_id": "spear473-r1-c416-plantLB",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 52.64137506484985
+        },
+        {
+          "job_id": "spear473-r1-c416-plantFilm",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 27.929970026016235
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "missing_job_monotonic_clock",
+        "unexplained_gap"
+      ],
+      "unknown_gap_seconds": 1720.806499004364
+    },
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": null,
+      "coverage_fraction": 0.6130423356001727,
+      "disposition": null,
+      "episode_id": "grip497",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "grip497-c464-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 26.43604302406311
+        },
+        {
+          "job_id": "grip497-c464-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 221.65852093696594
+        },
+        {
+          "job_id": "grip497-c465-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 23.89503312110901
+        },
+        {
+          "job_id": "grip497-c465-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 235.16810297966003
+        },
+        {
+          "job_id": "grip497-c466-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.814817905426025
+        },
+        {
+          "job_id": "grip497-c466-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 193.70763397216797
+        },
+        {
+          "job_id": "grip497-c467-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 23.909200191497803
+        },
+        {
+          "job_id": "grip497-c467-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 217.13881301879883
+        },
+        {
+          "job_id": "grip497-c468-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 26.105799913406372
+        },
+        {
+          "job_id": "grip497-c468-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 213.60688400268555
+        }
+      ],
+      "lifecycle": "OPEN",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "grip497-c464-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 26.43604302406311
+        },
+        {
+          "job_id": "grip497-c464-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 221.65852093696594
+        },
+        {
+          "job_id": "grip497-c465-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 23.89503312110901
+        },
+        {
+          "job_id": "grip497-c465-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 235.16810297966003
+        },
+        {
+          "job_id": "grip497-c466-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.814817905426025
+        },
+        {
+          "job_id": "grip497-c466-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 193.70763397216797
+        },
+        {
+          "job_id": "grip497-c467-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 23.909200191497803
+        },
+        {
+          "job_id": "grip497-c467-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 217.13881301879883
+        },
+        {
+          "job_id": "grip497-c468-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 26.105799913406372
+        },
+        {
+          "job_id": "grip497-c468-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 213.60688400268555
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "missing_job_monotonic_clock",
+        "missing_or_duplicate_lifecycle_boundary",
+        "unexplained_gap"
+      ],
+      "unknown_gap_seconds": 762.1471858024597
+    },
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 4522.247429132462,
+      "coverage_fraction": 1.0,
+      "disposition": "YELLOW",
+      "episode_id": "grip498",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "grip498-c470-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 26.88090419769287
+        },
+        {
+          "job_id": "grip498-c470-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 194.46752786636353
+        },
+        {
+          "job_id": "grip498-c471-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 24.902934074401855
+        },
+        {
+          "job_id": "grip498-c471-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 190.57277488708496
+        },
+        {
+          "job_id": "grip498-c472-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.91897487640381
+        },
+        {
+          "job_id": "grip498-c472-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 246.62126994132996
+        },
+        {
+          "job_id": "grip498-c473-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 24.58612608909607
+        },
+        {
+          "job_id": "grip498-c473-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 283.0415458679199
+        },
+        {
+          "job_id": "grip498-c474-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.917902946472168
+        },
+        {
+          "job_id": "grip498-c474-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 256.55143117904663
+        },
+        {
+          "job_id": "grip498-c475-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.597291946411133
+        },
+        {
+          "job_id": "grip498-c475-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 181.0234179496765
+        },
+        {
+          "job_id": "grip498-c476-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.618809938430786
+        },
+        {
+          "job_id": "grip498-c476-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 84.9092230796814
+        },
+        {
+          "job_id": "grip498-c476-thumb",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 26.00299310684204
+        },
+        {
+          "job_id": "grip498-c476-palmar",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.021334886550903
+        },
+        {
+          "job_id": "grip498-c476-dorsal",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 18.31545615196228
+        },
+        {
+          "job_id": "grip498-c476-axial",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.227213144302368
+        },
+        {
+          "job_id": "grip498-c476-shotClose",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.707487106323242
+        },
+        {
+          "job_id": "grip498-c476-shotMedium",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.810463905334473
+        },
+        {
+          "job_id": "grip498-c477-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 22.098428964614868
+        },
+        {
+          "job_id": "grip498-c477-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 75.00123810768127
+        },
+        {
+          "job_id": "grip498-c477-thumb",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.989688873291016
+        },
+        {
+          "job_id": "grip498-c477-palmar",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 20.06565499305725
+        },
+        {
+          "job_id": "grip498-c477-dorsal",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 18.278350114822388
+        },
+        {
+          "job_id": "grip498-c477-axial",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 18.402527809143066
+        },
+        {
+          "job_id": "grip498-c477-shotClose",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 20.452526807785034
+        },
+        {
+          "job_id": "grip498-c477-shotMedium",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 20.093371868133545
+        },
+        {
+          "job_id": "grip498-c478-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 24.02552604675293
+        },
+        {
+          "job_id": "grip498-c478-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 78.6920850276947
+        },
+        {
+          "job_id": "grip498-c478-thumb",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.52124786376953
+        },
+        {
+          "job_id": "grip498-c478-palmar",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.572190046310425
+        },
+        {
+          "job_id": "grip498-c478-dorsal",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 18.818521976470947
+        },
+        {
+          "job_id": "grip498-c478-axial",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.232385873794556
+        },
+        {
+          "job_id": "grip498-c478-shotClose",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 20.658436059951782
+        },
+        {
+          "job_id": "grip498-c478-shotMedium",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 20.24284315109253
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "grip498-c470-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 26.88090419769287
+        },
+        {
+          "job_id": "grip498-c470-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 194.46752786636353
+        },
+        {
+          "job_id": "grip498-c471-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 24.902934074401855
+        },
+        {
+          "job_id": "grip498-c471-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 190.57277488708496
+        },
+        {
+          "job_id": "grip498-c472-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.91897487640381
+        },
+        {
+          "job_id": "grip498-c472-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 246.62126994132996
+        },
+        {
+          "job_id": "grip498-c473-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 24.58612608909607
+        },
+        {
+          "job_id": "grip498-c473-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 283.0415458679199
+        },
+        {
+          "job_id": "grip498-c474-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.917902946472168
+        },
+        {
+          "job_id": "grip498-c474-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 256.55143117904663
+        },
+        {
+          "job_id": "grip498-c475-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.597291946411133
+        },
+        {
+          "job_id": "grip498-c475-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 181.0234179496765
+        },
+        {
+          "job_id": "grip498-c476-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.618809938430786
+        },
+        {
+          "job_id": "grip498-c476-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 84.9092230796814
+        },
+        {
+          "job_id": "grip498-c476-thumb",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 26.00299310684204
+        },
+        {
+          "job_id": "grip498-c476-palmar",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.021334886550903
+        },
+        {
+          "job_id": "grip498-c476-dorsal",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 18.31545615196228
+        },
+        {
+          "job_id": "grip498-c476-axial",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.227213144302368
+        },
+        {
+          "job_id": "grip498-c476-shotClose",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.707487106323242
+        },
+        {
+          "job_id": "grip498-c476-shotMedium",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.810463905334473
+        },
+        {
+          "job_id": "grip498-c477-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 22.098428964614868
+        },
+        {
+          "job_id": "grip498-c477-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 75.00123810768127
+        },
+        {
+          "job_id": "grip498-c477-thumb",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.989688873291016
+        },
+        {
+          "job_id": "grip498-c477-palmar",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 20.06565499305725
+        },
+        {
+          "job_id": "grip498-c477-dorsal",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 18.278350114822388
+        },
+        {
+          "job_id": "grip498-c477-axial",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 18.402527809143066
+        },
+        {
+          "job_id": "grip498-c477-shotClose",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 20.452526807785034
+        },
+        {
+          "job_id": "grip498-c477-shotMedium",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 20.093371868133545
+        },
+        {
+          "job_id": "grip498-c478-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 24.02552604675293
+        },
+        {
+          "job_id": "grip498-c478-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 78.6920850276947
+        },
+        {
+          "job_id": "grip498-c478-thumb",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 25.52124786376953
+        },
+        {
+          "job_id": "grip498-c478-palmar",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.572190046310425
+        },
+        {
+          "job_id": "grip498-c478-dorsal",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 18.818521976470947
+        },
+        {
+          "job_id": "grip498-c478-axial",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 19.232385873794556
+        },
+        {
+          "job_id": "grip498-c478-shotClose",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 20.658436059951782
+        },
+        {
+          "job_id": "grip498-c478-shotMedium",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 20.24284315109253
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "missing_job_monotonic_clock"
+      ],
+      "unknown_gap_seconds": 0
+    },
+    {
+      "assistant_active_union_seconds": 0,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "calendar_elapsed_seconds": 2634.621721982956,
+      "coverage_fraction": 1.0,
+      "disposition": "YELLOW",
+      "episode_id": "grip499",
+      "excluded_input_wait_seconds": null,
+      "human_review_seconds": null,
+      "jobs": [
+        {
+          "job_id": "grip499-c480-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 30.479408025741577
+        },
+        {
+          "job_id": "grip499-c480-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 196.25149393081665
+        },
+        {
+          "job_id": "grip499-c481-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 24.1818368434906
+        },
+        {
+          "job_id": "grip499-c481-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 210.23316597938538
+        },
+        {
+          "job_id": "grip499-c482-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 42.918659925460815
+        },
+        {
+          "job_id": "grip499-c482-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 76.38637495040894
+        },
+        {
+          "job_id": "grip499-c482-thumb",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 46.86554408073425
+        },
+        {
+          "job_id": "grip499-c482-palmar",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 44.103480100631714
+        },
+        {
+          "job_id": "grip499-c482-dorsal",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 38.394917011260986
+        },
+        {
+          "job_id": "grip499-c482-axial",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 41.23584198951721
+        },
+        {
+          "job_id": "grip499-c482-shotClose",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 26.594788789749146
+        },
+        {
+          "job_id": "grip499-c482-shotMedium",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 27.438064098358154
+        },
+        {
+          "job_id": "grip499-c483-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 29.20860195159912
+        },
+        {
+          "job_id": "grip499-c483-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 52.297735929489136
+        },
+        {
+          "job_id": "grip499-c483-thumb",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 34.85968613624573
+        },
+        {
+          "job_id": "grip499-c484-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 31.526137113571167
+        },
+        {
+          "job_id": "grip499-c484-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 196.2649109363556
+        }
+      ],
+      "lifecycle": "CLOSED",
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "native_jobs": [
+        {
+          "job_id": "grip499-c480-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 30.479408025741577
+        },
+        {
+          "job_id": "grip499-c480-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 196.25149393081665
+        },
+        {
+          "job_id": "grip499-c481-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 24.1818368434906
+        },
+        {
+          "job_id": "grip499-c481-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 210.23316597938538
+        },
+        {
+          "job_id": "grip499-c482-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 42.918659925460815
+        },
+        {
+          "job_id": "grip499-c482-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 76.38637495040894
+        },
+        {
+          "job_id": "grip499-c482-thumb",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 46.86554408073425
+        },
+        {
+          "job_id": "grip499-c482-palmar",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 44.103480100631714
+        },
+        {
+          "job_id": "grip499-c482-dorsal",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 38.394917011260986
+        },
+        {
+          "job_id": "grip499-c482-axial",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 41.23584198951721
+        },
+        {
+          "job_id": "grip499-c482-shotClose",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 26.594788789749146
+        },
+        {
+          "job_id": "grip499-c482-shotMedium",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 27.438064098358154
+        },
+        {
+          "job_id": "grip499-c483-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 29.20860195159912
+        },
+        {
+          "job_id": "grip499-c483-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 52.297735929489136
+        },
+        {
+          "job_id": "grip499-c483-thumb",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 34.85968613624573
+        },
+        {
+          "job_id": "grip499-c484-inspectGrip",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "success",
+          "utc_seconds": 31.526137113571167
+        },
+        {
+          "job_id": "grip499-c484-gripTarget",
+          "job_kind": "native",
+          "monotonic_seconds": null,
+          "outcome": "failure",
+          "utc_seconds": 196.2649109363556
+        }
+      ],
+      "net_elapsed_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "operational_proxies": {},
+      "phase_net_seconds": null,
+      "uncertainties": [
+        "missing_job_monotonic_clock"
+      ],
+      "unknown_gap_seconds": 0
+    }
+  ],
+  "experiment_id": "SERIES01-NIHANG",
+  "factory_api": {
+    "known_api_cost_usd": null,
+    "provider_calls": null,
+    "reason": "No provider ledger evidence supplied; absence is not zero.",
+    "status": "UNKNOWN"
+  },
+  "model_setting_observations": [],
+  "net_episode_sum_seconds": null,
+  "note": "Episode totals exclude inter-episode gaps. Job sums are process-seconds, not CPU time.",
+  "outcome_denominators": {
+    "closed_episodes": 15,
+    "closed_experiments": 0,
+    "director_accepted_outputs": null,
+    "technically_successful_outputs": null
+  },
+  "schema_version": "1.0"
+}

@@ -1,0 +1,106 @@
+{
+  "task": "sikh335-supporting-appearance",
+  "cycle": 484,
+  "status": "METHOD_STOP_PARTIAL_PROGRESS",
+  "approved_cycles": [
+    479,
+    488
+  ],
+  "cycles_used": 6,
+  "native_trials": 5,
+  "continuation_repairs": 1,
+  "logical_remaining": 4,
+  "unused_cycles": [
+    485,
+    486,
+    487,
+    488
+  ],
+  "governance_remaining": 6,
+  "historical_counter_ceiling": 490,
+  "slack_is_not_authority": true,
+  "retained_render_cycle": 482,
+  "artistic_acceptance": false,
+  "motion_acceptance": false,
+  "observation": "Six of ten logical slots used479..484: one source repair and five native trials.482retained modest static index progress; full grip not ready.480/481/484contact failure;483negligible visible change. Stop local index-angle tuning now; four slots485..488remain unused, not spent/refunded/renewed. No broader optimizer or downstream motion. No calls/spend/upload/model change.",
+  "trials": [
+    {
+      "cycle": 480,
+      "artistic_acceptance": false,
+      "shaft_penetration_mm": 4.056396095126671,
+      "thumb_pad_gap_mm": 1.5549668221999435,
+      "numeric_contact_pass": false
+    },
+    {
+      "cycle": 481,
+      "artistic_acceptance": false,
+      "shaft_penetration_mm": 3.056146128188106,
+      "thumb_pad_gap_mm": 1.5549668221999435,
+      "numeric_contact_pass": false
+    },
+    {
+      "cycle": 482,
+      "artistic_acceptance": false,
+      "shaft_penetration_mm": 2.8914017142009216,
+      "thumb_pad_gap_mm": 2.250765992654847,
+      "numeric_contact_pass": true
+    },
+    {
+      "cycle": 483,
+      "artistic_acceptance": false,
+      "shaft_penetration_mm": 2.8914017142009216,
+      "thumb_pad_gap_mm": 1.9612308308812267,
+      "numeric_contact_pass": true
+    },
+    {
+      "cycle": 484,
+      "artistic_acceptance": false,
+      "shaft_penetration_mm": 3.378365935179611,
+      "thumb_pad_gap_mm": 1.7085420117344394,
+      "numeric_contact_pass": false
+    }
+  ],
+  "evidence": {
+    "cycle480": {
+      "path": "results/grip499-index-form/C480_REVIEW.json",
+      "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+    },
+    "cycle481": {
+      "path": "results/grip499-index-form/C481_REVIEW.json",
+      "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+    },
+    "cycle482": {
+      "path": "results/grip499-index-form/C482_REVIEW.json",
+      "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+    },
+    "cycle483": {
+      "path": "results/grip499-index-form/C483_REVIEW.json",
+      "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+    },
+    "cycle484": {
+      "path": "results/grip499-index-form/C484_REVIEW.json",
+      "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+    },
+    "authority": {
+      "path": "results/grip499-index-form/DIRECTOR499.md",
+      "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+    },
+    "gallery": {
+      "path": "results/grip499-index-form/GALLERY.json",
+      "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+    },
+    "tests": {
+      "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+      "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+    },
+    "learnings": {
+      "path": "results/grip499-index-form/LEARNINGS.md",
+      "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+    },
+    "protected": {
+      "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+      "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+    }
+  },
+  "next_package": "Changed-method assignment required before broader hand/shaft trial: one reference-led static whole-grip pose with thumb, finger group and pole placement considered together; preserve wrist/arm and accepted motion. Use remaining four slots if assigned, no new cycles. Earliest proof is matched six-view credible enclosure plus actual contact/protection. No automatic broad optimizer, drop or hoist."
+}

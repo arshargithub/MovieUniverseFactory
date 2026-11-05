@@ -1,0 +1,1764 @@
+{
+  "packet_digest": "d172fd1f24ef9ce70085d9562c0f6992779b07ded878e1137d08fe71d6decc9e",
+  "checks": [
+    {
+      "id": "construction_interfaces",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "reuse_envelope",
+      "kind": "process",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "vehicle_response",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "animal_coordination",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "crowd_support",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "drainage_use",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Six of ten logical slots used479..484: one source repair and five native trials.482retained modest static index progress; full grip not ready.480/481/484contact failure;483negligible visible change. Stop local index-angle tuning now; four slots485..488remain unused, not spent/refunded/renewed. No broader optimizer or downstream motion. No calls/spend/upload/model change.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Causal controls and scope reassessment recorded; stop distal-only after480/481, stop fixed-interface angle tuning after483/484.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "visual_gate",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Full grip form remains unqualified; technical contact passes for482but not final484. No production or moving acceptance.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "anticipation",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "stopping",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Six of ten logical slots used479..484: one source repair and five native trials.482retained modest static index progress; full grip not ready.480/481/484contact failure;483negligible visible change. Stop local index-angle tuning now; four slots485..488remain unused, not spent/refunded/renewed. No broader optimizer or downstream motion. No calls/spend/upload/model change.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "versioning",
+      "kind": "technical",
+      "status": "PASS",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Accepted source masters preserved; separate derivatives and rejected evidence retained.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "No provider calls, uploads or spend; operating ledger records actual local jobs, tokens unknown.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "representation",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "anatomy",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Full grip form remains unqualified; technical contact passes for482but not final484. No production or moving acceptance.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "secondary",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "render_profile",
+      "kind": "technical",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "cache_safety",
+      "kind": "technical",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "No new asset or provider trial; original source and reference roles retained.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "current_state",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Six of ten logical slots used479..484: one source repair and five native trials.482retained modest static index progress; full grip not ready.480/481/484contact failure;483negligible visible change. Stop local index-angle tuning now; four slots485..488remain unused, not spent/refunded/renewed. No broader optimizer or downstream motion. No calls/spend/upload/model change.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "au_reference",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "au_deformation",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "au_performance",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "au_contact",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Full grip form remains unqualified; technical contact passes for482but not final484. No production or moving acceptance.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "au_surface",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "au_staging",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "au_reuse",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "sikh_scope",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Static spear grip only; no crowd, face, horse, environment or motion construction.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "sikh_cloth",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "sikh_motion",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    },
+    {
+      "id": "sikh_geography",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Scope-specific evidence disposition; failed production gate retained.",
+      "observation": "Not newly qualified in this static method-stop handoff; no wider-scope PASS inferred.",
+      "evidence": [
+        {
+          "path": "results/grip499-index-form/C480_REVIEW.json",
+          "sha256": "7ae7c76cfd57cb4baa85fe6c9f88e1f6b75aac981dbc8648b21f86c01eabc79e"
+        },
+        {
+          "path": "results/grip499-index-form/C481_REVIEW.json",
+          "sha256": "1a39bf1970a50d047406e9ededff090fec54e5e7394a9cc6902dec03bc6b70fc"
+        },
+        {
+          "path": "results/grip499-index-form/C482_REVIEW.json",
+          "sha256": "05308fdab4c6be1c29e6ec80ad3d291d0712c251c16f3da54e4f56bd81a0e6e5"
+        },
+        {
+          "path": "results/grip499-index-form/C483_REVIEW.json",
+          "sha256": "1488649c686dba0e7ded8d2df4378a4e0fcd68eb6df3aacc9abc6cd5d77dcf93"
+        },
+        {
+          "path": "results/grip499-index-form/C484_REVIEW.json",
+          "sha256": "337f90d423caaaa522d5a429178af6c147f598259d25b2ab95f9d691f7ec5dc8"
+        },
+        {
+          "path": "results/grip499-index-form/DIRECTOR499.md",
+          "sha256": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f"
+        },
+        {
+          "path": "results/grip499-index-form/GALLERY.json",
+          "sha256": "efc6ea17a4a61d740c56ff4208a91ae7fc0328d5d0aef579dc59e6e93b9e6475"
+        },
+        {
+          "path": ".runtime/context-hygiene/runs/grip499-c484-tests-ok/stdout.log",
+          "sha256": "b0f17e72bd41970d0310362be53efe474a8b81277679bd002925f04e862a4bf2"
+        },
+        {
+          "path": "results/grip499-index-form/LEARNINGS.md",
+          "sha256": "3311eb0d346de8b12705c599bf8e24e783d69f704f9d5ebd8e809164005999c8"
+        },
+        {
+          "path": "results/grip499-index-form/C482_PROTECTED_CHECK.json",
+          "sha256": "7a292e985d05b924a3014da88b6ca44c7dfef385bf685cd2522bc36f768bdb04"
+        },
+        {
+          "path": "results/grip499-index-form/FINAL_STATE.json",
+          "sha256": "505ec27f0aa55b4b4dcb7811b6e88b334ffe6a63d175dbe3a5897ae99fd92f77"
+        }
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "prediction": "Index local articulation can remove the visible hook while exact478thumb/shaft stay fixed.",
+      "observation": "482modest improvement; further local variants ineffective or collide.",
+      "response": "Stop local tuning; retain partial candidate and unused slots.",
+      "result": "unresolved"
+    }
+  ],
+  "adjacent_regressions": "Actual480/481/484skin penetration rejected.482thumb/other finger paths and shaft centre unchanged; accepted masters preserved. No moving claim.",
+  "stopping_reason": "Six of ten logical slots used479..484: one source repair and five native trials.482retained modest static index progress; full grip not ready.480/481/484contact failure;483negligible visible change. Stop local index-angle tuning now; four slots485..488remain unused, not spent/refunded/renewed. No broader optimizer or downstream motion. No calls/spend/upload/model change."
+}
