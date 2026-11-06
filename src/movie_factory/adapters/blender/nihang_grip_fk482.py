@@ -27,7 +27,7 @@ def resize_curve_shaft(shaft,old_radius,new_radius):
  shaft.data=shaft.data.copy()
  shaft.data.bevel_depth*=new_radius/old_radius
 def validate(e):
- if set(e)!={'kind','target','phase'} or e['kind']!=KIND or e['target']!='mounted leader' or e['phase'] not in {'inspect','static','native_thumb494','enclosing495'}:raise ValueError('GRIP482_SCOPE')
+ if set(e)!={'kind','target','phase'} or e['kind']!=KIND or e['target']!='mounted leader' or e['phase'] not in {'inspect','static','native_thumb494','enclosing495','diagnose501','index501','thumb501','verify501'}:raise ValueError('GRIP482_SCOPE')
  return e
 
 def load(n):
@@ -90,6 +90,10 @@ def curl_score(points,native_axis):
 
 def run(bpy,out,e):
  validate(e)
+ if e['phase']=='verify501':return load('nihang_grip501').verify(bpy,out,load)
+ if e['phase']=='diagnose501':return load('nihang_grip501').run(bpy,out,load)
+ if e['phase']=='index501':return load('nihang_grip501').index_control(bpy,out,load)
+ if e['phase']=='thumb501':return load('nihang_grip501').index_control(bpy,out,load,thumb_roll=True)
  from mathutils import Matrix,Vector
  h=load('nihang_grip479');fail=load('nihang_spear436').failure_tools();ctx=fail.native_context(out,__file__);scene=load('nihang_support').select_production_scene(bpy);rig=bpy.data.objects['MF coherent Nihang rig'];B=rig.data.bones;horse=bpy.data.objects['horse.rig'];pole=bpy.data.objects['LEADER spear world contact owner'];shaft=bpy.data.objects['leader spear shaft'];body=bpy.data.objects['MF coherent Nihang body']
  valid=rig.get('thumb479_static')==1 and not rig.get('power482_static') and (ctx['source']['sha256']==SOURCE_SHA if e['phase']=='inspect' else rig.get('power482_origin')==SOURCE_SHA)
