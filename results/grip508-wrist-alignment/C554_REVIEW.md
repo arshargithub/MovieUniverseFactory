@@ -1,0 +1,3 @@
+#554 — fixed-view constructor failure, no new artistic result
+
+Saved553source was reopened without actor edits. First fixed palmar render failed before producing an image because the new camera helper lacked its Path import. This is an implementation error, not a wrist-artistic failure or startup crash. Existing553axial progress and all source files retained. Required revealing/full-arm evidence remains NOT_RUN. Fix import and exercise the actual camera constructor with mock mathutils/bpy, then repeat the same evidence-only saved553proof within the remaining508grant. No new pose/mesh variant or guard relaxation.

@@ -1,0 +1,45 @@
+{
+  "decision": "approve_governance_exception",
+  "task": "sikh335-supporting-appearance",
+  "human_source": {
+    "path": "results/grip508-wrist-alignment/DIRECTOR508.md",
+    "sha256": "6b9415dd88e776844ea31e3cf8e24d6a92639246a73d09a93ad2c1743668fcbe"
+  },
+  "assignment": {
+    "node": "leader-finish429",
+    "limit": 1,
+    "acknowledges_retirement": true,
+    "operations": [
+      "construction",
+      "native_transport",
+      "key_pose_render",
+      "motion_preview",
+      "review"
+    ],
+    "recipes": [
+      "4550e3802a8c22dce1943e09dcdfdfa955c9ff8a469a98f440c55cf439954f50",
+      "4369a5eba13542eecf1b8f3a8d1b9b56b7655fd1116642017b4a4f2386912577",
+      "9b94ff75c65786280352936be5fc0b10b022e5987b96a59d1c3ee447eceabae8",
+      "993d7c8555aac48dd92a8eb4dfd826cf94a9002c3d74501507094e1f1e17dd4e",
+      "ec820e5bfbdd86d5dcb449c3b7c94ac2848f4f83e79b95fa4126b059ded157bb",
+      "53f3fdb45dc158ecb3db9c3b093948bd585d6311e6a3c0899bd3a64f299ac93d",
+      "fcd53b60d98042bf91ba15d4dbb1e59021876d7013b1217f5dd26d47bc6ad984",
+      "17633adc877e393fbe14c39922a3592edb2988c0e8c75acf822a2c35b2294d24"
+    ],
+    "new_variants": false,
+    "renew_automatically": false,
+    "scope": "A relaxed continuous hand-to-forearm alignment supporting the actual enclosing fist and spear without a sharply kinked wrist.",
+    "expiry": "End555; no automatic renewal.",
+    "evidence": {
+      "authority": {
+        "path": "results/grip508-wrist-alignment/DIRECTOR508.md",
+        "sha256": "6b9415dd88e776844ea31e3cf8e24d6a92639246a73d09a93ad2c1743668fcbe"
+      },
+      "failure": {
+        "path": "results/grip507-wrist-assessment/ASSESSMENT.md",
+        "sha256": "30cb46920a886140526e923e6780a7784a55d44118c3c2634bf2949b773e8cb0"
+      }
+    },
+    "reason": "Director508ten-cycle alignment assignment; preserve cumulative history/stops."
+  }
+}

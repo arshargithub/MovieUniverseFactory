@@ -1,0 +1,19 @@
+{
+  "phase": "wrist_align508",
+  "tests": ".runtime/context-hygiene/runs/alignment508-tests/stdout.log",
+  "parent": ".runtime/factory-native/grip506-c550-gripTarget/scene.blend",
+  "method": "Restore donor wrist from imposed registration; reposition same-arm elbow/forearm with fixed limb lengths to support it, enclosing fist/shaft world-fixed. Rebuild measured wrist bridge and endpoint normals; no smoothing-only solution.",
+  "early": "First actual palm/back/axial/thumb and full-arm view: relaxed wrist, compact enclosing fist, no cuff/arm distortion. Exact contact/outside-domain and limb-length checks. Save/reopen before retaining.",
+  "hypothesis": "Original45degree/5cmstump attachment caused the kink. A length-preserving support pose near the donor natural wrist direction reduces strain while preserving grasp and pole.",
+  "unknown": "Will the restored wrist plus feasible arm support look natural across revealing and intended views, without new sleeve/interface failures?",
+  "success": "Continuous relaxed wrist support, no collapsed kink, unchanged enclosing digits/contact/shaft, natural sleeve/arm silhouette.",
+  "failure": "Kink persists, relaxed wrist but distorted arm/cuff, lost contact or another view fails; reject and reassess.",
+  "evidence": [
+    "results/grip508-wrist-alignment/C552_REVIEW.md",
+    "results/grip508-wrist-alignment/restore550-surface.npz",
+    "results/grip508-wrist-alignment/SURFACE_INVERSE.json",
+    "src/movie_factory/adapters/blender/nihang_alignment508.py",
+    "src/movie_factory/adapters/blender/nihang_grip_tangent505.py",
+    "tests/test_alignment508.py"
+  ]
+}

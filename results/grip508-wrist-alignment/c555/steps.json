@@ -1,0 +1,168 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Matched source550palm/back/axial/thumb and two shot frames; inspect full wrist/arm/cuff/contact. Exact camera and native geometry preservation; no art claim from successful rendering.",
+    "native_recipe": {
+      "path": "results/grip503-axis/c529/inspect-recipe.json",
+      "sha256": "7b145c6ed7145ce22cc9aafc13b2e3b703bc900bdb1bbcd8d5007c9b44bf0fdb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "gripTarget",
+    "kind": "proof",
+    "depends_on": [
+      "inspectGrip"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Matched source550palm/back/axial/thumb and two shot frames; inspect full wrist/arm/cuff/contact. Exact camera and native geometry preservation; no art claim from successful rendering.",
+    "native_recipe": {
+      "path": "results/grip508-wrist-alignment/c555/recipe.json",
+      "sha256": "3eb4f1618f4ac69f9f25274d3badd112c9757b755542b2607b8d1abca95002c3"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip508-c553-gripTarget/scene.blend",
+      "sha256": "6246cf8f643ee77a7ed151cc5f01589ab42f72fe1c4a84bc8b60c7ba18f301de"
+    }
+  },
+  {
+    "id": "dorsal",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Matched source550palm/back/axial/thumb and two shot frames; inspect full wrist/arm/cuff/contact. Exact camera and native geometry preservation; no art claim from successful rendering.",
+    "native_recipe": {
+      "path": "results/grip508-wrist-alignment/c555/dorsal-recipe.json",
+      "sha256": "4e7d5cb2f6ba8750a5e869853fde4f8cc890f9d4eda66b41ad8eff607cbddb43"
+    }
+  },
+  {
+    "id": "palmar",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Matched source550palm/back/axial/thumb and two shot frames; inspect full wrist/arm/cuff/contact. Exact camera and native geometry preservation; no art claim from successful rendering.",
+    "native_recipe": {
+      "path": "results/grip508-wrist-alignment/c555/palmar-recipe.json",
+      "sha256": "f78b9c92703c4f3e1be1dbdeb775e5cb9c9ab3543862664e753e05a821f3ab68"
+    }
+  },
+  {
+    "id": "thumb",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Matched source550palm/back/axial/thumb and two shot frames; inspect full wrist/arm/cuff/contact. Exact camera and native geometry preservation; no art claim from successful rendering.",
+    "native_recipe": {
+      "path": "results/grip508-wrist-alignment/c555/thumb-recipe.json",
+      "sha256": "b5e6b1ca8bee2471ba9bdf55bb61d71fcd57fc7fa05b32ecc1738eb522d5adcd"
+    }
+  },
+  {
+    "id": "axial",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Matched source550palm/back/axial/thumb and two shot frames; inspect full wrist/arm/cuff/contact. Exact camera and native geometry preservation; no art claim from successful rendering.",
+    "native_recipe": {
+      "path": "results/grip508-wrist-alignment/c555/axial-recipe.json",
+      "sha256": "e459ed05691c131962b7a566b0166adf8f16a820ea3d22317f48fbe0c2196858"
+    }
+  },
+  {
+    "id": "shotClose",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Matched source550palm/back/axial/thumb and two shot frames; inspect full wrist/arm/cuff/contact. Exact camera and native geometry preservation; no art claim from successful rendering.",
+    "native_recipe": {
+      "path": "results/grip508-wrist-alignment/c555/shotClose-recipe.json",
+      "sha256": "723556d71cef63524da824d5ba6c34d504ed11b91dce18303f66136653ac2716"
+    }
+  },
+  {
+    "id": "shotMedium",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Matched source550palm/back/axial/thumb and two shot frames; inspect full wrist/arm/cuff/contact. Exact camera and native geometry preservation; no art claim from successful rendering.",
+    "native_recipe": {
+      "path": "results/grip508-wrist-alignment/c555/shotMedium-recipe.json",
+      "sha256": "7f986e81abe98d6fc5ee2da3fe90a6f93a36c21eb136cbf1ee12353a44a2d4f9"
+    }
+  }
+]

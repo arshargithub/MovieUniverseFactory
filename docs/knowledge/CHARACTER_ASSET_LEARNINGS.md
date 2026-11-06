@@ -1,5 +1,26 @@
 # Character asset learning and review contract
 
+## Exchange508 — support the hand instead of preserving a rejected wrist pose
+
+507reopened the wrist:506relief improved locally but did not fix its strained
+alignment. The pose freeze was a method assumption, not Director acceptance.
+552source/axis inspection found an imposed donor-cap45degree/5cmregistration
+(not a measured anatomical joint angle).553restores the wrist and repositions
+the supporting arm with fixed segment lengths, preserving fist/shaft contact.
+556compares six fresh views at prior550camera/optics/EEVEEprofile. Static
+observations are distinct from Director acceptance and moving binding.
+
+Diagnostic cameras must follow the visible asset ownership, or use fixed source
+matrices for comparison. Native-bone landmarks moved while the donor fist stayed
+fixed, hiding553from its old palm camera.554camera import and555renderer-fallback
+failures were withheld. A named-view alias must preserve actual renderer as well
+as camera/frame/samples; wider views caught the beard/costume mismatch. Test the
+constructor and profile, then inspect images. Do not turn source-normal opposition
+under a large pose restoration into a fake inversion measurement. Actual source
+triangles, cut-edge correspondence and viewing remain separate. See the exact
+[review](../../results/grip508-wrist-alignment/C556_REVIEW_v2.md) and
+[learning/accounting limits](../../results/grip508-wrist-alignment/LEARNINGS.md).
+
 ## Exchange506 — distinguish cast relief from wrist anatomy
 
 Uniform final-output material and computed-normal controls retained the long

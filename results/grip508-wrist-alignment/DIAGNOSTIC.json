@@ -1,0 +1,18 @@
+{
+  "phase": "wrist_inspect508",
+  "tests": ".runtime/context-hygiene/runs/wrist508-handler-tests/stdout.log",
+  "parent": ".runtime/factory-native/grip506-c550-gripTarget/scene.blend",
+  "method": "Inspect550actual arm axes and joined geometry before changing wrist pose. Source534registration rotated the cast wrist45degrees and moved its cap5cm while fixing the fist; test that mismatch against actual forearm/hand.",
+  "early": "Export exact550evaluated wrist/arm geometry, rig axes and base correspondence; restore all transient modifier visibility. Existing matched550views are the negative control. No new form claim.",
+  "hypothesis": "The imposed donor-stump registration and supporting forearm direction force the visible wrist kink; relief smoothing cannot fix that relationship.",
+  "unknown": "Which native wrist/forearm axis and attachment cause the kink, and what coupled alignment preserves enclosure/contact?",
+  "success": "Exact axes and geometry isolate pose/attachment cause with zero diagnostic drift; then plan a whole-interface correction.",
+  "failure": "Ambiguous axes or topology ownership; do not choose rotation direction from screenshots.",
+  "evidence": [
+    "results/grip507-wrist-assessment/ASSESSMENT.md",
+    "results/grip507-wrist-assessment/EVIDENCE.json",
+    "results/grip506-wrist-form/FINAL_STATE.json",
+    "src/movie_factory/adapters/blender/nihang_wrist508.py",
+    "tests/test_wrist508.py"
+  ]
+}

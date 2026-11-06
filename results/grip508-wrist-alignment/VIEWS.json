@@ -1,0 +1,19 @@
+{
+  "phase": "wrist_views508",
+  "tests": ".runtime/context-hygiene/runs/alignment508-camera-tests/stdout.log",
+  "parent": ".runtime/factory-native/grip508-c553-gripTarget/scene.blend",
+  "fixed_views": true,
+  "method": "Evidence-only saved553inspection using exact source550fixed diagnostic matrices/optics. Do not change actor/pose/mesh/pole/material or production camera; no new pose variant.",
+  "early": "Matched source550palm/back/axial/thumb and two shot frames; inspect full wrist/arm/cuff/contact. Exact camera and native geometry preservation; no art claim from successful rendering.",
+  "hypothesis": "553authored the coupled support but dynamic native-bone cameras missed world-fixed fist. Frozen source550viewpoints reveal the actual change without reframing bias.",
+  "unknown": "Does553solve the wrist bend in the actual revealing and film sightlines without new arm/cuff failure?",
+  "success": "All six exact fixed viewpoints show relaxed wrist support and no adjacent regression; retain553static result only, Director acceptance pending.",
+  "failure": "Wrist/arm/cuff still unnatural or contact fails; reject candidate and replan actual geometry, not views.",
+  "evidence": [
+    "results/grip508-wrist-alignment/C553_REVIEW.md",
+    "results/grip508-wrist-alignment/CAMERAS550.json",
+    "src/movie_factory/adapters/blender/nihang_wrist508.py",
+    "src/movie_factory/adapters/blender/nihang_control.py",
+    "tests/test_wrist508.py"
+  ]
+}

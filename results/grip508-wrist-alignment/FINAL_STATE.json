@@ -1,0 +1,156 @@
+{
+  "status": "STATIC_ALIGNMENT_PROGRESS_PENDING_DIRECTOR_ACCEPTANCE",
+  "exchange": 508,
+  "task": "sikh335-supporting-appearance",
+  "current_cycle": 556,
+  "authority": {
+    "path": "results/grip508-wrist-alignment/DIRECTOR508.md",
+    "sha256": "6b9415dd88e776844ea31e3cf8e24d6a92639246a73d09a93ad2c1743668fcbe"
+  },
+  "logical_window": [
+    551,
+    560
+  ],
+  "used_numbered_positions": [
+    551,
+    552,
+    553,
+    554,
+    555,
+    556
+  ],
+  "unused_authorized_slots": [
+    557,
+    558,
+    559,
+    560
+  ],
+  "unreserved_reconciliation_positions": [
+    551
+  ],
+  "charged_cycles": [
+    552,
+    553,
+    554,
+    555,
+    556
+  ],
+  "native_pose_candidates": [
+    553
+  ],
+  "diagnostic_cycles": [
+    552
+  ],
+  "evidence_implementation_cycles": [
+    554,
+    555,
+    556
+  ],
+  "current_grant_charged": 5,
+  "canonical_remaining": 5,
+  "not_authorized_backend_slack": [
+    561
+  ],
+  "best_retained": {
+    "path": ".runtime/factory-native/grip508-c553-gripTarget/scene.blend",
+    "sha256": "6246cf8f643ee77a7ed151cc5f01589ab42f72fe1c4a84bc8b60c7ba18f301de"
+  },
+  "no_actor_edit_reopen": {
+    "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+    "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+  },
+  "review": {
+    "path": "results/grip508-wrist-alignment/C556_REVIEW_v2.md",
+    "sha256": "808f4080cda1ab903a812ad6205b4f6135e0396652c9a8590211bfa3582c3d0b"
+  },
+  "native_readback": {
+    "path": ".runtime/factory-native/grip508-c553-gripTarget/alignment508.json",
+    "sha256": "6feffaf69bd74725a51a1bf422d11f881ab43f2fe99ca1fbcb299c095eb80ad2"
+  },
+  "fresh_controls": {
+    "path": "results/grip508-wrist-alignment/FRESH556_VERIFIED.json",
+    "sha256": "0fb89b0bc54c2274e19ca284c4820ca126ae4056744db0b08b10221fa976139b"
+  },
+  "manifest": {
+    "path": "results/grip494-native/review/grip508-556-manifest.json",
+    "sha256": "e379198b18eb2b8d5a1fbb6eec2cfa5700d03978b04b3be188b89b9365374699"
+  },
+  "gallery": {
+    "path": "results/grip508-wrist-alignment/GALLERY_HTTP_VERIFIED.json",
+    "sha256": "105209643ffb42f7332ceaaf5e7ead524bbe84043abbff4b0d5ba22fe827b661"
+  },
+  "protected": {
+    "path": "results/grip508-wrist-alignment/PROTECTED508.json",
+    "sha256": "e037e0c3c67dbfa2f58bb8cadbfd89c4ecf39b71e6320af0222933301596c33d"
+  },
+  "tests": {
+    "count": 144,
+    "evidence": {
+      "path": ".runtime/context-hygiene/runs/alignment508-final-v3-tests/stdout.log",
+      "sha256": "fccebf37877c03db5fe24a64c466be0f1b81c6f1cc16643af259f409dd9f1d52"
+    },
+    "limits": "Software/synthetic regression tests, not artistic/reviewer qualification."
+  },
+  "automatic_hand_art_reviewer": "UNQUALIFIED; no separate calls authorized or made",
+  "director_acceptance": false,
+  "artistic_promotion": false,
+  "motion": "NOT_RUN; static276target remains unbound. Changing support pose reopens future moving contacts/cuff/normals. No whole rear/drop/hoist claim.",
+  "remaining_blocker": "Director static judgment, then a separately admitted moving hand/forearm/shaft binding and initial-drop proof.",
+  "model": "All-stageSol6.1High501; selector/effort Director-reported, not independently verified",
+  "root_usage": null,
+  "new_spend": 0,
+  "separate_model_calls": 0,
+  "push": false,
+  "s3": false,
+  "governance": {
+    "task": "sikh335-supporting-appearance",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 279,
+    "historical_slots": 261,
+    "remaining": 5,
+    "feature_age": {
+      "leader-grasp-anatomy": 203
+    },
+    "completed_result_age": {
+      "leader-grasp-anatomy": 202
+    },
+    "unresolved_cycles": [
+      "sikh335-supporting-appearance:556"
+    ],
+    "ineffective_interventions": {
+      "leader-grasp-anatomy": 1
+    },
+    "lineage": [
+      "leader-finish429",
+      "nihang-form",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "leader-finish429": 213,
+      "nihang-form": 279,
+      "trailer01": 279,
+      "release01": 279
+    },
+    "retirement": [],
+    "warnings": [
+      "leader-grasp-anatomy"
+    ],
+    "blocked_features": [
+      "leader-grasp-anatomy"
+    ],
+    "proof_stamps": {
+      "leader-grasp-anatomy": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "scope": "Actual wrist restoration plus same-arm support pose. Fist and spear world-fixed. Accepted horse/rear/tail/oppositearm/world/material/productioncamera/audio and original masters preserved. Fixed-view/render-profile repairs are evidence, not extra artistic candidates.",
+  "startup_recoveries": {
+    "prior": 5,
+    "current": 7,
+    "actual_prePython_failures": 1,
+    "limitations": "Second recovery consumed to bind authority after unchanged-plan fingerprint prevented reservation. Failed attempt/recoveries retained; no refund. Third exact552permit not carried to later cycles."
+  },
+  "review_revision": "v2only corrects aggregate camera difference to1.7881393432617188e-7; original review/outcome retained."
+}
