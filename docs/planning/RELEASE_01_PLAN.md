@@ -4,6 +4,14 @@ Established 2026-09-17 at the Director's request. This is the active delivery pl
 
 ## Outcome and operating agreement
 
+Current focus510: Director formalizes the visible quality floor and autonomous
+correction expectation. [Critical challenge](../../results/review510-quality-boundary/CRITICAL_CHALLENGE.md)
+concludes509needs result-based readiness, coupled-change evidence and qualified
+judgment, not just additional review steps. [Mandatory clarification](../knowledge/QUALITY_FLOOR_510.md)
+is recorded; software guards and prospective calibration remain proposed. Preserve
+509static acceptance/deferrals. No new production work or remote protection.
+Checkpoint510is documented locally; next package is bounded implementation/proof.
+
 Current focus509: exact static grip/wrist accepted with palm finish and upper-arm
 twist explicitly deferred. [Reference/review audit](../../results/review509-reference-audit/REPORT.md)
 is complete before further production. Recommendations are proposed, not deployed

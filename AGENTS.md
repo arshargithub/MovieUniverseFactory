@@ -65,6 +65,16 @@ dependencies are not a proven production path.
 
 ### Strategy and quality
 
+Director510 clarifies the quality floor: read `docs/knowledge/QUALITY_FLOOR_510.md`
+before substantial production correction or a ready handoff. Completed review
+steps and incremental improvement do not earn readiness. Known critical defects,
+missing critical reference/evidence, or unreviewed changes in the causal influence
+region block the affected ready claim. Allowed changes need quality evidence;
+frozen-domain preservation is insufficient. Continue authorized correction rather
+than request routine approval; retain finite limits, method stops,412progress
+renders,313pendingAV and485qualification. This policy is not a claim that new
+software enforcement or reliable semantic judgment has been implemented.
+
 Director367 applies scoped work units to new substantial production plans:
 read `docs/knowledge/WORK_UNITS_367.md`. One primary perceptual outcome, positive
 reference criteria, declared allowed/frozen domains and phase interfaces must

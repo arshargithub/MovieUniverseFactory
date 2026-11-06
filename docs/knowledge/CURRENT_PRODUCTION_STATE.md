@@ -122,3 +122,16 @@ work, cycles, paid/generated video, installation, model escalation, upload or
 push is authorized by this audit. Current default remains Sol6.1High. Next
 recommended package: bounded contract hardening/non-production proof, then the
 initial-drop micro-motion under separate current admission. Checkpoint510.
+
+
+## Current510 — quality floor clarified; executable hardening still proposed
+
+Director510requires autonomous correction to a likely acceptable integrated
+result, rather than repeated ready presentations with obvious anatomy/contact/
+realism or blast-zone defects. [Mandatory clarification](QUALITY_FLOOR_510.md)
+and the [critical challenge](../../results/review510-quality-boundary/CRITICAL_CHALLENGE.md)
+bind that operating policy without claiming software enforcement or qualified
+semantic judgment. Existing378/397/463/485/313boundaries, finite grants, method
+stops,412progress renders and509exact static acceptance/deferrals remain.
+Next package: bounded existing-controller readiness enforcement and adversarial
+proof; no production resumption/native work/calibration/spend/upload/push here.
