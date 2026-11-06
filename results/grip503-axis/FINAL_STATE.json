@@ -1,0 +1,110 @@
+{
+  "status": "NOT_PASSED_GRANT_EXHAUSTED",
+  "exchange": 503,
+  "task": "sikh335-supporting-appearance",
+  "current_cycle": 529,
+  "authority": {
+    "path": "results/grip503-axis/DIRECTOR503.md",
+    "sha256": "600a58f187106875de5dcd186ad7752289d71e77eb2fa444d2587d071b33edac"
+  },
+  "logical_window": [
+    525,
+    529
+  ],
+  "used": 5,
+  "unused_authorized_slots": [],
+  "technical_source_reconciliation": 525,
+  "native_trials": [
+    526,
+    527,
+    528,
+    529
+  ],
+  "best_retained": {
+    "path": ".runtime/factory-native/grip503-c528-gripTarget/scene.blend",
+    "sha256": "3b4202e24c0328a20ffc1ab61d295c7c7a4d2787ec90ed4ac31fc8bc99f19e44"
+  },
+  "images_manifest": {
+    "path": "results/grip494-native/review/grip503-528-manifest.json",
+    "sha256": "9b3e49733382b3692a5763831ff4138f4cab47f555464c4632bed75f31782225"
+  },
+  "gallery": {
+    "path": "results/grip503-axis/GALLERY_HTTP_VERIFIED.json",
+    "sha256": "45456ee7a285aaff7d595cff186a78bab31fc4d45a52cbc3d4ca3b1c376ebe09"
+  },
+  "actual_progress": "Confirmed pose/rest axis corrected; old wrist protrusion removed. Measured local forearm rim match closes7.8197mmgap to0.0027mm, with same compact physical-source fist/distinct crossing thumb, source mesh coordinates unchanged.",
+  "remaining_blocker": "Thin wrist surface/shading line in actual palmar/axial images.529surface trial failed on unsupported ACTIVE enumeration before save/render; named-layer fix prepared, not applied or native-tested.",
+  "actual_review": {
+    "path": "results/grip503-axis/C528_REVIEW.md",
+    "sha256": "9a0011497973f25408e15189850cc7fd0f547e6ce5d0913ed1e97183ea94790d"
+  },
+  "last_failure": {
+    "path": "results/grip503-axis/C529_REVIEW.md",
+    "sha256": "b704397ac5ebd8dde97e86c4da18af4873b1431c13294878b244b8ee18c12860"
+  },
+  "join_measurements": {
+    "path": ".runtime/factory-native/grip503-c528-gripTarget/join503.json",
+    "sha256": "04afdf09cdbecc19b667e74bc037ce2a064c1744c6c298fa579064a498186100"
+  },
+  "software_tests": 89,
+  "software_limits": "Code tests only; no corrected surface/native API qualification.",
+  "review_qualification": "UNQUALIFIED; no qualified autonomous hand-art acceptance or new critic call.",
+  "motion_binding": "NOT_RUN; static frame276 only; accepted horse/rear/other arm frozen.",
+  "fresh_saved_scene_views": "NOT_RUN; failed529target blocked its dependent renders.528internal images remain requested progress only.",
+  "next_proposal": {
+    "path": "results/grip503-axis/NEXT_ONE_CYCLE.json",
+    "sha256": "d50bb6f3bf1a19117b6d29f10402c7ecf45207b556ce6e2c57993b87dec9c797"
+  },
+  "governance": {
+    "task": "sikh335-supporting-appearance",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 255,
+    "historical_slots": 261,
+    "remaining": 0,
+    "feature_age": {
+      "leader-grasp-anatomy": 179
+    },
+    "completed_result_age": {
+      "leader-grasp-anatomy": 179
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "leader-grasp-anatomy": 1
+    },
+    "lineage": [
+      "leader-finish429",
+      "nihang-form",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "leader-finish429": 189,
+      "nihang-form": 255,
+      "trailer01": 255,
+      "release01": 255
+    },
+    "retirement": [],
+    "warnings": [
+      "leader-grasp-anatomy"
+    ],
+    "blocked_features": [
+      "leader-grasp-anatomy"
+    ],
+    "proof_stamps": {
+      "leader-grasp-anatomy": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "protected": {
+    "path": "results/grip503-axis/PROTECTED503.json",
+    "sha256": "c25f75dd8ac3740e95444c79dab962846c26b5978c1f2d806627093ab0b5b7ca"
+  },
+  "model": "Director501Sol6.1High all stages; high setting Director-reported",
+  "root_tokens": null,
+  "new_spend": 0,
+  "separate_model_calls": 0,
+  "pushed": false,
+  "s3_backup": false,
+  "scope": "Progress/method-stop only. No production acceptance or off-device protection claim."
+}

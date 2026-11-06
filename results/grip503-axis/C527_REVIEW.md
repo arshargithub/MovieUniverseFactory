@@ -1,0 +1,5 @@
+# C527 actual static review — FAIL
+
+Viewed actual dorsal, palmar, thumb, axial, shotClose and shotMedium images first. Corrected native exclusion removes the old protrusion and restores compact source-derived fist/clear crossing thumb, seated on the spear. Macro reverse views still show an exposed wrist boundary/open wedge at the source-hand/native-forearm interface. No current artistic or motion acceptance. Intended views hide most of the interface, which does not close its known geometric failure.
+
+The518affine/nativeUVrestoration removes polar inset/Boolean intervention, but does not align the two skin surfaces. Next scope is only the local wrist edge: measure the evaluated native boundary, match that existing forearm rim onto the unchanged hand surface with a bounded modifier, and test the actual wrist gap plus outside-support/fist/rig protection. Keep original mesh coordinates and accepted motion frozen. Distinguish a closed surface junction from matching skin tone. Missing boundary or failed preservation ends the trial before rendering. Logical528..529remain.

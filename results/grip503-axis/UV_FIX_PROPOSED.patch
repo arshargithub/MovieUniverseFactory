@@ -1,0 +1,17 @@
+--- failed529/nihang_grip_join503.py
++++ proposed/nihang_grip_join503.py
+@@ -46,7 +46,13 @@
+     transfer=body.modifiers.new('503 wrist skin continuity','DATA_TRANSFER')
+     transfer.object=hand;transfer.use_object_transform=True;transfer.vertex_group=group.name
+     transfer.use_loop_data=True;transfer.data_types_loops={'UV','CUSTOM_NORMAL'}
+-    transfer.loop_mapping='POLYINTERP_NEAREST';transfer.layers_uv_select_src='ACTIVE';transfer.layers_uv_select_dst='ACTIVE'
++    expected='502 featureless pigment only'
++    if expected not in hand.data.uv_layers or not body.data.uv_layers.active:raise ValueError('GRIP503_UV_ROLE_MISSING')
++    uv_before=dict(active=hand.data.uv_layers.active.name if hand.data.uv_layers.active else None,render=[u.name for u in hand.data.uv_layers if u.active_render])
++    hand.data.uv_layers.active_index=list(hand.data.uv_layers.keys()).index(expected)
++    hand.data.uv_layers[expected].active_render=True
++    transfer.loop_mapping='POLYINTERP_NEAREST';transfer.layers_uv_select_src=expected;transfer.layers_uv_select_dst=body.data.uv_layers.active.name
++    report['uv_roles']=dict(before=uv_before,source=expected,destination=body.data.uv_layers.active.name,render_after=[u.name for u in hand.data.uv_layers if u.active_render],scope='Previous wrong render-layer use is only a hypothesis until this actual report exists.')
+     transfer.mix_mode='REPLACE';transfer.mix_factor=1.
+     bpy.context.view_layer.update();finished,finished_rim=sample()
+     if not np.array_equal(rim,finished_rim) or np.max(np.abs(finished-after))>1e-6:raise ValueError('GRIP503_SURFACE_CHANGED_GEOMETRY')

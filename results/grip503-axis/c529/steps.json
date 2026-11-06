@@ -1,0 +1,168 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Same-source actual six-view images must retain closed wrist/fist/distinct thumb and seated shaft without abrupt shaded seam or flattening. Geometry before/after surface transfer must be unchanged within1micrometre, original body coordinates/fist exact and outside wrist support unchanged. If credible, six fresh saved-scene controls. No automatic renewal or art/motion promotion; if worse retain528as explicitly limited progress.",
+    "native_recipe": {
+      "path": "results/grip503-axis/c529/inspect-recipe.json",
+      "sha256": "7b145c6ed7145ce22cc9aafc13b2e3b703bc900bdb1bbcd8d5007c9b44bf0fdb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "gripTarget",
+    "kind": "proof",
+    "depends_on": [
+      "inspectGrip"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Same-source actual six-view images must retain closed wrist/fist/distinct thumb and seated shaft without abrupt shaded seam or flattening. Geometry before/after surface transfer must be unchanged within1micrometre, original body coordinates/fist exact and outside wrist support unchanged. If credible, six fresh saved-scene controls. No automatic renewal or art/motion promotion; if worse retain528as explicitly limited progress.",
+    "native_recipe": {
+      "path": "results/grip503-axis/c529/fist-recipe.json",
+      "sha256": "5c3aedc22bb6744cac68bf350fd2e8671a3090e536906bec39ebcbf5cc801871"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "dorsal",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Same-source actual six-view images must retain closed wrist/fist/distinct thumb and seated shaft without abrupt shaded seam or flattening. Geometry before/after surface transfer must be unchanged within1micrometre, original body coordinates/fist exact and outside wrist support unchanged. If credible, six fresh saved-scene controls. No automatic renewal or art/motion promotion; if worse retain528as explicitly limited progress.",
+    "native_recipe": {
+      "path": "results/grip494-native/dorsal-recipe.json",
+      "sha256": "6066ee079f10538d1aeea4381d383875285e698996f72c96306e42cf4f827026"
+    }
+  },
+  {
+    "id": "palmar",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Same-source actual six-view images must retain closed wrist/fist/distinct thumb and seated shaft without abrupt shaded seam or flattening. Geometry before/after surface transfer must be unchanged within1micrometre, original body coordinates/fist exact and outside wrist support unchanged. If credible, six fresh saved-scene controls. No automatic renewal or art/motion promotion; if worse retain528as explicitly limited progress.",
+    "native_recipe": {
+      "path": "results/grip494-native/palmar-recipe.json",
+      "sha256": "1a46b8c2aa11b49d7b0e1b829b791b84ba7685117d38e85c74b901e6e3953966"
+    }
+  },
+  {
+    "id": "thumb",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Same-source actual six-view images must retain closed wrist/fist/distinct thumb and seated shaft without abrupt shaded seam or flattening. Geometry before/after surface transfer must be unchanged within1micrometre, original body coordinates/fist exact and outside wrist support unchanged. If credible, six fresh saved-scene controls. No automatic renewal or art/motion promotion; if worse retain528as explicitly limited progress.",
+    "native_recipe": {
+      "path": "results/grip494-native/c460/thumb-over-recipe.json",
+      "sha256": "aa2b7ec217eeca33d5026e026c7015ca302c33b2909f4730ccb8550d3f4a0f04"
+    }
+  },
+  {
+    "id": "axial",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Same-source actual six-view images must retain closed wrist/fist/distinct thumb and seated shaft without abrupt shaded seam or flattening. Geometry before/after surface transfer must be unchanged within1micrometre, original body coordinates/fist exact and outside wrist support unchanged. If credible, six fresh saved-scene controls. No automatic renewal or art/motion promotion; if worse retain528as explicitly limited progress.",
+    "native_recipe": {
+      "path": "results/grip494-native/axial-recipe.json",
+      "sha256": "5859a8aa9f231bd759631fcc482bc5ee4ec42c2dfd4632d068900f49b8fb3786"
+    }
+  },
+  {
+    "id": "shotClose",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Same-source actual six-view images must retain closed wrist/fist/distinct thumb and seated shaft without abrupt shaded seam or flattening. Geometry before/after surface transfer must be unchanged within1micrometre, original body coordinates/fist exact and outside wrist support unchanged. If credible, six fresh saved-scene controls. No automatic renewal or art/motion promotion; if worse retain528as explicitly limited progress.",
+    "native_recipe": {
+      "path": "results/grip500-whole-grip/c493/shotClose-recipe.json",
+      "sha256": "6f699e4c09f49388b369cd56ee7b5f8897b12c7330a02ff54d81cd0b5769a46e"
+    }
+  },
+  {
+    "id": "shotMedium",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Same-source actual six-view images must retain closed wrist/fist/distinct thumb and seated shaft without abrupt shaded seam or flattening. Geometry before/after surface transfer must be unchanged within1micrometre, original body coordinates/fist exact and outside wrist support unchanged. If credible, six fresh saved-scene controls. No automatic renewal or art/motion promotion; if worse retain528as explicitly limited progress.",
+    "native_recipe": {
+      "path": "results/grip500-whole-grip/c493/shotMedium-recipe.json",
+      "sha256": "d621f92c20cdb632f916a882cc22a12d494f762b98143fc0898c972e6a994f54"
+    }
+  }
+]

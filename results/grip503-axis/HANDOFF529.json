@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "reason": "method_stop",
+  "evidence": {
+    "outcome": {
+      "path": "results/grip503-axis/FINAL_STATE.json",
+      "sha256": "7b8f4900efc2bfa67cfbe756b3e849d6256556ec3913025953fc4df609b6315f"
+    },
+    "proposal": {
+      "path": "results/grip503-axis/NEXT_ONE_CYCLE.json",
+      "sha256": "d50bb6f3bf1a19117b6d29f10402c7ecf45207b556ce6e2c57993b87dec9c797"
+    },
+    "review": {
+      "path": "results/grip503-axis/closure-knowledge-gate.json",
+      "sha256": "59984de9e5fd55998e81ea91e972055fa0682613cb4a15b5786604c05037d9f3"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh335-supporting-appearance",
+  "cycle": 529,
+  "progress": {
+    "task": "sikh335-supporting-appearance",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 255,
+    "historical_slots": 261,
+    "remaining": 0,
+    "feature_age": {
+      "leader-grasp-anatomy": 179
+    },
+    "completed_result_age": {
+      "leader-grasp-anatomy": 179
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "leader-grasp-anatomy": 1
+    },
+    "lineage": [
+      "leader-finish429",
+      "nihang-form",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "leader-finish429": 189,
+      "nihang-form": 255,
+      "trailer01": 255,
+      "release01": 255
+    },
+    "retirement": [],
+    "warnings": [
+      "leader-grasp-anatomy"
+    ],
+    "blocked_features": [
+      "leader-grasp-anatomy"
+    ],
+    "proof_stamps": {
+      "leader-grasp-anatomy": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  }
+}
