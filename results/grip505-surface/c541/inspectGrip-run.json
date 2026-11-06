@@ -1,0 +1,42 @@
+{
+  "id": "grip505-c541-inspectGrip",
+  "task": "sikh335-supporting-appearance",
+  "step": "inspectGrip",
+  "cycle": 541,
+  "fingerprint": "a5c34db5e64ca227ad6bf2f76a3732f582d2133cc031957026cc2f745ed6836f",
+  "parent": {
+    "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+    "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+  },
+  "job_digest": "b5c91657eff66bd00b3d7d74b4717bf394bdd965724904849fb0e5fc042b8028",
+  "handler_digest": "3c5cac95bc191ae72bbf4eb8ef14d5841afbff397b710d648ce032dbd7644b46",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/grip505-c541-inspectGrip/snapshot.json",
+      "sha256": "273f9f55fcf0e4f457454d0e76bb61c41a51b15eff60e085bc68715b63593883"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/grip505-c541-inspectGrip/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/grip505-c541-inspectGrip/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/grip505-c541-inspectGrip/scene.blend",
+      "sha256": "a85322657e70dfe0de667e9c4a69b3eec3ca363d72ad09672ad1e4755f5e9861"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/grip505-c541-inspectGrip/patch-evidence.json",
+      "sha256": "4c213676c274901acb809cd9cf20eb2df5f7631af3bb226935b7b7d071342020"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/grip503-axis/c529/inspect-recipe.json",
+    "sha256": "7b145c6ed7145ce22cc9aafc13b2e3b703bc900bdb1bbcd8d5007c9b44bf0fdb"
+  }
+}

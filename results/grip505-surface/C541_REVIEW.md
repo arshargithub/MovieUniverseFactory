@@ -1,0 +1,5 @@
+#541FAIL: sampled skin changes colour but interface remains visible
+
+Actual axial/palm/thumb images retain a hard strip near the cuff. Enlarged matched browser view of534vs541confirms it;541changes strip tone rather than closing the interface. The genuinely forced final-output flat-material control also retains the rectangular shading transition when enlarged. Do not pass or credit the colour change as seam closure. Original geometry, original UV layers, body material and palm weight0were preserved.
+
+Next542stops UV/grain variants and tests explicit tangent-normal continuity on clean534: recover native forearm and source-hand endpoint normals from the saved pre-merge control, prescribe a continuous bridge normal field matching those endpoints, and preserve original shading outside the wrist. This is a surface-normal target with exact positions frozen, not new anatomy or another blur-strength variant. Original534is retained, not a stack of540/541finishes. No art/animation acceptance or grant renewal.

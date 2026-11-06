@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "guard": "GRIP482_CONTACT",
+  "definition": {
+    "wrist_bend": 0.65,
+    "palm_contact_gap": 0.006,
+    "shaft_penetration": 0.003,
+    "finger_surface_gap": 0.004,
+    "index_gap": 0.006,
+    "thumb_distal_pad_gap": 0.006,
+    "bone_overlap": 0,
+    "backward_curl": 0,
+    "erect_thumb": 0,
+    "index_below_pinky": 0,
+    "hand_horse_penetration": 0,
+    "enclosure_deficit": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip_fk482.py",
+    "sha256": "c706387bdc283b72d65138c531473ba9d8096ed3c7509eee58ead9dd6c5b422d"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "0f36ac5dd955189f8faf15715674719e42d5cc4759589de292b151653bccdbae"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/grip505-typed-tests/stdout.log",
+    "sha256": "d51b63b3efb8b29586485a167035b743409c3c5fb873004a02d49437800171d5"
+  },
+  "checks": {
+    "closed_recipe": true,
+    "exact_retained_source": true,
+    "explicit_restore_veto": true
+  },
+  "scope": "Software admission only, not material/API/art qualification."
+}

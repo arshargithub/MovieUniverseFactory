@@ -1,0 +1,127 @@
+{
+  "status": "STATIC_PROGRESS_PENDING_DIRECTOR_ACCEPTANCE",
+  "exchange": 505,
+  "task": "sikh335-supporting-appearance",
+  "current_cycle": 542,
+  "authority": {
+    "path": "results/grip505-surface/DIRECTOR505.md",
+    "sha256": "90cf3f2716b5c4e4c32ff4e457b846392c93f78e5d9d9f773572eb080e199e2f"
+  },
+  "logical_window": [
+    535,
+    544
+  ],
+  "used": 8,
+  "unused_authorized_slots": [
+    543,
+    544
+  ],
+  "not_authorized_backend_slack": [
+    545
+  ],
+  "diagnostic_only": [
+    535,
+    538
+  ],
+  "planned_not_run": [
+    539
+  ],
+  "rejected": [
+    536,
+    537,
+    540,
+    541
+  ],
+  "best_retained": {
+    "path": ".runtime/factory-native/grip505-c542-gripTarget/scene.blend",
+    "sha256": "85839540cba8f2a38cbe3748f0b9725f46321daa9ad7f2e20b2322244728df70"
+  },
+  "review": {
+    "path": "results/grip505-surface/C542_REVIEW.md",
+    "sha256": "d220dc7813f19afd0bcb88955bfb9e8909720a5f73d7a6483f35415f7d408d47"
+  },
+  "surface_readback": {
+    "path": ".runtime/factory-native/grip505-c542-gripTarget/surface505.json",
+    "sha256": "43112aee3fdd4fb31fe7ffb91aea008883bcefa8e87fb23afa16d939962ce18b"
+  },
+  "fresh_controls": {
+    "path": "results/grip505-surface/FRESH542_VERIFIED.json",
+    "sha256": "84469d4553264b70c39563508a2cf3aef8c8e314667d4929f94e82eb4c663f4b"
+  },
+  "images_manifest": {
+    "path": "results/grip494-native/review/grip505-542-manifest.json",
+    "sha256": "c57640ccdc2dd0ec77cd38487267fd920bdada4cbf9a5d04938d3834741c27aa"
+  },
+  "gallery": {
+    "path": "results/grip505-surface/GALLERY_HTTP_VERIFIED.json",
+    "sha256": "a4fe88afe9a1d656407c296d8e0e2bec27e51d851ad372316bae4e3e5fd442bc"
+  },
+  "software_tests": 19,
+  "test_evidence": {
+    "path": ".runtime/context-hygiene/runs/grip505-final-tests-corrected/stdout.log",
+    "sha256": "799a95b7e0bdf4aa8a74d6956a27d993a8eb122b9ccddbf32792f3e2a9ad9143"
+  },
+  "failed_test_invocation": {
+    "path": ".runtime/context-hygiene/runs/grip505-final-tests/stderr.log",
+    "sha256": "ae851df91a5dc01058a0aa43b86ce86ec0e17f3fd7b926cd330590118988f2fa"
+  },
+  "software_limits": "Software regressions only; actual native and agent visual checks separately retained. No qualified automatic art reviewer.",
+  "artistic_acceptance": false,
+  "director_acceptance": false,
+  "motion_binding": "NOT_RUN; frame276static only; not a production-ready moving hand.",
+  "governance": {
+    "task": "sikh335-supporting-appearance",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 268,
+    "historical_slots": 261,
+    "remaining": 2,
+    "feature_age": {
+      "leader-grasp-anatomy": 192
+    },
+    "completed_result_age": {
+      "leader-grasp-anatomy": 191
+    },
+    "unresolved_cycles": [
+      "sikh335-supporting-appearance:542"
+    ],
+    "ineffective_interventions": {
+      "leader-grasp-anatomy": 1
+    },
+    "lineage": [
+      "leader-finish429",
+      "nihang-form",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "leader-finish429": 202,
+      "nihang-form": 268,
+      "trailer01": 268,
+      "release01": 268
+    },
+    "retirement": [],
+    "warnings": [
+      "leader-grasp-anatomy"
+    ],
+    "blocked_features": [
+      "leader-grasp-anatomy"
+    ],
+    "proof_stamps": {
+      "leader-grasp-anatomy": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "protected": {
+    "path": "results/grip505-surface/PROTECTED505.json",
+    "sha256": "c25f75dd8ac3740e95444c79dab962846c26b5978c1f2d806627093ab0b5b7ca"
+  },
+  "model": "Director501Sol6.1High all stages; selector/effort Director-reported",
+  "root_tokens": null,
+  "new_spend": 0,
+  "separate_model_calls": 0,
+  "pushed": false,
+  "s3_backup": false,
+  "remaining_blocker": "Director static visual acceptance, then separately authorized moving binding/contact qualification; no further static variant justified by current images.",
+  "scope": "Wrist surface only. Original fist geometry/material, rig/other arm/horse/rear/tail/world/camera/audio preserved."
+}

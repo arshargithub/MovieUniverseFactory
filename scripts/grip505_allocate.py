@@ -1,0 +1,10 @@
+"""Exact ten-slot Director505 continuation, preserving original counters."""
+from pathlib import Path
+import json
+from movie_factory import production_workflow as w,production_knowledge as p,production_governance as g,production_allowance as a
+R=Path.cwd();D=R/'results/grip505-surface';T='sikh335-supporting-appearance';C=w.Controller(R,'.runtime/factory-entry.sqlite3');b=lambda path:dict(path=path,sha256=p.file_hash(R/path));s=C.state(T);assert s['cycle']==535 and s['stage']=='BRIEFING'
+x=dict(decision='approve_additional_corrections',task=T,additional_corrections=10,prior_cycle=535,prior_max_corrections=535,director_reply='Approving upto 10 more cycles for this',question='Prepared named-UV/render-layer static correction and six-view verification only.',human_source=b('results/grip505-surface/DIRECTOR505.md'),logical_window=[535,544],scope='Unreserved535draft may execute after reviewed source refresh; no source-repair refund or extra535authority.')
+f='results/grip505-surface/ALLOWANCE.json';(R/f).write_text(json.dumps(x,indent=2)+'\n');C.route_request('grip505-allowance-entry',dict(text='Apply up to ten additional static grip cycles.',operations=['code','document'],amendment_task=T,authority=b(f),rationale='Explicit505grant; retain original task and logical535..544boundary.'))
+a.extend(C,T,'grip505-allowance-entry',b(f),'grip505-extend-ten')
+with C.connect() as con:z=g.snapshot(con);old=z['tasks'][T]['remaining_allocation'];spent=g.task_progress(z,T)['spent']
+f='results/grip505-surface/task-allocation.json';x=dict(decision='approve_task_allocation',task=T,old_allocation=old,new_allocation=spent+10,human_source=b('results/grip505-surface/DIRECTOR505.md'),reason='Ten finite logical535..544slots; current535unreserved. Backend535not authority.');(R/f).write_text(json.dumps(x,indent=2)+'\n');C.governance(T,'task_allocation',dict(task=T,allocation=spent+10,authority=b(f)),'grip505-allocation-ten');print('535..544authorized; current',C.state(T)['cycle'],'backend ceiling',C.state(T)['max_corrections'])

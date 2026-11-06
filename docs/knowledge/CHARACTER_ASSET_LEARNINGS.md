@@ -1,5 +1,27 @@
 # Character asset learning and review contract
 
+## Exchange505 — a static wrist shading interface is not new anatomy
+
+On the retained534fist/bridge, smoothing flags and a corner-domain blur made no
+meaningful visible change. Actual emission ownership, supported-field readback
+and paired images separated absence of effect from an ineffective method.
+Blender's Blur Attribute does not support corner fields; evaluating it on points
+produced an effect but still did not close the wrist highlight. A pigment/rest
+mapping trial changed its colour without fixing the interface. Keep those failed
+controls; do not stack them or infer progress from new hashes.
+
+542instead matches the bridge normal field to the exact premerge hand/forearm
+endpoints. Matched enlarged views show the rectangular highlight removed while
+positions, original skin material and fist shape stay fixed. All six fresh
+saved-scene views were inspected. This is bounded static evidence at276, not
+moving-rig or automated artistic qualification. Separate inside-effect checks,
+outside-preservation vetoes, actual revealing/intended views and Director
+acceptance. Use active typed node sockets and fail closed on ambiguity. Sampling
+noise is not improvement; compare matched render profiles. Stop further variants
+when the scoped evidence holds;505used8of10slots. See the exact
+[review](../../results/grip505-surface/C542_REVIEW.md) and
+[lessons](../../results/grip505-surface/LEARNINGS.md).
+
 ## Exchange460 — changing angles did not repair the arm performance
 
 The Director rejected457–458after an actual reference/current comparison. An older

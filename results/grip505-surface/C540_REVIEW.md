@@ -1,0 +1,5 @@
+#540FAIL: real normal change, pale strip remains
+
+Viewed axial/palm/thumb/dorsal first. The near-cuff pale strip remains in palm/thumb controls, so no completed wrist claim. Normal change is now real: POINT evaluation,2830selected points exactly matching independent Python selection, maximum normal change0.2421, outside error2.154e-7, positions0. Axial differences>3levels occur in571pixels atx37..71,y357..470, but a numerical/difference result is not visual closure.
+
+Stop normal-field variations. Retain534as the clean geometric source instead of stacking a failed finish.541tests material sampling continuity on the known blue bridge: per-corner nearest native-forearm UV sampling, sampled-colour blending at the hand stump rather than interpolating unrelated UV coordinates, and restoration of the consumed MF361 rest-coordinate attribute locally. No positions/rig/palm/fingers/whole-film palette changes. A forced final-output flat-material control must qualify the shader diagnostic itself. Actual reverse/intended images still veto. Same535..544finite grant; no extra spend/calls.

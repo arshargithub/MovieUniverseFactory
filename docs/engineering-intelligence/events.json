@@ -3620,6 +3620,21 @@
         "results/grip504-surface/C534_CLOSURE_REVIEW.md",
         "results/grip504-surface/LEARNINGS.md"
       ]
+    },
+    {
+      "event_id": "grip505-static-surface-outcome",
+      "event_type": "engineering_outcome",
+      "reported_model": "gpt-6.1-sol",
+      "reported_reasoning_effort": "high",
+      "runtime_verified": false,
+      "usage_tokens": null,
+      "scope": "Eight logical535..542slots; no separate model calls or spend;543\u2013544unused.",
+      "outcome": "535/538diagnosis;536/537no visible effect;539planned NOT_RUN;540normal blur and541pigment rejected.542endpoint-matched normals remove wrist highlight in actual matched static views; all six fresh controls inspected. No qualified automated hand-art verdict, moving binding or Director acceptance.",
+      "evidence": [
+        "results/grip505-surface/FINAL_STATE.json",
+        "results/grip505-surface/C542_REVIEW.md",
+        "results/grip505-surface/LEARNINGS.md"
+      ]
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",

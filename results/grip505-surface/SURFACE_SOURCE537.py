@@ -1,0 +1,89 @@
+"""Static534surface controls. No mesh, pose or retained shader changes."""
+import hashlib,json
+from pathlib import Path
+import numpy as np
+SOURCE='d2af68bc28c6fc2ba9e6cac5eb8973762cc96eb61b7830bb24b0f1701cd03dd3'
+OBJECTS=('MF coherent Nihang body','502 UNBOUND static fist target','504 static wrist bridge input')
+def geometry_digest(bpy):
+ h=hashlib.sha256()
+ for ob in sorted(bpy.data.objects,key=lambda x:x.name):
+  if ob.type=='MESH':
+   h.update(ob.name.encode());h.update(np.asarray([v.co[:] for v in ob.data.vertices],dtype=np.float64).tobytes());h.update(np.asarray(ob.matrix_world,dtype=np.float64).tobytes())
+  elif ob.type=='ARMATURE':
+   h.update(ob.name.encode())
+   for bone in ob.pose.bones:h.update(bone.name.encode());h.update(np.asarray(bone.matrix,dtype=np.float64).tobytes())
+ return h.hexdigest()
+def run(bpy,out,loader):
+ fail=loader('nihang_spear436').failure_tools();h=loader('nihang_grip_fk482');ctx=fail.native_context(out,__file__);valid=ctx['source']['sha256']==SOURCE
+ fail.write_guard(out,ctx,h.SOURCE_GUARD,'source',dict(source_valid=dict(value=int(not valid),threshold=0,frame=276,entity='Exact534static wrist, not artistic qualification',expected=SOURCE,actual=ctx['source']['sha256'],space='source')))
+ if not valid:raise ValueError('GRIP505_STATIC_SOURCE')
+ scene=loader('nihang_support').select_production_scene(bpy);scene.frame_set(276);bpy.context.view_layer.update();objects=[bpy.data.objects[n] for n in OBJECTS];original={ob.name:list(ob.data.materials) for ob in objects};material=objects[0].data.materials[0];before=geometry_digest(bpy)
+ shader=dict(name=material.name,nodes=[dict(name=n.name,type=n.bl_idname,operation=getattr(n,'operation',None)) for n in material.node_tree.nodes],links=[dict(source=l.from_node.name,source_socket=l.from_socket.name,target=l.to_node.name,target_socket=l.to_socket.name) for l in material.node_tree.links]);(out/'shader505.json').write_text(json.dumps(shader,indent=2)+'\n')
+ saved=(scene.camera,scene.render.engine,scene.render.resolution_x,scene.render.resolution_y,scene.render.resolution_percentage,scene.render.filepath);lights=set(o for o in bpy.data.objects if o.type=='LIGHT');images=[]
+ try:
+  for mode in ['flat','nobump']:
+   mat=material.copy() if mode=='nobump' else bpy.data.materials.new('505 transient flat surface control');mat.name='505 TRANSIENT '+mode;mat.use_nodes=True;bs=next((n for n in mat.node_tree.nodes if n.type=='BSDF_PRINCIPLED'),None)
+   if bs is None:raise ValueError('GRIP505_PRINCIPLED_MISSING')
+   if mode=='flat':bs.inputs['Base Color'].default_value=(.42,.22,.12,1);bs.inputs['Roughness'].default_value=.62
+   else:
+    for link in list(bs.inputs['Normal'].links):mat.node_tree.links.remove(link)
+   for ob in objects:
+    for i in range(len(ob.data.materials)):ob.data.materials[i]=mat
+   camera=loader('nihang_control').diagnostic_camera(bpy,'grip481_axial');scene.camera=camera;scene.render.engine='BLENDER_EEVEE';scene.render.resolution_x=scene.render.resolution_y=768;scene.render.resolution_percentage=100;path=out/f'DIAGNOSTIC-{mode}-axial.png';scene.render.filepath=str(path);bpy.ops.render.render(write_still=True);images.append(dict(mode=mode,file=path.name,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),scope='Diagnostic surface isolation only, no retained palette/style choice.'))
+   bpy.data.objects.remove(camera,do_unlink=True)
+   for ob in list(bpy.data.objects):
+    if ob.type=='LIGHT' and ob not in lights:bpy.data.objects.remove(ob,do_unlink=True)
+   for ob in objects:
+    for i,m in enumerate(original[ob.name]):ob.data.materials[i]=m
+   bpy.data.materials.remove(mat)
+ finally:
+  for ob in objects:
+   for i,m in enumerate(original[ob.name]):ob.data.materials[i]=m
+  scene.camera,scene.render.engine,scene.render.resolution_x,scene.render.resolution_y,scene.render.resolution_percentage,scene.render.filepath=saved
+ if geometry_digest(bpy)!=before or any(list(ob.data.materials)!=original[ob.name] for ob in objects):raise ValueError('GRIP505_DIAGNOSTIC_RESTORE')
+ (out/'surface505.json').write_text(json.dumps(dict(frame=276,source=ctx['source'],diagnostic=True,geometry_unchanged=True,materials_restored=True,images=images,artistic_acceptance=False,unbound=True),indent=2)+'\n')
+ return dict(source=ctx['source'],diagnostic=True,geometry_unchanged=True,materials_restored=True)
+
+def smooth(bpy,out,loader,*,blur=False):
+ """Local shade flags only. Exact positions, materials, outside normals frozen."""
+ fail=loader('nihang_spear436').failure_tools();h=loader('nihang_grip_fk482');ctx=fail.native_context(out,__file__)
+ if ctx['source']['sha256']!=SOURCE:raise ValueError('GRIP505_STATIC_SOURCE')
+ fail.write_guard(out,ctx,h.SOURCE_GUARD,'source',dict(source_valid=dict(value=0,threshold=0,frame=276,entity='Exact534static surface source',expected=SOURCE,actual=ctx['source']['sha256'],space='source')))
+ scene=loader('nihang_support').select_production_scene(bpy);scene.frame_set(276);bpy.context.view_layer.update();body=bpy.data.objects[OBJECTS[0]];rig=bpy.data.objects['MF coherent Nihang rig'];w=np.asarray(rig.matrix_world@rig.pose.bones['wrist.L'].head);n=np.asarray(rig.matrix_world@rig.pose.bones[rig.data.bones['wrist.L'].parent.name].head)-w;n/=np.linalg.norm(n);before=geometry_digest(bpy)
+ def sample():
+  ev=body.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh(preserve_all_data_layers=True,depsgraph=bpy.context.evaluated_depsgraph_get())
+  try:
+   points=np.asarray([ev.matrix_world@v.co for v in me.vertices]);loops=np.asarray([l.vertex_index for l in me.loops]);normals=np.asarray([v.vector[:] for v in me.corner_normals]);centres=np.asarray([ev.matrix_world@f.center for f in me.polygons]);d=centres-w;local=(d@n>-.015)&(d@n<.06)&(np.linalg.norm(d,axis=1)<.085);smooth=np.asarray([f.use_smooth for f in me.polygons]);return points,loops,normals,dict(local_faces=int(local.sum()),local_flat=int((local&~smooth).sum()),custom_normals=me.has_custom_normals)
+  finally:ev.to_mesh_clear()
+ points,loops,normals,flags=sample();M=np.asarray(body.matrix_world);wl=(np.linalg.inv(M)@np.r_[w,1.])[:3];nl=M[:3,:3].T@n;nl/=np.linalg.norm(nl)
+ group=bpy.data.node_groups.new('505 local wrist shade continuity','GeometryNodeTree');group.interface.new_socket(name='Geometry',in_out='INPUT',socket_type='NodeSocketGeometry');group.interface.new_socket(name='Geometry',in_out='OUTPUT',socket_type='NodeSocketGeometry');nodes=group.nodes;links=group.links;inp=nodes.new('NodeGroupInput');output=nodes.new('NodeGroupOutput');pos=nodes.new('GeometryNodeInputPosition');sub=nodes.new('ShaderNodeVectorMath');sub.operation='SUBTRACT';sub.inputs[1].default_value=wl;links.new(pos.outputs['Position'],sub.inputs[0]);dot=nodes.new('ShaderNodeVectorMath');dot.operation='DOT_PRODUCT';dot.inputs[1].default_value=nl;links.new(sub.outputs['Vector'],dot.inputs[0]);dist=nodes.new('ShaderNodeVectorMath');dist.operation='LENGTH';links.new(sub.outputs['Vector'],dist.inputs[0]);limits=[]
+ scale=float(np.linalg.norm(M[:3,0]))
+ for socket,op,value in [(dot.outputs['Value'],'GREATER_THAN',-.008/scale),(dot.outputs['Value'],'LESS_THAN',.05/scale),(dist.outputs['Value'],'LESS_THAN',.08/scale)]:
+  q=nodes.new('ShaderNodeMath');q.operation=op;q.inputs[1].default_value=value;links.new(socket,q.inputs[0]);limits.append(q.outputs[0])
+ selection=limits[0]
+ for other in limits[1:]:
+  q=nodes.new('FunctionNodeBooleanMath');q.operation='AND';links.new(selection,q.inputs[0]);links.new(other,q.inputs[1]);selection=q.outputs[0]
+ geo=inp.outputs['Geometry']
+ for domain in ['FACE','EDGE']:
+  q=nodes.new('GeometryNodeSetShadeSmooth');q.domain=domain;q.inputs['Shade Smooth'].default_value=True;links.new(geo,next(x for x in q.inputs if x.type=='GEOMETRY'));links.new(selection,q.inputs['Selection']);geo=next(x for x in q.outputs if x.type=='GEOMETRY')
+ if blur:
+  # Free corner normals are static here. Smooth only inside the bounded wrist;
+  # use original corner normals everywhere else and verify outside equality.
+  normal=nodes.new('GeometryNodeInputNormal');average=nodes.new('GeometryNodeBlurAttribute');average.data_type='FLOAT_VECTOR';average.inputs['Iterations'].default_value=6;links.new(normal.outputs['Normal'],average.inputs['Value']);links.new(selection,average.inputs['Weight'])
+  shifted=nodes.new('ShaderNodeMath');shifted.operation='SUBTRACT';shifted.inputs[1].default_value=.018/scale;links.new(dot.outputs['Value'],shifted.inputs[0]);absolute=nodes.new('ShaderNodeMath');absolute.operation='ABSOLUTE';links.new(shifted.outputs[0],absolute.inputs[0]);weight=nodes.new('ShaderNodeMapRange');weight.clamp=True;weight.interpolation_type='SMOOTHERSTEP';weight.inputs['From Min'].default_value=0.;weight.inputs['From Max'].default_value=.026/scale;weight.inputs['To Min'].default_value=1.;weight.inputs['To Max'].default_value=0.;links.new(absolute.outputs[0],weight.inputs['Value']);limited=nodes.new('ShaderNodeMath');limited.operation='MULTIPLY';links.new(weight.outputs['Result'],limited.inputs[0]);links.new(selection,limited.inputs[1]);inv=nodes.new('ShaderNodeMath');inv.operation='SUBTRACT';inv.inputs[0].default_value=1.;links.new(limited.outputs[0],inv.inputs[1]);parts=[]
+  for vector,factor in [(normal.outputs['Normal'],inv.outputs[0]),(average.outputs['Value'],limited.outputs[0])]:
+   q=nodes.new('ShaderNodeVectorMath');q.operation='SCALE';links.new(vector,q.inputs[0]);links.new(factor,q.inputs[3]);parts.append(q.outputs['Vector'])
+  add=nodes.new('ShaderNodeVectorMath');add.operation='ADD';links.new(parts[0],add.inputs[0]);links.new(parts[1],add.inputs[1]);normalize=nodes.new('ShaderNodeVectorMath');normalize.operation='NORMALIZE';links.new(add.outputs['Vector'],normalize.inputs[0]);setter=nodes.new('GeometryNodeSetMeshNormal');setter.mode='FREE';setter.domain='CORNER';links.new(geo,next(x for x in setter.inputs if x.type=='GEOMETRY'));vectors=[x for x in setter.inputs if x.type=='VECTOR' and not x.hide];assert len(vectors)==1,'GRIP505_NORMAL_SOCKET';links.new(normalize.outputs['Vector'],vectors[0]);geo=next(x for x in setter.outputs if x.type=='GEOMETRY')
+ links.new(geo,output.inputs['Geometry']);mod=body.modifiers.new('505 local wrist shading only','NODES');mod.node_group=group;bpy.context.view_layer.update();after,aloops,anormals,aflags=sample()
+ if points.shape!=after.shape or not np.array_equal(loops,aloops):raise ValueError('GRIP505_TOPOLOGY_CHANGED')
+ d=points-w;outside=(np.linalg.norm(d,axis=1)>.10)|(d@n<-.035)|(d@n>.075);outside_error=float(np.max(np.linalg.norm(anormals-normals,axis=1)[outside[loops]]));position_error=float(np.max(np.abs(after-points)))
+ report=dict(frame=276,source=ctx['source'],before_flags=flags,after_flags=aflags,position_error=position_error,outside_normal_error=outside_error,geometry_unchanged=geometry_digest(bpy)==before,material_unchanged=True,unbound=True,artistic_acceptance=False,method='Local six-iteration blended free corner normals, exact positions/materials retained.' if blur else 'Local FACE/EDGE shade-smooth flags, no custom normal vectors or geometry editing.')
+ (out/'surface505.json').write_text(json.dumps(report,indent=2)+'\n')
+ if position_error>1e-7 or outside_error>1e-5 or not report['geometry_unchanged']:raise ValueError('GRIP505_SMOOTH_PROTECTION')
+ saved=(scene.camera,scene.render.engine,scene.render.resolution_x,scene.render.resolution_y,scene.render.resolution_percentage,scene.render.filepath);lights=set(o for o in bpy.data.objects if o.type=='LIGHT')
+ for label,view in [('axial','grip481_axial'),('palmar','grip481_palmar'),('thumb','grip482_thumb_over'),('dorsal','grip481_dorsal')]:
+  cam=loader('nihang_control').diagnostic_camera(bpy,view);scene.camera=cam;scene.render.engine='BLENDER_EEVEE';scene.render.resolution_x=scene.render.resolution_y=768;scene.render.resolution_percentage=100;scene.render.filepath=str(out/f'INTERNAL-{label}.png');bpy.ops.render.render(write_still=True);bpy.data.objects.remove(cam,do_unlink=True)
+  for ob in list(bpy.data.objects):
+   if ob.type=='LIGHT' and ob not in lights:bpy.data.objects.remove(ob,do_unlink=True)
+ scene.camera,scene.render.engine,scene.render.resolution_x,scene.render.resolution_y,scene.render.resolution_percentage,scene.render.filepath=saved
+ return report
