@@ -1110,6 +1110,35 @@ class Controller:
         return self._change(task, event_id, 'note_unmeasured_historical_scope',
                             ([brief,outcome_event,evidence] if keys is None else [brief,outcome_event,evidence,asked]), apply)
 
+    def note_undispatched_historical_plan506(self, task, brief, cycle, evidence, event_id):
+        """Record NOT_TESTED only for an admitted plan that never reached native.
+
+        Retains counters, authority, failures and the current stage. An existing
+        native reservation, outcome or candidate vetoes this narrow bookkeeping
+        repair; artistic success and recovery authority cannot be created here.
+        """
+        rc.binding(self.root,brief);bindings(self.root,evidence)
+        require(evidence and type(cycle) is int,'UNDISPATCHED506_EVIDENCE')
+        old=pk.read_json(self.root,brief['path']);digest=pk.digest(old)
+        def apply(con):
+            state=self._state(con,task);value=retro.fresh(con,state)
+            require(0<=cycle<state['cycle'] and digest!=pk.digest(state.get('brief')),'UNDISPATCHED506_NOT_HISTORICAL')
+            require(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'JOB_STILL_ACTIVE')
+            require(not con.execute('SELECT 1 FROM native_runs WHERE task=? AND cycle=?',(task,cycle)).fetchone(),'UNDISPATCHED506_NATIVE_EXISTS')
+            admitted=[]
+            for (encoded,) in con.execute('SELECT state FROM events WHERE task=? AND json_extract(state,\'$.cycle\')=? AND json_extract(state,\'$.stage\')=\'EXECUTING\'',(task,cycle)):
+                prior=json.loads(encoded)
+                if pk.digest(prior.get('brief'))==digest:admitted.append(prior)
+            require(admitted and not any(x.get('candidate') or x.get('review') or x.get('builder_record') for x in admitted),'UNDISPATCHED506_NO_CLEAN_ADMISSION')
+            require(not any(e['kind']=='outcome' and e['data'].get('plan')==digest for e in retro.events(con,task)),'UNDISPATCHED506_OUTCOME_EXISTS')
+            keys=sorted({x['key'] for x in value['interventions'].values() if x['plan']==digest and x['effect_required'] and 'result' not in x})
+            require(keys,'UNDISPATCHED506_NO_OPEN_TRIAL')
+            from copy import deepcopy
+            scoped=deepcopy(state);scoped['brief']=old
+            retro.outcome(con,scoped,event_id+':observation',dict(role='technical',attempt='undispatched506:'+str(cycle),observations=[dict(requirement=k,status='NOT_TESTED',observation='Canonical plan admitted, but zero native reservations, candidates and measured outcomes. Dispatch failed before launch; no artistic success/failure inferred.') for k in keys],evidence=dict(evidence,exact_historical_brief=brief),historical_cycle=cycle))
+            return state
+        return self._change(task,event_id,'note_undispatched_historical_plan506',[brief,cycle,evidence],apply)
+
     def retrospective_batch(self, task, items, event_id):
         """Atomic shared-response processing; each original item/event survives."""
         require(isinstance(items,list) and 0 < len(items) <= 32,'RETRO_BATCH_BOUND397')
