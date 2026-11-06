@@ -135,3 +135,18 @@ semantic judgment. Existing378/397/463/485/313boundaries, finite grants, method
 stops,412progress renders and509exact static acceptance/deferrals remain.
 Next package: bounded existing-controller readiness enforcement and adversarial
 proof; no production resumption/native work/calibration/spend/upload/push here.
+
+
+## Current511 — quality-readiness guards implemented and adopted
+
+Director511adopts510's bounded implementation/testing package. Read the
+[executable contract](QUALITY_READINESS_511.md) and
+[actual results](../../results/quality511/REPORT.md). Canonical511adoption adds
+no cycles/calls/art proofs or native/media changes. New admission and readiness
+require bound readbacks, influence coverage, worker evidence, phase clocks and
+qualified485receipts; severe escapes suspend the affected profile. Historical
+Director acceptance and509deferrals remain. Automatic hand-art judgment is still
+unqualified and313AVpending; software/history controls do not qualify perception.
+Next: bounded reviewer-capability proof and initial-drop producer qualification
+under actual authority, not more native corrections to compensate for a critic
+gap. S3/push not performed; checkpoint520.

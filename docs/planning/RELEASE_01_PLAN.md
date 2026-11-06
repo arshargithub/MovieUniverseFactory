@@ -4,6 +4,15 @@ Established 2026-09-17 at the Director's request. This is the active delivery pl
 
 ## Outcome and operating agreement
 
+Current focus511: [quality-readiness implementation](../../results/quality511/REPORT.md)
+is active in the canonical controller;13historical/control candidates inform
+negative tests. Required references, measured change/influence evidence, worker
+metadata, per-aspect clocks, defect closure and qualified image receipts gate
+readiness. Software qualification is separate from unqualified automatic hand
+judgment and pending313AV. No new production/media work or model calls. Next:
+bounded actual reviewer-capability proof and admitted producer interfaces before
+initial-drop construction.511does not grant those calls/cycles. Checkpoint520.
+
 Current focus510: Director formalizes the visible quality floor and autonomous
 correction expectation. [Critical challenge](../../results/review510-quality-boundary/CRITICAL_CHALLENGE.md)
 concludes509needs result-based readiness, coupled-change evidence and qualified

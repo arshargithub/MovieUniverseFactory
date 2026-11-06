@@ -1,0 +1,121 @@
+{
+  "status": "ENGINEERING_GUARDS_ADOPTED_AND_TESTED_NOT_PERCEPTUAL_QUALIFICATION",
+  "implementation_commits": [
+    "2c778012",
+    "c805c1fc",
+    "f38c2e16"
+  ],
+  "adoption": {
+    "path": "results/quality511/ADOPTION.json",
+    "sha256": "de0438510503ecb957eec537d000f0fca62d5c420b8c52c0d18a435bf4c66b25"
+  },
+  "tests": [
+    {
+      "label": "quality511-postadoption-suite",
+      "count": 3750,
+      "scope": "Full suite with live canonical511adoption, before last per-aspect clock refinement",
+      "evidence": {
+        "path": ".runtime/context-hygiene/runs/quality511-postadoption-suite/stdout.log",
+        "sha256": "dbd22419b107bbcdca3df8ddd621e7b56ca519816a65345195914c71aa70bcc3"
+      }
+    },
+    {
+      "label": "quality511-closed-tests-v2",
+      "count": 252,
+      "scope": "Current clock/numerical/controller/knowledge/retro/context regression subset",
+      "evidence": {
+        "path": ".runtime/context-hygiene/runs/quality511-closed-tests-v2/stdout.log",
+        "sha256": "ce13694883dd85c855edd2a317fede65bcb46829ba9e3908fb50c494c76130ee"
+      }
+    },
+    {
+      "label": "quality511-engine-binding-final",
+      "count": 96,
+      "scope": "Final authority-engine binding and quality regression tests",
+      "evidence": {
+        "path": ".runtime/context-hygiene/runs/quality511-engine-binding-final/stdout.log",
+        "sha256": "851a9fbf15fc5729fb3332f356664e2704378f9348d43207dc240de31149bcbf"
+      }
+    }
+  ],
+  "case_catalog": {
+    "path": "results/quality511/CASES.json",
+    "sha256": "38dc447ab440c8ace469db4b7a2a4ae699c001f1ba2f806c3ff788ee4a0488fc"
+  },
+  "history": {
+    "path": "results/quality511/HISTORY_VERIFIED.json",
+    "sha256": "b3acbf99c566d9b17b00f62b2caa42a943fc1a8a611c0eabc750337727b173aa"
+  },
+  "retained_native_metadata": {
+    "path": "results/quality511/RETAINED_NATIVE_METADATA.json",
+    "sha256": "1f0fb73f8faafc7ca1e3a2aa127194d7f06cb71462929d2329b5e7f38468c7ab"
+  },
+  "reference_video_probe": {
+    "path": "results/quality511/REFERENCE_VIDEO_PROBE.json",
+    "sha256": "6407b3ba1a11a2433432e80a0bd27b49b264099a5c51aecc1d260e02ffd6ef26"
+  },
+  "protected_masters": [
+    {
+      "id": "prep66",
+      "path": ".runtime/factory-native/sikh370-motion-c66-audit/scene.blend",
+      "sha256": "4b31c8428034de3635c23992d4e3068d43fa83fa49eae1fa6dac7103a9b3e748"
+    },
+    {
+      "id": "crest75",
+      "path": ".runtime/factory-native/sikh372-motion-c75-source/scene.blend",
+      "sha256": "9633bf00d5cabdedde370c2195729b9f1e5190e681130d75c2c9a6187b8701ca"
+    },
+    {
+      "id": "landing80",
+      "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+      "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44"
+    },
+    {
+      "id": "pashtun20",
+      "path": ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4",
+      "sha256": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b"
+    },
+    {
+      "id": "action_reference",
+      "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+      "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+    },
+    {
+      "id": "clean_source184",
+      "path": ".runtime/factory-native/sikh386-appearance-c184-source/scene.blend",
+      "sha256": "4db02a96be38c4cbbf94f6e86c4576e3284cc73539c808f014ec36fbba2db87b"
+    },
+    {
+      "id": "source482",
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    },
+    {
+      "id": "source550",
+      "path": ".runtime/factory-native/grip506-c550-gripTarget/scene.blend",
+      "sha256": "fe2427d74cfa8ab08d4c6dcc5d3ffc623a5404f49cd6255cdc352f2d7a1db9b8"
+    }
+  ],
+  "static509_images_verified": 6,
+  "task": {
+    "task": "sikh335-supporting-appearance",
+    "cycle": 556,
+    "max_corrections": 561,
+    "stage": "EXECUTING"
+  },
+  "governance_unchanged": true,
+  "qualified_new_perceptual_profile": false,
+  "new_native_jobs": 0,
+  "new_model_calls": 0,
+  "new_spend": 0,
+  "push": false,
+  "s3": false,
+  "root_tokens": null,
+  "net_work_seconds": null,
+  "limitations": [
+    "Readbacks/dependency graph still require an honest admitted producer and scope challenge.",
+    "Known history is not held-out semantic calibration.",
+    "Human313AV and unqualified hand critic remain.",
+    "Raw chat/OS tools are instruction-governed, not intercepted."
+  ]
+}

@@ -1,5 +1,10 @@
 # Quality-floor clarification — Director510
 
+**Current511:** the bounded readiness extension is implemented and adopted in
+the canonical controller. Read [its executable contract and qualification limits](QUALITY_READINESS_511.md)
+before new covered admission or handoff.510's proposal wording below is preserved
+as history;511does not confer perceptual qualification or new production authority.
+
 Director510's instruction is binding: efficient quality preserves a high visible
 quality floor. Within authorized work, the agent owns correction until the scoped
 integrated result is likely to pass review. Routine anatomy, contact, realism,

@@ -1,0 +1,439 @@
+{
+  "scope": "Existing worker/job/image metadata only; no new render, anatomy/motion/visibility qualification",
+  "views": [
+    {
+      "view": "palmar",
+      "metadata": "VERIFIED_EXISTING_NATIVE_OUTPUT",
+      "sample": {
+        "id": "palmar",
+        "native": {
+          "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+          "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+        },
+        "image": {
+          "path": ".runtime/factory-native/grip508-c556-palmar/frame.png",
+          "sha256": "845bc93ea9154aa93a8872bdd5dc255a297dd182c23c76a81e2940eaaf587810"
+        },
+        "frame_manifest": {
+          "path": ".runtime/factory-native/grip508-c556-palmar/frames.json",
+          "sha256": "777d28ceafff7ccb88600f04a792fe3b5414a67e723943eda2d09fa9d60877af"
+        },
+        "job": {
+          "path": ".runtime/factory-native/grip508-c556-palmar/job.json",
+          "sha256": "5132e3de1e7d64c3084aff3e41148dc5786296cab5ec9d62f6e07cffffa9f16a"
+        }
+      },
+      "conditions": {
+        "frame": 276,
+        "view": "grip508_palmar",
+        "engine": "BLENDER_EEVEE",
+        "subject": "Static508grasp review subject; visibility remains separately judged",
+        "width": 768,
+        "height": 768,
+        "camera_matrix": [
+          [
+            -0.766360878944397,
+            -0.019055502489209175,
+            0.642127513885498,
+            7.62192964553833
+          ],
+          [
+            0.642410159111023,
+            -0.022732334211468697,
+            0.7660237550735474,
+            -28.220800399780273
+          ],
+          [
+            9.038523529625309e-08,
+            0.9995598793029785,
+            0.02966262400150299,
+            5.0010809898376465
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "samples": 8
+      },
+      "mutations": [
+        {
+          "mutation": "engine",
+          "error": "QUALITY511_WORKER_IMAGE_OR_ENGINE"
+        },
+        {
+          "mutation": "frame",
+          "error": "QUALITY511_WORKER_FRAME_SCOPE"
+        },
+        {
+          "mutation": "width",
+          "error": "QUALITY511_WORKER_JOB_CONDITIONS"
+        }
+      ]
+    },
+    {
+      "view": "dorsal",
+      "metadata": "VERIFIED_EXISTING_NATIVE_OUTPUT",
+      "sample": {
+        "id": "dorsal",
+        "native": {
+          "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+          "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+        },
+        "image": {
+          "path": ".runtime/factory-native/grip508-c556-dorsal/frame.png",
+          "sha256": "c3a0c47e79e6eab1478b32ca7f787e83f2a61f610a7557605a2f7c4cc2168a65"
+        },
+        "frame_manifest": {
+          "path": ".runtime/factory-native/grip508-c556-dorsal/frames.json",
+          "sha256": "e937627c3ead8189af6863bc0d88198f17a18d2679dcadb61e6c8b475d85b47f"
+        },
+        "job": {
+          "path": ".runtime/factory-native/grip508-c556-dorsal/job.json",
+          "sha256": "40a0cb92c9efbe5274ec9fc33d25119b9e0ce83b23efb20c518377d3f6dd1434"
+        }
+      },
+      "conditions": {
+        "frame": 276,
+        "view": "grip508_dorsal",
+        "engine": "BLENDER_EEVEE",
+        "subject": "Static508grasp review subject; visibility remains separately judged",
+        "width": 768,
+        "height": 768,
+        "camera_matrix": [
+          [
+            0.766360878944397,
+            -0.01905575767159462,
+            -0.6421276330947876,
+            6.337674617767334
+          ],
+          [
+            -0.6424103379249573,
+            -0.022732388228178024,
+            -0.7660236358642578,
+            -29.75284767150879
+          ],
+          [
+            6.68568134187808e-08,
+            0.9995598793029785,
+            -0.029662830755114555,
+            4.941755771636963
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "samples": 8
+      },
+      "mutations": [
+        {
+          "mutation": "engine",
+          "error": "QUALITY511_WORKER_IMAGE_OR_ENGINE"
+        },
+        {
+          "mutation": "frame",
+          "error": "QUALITY511_WORKER_FRAME_SCOPE"
+        },
+        {
+          "mutation": "width",
+          "error": "QUALITY511_WORKER_JOB_CONDITIONS"
+        }
+      ]
+    },
+    {
+      "view": "axial",
+      "metadata": "VERIFIED_EXISTING_NATIVE_OUTPUT",
+      "sample": {
+        "id": "axial",
+        "native": {
+          "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+          "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+        },
+        "image": {
+          "path": ".runtime/factory-native/grip508-c556-axial/frame.png",
+          "sha256": "331d2ce1adbfebb4b81a6bc50ffa80e9d08bbca32e757364ebf1c0ba3286d0fd"
+        },
+        "frame_manifest": {
+          "path": ".runtime/factory-native/grip508-c556-axial/frames.json",
+          "sha256": "ad2a3e929436480301b47f5ed646f4ad4e5e4d34a0c73092e52b721f643eb6af"
+        },
+        "job": {
+          "path": ".runtime/factory-native/grip508-c556-axial/job.json",
+          "sha256": "f0472cd67c0b1a54ccb83c878a6286a4b0bd96930608c28b273b707379250c15"
+        }
+      },
+      "conditions": {
+        "frame": 276,
+        "view": "grip508_axial",
+        "engine": "BLENDER_EEVEE",
+        "subject": "Static508grasp review subject; visibility remains separately judged",
+        "width": 768,
+        "height": 768,
+        "camera_matrix": [
+          [
+            -0.7663608193397522,
+            -0.6070504784584045,
+            0.21019232273101807,
+            7.204546928405762
+          ],
+          [
+            0.642410397529602,
+            -0.7241784334182739,
+            0.2507478594779968,
+            -28.71871566772461
+          ],
+          [
+            1.3023338851780863e-07,
+            0.32719308137893677,
+            0.9449574947357178,
+            5.981800079345703
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "samples": 8
+      },
+      "mutations": [
+        {
+          "mutation": "engine",
+          "error": "QUALITY511_WORKER_IMAGE_OR_ENGINE"
+        },
+        {
+          "mutation": "frame",
+          "error": "QUALITY511_WORKER_FRAME_SCOPE"
+        },
+        {
+          "mutation": "width",
+          "error": "QUALITY511_WORKER_JOB_CONDITIONS"
+        }
+      ]
+    },
+    {
+      "view": "thumb",
+      "metadata": "VERIFIED_EXISTING_NATIVE_OUTPUT",
+      "sample": {
+        "id": "thumb",
+        "native": {
+          "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+          "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+        },
+        "image": {
+          "path": ".runtime/factory-native/grip508-c556-thumb/frame.png",
+          "sha256": "519d385de8969459fba36e0a2cff096156fc565e0c24083096a7c41fb2da9e6f"
+        },
+        "frame_manifest": {
+          "path": ".runtime/factory-native/grip508-c556-thumb/frames.json",
+          "sha256": "462ccc93910f6e0fc363550f2a7d0d5dba45a18bfe078f9bff69acd505d98d16"
+        },
+        "job": {
+          "path": ".runtime/factory-native/grip508-c556-thumb/job.json",
+          "sha256": "66f2398cd1146cc0ccc904e90dd85d2394ab7ae08f88abff38f6006dcc1d1e16"
+        }
+      },
+      "conditions": {
+        "frame": 276,
+        "view": "grip508_thumb",
+        "engine": "BLENDER_EEVEE",
+        "subject": "Static508grasp review subject; visibility remains separately judged",
+        "width": 768,
+        "height": 768,
+        "camera_matrix": [
+          [
+            -0.9213607907295227,
+            0.2774657607078552,
+            -0.2722260653972626,
+            6.714888095855713
+          ],
+          [
+            -0.3887085020542145,
+            -0.6576805114746094,
+            0.6452612280845642,
+            -28.328208923339844
+          ],
+          [
+            1.2199669185974926e-07,
+            0.7003349661827087,
+            0.7138143181800842,
+            5.7160234451293945
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "samples": 8
+      },
+      "mutations": [
+        {
+          "mutation": "engine",
+          "error": "QUALITY511_WORKER_IMAGE_OR_ENGINE"
+        },
+        {
+          "mutation": "frame",
+          "error": "QUALITY511_WORKER_FRAME_SCOPE"
+        },
+        {
+          "mutation": "width",
+          "error": "QUALITY511_WORKER_JOB_CONDITIONS"
+        }
+      ]
+    },
+    {
+      "view": "shotClose",
+      "metadata": "VERIFIED_EXISTING_NATIVE_OUTPUT",
+      "sample": {
+        "id": "shotClose",
+        "native": {
+          "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+          "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+        },
+        "image": {
+          "path": ".runtime/factory-native/grip508-c556-shotClose/frame.png",
+          "sha256": "5b00ca4ce168ed1ef66a5a329df66b51597f68257b549c8b314c8e75492b2416"
+        },
+        "frame_manifest": {
+          "path": ".runtime/factory-native/grip508-c556-shotClose/frames.json",
+          "sha256": "eb09be78a483af87aa39631ea419bb41f98df4519194c170d03d97fd0db84f29"
+        },
+        "job": {
+          "path": ".runtime/factory-native/grip508-c556-shotClose/job.json",
+          "sha256": "fecb81340db042b4ba384f283960f06c1a2d0249609806638afbc7cecca853cf"
+        }
+      },
+      "conditions": {
+        "frame": 276,
+        "view": "grip508_shotClose",
+        "engine": "BLENDER_EEVEE",
+        "subject": "Static508grasp review subject; visibility remains separately judged",
+        "width": 768,
+        "height": 768,
+        "camera_matrix": [
+          [
+            -0.5671688318252563,
+            -0.01354490127414465,
+            -0.8234901428222656,
+            6.0327887535095215
+          ],
+          [
+            -0.8236015439033508,
+            0.009327542036771774,
+            0.5670921206474304,
+            -28.334667205810547
+          ],
+          [
+            -6.711726285857367e-08,
+            0.9998647570610046,
+            -0.016445891931653023,
+            4.952505588531494
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "samples": 8
+      },
+      "mutations": [
+        {
+          "mutation": "engine",
+          "error": "QUALITY511_WORKER_IMAGE_OR_ENGINE"
+        },
+        {
+          "mutation": "frame",
+          "error": "QUALITY511_WORKER_FRAME_SCOPE"
+        },
+        {
+          "mutation": "width",
+          "error": "QUALITY511_WORKER_JOB_CONDITIONS"
+        }
+      ]
+    },
+    {
+      "view": "shotMedium",
+      "metadata": "VERIFIED_EXISTING_NATIVE_OUTPUT",
+      "sample": {
+        "id": "shotMedium",
+        "native": {
+          "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+          "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+        },
+        "image": {
+          "path": ".runtime/factory-native/grip508-c556-shotMedium/frame.png",
+          "sha256": "d380a9d9f91e748ad74e0a1d3e2c7fc6e73389fe7fc64f80f4cad96835fde940"
+        },
+        "frame_manifest": {
+          "path": ".runtime/factory-native/grip508-c556-shotMedium/frames.json",
+          "sha256": "8f801fd393d11a8bc6a66010eddf3d5faf15d80ab42531a23cfc8b445e72a1ad"
+        },
+        "job": {
+          "path": ".runtime/factory-native/grip508-c556-shotMedium/job.json",
+          "sha256": "3f7157bdaeee7c50a6c3d6402df8c5ff1b85657c3303279f68652964bea20ce3"
+        }
+      },
+      "conditions": {
+        "frame": 276,
+        "view": "grip508_shotMedium",
+        "engine": "BLENDER_EEVEE",
+        "subject": "Static508grasp review subject; visibility remains separately judged",
+        "width": 768,
+        "height": 768,
+        "camera_matrix": [
+          [
+            -0.5671690106391907,
+            -0.03360119089484215,
+            -0.8229157328605652,
+            5.169387340545654
+          ],
+          [
+            -0.8236014246940613,
+            0.023139072582125664,
+            0.56669682264328,
+            -27.74009132385254
+          ],
+          [
+            -1.80790038939449e-07,
+            0.9991674423217773,
+            -0.040797751396894455,
+            5.0616631507873535
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "samples": 8
+      },
+      "mutations": [
+        {
+          "mutation": "engine",
+          "error": "QUALITY511_WORKER_IMAGE_OR_ENGINE"
+        },
+        {
+          "mutation": "frame",
+          "error": "QUALITY511_WORKER_FRAME_SCOPE"
+        },
+        {
+          "mutation": "width",
+          "error": "QUALITY511_WORKER_JOB_CONDITIONS"
+        }
+      ]
+    }
+  ],
+  "positive": 6,
+  "negative": 18
+}
