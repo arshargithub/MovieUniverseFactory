@@ -1,0 +1,118 @@
+{
+  "jobs": [
+    {
+      "id": "grip504-c531-inspectGrip",
+      "start": "2026-11-06T13:21:51.329512+00:00",
+      "end": "2026-11-06T13:22:16.151618+00:00",
+      "worker_elapsed_seconds": 7.6701794999535196,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/grip504-c531-inspectGrip/runner-status.json",
+        "sha256": "f98800bd8310cc3332d013bec4105a13459014d22884a52a3e37f93a0e3645f6"
+      },
+      "lease_elapsed_seconds": 24.82210612297058
+    },
+    {
+      "id": "grip504-c531-gripTarget",
+      "start": "2026-11-06T13:22:36.386738+00:00",
+      "end": "2026-11-06T13:29:08.488084+00:00",
+      "worker_elapsed_seconds": 373.7677587500075,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/grip504-c531-gripTarget/runner-status.json",
+        "sha256": "86806d618b0160fcdafd76b3beedfbbbc057db0c72a3c11bcbb01c0dfc7c2d4e"
+      },
+      "lease_elapsed_seconds": 392.1013460159302
+    },
+    {
+      "id": "grip504-c532-inspectGrip",
+      "start": "2026-11-06T13:45:50.014641+00:00",
+      "end": "2026-11-06T13:46:18.192422+00:00",
+      "worker_elapsed_seconds": 10.132341666030698,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/grip504-c532-inspectGrip/runner-status.json",
+        "sha256": "5b7e460f188e81a0ef444d0cc56b55ac650007a9c63cc2a701277d17b238f409"
+      },
+      "lease_elapsed_seconds": 28.177780866622925
+    },
+    {
+      "id": "grip504-c532-gripTarget",
+      "start": "2026-11-06T13:46:36.721404+00:00",
+      "end": "2026-11-06T13:46:57.046654+00:00",
+      "worker_elapsed_seconds": 10.816747416974977,
+      "exit_code": 7,
+      "runner": {
+        "path": ".runtime/factory-native/grip504-c532-gripTarget/runner-status.json",
+        "sha256": "9ac92a91658ca7858e84c698f97a01bfbc9614ddd898c4269ac09321cd68380e"
+      },
+      "lease_elapsed_seconds": 20.325249910354614
+    },
+    {
+      "id": "grip504-c533-inspectGrip",
+      "start": "2026-11-06T13:59:32.286497+00:00",
+      "end": "2026-11-06T14:00:26.209079+00:00",
+      "worker_elapsed_seconds": 7.909237708954606,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/grip504-c533-inspectGrip/runner-status.json",
+        "sha256": "33d86d2e5bc6d28f680743863e5ed5e921a2c4c8ce26e4c2fb8161049ac7cde7"
+      },
+      "lease_elapsed_seconds": 53.922581911087036
+    },
+    {
+      "id": "grip504-c533-gripTarget",
+      "start": "2026-11-06T14:01:17.006260+00:00",
+      "end": "2026-11-06T14:01:55.128810+00:00",
+      "worker_elapsed_seconds": 10.86830937495688,
+      "exit_code": 7,
+      "runner": {
+        "path": ".runtime/factory-native/grip504-c533-gripTarget/runner-status.json",
+        "sha256": "1c2555d0d7077585082d704d8643cee4d347e2fd474c180dc6f03031e1f285dc"
+      },
+      "lease_elapsed_seconds": 38.12255001068115
+    },
+    {
+      "id": "grip504-c534-inspectGrip",
+      "start": "2026-11-06T14:07:12.794176+00:00",
+      "end": "2026-11-06T14:08:17.019646+00:00",
+      "worker_elapsed_seconds": 8.472690666967537,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/grip504-c534-inspectGrip/runner-status.json",
+        "sha256": "3cb388da3e13a26dcb3c374e105adb696058a15d216033073336f32df5a59b0b"
+      },
+      "lease_elapsed_seconds": 64.22546982765198
+    },
+    {
+      "id": "grip504-c534-gripTarget",
+      "start": "2026-11-06T14:09:21.712199+00:00",
+      "end": "2026-11-06T14:12:05.107255+00:00",
+      "worker_elapsed_seconds": 117.59356379194651,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/grip504-c534-gripTarget/runner-status.json",
+        "sha256": "2297ec3fe071665db8fbe4ef71975a852904875aa4ecb0ab219ab049183977de"
+      },
+      "lease_elapsed_seconds": 163.3950560092926
+    },
+    {
+      "id": "grip504-c534-shotClose",
+      "start": "2026-11-06T14:13:30.111815+00:00",
+      "end": "2026-11-06T14:14:22.242089+00:00",
+      "worker_elapsed_seconds": 14.055262167006731,
+      "exit_code": 0,
+      "runner": {
+        "path": ".runtime/factory-native/grip504-c534-shotClose/runner-status.json",
+        "sha256": "9b9fe1ce357e6e20b829a16222d4133022e0b779feaab5b3d3b2fac97604ac74"
+      },
+      "lease_elapsed_seconds": 52.130274057388306
+    }
+  ],
+  "completed": 9,
+  "continuing": [],
+  "lease_sum_seconds": 837.2224147319794,
+  "lease_union_seconds": 837.2224147319794,
+  "worker_observed_sum_seconds": 561.286091042799,
+  "scope": "Actual504jobs only. Initialplanningcapturegap; exact neteffort/tokens UNKNOWN. Canonical leases include review/admission/transport; not pure-render or CPU/GPU utilization. No inferred Director idle."
+}

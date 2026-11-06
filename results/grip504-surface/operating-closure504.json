@@ -1,0 +1,153 @@
+{
+  "episode_id": "grip504",
+  "lifecycle": "CLOSED",
+  "disposition": "RED",
+  "calendar_elapsed_seconds": 3282.2281811237335,
+  "excluded_input_wait_seconds": null,
+  "observed_excluded_input_wait_seconds": 0,
+  "net_elapsed_seconds": null,
+  "coverage_fraction": 0.2550774560851343,
+  "unknown_gap_seconds": 2445.005766391754,
+  "uncertainties": [
+    "clock_discontinuity_or_out_of_order_capture",
+    "missing_job_monotonic_clock",
+    "unexplained_gap"
+  ],
+  "jobs": [
+    {
+      "job_id": "grip504-c531-inspectGrip",
+      "utc_seconds": 24.82210612297058,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c531-gripTarget",
+      "utc_seconds": 392.1013460159302,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c532-inspectGrip",
+      "utc_seconds": 28.177780866622925,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c532-gripTarget",
+      "utc_seconds": 20.325249910354614,
+      "monotonic_seconds": null,
+      "outcome": "failure",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c533-inspectGrip",
+      "utc_seconds": 53.922581911087036,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c533-gripTarget",
+      "utc_seconds": 38.12255001068115,
+      "monotonic_seconds": null,
+      "outcome": "failure",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c534-inspectGrip",
+      "utc_seconds": 64.22546982765198,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c534-gripTarget",
+      "utc_seconds": 163.3950560092926,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c534-shotClose",
+      "utc_seconds": 52.130274057388306,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    }
+  ],
+  "native_jobs": [
+    {
+      "job_id": "grip504-c531-inspectGrip",
+      "utc_seconds": 24.82210612297058,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c531-gripTarget",
+      "utc_seconds": 392.1013460159302,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c532-inspectGrip",
+      "utc_seconds": 28.177780866622925,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c532-gripTarget",
+      "utc_seconds": 20.325249910354614,
+      "monotonic_seconds": null,
+      "outcome": "failure",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c533-inspectGrip",
+      "utc_seconds": 53.922581911087036,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c533-gripTarget",
+      "utc_seconds": 38.12255001068115,
+      "monotonic_seconds": null,
+      "outcome": "failure",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c534-inspectGrip",
+      "utc_seconds": 64.22546982765198,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c534-gripTarget",
+      "utc_seconds": 163.3950560092926,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip504-c534-shotClose",
+      "utc_seconds": 52.130274057388306,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    }
+  ],
+  "native_job_wall_sum_seconds": null,
+  "native_job_wall_union_seconds": null,
+  "assistant_active_union_seconds": 0,
+  "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+  "human_review_seconds": null,
+  "phase_net_seconds": null,
+  "operational_proxies": {}
+}

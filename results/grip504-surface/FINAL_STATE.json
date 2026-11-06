@@ -1,0 +1,98 @@
+{
+  "status": "NOT_ACCEPTED_GRANT_BOUNDARY",
+  "exchange": 504,
+  "task": "sikh335-supporting-appearance",
+  "current_cycle": 534,
+  "authority": {
+    "path": "results/grip504-surface/DIRECTOR504.md",
+    "sha256": "16ca8a37001e28940cfcf3a69df37ee87d382d4544e7c5a0ad8e1083c35f61e5"
+  },
+  "logical_window": [
+    530,
+    534
+  ],
+  "used": 5,
+  "unused_authorized_slots": [],
+  "native_trials": [
+    531,
+    532,
+    533,
+    534
+  ],
+  "transport_only": 530,
+  "best_retained": {
+    "path": ".runtime/factory-native/grip504-c534-gripTarget/scene.blend",
+    "sha256": "d2af68bc28c6fc2ba9e6cac5eb8973762cc96eb61b7830bb24b0f1701cd03dd3"
+  },
+  "images_manifest": {
+    "path": "results/grip494-native/review/grip504-534-manifest.json",
+    "sha256": "d8fe4ecb15f707ed567f83b4d1734575a77a658798ce5ee8a62acbad972d59bf"
+  },
+  "gallery": {
+    "path": "results/grip504-surface/GALLERY_HTTP_VERIFIED.json",
+    "sha256": "6e06ee159575b8a28fde1b6eaec0e88b97bd4711664a23df2acd6bfd91ce01fd"
+  },
+  "actual_review": {
+    "path": "results/grip504-surface/C534_CLOSURE_REVIEW.md",
+    "sha256": "4761eb57aef24281be15e733ba16791141edfa70e6e992916d87b76240133091"
+  },
+  "remaining_blocker": "# C534: retained geometric progress, surface FAIL\n\nActual four native target images inspected before reconciling builder measurements: dorsal, palm, thumb/index and axial, source frame276. Compared against actual531palmar/axial controls and approved anatomy relationships.\n\nThe old circumferential wrist crease/open-cap interface is removed. The dorsal wrist is smooth, palm/axial silhouettes stay connected, and the source-derived compact fist/distinct crossing thumb remain. Retain534as the best static geometric candidate.\n\n**FAIL:** a lighter surface strip/patch near the cuff is visible from the palm, thumb and top views. Do not call the wrist seamless or the grip ready. No artificial image correction, qualified artistic PASS or motion acceptance. The four revealing images are native target renders; one close intended sightline is a separately reopened/rendered saved-scene control for progress display only. The second intended-view dispatch was blocked by RETRO_REQUIRED after this outcome was recorded; no worker ran and no retry was made. A full six-view fresh-scene qualification is NOT_RUN; known surface failure already vetoes readiness.\n\nNative measurements, after image inspection:1059bridge faces, minimum outward radial orientation0.5858628; zero local open boundary edges; original body source-coordinate error0; outside-wrist error0; protected fist output error5.091micrometres (within existing10micrometre guard). These prove restricted geometry, not anatomy/art or moving skinning. Original body/rig, other arm, horse/rear/tail/world/camera/audio untouched.\n\nAll530..534logical slots consumed.530was planning transport failure with no Blender;531actual surface transfer left seam;532/533foldguards rejected native geometry before images;534retains geometric improvement but visible surface failure. Backend535is not authority.47focused tests pass; a mistaken test filename produced no tests before the corrected final run, log retained. No separate model/provider calls, spending, upload, push or S3.\n\nNext recommended bounded package: two static surface-only cycles on retained534. First discriminate UV/material sampling from normals using the failing reverse view; then correct only the implicated wrist surface. Interpolating UV coordinates from unrelated texture regions may traverse unrelated pigment, so it is a hypothesis to test, not permission to remodel anatomy. Exit: no pale strip or abrupt boundary in all six actual views, fresh saved-scene controls, preserved geometry. No automatic renewal, fist/arm remodelling or motion/drop/hoist fitting.\n",
+  "software_tests": 47,
+  "software_limits": "Code tests only; native/visual findings recorded separately.",
+  "review_qualification": "UNQUALIFIED automatic hand-art reviewer; no new critic calls.",
+  "motion_binding": "NOT_RUN; frame276static only. Horse/rear/other arm frozen.",
+  "governance": {
+    "task": "sikh335-supporting-appearance",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 260,
+    "historical_slots": 261,
+    "remaining": 0,
+    "feature_age": {
+      "leader-grasp-anatomy": 184
+    },
+    "completed_result_age": {
+      "leader-grasp-anatomy": 183
+    },
+    "unresolved_cycles": [
+      "sikh335-supporting-appearance:534"
+    ],
+    "ineffective_interventions": {
+      "leader-grasp-anatomy": 1
+    },
+    "lineage": [
+      "leader-finish429",
+      "nihang-form",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "leader-finish429": 194,
+      "nihang-form": 260,
+      "trailer01": 260,
+      "release01": 260
+    },
+    "retirement": [],
+    "warnings": [
+      "leader-grasp-anatomy"
+    ],
+    "blocked_features": [
+      "leader-grasp-anatomy"
+    ],
+    "proof_stamps": {
+      "leader-grasp-anatomy": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "protected": {
+    "path": "results/grip504-surface/PROTECTED504.json",
+    "sha256": "c25f75dd8ac3740e95444c79dab962846c26b5978c1f2d806627093ab0b5b7ca"
+  },
+  "model": "Director501Sol6.1High all stages; high setting Director-reported",
+  "root_tokens": null,
+  "new_spend": 0,
+  "separate_model_calls": 0,
+  "pushed": false,
+  "s3_backup": false,
+  "scope": "Actual static progress/failure at grant boundary. No production acceptance or off-device protection."
+}
