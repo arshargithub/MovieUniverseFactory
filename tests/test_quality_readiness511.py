@@ -26,7 +26,7 @@ def quality(case):
     b['production_contract397']['criteria'] = criteria
     b['production_contract397']['feature_map'] = {k: [k] for k in ['grasp', 'arm', 'protected', 'temporal']}
     ref = x['packet']['references'][0]['image']
-    b['references'] = [dict(id='R', binding=ref)]
+    b['references'] = [dict(id='R', role='directional_design', binding=ref)]
     b['source_bindings'] = {'R': ref}
     need = dict(id='physical', purpose='physical_form', critical=True, question='Synthetic anatomy?', coverage=['front'])
     b['reference_readiness'] = dict(version=1, scope=dict(version=1, id='synthetic', kind='micro_appearance', needs=[need]),
@@ -435,3 +435,34 @@ def test_a_still_or_invalid_file_renamed_mov_is_not_a_motion_reference(quality, 
     def invalid(*a,**kw):raise subprocess.CalledProcessError(1,a[0])
     monkeypatch.setattr(subprocess,'run',invalid)
     with pytest.raises(ValueError,match='INVALID_VIDEO_REFERENCE'):q.video_reference(x['root'],video)
+
+
+def test_reference_motion_phases_cannot_be_replaced_by_one_global_speed_check(quality):
+    x = quality;b=x['state']['brief'];quality_contract=copy.deepcopy(b['quality511'])
+    needs={'rear':dict(critical=True,purpose='motion_mechanics',coverage=['brace','rise','land'])}
+    with pytest.raises(ValueError,match='MOTION_TIMING_COVERAGE'):
+        q.motion_timing_contract(b,quality_contract,needs)
+    b['production_contract397']['criteria'].append(dict(id='phase_clock',kind='measurement',critical=True,human_av=False,
+        cells=['brace','rise','land'],coordinate_space='elapsed_seconds'))
+    quality_contract['motion_timing']={'rear':{phase:dict(criterion='phase_clock',cell=phase) for phase in needs['rear']['coverage']}}
+    q.motion_timing_contract(b,quality_contract,needs)
+    quality_contract['motion_timing']['rear']['rise']['cell']='brace'
+    with pytest.raises(ValueError,match='MOTION_CLOCK_CRITERION'):
+        q.motion_timing_contract(b,quality_contract,needs)
+
+
+def test_qualitative_success_cannot_override_a_calibrated_numeric_failure(quality):
+    x=quality;b=x['state']['brief'];candidate=x['packet']['candidate']
+    c=next(v for v in b['production_contract397']['criteria'] if v['id']=='arm')
+    c.update(kind='measurement',coordinate_space='native_matrix',profile='synthetic',metric_key='joint_error',comparator='lte',threshold=.01)
+    for name,value in [('calibration',0.0),('negative_control',1.0)]:
+        measurement=write(x['root'],name+'-raw.json',dict(joint_error=value,cell='plant',candidate_digest=pk.digest(candidate),coordinate_space='native_matrix',profile='synthetic'))
+        c[name]=write(x['root'],name+'.json',dict(schema=1,purpose=name,conditions=pc.metric_conditions(c),applicability='Synthetic control',control=dict(candidate=candidate,cell='plant',measurement=measurement)))
+    actual=write(x['root'],'actual-numeric-failure.json',dict(joint_error=1.0,cell='plant',candidate_digest=pk.digest(candidate),coordinate_space='native_matrix',profile='synthetic'))
+    next(v for v in b['requirements'] if v['id']=='arm')['modes']=['technical']
+    x['final']['evidence']['numeric']=dict(binding=actual,mode='technical',candidate_digest=pk.digest(candidate))
+    check=next(v for v in x['final']['contract_checks397'] if v['id']=='arm')
+    check.update(observation='Synthetic favorable observation despite failing value')
+    check['cells'][0]['evidence']=['numeric']
+    with pytest.raises(ValueError,match='MEASUREMENT_VERDICT_CONTRADICTION'):
+        q.validate_result(x['root'],b,candidate,x['final'])

@@ -101,6 +101,25 @@ def video_reference(root, binding):
     return data
 
 
+def motion_timing_contract(brief, q, needs):
+    """Motion coverage needs per-aspect calibrated clocks, not one speed multiplier."""
+    critical = {k: n for k, n in needs.items() if n['critical'] and n['purpose'] == 'motion_mechanics'}
+    mapping = q.get('motion_timing', {})
+    need(set(mapping) == set(critical), 'MOTION_TIMING_COVERAGE')
+    criteria = rc.unique(brief['production_contract397']['criteria'])
+    used = set()
+    for ident, n in critical.items():
+        need(set(mapping[ident]) == set(n['coverage']), 'MOTION_PHASE_COVERAGE')
+        for row in mapping[ident].values():
+            criterion = criteria.get(row.get('criterion'), {})
+            key = (row.get('criterion'), row.get('cell'))
+            need(key not in used and criterion.get('kind') == 'measurement'
+                 and criterion.get('critical') is True and criterion.get('human_av') is False
+                 and row.get('cell') in criterion.get('cells', [])
+                 and criterion.get('coordinate_space') == 'elapsed_seconds', 'MOTION_CLOCK_CRITERION')
+            used.add(key)
+
+
 def contract(root, brief, *, required=None):
     if required is None:
         required = bool(policy(root))
@@ -169,6 +188,7 @@ def contract(root, brief, *, required=None):
                     if key not in probed:
                         video_reference(root, binding)
                         probed.add(key)
+    motion_timing_contract(brief, q, needs)
     return q
 
 
