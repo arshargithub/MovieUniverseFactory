@@ -27,7 +27,7 @@ def resize_curve_shaft(shaft,old_radius,new_radius):
  shaft.data=shaft.data.copy()
  shaft.data.bevel_depth*=new_radius/old_radius
 def validate(e):
- if set(e)!={'kind','target','phase'} or e['kind']!=KIND or e['target']!='mounted leader' or e['phase'] not in {'inspect','static','native_thumb494','enclosing495','diagnose501','index501','thumb501','verify501','anatomy502','fist502a','donor502','source502','channel502','wristmask502','wristfit502','cleanmask502','posedcut502','filmfinish502','nativeuv502','polarwrist502','interfaceid502','interfaceprobe502','exacttrim502','visibletrim502','join503'}:raise ValueError('GRIP482_SCOPE')
+ if set(e)!={'kind','target','phase'} or e['kind']!=KIND or e['target']!='mounted leader' or e['phase'] not in {'inspect','static','native_thumb494','enclosing495','diagnose501','index501','thumb501','verify501','anatomy502','fist502a','donor502','source502','channel502','wristmask502','wristfit502','cleanmask502','posedcut502','filmfinish502','nativeuv502','polarwrist502','interfaceid502','interfaceprobe502','exacttrim502','visibletrim502','join503','weld504'}:raise ValueError('GRIP482_SCOPE')
  return e
 
 def load(n):
@@ -95,6 +95,7 @@ def run(bpy,out,e):
  if e['phase']=='interfaceprobe502':return load('nihang_grip_donor502').run(bpy,out,load,calibrated=True,wristmask=True,wristfit=True,cleanmask=True,posedcut=True,filmfinish=True,nativeuv=True,radial=True,probe_only=True)
  if e['phase']=='interfaceid502':return load('nihang_grip_donor502').run(bpy,out,load,calibrated=True,wristmask=True,wristfit=True,cleanmask=True,posedcut=True,filmfinish=True,nativeuv=True,radial=True,interface_id=True)
  if e['phase']=='polarwrist502':return load('nihang_grip_donor502').run(bpy,out,load,calibrated=True,wristmask=True,wristfit=True,cleanmask=True,posedcut=True,filmfinish=True,nativeuv=True,radial=True)
+ if e['phase']=='weld504':return load('nihang_grip_donor502').run(bpy,out,load,calibrated=True,wristmask=True,wristfit=True,cleanmask=True,posedcut=True,filmfinish=True,nativeuv=True,join_wrist=True,weld_wrist=True)
  if e['phase']=='join503':return load('nihang_grip_donor502').run(bpy,out,load,calibrated=True,wristmask=True,wristfit=True,cleanmask=True,posedcut=True,filmfinish=True,nativeuv=True,join_wrist=True)
  if e['phase']=='nativeuv502':return load('nihang_grip_donor502').run(bpy,out,load,calibrated=True,wristmask=True,wristfit=True,cleanmask=True,posedcut=True,filmfinish=True,nativeuv=True)
  if e['phase']=='filmfinish502':return load('nihang_grip_donor502').run(bpy,out,load,calibrated=True,wristmask=True,wristfit=True,cleanmask=True,posedcut=True,filmfinish=True)

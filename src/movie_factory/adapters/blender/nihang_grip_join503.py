@@ -41,4 +41,21 @@ def join(bpy,body,hand,wrist,axis,posed_base,excluded,out):
     report=dict(frame=276,rim_vertices=len(rim),rim_before_world=before[rim].tolist(),rim_after_world=after[rim].tolist(),maximum_gap_before_m=float(max(before_gap)),maximum_gap_after_m=float(max(gap)),full_weight_until_m=full,weighted_base_vertices=int(np.count_nonzero(weights)),maximum_surface_movement_m=float(max(delta)),outside_support_movement_m=float(max(delta[frozen])),fist_vertex_error=fist_error,original_body_coordinate_error=base_error,unbound=True,scope='Static modifier-only forearm rim match. No original vertex/rig/fist changes, motion or art qualification.')
     (out/'join503.json').write_text(json.dumps(report,indent=2)+'\n')
     if max(gap)>.0003 or max(delta)>.045 or max(delta[frozen])>1e-5 or fist_error or base_error:raise ValueError('GRIP503_JOIN_PROTECTION '+str((max(gap),max(delta),max(delta[frozen]),fist_error,base_error)))
+    # Geometry is already closed and guarded. Reconcile only its surface data
+    # across the same finite forearm band; source fist/material stay untouched.
+    transfer=body.modifiers.new('503 wrist skin continuity','DATA_TRANSFER')
+    transfer.object=hand;transfer.use_object_transform=True;transfer.vertex_group=group.name
+    transfer.use_loop_data=True;transfer.data_types_loops={'UV','CUSTOM_NORMAL'}
+    expected='502 featureless pigment only'
+    if expected not in hand.data.uv_layers or not body.data.uv_layers.active:raise ValueError('GRIP503_UV_ROLE_MISSING')
+    uv_before=dict(active=hand.data.uv_layers.active.name if hand.data.uv_layers.active else None,render=[u.name for u in hand.data.uv_layers if u.active_render])
+    hand.data.uv_layers.active_index=list(hand.data.uv_layers.keys()).index(expected)
+    hand.data.uv_layers[expected].active_render=True
+    transfer.loop_mapping='POLYINTERP_NEAREST';transfer.layers_uv_select_src=expected;transfer.layers_uv_select_dst=body.data.uv_layers.active.name
+    report['uv_roles']=dict(before=uv_before,source=expected,destination=body.data.uv_layers.active.name,render_after=[u.name for u in hand.data.uv_layers if u.active_render],scope='Previous wrong render-layer use is only a hypothesis until this actual report exists.')
+    transfer.mix_mode='REPLACE';transfer.mix_factor=1.
+    bpy.context.view_layer.update();finished,finished_rim=sample()
+    if not np.array_equal(rim,finished_rim) or np.max(np.abs(finished-after))>1e-6:raise ValueError('GRIP503_SURFACE_CHANGED_GEOMETRY')
+    report['surface_transfer']=dict(types=['UV','CUSTOM_NORMAL'],same_vertex_group=group.name,source=hand.name,source_material_unchanged=True,geometry_error=float(np.max(np.abs(finished-after))),scope='Appearance only in existing support band; actual images required, no artistic acceptance.')
+    (out/'join503.json').write_text(json.dumps(report,indent=2)+'\n')
     return report

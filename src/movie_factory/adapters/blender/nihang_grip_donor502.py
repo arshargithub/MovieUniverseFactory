@@ -20,7 +20,7 @@ def frame(source_axis,source_wrist,source_point,target_wrist,target_point):
  if abs(np.linalg.det(A)+1)>1e-5 or not 40<ls<200 or not .03<lt<.2:raise ValueError('GRIP502_DONOR_FRAME')
  return A,lt/ls,cs,ct
 
-def run(bpy,out,loader,*,calibrated=False,wristmask=False,wristfit=False,cleanmask=False,posedcut=False,filmfinish=False,nativeuv=False,radial=False,interface_id=False,probe_only=False,exacttrim=False,render_operand=False,join_wrist=False):
+def run(bpy,out,loader,*,calibrated=False,wristmask=False,wristfit=False,cleanmask=False,posedcut=False,filmfinish=False,nativeuv=False,radial=False,interface_id=False,probe_only=False,exacttrim=False,render_operand=False,join_wrist=False,weld_wrist=False):
  from mathutils import Vector
  h=loader('nihang_grip_fk482');fail=loader('nihang_spear436').failure_tools();ctx=fail.native_context(out,h.__file__)
  if ctx['source']['sha256']!=SOURCE:raise ValueError('GRIP502_DONOR_NATIVE_SOURCE')
@@ -108,7 +108,7 @@ def run(bpy,out,loader,*,calibrated=False,wristmask=False,wristfit=False,cleanma
  if cleanmask:
   with bpy.context.temp_override(object=body,active_object=body,selected_objects=[body],selected_editable_objects=[body]):bpy.ops.object.modifier_move_to_index(modifier=mask.name,index=0)
   mask_report['modifier_order']=[dict(name=m.name,type=m.type) for m in body.modifiers]
- join_report=loader('nihang_grip_join503').join(bpy,body,hand,w,forearm_direction,posed_points,ids,out) if join_wrist else None
+ join_report=(loader('nihang_grip_weld504').join(bpy,body,hand,w,forearm_direction,centre,out) if weld_wrist else loader('nihang_grip_join503').join(bpy,body,hand,w,forearm_direction,posed_points,ids,out)) if join_wrist else None
  trim_report=loader('nihang_grip_trim502').trim(bpy,body,w,forearm_direction,out,render_operand=render_operand) if exacttrim else None
  bpy.context.view_layer.update();frozen=max(float(np.max(np.abs(np.array(b.matrix)-bones[n]))) for n,b in rig.pose.bones.items())
  if frozen>1e-5:raise ValueError('GRIP502_DONOR_FROZEN_BONES')
@@ -124,6 +124,7 @@ def run(bpy,out,loader,*,calibrated=False,wristmask=False,wristfit=False,cleanma
   images=[];saved=scene.camera;saved_render=(scene.render.engine,scene.render.resolution_x,scene.render.resolution_y,scene.render.resolution_percentage,scene.render.filepath);old_lights=set(o for o in bpy.data.objects if o.type=='LIGHT');baseline={n:np.array(b.matrix) for n,b in rig.pose.bones.items()};geom=np.array([list(v.co) for v in hand.data.vertices]);geomhash=hashlib.sha256(geom.tobytes()).hexdigest()
   views=[('dorsal','grip481_dorsal'),('palmar','grip481_palmar'),('thumb','grip482_thumb_over'),('axial','grip481_axial'),('shotClose','grip495_shot_close'),('shotMedium','grip495_shot_medium')]
   if interface_id:views=views[:2]
+  if weld_wrist:views=[q for q in views if q[0] in {'thumb','palmar','axial','dorsal'}]
   for label,view in views:
    cam=loader('nihang_control').diagnostic_camera(bpy,view);scene.camera=cam;scene.render.engine='BLENDER_EEVEE';scene.render.resolution_x=scene.render.resolution_y=768;scene.render.resolution_percentage=100;path=out/(('OWNERSHIP-' if interface_id else 'INTERNAL-')+label+'.png');scene.render.filepath=str(path);bpy.ops.render.render(write_still=True);bpy.data.objects.remove(cam,do_unlink=True)
    for ob in list(bpy.data.objects):
