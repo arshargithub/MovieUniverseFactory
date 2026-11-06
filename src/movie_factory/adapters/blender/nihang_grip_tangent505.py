@@ -16,12 +16,12 @@ def reference_field(z,angular):
  p0,n0=resample(z['body'],z['body_normals']);p1,n1=resample(z['hand'],z['hand_normals']);p=[z['body']];norm=[normalized(z['body_normals'])]
  for q in [.25,.5,.75]:p.append((1-q)*p0+q*p1);norm.append(normalized((1-q)*n0+q*n1))
  p.append(z['hand']);norm.append(normalized(z['hand_normals']));return np.concatenate(p),np.concatenate(norm)
-def run(bpy,out,loader):
+def run(bpy,out,loader,*,source=None,data=None):
  base=loader('nihang_grip_surface505');weld=loader('nihang_grip_weld504');fail=loader('nihang_spear436').failure_tools();h=loader('nihang_grip_fk482');ctx=fail.native_context(out,__file__)
- if ctx['source']['sha256']!=base.SOURCE:raise ValueError('GRIP505_TANGENT_SOURCE')
- fail.write_guard(out,ctx,h.SOURCE_GUARD,'source',dict(source_valid=dict(value=0,threshold=0,frame=276,entity='534static tangent source',expected=base.SOURCE,actual=ctx['source']['sha256'],space='source')))
- root=Path(__file__).resolve().parents[4];path=root/DATA
- if hashlib.sha256(path.read_bytes()).hexdigest()!=DATA_SHA:raise ValueError('GRIP505_TANGENT_REFERENCE')
+ if ctx['source']['sha256']!=(source or base.SOURCE):raise ValueError('GRIP505_TANGENT_SOURCE')
+ fail.write_guard(out,ctx,h.SOURCE_GUARD,'source',dict(source_valid=dict(value=0,threshold=0,frame=276,entity='534static tangent source',expected=source or base.SOURCE,actual=ctx['source']['sha256'],space='source')))
+ root=Path(__file__).resolve().parents[4];path=Path(data) if data is not None else root/DATA
+ if data is None and hashlib.sha256(path.read_bytes()).hexdigest()!=DATA_SHA:raise ValueError('GRIP505_TANGENT_REFERENCE')
  z=np.load(path,allow_pickle=False);expected,target=reference_field(z,weld.angular_parameters);w=z['wrist'];axis=z['axis'];scene=loader('nihang_support').select_production_scene(bpy);scene.frame_set(276);bpy.context.view_layer.update();body,hand,bridge=[bpy.data.objects[n] for n in base.OBJECTS];before=base.geometry_digest(bpy);M=np.asarray(body.matrix_world);scale=float(np.linalg.norm(M[:3,0]));wl=(np.linalg.inv(M)@np.r_[w,1.])[:3];nl=M[:3,:3].T@axis;nl/=np.linalg.norm(nl)
  actual=np.asarray([bridge.matrix_world@v.co for v in bridge.data.vertices]);alignment=float(np.max(np.abs(actual-expected)))
  if alignment>1e-6:raise ValueError('GRIP505_TANGENT_VERTEX_ORDER')

@@ -19,6 +19,7 @@ WARHORSE384_VIEWS = {'warhorse_head_front384','warhorse_head_side384','warhorse_
 CANONICAL481_VIEWS={'grip481_palmar','grip481_dorsal','grip481_axial'}
 GRIP482_VIEWS={'grip482_thumb_oblique','grip482_thumb_over','grip482_finger_oblique'}
 GRIP495_VIEWS={'grip495_shot_medium','grip495_shot_close'}
+WRIST508_VIEWS={'grip508_'+n for n in ['palmar','dorsal','axial','thumb','shotClose','shotMedium']}
 GRIP481_VIEWS={f'grip481_native_{p}_{v}' for p in ('open','compact','full') for v in ('front','reverse','top')}
 ANATOMY386_VIEWS = {'anatomy_chest_front386','anatomy_chest_side386','anatomy_chest_oblique386'}
 
@@ -53,7 +54,7 @@ def coverage424_module(view='shot424_leader'):
 def validate(recipe):
     module424=coverage424_module();module425=coverage424_module('shot425_leader');COVERAGE424=module424.VIEWS|module425.VIEWS
     def frame_allowed(v,f):return coverage424_module(v).frame_allowed(v,f)
-    if isinstance(recipe,dict) and recipe.get('view','') in CANONICAL481_VIEWS|GRIP482_VIEWS|GRIP495_VIEWS and (recipe.get('frame')!=276 or recipe.get('frames')!=[276]):raise ValueError('GRIP481_CANONICAL_FRAME')
+    if isinstance(recipe,dict) and recipe.get('view','') in CANONICAL481_VIEWS|GRIP482_VIEWS|GRIP495_VIEWS|WRIST508_VIEWS and (recipe.get('frame')!=276 or recipe.get('frames')!=[276]):raise ValueError('GRIP481_CANONICAL_FRAME')
     if isinstance(recipe,dict) and recipe.get('view','') in GRIP481_VIEWS and (recipe.get('frame')!=303 or recipe.get('frames')!=[303] or recipe.get('width',0)>768 or recipe.get('height',0)>768 or recipe.get('samples',0)>8):raise ValueError('GRIP481_CALIBRATION_SCOPE')
     if isinstance(recipe,dict) and recipe.get('view','').startswith('grip479_') and any(f not in {276,303,333} for f in [recipe.get('frame'),*recipe.get('frames',[])]):raise ValueError('GRIP479_POSE_RANGE')
     if isinstance(recipe,dict) and recipe.get('view')=='spear477_review_LB' and any(type(f) is not int or not 252<=f<=391 for f in [recipe.get('frame'),*recipe.get('frames',[])]):raise ValueError('SPEAR477_REVIEW_RANGE')
@@ -72,7 +73,7 @@ def validate(recipe):
         if type(recipe[key]) is not int or not ((key=='frame' and coverage and frame_allowed(recipe['view'],recipe[key])) or (not (key=='frame' and coverage) and lo <= recipe[key] <= hi)):
             raise ValueError('NIHANG_RECIPE_BOUND:' + key)
     if recipe['operation']=='nihang_frames':
-        if not isinstance(recipe.get('view','production'),str) or recipe.get('view','production') not in ({'grip479_front','grip479_reverse','grip479_top','spear477_review_LB','leader_fullrear455','horse_form_front374','horse_form_side374','horse_form_reverse374','horse_reverse371','horse_phase367','horse_side367','flag363','flag363_reverse','production','horse_chest','horse_chest_side','horse_chest_no_corrective','horse_chest_side_no_corrective','leader_right_contact','leader_left_contact','horse_head','horse_head_reverse','leader_front','leader_reverse','leader_contact','leader_anatomy','leader_face','leader_face_left','leader_face_right','leader_face_profile','crowd_front','crowd_reverse','neutral_front','neutral_back','neutral_side'} | CANONICAL481_VIEWS | GRIP482_VIEWS | GRIP495_VIEWS | GRIP481_VIEWS | ANATOMY_VIEWS | WARHORSE_VIEWS | WARHORSE384_VIEWS | ANATOMY386_VIEWS | {'abhay_front402','abhay_side402','abhay_oblique402'} | COVERAGE424 | {'tail426_side','tail426_rear'} | {'leader_left_chain434','leader_left_chain434_reverse'} | {'rein441_R_A','rein441_R_B','rein441_R_edge','rein441_R_chain','rein441_R_reverse_chain'} | {f'hand433_{s}_{v}' for s in ('L','R') for v in ('A','B','edge')}):
+        if not isinstance(recipe.get('view','production'),str) or recipe.get('view','production') not in ({'grip479_front','grip479_reverse','grip479_top','spear477_review_LB','leader_fullrear455','horse_form_front374','horse_form_side374','horse_form_reverse374','horse_reverse371','horse_phase367','horse_side367','flag363','flag363_reverse','production','horse_chest','horse_chest_side','horse_chest_no_corrective','horse_chest_side_no_corrective','leader_right_contact','leader_left_contact','horse_head','horse_head_reverse','leader_front','leader_reverse','leader_contact','leader_anatomy','leader_face','leader_face_left','leader_face_right','leader_face_profile','crowd_front','crowd_reverse','neutral_front','neutral_back','neutral_side'} | CANONICAL481_VIEWS | GRIP482_VIEWS | GRIP495_VIEWS | WRIST508_VIEWS | GRIP481_VIEWS | ANATOMY_VIEWS | WARHORSE_VIEWS | WARHORSE384_VIEWS | ANATOMY386_VIEWS | {'abhay_front402','abhay_side402','abhay_oblique402'} | COVERAGE424 | {'tail426_side','tail426_rear'} | {'leader_left_chain434','leader_left_chain434_reverse'} | {'rein441_R_A','rein441_R_B','rein441_R_edge','rein441_R_chain','rein441_R_reverse_chain'} | {f'hand433_{s}_{v}' for s in ('L','R') for v in ('A','B','edge')}):
             raise ValueError('NIHANG_DIAGNOSTIC_VIEW')
         frames=recipe['frames']
         if (not isinstance(frames,list) or not 1<=len(frames)<=16 or
@@ -84,7 +85,7 @@ def validate(recipe):
 
 def source_form_use(marker,recipe):
     if marker and recipe['operation'] in {'nihang_render','nihang_frames'}:
-        if recipe.get('view') not in CANONICAL481_VIEWS|GRIP482_VIEWS|GRIP495_VIEWS|{'spear477_review_LB'} or any(f!=marker for f in recipe.get('frames',[recipe['frame']])):raise ValueError('GRIP481_SOURCE_FORM_NOT_MOTION_OR_FINISH')
+        if recipe.get('view') not in CANONICAL481_VIEWS|GRIP482_VIEWS|GRIP495_VIEWS|WRIST508_VIEWS|{'spear477_review_LB'} or any(f!=marker for f in recipe.get('frames',[recipe['frame']])):raise ValueError('GRIP481_SOURCE_FORM_NOT_MOTION_OR_FINISH')
 
 
 def grip482_camera_spec(view):
@@ -93,9 +94,17 @@ def grip482_camera_spec(view):
     if view not in table:raise ValueError('GRIP482_VIEW')
     return dict(offset_palmar_across_long=table[view],ortho_scale=.18,fill_watts=15.,fill_size=.45)
 
+
+def render_engine_for_view(view):
+    """Fixed-view aliases inherit the source control's renderer, not a fallback."""
+    return 'BLENDER_EEVEE' if view.startswith(('grip479_','grip481_','grip482_','grip495_','grip508_','shot424_','shot425_','tail426_')) or view in {'spear477_review_LB','leader_fullrear455'} else 'CYCLES'
+
 def diagnostic_camera(bpy,view):
     """Named evidence/coverage camera; never edits actor or source camera keys."""
     from mathutils import Vector
+    if view in WRIST508_VIEWS:
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('mf_wrist508_camera',Path(__file__).with_name('nihang_wrist508.py'));module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module.camera(bpy,view)
     if view in GRIP495_VIEWS:
         # Exact accepted425 viewpoint-to-hand sight line, closer for inspection.
         # Static276 only; never a moved production camera or rearing motion proof.
@@ -651,7 +660,7 @@ def run(out, job):
         scene = bpy.context.scene
         coverage_view='shot425_leader' if recipe.get('view')=='leader_fullrear455' else recipe.get('view','')
         coverage424=coverage_view.startswith(('shot424_','shot425_'))
-        scene.render.engine = 'BLENDER_EEVEE' if recipe.get('view','').startswith(('grip479_','grip481_','grip482_','grip495_')) or coverage424 or recipe.get('view','')=='spear477_review_LB' or recipe.get('view','').startswith('tail426_') else 'CYCLES'
+        scene.render.engine = render_engine_for_view(recipe.get('view',''))
         if scene.render.engine=='BLENDER_EEVEE':scene.eevee.taa_render_samples=recipe['samples']
         scene.cycles.device = 'CPU'
         scene.cycles.samples = recipe['samples']
@@ -692,12 +701,17 @@ def run(out, job):
                     for ob in list(bpy.data.objects):
                         if ob.name.startswith('482 temporary inspection fill'):
                             data=ob.data;bpy.data.objects.remove(ob,do_unlink=True);bpy.data.lights.remove(data)
+                if view in WRIST508_VIEWS:
+                    for ob in list(bpy.data.objects):
+                        if ob.name.startswith('508 fixed550thumb fill'):
+                            data=ob.data;bpy.data.objects.remove(ob,do_unlink=True);bpy.data.lights.remove(data)
                 if view.startswith('leader_face'):
                     for ob in list(bpy.data.objects):
                         if ob.name.startswith('353 face diagnostic fill'):
                             data=ob.data;bpy.data.objects.remove(ob,do_unlink=True);bpy.data.lights.remove(data)
             manifest.append({'frame':frame,'file':filename,'sha256':digest_file(out/filename),
-                             'view':view,'camera_matrix':camera_matrix})
+                             'view':view,'camera_matrix':camera_matrix,
+                             'engine':scene.render.engine,'samples':recipe['samples']})
             if view in GRIP482_VIEWS:manifest[-1]['inspection482']=dict(**grip482_camera_spec(view),pose_unchanged=True,lighting='Temporary camera-side soft fill; inspection only, never saved to source')
             if view in GRIP481_VIEWS:manifest[-1]['native_grip_control481']=json.loads(bpy.data.objects['MF coherent Nihang rig']['grip481_control'])
             if coverage_landmarks is not None:manifest[-1]['coverage424']=coverage_landmarks
