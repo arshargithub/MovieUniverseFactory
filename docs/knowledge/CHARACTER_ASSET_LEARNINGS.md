@@ -1,5 +1,25 @@
 # Character asset learning and review contract
 
+## Exchange506 — distinguish cast relief from wrist anatomy
+
+Uniform final-output material and computed-normal controls retained the long
+wrist grooves, supporting local source-geometry repair. A cast that supplies a
+useful fist pose does not prescribe living-skin relief.550softens that wrist
+region while preserving contact, fingers/thumb, joined rim, pose and skin.
+Worst-case guards matter: numeric smoothing had23.3mmoutliers;549predicted12
+triangle flips and was withheld.550protects fragile neighborhoods and retains
+the zero-flip/frozen-contact bar. Six fresh controls match prior camera/recipe.
+Static improvement is not moving binding or automated/Director art acceptance.
+
+Record outcomes before revising a plan. An undispatched trial was otherwise
+left awaiting evaluation; the narrow tested repair can record only NOT_TESTED
+after proving zero native reservations/candidates/outcomes. Do not clear history
+or refund cycles. Measure complete prospective planning packets before admission:
+required retro growth and nested sharing can defeat assumed compression. Retain
+all sources/criteria and report admission-only effort separately from native
+trials. See the exact [review](../../results/grip506-wrist-form/C550_REVIEW.md)
+and [lessons/accounting](../../results/grip506-wrist-form/LEARNINGS.md).
+
 ## Exchange505 — a static wrist shading interface is not new anatomy
 
 On the retained534fist/bridge, smoothing flags and a corner-domain blur made no

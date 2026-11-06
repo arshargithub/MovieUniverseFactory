@@ -1,0 +1,18 @@
+{
+  "phase": "wrist_relief506",
+  "tests": ".runtime/context-hygiene/runs/wrist506-relief-tests-bounded/stdout.log",
+  "parent": ".runtime/factory-native/grip505-c542-gripTarget/scene.blend",
+  "method": "On542, soften wrist cast relief with a tapered, at-most2mmgeometry filter. Preserve actual shaft contact, fingers/thumb, joined rim, rig and skin. No wrist shortening/rotation.",
+  "early": "Actual548controls support geometry relief. Verify fixed-point/contact and triangle-flip vetoes; inspect whole wrist/palm/cuff in four native views, then six fresh controls if credible. Reject tube, flattening or residual carved tendons.",
+  "hypothesis": "Localized shallow relief, with the existing gross pose and fist fixed, restores a rounded fleshy wrist transition.",
+  "unknown": "Can reducing cast relief alone make the wrist credible without altering gross proportions?",
+  "success": "Natural rounded wrist and retained shallow creases in revealing/intended views, unchanged fist/contact and no new seam.",
+  "failure": "Still carved/stretched, inflated/flattened, contact or frozen geometry drift.",
+  "evidence": [
+    "results/grip506-wrist-form/C548_REVIEW.md",
+    "src/movie_factory/adapters/blender/nihang_wrist_relief506.py",
+    "tests/test_wrist506_relief.py",
+    "results/grip506-wrist-form/RELIEF_NUMERICAL_PREFLIGHT.json",
+    "results/grip506-wrist-form/RELIEF_BOUNDED_PREFLIGHT.json"
+  ]
+}

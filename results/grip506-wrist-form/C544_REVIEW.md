@@ -1,0 +1,5 @@
+#544 — planning transport rejection, no native attempt
+
+The authoring handler software regression initially caught an omitted closed-phase enum entry; corrected before admission,10focused tests pass. The first stage assembler then failed on a string-versus-object knowledge-use value before submitting any artifact. Corrected type handling preserved the failure.
+
+Subsequent grounding/derivation/strategy submitted, but the final challenge packet exceeded the unchanged64KBprofile because the agent repeated the full current reconciliation after every obligation. No source instruction was missing; this was agent-authored interpretation bloat. Do not increase the Director's cap or omit mandatory sources. Replace that repeated prose with one compact shared applicability statement, keeping exact original source/excerpts and history. Re-admit under the same original task and finite grant. The three inherited transport reconciliations are exhausted; ordinary in-scope replanning consumes a logical slot instead of bypassing their guard. No native work/artistic candidate or visible progress was produced by544.

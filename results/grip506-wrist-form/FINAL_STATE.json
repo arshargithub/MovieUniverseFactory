@@ -1,0 +1,146 @@
+{
+  "status": "STATIC_WRIST_PROGRESS_PENDING_DIRECTOR_ACCEPTANCE",
+  "exchange": 506,
+  "task": "sikh335-supporting-appearance",
+  "current_cycle": 550,
+  "authority": {
+    "path": "results/grip506-wrist-form/DIRECTOR506.md",
+    "sha256": "f42cfee02fcbf33682322efb4bfbd5fd173c73cfe7082b3a7918e124b2dcfa35"
+  },
+  "logical_window": [
+    543,
+    552
+  ],
+  "used_numbered_positions": [
+    543,
+    544,
+    545,
+    546,
+    547,
+    548,
+    549,
+    550
+  ],
+  "unused_authorized_slots": [
+    551,
+    552
+  ],
+  "unreserved_reconciliation_positions": [
+    543,
+    547
+  ],
+  "charged_cycles": [
+    544,
+    545,
+    546,
+    548,
+    549,
+    550
+  ],
+  "charged_admission_only": [
+    544,
+    545,
+    546
+  ],
+  "native_trials": [
+    548,
+    549,
+    550
+  ],
+  "current_grant_charged": 6,
+  "canonical_remaining": 4,
+  "not_authorized_backend_slack": [
+    553
+  ],
+  "best_retained": {
+    "path": ".runtime/factory-native/grip506-c550-gripTarget/scene.blend",
+    "sha256": "fe2427d74cfa8ab08d4c6dcc5d3ffc623a5404f49cd6255cdc352f2d7a1db9b8"
+  },
+  "review": {
+    "path": "results/grip506-wrist-form/C550_REVIEW.md",
+    "sha256": "0251b10c57acd387a901777fa94df09e9258fe4c5f025fc22958abf1134a8a5d"
+  },
+  "native_readback": {
+    "path": ".runtime/factory-native/grip506-c550-gripTarget/wrist506.json",
+    "sha256": "2212ef0eb6fcfabff301245129766030e113eff22338b42acacf23dd09ed2967"
+  },
+  "fresh_controls": {
+    "path": "results/grip506-wrist-form/FRESH550_VERIFIED.json",
+    "sha256": "692eff09baa5ab10fa3453d1ab54dad1b998784c46bda4ffafc1e6031fb716b6"
+  },
+  "manifest": {
+    "path": "results/grip494-native/review/grip506-550-manifest.json",
+    "sha256": "ff5151915eab1038f3cec6b343adf7edcf1f5728c97b42c7ed50829e29057061"
+  },
+  "gallery": {
+    "path": "results/grip506-wrist-form/GALLERY_HTTP_VERIFIED.json",
+    "sha256": "565855487f6c615c6043bcae3ffa037f6b2af438aeeb7cbdf0bd9955ba058a6a"
+  },
+  "protected": {
+    "path": "results/grip506-wrist-form/PROTECTED506.json",
+    "sha256": "c25f75dd8ac3740e95444c79dab962846c26b5978c1f2d806627093ab0b5b7ca"
+  },
+  "tests": {
+    "count": 104,
+    "evidence": {
+      "path": ".runtime/context-hygiene/runs/wrist506-final-tests/stdout.log",
+      "sha256": "97197b368f4c21b29054bf2888f8464ac1e069dac2d699bb67ead690a89d8c19"
+    },
+    "limits": "Software/synthetic regressions, not artist/reviewer qualification."
+  },
+  "automatic_hand_art_reviewer": "UNQUALIFIED; no critic calls authorized or made",
+  "director_acceptance": false,
+  "artistic_promotion": false,
+  "motion": "NOT_RUN; source frame276only, unbound. Static world-space join/normal field requires separate moving qualification.",
+  "remaining_blocker": "Director static acceptance, then a separately authorized initial-drop moving binding/contact proof.",
+  "model": "All-stageSol6.1High per501; selector/effort Director-reported, not independently verified",
+  "root_usage": null,
+  "new_spend": 0,
+  "separate_model_calls": 0,
+  "push": false,
+  "s3": false,
+  "governance": {
+    "task": "sikh335-supporting-appearance",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 274,
+    "historical_slots": 261,
+    "remaining": 4,
+    "feature_age": {
+      "leader-grasp-anatomy": 198
+    },
+    "completed_result_age": {
+      "leader-grasp-anatomy": 197
+    },
+    "unresolved_cycles": [
+      "sikh335-supporting-appearance:550"
+    ],
+    "ineffective_interventions": {
+      "leader-grasp-anatomy": 1
+    },
+    "lineage": [
+      "leader-finish429",
+      "nihang-form",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "leader-finish429": 208,
+      "nihang-form": 274,
+      "trailer01": 274,
+      "release01": 274
+    },
+    "retirement": [],
+    "warnings": [
+      "leader-grasp-anatomy"
+    ],
+    "blocked_features": [
+      "leader-grasp-anatomy"
+    ],
+    "proof_stamps": {
+      "leader-grasp-anatomy": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "scope": "Wrist relief only. Protected fist/contact coordinates unchanged; skin/pose/wrist length/rig/other arm/horse/rearing/tail/world/camera/audio frozen."
+}

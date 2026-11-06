@@ -1,0 +1,20 @@
+{
+  "phase": "wrist_relief506",
+  "tests": ".runtime/context-hygiene/runs/wrist506-relief-safe-tests/stdout.log",
+  "parent": ".runtime/factory-native/grip505-c542-gripTarget/scene.blend",
+  "method": "On542, soften wrist cast relief within2mm, with tapered protection around any fragile scan triangles. Preserve fingers/thumb, shaft contact, joined rim, rig and skin; zero face inversions.",
+  "early": "549predicted12triangle inversions and was withheld. Recompute with a locally constrained mask, keep zero-inversion/contact/frozen-point vetoes, then actual four-view and fresh saved-scene review. No tolerance weakening or wrist shortening.",
+  "hypothesis": "Localized shallow relief, with the existing gross pose and fist fixed, restores a rounded fleshy wrist transition.",
+  "unknown": "Can reducing cast relief alone make the wrist credible without altering gross proportions?",
+  "success": "Natural rounded wrist and retained shallow creases in revealing/intended views, unchanged fist/contact and no new seam.",
+  "failure": "Still carved/stretched, inflated/flattened, contact or frozen geometry drift.",
+  "evidence": [
+    "results/grip506-wrist-form/C548_REVIEW.md",
+    "src/movie_factory/adapters/blender/nihang_wrist_relief506.py",
+    "tests/test_wrist506_relief.py",
+    "results/grip506-wrist-form/RELIEF_NUMERICAL_PREFLIGHT.json",
+    "results/grip506-wrist-form/RELIEF_BOUNDED_PREFLIGHT.json",
+    "results/grip506-wrist-form/C549_REVIEW.md",
+    ".runtime/factory-native/grip506-c549-gripTarget/runner-status.json"
+  ]
+}

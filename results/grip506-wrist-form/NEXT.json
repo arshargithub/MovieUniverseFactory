@@ -1,0 +1,10 @@
+{
+  "phase": "wrist_diagnostic506",
+  "parent": ".runtime/factory-native/grip505-c542-gripTarget/scene.blend",
+  "method": "On542, compare untextured final-output material with and without explicit wrist normals, same geometry/light. Export actual wrist sections. Restore all state; fist and rig frozen.",
+  "early": "Inspect actual palmar/dorsal/axial controls beside living-hand and pole-clasp references. Do grooves survive shader removal and computed normals? Require exact542source and complete restoration. Static diagnosis only.",
+  "hypothesis": "Deep inherited cast grooves, rather than a long wrist joint, dominate the sinewy appearance.",
+  "unknown": "Geometry relief versus explicit normals versus original skin/lighting contribution.",
+  "success": "Controls isolate a local cause and support a bounded repair without changing fist/contact.",
+  "failure": "Ambiguous controls, restoration drift or wrong form inference; no art PASS."
+}

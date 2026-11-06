@@ -1,0 +1,9 @@
+#548 — actual diagnostic supports local cast-relief repair
+
+All six actual controls inspected: final-output uniform clay and the same clay with542explicit normal field disabled, each palmar/dorsal/axial. Deep long grooves, thin sharp ridges and a carved wrist-to-palm surface remain in both sets. Original colour/bump is not necessary for the problem, nor is the542normal field. Disabling the latter re-exposes its old near-cuff shading band, an expected negative control; that change is restored, not retained. Lighting still affects emphasis, but this evidence supports real inherited mesh relief rather than another pigment/bump adjustment. No demonstrated need to shorten the wrist or alter arm/hand pose.
+
+The live pole-clasp reference shows rounded palm-heel/wrist masses; the supplementary living-fist photo corroborates shallower surface creases, without prescribing this pose, character identity or film style. Keep sculpted character, reduce the exaggerated relief locally. Source542geometry, skin materials and modifier visibility were restored; report confirms zero retained geometry changes. Static source only, no moving or artistic acceptance.
+
+Mesh export and actual camera projection localize the visibly problematic wrist ridges mainly to axial[-.066,0]m and transverse world-up height[-.004,.058]m in the declared source wrist frame. The thumb base occupies height[.067,.114]m; lower palm approaches axial[-.083,-.056]m. Use these actual separations to taper a local relief mask, keep thumb/fingers/contact and the joined rim fixed, then inspect all sides. Positive target is softer rounded flesh with shallow retained creases, not an inflated tube or polished blank surface.
+
+No repair candidate yet. Next is one guarded local surface-relief proof on clean542; no new donor, pose/bone change, broad fist fitting, moving binding, spend or model call.

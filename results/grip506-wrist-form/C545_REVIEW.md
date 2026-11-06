@@ -1,0 +1,5 @@
+#545 — dispatch admission fault; no Blender launch or artistic candidate
+
+All serial planning stages completed. Initial source inspection dispatch failed before native reservation because the new failure-policy envelope used purpose=diagnostic. That value denotes a failure-recovery action with an origin/action record; it does not mean an ordinary production work unit containing causal-control images. The ordinary current production wrapper must retain purpose=production while its images/reviews remain explicitly diagnostic/transport-only. Existing542provided the working control. This was an agent integration mistake, not a visual or model-capability finding.
+
+Correct only that declaration, preserve the failed attempt and use ordinary in-scope revision within543..552. No raw launcher, alternative database, startup recovery or additional cycles/calls/spending. No visible progress from545. The reduced shared applicability prose now passes the unchanged context bound; no source instructions were omitted.

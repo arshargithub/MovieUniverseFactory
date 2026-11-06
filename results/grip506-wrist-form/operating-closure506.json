@@ -1,0 +1,195 @@
+{
+  "episode_id": "grip506",
+  "lifecycle": "CLOSED",
+  "disposition": "YELLOW",
+  "calendar_elapsed_seconds": 1756.180510044098,
+  "excluded_input_wait_seconds": null,
+  "observed_excluded_input_wait_seconds": 0,
+  "net_elapsed_seconds": null,
+  "coverage_fraction": 0.280835725090883,
+  "unknown_gap_seconds": 1262.982283115387,
+  "uncertainties": [
+    "clock_discontinuity_or_out_of_order_capture",
+    "missing_job_monotonic_clock",
+    "unexplained_gap"
+  ],
+  "jobs": [
+    {
+      "job_id": "grip506-c548-inspectGrip",
+      "utc_seconds": 26.89285111427307,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c548-gripTarget",
+      "utc_seconds": 116.26082515716553,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c549-inspectGrip",
+      "utc_seconds": 26.51951503753662,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c549-gripTarget",
+      "utc_seconds": 17.50781798362732,
+      "monotonic_seconds": null,
+      "outcome": "failure",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-inspectGrip",
+      "utc_seconds": 26.947793006896973,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-gripTarget",
+      "utc_seconds": 95.76342105865479,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-axial",
+      "utc_seconds": 31.757118940353394,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-palmar",
+      "utc_seconds": 31.023778915405273,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-thumb",
+      "utc_seconds": 31.293972969055176,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-dorsal",
+      "utc_seconds": 29.73699688911438,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-shotClose",
+      "utc_seconds": 27.127415895462036,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-shotMedium",
+      "utc_seconds": 32.36671996116638,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    }
+  ],
+  "native_jobs": [
+    {
+      "job_id": "grip506-c548-inspectGrip",
+      "utc_seconds": 26.89285111427307,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c548-gripTarget",
+      "utc_seconds": 116.26082515716553,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c549-inspectGrip",
+      "utc_seconds": 26.51951503753662,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c549-gripTarget",
+      "utc_seconds": 17.50781798362732,
+      "monotonic_seconds": null,
+      "outcome": "failure",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-inspectGrip",
+      "utc_seconds": 26.947793006896973,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-gripTarget",
+      "utc_seconds": 95.76342105865479,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-axial",
+      "utc_seconds": 31.757118940353394,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-palmar",
+      "utc_seconds": 31.023778915405273,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-thumb",
+      "utc_seconds": 31.293972969055176,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-dorsal",
+      "utc_seconds": 29.73699688911438,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-shotClose",
+      "utc_seconds": 27.127415895462036,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    },
+    {
+      "job_id": "grip506-c550-shotMedium",
+      "utc_seconds": 32.36671996116638,
+      "monotonic_seconds": null,
+      "outcome": "success",
+      "job_kind": "native"
+    }
+  ],
+  "native_job_wall_sum_seconds": null,
+  "native_job_wall_union_seconds": null,
+  "assistant_active_union_seconds": 0,
+  "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+  "human_review_seconds": null,
+  "phase_net_seconds": null,
+  "operational_proxies": {}
+}
