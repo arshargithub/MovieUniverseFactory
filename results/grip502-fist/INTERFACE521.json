@@ -1,0 +1,81 @@
+{
+  "frame": 276,
+  "wrist": [
+    7.070319323009362,
+    -29.061662552857154,
+    4.9446068838002715
+  ],
+  "forearm_direction": [
+    0.7366040214423556,
+    -0.6546147896042498,
+    0.16998233092393344
+  ],
+  "declared_old_cut_max_distal_m": 0.003,
+  "actual_skin_samples": [
+    {
+      "pixel": [
+        674,
+        480
+      ],
+      "projection_m": -0.012516150443271194,
+      "radius_m": 0.019275608870230217,
+      "weights": {
+        "lowerarm01.L": 0.12391290441155434,
+        "lowerarm02.L": 0.35643603652715683,
+        "metacarpal2.L": 0.007444397313520312,
+        "metacarpal3.L": 0.025082576787099242,
+        "metacarpal4.L": 0.039482856169342995,
+        "wrist.L": 0.4476412162184715
+      }
+    },
+    {
+      "pixel": [
+        680,
+        500
+      ],
+      "projection_m": -0.01164668236439851,
+      "radius_m": 0.021393053302343812,
+      "weights": {
+        "lowerarm01.L": 0.12392131052911282,
+        "lowerarm02.L": 0.3990677148103714,
+        "metacarpal2.L": 0.00353131047450006,
+        "metacarpal3.L": 0.023994321934878826,
+        "metacarpal4.L": 0.044676220044493675,
+        "wrist.L": 0.4048091247677803
+      }
+    },
+    {
+      "pixel": [
+        700,
+        520
+      ],
+      "projection_m": -0.0058067135830290805,
+      "radius_m": 0.025216143725061375,
+      "weights": {
+        "lowerarm01.L": 0.14558827877044678,
+        "lowerarm02.L": 0.5230488777160645,
+        "metacarpal3.L": 0.008963396307080984,
+        "metacarpal4.L": 0.031665545888245106,
+        "wrist.L": 0.2907339185476303
+      }
+    },
+    {
+      "pixel": [
+        660,
+        460
+      ],
+      "projection_m": -0.016286595198796768,
+      "radius_m": 0.018966765253236366,
+      "weights": {
+        "lowerarm01.L": 0.06973554566502571,
+        "lowerarm02.L": 0.21083582192659378,
+        "metacarpal1.L": 0.01487023662775755,
+        "metacarpal2.L": 0.040591802448034286,
+        "metacarpal3.L": 0.03760955622419715,
+        "metacarpal4.L": 0.04036495741456747,
+        "wrist.L": 0.5859920680522919
+      }
+    }
+  ],
+  "conclusion": "All sampled visible native patch lies distal to declared cut, which topology mask failed to enforce on final evaluated surface. Precise local post-deformation trim is causally justified; no larger anatomical cut or broad hand/body restyling."
+}

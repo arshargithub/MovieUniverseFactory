@@ -1,0 +1,24 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Six source502PNGplates must bind exact inert OBJ and camera axes; source502.json restores all actor bones/render/object set. Actual source review identifies wood cylinder and cast defects or rejects donor. No natural-grip/film/material/animated target approval.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c509/inspect-recipe.json",
+      "sha256": "f017e74a17e1646a671d92875360e7e1a79d1211cd9b379f71038fb021fa5d75"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  }
+]

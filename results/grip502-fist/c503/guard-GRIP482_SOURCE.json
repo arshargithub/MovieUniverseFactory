@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "guard": "GRIP482_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip_fk482.py",
+    "sha256": "b0fdb1db8f515597c38a3e0c95ec85dd28fe985714dc1139d64fb9f506d06f10"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "0f36ac5dd955189f8faf15715674719e42d5cc4759589de292b151653bccdbae"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/grip502-anatomy-tests/stdout.log",
+    "sha256": "60d55c9b36028cb774e03787e81ae73aca05e97b4e6cd8285a47026f90e73dc7"
+  },
+  "checks": {
+    "closed_recipe": true,
+    "exact_retained_source": true,
+    "explicit_restore_veto": true
+  },
+  "scope": "Software admission only, no art/actual native success."
+}

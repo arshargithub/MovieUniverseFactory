@@ -1,0 +1,48 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Each named pixel must hit actual evaluated body face with original bone group attribution. Use the actual body-patch provenance to decide whether residual old palm/wrist or legitimate lowerarm, and bind next correction accordingly. No artistic pass or extra render; frame276and all geometry/bones preserved.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c521/inspect-recipe.json",
+      "sha256": "7b145c6ed7145ce22cc9aafc13b2e3b703bc900bdb1bbcd8d5007c9b44bf0fdb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "gripTarget",
+    "kind": "proof",
+    "depends_on": [
+      "inspectGrip"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Each named pixel must hit actual evaluated body face with original bone group attribution. Use the actual body-patch provenance to decide whether residual old palm/wrist or legitimate lowerarm, and bind next correction accordingly. No artistic pass or extra render; frame276and all geometry/bones preserved.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c521/fist-recipe.json",
+      "sha256": "b40c9aea17f6050cae5d20979ca34276ec6b1d7764bbba06aea4a5e87538f721"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  }
+]

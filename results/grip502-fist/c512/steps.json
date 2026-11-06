@@ -1,0 +1,48 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Require sampled native wrist ring coverage, positive local warp Jacobian and exact zero protected-fist displacement, then actual six images must show continuous wrist without web/band/gap or adjacent fist regression. Structural checks cannot qualify anatomy; material/collar remain separate.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c512/inspect-recipe.json",
+      "sha256": "7b145c6ed7145ce22cc9aafc13b2e3b703bc900bdb1bbcd8d5007c9b44bf0fdb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "gripTarget",
+    "kind": "proof",
+    "depends_on": [
+      "inspectGrip"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Require sampled native wrist ring coverage, positive local warp Jacobian and exact zero protected-fist displacement, then actual six images must show continuous wrist without web/band/gap or adjacent fist regression. Structural checks cannot qualify anatomy; material/collar remain separate.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c512/fist-recipe.json",
+      "sha256": "1514e5b7679221d6c713515018a250af667601c7b3738ba0bd08955cfe9c3ae7"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  }
+]

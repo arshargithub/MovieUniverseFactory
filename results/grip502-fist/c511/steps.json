@@ -1,0 +1,48 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Native mask report calibrates rest coordinates against middle-finger weights, removes no proximal forearm and restores wrongly hidden forearm vertices. Actual opposing wrist/cuff images and shot sightline must disclose gap/overlap, not infer closure from plane count. Fist/thumb geometry must remain unchanged; pale material and animation binding still unresolved.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c511/inspect-recipe.json",
+      "sha256": "7b145c6ed7145ce22cc9aafc13b2e3b703bc900bdb1bbcd8d5007c9b44bf0fdb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "gripTarget",
+    "kind": "proof",
+    "depends_on": [
+      "inspectGrip"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Native mask report calibrates rest coordinates against middle-finger weights, removes no proximal forearm and restores wrongly hidden forearm vertices. Actual opposing wrist/cuff images and shot sightline must disclose gap/overlap, not infer closure from plane count. Fist/thumb geometry must remain unchanged; pale material and animation binding still unresolved.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c511/fist-recipe.json",
+      "sha256": "112b1c35ef7532f9ea384ab28f5eafa3480fe77dc2bf8bf4fc6716b606f0397c"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "status": "SOURCE_CAUSE_CONFIRMED_NATIVE_FIX_NOT_RUN",
+  "original_source": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip_donor502.py",
+    "sha256": "1885c5af53326444ca37d312b0666358b9a58eb4529650110de59d55f5011696"
+  },
+  "proposed": {
+    "path": "results/grip502-fist/nihang_grip_donor502.py.proposed",
+    "sha256": "9c9df31b762617edaeb6c33a71868f53beab3cbc4ce3bad31dd18fe99d6e3ce7"
+  },
+  "axis_angle_degrees": 157.86670729759734,
+  "samples": [
+    {
+      "pixel": [
+        674,
+        480
+      ],
+      "wrong_rest_projection_m": 0.014915949121220212,
+      "correct_posed_projection_m": -0.012516150443271194,
+      "wrong_cutter_contains": false,
+      "correct_cutter_contains": true
+    },
+    {
+      "pixel": [
+        680,
+        500
+      ],
+      "wrong_rest_projection_m": 0.016818863633775966,
+      "correct_posed_projection_m": -0.01164668236439851,
+      "wrong_cutter_contains": false,
+      "correct_cutter_contains": true
+    },
+    {
+      "pixel": [
+        700,
+        520
+      ],
+      "wrong_rest_projection_m": 0.014298536340478979,
+      "correct_posed_projection_m": -0.0058067135830290805,
+      "wrong_cutter_contains": false,
+      "correct_cutter_contains": true
+    },
+    {
+      "pixel": [
+        660,
+        460
+      ],
+      "wrong_rest_projection_m": 0.015442838879155788,
+      "correct_posed_projection_m": -0.016286595198796768,
+      "wrong_cutter_contains": false,
+      "correct_cutter_contains": true
+    }
+  ],
+  "actual_sample_regression": true,
+  "active_source_unchanged": true,
+  "scope": "Confirmed deterministic axis overwrite explains incorrect mask/cutter region and self-consistent numerical check. No new native correction or rendered closure, no artist acceptance. Proposed source only; additional finite grant required before application/Blender verification."
+}

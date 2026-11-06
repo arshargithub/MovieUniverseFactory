@@ -1,0 +1,48 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual six views compare512: old-hand fins must disappear without a new shrinking wrist gap or changing the compact fist/thumb/pole. Original rig frozen and measured wrist registration unchanged. Pale material and collar remain deferred, not hidden.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c513/inspect-recipe.json",
+      "sha256": "7b145c6ed7145ce22cc9aafc13b2e3b703bc900bdb1bbcd8d5007c9b44bf0fdb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "gripTarget",
+    "kind": "proof",
+    "depends_on": [
+      "inspectGrip"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual six views compare512: old-hand fins must disappear without a new shrinking wrist gap or changing the compact fist/thumb/pole. Original rig frozen and measured wrist registration unchanged. Pale material and collar remain deferred, not hidden.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c513/fist-recipe.json",
+      "sha256": "5f7a60ab5c374470af5bb77514c5d1a1116306c36fb79f127a61ab350ddce933"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  }
+]

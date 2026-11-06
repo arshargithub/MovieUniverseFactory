@@ -1,0 +1,88 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Full finite-difference Jacobian must stay positive and protected fist displacement exactlyzero. Actual six views must remove layered stump edge without a gap, narrowed wrist or adjacent palm change. Native body cross-section is interface reference only, not approval of original grip. Fresh reopen only for credible candidate. No artistic/motion qualification inferred.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c519/inspect-recipe.json",
+      "sha256": "7b145c6ed7145ce22cc9aafc13b2e3b703bc900bdb1bbcd8d5007c9b44bf0fdb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "gripTarget",
+    "kind": "proof",
+    "depends_on": [
+      "inspectGrip"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Full finite-difference Jacobian must stay positive and protected fist displacement exactlyzero. Actual six views must remove layered stump edge without a gap, narrowed wrist or adjacent palm change. Native body cross-section is interface reference only, not approval of original grip. Fresh reopen only for credible candidate. No artistic/motion qualification inferred.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c519/fist-recipe.json",
+      "sha256": "627a6bdbc843effc5e44d2aba0131900ee70b649a821ea6d8d7e811e544623de"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "dorsal",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Full finite-difference Jacobian must stay positive and protected fist displacement exactlyzero. Actual six views must remove layered stump edge without a gap, narrowed wrist or adjacent palm change. Native body cross-section is interface reference only, not approval of original grip. Fresh reopen only for credible candidate. No artistic/motion qualification inferred.",
+    "native_recipe": {
+      "path": "results/grip494-native/dorsal-recipe.json",
+      "sha256": "6066ee079f10538d1aeea4381d383875285e698996f72c96306e42cf4f827026"
+    }
+  },
+  {
+    "id": "shotClose",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Full finite-difference Jacobian must stay positive and protected fist displacement exactlyzero. Actual six views must remove layered stump edge without a gap, narrowed wrist or adjacent palm change. Native body cross-section is interface reference only, not approval of original grip. Fresh reopen only for credible candidate. No artistic/motion qualification inferred.",
+    "native_recipe": {
+      "path": "results/grip500-whole-grip/c493/shotClose-recipe.json",
+      "sha256": "6f699e4c09f49388b369cd56ee7b5f8897b12c7330a02ff54d81cd0b5769a46e"
+    }
+  }
+]

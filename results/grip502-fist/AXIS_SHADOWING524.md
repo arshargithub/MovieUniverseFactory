@@ -1,0 +1,13 @@
+# Confirmed source cause after the grant
+
+The completed renders remain FAIL. This addendum supersedes the *causal hypothesis* that renderer/operand visibility was the main remaining issue. It does not supersede any failed image or create a corrected native candidate.
+
+In `nihang_grip_donor502.run`, wrist fitting first computed the **posed world forearm direction** from the actual wrist and parent bone. Later, the rest-space mask block reassigned the same local variable `direction` to the **rest-space hand direction**. Both the posed mask and final Boolean helper subsequently consumed that overwritten variable.
+
+The two axes differ by157.8667degrees. The four actual skin samples from521are5.81–16.29mm distal to the correct3mm wrist cut and should be inside the trimming support. With the overwritten axis, all four lie14.30–16.82mm on the opposite side: outside the cutter. Thus the helper could truthfully find zero remaining vertices in the **wrong** volume while leaving precisely the visible patch untouched. This is an implementation/data-flow defect; a render-versus-viewport geometry discrepancy has not been established.
+
+`AXIS_CAUSE524.json` binds the exact source, inert proposed source, measured axes and all four regressions. `AXIS_FIX_PROPOSED.patch` separates `forearm_direction` and `rest_direction`, adds an independently rederived pose-axis role check, and reports the actual axis. The source file currently used by Blender remains unchanged; no native work was performed after524.
+
+The earlier guard failures are also retained: unsupported500minimum vertex count, incomplete whole-hand half-space, and centroid-to-vertex preservation metric. Source tests are not artistic proof. Every new quantitative veto needs an unchanged-source positive control **and** a frame/role witness independent of the value being checked. Two failed interface variants should have triggered actual object/coordinate ownership diagnosis before more cap or UV guesses; doing that later cost cycles.
+
+Next proposed package: exactly **one additional cycle525**, same task/history and SolHigh, no spending/model calls. Apply the prepared source fix; bind explicit485render-evidence scopes before admission; test the failing dorsal view first, then all six fresh saved-scene static views and other-hand/body protection. Keep the new fist/collar/source wrist target and accepted motion frozen. Any residual known wrist/fist defect remains FAIL. No automatic renewal, no animation binding or autonomous art promotion. If Director does not extend, retain518as visible progress and park native corrections.

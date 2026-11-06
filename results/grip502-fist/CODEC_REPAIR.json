@@ -1,0 +1,20 @@
+{
+  "decision": "reviewed_lossless_retrospective_transport_repair",
+  "human_source": {
+    "path": "results/grip502-fist/DIRECTOR502.md",
+    "sha256": "114eec8502e65757e8ee90bcb3c06d4035016b740678aea3bb5262f89287e515"
+  },
+  "scope": "Technical blocked-packet repair during authorized grip continuation, not new governance policy. Same60000byte cap. Every ordered trigger, gate digest/status, history and allowance retained. No art qualification or spending.",
+  "implementation": {
+    "path": "src/movie_factory/retro_trigger_codec502.py",
+    "sha256": "f31245deef48bc6d6fe3d28f2e5d55ad802ef4f70119f35979d148b84fc0115e"
+  },
+  "integration": {
+    "path": "src/movie_factory/retrospective.py",
+    "sha256": "85089bf4e9c75695516ec0d3479bf1b160e12757c88068462fb777bd9adbd54f"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/grip502-retro-regression/stdout.log",
+    "sha256": "603fe20ec6cffc838a8d9557b8a00b6e7115c0b5618fc7ecb08397252017e6bf"
+  }
+}

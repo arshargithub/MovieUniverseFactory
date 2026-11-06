@@ -1,0 +1,24 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "anatomy502.json contains all five digits/palm weights/normals/faces and actual posed/neutral matrices with exact restoration<=1e-5. Reference-led whole-fist and distinct-thumb criteria are mandatory for later images, never supplied by numbers.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c503/inspect-recipe.json",
+      "sha256": "7b145c6ed7145ce22cc9aafc13b2e3b703bc900bdb1bbcd8d5007c9b44bf0fdb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  }
+]

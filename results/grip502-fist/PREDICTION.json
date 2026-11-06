@@ -1,0 +1,105 @@
+{
+  "controls": [
+    {
+      "control": "root_led",
+      "recipe": {
+        "deltas": [
+          20,
+          -10,
+          -20
+        ],
+        "thumb": 20
+      },
+      "predicted_contact": {
+        "1": {
+          "penetration_mm": 6.25367374751163,
+          "near_gap_mm": 0.007416792223022967
+        },
+        "2": {
+          "penetration_mm": 7.773839397279885,
+          "near_gap_mm": 0.016340894898004762
+        },
+        "3": {
+          "penetration_mm": 6.283540423709027,
+          "near_gap_mm": 0.00704738141987446
+        },
+        "4": {
+          "penetration_mm": 6.546390908349072,
+          "near_gap_mm": 0.020923167577027724
+        },
+        "5": {
+          "penetration_mm": 9.425543249081437,
+          "near_gap_mm": 0.0018588623783167418
+        }
+      }
+    },
+    {
+      "control": "root_led_mild",
+      "recipe": {
+        "deltas": [
+          10,
+          -10,
+          -10
+        ],
+        "thumb": 15
+      },
+      "predicted_contact": {
+        "1": {
+          "penetration_mm": 5.063631594964889,
+          "near_gap_mm": 0.10090147936380085
+        },
+        "2": {
+          "penetration_mm": 3.6816121061787497,
+          "near_gap_mm": 0.012066608478373403
+        },
+        "3": {
+          "penetration_mm": 3.486047256912629,
+          "near_gap_mm": 0.009246509663399238
+        },
+        "4": {
+          "penetration_mm": 1.8142357396148894,
+          "near_gap_mm": 9.016061542667375e-05
+        },
+        "5": {
+          "penetration_mm": 5.417934325196148,
+          "near_gap_mm": 0.00976240201619634
+        }
+      }
+    },
+    {
+      "control": "root_led_wrist",
+      "recipe": {
+        "deltas": [
+          20,
+          -10,
+          -20
+        ],
+        "thumb": 0,
+        "wrist": 10
+      },
+      "predicted_contact": {
+        "1": {
+          "penetration_mm": 0.0,
+          "near_gap_mm": 16.462408073363687
+        },
+        "2": {
+          "penetration_mm": 9.206974789281627,
+          "near_gap_mm": 0.02109212984931913
+        },
+        "3": {
+          "penetration_mm": 9.80216415433161,
+          "near_gap_mm": 0.013326780073829453
+        },
+        "4": {
+          "penetration_mm": 9.39734275012378,
+          "near_gap_mm": 0.013022835599370633
+        },
+        "5": {
+          "penetration_mm": 9.71740866164846,
+          "near_gap_mm": 0.005522837816726578
+        }
+      }
+    }
+  ],
+  "limits": "Evaluated-source weighted delta approximation; not native dual-quaternion result, art success or optimizer. Fixed full-hand anatomical redistribution hypothesis."
+}

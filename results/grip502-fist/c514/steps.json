@@ -1,0 +1,48 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Verify base-index count and restored modifiers, local left-arm-only mask, then dorsal/palmar/axial/shot wrist must have no old-skin fin or gap. Fist/thumb and forearm silhouette protected. Modifier order alone failed513; changed geometric boundary is the new causal test, not a repeated angle search.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c514/inspect-recipe.json",
+      "sha256": "7b145c6ed7145ce22cc9aafc13b2e3b703bc900bdb1bbcd8d5007c9b44bf0fdb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "gripTarget",
+    "kind": "proof",
+    "depends_on": [
+      "inspectGrip"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Verify base-index count and restored modifiers, local left-arm-only mask, then dorsal/palmar/axial/shot wrist must have no old-skin fin or gap. Fist/thumb and forearm silhouette protected. Modifier order alone failed513; changed geometric boundary is the new causal test, not a repeated angle search.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c514/fist-recipe.json",
+      "sha256": "c9b39e4baf69112d407324c11cfa1ff0cf89fb77697296daefa8750812db5a93"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  }
+]

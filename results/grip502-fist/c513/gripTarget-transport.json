@@ -1,0 +1,62 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual returned artifact bindings and safe script diagnostics verified. Transport only; all anatomical and performance assertions remain unqualified. Source/rig and unbound-static target status verified; wrist/cylinder/fist images NOT_RUN.",
+  "comparison": "Source/guard measurements only, not human anatomy.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/grip502-c513-gripTarget/snapshot.json",
+      "sha256": "1076b73eef5cb2133eb10b1e7c2104097c052eed52294a6cbb17ae7a2501cc1c"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/grip502-c513-gripTarget/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/grip502-c513-gripTarget/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/grip502-c513-gripTarget/scene.blend",
+      "sha256": "03da29859afab27ba73aba4c3a9a2293178a15499e5b7d3200b1f82414182993"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/grip502-c513-gripTarget/patch-evidence.json",
+      "sha256": "6fbb60abee4550d9a3c623508ac8af64469ed1feed9bca42d546c7d3a51b5252"
+    }
+  },
+  "run_digest": "23b84e50baf18482cdf4dbcfa047f5e4514902d4cb5ef14076f07f9d2286c0d1",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual returned artifact bindings and safe script diagnostics verified. Transport only; all anatomical and performance assertions remain unqualified. Source/rig and unbound-static target status verified; wrist/cylinder/fist images NOT_RUN."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual returned artifact bindings and safe script diagnostics verified. Transport only; all anatomical and performance assertions remain unqualified. Source/rig and unbound-static target status verified; wrist/cylinder/fist images NOT_RUN."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned artifact bindings and safe script diagnostics verified. Transport only; all anatomical and performance assertions remain unqualified. Source/rig and unbound-static target status verified; wrist/cylinder/fist images NOT_RUN."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned artifact bindings and safe script diagnostics verified. Transport only; all anatomical and performance assertions remain unqualified. Source/rig and unbound-static target status verified; wrist/cylinder/fist images NOT_RUN."
+    },
+    "ownership455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned artifact bindings and safe script diagnostics verified. Transport only; all anatomical and performance assertions remain unqualified. Source/rig and unbound-static target status verified; wrist/cylinder/fist images NOT_RUN."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned artifact bindings and safe script diagnostics verified. Transport only; all anatomical and performance assertions remain unqualified. Source/rig and unbound-static target status verified; wrist/cylinder/fist images NOT_RUN."
+    },
+    "grasp_form475": {
+      "status": "NOT_TESTED",
+      "observation": "Actual returned artifact bindings and safe script diagnostics verified. Transport only; all anatomical and performance assertions remain unqualified. Source/rig and unbound-static target status verified; wrist/cylinder/fist images NOT_RUN."
+    }
+  }
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual two ownership images must locate patch/cap seam by object identity and geometry, not shaded-colour intuition. Exact materials and all bones must restore; no anatomical verdict from false colours. Use diagnosis to select next local interface method, retain source fist/contact. No fresh production-colour review or motion binding.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c520/inspect-recipe.json",
+      "sha256": "7b145c6ed7145ce22cc9aafc13b2e3b703bc900bdb1bbcd8d5007c9b44bf0fdb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "gripTarget",
+    "kind": "proof",
+    "depends_on": [
+      "inspectGrip"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Actual two ownership images must locate patch/cap seam by object identity and geometry, not shaded-colour intuition. Exact materials and all bones must restore; no anatomical verdict from false colours. Use diagnosis to select next local interface method, retain source fist/contact. No fresh production-colour review or motion binding.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c520/fist-recipe.json",
+      "sha256": "15535a7587e6435e039619bd9647583e3d1f9555df0aac46d2294acd33281663"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  }
+]

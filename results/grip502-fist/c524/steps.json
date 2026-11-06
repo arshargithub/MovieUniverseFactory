@@ -1,0 +1,88 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Viewport-only proof cannot qualify rendered wrist. Actual six renders must show same intended trim and natural join without visible cutter, patch, gap or other-hand/body change. Existing calibrated10micrometre protections remain. Saved-scene dorsal/shotClose controls if credible. If not, retain actual best whole-fist progress and stop at524; no backend530renewal or artistic pass.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c524/inspect-recipe.json",
+      "sha256": "7b145c6ed7145ce22cc9aafc13b2e3b703bc900bdb1bbcd8d5007c9b44bf0fdb"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "gripTarget",
+    "kind": "proof",
+    "depends_on": [
+      "inspectGrip"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Viewport-only proof cannot qualify rendered wrist. Actual six renders must show same intended trim and natural join without visible cutter, patch, gap or other-hand/body change. Existing calibrated10micrometre protections remain. Saved-scene dorsal/shotClose controls if credible. If not, retain actual best whole-fist progress and stop at524; no backend530renewal or artistic pass.",
+    "native_recipe": {
+      "path": "results/grip502-fist/c524/fist-recipe.json",
+      "sha256": "a5d54369a988738a89274304402b41fc2e798b299202093ccbbeeee17d6a118e"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0"
+    }
+  },
+  {
+    "id": "dorsal",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Viewport-only proof cannot qualify rendered wrist. Actual six renders must show same intended trim and natural join without visible cutter, patch, gap or other-hand/body change. Existing calibrated10micrometre protections remain. Saved-scene dorsal/shotClose controls if credible. If not, retain actual best whole-fist progress and stop at524; no backend530renewal or artistic pass.",
+    "native_recipe": {
+      "path": "results/grip494-native/dorsal-recipe.json",
+      "sha256": "6066ee079f10538d1aeea4381d383875285e698996f72c96306e42cf4f827026"
+    }
+  },
+  {
+    "id": "shotClose",
+    "kind": "proof",
+    "depends_on": [
+      "gripTarget"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "Viewport-only proof cannot qualify rendered wrist. Actual six renders must show same intended trim and natural join without visible cutter, patch, gap or other-hand/body change. Existing calibrated10micrometre protections remain. Saved-scene dorsal/shotClose controls if credible. If not, retain actual best whole-fist progress and stop at524; no backend530renewal or artistic pass.",
+    "native_recipe": {
+      "path": "results/grip500-whole-grip/c493/shotClose-recipe.json",
+      "sha256": "6f699e4c09f49388b369cd56ee7b5f8897b12c7330a02ff54d81cd0b5769a46e"
+    }
+  }
+]
