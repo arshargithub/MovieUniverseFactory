@@ -1,0 +1,42 @@
+{
+  "routes": [
+    {
+      "profile": "general",
+      "actor": "planner",
+      "model": "gpt-6.1-sol",
+      "effort": "high"
+    },
+    {
+      "profile": "general",
+      "actor": "builder",
+      "model": "gpt-6.1-sol",
+      "effort": "high"
+    },
+    {
+      "profile": "general",
+      "actor": "reviewer",
+      "model": "gpt-6.1-sol",
+      "effort": "high"
+    },
+    {
+      "profile": "specialist_3d",
+      "actor": "planner",
+      "model": "gpt-6.1-sol",
+      "effort": "high"
+    },
+    {
+      "profile": "specialist_3d",
+      "actor": "builder",
+      "model": "gpt-6.1-sol",
+      "effort": "high"
+    },
+    {
+      "profile": "specialist_3d",
+      "actor": "reviewer",
+      "model": "gpt-6.1-sol",
+      "effort": "high"
+    }
+  ],
+  "retrospectives": "All task classes per bound directive. No separate retrospective runtime actor; use existing stages or main chat, not a new session.",
+  "calls": 0
+}

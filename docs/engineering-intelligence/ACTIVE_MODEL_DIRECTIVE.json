@@ -1,11 +1,18 @@
 {
- "version":1,
- "decision":"set_stage_model_default",
- "model":"gpt-6-astra",
- "effort":"high",
- "actors":["planner","builder","reviewer"],
- "expiry":"until_explicit_director_change",
- "human_source":{"path":"results/review492-astra-screen/DIRECTOR494.md","sha256":"8fa72c861a2423ce6c446a0d9b08c52f8cd285e73c34c1cda6c212c3476c3b75"},
- "human_excerpt":"i would use astra for everything for now, until I explicitly ask you to switch back to sol 6.1",
- "limits":"Model choice only. Existing call grants, cycles, spending, privacy, native admission and artistic acceptance limits remain. No automatic return to Sol while this directive is active."
+  "version": 1,
+  "decision": "set_stage_model_default",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "actors": [
+    "planner",
+    "builder",
+    "reviewer"
+  ],
+  "expiry": "until_explicit_director_change",
+  "human_source": {
+    "path": "/Volumes/MovieFactorySSD/MovieUniverseFactory/results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+    "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+  },
+  "human_excerpt": "oh yeah that's right switch all workflow steps to sol 6.1 high also if you haven't already.",
+  "limits": "All stages/task classes, including retrospectives. Astra only after a narrowly scoped explicit Director approval. Existing calls, cycles, budgets, privacy and acceptance limits preserved."
 }

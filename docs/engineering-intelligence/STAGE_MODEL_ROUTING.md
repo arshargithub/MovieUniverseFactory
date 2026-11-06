@@ -1,6 +1,18 @@
 # Stage model routing — Director360
 
-## Current override — Director494
+## Current override — Director501
+
+**Sol6.1 High is the default for all stages and task classes**, including planning,
+execution, review and retrospectives. This supersedes Director494's Astra default.
+Authority: [Director501](../../results/grip501-form-diagnosis/MODEL_DIRECTOR501.md).
+`ACTIVE_MODEL_DIRECTIVE.json` binds the explicit decision. Astra requires a new,
+narrowly scoped Director approval; earlier assignments do not carry forward.
+Call/correction/spending limits and artistic qualification remain unchanged.
+Deterministic work does not need an extra model session. The Director reported
+switching the chat; the active system also identifies gpt-6.1-sol. High effort is
+Director-reported, not independently inferred from the model name.
+
+## Historical override — Director494 (superseded)
 
 **Astra High is now the default for all stages and task classes, including
 planning, execution, review and retrospectives, until the Director explicitly

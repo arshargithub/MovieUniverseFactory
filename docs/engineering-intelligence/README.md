@@ -6,8 +6,8 @@ Demonstrator 01 now has a Director-accepted 24-second rough cut. See the [consol
 
 This is the central record of **Codex engineering models**, distinct from the paid API models inside Movie Factory. Previously, model changes were recorded inconsistently in handoffs and conversation history. [events.json](events.json) starts a curated, machine-readable backfill. It is not an automatic capture of Codex runtime settings or token usage.
 
-Director494's current policy governs this work: Astra High for all stages until
-the Director explicitly requests a change. The source-bound
+Director501's current policy governs this work: Sol6.1 High for all stages and
+task classes, including retrospectives. Astra needs new scoped Director approval. The source-bound
 `ACTIVE_MODEL_DIRECTIVE.json` selects the runtime default; existing call,
 correction and spending limits remain binding. Model-policy descriptions below
 describe their time and do not override this current direction.

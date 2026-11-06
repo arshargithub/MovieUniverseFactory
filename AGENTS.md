@@ -154,14 +154,14 @@ evidence and unrelated edits; use reversible derivatives. Follow
 `MOVIE_FACTORY_3D_FEASIBILITY_SPEC.md` for applicable3D work; prerequisites or
 Director reviews missing stay NOT_RUN/YELLOW. Houdini/Unreal remain later-phase.
 
-Director494 makes Astra High the current default for every task and stage,
-including execution, review and retrospectives, until the Director explicitly
-requests a return to Sol6.1. Read `docs/engineering-intelligence/STAGE_MODEL_ROUTING.md`
-and its bound `ACTIVE_MODEL_DIRECTIVE.json`. This supersedes359/360's Sol default
-while active; it does not renew call/correction allowances, authorize spending
-or qualify artistic acceptance. The Director controls the main-chat selector.
-Preserve quality, task history and finite limits. Deterministic work needs no
-extra LLM call; do not multiply sessions merely to satisfy workflow stage labels.
+Director501 makes Sol6.1 High the current default for every task and stage,
+including planning, execution, review and retrospectives. Read
+`docs/engineering-intelligence/STAGE_MODEL_ROUTING.md` and its bound
+`ACTIVE_MODEL_DIRECTIVE.json`. This supersedes494's Astra default. Astra requires
+new, narrowly scoped explicit Director approval; no earlier assignment survives
+as current authority. The Director controls the main-chat selector. Preserve
+quality, task history and finite call/correction/spending limits. Deterministic
+work needs no extra LLM call; do not multiply sessions for workflow stage labels.
 
 Record engineering-model switches/outcomes in `docs/engineering-intelligence/events.json`
 following its README, separate from experiment API models; unknown usage stays

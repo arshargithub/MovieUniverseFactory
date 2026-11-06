@@ -3531,6 +3531,20 @@
         "results/grip500-whole-grip/FINAL_STATE.json",
         "results/grip500-whole-grip/RESTORE_RETAINED_METHOD.json"
       ]
+    },
+    {
+      "event_id": "director501-sol-return-all-stages",
+      "event_type": "engineering_model_switch",
+      "recorded_date": "2026-11-05",
+      "reported_model": "gpt-6.1-sol",
+      "reported_reasoning_effort": "high",
+      "runtime_verified": false,
+      "scope": "All workflow stages and task classes, including retrospectives; exact source-bound active directive. Chat switch reported by Director; system identifies Sol. High setting not independently verified.",
+      "outcome": "Sol default restored. No live model calls or additional correction grants.",
+      "usage_tokens": null,
+      "evidence": [
+        "/Volumes/MovieFactorySSD/MovieUniverseFactory/results/grip501-form-diagnosis/MODEL_DIRECTOR501.md"
+      ]
     }
   ],
   "recording_mode": "manual_evidence_backfill_and_future_event_capture",
