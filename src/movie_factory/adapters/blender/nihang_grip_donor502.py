@@ -20,7 +20,7 @@ def frame(source_axis,source_wrist,source_point,target_wrist,target_point):
  if abs(np.linalg.det(A)+1)>1e-5 or not 40<ls<200 or not .03<lt<.2:raise ValueError('GRIP502_DONOR_FRAME')
  return A,lt/ls,cs,ct
 
-def run(bpy,out,loader,*,calibrated=False,wristmask=False,wristfit=False,cleanmask=False,posedcut=False,filmfinish=False,nativeuv=False,radial=False,interface_id=False,probe_only=False,exacttrim=False,render_operand=False):
+def run(bpy,out,loader,*,calibrated=False,wristmask=False,wristfit=False,cleanmask=False,posedcut=False,filmfinish=False,nativeuv=False,radial=False,interface_id=False,probe_only=False,exacttrim=False,render_operand=False,join_wrist=False):
  from mathutils import Vector
  h=loader('nihang_grip_fk482');fail=loader('nihang_spear436').failure_tools();ctx=fail.native_context(out,h.__file__)
  if ctx['source']['sha256']!=SOURCE:raise ValueError('GRIP502_DONOR_NATIVE_SOURCE')
@@ -45,12 +45,12 @@ def run(bpy,out,loader,*,calibrated=False,wristmask=False,wristfit=False,cleanma
   # Separate orientation landmark from anatomical cut-cap attachment.
   cap=(np.array([-47.79553956198,178.89802184820,-746.47466731928])-cs)@A.T*scale+ct
   normal=A@np.array([-.77204864698,.07018624063,-.63167616571])
-  parent=rig.pose.bones[rig.data.bones['wrist.L'].parent.name];prox=np.array(rig.matrix_world@parent.head);direction=prox-w;direction/=np.linalg.norm(direction);target=w+direction*.010
+  parent=rig.pose.bones[rig.data.bones['wrist.L'].parent.name];prox=np.array(rig.matrix_world@parent.head);forearm_direction=prox-w;forearm_direction/=np.linalg.norm(forearm_direction);target=w+forearm_direction*.010
   dg=bpy.context.evaluated_depsgraph_get();evaluated=body.evaluated_get(dg);skin=evaluated.to_mesh()
   try:skin_points=np.array([list(evaluated.matrix_world@v.co) for v in skin.vertices])
   finally:evaluated.to_mesh_clear()
-  dist=skin_points-target;ring=skin_points[(abs(dist@direction)<.005)&(np.linalg.norm(dist,axis=1)<.045)]
-  V,wrist_report=loader('nihang_grip_wrist502').register(V,cap,normal,target,direction,ring,centre,radial=radial)
+  dist=skin_points-target;ring=skin_points[(abs(dist@forearm_direction)<.005)&(np.linalg.norm(dist,axis=1)<.045)]
+  V,wrist_report=loader('nihang_grip_wrist502').register(V,cap,normal,target,forearm_direction,ring,centre,radial=radial)
  if np.max(np.linalg.norm(V-w,axis=1))>.26:raise ValueError('GRIP502_DONOR_EXTENT')
  mesh=bpy.data.meshes.new('502 scan-derived static fist geometry');mesh.from_pydata(V.tolist(),[],[f[::-1] for f in F]);mesh.update();hand=bpy.data.objects.new('502 UNBOUND static fist target',mesh);scene.collection.objects.link(hand)
  for p in mesh.polygons:p.use_smooth=True
@@ -79,12 +79,14 @@ def run(bpy,out,loader,*,calibrated=False,wristmask=False,wristfit=False,cleanma
  # Bone-weight mask is diagnostic only; actual wrist/cuff boundary veto remains.
  mask_report=dict(mode='legacy diagnostic all-wrist-weight removal',removed=len(ids))
  if wristmask:
-  rest_w=np.array(rig.matrix_world@rig.data.bones['wrist.L'].head_local);rest_m=np.mean([np.array(rig.matrix_world@rig.data.bones[f'finger{i}-1.L'].head_local) for i in range(2,6)],axis=0);direction=rest_m-rest_w;direction/=np.linalg.norm(direction)
-  rest_points=np.array([list(body.matrix_world@v.co) for v in body.data.vertices]);projection=(rest_points-rest_w)@direction;legacy=np.array(ids,int);original=len(ids);ids=[i for i in ids if projection[i]>=0.]
+  rest_w=np.array(rig.matrix_world@rig.data.bones['wrist.L'].head_local);rest_m=np.mean([np.array(rig.matrix_world@rig.data.bones[f'finger{i}-1.L'].head_local) for i in range(2,6)],axis=0);rest_direction=rest_m-rest_w;rest_direction/=np.linalg.norm(rest_direction)
+  rest_points=np.array([list(body.matrix_world@v.co) for v in body.data.vertices]);projection=(rest_points-rest_w)@rest_direction;legacy=np.array(ids,int);original=len(ids);ids=[i for i in ids if projection[i]>=0.]
   middle=[v.index for v in body.data.vertices if any(groups.get(g.group)=='finger3-1.L' and g.weight>.5 for g in v.groups)]
   if not middle or float(np.median(projection[middle]))<.015 or not ids or len(ids)>=original:raise ValueError('GRIP502_WRIST_PLANE_CALIBRATION')
-  mask_report=dict(mode='Actual anatomical REST wrist plane, hand-weighted vertices distal only',removed=len(ids),legacy_removed=original,restored_proximal_vertices=original-len(ids),minimum_removed_projection=float(projection[ids].min()),middle_finger_projection_median=float(np.median(projection[middle])),rest_wrist=rest_w.tolist(),rest_direction=direction.tolist(),scope='Original forearm visibility retained. Plane from actual bind-space body/rig; no pose/bone edit or wrist stretch.')
+  mask_report=dict(mode='Actual anatomical REST wrist plane, hand-weighted vertices distal only',removed=len(ids),legacy_removed=original,restored_proximal_vertices=original-len(ids),minimum_removed_projection=float(projection[ids].min()),middle_finger_projection_median=float(np.median(projection[middle])),rest_wrist=rest_w.tolist(),rest_direction=rest_direction.tolist(),scope='Original forearm visibility retained. Plane from actual bind-space body/rig; no pose/bone edit or wrist stretch.')
  if posedcut:
+  check_parent=rig.pose.bones[rig.data.bones['wrist.L'].parent.name];expected_forearm_axis=np.array(rig.matrix_world@check_parent.head)-w;expected_forearm_axis/=np.linalg.norm(expected_forearm_axis)
+  if np.linalg.norm(forearm_direction-expected_forearm_axis)>1e-6:raise ValueError('GRIP502_POSED_AXIS_ROLE')
   modifiers=[(m,m.show_viewport) for m in body.modifiers if m.type in {'MASK','SUBSURF'}]
   try:
    for m,_ in modifiers:m.show_viewport=False
@@ -97,7 +99,7 @@ def run(bpy,out,loader,*,calibrated=False,wristmask=False,wristfit=False,cleanma
    for m,visible in modifiers:m.show_viewport=visible
    bpy.context.view_layer.update()
   supported=np.array([sum(g.weight for g in v.groups if groups.get(g.group,'').endswith('.L') and groups.get(g.group,'').startswith(('finger','metacarpal','wrist','lowerarm')))>.01 for v in body.data.vertices])
-  d=posed_points-w;distal=(d@direction)<.003;local=np.linalg.norm(d,axis=1)<.22;prior_ids=set(ids);mandatory=np.array([sum(g.weight for g in v.groups if groups.get(g.group,'').endswith('.L') and groups.get(g.group,'').startswith(('finger','metacarpal')))>.25 for v in body.data.vertices]);ids=np.flatnonzero((supported&distal&local)|mandatory).tolist()
+  d=posed_points-w;distal=(d@forearm_direction)<.003;local=np.linalg.norm(d,axis=1)<.22;prior_ids=set(ids);mandatory=np.array([sum(g.weight for g in v.groups if groups.get(g.group,'').endswith('.L') and groups.get(g.group,'').startswith(('finger','metacarpal')))>.25 for v in body.data.vertices]);ids=np.flatnonzero((supported&distal&local)|mandatory).tolist()
   digit_coverage={str(i):sum(any(groups.get(g.group,'').startswith(f'finger{i}-') and groups.get(g.group,'').endswith('.L') and g.weight>.5 for g in body.data.vertices[j].groups) for j in ids) for i in range(1,6)}
   if not 50<len(ids)<5000 or min(digit_coverage.values())<3:raise ValueError('GRIP502_POSED_MASK_COVERAGE '+str((len(ids),digit_coverage)))
   mask_report['digit_coverage']=digit_coverage
@@ -106,10 +108,11 @@ def run(bpy,out,loader,*,calibrated=False,wristmask=False,wristfit=False,cleanma
  if cleanmask:
   with bpy.context.temp_override(object=body,active_object=body,selected_objects=[body],selected_editable_objects=[body]):bpy.ops.object.modifier_move_to_index(modifier=mask.name,index=0)
   mask_report['modifier_order']=[dict(name=m.name,type=m.type) for m in body.modifiers]
- trim_report=loader('nihang_grip_trim502').trim(bpy,body,w,direction,out,render_operand=render_operand) if exacttrim else None
+ join_report=loader('nihang_grip_join503').join(bpy,body,hand,w,forearm_direction,posed_points,ids,out) if join_wrist else None
+ trim_report=loader('nihang_grip_trim502').trim(bpy,body,w,forearm_direction,out,render_operand=render_operand) if exacttrim else None
  bpy.context.view_layer.update();frozen=max(float(np.max(np.abs(np.array(b.matrix)-bones[n]))) for n,b in rig.pose.bones.items())
  if frozen>1e-5:raise ValueError('GRIP502_DONOR_FROZEN_BONES')
- fail.atomic_json(out/'donor502.json',dict(context=ctx,frame=276,asset=dict(path=ASSET,sha256=ASSET_SHA,vertices=len(P),faces=len(F),license='CC0'),source_wrist=source_wrist.tolist(),source_axis=a.tolist(),source_centre=cs.tolist(),calibrated_caps=calibrated,mask502=mask_report,wrist502=wrist_report,surface502=surface_report,collar502=collar_report,trim502=trim_report,wrist_target_delta=(w-((source_wrist-cs)@A.T*scale+ct)).tolist(),target_centre=ct.tolist(),matrix=A.tolist(),scale=scale,grip_radius=gripr,frozen_bone_error=frozen,unbound=True,artistic_acceptance=False,scope='Scan-derived in-situ static target geometry only, not animated fitting/skinning or source-art qualification. Exact original native/body data and masters retained; modifier-only hand exclusion for proof. Wrist, mirror, channel, material, whole fist and thumb/index require actual image review.'))
+ fail.atomic_json(out/'donor502.json',dict(context=ctx,frame=276,asset=dict(path=ASSET,sha256=ASSET_SHA,vertices=len(P),faces=len(F),license='CC0'),source_wrist=source_wrist.tolist(),source_axis=a.tolist(),source_centre=cs.tolist(),calibrated_caps=calibrated,pose_forearm_axis=forearm_direction.tolist() if wristfit else None,mask502=mask_report,wrist502=wrist_report,surface502=surface_report,collar502=collar_report,join503=join_report,trim502=trim_report,wrist_target_delta=(w-((source_wrist-cs)@A.T*scale+ct)).tolist(),target_centre=ct.tolist(),matrix=A.tolist(),scale=scale,grip_radius=gripr,frozen_bone_error=frozen,unbound=True,artistic_acceptance=False,scope='Scan-derived in-situ static target geometry only, not animated fitting/skinning or source-art qualification. Exact original native/body data and masters retained; modifier-only hand exclusion for proof. Wrist, mirror, channel, material, whole fist and thumb/index require actual image review.'))
  if probe_only:interface_probe(bpy,out,loader,body,fail)
  if calibrated and not probe_only:
   material_backup=None
