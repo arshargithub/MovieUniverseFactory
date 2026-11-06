@@ -1,0 +1,23 @@
+{
+  "id": "review512-coverage-planning",
+  "operation": "knowledge",
+  "entities": [
+    "knowledge"
+  ],
+  "query": "critic capability reference labels source families heldout qualification motion anatomy finite authority",
+  "intent": "Prepare a scoped finite diagnostic without inference or production acceptance.",
+  "phase": "planning",
+  "canonical_task": "sikh335-supporting-appearance",
+  "inputs": {
+    "results/review512-plan/DIRECTOR512.md": "a9486e300474ed4b0315e295564e70cbad105e8129fc851361b846f7dac843aa",
+    "results/review512-plan/PLAN.md": "b4c4d322ce0e2d955304bf848f145507d2ff1b75e02671d1e859adde72e4653b",
+    "results/review512-plan/verification.json": "142d2b1b6ca3191a996e0c1933b02aa0c3b66c38087c1e30eadc9d66d993480d",
+    "results/review512-plan/sources.json": "c2f3419095bd764c979c3026e779dd2d780d8b9f30891c620a8a03345b05611f",
+    "results/review512-plan/budget.json": "61837ed75f394b378bfb7ef93375938018aed4df2b56f74065ee6a748ac96c30"
+  },
+  "open_decisions": [],
+  "execution_prerequisites": [
+    "This planning task authorizes no inference, native edit or qualification. Any future finite live campaign needs its actual call authority and admitted API."
+  ],
+  "max_context_characters": 60000
+}

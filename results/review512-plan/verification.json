@@ -1,0 +1,48 @@
+{
+  "status": "OFFLINE_PREPARATION_VERIFIED_NOT_PERCEPTUAL_QUALIFICATION",
+  "domains": 2,
+  "unique_candidate_cases": 6,
+  "hand_scored_cells": 5,
+  "hip_curator_mapped_cells": 4,
+  "held_out_families": 0,
+  "packets": [
+    {
+      "domain": "static_adult_hand_wrist",
+      "images": 7,
+      "bytes": 5855857
+    },
+    {
+      "domain": "static_hip_compression",
+      "images": 7,
+      "bytes": 2655461
+    }
+  ],
+  "files": [
+    {
+      "path": "results/review512-plan/hand-packet.json",
+      "sha256": "804d5f7755ff404cb064d9cad853bf40836b89e5407b2100a97ac00a450fe48e"
+    },
+    {
+      "path": "results/review512-plan/hip-packet.json",
+      "sha256": "911ce81b4ed20b913364ee00401b275db97fbd08b55204ecac4ac2476de9a3a7"
+    },
+    {
+      "path": "results/review512-plan/oracle.json",
+      "sha256": "5ca89a8b6c2a54f19c89f7411ba21a5f0609f9f1d87454b35b72c6c546b8bfbf"
+    },
+    {
+      "path": "results/review512-plan/budget.json",
+      "sha256": "61837ed75f394b378bfb7ef93375938018aed4df2b56f74065ee6a748ac96c30"
+    },
+    {
+      "path": "results/review512-plan/sources.json",
+      "sha256": "c2f3419095bd764c979c3026e779dd2d780d8b9f30891c620a8a03345b05611f"
+    }
+  ],
+  "labels_outside_model_text": true,
+  "new_model_calls": 0,
+  "new_native_jobs": 0,
+  "new_grants_or_cap_changes": 0,
+  "new_spending": 0,
+  "limitations": "Hash/image decoding/size checks establish transport readiness only. Historic label scopes do not supply independent expert or prospective evidence."
+}

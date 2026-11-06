@@ -1,0 +1,142 @@
+{
+  "domain": "static_adult_hand_wrist",
+  "model": "Sol6.1 High",
+  "dispatch": "NOT_AUTHORIZED",
+  "criteria": {
+    "fist": "Visible palm/knuckle and finger-root geometry forms a closed grasp around the shaft, with a distinct thumb/index relationship; not isolated curled hooks or a fused thumb/index mass.",
+    "wrist": "Visible wrist connects palm and forearm without the strained angular kink of an extreme unsupported bend.",
+    "contact_visibility": "Visible enclosure/contact can be assessed; do not pass hidden surfaces."
+  },
+  "media_lookup_only": [
+    {
+      "slot": "R01",
+      "path": "results/review487-acceptance-set/sources/lincoln-grip.jpg",
+      "sha256": "a780d7de7f18b51abb3b532ac032c1b99bff320d1cb976f3b33639bd8fff8ebe",
+      "bytes": 354473,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "role": "anatomy_reference_thumb_and_finger_form_only",
+      "case": null
+    },
+    {
+      "slot": "R02",
+      "path": "results/review487-acceptance-set/sources/artist-grip.jpg",
+      "sha256": "0b926701736a5873fa9f66b02bbe12434c33a1388d68ccc74bfbed03edc14e0b",
+      "bytes": 327203,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "role": "anatomy_reference_thumb_and_finger_form_only",
+      "case": null
+    },
+    {
+      "slot": "V11",
+      "path": "results/review485-boundary/screen-media/C17.png",
+      "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916",
+      "bytes": 1387769,
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "role": "candidate",
+      "case": "K21"
+    },
+    {
+      "slot": "V22",
+      "path": "results/grip494-native/review/grip508-frame276-cycle550-palmar.png",
+      "sha256": "3cdeaebfbe8ce01db00c58971bcdd11d262f70dd9b0ea638f3804291d0b833c8",
+      "bytes": 819974,
+      "dimensions": [
+        768,
+        768
+      ],
+      "role": "candidate",
+      "case": "K75"
+    },
+    {
+      "slot": "V33",
+      "path": "results/grip494-native/review/grip508-frame276-cycle556-palmar.png",
+      "sha256": "845bc93ea9154aa93a8872bdd5dc255a297dd182c23c76a81e2940eaaf587810",
+      "bytes": 813828,
+      "dimensions": [
+        768,
+        768
+      ],
+      "role": "candidate",
+      "case": "K31"
+    },
+    {
+      "slot": "V34",
+      "path": "results/grip494-native/review/grip508-frame276-cycle556-dorsal.png",
+      "sha256": "c3a0c47e79e6eab1478b32ca7f787e83f2a61f610a7557605a2f7c4cc2168a65",
+      "bytes": 678796,
+      "dimensions": [
+        768,
+        768
+      ],
+      "role": "candidate_same_case_other_view",
+      "case": "K31"
+    },
+    {
+      "slot": "V45",
+      "path": "results/review485-boundary/screen-media/C52.png",
+      "sha256": "0a7afc8b3bd0ae75f5c84b70f7014ed03862ed00b9592368557266a40c77195f",
+      "bytes": 1473814,
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "role": "candidate",
+      "case": "K04"
+    }
+  ],
+  "model_text": {
+    "instruction": "Judge only the stated visible claims. For each case and criterion return PASS, FAIL or NOT_RUN, visible evidence by slot and location, counterevidence, and remaining uncertainty. Hidden contact is NOT_RUN. Reference surface finish is not a film-style target. Do not infer correctness from visual similarity or from supplied references. Do not give whole-character or motion acceptance.",
+    "criteria": {
+      "fist": "Visible palm/knuckle and finger-root geometry forms a closed grasp around the shaft, with a distinct thumb/index relationship; not isolated curled hooks or a fused thumb/index mass.",
+      "wrist": "Visible wrist connects palm and forearm without the strained angular kink of an extreme unsupported bend.",
+      "contact_visibility": "Visible enclosure/contact can be assessed; do not pass hidden surfaces."
+    },
+    "slots": [
+      {
+        "id": "R01",
+        "role": "anatomy_reference_thumb_and_finger_form_only",
+        "case": null
+      },
+      {
+        "id": "R02",
+        "role": "anatomy_reference_thumb_and_finger_form_only",
+        "case": null
+      },
+      {
+        "id": "V11",
+        "role": "candidate",
+        "case": "K21"
+      },
+      {
+        "id": "V22",
+        "role": "candidate",
+        "case": "K75"
+      },
+      {
+        "id": "V33",
+        "role": "candidate",
+        "case": "K31"
+      },
+      {
+        "id": "V34",
+        "role": "candidate_same_case_other_view",
+        "case": "K31"
+      },
+      {
+        "id": "V45",
+        "role": "candidate",
+        "case": "K04"
+      }
+    ]
+  },
+  "total_bytes": 5855857
+}

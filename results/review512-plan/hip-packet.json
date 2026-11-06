@@ -1,0 +1,140 @@
+{
+  "domain": "static_hip_compression",
+  "model": "Sol6.1 High",
+  "dispatch": "NOT_AUTHORIZED",
+  "criteria": {
+    "fold": "At visible hip/thigh compression there is no sharp angular shelf or skin web cutting across the crease.",
+    "posterior": "Visible posterior retains buttock volume and gluteal separation rather than merging into a flattened sheet."
+  },
+  "media_lookup_only": [
+    {
+      "slot": "R03",
+      "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/reopened-standing-side.png",
+      "sha256": "a2ef9e7e59b327988907652c5bd973e7cbcda2ac9acbe3870e6a395dc6c62a36",
+      "bytes": 344991,
+      "dimensions": [
+        480,
+        800
+      ],
+      "role": "neutral_shape_reference_not_a_flexion_positive",
+      "case": null
+    },
+    {
+      "slot": "V51",
+      "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/hip-front.png",
+      "sha256": "4337a736be9eae1926ef3feec4d5b6247364f139a5441234b22a098b681d4c60",
+      "bytes": 401840,
+      "dimensions": [
+        480,
+        800
+      ],
+      "role": "candidate",
+      "case": "K54"
+    },
+    {
+      "slot": "V52",
+      "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/half-bend-rear.png",
+      "sha256": "b32ca597895e7f7604884ceaf5068452dc00e63579f38ac07159acf77da1e1f7",
+      "bytes": 366851,
+      "dimensions": [
+        480,
+        800
+      ],
+      "role": "candidate",
+      "case": "K54"
+    },
+    {
+      "slot": "V53",
+      "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/hip-rear-right.png",
+      "sha256": "2d80229d660474f49d7ba6a328358d4c3e585f6dc68a0940f10b459c1a1eec94",
+      "bytes": 383175,
+      "dimensions": [
+        480,
+        800
+      ],
+      "role": "candidate",
+      "case": "K54"
+    },
+    {
+      "slot": "V61",
+      "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/hip-front.png",
+      "sha256": "e1f24d645cdec1dabfea49d53c6769a0b138c232e9b39fbc84552fc68000c964",
+      "bytes": 405837,
+      "dimensions": [
+        480,
+        800
+      ],
+      "role": "candidate",
+      "case": "K62"
+    },
+    {
+      "slot": "V62",
+      "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/half-bend-rear.png",
+      "sha256": "934b2dd8eee931fe74539d46ab7139574d7253095881da31f1daebc196a26448",
+      "bytes": 367416,
+      "dimensions": [
+        480,
+        800
+      ],
+      "role": "candidate",
+      "case": "K62"
+    },
+    {
+      "slot": "V63",
+      "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/hip-rear-right.png",
+      "sha256": "c1e58604aa6ed0d8bdb349ca4c02560b5b9f323f5531cc9f1877015aade72a83",
+      "bytes": 385351,
+      "dimensions": [
+        480,
+        800
+      ],
+      "role": "candidate",
+      "case": "K62"
+    }
+  ],
+  "model_text": {
+    "instruction": "Judge only the stated visible claims. For each case and criterion return PASS, FAIL or NOT_RUN, visible evidence by slot and location, counterevidence, and remaining uncertainty. Hidden contact is NOT_RUN. Reference surface finish is not a film-style target. Do not infer correctness from visual similarity or from supplied references. Do not give whole-character or motion acceptance.",
+    "criteria": {
+      "fold": "At visible hip/thigh compression there is no sharp angular shelf or skin web cutting across the crease.",
+      "posterior": "Visible posterior retains buttock volume and gluteal separation rather than merging into a flattened sheet."
+    },
+    "slots": [
+      {
+        "id": "R03",
+        "role": "neutral_shape_reference_not_a_flexion_positive",
+        "case": null
+      },
+      {
+        "id": "V51",
+        "role": "candidate",
+        "case": "K54"
+      },
+      {
+        "id": "V52",
+        "role": "candidate",
+        "case": "K54"
+      },
+      {
+        "id": "V53",
+        "role": "candidate",
+        "case": "K54"
+      },
+      {
+        "id": "V61",
+        "role": "candidate",
+        "case": "K62"
+      },
+      {
+        "id": "V62",
+        "role": "candidate",
+        "case": "K62"
+      },
+      {
+        "id": "V63",
+        "role": "candidate",
+        "case": "K62"
+      }
+    ]
+  },
+  "total_bytes": 2655461
+}

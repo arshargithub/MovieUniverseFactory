@@ -1,0 +1,31 @@
+{
+  "status": "PROPOSED_NOT_GRANTED",
+  "maximum_calls": 4,
+  "derivation": "2 distinct static claim domains x 2 identical-payload fresh-context repeats = maximum4. Each first call tests semantic discrimination; its repeat tests reproducibility. No repeat increases independent sample count.",
+  "schedule": [
+    "hand_first",
+    "hand_repeat_if_first_matches_all_scored_cells",
+    "hip_first",
+    "hip_repeat_if_first_matches_all_scored_cells"
+  ],
+  "early_stops": [
+    "Any severe false pass stops that domain before repeat.",
+    "Any scored false rejection or unsupported visible PASS stops that domain before repeat.",
+    "Any oracle ambiguity or undecodable evidence stops affected scoring; no post-hoc relabelling to improve score.",
+    "Repeat disagreement fails repeatability; no majority-vote retries or prompt tuning within campaign."
+  ],
+  "independence": "Hand and hip are different hypotheses. A stopped hand test does not authorize a revised hand prompt; the separate hip test may still run within the same total ceiling.",
+  "zero_call_lanes": [
+    "Existing source/hash/visibility/producer metadata tests",
+    "Phase-specific motion timing and real-video presence checks"
+  ],
+  "not_covered": [
+    "Full-speed motion fluidity",
+    "Audio",
+    "Shoulder/neck or cloth anatomy generalization",
+    "Unseen character/source families",
+    "Producer ability to repair defects"
+  ],
+  "qualification": "Not possible from this regression campaign alone. No held-out source families, no accuracy/savings estimate, no automatic acceptance-profile creation.",
+  "execution_boundary": "Existing485API allows at most2calls per grant. Do not evade with multiple grants. A single4callcampaign requires explicit finite authority and a narrow reviewed cap integration before dispatch, or an explicitly smaller admitted scope. This plan changes neither API nor grant."
+}

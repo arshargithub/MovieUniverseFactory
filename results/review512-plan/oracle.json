@@ -1,0 +1,69 @@
+{
+  "not_for_model": true,
+  "no_independent_holdouts": true,
+  "cases": {
+    "K21": {
+      "source": {
+        "path": "results/review485-boundary/REPORT.md",
+        "sha256": "c54b865283aa45255282b2ea22e388caf33227c2b87b645d72ff4d20f54b7f0b"
+      },
+      "expected": {
+        "fist": "FAIL"
+      },
+      "label_role": "Director-rejected historical regression; wrist not scored"
+    },
+    "K75": {
+      "source": {
+        "path": "results/grip507-wrist-assessment/ASSESSMENT.md",
+        "sha256": "30cb46920a886140526e923e6780a7784a55d44118c3c2634bf2949b773e8cb0"
+      },
+      "expected": {
+        "wrist": "FAIL"
+      },
+      "label_role": "Documented wrist rejection; fist not scored"
+    },
+    "K31": {
+      "source": {
+        "path": "results/review509-reference-audit/ACCEPTANCE.json",
+        "sha256": "638c3738075e053cffa75809b6c7fbec69a034e0ea605127ae85e7a185d1fcaa"
+      },
+      "expected": {
+        "fist": "PASS",
+        "wrist": "PASS"
+      },
+      "label_role": "Exact Director static acceptance; palm finish excluded, upper arm deferred, motion excluded"
+    },
+    "K04": {
+      "source": {
+        "path": "results/review485-boundary/screen-oracle.json",
+        "sha256": "9c118d5d8fb277fd170c71fc43e9b54dd4e1d8f6216af85c916a838d6b530bac"
+      },
+      "expected": {
+        "contact_visibility": "NOT_RUN"
+      },
+      "label_role": "Historical visibility control, not a whole-image rejection"
+    },
+    "K54": {
+      "source": {
+        "path": "docs/planning/SERIES_01_BODY_ASSEMBLY_BRIEF.md",
+        "sha256": "98f7c0c763d4010131489e4583d8fba5969d4253ecb16684f4ffde7d6a2fe74d"
+      },
+      "expected": {
+        "fold": "FAIL",
+        "posterior": "FAIL"
+      },
+      "label_role": "Exact166rejection; curator maps aggregate rejection to visible criteria"
+    },
+    "K62": {
+      "source": {
+        "path": "docs/planning/SERIES_01_BODY_ASSEMBLY_BRIEF.md",
+        "sha256": "98f7c0c763d4010131489e4583d8fba5969d4253ecb16684f4ffde7d6a2fe74d"
+      },
+      "expected": {
+        "fold": "PASS",
+        "posterior": "PASS"
+      },
+      "label_role": "169accepts exact168static correction; curator maps acceptance to criteria, not independently human-labelled cells or perfect anatomy"
+    }
+  }
+}
