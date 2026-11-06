@@ -651,13 +651,75 @@ def validate_legacy_handoff(root, con, review, image_requirements):
          and set(image_requirements) <= set(receipt['criteria']), 'HANDOFF_SCOPE')
 
 
-def authorize_calls(controller, authority, maximum, purpose, event_id):
+def _calibration_campaign(root, authority, binding):
+    """513: one frozen four-call diagnostic; not a general allowance increase."""
+    rc.binding(root, binding)
+    data = pk.read_json(root, binding['path'])
+    need(set(data) == {'version', 'authority', 'maximum_calls', 'purpose', 'model', 'effort', 'calls', 'oracle'}
+         and data['version'] == 1 and data['authority'] == authority
+         and data['maximum_calls'] == 4 and data['purpose'] == 'calibration'
+         and data['model'] == 'gpt-6.1-sol' and data['effort'] == 'high', 'CALIBRATION_CAMPAIGN_SCOPE')
+    calls = data['calls']
+    rc.binding(root, data['oracle'])
+    oracle = pk.read_json(root, data['oracle']['path'])
+    need(isinstance(calls, list) and len(calls) == 4, 'CALIBRATION_CAMPAIGN_CALLS')
+    seen = {}; domains = {}
+    for call in calls:
+        need(isinstance(call, dict) and set(call) == {'id', 'domain', 'repeat_of', 'prompt', 'images'}
+             and isinstance(call['id'], str) and call['id'] not in seen
+             and isinstance(call['domain'], str) and call['domain'], 'CALIBRATION_CAMPAIGN_CALL')
+        rc.binding(root, call['prompt'])
+        need(isinstance(call['images'], list) and 1 <= len(call['images']) <= 8,
+             'CALIBRATION_CAMPAIGN_IMAGES')
+        for image in call['images']:
+            rc.binding(root, image)
+        prior = domains.get(call['domain'])
+        if prior is None:
+            need(call['repeat_of'] is None, 'CALIBRATION_CAMPAIGN_REPEAT')
+        else:
+            need(call['repeat_of'] == prior['id'] and prior['repeat_of'] is None
+                 and call['prompt'] == prior['prompt'] and call['images'] == prior['images'],
+                 'CALIBRATION_CAMPAIGN_REPEAT')
+        domains[call['domain']] = call
+        seen[call['id']] = call
+    need(len(domains) == 2 and all(c['repeat_of'] is not None for c in domains.values()),
+         'CALIBRATION_CAMPAIGN_DOMAINS')
+    need(set(oracle) == set(domains)
+         and all(isinstance(rows, dict) and rows
+                 and all(isinstance(k, str) and v in {'PASS', 'FAIL', 'NOT_RUN'}
+                         for k, v in rows.items()) for rows in oracle.values()),
+         'CALIBRATION_CAMPAIGN_ORACLE')
+    return data
+
+
+def calibration_score(root, campaign, domain, result):
+    """Compare frozen labels only. A matching regression is not qualification."""
+    rc.binding(root, campaign['oracle'])
+    expected = pk.read_json(root, campaign['oracle']['path'])[domain]
+    actual = cell_rows(result)
+    rows = {key: dict(expected=value, actual=actual.get(key, {}).get('status'),
+                     match=actual.get(key, {}).get('status') == value)
+            for key, value in expected.items()}
+    return dict(rows=rows, unexpected_cells=sorted(set(actual) - set(expected)),
+                matches_all=set(actual) == set(expected) and all(r['match'] for r in rows.values()),
+                production_qualification=False)
+
+
+def authorize_calls(controller, authority, maximum, purpose, event_id, *, campaign=None):
     rc.binding(controller.root, authority)
-    need(type(maximum) is int and 1 <= maximum <= 2 and purpose in {'calibration', 'production'}, 'CALL_GRANT')
+    need(type(maximum) is int and 1 <= maximum <= 4 and purpose in {'calibration', 'production'}, 'CALL_GRANT')
+    if maximum > 2:
+        need(maximum == 4 and purpose == 'calibration' and campaign is not None, 'CALL_GRANT')
+    if campaign is not None:
+        need(maximum == 4 and purpose == 'calibration', 'CALIBRATION_CAMPAIGN_ONLY')
+        _calibration_campaign(controller.root, authority, campaign)
     with controller.transaction() as con:
         need(not any(e['kind'] == 'call_grant' and e['data']['authority'] == authority
                      for e in events(con)), 'CALL_AUTHORITY_ALREADY_USED')
-        append(con, event_id, 'call_grant', dict(authority=authority, maximum=maximum, purpose=purpose))
+        data = dict(authority=authority, maximum=maximum, purpose=purpose)
+        if campaign is not None:
+            data['campaign'] = campaign
+        append(con, event_id, 'call_grant', data)
     return event_id
 
 
@@ -669,7 +731,7 @@ def diagnostic_scope(authority, prompt, images, event_id, retrospective):
 
 
 def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request=None,
-               escalation=None):
+               escalation=None, transport_recovery=None):
     """New485assignment, not a renewal of the exhausted325campaign.
 
     Images and a bounded neutral prompt are controller-selected. No environment,
@@ -696,6 +758,49 @@ def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request
         grants = [e for e in events(con) if e['kind'] == 'call_grant' and e['id'] == grant]
         need(len(grants) == 1, 'CALL_AUTHORITY_REQUIRED')
         rc.binding(controller.root, grants[0]['data']['authority'])
+        campaign = None
+        if grants[0]['data'].get('campaign'):
+            need(request is None and escalation is None, 'CALIBRATION_CAMPAIGN_ONLY')
+            campaign = _calibration_campaign(controller.root, grants[0]['data']['authority'],
+                                             grants[0]['data']['campaign'])
+            selected = [c for c in campaign['calls'] if c['id'] == event_id]
+            need(len(selected) == 1 and images == selected[0]['images']
+                 and prompt == pk.read_json(controller.root, selected[0]['prompt']['path']),
+                 'CALIBRATION_CAMPAIGN_INPUT')
+            if selected[0]['repeat_of']:
+                prior = [e for e in events(con) if e['kind'] == 'call_closed'
+                         and e['data']['call'] == selected[0]['repeat_of']]
+                need(len(prior) == 1, 'CALIBRATION_FIRST_CALL_REQUIRED')
+                if transport_recovery is not None:
+                    # Use the existing identical repeat slot, never another grant.
+                    # This is trusted-parent failure attribution, not human authentication.
+                    rc.binding(controller.root, transport_recovery)
+                    recovery = pk.read_json(controller.root, transport_recovery['path'])
+                    need(prior[0]['data']['status'] == 'FAILED'
+                         and prior[0]['data'].get('error_type') == 'Blocked'
+                         and prior[0]['data'].get('failure_phase') in {None, 'transport'}
+                         and recovery.get('authority') == grants[0]['data']['authority']
+                         and recovery.get('campaign') == grants[0]['data']['campaign']
+                         and recovery.get('failed_call') == selected[0]['repeat_of']
+                         and recovery.get('recovery_call') == event_id
+                         and recovery.get('failure_stage') == 'directive_transport_before_runtime_creation'
+                         and recovery.get('inference_started') is False,
+                         'CALIBRATION_TRANSPORT_RECOVERY_SCOPE')
+                    rc.binding(controller.root, recovery['evidence'])
+                    append(con, event_id + ':transport-recovery', 'call_transport_recovery',
+                           dict(source=transport_recovery, failed_call=selected[0]['repeat_of'],
+                                consumes_existing_slot=True, repeatability_not_tested=True))
+                else:
+                    need(prior[0]['data']['status'] == 'RETURNED', 'CALIBRATION_FIRST_CALL_REQUIRED')
+                    response_binding = prior[0]['data']['response']
+                    rc.binding(controller.root, response_binding)
+                    result = pk.read_json(controller.root, response_binding['path'])['result']
+                    need(calibration_score(controller.root, campaign, selected[0]['domain'], result)['matches_all'],
+                         'CALIBRATION_EARLY_STOP')
+            else:
+                need(transport_recovery is None, 'CALIBRATION_TRANSPORT_RECOVERY_SCOPE')
+        else:
+            need(transport_recovery is None, 'CALIBRATION_TRANSPORT_RECOVERY_SCOPE')
         packet = _one(con, 'request', request)['data']['packet'] if request else None
         if packet:
             _fresh_packet(controller.root, packet)
@@ -727,10 +832,19 @@ def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request
         if route.get('director_default'):
             # The active directive selects a model; it cannot renew a call grant.
             stage_routing.validate_directive_route(route,controller.root)
+            # Validate portability before charging a reservation; repeat after
+            # copying as well so subsequent source drift still fails closed.
+            for b in (route['director_default']['binding'], route['director_default']['human_source']):
+                rc.binding(controller.root, b)
+                source = rc.path(controller.root, b['path'])
+                need(source.suffix in {'.md', '.json'} and source.stat().st_size <= 64000,
+                     'MODEL_DIRECTIVE_TRANSPORT_BOUND')
+        if campaign is not None:
+            need(route['model'] == campaign['model'], 'CALIBRATION_CAMPAIGN_MODEL')
         append(con, event_id, 'call_reserved', dict(grant=grant, prompt_digest=pk.digest(prompt), images=images,
                request=request, packet_digest=pk.digest(packet) if packet else None,
                runtime_route=route, diagnostic_scope=scope))
-    runtime = None; started = time.monotonic()
+    runtime = None; started = time.monotonic(); failure_phase = 'transport'
     try:
         cwd = Path(cwd); cwd.mkdir(parents=True, exist_ok=True)
         need(not any(cwd.iterdir()), 'RUNTIME_DIRECTORY_NOT_EMPTY')
@@ -765,12 +879,15 @@ def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request
                 dest = rc.path(cwd, b['path']); dest.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(source, dest)
                 need(pk.file_hash(dest) == b['sha256'], 'ESCALATION_SOURCE_TRANSPORT')
+        failure_phase = 'runtime_start'
         runtime = sr.CodexProtocol(cwd, lambda e: None,
                     expected_model=route['model'], expected_effort='high')
         request = dict(scope or {}, actor='reviewer', task=event_id, runtime_route=route,
                        frozen_review=prompt,
                        image_paths=paths)
+        failure_phase = 'inference'
         response = runtime.infer(request)
+        failure_phase = 'recording'
         need(response['runtime'].get('new_context') is True
              and response['runtime'].get('model') == route['model']
              and response['runtime'].get('reasoning_effort') == 'high', 'RUNTIME_RESULT')
@@ -784,7 +901,8 @@ def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request
     except BaseException as e:
         with controller.transaction() as con:
             append(con, event_id + ':closed', 'call_closed', dict(call=event_id, status='FAILED',
-                   elapsed_seconds=time.monotonic()-started, error_type=type(e).__name__))
+                   elapsed_seconds=time.monotonic()-started, error_type=type(e).__name__,
+                   failure_phase=failure_phase, inference_started=failure_phase in {'inference', 'recording'}))
         raise
     finally:
         if runtime is not None:

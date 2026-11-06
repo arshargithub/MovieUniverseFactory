@@ -1,5 +1,14 @@
 # Executable quality readiness — Director511
 
+**Actual513diagnostic:** three tool-free Sol6.1 High responses matched9unique
+scoped hand/wrist and hip regression cells; hip4cellverdicts repeated. One
+retained local transport failure used the hand repeat slot. Zero independent
+held-out families, no hand repeatability result and no new qualified profile.
+See `results/review513-campaign/REPORT.md`; matching this familiar panel does not
+relax any511production requirement.513adds a frozen calibration-only call
+exception and a transport portability precheck, described in485, not artistic
+acceptance or direct motion judgment.
+
 Director511 adopts the510bounded implementation/testing package.511is active
 in the existing canonical485event log. This extends397/378/463/485/438; it adds
 no database, model session, native authoring handler or general perceptual oracle.

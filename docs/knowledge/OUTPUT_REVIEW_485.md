@@ -1,5 +1,22 @@
 # Post-execution image review — Director485
 
+**Director513 scoped diagnostic extension:** a single explicitly authorized,
+source-bound calibration campaign may reserve up to4calls only with a frozen
+two-domain manifest (first screen plus identical repeat per domain). Ordinary
+grants retain the2call ceiling; production grants cannot use this exception.
+The supported dispatch rechecks exact call IDs, model, prompt/images and oracle
+bindings. A repeat requires an actual returned first response matching every
+frozen scored cell; a mismatch blocks it. No majority-vote retries or new
+qualification authority. Source: `results/review513-campaign/DIRECTOR513.md`.
+The10cycle continuation ceiling is not10model calls or new native authority.
+An evidenced directive-transport failure before runtime creation may consume
+the already allocated identical repeat slot as technical recovery. The failed
+reservation remains charged, recovery is recorded, and no repeatability claim
+is earned. A returned semantic failure cannot use that route. Model-directive
+portability is now checked before reservation and after transport; failure-phase
+telemetry distinguishes transport from inference. Legacy failure attribution
+still depends on honest bound parent evidence, not automatic semantic proof.
+
 485 adopts the bounded484 correction, not another hand-construction pass. The
 first actual fresh-context Sol High screen **passed the Director-rejected451
 grasp**. Fresh context is therefore not a qualified hand-anatomy oracle. Read
@@ -37,8 +54,9 @@ transport. Protected accepted masters remain untouched.
    enter an otherwise empty temporary working directory. Tools, memory, browser,
    shell, plugins and delegation are disabled by the existing runtime. There is
    no API-key fallback. Persistent call reservation precedes inference; failed
-   calls count and unresolved reservations block another call.485's max2-call
-   assignment is separate from exhausted325; no automatic future allowance.
+   calls count and unresolved reservations block another call.485's ordinary
+   max2-call assignment (513scoped exception above) is separate from exhausted325;
+   no automatic future allowance.
 3. **Persist image observations first.** `observe` consumes only the exact
    returned response of the registered call, never inline helper-written PASS.
    Each view has clear/partial/occluded/unknown readiness and visible cells.
