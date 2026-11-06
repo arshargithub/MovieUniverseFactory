@@ -27,7 +27,7 @@ def resize_curve_shaft(shaft,old_radius,new_radius):
  shaft.data=shaft.data.copy()
  shaft.data.bevel_depth*=new_radius/old_radius
 def validate(e):
- if set(e)!={'kind','target','phase'} or e['kind']!=KIND or e['target']!='mounted leader' or e['phase'] not in {'inspect','static','native_thumb494','enclosing495','diagnose501','index501','thumb501','verify501','anatomy502','fist502a','donor502','source502','channel502','wristmask502','wristfit502','cleanmask502','posedcut502','filmfinish502','nativeuv502','polarwrist502','interfaceid502','interfaceprobe502','exacttrim502','visibletrim502','join503','weld504'}:raise ValueError('GRIP482_SCOPE')
+ if set(e)!={'kind','target','phase'} or e['kind']!=KIND or e['target']!='mounted leader' or e['phase'] not in {'inspect','static','native_thumb494','enclosing495','diagnose501','index501','thumb501','verify501','anatomy502','fist502a','donor502','source502','channel502','wristmask502','wristfit502','cleanmask502','posedcut502','filmfinish502','nativeuv502','polarwrist502','interfaceid502','interfaceprobe502','exacttrim502','visibletrim502','join503','weld504','surface_diagnostic505','surface_smooth505','surface_blur505','surface_owner505','surface_checked505','surface_point505','surface_finish505','surface_tangent505'}:raise ValueError('GRIP482_SCOPE')
  return e
 
 def load(n):
@@ -90,6 +90,14 @@ def curl_score(points,native_axis):
 
 def run(bpy,out,e):
  validate(e)
+ if e['phase']=='surface_tangent505':return load('nihang_grip_tangent505').run(bpy,out,load)
+ if e['phase']=='surface_finish505':return load('nihang_grip_finish505').run(bpy,out,load)
+ if e['phase']=='surface_point505':return load('nihang_grip_surface505').smooth(bpy,out,load,blur=True)
+ if e['phase']=='surface_checked505':return load('nihang_grip_surface505').smooth(bpy,out,load,blur=True)
+ if e['phase']=='surface_owner505':return load('nihang_grip_surface505').ownership(bpy,out,load)
+ if e['phase']=='surface_blur505':return load('nihang_grip_surface505').smooth(bpy,out,load,blur=True)
+ if e['phase']=='surface_smooth505':return load('nihang_grip_surface505').smooth(bpy,out,load)
+ if e['phase']=='surface_diagnostic505':return load('nihang_grip_surface505').run(bpy,out,load)
  if e['phase']=='visibletrim502':return load('nihang_grip_donor502').run(bpy,out,load,calibrated=True,wristmask=True,wristfit=True,cleanmask=True,posedcut=True,filmfinish=True,nativeuv=True,radial=True,exacttrim=True,render_operand=True)
  if e['phase']=='exacttrim502':return load('nihang_grip_donor502').run(bpy,out,load,calibrated=True,wristmask=True,wristfit=True,cleanmask=True,posedcut=True,filmfinish=True,nativeuv=True,radial=True,exacttrim=True)
  if e['phase']=='interfaceprobe502':return load('nihang_grip_donor502').run(bpy,out,load,calibrated=True,wristmask=True,wristfit=True,cleanmask=True,posedcut=True,filmfinish=True,nativeuv=True,radial=True,probe_only=True)
