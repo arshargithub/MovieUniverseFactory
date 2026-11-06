@@ -360,7 +360,7 @@ def test_cli_error_replaces_old_success_output(root):
     assert json.loads((root / target).read_text())["passed"] is False
 
 
-def test_quality511_live_authority_does_not_replay_historical_capsule_as_current(root):
+def test_quality511_live_authority_does_not_replay_historical_capsule_as_current(root, monkeypatch):
     from movie_factory import production_workflow as wf, output_review485 as o, quality_readiness511 as q
     authority = root / 'quality-authority.md'
     authority.write_text('SYNTHETIC authority for offline tests')
@@ -380,3 +380,8 @@ def test_quality511_live_authority_does_not_replay_historical_capsule_as_current
     assert changed['current_authority511']['exchange'] == 512
     assert changed['packet_digest'] != packet['packet_digest']
     assert changed['current_authority511']['execution_authority'] is None
+    original_hash = pk.file_hash
+    monkeypatch.setattr(pk, 'file_hash', lambda path: '0' * 64 if Path(path).resolve() == Path(q.__file__).resolve() else original_hash(path))
+    engine_changed = pk.task_packet(root, task(root))
+    assert engine_changed['engine_sha256'] == changed['engine_sha256']
+    assert engine_changed['packet_digest'] != changed['packet_digest']

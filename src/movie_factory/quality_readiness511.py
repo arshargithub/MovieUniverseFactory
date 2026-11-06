@@ -420,7 +420,7 @@ def current_authority(root, task):
         return None
     status_path = 'docs/planning/RELEASE_01_STATUS.json'
     status = pk.read_json(root, status_path)
-    result = dict(policy=adopted['authority'],
+    result = dict(policy=adopted['authority'], engine_sha256=pk.file_hash(Path(__file__)),
                   status=dict(path=status_path, sha256=pk.file_hash(Path(root) / status_path)),
                   exchange=status['substantive_exchange_count'],
                   next=status.get('current_next_action'),
