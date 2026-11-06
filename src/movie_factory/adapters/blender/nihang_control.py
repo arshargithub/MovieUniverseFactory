@@ -52,6 +52,7 @@ def coverage424_module(view='shot424_leader'):
 
 
 def validate(recipe):
+    if not isinstance(recipe,dict) or not isinstance(recipe.get('view',''),str):raise ValueError('NIHANG_VIEW_TYPE')
     module424=coverage424_module();module425=coverage424_module('shot425_leader');COVERAGE424=module424.VIEWS|module425.VIEWS
     def frame_allowed(v,f):return coverage424_module(v).frame_allowed(v,f)
     if isinstance(recipe,dict) and recipe.get('view','') in CANONICAL481_VIEWS|GRIP482_VIEWS|GRIP495_VIEWS|WRIST508_VIEWS and (recipe.get('frame')!=276 or recipe.get('frames')!=[276]):raise ValueError('GRIP481_CANONICAL_FRAME')

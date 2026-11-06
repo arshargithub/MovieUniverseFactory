@@ -1217,6 +1217,12 @@ class Controller:
         if reason in {'director_review','material_decision'}:
             proposals=[pk.read_json(self.root,b['path']) for b in evidence.values() if b['path'].endswith('.json')]
             if reason=='director_review':
+                from . import quality_readiness511 as quality
+                with closing(self.connect()) as con:
+                    if quality.policy(self.root, con):
+                        require(any(x.get('status') in {'AWAITING_DIRECTOR_AV', 'AWAITING_DIRECTOR_PHASE_AV',
+                                                       'AWAITING_DIRECTOR_STATIC_REVIEW'} for x in proposals),
+                                'QUALITY511_REGISTERED_REVIEW_PROPOSAL_REQUIRED')
                 # Director456: every newly submitted video needs frame-exact
                 # review metadata. Historical receipts/files remain unchanged.
                 from .review_metadata456 import validate_queue

@@ -144,6 +144,8 @@ def validate(root, brief, steps=None, *, required=False):
     if plan_steps is not None: need(seen == set(plan_steps), 'UNCONTRACTED_OPERATION')
     need(d['scope']['first_operation'] == operations[0]['id'], 'FIRST_PROOF_NOT_EXECUTABLE')
     split_execution(d, criteria, refs)
+    from . import quality_readiness511 as quality
+    quality.contract(root, brief)
     return d
 
 
@@ -200,6 +202,8 @@ def child_proof(d, criteria, kind, references):
 
 
 def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, parent=None):
+    from . import quality_readiness511 as quality
+    quality.contract(root, state['brief'])
     d = state['brief'].get('production_contract397')
     need(d is not None, 'NATIVE_CONTRACT_REQUIRED')
     op = next((x for x in d['operations'] if x['id'] == step), None)

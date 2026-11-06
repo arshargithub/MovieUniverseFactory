@@ -292,6 +292,8 @@ def response(root, con, state, ident, key, data):
     value = fresh(con,state)
     gate = value['gates'].get(key)
     need(gate and gate['status']=='OPEN', 'NO_OPEN_FINDING')
+    from . import quality_readiness511 as quality
+    quality.retrospective(root, state, key, gate, data)
     if gate['reason']=='reference_inputs_inadequate':
         need(data.get('target_stage')=='GROUNDING' and data.get('reference_assessment',{}).get('diagnosis')=='reference_gap', 'REFERENCE_GAP_REQUIRES_GROUNDING')
     for field in ('cause','uncertainty','change_or_retain_rationale','preserve','test','expected','failure_response'):
@@ -353,6 +355,12 @@ def evaluate(root, con, state, ident, key, data):
     need(not any(e['data'].get('supersedes')==data['outcome_event'] for e in history), 'OUTCOME_SUPERSEDED')
     matching=[o for o in observed['observations'] if o['requirement']==key]
     need(matching, 'NO_MATCHING_OUTCOME')
+    if 'quality511' in state.get('brief', {}):
+        admitted = next(e for e in history if e['id'] == admission)
+        source = admitted['data']['challenge']['response_event']
+        response = next(e['data'] for e in history if e['id'] == source and e['kind'] == 'response')
+        from . import quality_readiness511 as quality
+        quality.retrospective_effect(root, state, response, data)
     if data['result']=='effective':
         need(gate['status']=='TESTING' and gate.get('admitted_event')==admission, 'EFFECTIVE_REQUIRES_CURRENT_TEST')
         need(observed['role'] in {'production','diagnostic'}, 'WRONG_EFFECT_SCOPE')

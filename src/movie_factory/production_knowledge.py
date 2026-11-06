@@ -261,6 +261,15 @@ def task_packet(root, task):
               "blockers": blockers, "dispatch_ready": not blockers,
               "gaps": catalog["gaps"], "open_decisions": task["open_decisions"],
               "limits": "Planning readiness is not execution authorization. Manually curated scope and authority records require agent verification. CLI enforces evidence structure/freshness, not honesty or perceptual quality."}
+    from . import quality_readiness511 as quality
+    current = quality.current_authority(root, task)
+    if current is not None:
+        packet['current_authority511'] = current
+        # Catalog retains the historic text; packets carry a pointer, not a copy.
+        for obligation in packet['obligations']:
+            if obligation['id'] == 'current_state':
+                obligation['historical_action_digest'] = digest(obligation['action'])
+                obligation['action'] = 'Use current_authority511 and its bound original sources for current scope/limits. The original catalog action is historical context, not present authority. Reconcile conflicts before execution.'
     packet["packet_digest"] = digest(packet)
     return packet
 

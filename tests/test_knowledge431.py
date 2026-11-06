@@ -18,7 +18,14 @@ def test_music_not_loaded_with_hand_anatomy_rule():
 
 def test_prior_source_snapshots_unchanged():
  old=json.loads((ROOT/'results/nihang431-grip/source-pins.before.json').read_text());new=json.loads((ROOT/pk.PINS).read_text())
- assert all(new['sources'][k]==v for k,v in old['sources'].items() if k!='governance397')
+ #509/510reviewed append-only current authority amendments intentionally change
+ # that source. Its pre-amendment snapshot remains exact; do not freeze current
+ # authority at431or silently exempt all source freshness checks.
+ before509=json.loads((ROOT/'results/review509-reference-audit/source-pins-before509.json').read_text())
+ assert before509['sources']['current255']==old['sources']['current255']
+ assert all(new['sources'][k]==v for k,v in old['sources'].items() if k not in {'governance397','current255'})
+ current=new['sources']['current255']
+ assert current['sha256']==pk.file_hash(ROOT/current['path'])
  assert new['sources']['governance397']['sha256']==pk.file_hash(ROOT/'docs/knowledge/GOVERNANCE_WORKFLOW_397.md')
  assert new['sources']['visual431']['sha256']==pk.file_hash(ROOT/'docs/knowledge/VISUAL_REVIEW_LIMITS_431.md')
 

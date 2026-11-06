@@ -91,8 +91,13 @@ def _one(con, kind, request):
 
 def _fresh_packet(root, packet):
     need(len(json.dumps(packet, ensure_ascii=False).encode()) <= 32000, 'PACKET_TOO_LARGE')
-    need(set(packet) == {'version', 'task', 'cycle', 'candidate', 'contract', 'domain',
-                         'builder', 'purpose', 'criteria', 'references', 'views', 'intent'},
+    fields = {'version', 'task', 'cycle', 'candidate', 'contract', 'domain',
+              'builder', 'purpose', 'criteria', 'references', 'views', 'intent'}
+    if 'quality511' in packet:
+        fields.add('quality511')
+        need(isinstance(packet['quality511'], str) and len(packet['quality511']) == 64,
+             'QUALITY511_DIGEST')
+    need(set(packet) == fields,
          'PACKET_FIELDS')
     need(packet['version'] == 485 and packet['purpose'] in {'production', 'calibration'}, 'PACKET_MODE')
     need(packet['domain'] and packet['builder'] and packet['intent'], 'PACKET_CONTEXT')
@@ -132,6 +137,8 @@ def prepare(controller, packet, event_id):
         need(policy(controller.root, con), 'NOT_ADOPTED')
         if packet['purpose'] == 'production':
             state = controller._state(con, packet['task'])
+            from . import quality_readiness511 as quality
+            quality.contract(controller.root, state['brief'], required=bool(quality.policy(controller.root, con)))
             need(state['cycle'] == packet['cycle'] and state['stage'] in
                  {'EXECUTING', 'REVIEWING', 'EVIDENCE_NEEDED'}, 'POST_EXECUTION_STATE')
             need(not con.execute('SELECT 1 FROM heavy_job WHERE task=?', (packet['task'],)).fetchone(),
@@ -152,7 +159,7 @@ def packet_from_state(state, candidate, domain, builder, views, references, subs
                 if c['kind'] == 'judgment' and not c['human_av']
                 and (subset is None or c['id'] in subset)]
     need(selected, 'NO_AGENT_VISUAL_CRITERIA')
-    return dict(version=485, task=state['task'], cycle=state['cycle'], candidate=candidate,
+    packet = dict(version=485, task=state['task'], cycle=state['cycle'], candidate=candidate,
                 contract=pk.digest(brief['production_contract397']), domain=domain, builder=builder,
                 purpose='production', intent=brief['intent'],
                 criteria=[dict({k: c[k] for k in ('id', 'critical', 'anchor', 'cells')},
@@ -160,6 +167,9 @@ def packet_from_state(state, candidate, domain, builder, views, references, subs
                         'blocking_defects', []) if d['criterion'] == c['id'] and d['cell'] == cell]
                         for cell in c['cells']}) for c in selected],
                 references=references, views=views)
+    if 'quality511' in brief:
+        packet['quality511'] = pk.digest(brief['quality511'])
+    return packet
 
 
 def model_input(packet):
@@ -300,11 +310,15 @@ def register_profile(controller, report, qualification, event_id):
              and data.get('false_rejections') == 0 and data.get('synthetic') is False,
              'CALIBRATION_NOT_QUALIFIED')
     with controller.transaction() as con:
+        from . import quality_readiness511 as quality
+        if qualified:
+            quality.renewal(con, data)
         append(con, event_id, 'profile', dict(domain=data['domain'], report=report,
                                               qualification=qualification, qualified=qualified))
 
 
-def seal(controller, request, event_id):
+@pk.hash_checked
+def seal(controller, request, event_id, *, quality_review=None):
     """Derive the receipt; callers cannot supply an overall PASS."""
     with controller.transaction() as con:
         req = _one(con, 'request', request)
@@ -329,6 +343,16 @@ def seal(controller, request, event_id):
                     and _touches(p, e['data']['subjects'], e['data']['criteria']) for e in events(con))
         eligible = (visual == 'PASS' and qualified and not stale and p['purpose'] == 'production'
                     and not obs['data']['runtime'].get('synthetic', False))
+        from . import quality_readiness511 as quality
+        quality_record = None
+        if eligible and quality.policy(controller.root, con):
+            result = quality.read(controller.root, quality_review)
+            state = controller._state(con, p['task'])
+            need(result.get('candidate') == p['candidate'], 'QUALITY511_SEAL_CANDIDATE')
+            ready = quality.validate_result(controller.root, state['brief'], p['candidate'], result, packet=p)
+            need(p.get('quality511') == ready['contract_digest']
+                 and set(ready['criteria']) <= {c['id'] for c in p['criteria']}, 'QUALITY511_SEAL_SCOPE')
+            quality_record = quality_review
         receipt = dict(version=485, id=event_id, request=request, task=p['task'], cycle=p['cycle'],
                        candidate_digest=pk.digest(p['candidate']), contract=p['contract'], domain=p['domain'],
                        criteria=[c['id'] for c in p['criteria']], visual_verdict=visual,
@@ -337,7 +361,9 @@ def seal(controller, request, event_id):
                        stale_by_new_evidence=stale, acceptance_profile_qualified=qualified,
                        profile=profiles[-1]['id'] if profiles else None,
                        observations_digest=pk.digest(obs['data']), technical_digest=pk.digest(tech['data']),
-                       engine=pk.file_hash(Path(__file__)), production_approved=False)
+                       engine=pk.file_hash(Path(__file__)), production_approved=False,
+                       quality511=p.get('quality511'), quality511_review=quality_record,
+                       quality511_engine=pk.file_hash(Path(quality.__file__)) if quality_record else None)
         append(con, event_id, 'receipt', dict(request=request, receipt=receipt))
     return receipt
 
@@ -360,6 +386,10 @@ def _receipt(root, con, pointer, *, acceptance_required=True):
     if acceptance_required:
         need(profiles and profiles[-1]['id'] == receipt['profile'] and profiles[-1]['data']['qualified'],
              'CALIBRATION_CHANGED')
+        from . import quality_readiness511 as quality
+        quality.check_profile(con, profiles[-1])
+        if quality.policy(root, con):
+            quality.revalidate_sealed(root, receipt)
         rc.binding(root, profiles[-1]['data']['report'])
         rc.binding(root, profiles[-1]['data']['qualification'])
         qualification = pk.read_json(root, profiles[-1]['data']['qualification']['path'])
@@ -385,6 +415,11 @@ def _receipt(root, con, pointer, *, acceptance_required=True):
 
 def validate_static_queue494(root, con, state, queue):
     """Narrow human-review queue; never an artistic receipt or prerequisite."""
+    from . import quality_readiness511 as quality
+    if quality.policy(root, con):
+        actual = quality.read(root, queue.get('quality511_review'))
+        need(actual.get('candidate') == queue.get('candidate'), 'QUALITY511_STATIC_CANDIDATE')
+        quality.guard(root, con, state, actual['candidate'], actual)
     authority=queue.get('authority494');rc.binding(root,authority)
     a=pk.read_json(root,authority['path'])
     need(a.get('decision')=='approve_bounded_grip_static_review'
@@ -437,15 +472,23 @@ def queue_static_review494(controller, state, candidate, pointer, authority, eve
     return queue
 
 
+@pk.hash_checked
 def validate_promotion(root, con, state, candidate, result, criteria):
     if not policy(root, con):
         return
+    from . import quality_readiness511 as quality
+    readiness = quality.guard(root, con, state, candidate, result)
     pointer = result.get('output_review485')
     receipt = _receipt(root, con, pointer)
     need(receipt['task'] == state['task'] and receipt['cycle'] == state['cycle']
          and receipt['candidate_digest'] == pk.digest(candidate)
          and receipt['contract'] == pk.digest(state['brief']['production_contract397'])
          and set(criteria) <= set(receipt['criteria']), 'RECEIPT_SCOPE_OR_CANDIDATE')
+    if readiness is not None:
+        need(receipt.get('quality511') == readiness['contract_digest']
+             and set(readiness['criteria']) <= set(receipt['criteria']), 'QUALITY511_RECEIPT_SCOPE')
+        packet = _one(con, 'request', receipt['request'])['data']['packet']
+        quality.validate_result(root, state['brief'], candidate, result, packet=packet)
     # The stored judgment, rather than a helper's reinterpretation, owns each art cell.
     obs = _one(con, 'observations', receipt['request'])['data']['result']
     actual = {k: c['status'] for k, c in cell_rows(obs).items()}
@@ -530,6 +573,15 @@ def guard_record_proof(root, con, state, proof):
               and not c['human_av'] and proof['feature'] in contract['feature_map'][c['id']]}
     if not visual:
         return
+    from . import quality_readiness511 as quality
+    if quality.policy(root, con):
+        result = state.get('review')
+        if not result or pk.digest(state.get('candidate')) != proof['conditions'].get('candidate_digest485'):
+            result = quality.read(root, proof['conditions'].get('quality511_review'))
+        candidate = result.get('candidate', state.get('candidate'))
+        need(candidate and pk.digest(candidate) == proof['conditions'].get('candidate_digest485'),
+             'QUALITY511_PROOF_CANDIDATE')
+        validate_promotion(root, con, state, candidate, result, visual)
     conditions = proof['conditions']
     receipt = _receipt(root, con, conditions.get('output_review485'))
     claimed = set(conditions.get('criteria485', []))
@@ -556,6 +608,8 @@ def queue_handoff(controller, state, candidate, result, pending_human, event_id)
 def validate_state_handoff(root, con, state):
     if not policy(root, con):
         return
+    from . import quality_readiness511 as quality
+    quality.guard(root, con, state, state['candidate'], state['review'])
     criteria = {c['id'] for c in state.get('brief', {}).get('production_contract397', {}).get('criteria', [])
                 if c['kind'] == 'judgment' and not c['human_av']}
     if criteria:
@@ -566,6 +620,13 @@ def validate_scoped_queue(root, con, state, queue):
     """Existing438/463 manual-AV queue retains its exact narrow claim scope."""
     if not policy(root, con):
         return
+    from . import quality_readiness511 as quality
+    if quality.policy(root, con):
+        binding = queue.get('outcome_review463')
+        need(binding, 'QUALITY511_QUEUE_BOUND_REVIEW')
+        rc.binding(root, binding)
+        actual = pk.read_json(root, binding['path'])
+        quality.guard(root, con, state, actual['candidate'], actual)
     criteria = {c['id'] for c in state.get('brief', {}).get('production_contract397', {}).get('criteria', [])
                 if c['kind'] == 'judgment' and not c['human_av']}
     if not criteria:
@@ -582,6 +643,8 @@ def validate_scoped_queue(root, con, state, queue):
 def validate_legacy_handoff(root, con, review, image_requirements):
     if not policy(root, con):
         return
+    from . import quality_readiness511 as quality
+    need(not quality.policy(root, con), 'QUALITY511_REQUIRES_CURRENT_CONTROLLER_HANDOFF')
     receipt = _receipt(root, con, review.get('output_review485'))
     packet = _one(con, 'request', receipt['request'])['data']['packet']
     need(packet['candidate']['artifacts'] == review['candidate']

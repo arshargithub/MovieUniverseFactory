@@ -358,3 +358,25 @@ def test_cli_error_replaces_old_success_output(root):
     path.write_text(path.read_text() + "\nUnreviewed change\n")
     assert pk.main(args) == 2
     assert json.loads((root / target).read_text())["passed"] is False
+
+
+def test_quality511_live_authority_does_not_replay_historical_capsule_as_current(root):
+    from movie_factory import production_workflow as wf, output_review485 as o, quality_readiness511 as q
+    authority = root / 'quality-authority.md'
+    authority.write_text('SYNTHETIC authority for offline tests')
+    binding = dict(path=authority.name, sha256=pk.file_hash(authority))
+    controller = wf.Controller(root, '.runtime/factory-entry.sqlite3')
+    o.adopt(controller, binding, 'adopt485');q.adopt(controller, binding, 'adopt511')
+    status = root / 'docs/planning/RELEASE_01_STATUS.json'
+    status.write_text(json.dumps(dict(substantive_exchange_count=511, current_next_action='Synthetic current authority')))
+    original = next(x['action'] for x in pk.load(root)[0]['records'] if x['id']=='current_state')
+    packet = pk.task_packet(root, task(root))
+    current = next(x for x in packet['obligations'] if x['id']=='current_state')
+    assert current['historical_action_digest'] == pk.digest(original)
+    assert current['action'] != original
+    assert packet['current_authority511']['exchange'] == 511
+    status.write_text(json.dumps(dict(substantive_exchange_count=512, current_next_action='New scoped source')))
+    changed = pk.task_packet(root, task(root))
+    assert changed['current_authority511']['exchange'] == 512
+    assert changed['packet_digest'] != packet['packet_digest']
+    assert changed['current_authority511']['execution_authority'] is None

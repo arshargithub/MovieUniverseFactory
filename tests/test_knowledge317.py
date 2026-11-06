@@ -38,7 +38,8 @@ def test_delivery_preserves_exact_accepted_unit_without_new_narration_authority(
     task=json.loads((ROOT/'results/sikh317/delivery-8/task.json').read_text())
     # Exercise current routing with the historical scenario, not a stale
     # dispatch receipt. The recorded317 task is deliberately left unchanged.
-    for path in (pk.CATALOG,pk.PINS,'docs/knowledge/CURRENT_PRODUCTION_STATE.md'):
+    for path in (pk.CATALOG,pk.PINS,'docs/knowledge/CURRENT_PRODUCTION_STATE.md',
+                 'src/movie_factory/production_knowledge.py'):
         task['inputs'][path]=pk.file_hash(ROOT/path)
     p=pk.task_packet(ROOT,task)
     assert p['dispatch_ready'],p['blockers']
