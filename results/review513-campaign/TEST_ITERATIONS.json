@@ -1,0 +1,38 @@
+{
+  "runs": [
+    {
+      "name": "initial direct focused tests",
+      "passed": 62,
+      "failed": 3,
+      "reason": "Expected error types/messages differed from earlier fail-closed guards."
+    },
+    {
+      "job": "review513-tests-01",
+      "passed": 109,
+      "failed": 1,
+      "reason": "Duplicate response blocked before duplicate call ID check; assertion corrected."
+    },
+    {
+      "job": "review513-tests-02",
+      "passed": 110,
+      "failed": 0
+    },
+    {
+      "job": "review513-tests-03",
+      "passed": 112,
+      "failed": 0
+    },
+    {
+      "name": "routing and494advisory focused tests",
+      "passed": 42,
+      "failed": 0
+    },
+    {
+      "job": "review513-tests-04",
+      "passed": 155,
+      "failed": 0
+    }
+  ],
+  "overlapping_counts_not_summed": true,
+  "no_live_calls_in_tests": true
+}

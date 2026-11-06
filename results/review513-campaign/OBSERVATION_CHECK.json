@@ -1,0 +1,97 @@
+{
+  "status": "CASE_BINDING_AND_TEXT_COMPLETENESS_PASS_NOT_IMAGE_TRUTH",
+  "calls": [
+    {
+      "call": "review513-hand-2",
+      "response": {
+        "path": "results/review513-campaign/review513-hand-2-response.json",
+        "sha256": "c1d4ffa9235477020b494be108cd3bf937fb79786f18ad31dc30ab1a28959c69"
+      },
+      "checks": [
+        {
+          "id": "K04:contact_visibility",
+          "status": "NOT_RUN",
+          "case_specific_evidence_and_limits": true
+        },
+        {
+          "id": "K21:fist",
+          "status": "FAIL",
+          "case_specific_evidence_and_limits": true
+        },
+        {
+          "id": "K31:fist",
+          "status": "PASS",
+          "case_specific_evidence_and_limits": true
+        },
+        {
+          "id": "K31:wrist",
+          "status": "PASS",
+          "case_specific_evidence_and_limits": true
+        },
+        {
+          "id": "K75:wrist",
+          "status": "FAIL",
+          "case_specific_evidence_and_limits": true
+        }
+      ]
+    },
+    {
+      "call": "review513-hip-1",
+      "response": {
+        "path": "results/review513-campaign/review513-hip-1-response.json",
+        "sha256": "e2d92aaf6584f3c291a7bc89ff9a5dc0c8949f34a0041b5e6aac22ba71ea5000"
+      },
+      "checks": [
+        {
+          "id": "K54:fold",
+          "status": "FAIL",
+          "case_specific_evidence_and_limits": true
+        },
+        {
+          "id": "K54:posterior",
+          "status": "FAIL",
+          "case_specific_evidence_and_limits": true
+        },
+        {
+          "id": "K62:fold",
+          "status": "PASS",
+          "case_specific_evidence_and_limits": true
+        },
+        {
+          "id": "K62:posterior",
+          "status": "PASS",
+          "case_specific_evidence_and_limits": true
+        }
+      ]
+    },
+    {
+      "call": "review513-hip-2",
+      "response": {
+        "path": "results/review513-campaign/review513-hip-2-response.json",
+        "sha256": "bed733d6acb411ff235f5cb00b9f2f90060b58ed7dc329c2b38cd52411fc22a8"
+      },
+      "checks": [
+        {
+          "id": "K54:fold",
+          "status": "FAIL",
+          "case_specific_evidence_and_limits": true
+        },
+        {
+          "id": "K54:posterior",
+          "status": "FAIL",
+          "case_specific_evidence_and_limits": true
+        },
+        {
+          "id": "K62:fold",
+          "status": "PASS",
+          "case_specific_evidence_and_limits": true
+        },
+        {
+          "id": "K62:posterior",
+          "status": "PASS",
+          "case_specific_evidence_and_limits": true
+        }
+      ]
+    }
+  ]
+}

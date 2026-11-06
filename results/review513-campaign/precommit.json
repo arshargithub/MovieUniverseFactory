@@ -1,0 +1,35 @@
+{
+  "authority": {
+    "path": "results/review513-campaign/DIRECTOR513.md",
+    "sha256": "ca45c678d4204747c05e4bf861cdaab0a6a428bf357ceea96ecac04085fe90df"
+  },
+  "cycle_ceiling": 10,
+  "campaign": {
+    "path": "results/review513-campaign/campaign.json",
+    "sha256": "03aa3b953e3d511b7efb7cb47ee47547405c63186b456e209c21c9b6e1f6682e"
+  },
+  "labels": {
+    "path": "results/review512-plan/oracle.json",
+    "sha256": "5ca89a8b6c2a54f19c89f7411ba21a5f0609f9f1d87454b35b72c6c546b8bfbf"
+  },
+  "source_packets": [
+    {
+      "path": "results/review512-plan/hand-packet.json",
+      "sha256": "804d5f7755ff404cb064d9cad853bf40836b89e5407b2100a97ac00a450fe48e"
+    },
+    {
+      "path": "results/review512-plan/hip-packet.json",
+      "sha256": "911ce81b4ed20b913364ee00401b275db97fbd08b55204ecac4ac2476de9a3a7"
+    }
+  ],
+  "engine": {
+    "path": "src/movie_factory/output_review485.py",
+    "sha256": "2a01fbf4fd0ae7d6010a8d46bc542d1fa22f1582f57b1ead28627b6e67ff6d56"
+  },
+  "scope": "Diagnostic static judgments only. No qualification, native edits or producer repair.",
+  "wire_adaptation": "Original512criteria/reference roles unchanged. Added explicit JSON response cells before any inference; no oracle verdicts in model text.",
+  "existing_transfer_authority": {
+    "path": "results/grip490-reference-led/DIRECTOR491.md",
+    "sha256": "de1de5752842e8f02355f88915412265b25b9f59c33c34de5bd662b0cc7c6d90"
+  }
+}

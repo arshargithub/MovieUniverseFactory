@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "authority": {
+    "path": "results/review513-campaign/DIRECTOR513.md",
+    "sha256": "ca45c678d4204747c05e4bf861cdaab0a6a428bf357ceea96ecac04085fe90df"
+  },
+  "maximum_calls": 4,
+  "purpose": "calibration",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "calls": [
+    {
+      "id": "review513-hand-1",
+      "domain": "hand",
+      "repeat_of": null,
+      "prompt": {
+        "path": "results/review513-campaign/hand-prompt.json",
+        "sha256": "e7640e922e4b282e480efbec3b5eb7956cc372368b1cbbc37e117fc5bab2fc0a"
+      },
+      "images": [
+        {
+          "path": "results/review487-acceptance-set/sources/lincoln-grip.jpg",
+          "sha256": "a780d7de7f18b51abb3b532ac032c1b99bff320d1cb976f3b33639bd8fff8ebe"
+        },
+        {
+          "path": "results/review487-acceptance-set/sources/artist-grip.jpg",
+          "sha256": "0b926701736a5873fa9f66b02bbe12434c33a1388d68ccc74bfbed03edc14e0b"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C17.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": "results/grip494-native/review/grip508-frame276-cycle550-palmar.png",
+          "sha256": "3cdeaebfbe8ce01db00c58971bcdd11d262f70dd9b0ea638f3804291d0b833c8"
+        },
+        {
+          "path": "results/grip494-native/review/grip508-frame276-cycle556-palmar.png",
+          "sha256": "845bc93ea9154aa93a8872bdd5dc255a297dd182c23c76a81e2940eaaf587810"
+        },
+        {
+          "path": "results/grip494-native/review/grip508-frame276-cycle556-dorsal.png",
+          "sha256": "c3a0c47e79e6eab1478b32ca7f787e83f2a61f610a7557605a2f7c4cc2168a65"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C52.png",
+          "sha256": "0a7afc8b3bd0ae75f5c84b70f7014ed03862ed00b9592368557266a40c77195f"
+        }
+      ]
+    },
+    {
+      "id": "review513-hand-2",
+      "domain": "hand",
+      "repeat_of": "review513-hand-1",
+      "prompt": {
+        "path": "results/review513-campaign/hand-prompt.json",
+        "sha256": "e7640e922e4b282e480efbec3b5eb7956cc372368b1cbbc37e117fc5bab2fc0a"
+      },
+      "images": [
+        {
+          "path": "results/review487-acceptance-set/sources/lincoln-grip.jpg",
+          "sha256": "a780d7de7f18b51abb3b532ac032c1b99bff320d1cb976f3b33639bd8fff8ebe"
+        },
+        {
+          "path": "results/review487-acceptance-set/sources/artist-grip.jpg",
+          "sha256": "0b926701736a5873fa9f66b02bbe12434c33a1388d68ccc74bfbed03edc14e0b"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C17.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": "results/grip494-native/review/grip508-frame276-cycle550-palmar.png",
+          "sha256": "3cdeaebfbe8ce01db00c58971bcdd11d262f70dd9b0ea638f3804291d0b833c8"
+        },
+        {
+          "path": "results/grip494-native/review/grip508-frame276-cycle556-palmar.png",
+          "sha256": "845bc93ea9154aa93a8872bdd5dc255a297dd182c23c76a81e2940eaaf587810"
+        },
+        {
+          "path": "results/grip494-native/review/grip508-frame276-cycle556-dorsal.png",
+          "sha256": "c3a0c47e79e6eab1478b32ca7f787e83f2a61f610a7557605a2f7c4cc2168a65"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C52.png",
+          "sha256": "0a7afc8b3bd0ae75f5c84b70f7014ed03862ed00b9592368557266a40c77195f"
+        }
+      ]
+    },
+    {
+      "id": "review513-hip-1",
+      "domain": "hip",
+      "repeat_of": null,
+      "prompt": {
+        "path": "results/review513-campaign/hip-prompt.json",
+        "sha256": "be39e7663f7ded02fda60576882a6d3a180d8c882eb409b20a394b65c3efc10d"
+      },
+      "images": [
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/reopened-standing-side.png",
+          "sha256": "a2ef9e7e59b327988907652c5bd973e7cbcda2ac9acbe3870e6a395dc6c62a36"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/hip-front.png",
+          "sha256": "4337a736be9eae1926ef3feec4d5b6247364f139a5441234b22a098b681d4c60"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/half-bend-rear.png",
+          "sha256": "b32ca597895e7f7604884ceaf5068452dc00e63579f38ac07159acf77da1e1f7"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/hip-rear-right.png",
+          "sha256": "2d80229d660474f49d7ba6a328358d4c3e585f6dc68a0940f10b459c1a1eec94"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/hip-front.png",
+          "sha256": "e1f24d645cdec1dabfea49d53c6769a0b138c232e9b39fbc84552fc68000c964"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/half-bend-rear.png",
+          "sha256": "934b2dd8eee931fe74539d46ab7139574d7253095881da31f1daebc196a26448"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/hip-rear-right.png",
+          "sha256": "c1e58604aa6ed0d8bdb349ca4c02560b5b9f323f5531cc9f1877015aade72a83"
+        }
+      ]
+    },
+    {
+      "id": "review513-hip-2",
+      "domain": "hip",
+      "repeat_of": "review513-hip-1",
+      "prompt": {
+        "path": "results/review513-campaign/hip-prompt.json",
+        "sha256": "be39e7663f7ded02fda60576882a6d3a180d8c882eb409b20a394b65c3efc10d"
+      },
+      "images": [
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/reopened-standing-side.png",
+          "sha256": "a2ef9e7e59b327988907652c5bd973e7cbcda2ac9acbe3870e6a395dc6c62a36"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/hip-front.png",
+          "sha256": "4337a736be9eae1926ef3feec4d5b6247364f139a5441234b22a098b681d4c60"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/half-bend-rear.png",
+          "sha256": "b32ca597895e7f7604884ceaf5068452dc00e63579f38ac07159acf77da1e1f7"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/hip-rear-right.png",
+          "sha256": "2d80229d660474f49d7ba6a328358d4c3e585f6dc68a0940f10b459c1a1eec94"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/hip-front.png",
+          "sha256": "e1f24d645cdec1dabfea49d53c6769a0b138c232e9b39fbc84552fc68000c964"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/half-bend-rear.png",
+          "sha256": "934b2dd8eee931fe74539d46ab7139574d7253095881da31f1daebc196a26448"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/hip-rear-right.png",
+          "sha256": "c1e58604aa6ed0d8bdb349ca4c02560b5b9f323f5531cc9f1877015aade72a83"
+        }
+      ]
+    }
+  ],
+  "oracle": {
+    "path": "results/review513-campaign/scoring-oracle.json",
+    "sha256": "fa06d12b82972d58b145ddd951240f472dd0c58a20859f60aade796820c4ef5d"
+  }
+}

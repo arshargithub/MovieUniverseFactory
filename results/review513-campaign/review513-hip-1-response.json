@@ -1,0 +1,117 @@
+{
+  "result": {
+    "cells": [
+      {
+        "id": "K54:fold",
+        "status": "FAIL",
+        "views": [
+          "V51",
+          "V53"
+        ],
+        "observation": "V51 shows a broad transverse skin bridge across the central hip/thigh crease, with abrupt corners at the medial upper thighs. V53 shows an angular notch where the raised thigh meets the torso at image left.",
+        "counterevidence": "The outer thigh surfaces are rounded, and portions of the crease transition smoothly.",
+        "limits": "Deep contact surfaces are hidden and remain NOT_RUN; these observations concern only the exposed crease."
+      },
+      {
+        "id": "K54:posterior",
+        "status": "FAIL",
+        "views": [
+          "V52",
+          "V53"
+        ],
+        "observation": "V53 shows the raised-thigh side blending into a broad flattened posterior sheet, with little visible lower gluteal separation. V52 also shows weak separation through the lower central posterior.",
+        "counterevidence": "The image-right buttock retains a rounded outer projection in both views.",
+        "limits": "The oblique views do not expose the entire cleft or concealed underside."
+      },
+      {
+        "id": "K62:fold",
+        "status": "PASS",
+        "views": [
+          "V61",
+          "V63"
+        ],
+        "observation": "V61 shows rounded upper thighs meeting a recessed central crease without a projecting transverse web. V63 shows a rounded transition at the exposed raised-thigh/hip junction, without a sharp angular shelf.",
+        "counterevidence": "A transverse compression line remains visible below the abdomen in V61, but no projecting shelf is evident there.",
+        "limits": "Hidden contact within the deepest crease remains NOT_RUN; the pass applies only to exposed regions."
+      },
+      {
+        "id": "K62:posterior",
+        "status": "PASS",
+        "views": [
+          "V62",
+          "V63"
+        ],
+        "observation": "V62 shows two rounded buttock masses with central separation. V63 more clearly shows the central groove and distinct lower buttock contours, preserving volume beside the raised thigh.",
+        "counterevidence": "None visible for the stated criterion.",
+        "limits": "The oblique views leave portions of the cleft and underside concealed; they establish only the visible posterior shape."
+      }
+    ]
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.167.0-alpha.3.2 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a1b33d-1cf6-7ff1-ad2f-ce48fcbeb12b",
+    "turn_id": "01a1b33d-1d3d-7be2-afdb-d7f10e50f9ff",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 14684,
+        "inputTokens": 13710,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 974,
+        "reasoningOutputTokens": 516
+      },
+      "last": {
+        "totalTokens": 14684,
+        "inputTokens": 13710,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 974,
+        "reasoningOutputTokens": 516
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

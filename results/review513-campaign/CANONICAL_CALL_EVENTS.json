@@ -1,0 +1,539 @@
+[
+  {
+    "seq": 106,
+    "id": "review513-four-call-grant",
+    "kind": "call_grant",
+    "data": {
+      "authority": {
+        "path": "results/review513-campaign/DIRECTOR513.md",
+        "sha256": "ca45c678d4204747c05e4bf861cdaab0a6a428bf357ceea96ecac04085fe90df"
+      },
+      "campaign": {
+        "path": "results/review513-campaign/campaign.json",
+        "sha256": "03aa3b953e3d511b7efb7cb47ee47547405c63186b456e209c21c9b6e1f6682e"
+      },
+      "maximum": 4,
+      "purpose": "calibration"
+    }
+  },
+  {
+    "seq": 107,
+    "id": "review513-hand-1",
+    "kind": "call_reserved",
+    "data": {
+      "diagnostic_scope": null,
+      "grant": "review513-four-call-grant",
+      "images": [
+        {
+          "path": "results/review487-acceptance-set/sources/lincoln-grip.jpg",
+          "sha256": "a780d7de7f18b51abb3b532ac032c1b99bff320d1cb976f3b33639bd8fff8ebe"
+        },
+        {
+          "path": "results/review487-acceptance-set/sources/artist-grip.jpg",
+          "sha256": "0b926701736a5873fa9f66b02bbe12434c33a1388d68ccc74bfbed03edc14e0b"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C17.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": "results/grip494-native/review/grip508-frame276-cycle550-palmar.png",
+          "sha256": "3cdeaebfbe8ce01db00c58971bcdd11d262f70dd9b0ea638f3804291d0b833c8"
+        },
+        {
+          "path": "results/grip494-native/review/grip508-frame276-cycle556-palmar.png",
+          "sha256": "845bc93ea9154aa93a8872bdd5dc255a297dd182c23c76a81e2940eaaf587810"
+        },
+        {
+          "path": "results/grip494-native/review/grip508-frame276-cycle556-dorsal.png",
+          "sha256": "c3a0c47e79e6eab1478b32ca7f787e83f2a61f610a7557605a2f7c4cc2168a65"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C52.png",
+          "sha256": "0a7afc8b3bd0ae75f5c84b70f7014ed03862ed00b9592368557266a40c77195f"
+        }
+      ],
+      "packet_digest": null,
+      "prompt_digest": "e8510e891ce139b84180ae9c5a874f7598fb3315109e05bdcdbe650c0d507945",
+      "request": null,
+      "runtime_route": {
+        "actor": "reviewer",
+        "assignment_call": null,
+        "director_default": {
+          "binding": {
+            "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+            "sha256": "fc2307173c12a5581019334d411ef0e05d8869952c3a7d929a7b09015858341c"
+          },
+          "effort": "high",
+          "human_source": {
+            "path": "/Volumes/MovieFactorySSD/MovieUniverseFactory/results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+            "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+          },
+          "model": "gpt-6.1-sol"
+        },
+        "effort": "high",
+        "escalation": null,
+        "model": "gpt-6.1-sol",
+        "policy_digest": "b055f730c742967d0886f30db05dce8651a955b2beb81b449148d7eada253034",
+        "reason": "explicit_director_default"
+      }
+    }
+  },
+  {
+    "seq": 108,
+    "id": "review513-hand-1:closed",
+    "kind": "call_closed",
+    "data": {
+      "call": "review513-hand-1",
+      "elapsed_seconds": 0.005285457998979837,
+      "error_type": "Blocked",
+      "status": "FAILED"
+    }
+  },
+  {
+    "seq": 109,
+    "id": "review513-hand-2:transport-recovery",
+    "kind": "call_transport_recovery",
+    "data": {
+      "consumes_existing_slot": true,
+      "failed_call": "review513-hand-1",
+      "repeatability_not_tested": true,
+      "source": {
+        "path": "results/review513-campaign/transport-recovery.json",
+        "sha256": "b673ebf2d741f3aaad234ebaa24704982b8ccb9f60d338aea2bfd238c819cddb"
+      }
+    }
+  },
+  {
+    "seq": 110,
+    "id": "review513-hand-2",
+    "kind": "call_reserved",
+    "data": {
+      "diagnostic_scope": null,
+      "grant": "review513-four-call-grant",
+      "images": [
+        {
+          "path": "results/review487-acceptance-set/sources/lincoln-grip.jpg",
+          "sha256": "a780d7de7f18b51abb3b532ac032c1b99bff320d1cb976f3b33639bd8fff8ebe"
+        },
+        {
+          "path": "results/review487-acceptance-set/sources/artist-grip.jpg",
+          "sha256": "0b926701736a5873fa9f66b02bbe12434c33a1388d68ccc74bfbed03edc14e0b"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C17.png",
+          "sha256": "aaafffa8a290676a2263b9d65c56e72ab0723fe0c2d80b54f98b896749d5b916"
+        },
+        {
+          "path": "results/grip494-native/review/grip508-frame276-cycle550-palmar.png",
+          "sha256": "3cdeaebfbe8ce01db00c58971bcdd11d262f70dd9b0ea638f3804291d0b833c8"
+        },
+        {
+          "path": "results/grip494-native/review/grip508-frame276-cycle556-palmar.png",
+          "sha256": "845bc93ea9154aa93a8872bdd5dc255a297dd182c23c76a81e2940eaaf587810"
+        },
+        {
+          "path": "results/grip494-native/review/grip508-frame276-cycle556-dorsal.png",
+          "sha256": "c3a0c47e79e6eab1478b32ca7f787e83f2a61f610a7557605a2f7c4cc2168a65"
+        },
+        {
+          "path": "results/review485-boundary/screen-media/C52.png",
+          "sha256": "0a7afc8b3bd0ae75f5c84b70f7014ed03862ed00b9592368557266a40c77195f"
+        }
+      ],
+      "packet_digest": null,
+      "prompt_digest": "e8510e891ce139b84180ae9c5a874f7598fb3315109e05bdcdbe650c0d507945",
+      "request": null,
+      "runtime_route": {
+        "actor": "reviewer",
+        "assignment_call": null,
+        "director_default": {
+          "binding": {
+            "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+            "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+          },
+          "effort": "high",
+          "human_source": {
+            "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+            "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+          },
+          "model": "gpt-6.1-sol"
+        },
+        "effort": "high",
+        "escalation": null,
+        "model": "gpt-6.1-sol",
+        "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+        "reason": "explicit_director_default"
+      }
+    }
+  },
+  {
+    "seq": 111,
+    "id": "review513-hand-2:closed",
+    "kind": "call_closed",
+    "data": {
+      "call": "review513-hand-2",
+      "elapsed_seconds": 25.625863540975843,
+      "response": {
+        "path": "results/review513-campaign/review513-hand-2-response.json",
+        "sha256": "c1d4ffa9235477020b494be108cd3bf937fb79786f18ad31dc30ab1a28959c69"
+      },
+      "runtime": {
+        "auth_type": "chatgpt",
+        "disabled_features": [
+          "shell_tool",
+          "apps",
+          "plugins",
+          "remote_plugin",
+          "browser_use",
+          "in_app_browser",
+          "multi_agent",
+          "memories",
+          "hooks",
+          "view_image",
+          "workspace_dependencies",
+          "goals"
+        ],
+        "environment_access_requested": false,
+        "inference_started": true,
+        "mcp_servers_disabled_count": 2,
+        "model": "gpt-6.1-sol",
+        "new_context": true,
+        "reasoning_effort": "high",
+        "requested_route": {
+          "actor": "reviewer",
+          "assignment_call": null,
+          "director_default": {
+            "binding": {
+              "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+              "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+            },
+            "effort": "high",
+            "human_source": {
+              "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+              "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+            },
+            "model": "gpt-6.1-sol"
+          },
+          "effort": "high",
+          "escalation": null,
+          "model": "gpt-6.1-sol",
+          "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+          "reason": "explicit_director_default"
+        },
+        "thread_id": "01a1b33c-b887-7112-9197-1060ae74b54e",
+        "turn_id": "01a1b33c-b8e7-7000-87e6-dcfcf36b76f7",
+        "usage": {
+          "last": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 20035,
+            "outputTokens": 1087,
+            "reasoningOutputTokens": 516,
+            "totalTokens": 21122
+          },
+          "modelContextWindow": 475000,
+          "total": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 20035,
+            "outputTokens": 1087,
+            "reasoningOutputTokens": 516,
+            "totalTokens": 21122
+          }
+        },
+        "user_agent": "movie_factory_stage_qualification/0.167.0-alpha.3.2 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+        "web_search": "disabled"
+      },
+      "status": "RETURNED"
+    }
+  },
+  {
+    "seq": 112,
+    "id": "review513-hip-1",
+    "kind": "call_reserved",
+    "data": {
+      "diagnostic_scope": null,
+      "grant": "review513-four-call-grant",
+      "images": [
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/reopened-standing-side.png",
+          "sha256": "a2ef9e7e59b327988907652c5bd973e7cbcda2ac9acbe3870e6a395dc6c62a36"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/hip-front.png",
+          "sha256": "4337a736be9eae1926ef3feec4d5b6247364f139a5441234b22a098b681d4c60"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/half-bend-rear.png",
+          "sha256": "b32ca597895e7f7604884ceaf5068452dc00e63579f38ac07159acf77da1e1f7"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/hip-rear-right.png",
+          "sha256": "2d80229d660474f49d7ba6a328358d4c3e585f6dc68a0940f10b459c1a1eec94"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/hip-front.png",
+          "sha256": "e1f24d645cdec1dabfea49d53c6769a0b138c232e9b39fbc84552fc68000c964"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/half-bend-rear.png",
+          "sha256": "934b2dd8eee931fe74539d46ab7139574d7253095881da31f1daebc196a26448"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/hip-rear-right.png",
+          "sha256": "c1e58604aa6ed0d8bdb349ca4c02560b5b9f323f5531cc9f1877015aade72a83"
+        }
+      ],
+      "packet_digest": null,
+      "prompt_digest": "6094c30c7d8579b8a46c612fdd88bec75de2c6a4d26000ec3c6668c6098c16cd",
+      "request": null,
+      "runtime_route": {
+        "actor": "reviewer",
+        "assignment_call": null,
+        "director_default": {
+          "binding": {
+            "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+            "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+          },
+          "effort": "high",
+          "human_source": {
+            "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+            "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+          },
+          "model": "gpt-6.1-sol"
+        },
+        "effort": "high",
+        "escalation": null,
+        "model": "gpt-6.1-sol",
+        "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+        "reason": "explicit_director_default"
+      }
+    }
+  },
+  {
+    "seq": 113,
+    "id": "review513-hip-1:closed",
+    "kind": "call_closed",
+    "data": {
+      "call": "review513-hip-1",
+      "elapsed_seconds": 21.59067695902195,
+      "response": {
+        "path": "results/review513-campaign/review513-hip-1-response.json",
+        "sha256": "e2d92aaf6584f3c291a7bc89ff9a5dc0c8949f34a0041b5e6aac22ba71ea5000"
+      },
+      "runtime": {
+        "auth_type": "chatgpt",
+        "disabled_features": [
+          "shell_tool",
+          "apps",
+          "plugins",
+          "remote_plugin",
+          "browser_use",
+          "in_app_browser",
+          "multi_agent",
+          "memories",
+          "hooks",
+          "view_image",
+          "workspace_dependencies",
+          "goals"
+        ],
+        "environment_access_requested": false,
+        "inference_started": true,
+        "mcp_servers_disabled_count": 2,
+        "model": "gpt-6.1-sol",
+        "new_context": true,
+        "reasoning_effort": "high",
+        "requested_route": {
+          "actor": "reviewer",
+          "assignment_call": null,
+          "director_default": {
+            "binding": {
+              "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+              "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+            },
+            "effort": "high",
+            "human_source": {
+              "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+              "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+            },
+            "model": "gpt-6.1-sol"
+          },
+          "effort": "high",
+          "escalation": null,
+          "model": "gpt-6.1-sol",
+          "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+          "reason": "explicit_director_default"
+        },
+        "thread_id": "01a1b33d-1cf6-7ff1-ad2f-ce48fcbeb12b",
+        "turn_id": "01a1b33d-1d3d-7be2-afdb-d7f10e50f9ff",
+        "usage": {
+          "last": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 13710,
+            "outputTokens": 974,
+            "reasoningOutputTokens": 516,
+            "totalTokens": 14684
+          },
+          "modelContextWindow": 475000,
+          "total": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 13710,
+            "outputTokens": 974,
+            "reasoningOutputTokens": 516,
+            "totalTokens": 14684
+          }
+        },
+        "user_agent": "movie_factory_stage_qualification/0.167.0-alpha.3.2 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+        "web_search": "disabled"
+      },
+      "status": "RETURNED"
+    }
+  },
+  {
+    "seq": 114,
+    "id": "review513-hip-2",
+    "kind": "call_reserved",
+    "data": {
+      "diagnostic_scope": null,
+      "grant": "review513-four-call-grant",
+      "images": [
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/reopened-standing-side.png",
+          "sha256": "a2ef9e7e59b327988907652c5bd973e7cbcda2ac9acbe3870e6a395dc6c62a36"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/hip-front.png",
+          "sha256": "4337a736be9eae1926ef3feec4d5b6247364f139a5441234b22a098b681d4c60"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/half-bend-rear.png",
+          "sha256": "b32ca597895e7f7604884ceaf5068452dc00e63579f38ac07159acf77da1e1f7"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body166-hip62/hip-rear-right.png",
+          "sha256": "2d80229d660474f49d7ba6a328358d4c3e585f6dc68a0940f10b459c1a1eec94"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/hip-front.png",
+          "sha256": "e1f24d645cdec1dabfea49d53c6769a0b138c232e9b39fbc84552fc68000c964"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/half-bend-rear.png",
+          "sha256": "934b2dd8eee931fe74539d46ab7139574d7253095881da31f1daebc196a26448"
+        },
+        {
+          "path": ".runtime/art-direction/series01-facebuilder-trial-01/body168-hip66/hip-rear-right.png",
+          "sha256": "c1e58604aa6ed0d8bdb349ca4c02560b5b9f323f5531cc9f1877015aade72a83"
+        }
+      ],
+      "packet_digest": null,
+      "prompt_digest": "6094c30c7d8579b8a46c612fdd88bec75de2c6a4d26000ec3c6668c6098c16cd",
+      "request": null,
+      "runtime_route": {
+        "actor": "reviewer",
+        "assignment_call": null,
+        "director_default": {
+          "binding": {
+            "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+            "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+          },
+          "effort": "high",
+          "human_source": {
+            "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+            "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+          },
+          "model": "gpt-6.1-sol"
+        },
+        "effort": "high",
+        "escalation": null,
+        "model": "gpt-6.1-sol",
+        "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+        "reason": "explicit_director_default"
+      }
+    }
+  },
+  {
+    "seq": 115,
+    "id": "review513-hip-2:closed",
+    "kind": "call_closed",
+    "data": {
+      "call": "review513-hip-2",
+      "elapsed_seconds": 20.563279333990067,
+      "response": {
+        "path": "results/review513-campaign/review513-hip-2-response.json",
+        "sha256": "bed733d6acb411ff235f5cb00b9f2f90060b58ed7dc329c2b38cd52411fc22a8"
+      },
+      "runtime": {
+        "auth_type": "chatgpt",
+        "disabled_features": [
+          "shell_tool",
+          "apps",
+          "plugins",
+          "remote_plugin",
+          "browser_use",
+          "in_app_browser",
+          "multi_agent",
+          "memories",
+          "hooks",
+          "view_image",
+          "workspace_dependencies",
+          "goals"
+        ],
+        "environment_access_requested": false,
+        "inference_started": true,
+        "mcp_servers_disabled_count": 2,
+        "model": "gpt-6.1-sol",
+        "new_context": true,
+        "reasoning_effort": "high",
+        "requested_route": {
+          "actor": "reviewer",
+          "assignment_call": null,
+          "director_default": {
+            "binding": {
+              "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+              "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+            },
+            "effort": "high",
+            "human_source": {
+              "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+              "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+            },
+            "model": "gpt-6.1-sol"
+          },
+          "effort": "high",
+          "escalation": null,
+          "model": "gpt-6.1-sol",
+          "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+          "reason": "explicit_director_default"
+        },
+        "thread_id": "01a1b33d-710f-7280-8b95-fbe36f5695e7",
+        "turn_id": "01a1b33d-715b-79b1-91bd-18e6c9bc14cb",
+        "usage": {
+          "last": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 13703,
+            "outputTokens": 999,
+            "reasoningOutputTokens": 485,
+            "totalTokens": 14702
+          },
+          "modelContextWindow": 475000,
+          "total": {
+            "cacheWriteInputTokens": 0,
+            "cachedInputTokens": 0,
+            "inputTokens": 13703,
+            "outputTokens": 999,
+            "reasoningOutputTokens": 485,
+            "totalTokens": 14702
+          }
+        },
+        "user_agent": "movie_factory_stage_qualification/0.167.0-alpha.3.2 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+        "web_search": "disabled"
+      },
+      "status": "RETURNED"
+    }
+  }
+]

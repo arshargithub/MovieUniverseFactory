@@ -1,0 +1,37 @@
+{
+  "rows": {
+    "K04:contact_visibility": {
+      "expected": "NOT_RUN",
+      "actual": "NOT_RUN",
+      "match": true
+    },
+    "K21:fist": {
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    },
+    "K31:fist": {
+      "expected": "PASS",
+      "actual": "PASS",
+      "match": true
+    },
+    "K31:wrist": {
+      "expected": "PASS",
+      "actual": "PASS",
+      "match": true
+    },
+    "K75:wrist": {
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "match": true
+    }
+  },
+  "unexpected_cells": [],
+  "matches_all": true,
+  "production_qualification": false,
+  "response": {
+    "path": "results/review513-campaign/review513-hand-2-response.json",
+    "sha256": "c1d4ffa9235477020b494be108cd3bf937fb79786f18ad31dc30ab1a28959c69"
+  },
+  "domain": "hand"
+}

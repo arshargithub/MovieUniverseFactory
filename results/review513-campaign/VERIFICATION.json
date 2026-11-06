@@ -1,0 +1,133 @@
+{
+  "status": "BOUNDED_REGRESSION_DIAGNOSTIC_MATCHED_NOT_PERCEPTUAL_QUALIFICATION",
+  "director_cycle_ceiling": 10,
+  "artistic_correction_cycles_consumed": 0,
+  "call_reservations": 4,
+  "returned_reviews": 3,
+  "retained_pre_inference_failures": 1,
+  "call_grant_maximum": 4,
+  "call_grant_exhausted": true,
+  "unique_scored_cells": 9,
+  "returned_cell_observations": 13,
+  "known_negative_cells": 4,
+  "known_positive_cells": 4,
+  "occlusion_abstention_cells": 1,
+  "unexpected_verdicts": 0,
+  "hand_repeatability_tested": false,
+  "hip_repeat_status_agreement": {
+    "matching": 4,
+    "total": 4
+  },
+  "held_out_families": 0,
+  "tests": {
+    "final_single_suite_passed": 155,
+    "failed": 0,
+    "not_combined_with_prior_overlapping_runs": true
+  },
+  "separate_runtime_usage": [
+    {
+      "call": "review513-hand-2",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "total_tokens": 21122,
+      "response": {
+        "path": "results/review513-campaign/review513-hand-2-response.json",
+        "sha256": "c1d4ffa9235477020b494be108cd3bf937fb79786f18ad31dc30ab1a28959c69"
+      }
+    },
+    {
+      "call": "review513-hip-1",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "total_tokens": 14684,
+      "response": {
+        "path": "results/review513-campaign/review513-hip-1-response.json",
+        "sha256": "e2d92aaf6584f3c291a7bc89ff9a5dc0c8949f34a0041b5e6aac22ba71ea5000"
+      }
+    },
+    {
+      "call": "review513-hip-2",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "total_tokens": 14702,
+      "response": {
+        "path": "results/review513-campaign/review513-hip-2-response.json",
+        "sha256": "bed733d6acb411ff235f5cb00b9f2f90060b58ed7dc329c2b38cd52411fc22a8"
+      }
+    }
+  ],
+  "separate_returned_call_tokens": 50508,
+  "root_chat_tokens": null,
+  "subscription_dollar_cost": null,
+  "new_paid_api_spend": 0,
+  "task": {
+    "task": "sikh335-supporting-appearance",
+    "cycle": 556,
+    "max_corrections": 561,
+    "stage": "EXECUTING"
+  },
+  "protected_masters": [
+    {
+      "id": "prep66",
+      "path": ".runtime/factory-native/sikh370-motion-c66-audit/scene.blend",
+      "sha256": "4b31c8428034de3635c23992d4e3068d43fa83fa49eae1fa6dac7103a9b3e748",
+      "verified": true
+    },
+    {
+      "id": "crest75",
+      "path": ".runtime/factory-native/sikh372-motion-c75-source/scene.blend",
+      "sha256": "9633bf00d5cabdedde370c2195729b9f1e5190e681130d75c2c9a6187b8701ca",
+      "verified": true
+    },
+    {
+      "id": "landing80",
+      "path": ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend",
+      "sha256": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44",
+      "verified": true
+    },
+    {
+      "id": "pashtun20",
+      "path": ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4",
+      "sha256": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b",
+      "verified": true
+    },
+    {
+      "id": "action_reference",
+      "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+      "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2",
+      "verified": true
+    },
+    {
+      "id": "clean_source184",
+      "path": ".runtime/factory-native/sikh386-appearance-c184-source/scene.blend",
+      "sha256": "4db02a96be38c4cbbf94f6e86c4576e3284cc73539c808f014ec36fbba2db87b",
+      "verified": true
+    },
+    {
+      "id": "source482",
+      "path": ".runtime/factory-native/grip499-c482-gripTarget/scene.blend",
+      "sha256": "e66b9767e61132291e37fa83f8052ca840caf23565262217af837033f342dea0",
+      "verified": true
+    },
+    {
+      "id": "source550",
+      "path": ".runtime/factory-native/grip506-c550-gripTarget/scene.blend",
+      "sha256": "fe2427d74cfa8ab08d4c6dcc5d3ffc623a5404f49cd6255cdc352f2d7a1db9b8",
+      "verified": true
+    }
+  ],
+  "accepted509_images_verified": 6,
+  "new_native_jobs": 0,
+  "new_review_profile_qualified": false,
+  "new_artistic_receipts": 0,
+  "remote_push": false,
+  "s3": false,
+  "limits": [
+    "Known historical regressions, not independent validation or general accuracy",
+    "Hip labels mapped by curator from aggregate Director acceptance/rejection",
+    "Hand recovery used repeat slot so no repeatability result",
+    "Static evidence cannot qualify coupled moving arms or full-speed motion",
+    "No controlled causal comparison against485/490/492prompts or models",
+    "No production defect has been repaired by this diagnostic"
+  ]
+}

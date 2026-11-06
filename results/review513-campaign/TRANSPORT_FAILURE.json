@@ -1,0 +1,20 @@
+{
+  "call": "review513-hand-1",
+  "canonical_status": "FAILED",
+  "canonical_error_type": "Blocked",
+  "observed_exception": "review_control.Blocked: RELATIVE_PATH_REQUIRED",
+  "observed_source": "output_review485.run_frozen: directive copy uses rc.path on absolute Director501human_source before assigning runtime = CodexProtocol(...)",
+  "failure_stage": "directive_transport_before_runtime_creation",
+  "actual_model_inference": false,
+  "original_reservation_retained": true,
+  "provenance": "Direct exec failure stack and canonical call_closed readback observed in this513turn; retrospective stage attribution because original failure event predates added phase telemetry. Not a fabricated runtime response.",
+  "old_directive": {
+    "path": "results/review513-campaign/MODEL_DIRECTIVE_BEFORE.json",
+    "sha256": "fc2307173c12a5581019334d411ef0e05d8869952c3a7d929a7b09015858341c"
+  },
+  "repaired_directive": {
+    "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+    "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+  },
+  "repair": "Only make501source path relative; same exact original Director501authority SHA and Sol6.1High model/effort. No model switch or authority change."
+}

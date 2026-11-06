@@ -1,0 +1,32 @@
+{
+  "stage": "prelaunch_after_transport_repair",
+  "engineering_tests": {
+    "bounded_campaign_output_and_quality": 112,
+    "model_routing_and_advisory": 42,
+    "overlap_not_summed_as_unique": true
+  },
+  "transport": {
+    "path": "results/review513-campaign/DIRECTIVE_TRANSPORT_CHECK.json",
+    "sha256": "6b3f62a0cdb198ee3be7923a2a4938744ff740dbc455c326808acf6147432eed"
+  },
+  "precommit": {
+    "path": "results/review513-campaign/precommit-transport-recovery.json",
+    "sha256": "2e826210a408e46f8a0af5f9e8334a4e0bc18fab38d822ad7cb5cce81a974c96"
+  },
+  "engine": {
+    "path": "src/movie_factory/output_review485.py",
+    "sha256": "55c4f43cd6c53b4be8e86b78f8e3967912f405cf83c4873602497e8922d77f32"
+  },
+  "runner": {
+    "path": "results/review513-campaign/campaign.py",
+    "sha256": "e03c72543af894b291e6359c3f9afadcbf49f2f63955a0fb03384bc0532118f3"
+  },
+  "director_model_source_unchanged": true,
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "failed_reservations_retained": 1,
+  "remaining_reservations": 3,
+  "hand_repeatability_possible_in_this_grant": false,
+  "new_native_jobs": 0,
+  "qualification": false
+}

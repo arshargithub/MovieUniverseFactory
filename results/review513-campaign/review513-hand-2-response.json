@@ -1,0 +1,125 @@
+{
+  "result": {
+    "cells": [
+      {
+        "id": "K04:contact_visibility",
+        "status": "NOT_RUN",
+        "views": [
+          "V45"
+        ],
+        "observation": "Beside the shaft at center-left, only portions of curled fingers are visible; the large pale foreground panel covers most of the grasp.",
+        "counterevidence": "Several finger segments approach the shaft, but their outlines do not establish the concealed contact.",
+        "limits": "Palm enclosure, thumb opposition and contact beneath the panel or behind the shaft cannot be assessed."
+      },
+      {
+        "id": "K21:fist",
+        "status": "FAIL",
+        "views": [
+          "V11"
+        ],
+        "observation": "On the shaft's right side, the fingers form separated, elongated hooks. The broad upper curl merges into the adjacent thumb/index region without a clearly distinct opposing thumb, and the visible finger roots do not form a coherent compact fist.",
+        "counterevidence": "The lower fingers curve toward the shaft, and a substantial hand mass is visible above them.",
+        "limits": "The shaft conceals the inner palm and far-side contact; those surfaces cannot establish closure."
+      },
+      {
+        "id": "K31:fist",
+        "status": "PASS",
+        "views": [
+          "V33",
+          "V34"
+        ],
+        "observation": "V33 shows a distinct thumb crossing above the stacked curled fingers at upper center, with visible separation from the index finger. V34 shows a continuous back-of-hand mass and knuckle/root structure feeding the curled fingers along its left edge, supporting a closed grasp around the shaft.",
+        "counterevidence": "None visible in the exposed fist geometry.",
+        "limits": "The views establish visible fist structure, not complete contact on concealed palm or shaft surfaces."
+      },
+      {
+        "id": "K31:wrist",
+        "status": "PASS",
+        "views": [
+          "V33",
+          "V34"
+        ],
+        "observation": "In V33, the wrist between the left sleeve and palm widens gradually into the hand. V34 shows the opposite surface continuing from the right forearm into the hand through a broad transition without an abrupt angular hinge.",
+        "counterevidence": "A modest change in direction is visible, but no extreme localized kink appears in either view.",
+        "limits": "These still views do not establish joint loading or motion."
+      },
+      {
+        "id": "K75:wrist",
+        "status": "FAIL",
+        "views": [
+          "V22"
+        ],
+        "observation": "At left-center, the forearm entering from the lower left turns sharply upward into the gripping hand. The narrowed wrist and strongly stretched diagonal contours beneath the thumb heel create a strained angular transition.",
+        "counterevidence": "The wrist remains visibly connected to both forearm and palm.",
+        "limits": "Only this side of the wrist is shown; internal joint alignment and physical support cannot be established."
+      }
+    ]
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.167.0-alpha.3.2 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a1b33c-b887-7112-9197-1060ae74b54e",
+    "turn_id": "01a1b33c-b8e7-7000-87e6-dcfcf36b76f7",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21122,
+        "inputTokens": 20035,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1087,
+        "reasoningOutputTokens": 516
+      },
+      "last": {
+        "totalTokens": 21122,
+        "inputTokens": 20035,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1087,
+        "reasoningOutputTokens": 516
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

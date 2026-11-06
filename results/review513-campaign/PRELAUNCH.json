@@ -1,0 +1,54 @@
+{
+  "status": "READY_FOR_AUTHORIZED_FROZEN_DIAGNOSTIC_NOT_ART_QUALIFICATION",
+  "tests": {
+    "command": ".venv/bin/python -m pytest tests/test_review513_campaign.py tests/test_output_review485.py tests/test_quality_readiness511.py -q --tb=short",
+    "passed": 110,
+    "failed": 0,
+    "earlier_test_expectation_failures_retained": true
+  },
+  "bindings": [
+    {
+      "path": "results/review513-campaign/campaign.py",
+      "sha256": "0d1ac2ac0327554da91104c9cec2f82c19830c3a23e6d174c715bb34e8d81672"
+    },
+    {
+      "path": "results/review513-campaign/campaign.json",
+      "sha256": "03aa3b953e3d511b7efb7cb47ee47547405c63186b456e209c21c9b6e1f6682e"
+    },
+    {
+      "path": "results/review513-campaign/precommit.json",
+      "sha256": "f87cab5b33cd3a7082abc5fba402aa8e8104f1041bd3057386ddf2d42a5bfb5d"
+    },
+    {
+      "path": "results/review513-campaign/hand-prompt.json",
+      "sha256": "e7640e922e4b282e480efbec3b5eb7956cc372368b1cbbc37e117fc5bab2fc0a"
+    },
+    {
+      "path": "results/review513-campaign/hip-prompt.json",
+      "sha256": "be39e7663f7ded02fda60576882a6d3a180d8c882eb409b20a394b65c3efc10d"
+    },
+    {
+      "path": "results/review513-campaign/scoring-oracle.json",
+      "sha256": "fa06d12b82972d58b145ddd951240f472dd0c58a20859f60aade796820c4ef5d"
+    },
+    {
+      "path": "src/movie_factory/output_review485.py",
+      "sha256": "2a01fbf4fd0ae7d6010a8d46bc542d1fa22f1582f57b1ead28627b6e67ff6d56"
+    },
+    {
+      "path": "tests/test_review513_campaign.py",
+      "sha256": "62c2642f59a30499a4802a891df6236746a45f51b83bb5e61ea9f130c5f3fbe3"
+    }
+  ],
+  "known_limitations": [
+    "No independent held-out families",
+    "Hip cell labels curator-mapped from aggregate Director decisions",
+    "Full-speed motion/audio remain Director-owned",
+    "Matching statuses do not authenticate anatomical truth"
+  ],
+  "new_native_jobs": 0,
+  "new_live_calls_before_this_record": 0,
+  "ordinary_call_cap": 2,
+  "scoped_campaign_maximum": 4,
+  "director_cycles_ceiling": 10
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "decision": "set_stage_model_default",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "actors": [
+    "planner",
+    "builder",
+    "reviewer"
+  ],
+  "expiry": "until_explicit_director_change",
+  "human_source": {
+    "path": "/Volumes/MovieFactorySSD/MovieUniverseFactory/results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+    "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+  },
+  "human_excerpt": "oh yeah that's right switch all workflow steps to sol 6.1 high also if you haven't already.",
+  "limits": "All stages/task classes, including retrospectives. Astra only after a narrowly scoped explicit Director approval. Existing calls, cycles, budgets, privacy and acceptance limits preserved."
+}

@@ -1,0 +1,115 @@
+{
+  "calls": {
+    "review513-hand-1": {
+      "status": "FAILED_RESERVATION_RETAINED",
+      "error_type": "Blocked"
+    },
+    "review513-hand-2": {
+      "rows": {
+        "K04:contact_visibility": {
+          "expected": "NOT_RUN",
+          "actual": "NOT_RUN",
+          "match": true
+        },
+        "K21:fist": {
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        "K31:fist": {
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        "K31:wrist": {
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        "K75:wrist": {
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        }
+      },
+      "unexpected_cells": [],
+      "matches_all": true,
+      "production_qualification": false,
+      "response": {
+        "path": "results/review513-campaign/review513-hand-2-response.json",
+        "sha256": "c1d4ffa9235477020b494be108cd3bf937fb79786f18ad31dc30ab1a28959c69"
+      },
+      "domain": "hand"
+    },
+    "review513-hip-1": {
+      "rows": {
+        "K54:fold": {
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        "K54:posterior": {
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        "K62:fold": {
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        "K62:posterior": {
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        }
+      },
+      "unexpected_cells": [],
+      "matches_all": true,
+      "production_qualification": false,
+      "response": {
+        "path": "results/review513-campaign/review513-hip-1-response.json",
+        "sha256": "e2d92aaf6584f3c291a7bc89ff9a5dc0c8949f34a0041b5e6aac22ba71ea5000"
+      },
+      "domain": "hip"
+    },
+    "review513-hip-2": {
+      "rows": {
+        "K54:fold": {
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        "K54:posterior": {
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        "K62:fold": {
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        "K62:posterior": {
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        }
+      },
+      "unexpected_cells": [],
+      "matches_all": true,
+      "production_qualification": false,
+      "response": {
+        "path": "results/review513-campaign/review513-hip-2-response.json",
+        "sha256": "bed733d6acb411ff235f5cb00b9f2f90060b58ed7dc329c2b38cd52411fc22a8"
+      },
+      "domain": "hip"
+    }
+  },
+  "stopped_domains": [],
+  "held_out_families": 0,
+  "reviewer_qualified": false,
+  "native_jobs": 0,
+  "hand_repeatability_tested": false,
+  "limits": "Known-history diagnostic only; no full-speed AV or production acceptance."
+}
