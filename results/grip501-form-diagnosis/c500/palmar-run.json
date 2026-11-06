@@ -1,0 +1,46 @@
+{
+  "id": "grip501-c500-palmar",
+  "task": "sikh335-supporting-appearance",
+  "step": "palmar",
+  "cycle": 500,
+  "fingerprint": "e8251cb165b80f20bafb39a364442986b1cf606036f50c4e4ec6f6148e255b20",
+  "parent": {
+    "path": ".runtime/factory-native/grip501-c500-gripTarget/scene.blend",
+    "sha256": "825bdd4688c9fba5f64fc9e58df1680fbc95a65874ff26b2ea0e6c9cbe41d4a5"
+  },
+  "job_digest": "bad6b5de31b3c55a0ab95e7ccab162dc13c1f8fb5a14709e8c43d6a53c01c364",
+  "handler_digest": "b4fc8eb07615944cda0fc882e95889050a85268fc8494a30ce31baf9bdca1cca",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/grip501-c500-palmar/snapshot.json",
+      "sha256": "273f9f55fcf0e4f457454d0e76bb61c41a51b15eff60e085bc68715b63593883"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/grip501-c500-palmar/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/grip501-c500-palmar/script-diagnostics.json",
+      "sha256": "437993a6fce316245a83eac5cc29bd6cc9eaef4c96f29f07b1152a71fd78a80b"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/grip501-c500-palmar/frame.png",
+      "sha256": "35e78a316875db9df2f39f1027c95c10e3b4de305ae06917edbbd5b68bb3ed71"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/grip501-c500-palmar/frames.json",
+      "sha256": "3e67e8c607c62999454f16ebaf41c7b101acf992cb6b443a1267af9b22097ff9"
+    },
+    "frame_276": {
+      "path": ".runtime/factory-native/grip501-c500-palmar/frame.png",
+      "sha256": "35e78a316875db9df2f39f1027c95c10e3b4de305ae06917edbbd5b68bb3ed71"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/grip494-native/palmar-recipe.json",
+    "sha256": "1a46b8c2aa11b49d7b0e1b829b791b84ba7685117d38e85c74b901e6e3953966"
+  }
+}

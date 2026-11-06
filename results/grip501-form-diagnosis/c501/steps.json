@@ -1,0 +1,24 @@
+[
+  {
+    "id": "inspectGrip",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "acceptance": "verification501.json must bind exact candidate825bdd.., preserveframe276and report actual bounds against unchanged contact thresholds. Any failure remains unqualified; no independent critic or Director judgment inferred.",
+    "native_recipe": {
+      "path": "results/grip501-form-diagnosis/c501/inspect-recipe.json",
+      "sha256": "6d3454c865f5061414443121581a45e172c9586bc8ac8788f0f38968a9736a40"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip501-c500-gripTarget/scene.blend",
+      "sha256": "825bdd4688c9fba5f64fc9e58df1680fbc95a65874ff26b2ea0e6c9cbe41d4a5"
+    }
+  }
+]

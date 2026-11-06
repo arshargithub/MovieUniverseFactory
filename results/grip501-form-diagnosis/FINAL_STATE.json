@@ -1,0 +1,55 @@
+{
+  "status": "MATERIAL_DECISION_PENDING",
+  "task": "sikh335-supporting-appearance",
+  "current_cycle": 501,
+  "candidate_cycle": 500,
+  "native_frame": 276,
+  "logical_window": [
+    494,
+    504
+  ],
+  "cycles_used": 8,
+  "unused_cycles": [
+    502,
+    503,
+    504
+  ],
+  "new_grant": 10,
+  "prior_carried_slot": 494,
+  "canonical_ceiling": 510,
+  "canonical_slack_is_not_authority": true,
+  "candidate": {
+    "path": ".runtime/factory-native/grip501-c500-gripTarget/scene.blend",
+    "sha256": "825bdd4688c9fba5f64fc9e58df1680fbc95a65874ff26b2ea0e6c9cbe41d4a5"
+  },
+  "gallery": {
+    "path": "results/grip501-form-diagnosis/GALLERY.json",
+    "sha256": "f076edb0f4f16dfb3be78e4dffdc54c167db69a054040e7f901609cb07f2b901"
+  },
+  "decision": {
+    "path": "results/grip501-form-diagnosis/DIRECTOR_DECISION.json",
+    "sha256": "854d103f3a222f0368577b50f42c9153a2bce813f87b532f6f9352702a34990a"
+  },
+  "verification": {
+    "path": ".runtime/factory-native/grip501-c501-inspectGrip/verification501.json",
+    "sha256": "e768c352b3dce7149e1ba02d1bb4ed258ae189a737f98bddbc92157cbeec1aa1"
+  },
+  "metrics": {
+    "enclosure_deficit": 0.0,
+    "finger_surface_gap": 0.00044259680155882275,
+    "palm_contact_gap": 2.0667065298206333e-05,
+    "shaft_penetration": 0.0028912233375321464,
+    "thumb_distal_pad_gap": 0.0009249698207450248
+  },
+  "artistic_acceptance": false,
+  "automated_hand_reviewer_qualified": false,
+  "formal_static_review_queue_created": false,
+  "main_chat_review": "Builder observations only; original Sol false-pass finding preserved.",
+  "motion_acceptance": false,
+  "scope": "Static hand only; no drop/hoist or other character/horse edits.",
+  "model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "separate_model_calls": 0,
+  "spend": 0,
+  "next": "Director judges exact static grip with proposed narrow human-acceptance exception; or supplies remaining defects/use502..504; or retains fresh-Astra prerequisite blocked until new explicit authority."
+}

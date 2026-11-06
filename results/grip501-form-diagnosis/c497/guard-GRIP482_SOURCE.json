@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "guard": "GRIP482_SOURCE",
+  "definition": {
+    "source_valid": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip_fk482.py",
+    "sha256": "d9e36d603f5f280d12edc917efcb20296c9e7ba4689ebb89bf4b8c8a9cb9594d"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "0f36ac5dd955189f8faf15715674719e42d5cc4759589de292b151653bccdbae"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/grip501-index-tests/stdout.log",
+    "sha256": "fa8dc04a6296483c30c6478b372205879fc18f93ce199b291b36cd54cc30bbec"
+  },
+  "checks": {
+    "closed_recipe": true,
+    "exact_retained_source": true,
+    "explicit_restore_veto": true
+  },
+  "scope": "Reviewed diagnostic handler/tests; actual restoration requires native output. Contact quality NOT_RUN, never artistic qualification."
+}

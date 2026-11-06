@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "guard": "GRIP482_CONTACT",
+  "definition": {
+    "wrist_bend": 0.65,
+    "palm_contact_gap": 0.006,
+    "shaft_penetration": 0.003,
+    "finger_surface_gap": 0.004,
+    "index_gap": 0.006,
+    "thumb_distal_pad_gap": 0.006,
+    "bone_overlap": 0,
+    "backward_curl": 0,
+    "erect_thumb": 0,
+    "index_below_pinky": 0,
+    "hand_horse_penetration": 0,
+    "enclosure_deficit": 0
+  },
+  "handler": {
+    "path": "src/movie_factory/adapters/blender/nihang_grip_fk482.py",
+    "sha256": "dd3b698f747a3b5bce6f9cc4b5eba96c816e14770d2716d73773b7305d3c93db"
+  },
+  "writer": {
+    "path": "src/movie_factory/failure_recovery438.py",
+    "sha256": "0f36ac5dd955189f8faf15715674719e42d5cc4759589de292b151653bccdbae"
+  },
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/grip501-handler2-tests/stdout.log",
+    "sha256": "1792955b00d35ac47a25afe581ffe481b8a49574b8469df644d95b6544bb15e3"
+  },
+  "checks": {
+    "closed_recipe": true,
+    "exact_retained_source": true,
+    "explicit_restore_veto": true
+  },
+  "scope": "Reviewed diagnostic handler/tests; actual restoration requires native output. Contact quality NOT_RUN, never artistic qualification."
+}
