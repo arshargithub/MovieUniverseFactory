@@ -1,0 +1,4 @@
+"""Source wrist stump landmark from509native plates and inert face normals."""
+exec(open('scripts/grip502_source_planes.py').read().split('bins=')[0])
+n=np.array([-.77,.07,-.63]);n/=np.linalg.norm(n);mask=(centres[:,0]<-25)&(centres[:,2]<-730)&(N@n>.92);q=centres[mask];w=area[mask];c=np.average(q,axis=0,weights=w);v=P[np.unique(F[mask])];r=v-c;r-=np.outer(r@n,n);radius=np.linalg.norm(r,axis=1);out=dict(centre=c.tolist(),normal=n.tolist(),area_mm2=float(w.sum()/2),faces=int(mask.sum()),radius_quantiles_mm=np.percentile(radius,[50,90,95,99]).tolist(),scope='Physical wrist-cut attachment landmark only, not target fit or anatomy qualification. Selected from actual509minusXcut-plane view.')
+Path('results/grip502-fist/research/WRIST_LANDMARK.json').write_text(json.dumps(out,indent=2)+'\n');print(out)

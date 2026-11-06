@@ -6,7 +6,7 @@
   },
   "core": {
     "path": "AGENTS.md",
-    "sha256": "96c1124b28f65616a07452dda312c1cadfb1db3792e9831ae4b49b598af8344b"
+    "sha256": "7fcdc26f9946493b2818ee5d3265258ce965ed401bd799e8b5a8bb2679453937"
   },
   "topics": {
     "workflow": {
@@ -784,5 +784,13 @@
     "new_core_sha256": "96c1124b28f65616a07452dda312c1cadfb1db3792e9831ae4b49b598af8344b",
     "coverage": "Reviewed replacement of model-default paragraphs only. Director494 Astra High default supersedes360 until explicit change; cycles, call authority, spending, privacy, task history and artistic gates retained. Original42rules and topic routes unchanged.",
     "review": "git diff -- AGENTS.md inspected before amendment; model routing and context regression suite required."
+  },
+  "amendment501": {
+    "source": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+    "preserved_core": "results/grip502-fist/AGENTS.before501.md",
+    "prior_core_sha256": "96c1124b28f65616a07452dda312c1cadfb1db3792e9831ae4b49b598af8344b",
+    "new_core_sha256": "7fcdc26f9946493b2818ee5d3265258ce965ed401bd799e8b5a8bb2679453937",
+    "coverage": "Exact reviewed501diff replaces only model-default paragraph; preserves42original rules and route mappings. Sol all-stage directive already active; no limit or art qualification change.",
+    "review": "Exact aa7466cc parent/core/current byte comparison and displayed diff; context tests before production."
   }
 }

@@ -443,6 +443,10 @@ def packet(con, state):
         result['instruction']+=' Responses use lossless shared payloads: merge response_payloads[payload_ref] with each indexed event/key/gate_digest; full original records remain in events.'
     if len(json.dumps(result))>60000:
         result=encode_trigger_dictionary(result)
+    if len(json.dumps(result))>60000:
+        result=encode_trigger_deltas502(result)
+    if len(json.dumps(result))>60000:
+        result=encode_trigger_table502(result)
     need(len(json.dumps(result))<=60000,'PACKET_TOO_LARGE_RECONCILE_SCOPE')
     return result
 
@@ -465,16 +469,43 @@ def encode_trigger_dictionary(value):
     return result
 
 
+def encode_trigger_deltas502(value):
+    """Exact ordered trigger memberships in a smaller, versioned encoding."""
+    from .retro_trigger_codec502 import encode
+    need(value.get('trigger_encoding386')=='indexed_events_v1','TRIGGER_DELTA_INPUT')
+    result=json.loads(json.dumps(value))
+    for row in result['gates'].values():
+        if 'triggers' in row:row['triggers']=encode(row['triggers'])
+    result['trigger_encoding386']='indexed_events_delta64_v2'
+    result['instruction']+=' Ordered trigger memberships use lossless signed-delta base64; expand_packet_gates validates every original gate digest. Byte cap, all findings/statuses/event IDs/history and authority remain unchanged.'
+    return result
+
+
+def encode_trigger_table502(value):
+    from .retro_trigger_codec502 import encode_table
+    need(value.get('trigger_encoding386')=='indexed_events_delta64_v2','TRIGGER_TABLE_INPUT502')
+    result=json.loads(json.dumps(value));result['trigger_events386']=encode_table(result['trigger_events386']);result['trigger_encoding386']='indexed_events_prefix_delta_v3'
+    result['instruction']+=' Opaque event-ID dictionary uses exact prefix rows; expand_packet_gates restores all original IDs and gate hashes. No criteria, findings, authority or source prose compressed.'
+    return result
+
+
 def expand_packet_gates(value):
     gates=json.loads(json.dumps(value['gates']))
     if not value.get('trigger_encoding386'):return gates
-    need(value['trigger_encoding386']=='indexed_events_v1', 'TRIGGER_ENCODING')
+    need(value['trigger_encoding386'] in {'indexed_events_v1','indexed_events_delta64_v2','indexed_events_prefix_delta_v3'}, 'TRIGGER_ENCODING')
     table=value.get('trigger_events386');digests=value.get('gate_digests386',{})
+    if isinstance(table,dict) and value['trigger_encoding386']=='indexed_events_prefix_delta_v3':
+        from .retro_trigger_codec502 import decode_table
+        table=decode_table(table)
     need(isinstance(table,list) and all(isinstance(x,str) for x in table)
          and len(table)==len(set(table)) and set(digests)==set(gates), 'TRIGGER_TABLE')
     for key,row in gates.items():
         if 'triggers' in row:
-            indices=row['triggers'];need(isinstance(indices,list) and all(type(i) is int and 0<=i<len(table) for i in indices), 'TRIGGER_INDEX')
+            indices=row['triggers']
+            if value['trigger_encoding386'] in {'indexed_events_delta64_v2','indexed_events_prefix_delta_v3'}:
+                from .retro_trigger_codec502 import decode
+                indices=decode(indices,len(table))
+            need(isinstance(indices,list) and all(type(i) is int and 0<=i<len(table) for i in indices), 'TRIGGER_INDEX')
             row['triggers']=[table[i] for i in indices]
         need(pk.digest(row)==digests[key], 'TRIGGER_GATE_DIGEST')
     return gates

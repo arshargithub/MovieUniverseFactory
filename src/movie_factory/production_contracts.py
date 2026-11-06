@@ -234,7 +234,7 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
             need(op['class']=='control' and not op['requires'],'FIELD475_READONLY_FIRST')
         else:
             need(op['class']=='integration' and set(op['requires'])=={'target_form'},'FIELD475_ACTUAL_FORM_REQUIRED')
-    elif kinds == {'mounted_grip_fk482'} and recipe['edits'][0]['phase'] in {'diagnose501','verify501'}:
+    elif kinds == {'mounted_grip_fk482'} and recipe['edits'][0]['phase'] in {'diagnose501','verify501','anatomy502','source502'}:
         need(state['brief'].get('outcome_review463'), 'GRIP501_OUTCOME_REQUIRED')
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'GRIP501_DIAGNOSTIC_TRANSPORT_ONLY')
     elif kinds in ({'mounted_grip_fk482'},{'mounted_powergrip481'},{'mounted_grip479'},{'mounted_spear469'},{'mounted_spear471'},{'mounted_grip474'},{'mounted_grip475'},{'mounted_thumb475'},{'mounted_thumb477'}):
@@ -468,7 +468,10 @@ def compact_packet(packet, governance, *, maximum=24576, source_transport402=Fal
                 p['metadata_instruction402'] = 'Source metadata tables are shared without omission in source_context.shared_metadata402. Use expand_packet402 before machine consumption; read applicable exact tables for semantic review. Requirements, operations and judgments remain in phase bodies. No total-context saving is implied.'
             else: p['source_context'].pop('shared_metadata402',None)
         triggers=p.get('retrospective',{}).get('trigger_events386')
-        if isinstance(triggers,list) and triggers and isinstance(p.get('source_context'),dict):
+        if triggers and isinstance(p.get('source_context'),dict) and (isinstance(triggers,list) or isinstance(triggers,dict) and 'prefix_table502' in triggers):
+            if isinstance(triggers,dict):
+                from .retro_trigger_codec502 import decode_table
+                decode_table(triggers)
             # Opaque historical IDs are dependency metadata, not review instructions.
             # All gates/statuses/digests remain hot; the full ID table remains inline.
             ident=pk.digest(triggers)
@@ -595,7 +598,11 @@ def expand_packet402(packet):
     for key in list(p):
         if key!='source_context':p[key]=expand(p[key])
     triggers=p.get('retrospective',{}).get('trigger_events386')
-    if isinstance(triggers,dict):
+    if isinstance(triggers,dict) and 'prefix_table502' in triggers:
+        need(p['retrospective'].get('trigger_encoding386')=='indexed_events_prefix_delta_v3','TRIGGER_TABLE_CODEC502')
+        from .retro_trigger_codec502 import decode_table
+        decode_table(triggers)
+    elif isinstance(triggers,dict):
         need(set(triggers)=={'source_trigger_table402'},'TRIGGER_CODEC402')
         key=triggers['source_trigger_table402'];tables=p.get('source_context',{}).get('trigger_tables402',{})
         need(key in tables and pk.digest(tables[key])==key,'CORRUPT_TRIGGER_TABLE402')
@@ -604,11 +611,23 @@ def expand_packet402(packet):
     for gate in p.get('retrospective',{}).get('gates',{}).values():
         item=gate.get('triggers')
         if isinstance(item,dict):
+            if set(item)=={'delta64','count'}:
+                need(p['retrospective'].get('trigger_encoding386') in {'indexed_events_delta64_v2','indexed_events_prefix_delta_v3'},'GATE_TRIGGER_CODEC502')
+                from .retro_trigger_codec502 import decode
+                table=p['retrospective']['trigger_events386']
+                if isinstance(table,dict):
+                    from .retro_trigger_codec502 import decode_table
+                    table=decode_table(table)
+                decode(item,len(table))
+                continue
             need(set(item)=={'source_gate_triggers402'},'GATE_TRIGGER_CODEC402')
             key=item['source_gate_triggers402'];tables=p.get('source_context',{}).get('gate_trigger_tables402',{})
             need(key in tables and pk.digest(tables[key])==key,'CORRUPT_GATE_TRIGGERS402')
             gate['triggers']=copy.deepcopy(tables[key])
     p.get('source_context',{}).pop('gate_trigger_tables402',None)
+    if p.get('retrospective',{}).get('trigger_encoding386') in {'indexed_events_delta64_v2','indexed_events_prefix_delta_v3'}:
+        from .retrospective import expand_packet_gates
+        expand_packet_gates(p['retrospective'])
     p.pop('trigger_instruction402',None)
     p.pop('metadata_instruction402',None)
     if 'shared_metadata402' in p.get('source_context',{}):p['source_context'].pop('shared_metadata402')

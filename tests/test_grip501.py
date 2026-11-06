@@ -13,7 +13,7 @@ def test_diagnostic_remains_closed_typed_operation():
 
 
 @pytest.mark.parametrize('bad',[None,'target','art','requires'])
-@pytest.mark.parametrize('phase',['diagnose501','verify501'])
+@pytest.mark.parametrize('phase',['diagnose501','verify501','anatomy502','source502'])
 def test_diagnostic_admission_cannot_be_promoted_to_target_or_art(bad,phase):
  from movie_factory.production_contracts import native_operation
  op=dict(id='control',**{'class':'control'},requires=[],produces=['transport'],prerequisite_steps=[])
@@ -33,3 +33,15 @@ def test_subdivision_influence_mask_stays_local_and_bounded():
  assert mask.tolist()==[True,True,True,False,False]
  with pytest.raises(ValueError):d.influence_support([True,False],[[0,1]],rings=100)
  with pytest.raises(ValueError):d.influence_support([True,False],[[0,2]])
+
+def test_manual_whole_hand_phase_does_not_accept_runtime_angles_or_source():
+ h.validate(dict(kind=h.KIND,target='mounted leader',phase='fist502a'))
+ for field,value in [('angles',[1,2,3]),('source','other.blend'),('code','pass')]:
+  with pytest.raises(ValueError):h.validate(dict(kind=h.KIND,target='mounted leader',phase='fist502a',**{field:value}))
+
+def test_grip502_render_checks_follow_static_keys_and_precede_art_claims():
+ import inspect
+ from movie_factory.adapters.blender import nihang_grip502 as h502
+ s=inspect.getsource(h502.correct)
+ assert s.index('keyframe_insert')<s.index('bpy.ops.render.render')
+ assert 'GRIP502_RENDER_POSE_DRIFT' in s and 'render-pose502.json' in s
