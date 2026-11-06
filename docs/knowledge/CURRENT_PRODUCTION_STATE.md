@@ -100,3 +100,25 @@ The earlier complete-implementation wording must not be used as admission eviden
 Director401“yup go ahead” approves the400repair package. The implementation amendment is [401](GOVERNANCE_CONFORMANCE_401.md); read it before new covered planning/admission. Scope decisions, child proof/consumer links, calibration provenance and charged investment replace the gaps identified in400. The final mechanical qualification/no-loss evidence is `results/workflow401/VERIFICATION.json`; no result is claimed merely because this paragraph exists. A read-only scorecard now separates canonical cycles, explicitly captured workflow cycles, operations, qualified progress and unknown coverage. Old401-bootstrap capture gaps remain disclosed.
 
 All original production counters/retirements and accepted assets remain protected. Existing native plans require fresh reviewed engine/source admission; nothing is automatically repinned or art-approved. Original397backup remains verified for its frozen scope;401work is local until separately protected. The proposed8replacement-horse cycles remain pending, and production efficiency/Director-escape improvement still requires a prospective real-unit test. Global release weights/cycle baseline/new allocation are not fabricated.
+
+
+## Current509 — static grip accepted; reference/review audit before production
+
+Director509 accepts the exact553pose/556static images at frame276. The palm finish
+is tolerated at current visibility and possible upper-arm twist is deferred to
+later leader work; neither is a successful quality check. See the source-bound
+[acceptance](../../results/review509-reference-audit/ACCEPTANCE.json). No moving
+grasp, drop/hoist, whole-arm or release acceptance follows. Historical508records,
+canonical counters and stopped methods remain unchanged.
+
+Production is paused for the requested reference/review assessment. The
+[509audit](../../results/review509-reference-audit/REPORT.md) finds both semantic
+false passes and application/enforcement gaps; a16-case ledger binds evidence.
+It proposes extending existing378/463/485 contracts with question-specific
+reference coverage, review of allowed coupled changes, actual evidence metadata,
+gate-specific retrospective causes and prospective qualification. These proposed
+engineering changes are NOT implemented or reviewer qualification. No new native
+work, cycles, paid/generated video, installation, model escalation, upload or
+push is authorized by this audit. Current default remains Sol6.1High. Next
+recommended package: bounded contract hardening/non-production proof, then the
+initial-drop micro-motion under separate current admission. Checkpoint510.

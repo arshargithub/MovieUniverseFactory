@@ -1,0 +1,5 @@
+# Director509 — acceptance and reference/review audit
+
+Accepted the exact508static wrist/grip candidate, with visible palm finish and upper-arm twist explicitly deferred for later leader work; not approval of their quality or moving grip. Before more production work, rigorously audit reference inputs and internal reviews/enforcement, derive visual and motion lessons, and perform wider external research/new ideas relevant to Pashtun/Sikh challenges. Motion work needs adequate video; if unavailable, ask Director to supply it. Generative video is a possible reference route, not new spending authority.
+
+Scope: read-only historical/code/image/record audit, public primary-source research, planning and durable findings; record scoped acceptance/deferrals. No native edits/renders, production resumption, installations, model/provider calls, spending, cloud/upload/push or new artistic promotion. Current Sol6.1High501default unchanged. Preserve all historical failures, limits, masters and pending motion qualification.

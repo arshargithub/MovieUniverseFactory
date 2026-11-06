@@ -4,6 +4,14 @@ Established 2026-09-17 at the Director's request. This is the active delivery pl
 
 ## Outcome and operating agreement
 
+Current focus509: exact static grip/wrist accepted with palm finish and upper-arm
+twist explicitly deferred. [Reference/review audit](../../results/review509-reference-audit/REPORT.md)
+is complete before further production. Recommendations are proposed, not deployed
+qualification: question-specific reference coverage, independent evidence
+witnesses, allowed-domain regression review and prospective reviewer tests.
+No native work/spend/upload/push in this audit. Next package is bounded hardening
+of existing contracts and a non-production proof; checkpoint510.
+
 ### Exchange385 — review the loop before a larger anatomy grant
 
 Director rejects armored donor costume and chooses the previous inherited horse
