@@ -1,0 +1,7 @@
+# Connected target561
+
+Carry the exact509accepted hand/bridge/shaft as a rigid cluster relative to its accepted276support, with a small six-degree forearm arc each way264..288. Freeze local digit coordinates. Preserve original non-left-arm bones and horse/shot; do not consume the unqualified old neighboring arm snap. This disposable connection test is not the reference drop/hoist, a whole-arm performance pass or flag simulation.
+
+At all25frames independently verify inverse-transformed hand shape, shaft-relative matrix/contact, authored bone evaluation, other-bone preservation and no local open wrist seams. Checkpoint measured failures before abort. Fresh-process render endpoint288first, then both endpoints/anchor in hand/reverse/axial/film-sightline views. No production/finish use permission.
+
+Source560revealed19158stable base vertices, static62087hand/933bridge and an isolated276support key. Parenting directly would retain that snap. We test the binding independently using accepted support plus a deliberately small elbow-led arc; this exposes moving seams/contact before constructing the larger reference gesture. Source markers remain; only a verified264..288proof-view envelope is added after guards pass. The flag cache is invalid after pole changes and is excluded from these hand/torso views. No full-action adoption or whole-scene continuity claim. Pending upper-arm naturalness must be judged in the actual whole-chain frames, not silently treated as accepted509.

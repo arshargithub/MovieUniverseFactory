@@ -1,0 +1,7 @@
+# Bounded continuation findings
+
+1. Preserve exact accepted hand coordinates and change connection/support independently. Actual562carry established moving shaft/hand/wrist contact over the small prefix without finger fitting; this is useful limited evidence, not full gesture feasibility.
+2. Review contiguous source context before choosing proof windows. Static276acceptance never authorized264..275pre-roll. This was caught internally in565and retained rather than shown as a clean pass.
+3. Quantitative closure is a veto, not a visual verdict.566caught48local open edges at300; the cause still needs revealing edge-location/ownership evidence. Never re-label this as an anatomical defect without images, or lower the guard to pass.
+4. Admission overhead materially consumed this grant.557–559,561,563–564were planning/admission-only;560read source;562constructed;565rendered;566failed the extended seal guard. Ten slots did not mean ten artistic variants. Full graph and source-context byte preflight must precede future reservation. Use existing identity-checked per-operation hash scope across preparation/stages to avoid repeated reads, without persisting trust or crossing native execution invalidation.
+5. Inherited active bindings include six files over10MB,total~1.39GB. This validation cost is observable; do not claim tokens/speed savings. Any pruning requires a separate reviewed source/interface reconciliation, not silently dropping required history during production.

@@ -1,0 +1,9 @@
+# Connection carry: closed implementation review
+
+The source is the exact509accepted/reopened556native, not a rejected remesh. `carry` accepts no numeric solver/code/path payload. It preserves local hand/bridge data and original non-left-arm bone matrices, derives a small elbow-centred6degree arc from the source arm plane, keys only five left support bones plus existing hand/bridge/pole/collar transforms, and persists actual per-frame checks before failing. It does not alter accepted horse geometry/action, source masters, materials, identity or production camera. The isolated276support pose is not blindly interpolated against the old unbound neighbors.
+
+The source-form-only marker remains. A second marker is written only after actual25frame shape/contact/seam/frozen-bone checks, and permits only four named connection-test cameras264..288. Unbound source, production camera, outside frames and arbitrary recipe fields still fail closed. A static Director acceptance may be consumed only through the exact509record/images/native; it supplies no whole-arm/moving/artistic PASS or feature-age reset.
+
+95focused tests pass, including rigid-pivot distance preservation and negative controls for unbound or out-of-window/prod renders. This does not qualify the live carry operation or anatomy; real native checks and images remain required. Source shading normals and wrist join can still fail visibly despite successful rigid transport. The flag cache is invalid after pole movement; these views exclude it, and no full-gesture/flag/ground-strike/production continuity claim is permitted.
+
+Current proof is deliberately not the initial drop or final hoist. Its purpose is to earn connection readiness before authoring those micro-motions. Whole-chain torsion is a visible veto; exact509hand acceptance did not accept that deferred interface.

@@ -1,0 +1,38 @@
+{
+  "changes": [
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_connection519.py",
+        "sha256": "e7e9785b451e68fbc2fc7b2c8eb0c2ff15d6bb57e203236878e16980b88afd65"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_connection519.py",
+        "sha256": "0a0898d1c2705dcf1b772d92431e87e61dd814707b1a674d9d84052e34c64e02"
+      },
+      "reason": "519closed carry/view handler integration; tests and explicit art-input scope preserve all thresholds/acceptance exclusions."
+    },
+    {
+      "before": {
+        "path": "src/movie_factory/production_contracts.py",
+        "sha256": "b687dd35ca9ae842a7169233cd57b16cb973e39ca38f0d6e2d8c38f3dee09ce0"
+      },
+      "after": {
+        "path": "src/movie_factory/production_contracts.py",
+        "sha256": "7bf7ea9e21465675b327ec8f18a4c1447fd6c0795d4aa5dd068bd7cebc2685f0"
+      },
+      "reason": "519closed carry/view handler integration; tests and explicit art-input scope preserve all thresholds/acceptance exclusions."
+    },
+    {
+      "before": {
+        "path": "tests/test_connection519.py",
+        "sha256": "dca513a06cb2c0b145b8a2c76c4bc8b084f94fa0c70ffc3eaf05a4a999a12a82"
+      },
+      "after": {
+        "path": "tests/test_connection519.py",
+        "sha256": "fa6f5473f5c254b3fa17babb74ed97682ce06087da7f848a9369b625931aa1bc"
+      },
+      "reason": "519closed carry/view handler integration; tests and explicit art-input scope preserve all thresholds/acceptance exclusions."
+    }
+  ],
+  "reason": "Reviewed closed carry operation and restricted proof views after actual560diagnosis; no original source/status/cycle reset."
+}

@@ -1,0 +1,224 @@
+[
+  {
+    "id": "carryConnection",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip520-continuation/c566/carry-recipe.json",
+      "sha256": "f8d8f661d3a3ad8eead2608631fcb8afb2566cd8f4092434d6bfb6e3a221a77a"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+      "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+    },
+    "acceptance": "At all25frames independently verify inverse-transformed hand shape, shaft-relative matrix/contact, authored bone evaluation, other-bone preservation and no local open wrist seams. Checkpoint measured failures before abort. Fresh-process render endpoint288first, then both endpoints/anchor in hand/reverse/axial/film-sightline views. No production/finish use permission."
+  },
+  {
+    "id": "endpoint",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip520-continuation/c566/endpoint-recipe.json",
+      "sha256": "16f386cb31fa97f4b390287b0f9ccd35d4456a6fa607f22e2b5a0f4a320dfe31"
+    },
+    "acceptance": "Fresh-process proof-only view; no known image/geometry failure and exact actual frame/engine/profile. No artistic promotion from transport."
+  },
+  {
+    "id": "palmar",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip520-continuation/c566/palmar-recipe.json",
+      "sha256": "2c920d13add69410a9be45e08de6d781403ebcace36f1c8cf9414d04b27d4335"
+    },
+    "acceptance": "Fresh-process proof-only view; no known image/geometry failure and exact actual frame/engine/profile. No artistic promotion from transport."
+  },
+  {
+    "id": "dorsal",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip520-continuation/c566/dorsal-recipe.json",
+      "sha256": "e3dca86cd754bd5e2034eb3c7d649d608baf2622c7dab8f5ee6c61f44a686e5d"
+    },
+    "acceptance": "Fresh-process proof-only view; no known image/geometry failure and exact actual frame/engine/profile. No artistic promotion from transport."
+  },
+  {
+    "id": "axial",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip520-continuation/c566/axial-recipe.json",
+      "sha256": "ca918dbdf9ffb810911154e3939f31451a155ee7c84c903a36314ae5603f99c3"
+    },
+    "acceptance": "Fresh-process proof-only view; no known image/geometry failure and exact actual frame/engine/profile. No artistic promotion from transport."
+  },
+  {
+    "id": "whole",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip520-continuation/c566/whole-recipe.json",
+      "sha256": "a3e0ff00457a5b5a0fd9be6a608b2e35d1b5f3ae9860349f63bb08f40d9be335"
+    },
+    "acceptance": "Fresh-process proof-only view; no known image/geometry failure and exact actual frame/engine/profile. No artistic promotion from transport."
+  },
+  {
+    "id": "reverseEnd",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip520-continuation/c566/reverseEnd-recipe.json",
+      "sha256": "86ee02062d0310be5b684fa07aef3c7a9e42fd600b745fd82be0b966eac0f4e5"
+    },
+    "acceptance": "Fresh-process proof-only view; no known image/geometry failure and exact actual frame/engine/profile. No artistic promotion from transport."
+  },
+  {
+    "id": "reverseA",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip520-continuation/c566/reverseA-recipe.json",
+      "sha256": "3b808783275867e35ef8ab6bad93c9129b9ec937fae88d68468e6273ef5d30a3"
+    },
+    "acceptance": "Fresh-process proof-only view; no known image/geometry failure and exact actual frame/engine/profile. No artistic promotion from transport."
+  },
+  {
+    "id": "reverseB",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip520-continuation/c566/reverseB-recipe.json",
+      "sha256": "d942145c11b39609c420897f539fdde97fece379d8eb20b5f1c21be7f372912d"
+    },
+    "acceptance": "Fresh-process proof-only view; no known image/geometry failure and exact actual frame/engine/profile. No artistic promotion from transport."
+  },
+  {
+    "id": "filmA",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip520-continuation/c566/filmA-recipe.json",
+      "sha256": "dd4b08d4971c90208985da4b9003e4f8c742279e70d7171ac7a138e5b0f8f6dc"
+    },
+    "acceptance": "Fresh-process proof-only view; no known image/geometry failure and exact actual frame/engine/profile. No artistic promotion from transport."
+  },
+  {
+    "id": "filmB",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip520-continuation/c566/filmB-recipe.json",
+      "sha256": "ace6714395af63c631f9230d4fa597a42c56a2307d6b368d6449d198bc7af4cd"
+    },
+    "acceptance": "Fresh-process proof-only view; no known image/geometry failure and exact actual frame/engine/profile. No artistic promotion from transport."
+  }
+]

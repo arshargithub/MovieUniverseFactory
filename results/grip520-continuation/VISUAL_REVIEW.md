@@ -1,0 +1,9 @@
+# Frozen actual-image review,520
+
+Scope: retained562connection, saved/reopened565; valid source frames276..288only. This is13native frames at24fps, with one-second endpoint review holds. All13intended and all13reverse images were inspected chronologically on contact sheets, alongside full-size middle/end whole-arm images and earlier562palm/back/axial views at276/288. No new left wrist gap, shaft escape, fist-shape change, cuff tear, arm snap or gross shoulder twist was identified in this prefix. This is same-agent, fallible image judgment, not a qualified hand-anatomy oracle or full-speed motion acceptance.
+
+The original264..288context claim failed: inherited horse/neck/mane jumps275to276. Withhold that pre-roll. Protected originals were not edited. The near-source palm view also exposes another hand/underside limitation; no whole-leader/right-hand or flag acceptance is implied. The unchanged palm relief was already tolerated by Director509.
+
+Actual566extension276..300failed its native seal guard. Hand/bridge coordinates were identical, anchor error0, non-left-arm bone error0, maximum hand transform residual5.50micrometres, shaft matrix residual9.48e-7; only frame300reports48local open boundary edges. No returned/saved566native passed and no566candidate images were rendered. Open edges are a technical failure signal, not yet a visually diagnosed gap; determine actual edge ownership/location before selecting a repair. Do not reduce the threshold or infer shape success from source equality.
+
+Reviewed actual annotated exports at start/middle/end and endpoint gutter montage. Candidate61frames:24hold+13native+24hold; source276..288at24fps. Reference150frames420..569at30fps. Clip/source frames/time/rate and labels are readable. Original reference is full-performance authority for later drop/hoist, not a phase-matched six-degree attachment test. Director full-speed judgment stays pending; no485art receipt was fabricated.

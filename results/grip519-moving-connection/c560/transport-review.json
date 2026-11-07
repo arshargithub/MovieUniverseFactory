@@ -1,0 +1,70 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual560source-only readback: all25frames have stable19158basebody vertices; hand62087andbridge933remain independent world-static. Original modifiers/frame/data restored. Frame276isolated arm correction differs~20cmfrom neighbors. No moving grip or whole-arm anatomical pass.",
+  "comparison": "Source ownership/correspondence only; no art promotion.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/grip519-c560-inspect/snapshot.json",
+      "sha256": "958ec8aab10af7cf2c8c08105ac9c6f8e6aea5abd9eeb2ab85bcae3c2080633e"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/grip519-c560-inspect/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/grip519-c560-inspect/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/grip519-c560-inspect/scene.blend",
+      "sha256": "715256e19d686b847c722ac5f3cf3ad5c28564cb6c1031a8061d936bae58e67b"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/grip519-c560-inspect/patch-evidence.json",
+      "sha256": "87547353138cf19f106b00ba78422ab071847628c943a16addbeaf7116ea891a"
+    },
+    "readback": {
+      "path": ".runtime/factory-native/grip519-c560-inspect/connection519.json",
+      "sha256": "16f82e146594506607f08006d64deb73da38453c66e89c4c3823ef4c585f7cf5"
+    },
+    "arrays": {
+      "path": ".runtime/factory-native/grip519-c560-inspect/connection519.npz",
+      "sha256": "ec88e3fc64a56306def8860eb3c2a2fd0a956699936f9b3d4e05e44371c2b9cb"
+    }
+  },
+  "run_digest": "d3ad3e5262d6da5dec2e5c7b134a60ca0ddbc95371bdc70d59346148ce4fb18a",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual560source-only readback: all25frames have stable19158basebody vertices; hand62087andbridge933remain independent world-static. Original modifiers/frame/data restored. Frame276isolated arm correction differs~20cmfrom neighbors. No moving grip or whole-arm anatomical pass."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual560source-only readback: all25frames have stable19158basebody vertices; hand62087andbridge933remain independent world-static. Original modifiers/frame/data restored. Frame276isolated arm correction differs~20cmfrom neighbors. No moving grip or whole-arm anatomical pass."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual560source-only readback: all25frames have stable19158basebody vertices; hand62087andbridge933remain independent world-static. Original modifiers/frame/data restored. Frame276isolated arm correction differs~20cmfrom neighbors. No moving grip or whole-arm anatomical pass."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual560source-only readback: all25frames have stable19158basebody vertices; hand62087andbridge933remain independent world-static. Original modifiers/frame/data restored. Frame276isolated arm correction differs~20cmfrom neighbors. No moving grip or whole-arm anatomical pass."
+    },
+    "ownership455": {
+      "status": "PASS",
+      "observation": "Actual560source-only readback: all25frames have stable19158basebody vertices; hand62087andbridge933remain independent world-static. Original modifiers/frame/data restored. Frame276isolated arm correction differs~20cmfrom neighbors. No moving grip or whole-arm anatomical pass."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual560source-only readback: all25frames have stable19158basebody vertices; hand62087andbridge933remain independent world-static. Original modifiers/frame/data restored. Frame276isolated arm correction differs~20cmfrom neighbors. No moving grip or whole-arm anatomical pass."
+    },
+    "grasp_form475": {
+      "status": "NOT_TESTED",
+      "observation": "Actual560source-only readback: all25frames have stable19158basebody vertices; hand62087andbridge933remain independent world-static. Original modifiers/frame/data restored. Frame276isolated arm correction differs~20cmfrom neighbors. No moving grip or whole-arm anatomical pass."
+    }
+  }
+}

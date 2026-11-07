@@ -1,0 +1,3 @@
+# Regression result
+
+Focused connection/wrist/review/governance/metadata suite:107passed. Broader native/quality/qualification suite:210passed,1failed. The failure is test_real_registered_producer_cannot_survive_writer_drift: the historical517native producer no longer matches the changed trusted handler digest, so verification returns QUALIFICATION517_NATIVE_PRODUCER_CODE_CHANGED before its first expected PASS. This is retained as stale historical qualification, not silently regenerated, skipped or counted as a passing test. Current actual native construction evidence and its frame/shape checks do not renew that broader producer qualification or the unqualified anatomy reviewer.

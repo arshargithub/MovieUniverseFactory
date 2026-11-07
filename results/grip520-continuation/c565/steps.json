@@ -1,0 +1,120 @@
+[
+  {
+    "acceptance": "Fresh saved derivative and selected276state equal the frozen562source; no constructor/actor edits. Review actual output before rendering.",
+    "depends_on": [],
+    "id": "saveConnection",
+    "kind": "proof",
+    "native_parent": {
+      "path": ".runtime/factory-native/grip520-c562-carryConnection/scene.blend",
+      "sha256": "b2dfec99bc4cc60ee694c05b5102619878ec645589944369959714d31d49917d"
+    },
+    "native_recipe": {
+      "path": "results/grip520-continuation/c564/save-recipe.json",
+      "sha256": "7b6d2cc74bf786fad527117d9e944697e68ce9ffdd196da3e7efe551b2f30613"
+    },
+    "requirements": [
+      "preservation",
+      "ownership455"
+    ]
+  },
+  {
+    "acceptance": "Reverse whole-chain288first exposes shoulder/upper-arm/cuff/wrist support, then all25frames from the film sightline and reverse chain. Read actual native FPS from each frame manifest; burn clip/native-frame/time/rate metadata, inspect all frames and compare with the accepted static shape. No art or Director AV PASS from decoding/timed frames.",
+    "depends_on": [
+      "saveConnection"
+    ],
+    "id": "reverseEnd",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/grip520-continuation/c563/reverseEnd-recipe.json",
+      "sha256": "dd6d75159d3480ccebbb6b2eebb0440cc70ddb23bf11dac9a8d5adf8d20357ab"
+    },
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ]
+  },
+  {
+    "acceptance": "Reverse whole-chain288first exposes shoulder/upper-arm/cuff/wrist support, then all25frames from the film sightline and reverse chain. Read actual native FPS from each frame manifest; burn clip/native-frame/time/rate metadata, inspect all frames and compare with the accepted static shape. No art or Director AV PASS from decoding/timed frames.",
+    "depends_on": [
+      "saveConnection"
+    ],
+    "id": "reverseA",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/grip520-continuation/c563/reverseA-recipe.json",
+      "sha256": "45253a2aba22444fdff8f49412d452e6791031bc44bb921d034b857f28e7b28e"
+    },
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ]
+  },
+  {
+    "acceptance": "Reverse whole-chain288first exposes shoulder/upper-arm/cuff/wrist support, then all25frames from the film sightline and reverse chain. Read actual native FPS from each frame manifest; burn clip/native-frame/time/rate metadata, inspect all frames and compare with the accepted static shape. No art or Director AV PASS from decoding/timed frames.",
+    "depends_on": [
+      "saveConnection"
+    ],
+    "id": "reverseB",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/grip520-continuation/c563/reverseB-recipe.json",
+      "sha256": "162db3fd393ef07a65c6ac24fdee327d59d7d8b250d0c57ddb9f8f88a60e9a54"
+    },
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ]
+  },
+  {
+    "acceptance": "Reverse whole-chain288first exposes shoulder/upper-arm/cuff/wrist support, then all25frames from the film sightline and reverse chain. Read actual native FPS from each frame manifest; burn clip/native-frame/time/rate metadata, inspect all frames and compare with the accepted static shape. No art or Director AV PASS from decoding/timed frames.",
+    "depends_on": [
+      "saveConnection"
+    ],
+    "id": "filmA",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/grip520-continuation/c563/filmA-recipe.json",
+      "sha256": "49fe12f449a55546906a059dacc2c1645d170005633546afc14037900fb2bd3a"
+    },
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ]
+  },
+  {
+    "acceptance": "Reverse whole-chain288first exposes shoulder/upper-arm/cuff/wrist support, then all25frames from the film sightline and reverse chain. Read actual native FPS from each frame manifest; burn clip/native-frame/time/rate metadata, inspect all frames and compare with the accepted static shape. No art or Director AV PASS from decoding/timed frames.",
+    "depends_on": [
+      "saveConnection"
+    ],
+    "id": "filmB",
+    "kind": "proof",
+    "native_recipe": {
+      "path": "results/grip520-continuation/c563/filmB-recipe.json",
+      "sha256": "ef701e01b84edf0631832df10316445aca0d0d5a67535e02f22195e70f606523"
+    },
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "error": "RENDER_REQUIRES_REVIEWED_NATIVE",
+  "stage": "pre_native_reservation",
+  "native_attempts": 0,
+  "cause": "563render-only plan referenced prior-cycle native without a same-plan save/reopen prerequisite.",
+  "repair": "Prepend admitted saveConnection, review its actual snapshot, make every diagnostic depend on its returned native.",
+  "moving_connection": true,
+  "note": "Existing562connection retained; no new candidate produced by563."
+}

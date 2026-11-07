@@ -1,0 +1,27 @@
+{
+  "changes": [
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_control.py",
+        "sha256": "71c247297450b4aa7385599771f0eced70bf9d9c47095d0556308c1b301b6300"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_control.py",
+        "sha256": "8f77cd3e33f2c67896198d7db915e3a974a59ff943442b11540ff6e70c619d58"
+      },
+      "reason": "520reviewed render-only chain aliases/source-clock metadata and106passing tests; canonical status now records actual520authority/progress without art acceptance."
+    },
+    {
+      "before": {
+        "path": "tests/test_connection519.py",
+        "sha256": "fa6f5473f5c254b3fa17babb74ed97682ce06087da7f848a9369b625931aa1bc"
+      },
+      "after": {
+        "path": "tests/test_connection519.py",
+        "sha256": "3ea7eb694ea640bafd5030d6d74ce3853452c228023b545c63909ee0b49b4b87"
+      },
+      "reason": "520reviewed render-only chain aliases/source-clock metadata and106passing tests; canonical status now records actual520authority/progress without art acceptance."
+    }
+  ],
+  "scope": "Only reviewed render clock/camera integration and explicit520current status; preserve all source roles, failures, counters and static509acceptance."
+}

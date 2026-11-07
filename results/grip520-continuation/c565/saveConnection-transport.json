@@ -1,0 +1,42 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual fresh save/reopen selected276snapshot matches frozen562source: identical field/mesh hash/material/string coverage and numeric residual<=1e-5. Reviewed-native prerequisite only, no new artistic/whole-scene-dependency qualification.",
+  "comparison": "Technical transport only; actual artistic/AV checks remain separate.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/grip520-c565-saveConnection/snapshot.json",
+      "sha256": "958ec8aab10af7cf2c8c08105ac9c6f8e6aea5abd9eeb2ab85bcae3c2080633e"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/grip520-c565-saveConnection/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/grip520-c565-saveConnection/script-diagnostics.json",
+      "sha256": "437993a6fce316245a83eac5cc29bd6cc9eaef4c96f29f07b1152a71fd78a80b"
+    },
+    "native": {
+      "path": ".runtime/factory-native/grip520-c565-saveConnection/scene.blend",
+      "sha256": "4bafc2fdbf7e9a206f0d083fa0af7308b830d8c727cecb7f04fea61b6bf8ef32"
+    }
+  },
+  "run_digest": "1fad531a0cddf31e638531a5bb9eb869156e59228286fc25744c31d66478b732",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual fresh save/reopen selected276snapshot matches frozen562source: identical field/mesh hash/material/string coverage and numeric residual<=1e-5. Reviewed-native prerequisite only, no new artistic/whole-scene-dependency qualification."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual fresh save/reopen selected276snapshot matches frozen562source: identical field/mesh hash/material/string coverage and numeric residual<=1e-5. Reviewed-native prerequisite only, no new artistic/whole-scene-dependency qualification."
+    },
+    "ownership455": {
+      "status": "PASS",
+      "observation": "Actual fresh save/reopen selected276snapshot matches frozen562source: identical field/mesh hash/material/string coverage and numeric residual<=1e-5. Reviewed-native prerequisite only, no new artistic/whole-scene-dependency qualification."
+    }
+  }
+}

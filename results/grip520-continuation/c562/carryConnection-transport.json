@@ -1,0 +1,66 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual25frame rigid carry: exact hand/bridge source coordinates, anchor hand zero drift, outside bone matrices zero drift; maximum hand transform residual4.28micrometres, shaft matrix<1e-6, no local open wrist edges. Final merged topology varies; no indexwise deformation comparison or artistic PASS.",
+  "comparison": "Technical transport only; actual artistic/AV checks remain separate.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/grip520-c562-carryConnection/snapshot.json",
+      "sha256": "958ec8aab10af7cf2c8c08105ac9c6f8e6aea5abd9eeb2ab85bcae3c2080633e"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/grip520-c562-carryConnection/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/grip520-c562-carryConnection/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/grip520-c562-carryConnection/scene.blend",
+      "sha256": "b2dfec99bc4cc60ee694c05b5102619878ec645589944369959714d31d49917d"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/grip520-c562-carryConnection/patch-evidence.json",
+      "sha256": "20eef7d51611d339822bc478e9e6f03ec2406b2fa3f30f0dd72401121ec363e1"
+    },
+    "carry_readback": {
+      "path": ".runtime/factory-native/grip520-c562-carryConnection/connection519-carry.json",
+      "sha256": "b22ebf8ff95bf21046ab456279131612632cf3cdce0cf0896884c3d869e26ac5"
+    }
+  },
+  "run_digest": "21e6a20765ac325113637178555348d18f9fccbda0352da2f871e7b0bc35ebd4",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual25frame rigid carry: exact hand/bridge source coordinates, anchor hand zero drift, outside bone matrices zero drift; maximum hand transform residual4.28micrometres, shaft matrix<1e-6, no local open wrist edges. Final merged topology varies; no indexwise deformation comparison or artistic PASS."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual25frame rigid carry: exact hand/bridge source coordinates, anchor hand zero drift, outside bone matrices zero drift; maximum hand transform residual4.28micrometres, shaft matrix<1e-6, no local open wrist edges. Final merged topology varies; no indexwise deformation comparison or artistic PASS."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual25frame rigid carry: exact hand/bridge source coordinates, anchor hand zero drift, outside bone matrices zero drift; maximum hand transform residual4.28micrometres, shaft matrix<1e-6, no local open wrist edges. Final merged topology varies; no indexwise deformation comparison or artistic PASS."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual25frame rigid carry: exact hand/bridge source coordinates, anchor hand zero drift, outside bone matrices zero drift; maximum hand transform residual4.28micrometres, shaft matrix<1e-6, no local open wrist edges. Final merged topology varies; no indexwise deformation comparison or artistic PASS."
+    },
+    "ownership455": {
+      "status": "PASS",
+      "observation": "Actual25frame rigid carry: exact hand/bridge source coordinates, anchor hand zero drift, outside bone matrices zero drift; maximum hand transform residual4.28micrometres, shaft matrix<1e-6, no local open wrist edges. Final merged topology varies; no indexwise deformation comparison or artistic PASS."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual25frame rigid carry: exact hand/bridge source coordinates, anchor hand zero drift, outside bone matrices zero drift; maximum hand transform residual4.28micrometres, shaft matrix<1e-6, no local open wrist edges. Final merged topology varies; no indexwise deformation comparison or artistic PASS."
+    },
+    "grasp_form475": {
+      "status": "NOT_TESTED",
+      "observation": "Actual25frame rigid carry: exact hand/bridge source coordinates, anchor hand zero drift, outside bone matrices zero drift; maximum hand transform residual4.28micrometres, shaft matrix<1e-6, no local open wrist edges. Final merged topology varies; no indexwise deformation comparison or artistic PASS."
+    }
+  }
+}

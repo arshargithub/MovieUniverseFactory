@@ -1,0 +1,11 @@
+# Checkpoint520 — same-film production, scoped connection evidence
+
+Production outcome remains trailer plus episodes1/2. Exact Pashtun253provisional pass, accepted Nihang rearing/camera/tail and static509grip/wrist remain protected. No final trailer release or whole-leader acceptance is newly earned. No remote push, upload, provider/model call or spend in519/520; current code/evidence is local only.
+
+519granted10connection cycles;520approved only task-specific dynamic cap67584→81920. Actual562carry has unchanged local hand/bridge source data, zero anchor hand drift and non-left-arm bone drift, maximum hand matrix-world residual4.28micrometres, shaft relationship<1e-6and zero local open wrist edges at all25frames. Intended/palm/back/overhead endpoint and anchor images were inspected. These are technical and fallible image observations; no qualified realistic-hand reviewer or Director AV acceptance exists.
+
+Five early reservations went to planning/admission faults, not artistic variants. One source diagnostic560found static visible hand/bridge, variable final-merge topology and isolated276support pose;562produced the first actual connected derivative. Do not count packet repairs or more hashes as visual quality progress. Keep the preserved failed plans for process analysis; prospectively preflight COMPLETE packets before reserving a new stage sequence.
+
+Current next package: missing reverse whole-arm and contiguous264..288playback from the exact frozen562native, with actual timebase and frame metadata; no constructor rerun. Exit is a clearly scoped connection proof with accepted local fist preserved, stable shaft enclosure, no new left wrist/cuff/arm defect and explicit pending human motion judgment. Full reference drop/hoist, flag cache, whole-leader appearance and source other-hand motion are outside this proof and cannot inherit acceptance. New pole input invalidates flag finish.
+
+Learning application: visible-owner readback changed the method; stable base topology was sampled before comparisons; exact human static approval was consumed without inventing an agent art receipt; per-frame seam/preservation checks preceded image inspection. Remaining visual-review limitations and source right-hand exposure are retained explicitly. No universal workflow/quality/token-saving claim from this one unit. Next substantive checkpoint530.
