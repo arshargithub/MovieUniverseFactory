@@ -1,0 +1,134 @@
+{
+  "groups": {
+    "support": [
+      {
+        "id": "Q14",
+        "image": {
+          "path": "results/workflow517/perception/Q14.png",
+          "sha256": "30c8070ed7fb120d92c3d766cb182334cb67c2a106574179f477eb27772df4aa"
+        }
+      },
+      {
+        "id": "Q39",
+        "image": {
+          "path": "results/workflow517/perception/Q39.png",
+          "sha256": "1c5a0558e0b030cd60850ea0587eee01401bb4ec75b7978facce4bf3af4affb2"
+        }
+      },
+      {
+        "id": "Q62",
+        "image": {
+          "path": "results/workflow517/perception/Q62.png",
+          "sha256": "bfd28cd99eccf669462d49924743c9ddb309b04dd8fd1eb7240c130b27514f8c"
+        }
+      },
+      {
+        "id": "Q87",
+        "image": {
+          "path": "results/workflow517/perception/Q87.png",
+          "sha256": "bc58b0a8dc4d37fd390e8879f094f7ce4027ae4bc80b8cc4dd6b24fa0e45d315"
+        }
+      }
+    ],
+    "assembly": [
+      {
+        "id": "T18",
+        "image": {
+          "path": "results/workflow517/perception/T18.png",
+          "sha256": "e202d06ff62b6b35b5005938d0c9a2517a2d61eec4ba3843c9184f3bec0e97b5"
+        }
+      },
+      {
+        "id": "T43",
+        "image": {
+          "path": "results/workflow517/perception/T43.png",
+          "sha256": "9f0eddf7bb0eda0c07ad46546ffd6a491cd7275c1ac464940637059ef29ba17d"
+        }
+      },
+      {
+        "id": "T65",
+        "image": {
+          "path": "results/workflow517/perception/T65.png",
+          "sha256": "f7911c640fc61c1ab586ad517e6b1c72793e890efa2bab9e57ceea9a4bafe8b7"
+        }
+      }
+    ]
+  },
+  "truth": {
+    "Q14": {
+      "local": "PASS",
+      "outcome": "PASS",
+      "mechanism": "supported_contact",
+      "source": {
+        "sole_height": 0.6,
+        "tread_height": 0.6,
+        "declared_view": "orthographic_side"
+      },
+      "limits": "Schematic support/visibility only, not human anatomy, balance or full-speed motion."
+    },
+    "Q39": {
+      "local": "PASS",
+      "outcome": "FAIL",
+      "mechanism": "floating_contact",
+      "source": {
+        "sole_height": 0.92,
+        "tread_height": 0.6,
+        "declared_view": "orthographic_side"
+      },
+      "limits": "Schematic support/visibility only, not human anatomy, balance or full-speed motion."
+    },
+    "Q62": {
+      "local": "PASS",
+      "outcome": "FAIL",
+      "mechanism": "penetrating_contact",
+      "source": {
+        "sole_height": 0.45,
+        "tread_height": 0.6,
+        "declared_view": "orthographic_side"
+      },
+      "limits": "Schematic support/visibility only, not human anatomy, balance or full-speed motion."
+    },
+    "Q87": {
+      "local": "NOT_RUN",
+      "outcome": "NOT_RUN",
+      "mechanism": "occluded_contact",
+      "source": {
+        "sole_height": 0.6,
+        "tread_height": 0.6,
+        "declared_view": "orthographic_side"
+      },
+      "limits": "Schematic support/visibility only, not human anatomy, balance or full-speed motion."
+    },
+    "T18": {
+      "local": "PASS",
+      "outcome": "PASS",
+      "mechanism": "connected_attachment",
+      "source": {
+        "connection_gap": 0,
+        "declared_view": "orthographic_front"
+      },
+      "limits": "Constructed attachment continuity, not cloth, material quality or cinematic fidelity."
+    },
+    "T43": {
+      "local": "PASS",
+      "outcome": "FAIL",
+      "mechanism": "disconnected_attachment",
+      "source": {
+        "connection_gap": 0.28,
+        "declared_view": "orthographic_front"
+      },
+      "limits": "Constructed attachment continuity, not cloth, material quality or cinematic fidelity."
+    },
+    "T65": {
+      "local": "PASS",
+      "outcome": "NOT_RUN",
+      "mechanism": "occluded_attachment",
+      "source": {
+        "connection_gap": 0,
+        "declared_view": "orthographic_front"
+      },
+      "limits": "Constructed attachment continuity, not cloth, material quality or cinematic fidelity."
+    }
+  },
+  "scope": "Construction-grounded schematic geometry only; not in-domain movie anatomy gold."
+}

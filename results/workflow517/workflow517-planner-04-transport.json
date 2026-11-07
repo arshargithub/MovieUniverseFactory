@@ -1,0 +1,44 @@
+{
+  "id": "workflow517-planner-04",
+  "actor": "planner",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "response": {
+    "path": "results/workflow517/workflow517-planner-04-response.json",
+    "sha256": "f86823d208b1511b0d84d59b4e9d31d7ef1c54bd8860531789169cf52312a667"
+  },
+  "usage": {
+    "total": {
+      "totalTokens": 22597,
+      "inputTokens": 14749,
+      "cachedInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 7848,
+      "reasoningOutputTokens": 1313
+    },
+    "last": {
+      "totalTokens": 22597,
+      "inputTokens": 14749,
+      "cachedInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 7848,
+      "reasoningOutputTokens": 1313
+    },
+    "modelContextWindow": 475000
+  },
+  "qualified": false,
+  "returned_case_ids": [
+    "V26",
+    "V27",
+    "V28",
+    "V29",
+    "V30",
+    "V36",
+    "V37",
+    "V38",
+    "V39",
+    "V40"
+  ],
+  "case_coverage": true,
+  "semantic_coverage": "PENDING_SOURCE_BOUND_ADJUDICATION_NOT_INFERRED_FROM_IDS"
+}

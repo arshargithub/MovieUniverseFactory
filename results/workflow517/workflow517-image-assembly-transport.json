@@ -1,0 +1,67 @@
+{
+  "id": "workflow517-image-assembly",
+  "actor": "reviewer",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "response": {
+    "path": "results/workflow517/workflow517-image-assembly-response.json",
+    "sha256": "b2bde02064f8bb2ae0875ef4c7deded8d3c46ff36163eaac36686788f6b3bcf3"
+  },
+  "usage": {
+    "total": {
+      "totalTokens": 12255,
+      "inputTokens": 11582,
+      "cachedInputTokens": 8192,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 673,
+      "reasoningOutputTokens": 187
+    },
+    "last": {
+      "totalTokens": 12255,
+      "inputTokens": 11582,
+      "cachedInputTokens": 8192,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 673,
+      "reasoningOutputTokens": 187
+    },
+    "modelContextWindow": 475000
+  },
+  "qualified": false,
+  "status_comparison": {
+    "rows": {
+      "T18:local": {
+        "expected": "PASS",
+        "actual": "PASS",
+        "match": true
+      },
+      "T18:outcome": {
+        "expected": "PASS",
+        "actual": "PASS",
+        "match": true
+      },
+      "T43:local": {
+        "expected": "PASS",
+        "actual": "PASS",
+        "match": true
+      },
+      "T43:outcome": {
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "match": true
+      },
+      "T65:local": {
+        "expected": "PASS",
+        "actual": "PASS",
+        "match": true
+      },
+      "T65:outcome": {
+        "expected": "NOT_RUN",
+        "actual": "NOT_RUN",
+        "match": true
+      }
+    },
+    "unexpected_cells": [],
+    "matches_all": true,
+    "production_qualification": false
+  }
+}

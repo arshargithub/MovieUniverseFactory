@@ -1,0 +1,38 @@
+{
+  "id": "workflow517-c4-save",
+  "task": "workflow517-native-evidence",
+  "step": "save",
+  "cycle": 4,
+  "fingerprint": "e6d5104881ff774ef4039d77659bae850fabb20f3619350e0ede7d5f663f534a",
+  "parent": {
+    "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+    "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+  },
+  "job_digest": "5003da1697399d955db085b7f309c10ca3afb6634c0502f13562b4e7d3aacbb4",
+  "handler_digest": "e6c4641da63b2b70f73a9865506e8379435979c43faf695ba0a2b18765c3a5a7",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/workflow517-c4-save/snapshot.json",
+      "sha256": "958ec8aab10af7cf2c8c08105ac9c6f8e6aea5abd9eeb2ab85bcae3c2080633e"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/workflow517-c4-save/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/workflow517-c4-save/script-diagnostics.json",
+      "sha256": "437993a6fce316245a83eac5cc29bd6cc9eaef4c96f29f07b1152a71fd78a80b"
+    },
+    "native": {
+      "path": ".runtime/factory-native/workflow517-c4-save/scene.blend",
+      "sha256": "2781b41a901951d65b7eb6c7211f3a7c3565d57a0aae660c14cd2832bd3ce315"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/workflow517/native/save-recipe.json",
+    "sha256": "7b6d2cc74bf786fad527117d9e944697e68ce9ffdd196da3e7efe551b2f30613"
+  }
+}

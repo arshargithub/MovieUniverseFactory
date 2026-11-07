@@ -1,0 +1,122 @@
+{
+  "source": {
+    "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+    "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+  },
+  "source_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 576,
+        "height": 1024,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "43.366667"
+      }
+    ]
+  },
+  "observed_frames": [
+    {
+      "frame": 450,
+      "elapsed_seconds": 15.0,
+      "role": "Timed still observation, not full-speed judgment"
+    },
+    {
+      "frame": 460,
+      "elapsed_seconds": 15.333333333333334,
+      "role": "Timed still observation, not full-speed judgment"
+    },
+    {
+      "frame": 471,
+      "elapsed_seconds": 15.7,
+      "role": "Timed still observation, not full-speed judgment"
+    },
+    {
+      "frame": 477,
+      "elapsed_seconds": 15.9,
+      "role": "Timed still observation, not full-speed judgment"
+    },
+    {
+      "frame": 483,
+      "elapsed_seconds": 16.1,
+      "role": "Timed still observation, not full-speed judgment"
+    },
+    {
+      "frame": 489,
+      "elapsed_seconds": 16.3,
+      "role": "Timed still observation, not full-speed judgment"
+    },
+    {
+      "frame": 495,
+      "elapsed_seconds": 16.5,
+      "role": "Timed still observation, not full-speed judgment"
+    },
+    {
+      "frame": 501,
+      "elapsed_seconds": 16.7,
+      "role": "Timed still observation, not full-speed judgment"
+    }
+  ],
+  "event_limits": {
+    "compact_carry": "Visible near-torso approximately upright carry; source468finding.",
+    "spear_ground_strike": "NOT_RUN: exact contact event is not established by this sparse sheet.",
+    "head_lowered": {
+      "frame": 489,
+      "seconds": 16.3
+    },
+    "head_rising": {
+      "frame": 495,
+      "seconds": 16.5
+    },
+    "forehooves_clear": {
+      "frame": 501,
+      "seconds": 16.7
+    }
+  },
+  "derivative_clock_audit": {
+    "source": {
+      "path": "results/spear471-side-drop/media/reference-opening-map.json",
+      "sha256": "4ee9ef828e5bc426fd62f559b3b09ec6187b58b76ad52787eca22ce4ead04ea1"
+    },
+    "output_fps": 30,
+    "rows": 168,
+    "distinct_source_frames": 56,
+    "source_span_seconds": 1.8333333333333333,
+    "output_span_seconds": 5.566666666666666,
+    "full_speed_clock_usable": false,
+    "reason": "The complete56-frame passage repeats three times, with source frame505resetting to450twice. This is a looped review excerpt, not3xslow motion. Global presentation indices cannot be used as a single original action clock.",
+    "historical_causality": "No historical animation cause established. Initial count-based slow-motion inference was wrong and was caught by the explicit frame-order check."
+  },
+  "candidate_motion": "NOT_RUN: accepted current hand is source-only static276; no new production motion under517.",
+  "temporal_review_contract": [
+    "Bind original source FPS/timebase and native source frames to elapsed seconds.",
+    "Keep lowering/strike separate from hoist; no global duration match or time-normalization.",
+    "Retain event uncertainty; do not guess occluded contact.",
+    "Compare phase-specific traces and transition images; full-speed fluidity/force stays Director313AV."
+  ],
+  "qualification": {
+    "reference_clock": "SOURCE_METADATA_VERIFIED",
+    "phase_mechanics": "NOT_RUN",
+    "full_speed_av": "PENDING_DIRECTOR",
+    "moving_contact": "NOT_RUN"
+  },
+  "machine_clock_check": {
+    "status": "FAIL",
+    "reason": "QUALIFICATION517_CLOCK_ORDER",
+    "source_frame_resets": [
+      {
+        "index": 56,
+        "from_frame": 505,
+        "to_frame": 450
+      },
+      {
+        "index": 112,
+        "from_frame": 505,
+        "to_frame": 450
+      }
+    ]
+  }
+}

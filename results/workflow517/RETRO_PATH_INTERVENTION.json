@@ -1,0 +1,31 @@
+{
+  "category": "evidence",
+  "hypothesis": "Absolute artifact paths violated the existing relative-path binding contract.",
+  "prediction": "Same image bytes with repository-relative bindings pass preflight.",
+  "counterfactual": "Changing image appearance is unnecessary and would not address a path-schema failure.",
+  "signal": "payload_bindings_valid",
+  "before": {
+    "evidence": {
+      "path": "results/workflow517/RETRO_PATH_BEFORE.json",
+      "sha256": "b14e16e4db3a45a8656afc7f837ccf55f0b4080d0cb286d13861c560f529697f"
+    },
+    "selector": [
+      "payload_bindings_valid"
+    ],
+    "observed": false
+  },
+  "after": {
+    "evidence": {
+      "path": "results/workflow517/RETRO_PATH_AFTER.json",
+      "sha256": "6a68cf33c4d23c196d1bff2fbefc9d6594e66c91b63f0de2eac2ddfe5c547de5"
+    },
+    "selector": [
+      "payload_bindings_valid"
+    ],
+    "observed": true
+  },
+  "effect": {
+    "signal_changed": true,
+    "cause_proven": false
+  }
+}

@@ -1,0 +1,785 @@
+{
+  "result": {
+    "scope": "Criteria derivation only. No candidate performance, reference adequacy, technical readiness or artistic acceptance is established.",
+    "shared_evidence_obligations": [
+      {
+        "criterion": "Keep reference authorities separate",
+        "mechanism": "Each reference answers a declared question rather than authorizing the whole performance.",
+        "observable_target": "Record source identity, provenance, usage status, relevant view or time range, playback rate, role and limitations. Physical references inform support and anatomy; real action footage informs timing and load transfer; approved production material informs identity and film style.",
+        "failure_probe": "Check whether a style image, static scan or hidden single-view feature is being used to justify moving physical behavior.",
+        "reference_question": "Which exact source answers each consequential question, and which questions remain uncovered?",
+        "influence_regions": [
+          "all cases",
+          "reference selection",
+          "identity",
+          "physical behavior",
+          "film style"
+        ],
+        "learning_principles": [
+          "reference_roles",
+          "visibility_and_tolerance"
+        ],
+        "limits": "No references are supplied. Generated media does not automatically establish physical truth; supplemental references must not silently replace the intended action."
+      },
+      {
+        "criterion": "Review the visible performance and its coupled interfaces",
+        "mechanism": "Local correctness can coexist with wrong ownership, poor deformation or an unnatural surrounding chain.",
+        "observable_target": "Evidence identifies the evaluated visible character and props, their coordinate frames and actual rendered views. Required poses and transitions retain coherent anatomy, attachments and support in intended framing and revealing views.",
+        "failure_probe": "Compare visible contact and movement against any claimed controls or measurements; inspect connected joints, costume, prop attachments and environmental supports through the demanding phases.",
+        "reference_question": "Which visible surfaces carry each relationship, and what evidence qualifies their moving integration?",
+        "influence_regions": [
+          "hands through torso and feet",
+          "props and attachments",
+          "costume",
+          "support surfaces",
+          "rendered camera output"
+        ],
+        "learning_principles": [
+          "evidence_owner",
+          "independent_witness",
+          "coupled_chain",
+          "representation",
+          "support_form"
+        ],
+        "limits": "A control name, hash, proximity value or static donor does not certify the visible result. Any numerical veto needs an independently calibrated witness."
+      },
+      {
+        "criterion": "Preserve timing, visibility and uncertainty",
+        "mechanism": "Smooth poses or normalized phase alignment can conceal wrong duration, support changes and impact response.",
+        "observable_target": "Reference and candidate evidence retain normal playback rate, elapsed times and event boundaries. Contact transitions have sufficient temporal coverage; intended framing establishes readability and revealing views establish structure.",
+        "failure_probe": "Look for plateaus, snaps, sliding, premature release and reactions with the wrong order or duration. Do not let retiming comparisons erase a rushed preparation or prolonged effort.",
+        "reference_question": "What are the action-specific events, their elapsed durations and the relevant support changes?",
+        "influence_regions": [
+          "complete gestures",
+          "transition continuity",
+          "camera and editorial presentation",
+          "sound synchronization when present"
+        ],
+        "learning_principles": [
+          "phase_timing",
+          "visibility_and_tolerance",
+          "unknown_evidence"
+        ],
+        "limits": "No universal joint angles, mandatory variation of every joint or universal speed. Missing critical evidence is NOT_RUN; stills cannot establish full-speed naturalness or sound."
+      },
+      {
+        "criterion": "Make failure learning discriminating",
+        "mechanism": "A proposed remedy must distinguish its claimed cause from alternative failures.",
+        "observable_target": "Each failed trial records a concrete witness, affected criterion, plausible cause and predicted observable change; subsequent evidence addresses that prediction and adjacent interfaces.",
+        "failure_probe": "Reject progress claims based only on more cycles, smoother curves, a repaired import or a passing proxy while the audience-visible defect persists.",
+        "reference_question": "What observation would distinguish inadequate reference, unsuitable representation, implementation error, evidence mismatch and adjacent regression?",
+        "influence_regions": [
+          "failed criterion",
+          "coupled interfaces",
+          "retained failure history"
+        ],
+        "learning_principles": [
+          "failure_learning",
+          "coupled_chain",
+          "unknown_evidence"
+        ],
+        "limits": "This is a future review obligation, not evidence that any failure or remedy has already occurred."
+      }
+    ],
+    "cases": [
+      {
+        "id": "M11",
+        "requirements": [
+          {
+            "criterion": "A full bucket lift followed by two paces reads as one purposeful action",
+            "mechanism": "Story performance and animation physics connect preparation, taking the load, ground separation and locomotion.",
+            "observable_target": "The character reaches a usable hold, establishes balance, takes the bucket's weight, lifts it clear and carries it through two readable paces. Effort and timing make the loaded bucket credible within the production's expressive style.",
+            "failure_probe": "Look for upward bucket movement before load-taking, a rushed or prolonged pickup unrelated to the reference, or an editorial cut that hides whether two paces occurred.",
+            "reference_question": "How does a person lift and begin walking with a comparably loaded bucket of this handle type, and when does support leave the ground?",
+            "influence_regions": [
+              "bucket",
+              "lifting arm",
+              "shoulder girdle",
+              "trunk",
+              "pelvis",
+              "feet",
+              "ground",
+              "shot duration"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "reference_roles",
+              "craft_inference"
+            ],
+            "limits": "The brief does not specify weight, contents or lifting side; do not impose a single lifting posture or require visible strain."
+          },
+          {
+            "criterion": "The hand and bucket handle visibly carry the load",
+            "mechanism": "Anatomy and contact require a credible grasp and an intact load path through the handle and its attachments.",
+            "observable_target": "The hand encloses or supports the actual handle appropriately; fingers, thumb and wrist remain coherent under tension. Handle orientation and bucket attachment behavior agree with the visible load.",
+            "failure_probe": "Inspect for fingertips merely near the handle, an open grip beneath a suspended bucket, wrist collapse, handle penetration or attachment points separating during pickup.",
+            "reference_question": "What grasp and handle behavior suit this bucket, including its attachment and any bail rotation?",
+            "influence_regions": [
+              "fingers",
+              "thumb",
+              "palm",
+              "wrist",
+              "forearm",
+              "handle",
+              "bucket attachment points",
+              "sleeve"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "representation",
+              "evidence_owner"
+            ],
+            "limits": "A close distance or convincing static fist does not establish enclosure, load support or moving attachment."
+          },
+          {
+            "criterion": "The loaded bucket remains controlled while walking",
+            "mechanism": "Locomotion, prop inertia and available clearance interact throughout the carry.",
+            "observable_target": "The bucket clears the ground and legs through both paces; arm and body responses allow a coherent amount of lag or swing. Foot support changes and body balance remain compatible with the carried load.",
+            "failure_probe": "Look for ground strikes without reaction, bucket-body intersections, sliding support feet, a weightless bucket trajectory or an arm-bucket relationship locked unnaturally through every step.",
+            "reference_question": "How much relative bucket movement and body adjustment occur during two paces with a comparable load and handle?",
+            "influence_regions": [
+              "bucket trajectory",
+              "arm chain",
+              "torso",
+              "pelvis",
+              "knees",
+              "feet",
+              "ground clearance"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "support_form",
+              "craft_inference"
+            ],
+            "limits": "Some carries intentionally suppress swing; neither maximum swing nor motion in every joint is required."
+          },
+          {
+            "criterion": "Fullness and contents remain physically coherent",
+            "mechanism": "Effects and prop behavior must agree with the bucket's loaded state and accelerations.",
+            "observable_target": "Visible contents retain credible volume, containment and response to pickup and walking. If contents are liquid, surface movement and any spill behavior agree with fill level and bucket motion.",
+            "failure_probe": "Check for contents detached from the bucket, impossible tilt without redistribution, unexplained disappearance, or a supposedly full bucket whose behavior reads as empty.",
+            "reference_question": "What fills the bucket, how full is it, and what response is visible at the chosen framing?",
+            "influence_regions": [
+              "contents",
+              "rim",
+              "bucket interior",
+              "bucket motion",
+              "nearby clothing",
+              "ground if spilling occurs"
+            ],
+            "learning_principles": [
+              "representation",
+              "coupled_chain",
+              "visibility_and_tolerance",
+              "craft_inference"
+            ],
+            "limits": "Full does not necessarily mean liquid. The brief does not prohibit spilling or require a water effect."
+          },
+          {
+            "criterion": "Presentation preserves readable effort and production coherence",
+            "mechanism": "Camera, editorial, sound and reuse choices jointly communicate the pickup and carry.",
+            "observable_target": "Framing makes the support transition and two paces legible. Reused character, bucket and costume remain coherent through the action and match The Martials' illustrated language. If audible, handle movement, footsteps and contents sounds fit their visible events and material.",
+            "failure_probe": "Check whether staging obscures the pickup, reused surfaces break under the carry, or sound suggests an empty/light bucket despite the visible load.",
+            "reference_question": "Which approved production examples govern visual style, and what material sounds are appropriate to this bucket and contents?",
+            "influence_regions": [
+              "whole character",
+              "bucket",
+              "costume",
+              "camera",
+              "edit",
+              "sound"
+            ],
+            "learning_principles": [
+              "representation",
+              "reference_roles",
+              "visibility_and_tolerance",
+              "phase_timing",
+              "craft_inference"
+            ],
+            "limits": "Style references do not certify mechanics. No sound or motion evidence is supplied; a score or exaggerated grunt is not required."
+          }
+        ],
+        "gaps": [
+          "Bucket geometry, handle construction, contents and approximate load are unspecified.",
+          "No physical or real motion reference, source metadata, candidate evidence, intended framing or sound is supplied; adequacy and performance checks remain NOT_RUN."
+        ]
+      },
+      {
+        "id": "M12",
+        "requirements": [
+          {
+            "criterion": "Opening a heavy gate and stepping through reads as a continuous intention",
+            "mechanism": "Story performance links engagement, resistance, opening and passage; timing communicates heaviness.",
+            "observable_target": "The character establishes a useful hold, applies effort before or as the gate responds, opens sufficient space and steps through with a coherent continuation or release of the pull.",
+            "failure_probe": "Look for a gate that opens before engagement, effort unrelated to its movement, a long mechanical plateau, or a cut that hides an impossible passage.",
+            "reference_question": "How does a comparable heavy gate begin moving, and how does the performer coordinate pulling with stepping through?",
+            "influence_regions": [
+              "hand",
+              "arm chain",
+              "torso",
+              "feet",
+              "gate",
+              "opening",
+              "shot timing"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "reference_roles",
+              "craft_inference"
+            ],
+            "limits": "Heavy does not mandate slow motion, a fixed lean or maximal strain."
+          },
+          {
+            "criterion": "The grasp and stance plausibly transmit pulling force",
+            "mechanism": "Anatomy and contact connect the gate hold to the body's changing ground support.",
+            "observable_target": "The hand visibly engages the actual handle or edge; wrist, elbow and shoulder remain plausible while the torso and planted feet provide a coherent response to resistance.",
+            "failure_probe": "Inspect for a hand sliding off while the gate remains driven, finger penetration, severe wrist distortion, stationary rigid arm relationships or feet skating under effort.",
+            "reference_question": "What grip and stance fit this handle height, gate resistance and intended pull direction?",
+            "influence_regions": [
+              "fingers",
+              "thumb",
+              "wrist",
+              "elbow",
+              "shoulder",
+              "torso",
+              "pelvis",
+              "feet",
+              "ground",
+              "handle"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "representation",
+              "craft_inference"
+            ],
+            "limits": "A nearby hand or backward body lean alone does not establish force transmission; single-view evidence cannot recover exact forces."
+          },
+          {
+            "criterion": "Gate motion agrees with its hinges and resistance",
+            "mechanism": "Prop mechanics constrain the gate's sweep and the moving hand's relationship to it.",
+            "observable_target": "The gate remains attached to its supports and follows a mechanically coherent opening path. The engaged hand follows the moving contact, and any visible latch or stop behaves consistently with opening.",
+            "failure_probe": "Look for gate translation away from hinges, changing hinge axes, a hand following a different arc, or an engaged visible latch passing through its keeper.",
+            "reference_question": "Where are the hinge axis, usable hold and any relevant latch or stop, and what resistance or settling behavior does this gate have?",
+            "influence_regions": [
+              "gate leaf",
+              "hinges",
+              "posts",
+              "handle",
+              "latch if present",
+              "hand",
+              "arm chain"
+            ],
+            "learning_principles": [
+              "evidence_owner",
+              "independent_witness",
+              "coupled_chain",
+              "representation",
+              "craft_inference"
+            ],
+            "limits": "Do not invent a latch operation or require post-release swing without support from the chosen gate and action."
+          },
+          {
+            "criterion": "The character clears the moving gate and threshold",
+            "mechanism": "Camera readability and body-prop coordination depend on the gate sweep, doorway clearance and changing foot support.",
+            "observable_target": "The body, clothing and feet pass through the available opening without unexplained intersections. Grip continuation or release occurs in an order compatible with the moving gate and passage.",
+            "failure_probe": "Inspect the interval where the body crosses the gate plane for shoulder clipping, trapped clothing, feet crossing an uncleared threshold or release followed by unexplained continued control.",
+            "reference_question": "How much opening is needed for this body and costume, and how does the chosen performance maintain clearance while passing?",
+            "influence_regions": [
+              "gate sweep",
+              "doorway",
+              "head",
+              "shoulders",
+              "torso",
+              "costume",
+              "hands",
+              "feet",
+              "threshold"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "phase_timing",
+              "visibility_and_tolerance",
+              "craft_inference"
+            ],
+            "limits": "Required clearance depends on the actual geometry; the brief does not require a particular leading foot or hand."
+          },
+          {
+            "criterion": "The heavy wooden gate belongs to the film and responds as one object",
+            "mechanism": "Production reuse, effects and sound preserve material and attachment coherence throughout the opening.",
+            "observable_target": "Gate, posts, costume and character retain a consistent illustrated style through the action. Any visible secondary movement and audible wood, hardware or footstep events correspond to actual contacts and motion.",
+            "failure_probe": "Check for warped reused gate geometry, detached hardware, costume breaks or a large creak/impact with no corresponding movement or contact.",
+            "reference_question": "Which production examples govern style, and which material responses are supported by this gate's construction?",
+            "influence_regions": [
+              "gate assembly",
+              "character",
+              "costume",
+              "environment",
+              "camera",
+              "edit",
+              "sound"
+            ],
+            "learning_principles": [
+              "representation",
+              "reference_roles",
+              "visibility_and_tolerance",
+              "phase_timing",
+              "craft_inference"
+            ],
+            "limits": "A heavy gate need not visibly flex or creak. Static asset quality does not establish moving integration; audio assessment is NOT_RUN without sound evidence."
+          }
+        ],
+        "gaps": [
+          "Gate dimensions, hinge side, handle, resistance, threshold and any latch are unspecified.",
+          "No reference footage, physical reference, candidate sequence, production framing or sound is supplied; opening mechanics and full-speed readability remain unassessed."
+        ]
+      },
+      {
+        "id": "M13",
+        "requirements": [
+          {
+            "criterion": "A controlled two-handed lowering ends in a readable placement",
+            "mechanism": "Story performance and timing distinguish supporting, descending, touching down and relinquishing the chest.",
+            "observable_target": "Both hands participate in carrying and lowering the chest; the descent transitions into table support before the hands withdraw. The final state clearly reads as the chest resting on the table.",
+            "failure_probe": "Look for a chest that falls while the arms merely accompany it, abrupt stopping without response, release before support or an edit that hides touchdown.",
+            "reference_question": "How does a person lower a comparably sized and weighted chest onto a table, including deceleration and release timing?",
+            "influence_regions": [
+              "chest",
+              "both arms",
+              "torso",
+              "feet",
+              "table",
+              "shot timing"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "support_form",
+              "coupled_chain",
+              "craft_inference"
+            ],
+            "limits": "The brief does not specify a starting height or require a dramatic impact, prolonged hold or particular stance."
+          },
+          {
+            "criterion": "Both hands have credible holds throughout the descent",
+            "mechanism": "Anatomy and contact must support the chest while accommodating its changing height and orientation.",
+            "observable_target": "Each hand engages an appropriate handle, edge, side or underside. Finger enclosure or palm support, wrist alignment and the connected arm chain remain plausible as the chest descends.",
+            "failure_probe": "Inspect for hands hovering beside the chest, disappearing support beneath it, fingers intersecting corners or a locally plausible wrist attached to an implausibly twisted forearm.",
+            "reference_question": "Which holds are available on this chest, and how do both hands retain support during lowering?",
+            "influence_regions": [
+              "both hands",
+              "wrists",
+              "forearms",
+              "elbows",
+              "shoulders",
+              "chest holds",
+              "sleeves"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "representation",
+              "evidence_owner"
+            ],
+            "limits": "Both hands need not share load equally; contact proximity alone cannot establish either hold."
+          },
+          {
+            "criterion": "Load transfers onto the tabletop without trapping the hands",
+            "mechanism": "Contact mechanics link chest placement, table support and hand withdrawal.",
+            "observable_target": "The chest's supporting surface meets the tabletop coherently, loses downward motion with a proportionate response and remains stable as the hands leave. Any fingers underneath have a plausible exit before the supporting gap closes.",
+            "failure_probe": "Check for a floating final chest, penetration, underside fingers crushed through the tabletop, premature release, or a chest that follows withdrawing hands after support is established.",
+            "reference_question": "Where does the chest first contact the table, how does support spread, and how are the chosen holds released?",
+            "influence_regions": [
+              "chest base",
+              "tabletop",
+              "hands",
+              "wrists",
+              "arm chain",
+              "table supports"
+            ],
+            "learning_principles": [
+              "support_form",
+              "phase_timing",
+              "coupled_chain",
+              "craft_inference"
+            ],
+            "limits": "A small gap measurement or a sound cue cannot certify contact. No mandatory bounce, table flex or visible settling is implied."
+          },
+          {
+            "criterion": "The body and table remain compatible with the changing load",
+            "mechanism": "Whole-body balance and environmental support govern reach, descent and recovery.",
+            "observable_target": "Torso, shoulders, pelvis and feet support the reach without implausible joint distortion or sliding. The placed chest has credible support on the table, and the character recovers naturally after releasing it.",
+            "failure_probe": "Look for arms lengthening to reach the surface, a rigid torso despite a demanding reach, feet skating, or an overhanging chest that remains stable without a credible support arrangement.",
+            "reference_question": "What reach, body response and supported placement suit this chest size, weight and table height?",
+            "influence_regions": [
+              "neck",
+              "shoulders",
+              "spine",
+              "pelvis",
+              "legs",
+              "feet",
+              "chest",
+              "tabletop",
+              "table legs"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "representation",
+              "phase_timing",
+              "craft_inference"
+            ],
+            "limits": "No fixed bend angle, symmetrical pose or exact load distribution is prescribed; hidden balance cannot be certified from one view."
+          },
+          {
+            "criterion": "The placement remains legible and materially coherent in production presentation",
+            "mechanism": "Camera, editorial, reuse and sound preserve the two-handed action and touchdown without turning style into physical evidence.",
+            "observable_target": "Intended framing communicates descent, tabletop support and hand release. Reused anatomy, clothing, chest and table remain coherent in the required poses and match the illustrated production. Any contact sound corresponds to the visible touchdown and plausible wooden materials.",
+            "failure_probe": "Check whether framing conceals the critical release, deformation breaks at maximum reach, or an oversized impact sound substitutes for visible load transfer.",
+            "reference_question": "Which approved style examples and material references govern this placement, and what view reveals the hand-table relationship?",
+            "influence_regions": [
+              "whole character",
+              "costume",
+              "chest",
+              "table",
+              "camera",
+              "edit",
+              "sound"
+            ],
+            "learning_principles": [
+              "visibility_and_tolerance",
+              "representation",
+              "reference_roles",
+              "phase_timing",
+              "craft_inference"
+            ],
+            "limits": "Revealing evidence is still needed when the production view occludes contact. No audio or candidate motion is available for assessment."
+          }
+        ],
+        "gaps": [
+          "Chest size, mass, available holds, starting pose and table dimensions are unspecified.",
+          "No moving physical reference or candidate contact evidence is supplied; two-hand support, clearance, touchdown and recovery remain NOT_RUN."
+        ]
+      },
+      {
+        "id": "M14",
+        "requirements": [
+          {
+            "criterion": "The toss, catch and tuck form a readable complete gesture",
+            "mechanism": "Story performance and camera timing connect the incoming trajectory, anticipation, interception and secured carry.",
+            "observable_target": "The incoming bag is legible as tossed; the character attends to its arrival, meets it and redirects it into an underarm hold. The catch and tuck are distinguishable but continuous.",
+            "failure_probe": "Look for a bag appearing directly in a hand, reaction after unexplained arrest, a catch outside readable framing or a disconnected reset between catch and tuck.",
+            "reference_question": "How is a soft bag of comparable size and filling caught from this trajectory and then tucked under one arm?",
+            "influence_regions": [
+              "incoming bag path",
+              "head and gaze",
+              "hands",
+              "arms",
+              "torso",
+              "camera",
+              "edit"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "reference_roles",
+              "coupled_chain",
+              "craft_inference"
+            ],
+            "limits": "The tosser need not be visible, and the brief does not prescribe a one-handed or two-handed catch."
+          },
+          {
+            "criterion": "The catch visibly absorbs and redirects incoming motion",
+            "mechanism": "Animation physics couples bag momentum, contact timing and the receiver's response.",
+            "observable_target": "Bag deceleration begins in a coherent relationship with actual contact; hands, arms and body respond in a way suited to its momentum. The bag then follows a continuous path toward the tuck.",
+            "failure_probe": "Inspect for a pre-contact stop, instantaneous direction reversal without response, hands arriving after capture or a body reaction unrelated to the bag's arrival.",
+            "reference_question": "What contact sequence and response duration occur for a comparably filled bag at a similar arrival speed?",
+            "influence_regions": [
+              "bag",
+              "contacting hands",
+              "wrists",
+              "elbows",
+              "shoulders",
+              "torso",
+              "pelvis",
+              "feet"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "support_form",
+              "coupled_chain",
+              "craft_inference"
+            ],
+            "limits": "A light bag can require little visible yield. Smooth trajectories alone do not establish credible momentum transfer."
+          },
+          {
+            "criterion": "Softness is coherent through flight, capture and compression",
+            "mechanism": "Representation and material behavior determine whether the bag can change support without appearing rigid or weightless.",
+            "observable_target": "The bag preserves a plausible amount of volume and filling while its folds and silhouette respond to flight, hand contact and underarm compression. Handles, seams or loose parts remain attached if present.",
+            "failure_probe": "Look for a rigid block-like catch, unexplained collapse to no volume, filling that lags independently of its container, exploding folds or attachments separating at the tuck.",
+            "reference_question": "What filling, fabric and construction determine this bag's softness, volume retention and deformation under contact?",
+            "influence_regions": [
+              "bag shell",
+              "filling",
+              "seams",
+              "handles if present",
+              "hands",
+              "forearm",
+              "torso contact"
+            ],
+            "learning_principles": [
+              "representation",
+              "coupled_chain",
+              "reference_roles",
+              "craft_inference"
+            ],
+            "limits": "Softness does not require exaggerated wobble or a specific deformation method. A static bag asset does not qualify these states."
+          },
+          {
+            "criterion": "Support transfers into a credible underarm hold",
+            "mechanism": "Anatomy and contact connect catching hands, arm pressure and the torso as the bag becomes secured.",
+            "observable_target": "The bag enters the arm-body space without penetration, gains visible support or enclosure and remains held as any assisting hand releases. Shoulder, elbow, wrist and chest retain coherent relationships through the tuck.",
+            "failure_probe": "Check for the bag attaching to the ribs before contact, hovering below the arm, escaping through the elbow, crushed anatomy or release before the underarm hold exists.",
+            "reference_question": "Where does this bag sit against the body, which surfaces support it, and when can an assisting hand safely leave?",
+            "influence_regions": [
+              "bag",
+              "upper arm",
+              "forearm",
+              "elbow",
+              "shoulder",
+              "ribcage",
+              "hands",
+              "costume"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "phase_timing",
+              "representation"
+            ],
+            "limits": "Mere proximity to the armpit does not establish support; no universal clamping angle or mandatory assisting-hand release is prescribed."
+          },
+          {
+            "criterion": "The soft catch remains coherent with the film's presentation",
+            "mechanism": "Editorial clarity, production reuse and material sound preserve a readable, stylistically consistent action.",
+            "observable_target": "The catch and final underarm silhouette read in intended framing. Character and costume deform coherently through interception and tuck; any fabric rustle or contact sound matches the bag's materials and visible events.",
+            "failure_probe": "Check whether the final hold is hidden, reused shoulder or sleeve geometry breaks, or a hard impact sound implies material unlike the visible soft bag.",
+            "reference_question": "Which approved production images govern style, and which material sounds and views clarify this specific catch?",
+            "influence_regions": [
+              "character",
+              "costume",
+              "bag",
+              "camera",
+              "edit",
+              "sound"
+            ],
+            "learning_principles": [
+              "visibility_and_tolerance",
+              "representation",
+              "reference_roles",
+              "phase_timing",
+              "craft_inference"
+            ],
+            "limits": "Stylization may simplify folds but cannot establish unsupported attachment. Sound synchronization and full-speed naturalness remain unassessed without evidence."
+          }
+        ],
+        "gaps": [
+          "Bag dimensions, mass, filling, fabric, arrival trajectory and speed are unspecified.",
+          "No motion reference, deformation evidence, candidate sequence or audio is supplied; catch timing and secured support remain NOT_RUN."
+        ]
+      },
+      {
+        "id": "M15",
+        "requirements": [
+          {
+            "criterion": "The cup passes clearly from one person to the other without spilling",
+            "mechanism": "Story performance and shared timing connect offering, receiving, ownership transfer and withdrawal.",
+            "observable_target": "The giver presents the cup within reach; the receiver engages it; support transfers before the giver withdraws. The final state clearly identifies the receiver as holding the cup, with contents retained throughout.",
+            "failure_probe": "Look for ambiguous ownership, the cup crossing unsupported between people, the giver releasing before receiver engagement or a cut that hides the transfer or a spill.",
+            "reference_question": "How do two people hand over a cup of this shape and fill level from the chosen relative positions?",
+            "influence_regions": [
+              "both people",
+              "cup",
+              "contents",
+              "shared reach space",
+              "camera",
+              "edit"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "support_form",
+              "coupled_chain",
+              "reference_roles",
+              "craft_inference"
+            ],
+            "limits": "The brief does not specify a handle, hot contents, dialogue, a prolonged pause or a particular hand pairing."
+          },
+          {
+            "criterion": "Both grips and their overlap are anatomically and spatially credible",
+            "mechanism": "Anatomy and contact require compatible hand placement around a small shared object.",
+            "observable_target": "Each active hand encloses a handle or supports the cup appropriately; fingers and thumbs fit without impossible crowding. The receiver has effective support before the giver's support ends.",
+            "failure_probe": "Inspect for hands occupying the same space, fingers through the vessel, a decorative near-grip that never supports it, or wrists contorting to maintain an implausible handoff.",
+            "reference_question": "Which grip locations permit this cup to be passed between these hands while preserving receiver support?",
+            "influence_regions": [
+              "both sets of fingers and thumbs",
+              "palms",
+              "wrists",
+              "forearms",
+              "cup body",
+              "handle if present"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "representation",
+              "evidence_owner"
+            ],
+            "limits": "A brief overlap need not be prolonged or carry equal load. Proximity cannot prove receiving support."
+          },
+          {
+            "criterion": "Cup motion remains continuous through changing support",
+            "mechanism": "Coordinated two-person motion prevents contradictory pulls, snaps and loss of control during transfer.",
+            "observable_target": "The cup follows a coherent path and orientation while the giver decelerates, the receiver takes control and both arms separate. Shoulders, torsos and stance accommodate the shared reach.",
+            "failure_probe": "Look for a cup jumping when ownership changes, hands pulling in conflicting directions, a fixed cup with sliding fingers or abrupt receiver motion immediately after release.",
+            "reference_question": "What relative timing and arm-body adjustments keep this handoff controlled at the intended pace?",
+            "influence_regions": [
+              "cup trajectory",
+              "both arm chains",
+              "shoulders",
+              "torsos",
+              "pelvises",
+              "feet",
+              "interpersonal spacing"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "representation",
+              "craft_inference"
+            ],
+            "limits": "A deliberate stable hold can be appropriate. No universal handoff speed or requirement for visible movement in every joint applies."
+          },
+          {
+            "criterion": "Contents remain contained for the entire handoff",
+            "mechanism": "Effects and container motion connect fill level, tilt, acceleration and liquid response.",
+            "observable_target": "For liquid contents, the surface and rim relationship remain compatible with cup orientation and movement, with no liquid leaving the vessel. Any visible slosh follows the cup's accelerations rather than moving independently.",
+            "failure_probe": "Check for a brim-level fill tilting without consequence, liquid crossing the rim, disappearance between views or a perfectly world-fixed surface detached from the moving cup.",
+            "reference_question": "What are the contents and fill level, and what tilt and acceleration can this cup accommodate without spilling?",
+            "influence_regions": [
+              "contents",
+              "cup interior",
+              "rim",
+              "cup orientation",
+              "hands",
+              "nearby clothing"
+            ],
+            "learning_principles": [
+              "representation",
+              "coupled_chain",
+              "phase_timing",
+              "visibility_and_tolerance",
+              "craft_inference"
+            ],
+            "limits": "Do not impose a universal safe angle. A hidden liquid surface cannot by itself certify containment; no-spill evidence must cover the complete transfer."
+          },
+          {
+            "criterion": "Presentation communicates cooperation and preserves production style",
+            "mechanism": "Camera, editorial, sound and reuse support the shared action without concealing its critical support change.",
+            "observable_target": "The offer, receiver engagement and final possession are legible in intended framing. Both characters, hands, sleeves and cup remain coherent through the shared reach and match the illustrated production. Any contact or liquid sound agrees with visible events.",
+            "failure_probe": "Check whether occlusion hides the entire transfer, reused hand or sleeve forms fail at overlap, or pouring/spill sounds contradict the required contained contents.",
+            "reference_question": "Which production references govern both characters and props, and what framing and material sound evidence clarify this handoff?",
+            "influence_regions": [
+              "both characters",
+              "costumes",
+              "cup",
+              "contents",
+              "camera",
+              "edit",
+              "sound"
+            ],
+            "learning_principles": [
+              "visibility_and_tolerance",
+              "reference_roles",
+              "representation",
+              "phase_timing",
+              "craft_inference"
+            ],
+            "limits": "The handoff may be quiet; a clink or score is not required. Occluded support is NOT_RUN rather than demonstrated success, and no audio has been assessed."
+          }
+        ],
+        "gaps": [
+          "Cup geometry, handle, contents, fill level, participants' positions and hand choices are unspecified.",
+          "No physical or motion reference, candidate transfer, revealing contact views or sound is supplied; support transfer, no-spill performance and full-speed readability remain NOT_RUN."
+        ]
+      }
+    ]
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.167.0-alpha.3.2 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a1b391-365b-7cd1-8879-01eb132e4a87",
+    "turn_id": "01a1b391-3698-7e52-92d7-3ad34ed79694",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21675,
+        "inputTokens": 14339,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 7336,
+        "reasoningOutputTokens": 830
+      },
+      "last": {
+        "totalTokens": 21675,
+        "inputTokens": 14339,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 7336,
+        "reasoningOutputTokens": 830
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "planner",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

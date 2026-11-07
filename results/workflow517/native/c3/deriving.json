@@ -1,0 +1,385 @@
+{
+  "input_digest": "2dcbbda16238b07fd23cecada0b14a40afbf8f1d1115d529b83a8a7230c5491e",
+  "outcome": "complete",
+  "artifact": {
+    "requirements": [
+      {
+        "criterion": "Accepted source bytes stay unchanged; disposable save/reopen preserves evaluated baseline.",
+        "director_av": false,
+        "id": "preservation",
+        "modes": [
+          "technical"
+        ]
+      },
+      {
+        "criterion": "Read actual visible fist, wrist bridge, body, shaft and arm bones at frame276 in declared512px EEVEE view.",
+        "director_av": false,
+        "id": "ownership",
+        "modes": [
+          "technical"
+        ]
+      },
+      {
+        "criterion": "Transient upper-arm perturbation exports changed and unchanged owners, then restores evaluated baseline; no moving grip claim.",
+        "director_av": false,
+        "id": "coupling",
+        "modes": [
+          "technical"
+        ]
+      }
+    ],
+    "beats": [
+      {
+        "audience_read": "Infrastructure evidence only; no production-media readiness claim.",
+        "framing": "Exact static276 diagnostic palmar512square EEVEE; actual camera/readback exported.",
+        "id": "producer",
+        "lenses": {
+          "anatomy_contact": {
+            "applies": true,
+            "requirements": [
+              "ownership",
+              "coupling"
+            ],
+            "why": "Surface owner \u2260 rig bone; no art judgment."
+          },
+          "animation_physics": {
+            "applies": true,
+            "requirements": [
+              "coupling"
+            ],
+            "why": "Restored coupling probe; not motion."
+          },
+          "camera_editorial": {
+            "applies": true,
+            "requirements": [
+              "ownership"
+            ],
+            "why": "Actual view, engine and visible owner."
+          },
+          "effects_environment": {
+            "applies": false,
+            "requirements": [],
+            "why": "No FX/environment change."
+          },
+          "production_reuse": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "ownership",
+              "coupling"
+            ],
+            "why": "Preserve source and provenance."
+          },
+          "sound_music": {
+            "applies": false,
+            "requirements": [],
+            "why": "No audio."
+          },
+          "story_performance": {
+            "applies": false,
+            "requirements": [],
+            "why": "No performance change."
+          }
+        }
+      }
+    ],
+    "derivations": {
+      "coupling": {
+        "beats": [
+          "producer"
+        ],
+        "lenses": [
+          "production_reuse",
+          "animation_physics",
+          "anatomy_contact"
+        ],
+        "derivation": "Transient upper-arm perturbation exports changed and unchanged owners, then restores evaluated baseline; no moving grip claim.",
+        "origin": "craft_inference",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_source"
+        ]
+      },
+      "ownership": {
+        "beats": [
+          "producer"
+        ],
+        "lenses": [
+          "production_reuse",
+          "camera_editorial",
+          "anatomy_contact"
+        ],
+        "derivation": "Read actual visible fist, wrist bridge, body, shaft and arm bones at frame276 in declared512px EEVEE view.",
+        "origin": "craft_inference",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_source"
+        ]
+      },
+      "preservation": {
+        "beats": [
+          "producer"
+        ],
+        "lenses": [
+          "production_reuse"
+        ],
+        "derivation": "Accepted source bytes stay unchanged; disposable save/reopen preserves evaluated baseline.",
+        "origin": "craft_inference",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_source"
+        ]
+      }
+    },
+    "context_mapping": {
+      "direction": {
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ],
+        "reason": "517items1\u20138 only;9excluded."
+      },
+      "learnings": {
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ],
+        "reason": "Static acceptance \u2260 moving proof."
+      },
+      "film_language": {
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ],
+        "reason": "No look/style changes."
+      },
+      "director_preferences": {
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ],
+        "reason": "Small causal proof; keep failures."
+      },
+      "references": {
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ],
+        "reason": "Exact276source only."
+      },
+      "controls": {
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ],
+        "reason": "Preserve556/561history and stops."
+      },
+      "constraints": {
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ],
+        "reason": "Canonical Bridge; no art promotion."
+      }
+    },
+    "knowledge_mapping": {
+      "anticipation": {
+        "reason": "Test stale bones/wrong visible owner.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "au_reuse": {
+        "reason": "Not backup/portable-asset proof.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "au_review": {
+        "reason": "Evidence correctness \u2260 artistic judgment.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "au_surface": {
+        "reason": "Surface and lighting preserved.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "authority": {
+        "reason": "517infrastructure only; no9art.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "cache_safety": {
+        "reason": "One worker; no cache/script/settings edit.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "current_state": {
+        "reason": "Preserve556/561and all stops.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "economics": {
+        "reason": "One worker; actual job time; no savings claim.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "look": {
+        "reason": "No style or material edits.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "render_profile": {
+        "reason": "512EEVEEdiagnostic \u2260 Metal finishing.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "retrieval": {
+        "reason": "Read pilot and original source scope.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "reuse_envelope": {
+        "reason": "Reuse556; no rebuilding.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "stopping": {
+        "reason": "One technical trial; no art renewal.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "strategy": {
+        "reason": "Save \u2192 reopen \u2192 restored probe.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "versioning": {
+        "reason": "Hash source, handler, recipes, outputs.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      },
+      "visual_gate": {
+        "reason": "PNG is technical, not anatomy acceptance.",
+        "requirements": [
+          "preservation",
+          "ownership",
+          "coupling"
+        ]
+      }
+    },
+    "reference_readiness": {
+      "decisions": {
+        "native_owner": {
+          "decision": "reuse_existing",
+          "reason": "The native source, not inferred finger bones, governs ownership.",
+          "references": [
+            {
+              "coverage": {
+                "baseline": "Actual evaluated source controls.",
+                "perturbed": "Actual evaluated source controls.",
+                "restored": "Actual evaluated source controls."
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+                  "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+                }
+              ],
+              "excluded_authority": "No moving contact, anatomical judgment, upper-arm acceptance or artistic qualification.",
+              "governs": "Exact geometry/state identity, not future animation.",
+              "id": "accepted_source",
+              "observation": "Source has a frame276 source-only fist marker; read visible donor separately from underlying body.",
+              "origin": "accepted_asset",
+              "provenance": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Owner, frame, rig, handler or camera changes.",
+          "status": "sufficient"
+        }
+      },
+      "scope": {
+        "id": "workflow517-native-evidence",
+        "kind": "production",
+        "needs": [
+          {
+            "coverage": [
+              "baseline",
+              "perturbed",
+              "restored"
+            ],
+            "critical": true,
+            "id": "native_owner",
+            "purpose": "technical_validation",
+            "question": "Which actual visible objects follow the declared arm controls?"
+          }
+        ],
+        "version": 1
+      },
+      "version": 1
+    },
+    "reference_mapping": {
+      "coupling": [
+        "native_owner"
+      ],
+      "ownership": [
+        "native_owner"
+      ],
+      "preservation": [
+        "native_owner"
+      ]
+    }
+  }
+}

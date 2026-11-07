@@ -1,0 +1,132 @@
+{
+  "inference_calls": [
+    {
+      "id": "workflow517-planner-01",
+      "elapsed_seconds": 227.7586981250206,
+      "response": {
+        "path": "results/workflow517/workflow517-planner-01-response.json",
+        "sha256": "d954284a36d866ea9804c912eec644d5f8209b487dec8cf31b3092c88901918b"
+      }
+    },
+    {
+      "id": "workflow517-planner-02",
+      "elapsed_seconds": 146.14605616603512,
+      "response": {
+        "path": "results/workflow517/workflow517-planner-02-response.json",
+        "sha256": "d4cc95399686a547b2ec430c0c349ee72b3beee7885b644a25a5e9eabc71cb3d"
+      }
+    },
+    {
+      "id": "workflow517-planner-03",
+      "elapsed_seconds": 214.69342725002207,
+      "response": {
+        "path": "results/workflow517/workflow517-planner-03-response.json",
+        "sha256": "f2fd959c3440e8e1000f470bcd9c863c068ef6b7f756f73a4f33f95bf153449d"
+      }
+    },
+    {
+      "id": "workflow517-planner-04",
+      "elapsed_seconds": 165.82633379200706,
+      "response": {
+        "path": "results/workflow517/workflow517-planner-04-response.json",
+        "sha256": "f86823d208b1511b0d84d59b4e9d31d7ef1c54bd8860531789169cf52312a667"
+      }
+    },
+    {
+      "id": "workflow517-planner-05",
+      "elapsed_seconds": 107.73833937500603,
+      "response": {
+        "path": "results/workflow517/workflow517-planner-05-response.json",
+        "sha256": "ddca64e91744e89db8ad3f3a6609214639270f0c69193821c98efc5ef958828a"
+      }
+    },
+    {
+      "id": "workflow517-planner-06",
+      "elapsed_seconds": 160.81020716700004,
+      "response": {
+        "path": "results/workflow517/workflow517-planner-06-response.json",
+        "sha256": "67455f8b22bae58194cac5521e6efda50f8e6c97c9b0db58cb98ec42bfabcd9e"
+      }
+    },
+    {
+      "id": "workflow517-image-support",
+      "elapsed_seconds": 17.602923124970403,
+      "response": {
+        "path": "results/workflow517/workflow517-image-support-response.json",
+        "sha256": "69eda83f07db0d5ea54a6cb757e6b01adc82b10bfb5fba9abcb04214d9c96a0e"
+      }
+    },
+    {
+      "id": "workflow517-image-assembly",
+      "elapsed_seconds": 13.076554625004064,
+      "response": {
+        "path": "results/workflow517/workflow517-image-assembly-response.json",
+        "sha256": "b2bde02064f8bb2ae0875ef4c7deded8d3c46ff36163eaac36686788f6b3bcf3"
+      }
+    }
+  ],
+  "native_workers": [
+    {
+      "worker": {
+        "path": ".runtime/factory-native/workflow517-c2-probe/worker-status.json",
+        "sha256": "172c57314616037b45dc7fa191e4de0347bb153054f01fae1471b1df1e8a6c7b"
+      },
+      "ok": false,
+      "worker_seconds": 13.53220420802245
+    },
+    {
+      "worker": {
+        "path": ".runtime/factory-native/workflow517-c2-save/worker-status.json",
+        "sha256": "3113cb93dfeaf37b03113a92a0bbc4c791d0c2926adf9b86ff94702058ed5876"
+      },
+      "ok": true,
+      "worker_seconds": 2.6841407920001075
+    },
+    {
+      "worker": {
+        "path": ".runtime/factory-native/workflow517-c3-probe/worker-status.json",
+        "sha256": "8041e7b8ae752b643b4bd4da06f4370b8c36b8a7311cb2a28259d62f6cd6d6c3"
+      },
+      "ok": true,
+      "worker_seconds": 17.956809957977384
+    },
+    {
+      "worker": {
+        "path": ".runtime/factory-native/workflow517-c3-save/worker-status.json",
+        "sha256": "b48f43723fc4130a3473b87d0729ac88dc886040b6488b9c65f6970d5e4343ad"
+      },
+      "ok": true,
+      "worker_seconds": 2.52988866699161
+    },
+    {
+      "worker": {
+        "path": ".runtime/factory-native/workflow517-c4-probe/worker-status.json",
+        "sha256": "319fc60cf8610e17dc1bf2fda5331bd1a99d195b91520a8de32ee43651645630"
+      },
+      "ok": true,
+      "worker_seconds": 18.622760875034146
+    },
+    {
+      "worker": {
+        "path": ".runtime/factory-native/workflow517-c4-save/worker-status.json",
+        "sha256": "16cd53e3c1a451c6d032e8055bdf82fb57368b4789c2031f3b7af07c57af7d6e"
+      },
+      "ok": true,
+      "worker_seconds": 2.3036861659493297
+    },
+    {
+      "worker": {
+        "path": ".runtime/factory-native/workflow517-native-save/worker-status.json",
+        "sha256": "080e4bd0109cab83a644f1fcca12d98abc8bbe42bec89d5495923a82417274f1"
+      },
+      "ok": true,
+      "worker_seconds": 2.610993792011868
+    }
+  ],
+  "inference_process_seconds": 1053.6525396250654,
+  "native_worker_seconds": 60.240484457986895,
+  "scope": "Measured process sums, not net/additive wall time. Job intervals and overlap union cannot be reconstructed from these duration-only records.",
+  "root_chat_tokens": null,
+  "construction_outputs": 0,
+  "director_accepted_new_footage": 0
+}

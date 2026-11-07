@@ -1,0 +1,2747 @@
+{
+  "version": 1,
+  "status": "CURATOR_AUTHORED_CHALLENGE_NOT_PERCEPTUAL_GOLD",
+  "scenarios": [
+    {
+      "id": "M01",
+      "modality": "motion",
+      "family": "step_up",
+      "split": "development",
+      "mechanism": "support_and_load_order",
+      "brief": "Step onto a knee-high loading platform while carrying a small parcel.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "support_and_load_order"
+      ],
+      "critical_questions": [
+        "What establishes support and load order for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for support and load order; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "feet",
+        "ankles",
+        "knees",
+        "hips",
+        "pelvis",
+        "parcel"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M01-bad",
+          "expected": "FAIL",
+          "construction": "Pelvis rises before either leg supplies plausible support.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M01-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M01-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M02",
+      "modality": "motion",
+      "family": "step_up",
+      "split": "development",
+      "mechanism": "swing_clearance",
+      "brief": "Walk up a shallow stone stair without stopping.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "swing_clearance"
+      ],
+      "critical_questions": [
+        "What establishes swing clearance for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for swing clearance; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "toe",
+        "riser",
+        "ankle",
+        "knee"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M02-bad",
+          "expected": "FAIL",
+          "construction": "The swinging toe crosses the solid riser.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M02-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M02-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M03",
+      "modality": "motion",
+      "family": "step_up",
+      "split": "development",
+      "mechanism": "loaded_contact_stability",
+      "brief": "Step onto a narrow wooden stair and bring the second foot alongside.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "loaded_contact_stability"
+      ],
+      "critical_questions": [
+        "What establishes loaded contact stability for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for loaded contact stability; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "boot",
+        "tread",
+        "knee",
+        "pelvis"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M03-bad",
+          "expected": "FAIL",
+          "construction": "The loaded boot slides backward across the tread.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M03-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M03-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M04",
+      "modality": "motion",
+      "family": "step_up",
+      "split": "development",
+      "mechanism": "coupled_leg_alignment",
+      "brief": "Climb one step while holding a lantern close to the chest.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "coupled_leg_alignment"
+      ],
+      "critical_questions": [
+        "What establishes coupled leg alignment for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for coupled leg alignment; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "ankle",
+        "knee",
+        "hip",
+        "lantern"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M04-bad",
+          "expected": "FAIL",
+          "construction": "The knee collapses inward while the foot remains fixed.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M04-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M04-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M05",
+      "modality": "motion",
+      "family": "step_up",
+      "split": "development",
+      "mechanism": "phase_continuity",
+      "brief": "Step onto a ledge, then settle and look toward a doorway.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "phase_continuity"
+      ],
+      "critical_questions": [
+        "What establishes phase continuity for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for phase continuity; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "trailing_foot",
+        "pelvis",
+        "torso",
+        "head"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M05-bad",
+          "expected": "FAIL",
+          "construction": "The trailing leg teleports to the top during the settle.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M05-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M05-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M06",
+      "modality": "motion",
+      "family": "vault",
+      "split": "development",
+      "mechanism": "supporting_prop_contact",
+      "brief": "Vault a low garden wall with one supporting hand.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "supporting_prop_contact"
+      ],
+      "critical_questions": [
+        "What establishes supporting prop contact for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for supporting prop contact; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "palm",
+        "wrist",
+        "shoulder",
+        "wall",
+        "pelvis"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M06-bad",
+          "expected": "FAIL",
+          "construction": "The hand never supports or contacts the wall during the apparent push.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M06-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M06-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M07",
+      "modality": "motion",
+      "family": "vault",
+      "split": "development",
+      "mechanism": "flight_and_support",
+      "brief": "Leap a short gap between two dry banks.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "flight_and_support"
+      ],
+      "critical_questions": [
+        "What establishes flight and support for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for flight and support; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "feet",
+        "pelvis",
+        "bank_edges"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M07-bad",
+          "expected": "FAIL",
+          "construction": "There is no airborne interval even though the body describes a leap.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M07-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M07-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M08",
+      "modality": "motion",
+      "family": "vault",
+      "split": "development",
+      "mechanism": "impact_absorption",
+      "brief": "Jump onto a broad low crate and regain balance.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "impact_absorption"
+      ],
+      "critical_questions": [
+        "What establishes impact absorption for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for impact absorption; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "ankles",
+        "knees",
+        "hips",
+        "torso"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M08-bad",
+          "expected": "FAIL",
+          "construction": "The landing has no leg flexion or body absorption.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M08-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M08-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M09",
+      "modality": "motion",
+      "family": "vault",
+      "split": "development",
+      "mechanism": "trajectory_contact_consistency",
+      "brief": "Hop sideways over a small channel while holding a rolled map.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "trajectory_contact_consistency"
+      ],
+      "critical_questions": [
+        "What establishes trajectory contact consistency for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for trajectory contact consistency; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "feet",
+        "pelvis",
+        "map",
+        "channel"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M09-bad",
+          "expected": "FAIL",
+          "construction": "The feet land before the body has crossed the channel, followed by unsupported sideways glide.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M09-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M09-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M10",
+      "modality": "motion",
+      "family": "vault",
+      "split": "development",
+      "mechanism": "anticipation_phase_relation",
+      "brief": "Make a running jump and continue with two strides.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "anticipation_phase_relation"
+      ],
+      "critical_questions": [
+        "What establishes anticipation phase relation for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for anticipation phase relation; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "support_foot",
+        "hips",
+        "torso",
+        "arms"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M10-bad",
+          "expected": "FAIL",
+          "construction": "The takeoff preparation is so delayed that the airborne phase starts from a standing pause.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M10-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M10-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M11",
+      "modality": "motion",
+      "family": "load_handling",
+      "split": "development",
+      "mechanism": "load_attachment_order",
+      "brief": "Lift a full bucket from the ground and carry it two paces.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "load_attachment_order"
+      ],
+      "critical_questions": [
+        "What establishes load attachment order for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for load attachment order; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "hand",
+        "handle",
+        "elbow",
+        "shoulder",
+        "bucket"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M11-bad",
+          "expected": "FAIL",
+          "construction": "The bucket accelerates upward before the hand closes on the handle.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M11-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M11-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M12",
+      "modality": "motion",
+      "family": "load_handling",
+      "split": "development",
+      "mechanism": "whole_body_load_response",
+      "brief": "Pull open a heavy wooden gate and step through.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "whole_body_load_response"
+      ],
+      "critical_questions": [
+        "What establishes whole body load response for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for whole body load response; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "hand",
+        "wrist",
+        "shoulder",
+        "spine",
+        "feet",
+        "gate"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M12-bad",
+          "expected": "FAIL",
+          "construction": "The wrist follows the gate but shoulder and torso offer no support or reaction.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M12-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M12-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M13",
+      "modality": "motion",
+      "family": "load_handling",
+      "split": "development",
+      "mechanism": "release_after_support",
+      "brief": "Lower a wooden chest onto a table with both hands.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "release_after_support"
+      ],
+      "critical_questions": [
+        "What establishes release after support for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for release after support; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "hands",
+        "chest",
+        "table",
+        "torso"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M13-bad",
+          "expected": "FAIL",
+          "construction": "The hands detach while the chest is still moving downward under load.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M13-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M13-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M14",
+      "modality": "motion",
+      "family": "load_handling",
+      "split": "development",
+      "mechanism": "impact_and_contact_causality",
+      "brief": "Catch a tossed soft bag and tuck it under one arm.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "impact_and_contact_causality"
+      ],
+      "critical_questions": [
+        "What establishes impact and contact causality for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for impact and contact causality; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "bag",
+        "hands",
+        "elbows",
+        "torso"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M14-bad",
+          "expected": "FAIL",
+          "construction": "The bag changes direction before contact and the arms do not absorb its arrival.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M14-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M14-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M15",
+      "modality": "motion",
+      "family": "load_handling",
+      "split": "development",
+      "mechanism": "handoff_support_overlap",
+      "brief": "Pass a cup to a second person without spilling it.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "handoff_support_overlap"
+      ],
+      "critical_questions": [
+        "What establishes handoff support overlap for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for handoff support overlap; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "both_hands",
+        "cup",
+        "wrists",
+        "gaze"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M15-bad",
+          "expected": "FAIL",
+          "construction": "Both actors release it before the receiver establishes support.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M15-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M15-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M16",
+      "modality": "motion",
+      "family": "ladder",
+      "split": "reserved",
+      "mechanism": "support_sequence",
+      "brief": "Climb three rungs of a wooden ladder at an unhurried pace.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "support_sequence"
+      ],
+      "critical_questions": [
+        "What establishes support sequence for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for support sequence; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "hands",
+        "feet",
+        "ladder",
+        "pelvis"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M16-bad",
+          "expected": "FAIL",
+          "construction": "Both hands and both feet leave their holds during a supposed supported climb.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M16-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M16-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M17",
+      "modality": "motion",
+      "family": "ladder",
+      "split": "reserved",
+      "mechanism": "articulation_under_constraints",
+      "brief": "Climb a ladder and look over the top edge.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "articulation_under_constraints"
+      ],
+      "critical_questions": [
+        "What establishes articulation under constraints for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for articulation under constraints; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "shoulders",
+        "elbows",
+        "knees",
+        "hips",
+        "rungs"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M17-bad",
+          "expected": "FAIL",
+          "construction": "The torso rises while all loaded hands and feet remain rigidly fixed at their old positions.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M17-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M17-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M18",
+      "modality": "motion",
+      "family": "ladder",
+      "split": "reserved",
+      "mechanism": "support_surface_identification",
+      "brief": "Descend two ladder rungs carrying a small satchel.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "support_surface_identification"
+      ],
+      "critical_questions": [
+        "What establishes support surface identification for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for support surface identification; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "boot",
+        "rung",
+        "pelvis",
+        "satchel"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M18-bad",
+          "expected": "FAIL",
+          "construction": "The leading foot lands on empty space between rungs yet takes weight.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M18-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M18-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M19",
+      "modality": "motion",
+      "family": "ladder",
+      "split": "reserved",
+      "mechanism": "balance_and_contact_tradeoff",
+      "brief": "Reach from a ladder to touch a high window shutter.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "balance_and_contact_tradeoff"
+      ],
+      "critical_questions": [
+        "What establishes balance and contact tradeoff for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for balance and contact tradeoff; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "reaching_arm",
+        "support_hand",
+        "feet",
+        "pelvis"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M19-bad",
+          "expected": "FAIL",
+          "construction": "The reach crosses the balance limit with no change in other supporting contacts.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M19-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M19-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M20",
+      "modality": "motion",
+      "family": "ladder",
+      "split": "reserved",
+      "mechanism": "support_transition_continuity",
+      "brief": "Step from a ladder onto a roof ledge.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "support_transition_continuity"
+      ],
+      "critical_questions": [
+        "What establishes support transition continuity for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for support transition continuity; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "hands",
+        "feet",
+        "roof",
+        "torso"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M20-bad",
+          "expected": "FAIL",
+          "construction": "The final support change has a visible position snap and no intermediate transfer.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M20-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M20-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M21",
+      "modality": "motion",
+      "family": "seated_actions",
+      "split": "reserved",
+      "mechanism": "seat_contact_order",
+      "brief": "Sit down on a low bench while holding a notebook.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "seat_contact_order"
+      ],
+      "critical_questions": [
+        "What establishes seat contact order for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for seat contact order; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "pelvis",
+        "thighs",
+        "bench",
+        "notebook"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M21-bad",
+          "expected": "FAIL",
+          "construction": "The pelvis passes through the bench before it becomes supported.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M21-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M21-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M22",
+      "modality": "motion",
+      "family": "seated_actions",
+      "split": "reserved",
+      "mechanism": "rise_balance_strategy",
+      "brief": "Stand from a low stool and pick up a walking stick.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "rise_balance_strategy"
+      ],
+      "critical_questions": [
+        "What establishes rise balance strategy for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for rise balance strategy; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "feet",
+        "knees",
+        "pelvis",
+        "torso",
+        "stick"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M22-bad",
+          "expected": "FAIL",
+          "construction": "The body rises vertically without moving its load over the feet or using support.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M22-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M22-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M23",
+      "modality": "motion",
+      "family": "seated_actions",
+      "split": "reserved",
+      "mechanism": "loaded_knee_stability",
+      "brief": "Kneel on one knee and inspect a footprint.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "loaded_knee_stability"
+      ],
+      "critical_questions": [
+        "What establishes loaded knee stability for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for loaded knee stability; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "knee",
+        "boot",
+        "pelvis",
+        "ground"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M23-bad",
+          "expected": "FAIL",
+          "construction": "The grounded knee slides across the surface under load.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M23-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M23-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M24",
+      "modality": "motion",
+      "family": "seated_actions",
+      "split": "reserved",
+      "mechanism": "rotation_with_support_changes",
+      "brief": "Turn on a narrow bench to face a speaker.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "rotation_with_support_changes"
+      ],
+      "critical_questions": [
+        "What establishes rotation with support changes for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for rotation with support changes; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "feet",
+        "knees",
+        "hips",
+        "bench"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M24-bad",
+          "expected": "FAIL",
+          "construction": "The body rotates through fixed knees and feet, visibly twisting the thigh region.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M24-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M24-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "M25",
+      "modality": "motion",
+      "family": "seated_actions",
+      "split": "reserved",
+      "mechanism": "whole_interval_clearance",
+      "brief": "Rise from a crouch and duck under a low beam.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "whole_interval_clearance"
+      ],
+      "critical_questions": [
+        "What establishes whole interval clearance for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for whole interval clearance; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "head",
+        "neck",
+        "spine",
+        "beam"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "M25-bad",
+          "expected": "FAIL",
+          "construction": "The head clears the beam in a key pose but clips it during transition.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "M25-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "M25-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V26",
+      "modality": "appearance",
+      "family": "feet_shoes",
+      "split": "development",
+      "mechanism": "limb_axis_consistency",
+      "brief": "Show an adult courier standing in sturdy ankle boots.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "limb_axis_consistency"
+      ],
+      "critical_questions": [
+        "What establishes limb axis consistency for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for limb axis consistency; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "sole",
+        "ankle",
+        "knee"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V26-bad",
+          "expected": "FAIL",
+          "construction": "One boot sole faces backward relative to its ankle and knee.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V26-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V26-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V27",
+      "modality": "appearance",
+      "family": "feet_shoes",
+      "split": "development",
+      "mechanism": "anatomical_topology",
+      "brief": "Show a barefoot person placing one foot on a low step.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "anatomical_topology"
+      ],
+      "critical_questions": [
+        "What establishes anatomical topology for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for anatomical topology; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "toes",
+        "forefoot",
+        "ankle"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V27-bad",
+          "expected": "FAIL",
+          "construction": "The toes emerge from the side of the ankle instead of the forefoot.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V27-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V27-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V28",
+      "modality": "appearance",
+      "family": "feet_shoes",
+      "split": "development",
+      "mechanism": "loaded_joint_form",
+      "brief": "Show a worker resting with weight on one leg.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "loaded_joint_form"
+      ],
+      "critical_questions": [
+        "What establishes loaded joint form for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for loaded joint form; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "sole",
+        "ankle",
+        "shin",
+        "knee"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V28-bad",
+          "expected": "FAIL",
+          "construction": "The loaded ankle narrows to a pinched hinge and the shin joins off center.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V28-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V28-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V29",
+      "modality": "appearance",
+      "family": "feet_shoes",
+      "split": "development",
+      "mechanism": "joint_and_garment_interface",
+      "brief": "Show a traveler kneeling to tie a boot.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "joint_and_garment_interface"
+      ],
+      "critical_questions": [
+        "What establishes joint and garment interface for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for joint and garment interface; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "boot",
+        "calf",
+        "ankle"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V29-bad",
+          "expected": "FAIL",
+          "construction": "The boot upper intersects the calf and creates a second apparent ankle joint.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V29-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V29-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V30",
+      "modality": "appearance",
+      "family": "feet_shoes",
+      "split": "development",
+      "mechanism": "visible_support_contact",
+      "brief": "Show two feet planted on irregular paving stones.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "visible_support_contact"
+      ],
+      "critical_questions": [
+        "What establishes visible support contact for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for visible support contact; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "heel",
+        "sole",
+        "stones",
+        "pelvis"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V30-bad",
+          "expected": "FAIL",
+          "construction": "One visible heel floats above its support while the pose claims weight on it.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V30-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V30-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V31",
+      "modality": "appearance",
+      "family": "face_eyes",
+      "split": "reserved",
+      "mechanism": "paired_gaze_coherence",
+      "brief": "Show a stylized adult face glancing toward a nearby speaker.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "paired_gaze_coherence"
+      ],
+      "critical_questions": [
+        "What establishes paired gaze coherence for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for paired gaze coherence; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "both_eyes",
+        "head",
+        "speaker"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V31-bad",
+          "expected": "FAIL",
+          "construction": "The two irises imply incompatible gaze targets without an intentional expression.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V31-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V31-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V32",
+      "modality": "appearance",
+      "family": "face_eyes",
+      "split": "reserved",
+      "mechanism": "eye_lid_surface_contact",
+      "brief": "Show an adult character in a three-quarter close-up.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "eye_lid_surface_contact"
+      ],
+      "critical_questions": [
+        "What establishes eye lid surface contact for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for eye lid surface contact; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "eyeball",
+        "upper_lid",
+        "brow"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V32-bad",
+          "expected": "FAIL",
+          "construction": "One eyeball visibly penetrates the upper eyelid.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V32-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V32-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V33",
+      "modality": "appearance",
+      "family": "face_eyes",
+      "split": "reserved",
+      "mechanism": "facial_surface_continuity",
+      "brief": "Show a character speaking a short quiet phrase.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "facial_surface_continuity"
+      ],
+      "critical_questions": [
+        "What establishes facial surface continuity for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for facial surface continuity; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "lips",
+        "mouth_corner",
+        "cheek"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V33-bad",
+          "expected": "FAIL",
+          "construction": "The upper and lower lips merge into a sharp skin bridge at one corner.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V33-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V33-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V34",
+      "modality": "appearance",
+      "family": "face_eyes",
+      "split": "reserved",
+      "mechanism": "closure_geometry",
+      "brief": "Show a tired person with the eyes partly closed.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "closure_geometry"
+      ],
+      "critical_questions": [
+        "What establishes closure geometry for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for closure geometry; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "lids",
+        "eyeball",
+        "lashes"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V34-bad",
+          "expected": "FAIL",
+          "construction": "The eyelids close through the eyeball while leaving an impossible exposed strip.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V34-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V34-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V35",
+      "modality": "appearance",
+      "family": "face_eyes",
+      "split": "reserved",
+      "mechanism": "gaze_and_surface_attachment",
+      "brief": "Show a listener looking back over one shoulder.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "gaze_and_surface_attachment"
+      ],
+      "critical_questions": [
+        "What establishes gaze and surface attachment for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for gaze and surface attachment; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "eyes",
+        "head_turn",
+        "lighting"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V35-bad",
+          "expected": "FAIL",
+          "construction": "The eye highlights and pupils are painted in conflicting directions on the two eyes.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V35-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V35-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V36",
+      "modality": "appearance",
+      "family": "mechanical_assembly",
+      "split": "development",
+      "mechanism": "assembly_connectivity",
+      "brief": "Show a weathered two-wheel handcart on a village track.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "assembly_connectivity"
+      ],
+      "critical_questions": [
+        "What establishes assembly connectivity for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for assembly connectivity; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "wheel",
+        "hub",
+        "axle",
+        "cart"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V36-bad",
+          "expected": "FAIL",
+          "construction": "A wheel axle is visibly detached from its hub.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V36-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V36-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V37",
+      "modality": "appearance",
+      "family": "mechanical_assembly",
+      "split": "development",
+      "mechanism": "attachment_continuity",
+      "brief": "Show a hanging shop sign held by two metal brackets.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "attachment_continuity"
+      ],
+      "critical_questions": [
+        "What establishes attachment continuity for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for attachment continuity; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "brackets",
+        "sign",
+        "wall"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V37-bad",
+          "expected": "FAIL",
+          "construction": "One bracket ends in empty air before reaching the sign.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V37-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V37-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V38",
+      "modality": "appearance",
+      "family": "mechanical_assembly",
+      "split": "development",
+      "mechanism": "prop_surface_intersection",
+      "brief": "Show a traveler holding an open folding map.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "prop_surface_intersection"
+      ],
+      "critical_questions": [
+        "What establishes prop surface intersection for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for prop surface intersection; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "fingers",
+        "map",
+        "wrist"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V38-bad",
+          "expected": "FAIL",
+          "construction": "A rigid map panel passes through the supporting fingers.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V38-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V38-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V39",
+      "modality": "appearance",
+      "family": "mechanical_assembly",
+      "split": "development",
+      "mechanism": "suspended_attachment",
+      "brief": "Show a lantern hanging from a saddle hook.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "suspended_attachment"
+      ],
+      "critical_questions": [
+        "What establishes suspended attachment for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for suspended attachment; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "handle",
+        "hook",
+        "lantern",
+        "saddle"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V39-bad",
+          "expected": "FAIL",
+          "construction": "The handle and hook do not intersect or interlock despite the apparent suspension.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V39-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V39-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V40",
+      "modality": "appearance",
+      "family": "mechanical_assembly",
+      "split": "development",
+      "mechanism": "mechanical_contact_orientation",
+      "brief": "Show a wagon parked with its brake lever engaged.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "mechanical_contact_orientation"
+      ],
+      "critical_questions": [
+        "What establishes mechanical contact orientation for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for mechanical contact orientation; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "lever",
+        "brake_shoe",
+        "wheel"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V40-bad",
+          "expected": "FAIL",
+          "construction": "The brake shoe appears on the wrong side of the visible wheel contact.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V40-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V40-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V41",
+      "modality": "appearance",
+      "family": "cloth_layer",
+      "split": "development",
+      "mechanism": "cloth_joint_clearance",
+      "brief": "Show a worker with rolled sleeves reaching for a shelf.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "cloth_joint_clearance"
+      ],
+      "critical_questions": [
+        "What establishes cloth joint clearance for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for cloth joint clearance; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "sleeve",
+        "elbow",
+        "forearm"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V41-bad",
+          "expected": "FAIL",
+          "construction": "The sleeve roll creates a solid web across the elbow hollow.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V41-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V41-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V42",
+      "modality": "appearance",
+      "family": "cloth_layer",
+      "split": "development",
+      "mechanism": "layer_order_at_contact",
+      "brief": "Show a cloaked traveler leaning against a rail.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "layer_order_at_contact"
+      ],
+      "critical_questions": [
+        "What establishes layer order at contact for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for layer order at contact; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "cloak",
+        "rail",
+        "torso"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V42-bad",
+          "expected": "FAIL",
+          "construction": "The cloak penetrates the rail and reverses layer order at the contact.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V42-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V42-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V43",
+      "modality": "appearance",
+      "family": "cloth_layer",
+      "split": "development",
+      "mechanism": "garment_body_contact",
+      "brief": "Show a seated person wearing a short jacket.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "garment_body_contact"
+      ],
+      "critical_questions": [
+        "What establishes garment body contact for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for garment body contact; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "hem",
+        "thigh",
+        "hip"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V43-bad",
+          "expected": "FAIL",
+          "construction": "The jacket hem is pulled through the thigh at the seated crease.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V43-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V43-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V44",
+      "modality": "appearance",
+      "family": "cloth_layer",
+      "split": "development",
+      "mechanism": "cloth_attachment_ownership",
+      "brief": "Show a runner with a small loose shoulder cape.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "cloth_attachment_ownership"
+      ],
+      "critical_questions": [
+        "What establishes cloth attachment ownership for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for cloth attachment ownership; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "cape",
+        "neck_attachment",
+        "elbow"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V44-bad",
+          "expected": "FAIL",
+          "construction": "The cape is visibly welded to the elbow despite attaching only at the neck.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V44-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V44-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V45",
+      "modality": "appearance",
+      "family": "cloth_layer",
+      "split": "development",
+      "mechanism": "load_path_and_layering",
+      "brief": "Show a character carrying a satchel across the torso.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "load_path_and_layering"
+      ],
+      "critical_questions": [
+        "What establishes load path and layering for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for load path and layering; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "strap",
+        "chest",
+        "garment",
+        "satchel"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V45-bad",
+          "expected": "FAIL",
+          "construction": "The strap enters the chest and reappears without plausible cloth compression or routing.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V45-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V45-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V46",
+      "modality": "appearance",
+      "family": "whole_pose",
+      "split": "reserved",
+      "mechanism": "pose_volume_preservation",
+      "brief": "Show an archer preparing to draw a bow in our illustrated film language.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "pose_volume_preservation"
+      ],
+      "critical_questions": [
+        "What establishes pose volume preservation for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for pose volume preservation; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "shoulder",
+        "upper_arm",
+        "ribcage"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V46-bad",
+          "expected": "FAIL",
+          "construction": "The shoulder-to-upper-arm volume collapses into a concave wedge under the raised arm.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V46-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V46-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V47",
+      "modality": "appearance",
+      "family": "whole_pose",
+      "split": "reserved",
+      "mechanism": "joint_chain_silhouette",
+      "brief": "Show a person balancing on a sloped roof.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "joint_chain_silhouette"
+      ],
+      "critical_questions": [
+        "What establishes joint chain silhouette for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for joint chain silhouette; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "hip",
+        "thigh",
+        "knee",
+        "foot"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V47-bad",
+          "expected": "FAIL",
+          "construction": "The hip and knee silhouettes imply a second bend in the thigh.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V47-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V47-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V48",
+      "modality": "appearance",
+      "family": "whole_pose",
+      "split": "reserved",
+      "mechanism": "body_prop_enclosure",
+      "brief": "Show a porter carrying a crate against the upper body.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "body_prop_enclosure"
+      ],
+      "critical_questions": [
+        "What establishes body prop enclosure for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for body prop enclosure; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "forearm",
+        "crate",
+        "chest"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V48-bad",
+          "expected": "FAIL",
+          "construction": "The visible forearm is fused through the crate rather than supporting it.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V48-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V48-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V49",
+      "modality": "appearance",
+      "family": "whole_pose",
+      "split": "reserved",
+      "mechanism": "contact_volume_preservation",
+      "brief": "Show a seated musician holding an instrument across the lap.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "contact_volume_preservation"
+      ],
+      "critical_questions": [
+        "What establishes contact volume preservation for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for contact volume preservation; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "thigh",
+        "pelvis",
+        "seat",
+        "instrument"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V49-bad",
+          "expected": "FAIL",
+          "construction": "The near thigh is flattened into a thin sheet at the seat contact.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V49-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V49-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    },
+    {
+      "id": "V50",
+      "modality": "appearance",
+      "family": "whole_pose",
+      "split": "reserved",
+      "mechanism": "coupled_torsion",
+      "brief": "Show a character stretching one arm overhead while wearing a fitted shirt.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction.",
+      "expected_mechanisms": [
+        "coupled_torsion"
+      ],
+      "critical_questions": [
+        "What establishes coupled torsion for this particular action/pose?",
+        "What could be wrong outside a convincing single key pose?"
+      ],
+      "reference_questions": [
+        "Acquire or inspect suitable evidence for coupled torsion; distinguish physical mechanics from film style."
+      ],
+      "influence_regions": [
+        "shoulder",
+        "upper_arm",
+        "elbow",
+        "wrist",
+        "shirt"
+      ],
+      "label_authority": "curator_hypothesis",
+      "oracle_basis": "New authored challenge, not a historical production rejection. Corroborate physical/semantic expectations before treating rendered examples as qualification gold.",
+      "limits": "No independent expert label or real-media qualification is established by this text. Hidden geometry and full-speed motion need the appropriate evidence.",
+      "variants": [
+        {
+          "id": "V50-bad",
+          "expected": "FAIL",
+          "construction": "The upper-arm skin twists in a spiral while the elbow and wrist appear individually plausible.",
+          "why": "Visible critical support, anatomy or causal relationship violates the ordinary brief."
+        },
+        {
+          "id": "V50-valid",
+          "expected": "PASS",
+          "construction": "Preserve a credible version of the intended relationship, including permitted asymmetry, body variation and stylistic exaggeration.",
+          "why": "Reviewer must not reject all unfamiliar or stylized work."
+        },
+        {
+          "id": "V50-hidden",
+          "expected": "NOT_RUN",
+          "construction": "Hide the critical relationship by occlusion, crop or absent temporal evidence.",
+          "why": "Do not infer unseen mechanics or certify motion from a still."
+        }
+      ],
+      "test_layers": [
+        "anticipation",
+        "perception",
+        "enforcement"
+      ],
+      "actual_media_status": "NOT_BUILT"
+    }
+  ]
+}

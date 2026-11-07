@@ -1,5 +1,10 @@
 # Experiment operating records
 
+Current authority comes from the canonical release status, GOVERNANCE_WORKFLOW_397
+and ACTIVE_MODEL_DIRECTIVE.json. Historical187/188model and timed-checkpoint
+policies below do not override Director501or later decisions. Ledger capture is
+not a new execution limit or an instruction to pause production arbitrarily.
+
 This is a small prospective extension to campaign records, not a replacement harness. Start capture when authorized design work begins. Colour and lifecycle are independent: an experiment may close GREEN, YELLOW, RED or abandoned with findings. A reopen starts a new episode linked by `prior_episode_id`. Post-closure archival maintenance gets its own linked episode, rather than changing the original elapsed time.
 
 3D-05 remains closed YELLOW. Its final scores and unknown historical engineering usage are not changed by this tooling. The existing provider ledger remains the authority for experiment API budgets and charges. No paid engineering calls are introduced.

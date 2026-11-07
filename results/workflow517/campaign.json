@@ -1,0 +1,143 @@
+{
+  "version": 2,
+  "authority": {
+    "path": "results/workflow517/DIRECTOR517.md",
+    "sha256": "763aac9bd1d50265075b22397c47825919f20d16b6e458e3cc85bae387b2bf80"
+  },
+  "maximum_calls": 8,
+  "purpose": "calibration",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "calls": [
+    {
+      "id": "workflow517-planner-01",
+      "domain": "planner-01",
+      "repeat_of": null,
+      "prompt": {
+        "path": "results/workflow517/planner-input-01.json",
+        "sha256": "a012b454c361295e8eb283c6d0ff20717ede3455ea9cb4062c1aa18c1f966c07"
+      },
+      "images": [],
+      "actor": "planner",
+      "modality": "text"
+    },
+    {
+      "id": "workflow517-planner-02",
+      "domain": "planner-02",
+      "repeat_of": null,
+      "prompt": {
+        "path": "results/workflow517/planner-input-02.json",
+        "sha256": "3a301b8ae3583ac5a0b5ba908875eecfc3fc5b385b4ea77ee1e409a0b0e273ef"
+      },
+      "images": [],
+      "actor": "planner",
+      "modality": "text"
+    },
+    {
+      "id": "workflow517-planner-03",
+      "domain": "planner-03",
+      "repeat_of": null,
+      "prompt": {
+        "path": "results/workflow517/planner-input-03.json",
+        "sha256": "a6c68a9d9e0ef73c2710e355e52fef60ec4dc520a7578f55bc30fb1d00a04634"
+      },
+      "images": [],
+      "actor": "planner",
+      "modality": "text"
+    },
+    {
+      "id": "workflow517-planner-04",
+      "domain": "planner-04",
+      "repeat_of": null,
+      "prompt": {
+        "path": "results/workflow517/planner-input-04.json",
+        "sha256": "8a948ee7c3ff154c93fc661d2f3ad20dae1d4279b90e8e945410fe64f31e37bc"
+      },
+      "images": [],
+      "actor": "planner",
+      "modality": "text"
+    },
+    {
+      "id": "workflow517-planner-05",
+      "domain": "planner-05",
+      "repeat_of": null,
+      "prompt": {
+        "path": "results/workflow517/planner-input-05.json",
+        "sha256": "e0e88a71c532ac067ef7db2dd9384e757a1d214bbd1d08320ae4f38964f5ee51"
+      },
+      "images": [],
+      "actor": "planner",
+      "modality": "text"
+    },
+    {
+      "id": "workflow517-planner-06",
+      "domain": "planner-06",
+      "repeat_of": null,
+      "prompt": {
+        "path": "results/workflow517/planner-input-06.json",
+        "sha256": "5f1f2378acbf85d058d04a1c7dec356b25b585dcafbaaecfd0e43abed3a8e5cf"
+      },
+      "images": [],
+      "actor": "planner",
+      "modality": "text"
+    },
+    {
+      "id": "workflow517-image-support",
+      "domain": "support",
+      "repeat_of": null,
+      "prompt": {
+        "path": "results/workflow517/support-prompt.json",
+        "sha256": "4e5f76be509db2a0ac96fd46b41f13a7d73882d7fe0f704eed3d8445b77b56a9"
+      },
+      "images": [
+        {
+          "path": "results/workflow517/perception/Q14.png",
+          "sha256": "30c8070ed7fb120d92c3d766cb182334cb67c2a106574179f477eb27772df4aa"
+        },
+        {
+          "path": "results/workflow517/perception/Q39.png",
+          "sha256": "1c5a0558e0b030cd60850ea0587eee01401bb4ec75b7978facce4bf3af4affb2"
+        },
+        {
+          "path": "results/workflow517/perception/Q62.png",
+          "sha256": "bfd28cd99eccf669462d49924743c9ddb309b04dd8fd1eb7240c130b27514f8c"
+        },
+        {
+          "path": "results/workflow517/perception/Q87.png",
+          "sha256": "bc58b0a8dc4d37fd390e8879f094f7ce4027ae4bc80b8cc4dd6b24fa0e45d315"
+        }
+      ],
+      "actor": "reviewer",
+      "modality": "images"
+    },
+    {
+      "id": "workflow517-image-assembly",
+      "domain": "assembly",
+      "repeat_of": null,
+      "prompt": {
+        "path": "results/workflow517/assembly-prompt.json",
+        "sha256": "12840b0213f554ba64a6e6ebe406ca4a835a22019b2fe32aae63915410667981"
+      },
+      "images": [
+        {
+          "path": "results/workflow517/perception/T18.png",
+          "sha256": "e202d06ff62b6b35b5005938d0c9a2517a2d61eec4ba3843c9184f3bec0e97b5"
+        },
+        {
+          "path": "results/workflow517/perception/T43.png",
+          "sha256": "9f0eddf7bb0eda0c07ad46546ffd6a491cd7275c1ac464940637059ef29ba17d"
+        },
+        {
+          "path": "results/workflow517/perception/T65.png",
+          "sha256": "f7911c640fc61c1ab586ad517e6b1c72793e890efa2bab9e57ceea9a4bafe8b7"
+        }
+      ],
+      "actor": "reviewer",
+      "modality": "images"
+    }
+  ],
+  "oracle": {
+    "path": "results/workflow517/campaign-oracle.json",
+    "sha256": "fe84b9c2f2104f69324bb57733174262d9d51c59a61f4034d823cb75732c53f0"
+  }
+}

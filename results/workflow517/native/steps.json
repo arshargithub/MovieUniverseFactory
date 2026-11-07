@@ -1,0 +1,32 @@
+[
+  {
+    "id": "save",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation"
+    ],
+    "native_recipe": {
+      "path": "results/workflow517/native/save-recipe.json",
+      "sha256": "7b6d2cc74bf786fad527117d9e944697e68ce9ffdd196da3e7efe551b2f30613"
+    },
+    "acceptance": "Parent unchanged; actual native derivative and state inventory returned."
+  },
+  {
+    "id": "probe",
+    "kind": "proof",
+    "depends_on": [
+      "save"
+    ],
+    "requirements": [
+      "preservation",
+      "ownership",
+      "coupling"
+    ],
+    "native_recipe": {
+      "path": "results/workflow517/native/probe-recipe.json",
+      "sha256": "69f399ee8fadb086803c844c5ba828ac136dce7955dc0a503deca4eb2edc2ca0"
+    },
+    "acceptance": "Actual owner/bone readbacks, restored control, exact view/renderer and decoded PNG; no artistic acceptance."
+  }
+]

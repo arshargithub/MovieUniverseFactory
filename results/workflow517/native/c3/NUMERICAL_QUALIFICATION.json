@@ -1,0 +1,15 @@
+{
+  "status": "EXACT_RESTORATION_FAILED",
+  "source": {
+    "path": ".runtime/factory-native/workflow517-c2-probe/evidence517.json",
+    "sha256": "e8ae7c963a03a1d56ec46382a1e6674dff8446efdb730bfc575745d74ea04eb5"
+  },
+  "observed_sample_max_world_metres": 4.76837158203125e-07,
+  "observed_projection_error_normalized": 1.6987323760986328e-06,
+  "remedy": "Declare tiny numerical repeatability budget, compare EVERY evaluated vertex, keep original source coordinates/topology/owner labels exact, test negative perturbations.",
+  "limits": "C2sample maximum is not a full-mesh bound. New full readback must pass independently; no anatomy/contact tolerance.",
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/workflow517-restoration-controls/stdout.log",
+    "sha256": "1991c338b2e7e6da54799145999bd693a8063ed61ff5fcb6940d2bc2d068b225"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "TECHNICAL_EXPORT_GAP",
+  "worker": {
+    "path": ".runtime/factory-native/workflow517-c3-probe/worker-status.json",
+    "sha256": "8041e7b8ae752b643b4bd4da06f4370b8c36b8a7311cb2a28259d62f6cd6d6c3"
+  },
+  "run": {
+    "path": "results/workflow517/native/c3/probe-run.json",
+    "sha256": "b0b15b966bdfb420b00ec1138dbb6545e6eba0511232cd0e6f8f214a6ad4d6bb"
+  },
+  "observation": "Actual worker produced ownership/dense/frame-manifest files but Bridge retained only its older fixed artifact subset. C3readbacks are real, but full producer registration is not yet qualified.",
+  "repair": "Register three fixed filenames through the existing hash/file/symlink checks; no fabricated receipt or arbitrary output path.",
+  "tests": {
+    "path": ".runtime/context-hygiene/runs/workflow517-native-export-controls/stdout.log",
+    "sha256": "556d43a0cd7c39d9b1d830ea7d636208b95ed9d9079f81453e6857b0382f6d6f"
+  }
+}

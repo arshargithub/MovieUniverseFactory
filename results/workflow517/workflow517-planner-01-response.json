@@ -1,0 +1,1129 @@
+{
+  "result": {
+    "scope": "Criteria derivation only. Shared requirements apply to every case. No candidate images, action footage, playback metadata or audio were supplied; candidate quality and reference adequacy remain NOT_RUN.",
+    "shared_requirements": [
+      {
+        "criterion": "Use references according to their authority",
+        "mechanism": "Physical plausibility, performance timing, character identity and film style answer different questions.",
+        "observable_target": "The requested action remains clear and physically coherent within The Martials illustrated, larger-than-life direction.",
+        "failure_probe": "Identify any criterion supported only by an unrelated action, a static pose, generated media or a style image; leave that claim unresolved.",
+        "reference_question": "For each question, what exact source, provenance, usage status, view and time range applies? Use action-specific real footage for substantial motion; separate anatomy/contact, timing, identity and film-style roles. The supplied audit describes reference policy but supplies no action reference for these cases.",
+        "influence_regions": [
+          "complete performance",
+          "character identity",
+          "environment",
+          "film style"
+        ],
+        "learning_principles": [
+          "reference_roles",
+          "unknown_evidence",
+          "visibility_and_tolerance"
+        ],
+        "limits": "Generated imagery is not automatic physical truth. The audit names Pashtun as the style floor, but no comparison image is supplied here."
+      },
+      {
+        "criterion": "Judge actual visible contact and its coupled consequences",
+        "mechanism": "Proximity can resemble attachment while failing to show enclosure, support or believable force transmission.",
+        "observable_target": "At each support change, the visible character, prop and surface form a coherent relationship; joints, garments and attachments remain credible through the most demanding required poses.",
+        "failure_probe": "Use revealing contact views and surrounding motion to distinguish a hovering foot, sliding hand, disconnected wrist or floating prop from a valid unloaded or releasing contact. Include adjacent joints and clothing.",
+        "reference_question": "What action-specific evidence establishes the chosen contact strategy, grip, joint coordination and deformation under the required pose?",
+        "influence_regions": [
+          "contact surface",
+          "supporting limb",
+          "pelvis and torso",
+          "opposite limbs",
+          "hands and props",
+          "garments and attachments"
+        ],
+        "learning_principles": [
+          "support_form",
+          "coupled_chain",
+          "representation"
+        ],
+        "limits": "No mandatory whole-sole contact, fixed elbow direction or universal joint angle follows from these briefs. A static asset or isolated close-up cannot establish moving integration."
+      },
+      {
+        "criterion": "Keep evidence attached to the evaluated artifact",
+        "mechanism": "A control, coordinate frame or camera can disagree with the visible surface while producing internally consistent numbers.",
+        "observable_target": "Any evidence about clearance, contact or motion describes the same visible character, prop, surface, time and rendered view being reviewed.",
+        "failure_probe": "Require an independently established correspondence between visible landmarks and any numerical witness; inspect actual output for crop, handedness, axis, ownership and camera mismatches.",
+        "reference_question": "Which visible surface does each witness represent, in which coordinates, and what independent evidence confirms that relationship?",
+        "influence_regions": [
+          "evaluated character and props",
+          "support geometry",
+          "camera",
+          "rendered evidence"
+        ],
+        "learning_principles": [
+          "evidence_owner",
+          "independent_witness"
+        ],
+        "limits": "Hashes establish identity, not anatomy. Shared solver/checker assumptions are not independent corroboration; uncalibrated screen distances do not establish forces or exact 3D motion."
+      },
+      {
+        "criterion": "Preserve action-specific phase timing and editorial clarity",
+        "mechanism": "Weight and intention emerge from event order, actual duration, support changes and the relationship between body motion and framing.",
+        "observable_target": "Preparation, elevation or flight, contact and continuation have readable timing at intended playback speed; required surfaces and destinations remain understandable across any cuts.",
+        "failure_probe": "Review candidate/reference clips with source rate, elapsed time and event boundaries, plus dense evidence around support changes and continuity across cuts. Check for compressed preparation, floating holds, snaps and concealed contacts.",
+        "reference_question": "What normal-speed action reference establishes the chosen event order and durations, and which events must remain legible in the intended framing?",
+        "influence_regions": [
+          "whole-body motion",
+          "props",
+          "support changes",
+          "camera and edit"
+        ],
+        "learning_principles": [
+          "phase_timing",
+          "reference_roles",
+          "visibility_and_tolerance"
+        ],
+        "limits": "Normalized pose alignment and smooth curves cannot certify timing. A purposeful held pose need not vary continuously. No playback assessment is claimed here."
+      },
+      {
+        "criterion": "Make environment, effects and sound agree with the action",
+        "mechanism": "Surface response and audible events can reinforce weight or contradict visible contact and attachment.",
+        "observable_target": "Surface stability and any dust, cloth, prop noise, footsteps or landing sounds fit the depicted material and occur with the relevant visible events; music, if present, preserves action readability.",
+        "failure_probe": "Compare contact/release events with surface response and synchronized audiovisual evidence. Look for premature impacts, unsupported board motion, unrelated debris or sound suggesting weight absent from the movement.",
+        "reference_question": "What establishes the surface material, compliance and any audible or visible response? Is the scene intended to include these cues?",
+        "influence_regions": [
+          "feet and hands",
+          "ground or structure",
+          "props",
+          "garments",
+          "effects",
+          "sound and music"
+        ],
+        "learning_principles": [
+          "coupled_chain",
+          "reference_roles",
+          "phase_timing",
+          "craft_inference"
+        ],
+        "limits": "No effect, musical accent, creak or exaggerated impact is mandatory. Audio and full-speed audiovisual evidence are absent, so synchronization cannot be assessed."
+      },
+      {
+        "criterion": "Reconcile the whole result and preserve uncertainty",
+        "mechanism": "A local improvement can leave the original action unclear or move a defect into an adjacent region.",
+        "observable_target": "The complete gesture satisfies its brief at production framing, remains consistent with film style, and has claim-specific evidence for any structural or moving-use assertion.",
+        "failure_probe": "For each predicted defect or proposed remedy, state the distinguishing visible result and compare it with evidence. Retain contradictions and inspect coupled regressions; missing critical evidence remains NOT_RUN.",
+        "reference_question": "What evidence would distinguish the suspected cause from a different cause, and what exact scope does any existing acceptance or deferment cover?",
+        "influence_regions": [
+          "complete gesture",
+          "adjacent anatomy and attachments",
+          "intended framing",
+          "reused assets"
+        ],
+        "learning_principles": [
+          "failure_learning",
+          "unknown_evidence",
+          "visibility_and_tolerance",
+          "representation",
+          "coupled_chain"
+        ],
+        "limits": "These are requirements, not observed defects or accepted results. Reuse, technical readiness and Director acceptance are distinct. A changed pose or closer use reopens affected claims."
+      }
+    ],
+    "cases": [
+      {
+        "id": "M01",
+        "requirements": [
+          {
+            "criterion": "Establish a credible first foothold on the knee-high platform",
+            "mechanism": "The substantial rise requires enough clearance and a useful support contact before the body can advance upward.",
+            "observable_target": "The leading foot clears the edge and arrives on a usable part of the platform while the lower support and parcel remain coherent.",
+            "failure_probe": "Inspect approach, edge crossing and first contact in a view revealing tread depth; look for toe penetration, an unsupported landing patch or a body rise that precedes any plausible propulsion.",
+            "reference_question": "How does an adult negotiate this relative step height with the chosen footwear and parcel hold?",
+            "influence_regions": [
+              "leading foot and ankle",
+              "both knees and hips",
+              "pelvis",
+              "platform edge",
+              "parcel"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "phase_timing",
+              "reference_roles"
+            ],
+            "limits": "Knee-high is relative; limb proportions and platform depth are unspecified. A high knee alone does not establish a workable step."
+          },
+          {
+            "criterion": "Transfer the body upward through believable support",
+            "mechanism": "The lower leg can contribute push-off while the elevated leg accepts increasing load; torso and parcel placement affect the visible balance strategy.",
+            "observable_target": "The pelvis rises and progresses onto the platform with coordinated leg and trunk movement, then the trailing foot unloads coherently.",
+            "failure_probe": "Review the complete transfer and both foot contacts; probe for a sliding leading foot, a planted trailing foot stretched beyond reach, abrupt knee changes or a torso hoisted independently of the legs.",
+            "reference_question": "What load-transfer sequence and elapsed duration suit this height and carried load?",
+            "influence_regions": [
+              "both feet",
+              "ankles and knees",
+              "hips and pelvis",
+              "trunk",
+              "carrying arms"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "phase_timing"
+            ],
+            "limits": "Do not prescribe one push-off pattern or infer exact ground forces from a single view."
+          },
+          {
+            "criterion": "Complete the ascent without losing edge clearance or balance",
+            "mechanism": "The trailing leg must leave the lower level and pass the platform edge while support shifts onto the upper surface.",
+            "observable_target": "The trailing foot clears the edge and the character reaches a readable, supported arrival consistent with the next action.",
+            "failure_probe": "Inspect the trailing toe, garment hem and landing transition; look for clipping, a foot that teleports upward or a persistent lean unsupported by the final stance.",
+            "reference_question": "Does the chosen performance bring both feet onto the platform or continue directly onward, and how does that completion unfold?",
+            "influence_regions": [
+              "trailing leg",
+              "supporting leg",
+              "pelvis",
+              "garment hem",
+              "platform edge"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "representation",
+              "phase_timing"
+            ],
+            "limits": "The brief does not require a prolonged two-foot hold or an exaggerated balance correction."
+          },
+          {
+            "criterion": "Keep the parcel securely carried throughout the rise",
+            "mechanism": "The parcel constrains arm use and shares the acceleration and settling of the carrier.",
+            "observable_target": "The chosen grip or cradle visibly supports the parcel; hands, wrists, elbows and chest remain compatible with its position throughout ascent.",
+            "failure_probe": "Compare preparation, peak leg flexion and arrival; look for floating corners, changing hand enclosure, parcel/body penetration or a rigid arm arrangement that strains the shoulder.",
+            "reference_question": "What are the parcel dimensions, apparent mass and intended one- or two-hand carrying arrangement?",
+            "influence_regions": [
+              "fingers and palms",
+              "wrists and elbows",
+              "shoulders",
+              "torso",
+              "parcel",
+              "sleeves"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "representation",
+              "reference_roles"
+            ],
+            "limits": "A small parcel need not produce conspicuous lag or heavy effort; mass and grip are unspecified."
+          }
+        ],
+        "gaps": [
+          "Platform height relative to the character, tread depth, edge shape and footwear are unspecified.",
+          "Parcel geometry, mass and carrying arrangement are unspecified.",
+          "No action reference, candidate sequence, framing or synchronized sound evidence is supplied."
+        ]
+      },
+      {
+        "id": "M02",
+        "requirements": [
+          {
+            "criterion": "Enter the shallow stair without breaking forward intention",
+            "mechanism": "A shallow rise usually permits forward progression to continue while the feet adapt their clearance and placement.",
+            "observable_target": "The approach flows into the first upward step, with a clear destination and sufficient toe clearance.",
+            "failure_probe": "Compare approach cadence with first contact; look for an unmotivated stop, a last-moment foot snap or a toe passing through the stone edge.",
+            "reference_question": "What continuous walking performance matches the actual rise, run and intended pace?",
+            "influence_regions": [
+              "leading foot",
+              "supporting leg",
+              "pelvis",
+              "torso",
+              "first stone edge"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "support_form",
+              "reference_roles"
+            ],
+            "limits": "Continuous walking can include cadence adjustment; it does not require identical stride durations."
+          },
+          {
+            "criterion": "Maintain continuous support progression up the stair",
+            "mechanism": "Successive unloading and contact changes carry the body forward and upward without converting the action into isolated step-and-hold poses.",
+            "observable_target": "Foot contacts alternate coherently, the pelvis progresses across risers, and the next step begins without a settled pause after each rise.",
+            "failure_probe": "Review normal-speed movement and contact intervals across consecutive steps; probe for foot sliding, repeated vertical popping, both feet unintentionally fixed or pauses hidden by cuts.",
+            "reference_question": "How do support duration, step length and body progression change on this shallow stair?",
+            "influence_regions": [
+              "both feet and legs",
+              "pelvis",
+              "torso",
+              "stair flight",
+              "camera and edit"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "support_form",
+              "coupled_chain"
+            ],
+            "limits": "Do not impose a universal gait or forbid brief double support."
+          },
+          {
+            "criterion": "Fit the footing to the visible stone surfaces",
+            "mechanism": "Actual tread slope, unevenness and available area determine whether a placement can plausibly carry the character.",
+            "observable_target": "Each loaded foot has credible contact with its stone tread and clears the next edge; ankles, knees and hips accommodate the chosen placements.",
+            "failure_probe": "Use revealing contact evidence at the least favorable tread; look for feet bridging empty space, soles cutting through stone or ankle changes disconnected from the leg.",
+            "reference_question": "Are the stones regular or irregular, and what footwear/surface behavior governs their contact?",
+            "influence_regions": [
+              "soles and toes",
+              "ankles",
+              "knees and hips",
+              "stone treads",
+              "garment hem"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "representation",
+              "evidence_owner"
+            ],
+            "limits": "Stone does not automatically imply slipping or loose debris; screen-space overlap alone cannot prove support."
+          },
+          {
+            "criterion": "Carry continuous walking through the visible endpoint",
+            "mechanism": "Arm, trunk and garment responses contribute to an uninterrupted walk and reveal whether the stair motion is integrated.",
+            "observable_target": "The upper body and clothing remain compatible with the foot rhythm, and any visible exit from the stair preserves forward motion.",
+            "failure_probe": "Inspect the complete shot and transition beyond the final shown riser; look for frozen upper-body relationships, garment catches or an abrupt terminal freeze. Check any footstep rhythm against contacts.",
+            "reference_question": "What portion of entry and exit is shown, and what upper-body performance fits the character and film style?",
+            "influence_regions": [
+              "shoulders and arms",
+              "trunk",
+              "pelvis",
+              "garments",
+              "final tread",
+              "shot boundary"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "phase_timing",
+              "visibility_and_tolerance",
+              "craft_inference"
+            ],
+            "limits": "A quiet arm or torso can be intentional; variation is required only where the action and character call for it."
+          }
+        ],
+        "gaps": [
+          "Stair count, rise/run, stone irregularity, footwear and intended pace are unspecified.",
+          "Entry/exit framing and reference performance are absent.",
+          "Continuity, contact and any sound synchronization remain unassessed."
+        ]
+      },
+      {
+        "id": "M03",
+        "requirements": [
+          {
+            "criterion": "Place the first foot on usable narrow tread",
+            "mechanism": "Limited support area makes the placement and edge relationship central to the audience's belief in the ascent.",
+            "observable_target": "The leading foot clears the riser and finds sufficient tread contact for the chosen stance without visibly missing or penetrating the edge.",
+            "failure_probe": "Inspect the first contact from a view exposing tread depth and foot orientation; distinguish intentional overhang from a loaded foot with no credible support.",
+            "reference_question": "What foot placement is feasible for this tread geometry, footwear and character size?",
+            "influence_regions": [
+              "leading foot and ankle",
+              "knee and hip",
+              "wooden tread and edge"
+            ],
+            "learning_principles": [
+              "support_form",
+              "reference_roles",
+              "evidence_owner"
+            ],
+            "limits": "A narrow tread may permit partial-sole support; complete sole coverage is not mandatory."
+          },
+          {
+            "criterion": "Raise the body onto the limited support",
+            "mechanism": "As the lower foot unloads, the upper foot and body arrangement must sustain the transfer without an unexplained sideways or backward drift.",
+            "observable_target": "The body advances upward over a credible support arrangement while the first foot remains coherent with the tread.",
+            "failure_probe": "Review the transfer before and after trailing-foot release; look for a sideways body translation unsupported by the stance, sliding contact or a knee/hip discontinuity.",
+            "reference_question": "How does the chosen performance balance over this narrow wooden support during ascent?",
+            "influence_regions": [
+              "both legs",
+              "pelvis and trunk",
+              "balancing arms",
+              "tread"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "phase_timing"
+            ],
+            "limits": "A single projected body landmark cannot establish the full balance mechanics."
+          },
+          {
+            "criterion": "Bring the second foot alongside without interference",
+            "mechanism": "The second foot needs a clear route and enough destination space beside the first.",
+            "observable_target": "The trailing foot clears the riser and first leg, then arrives alongside with both feet visibly accommodated by the stair.",
+            "failure_probe": "Inspect the passing feet, garment hem and final stance; look for crossed meshes, a foot landing outside the tread or the first foot moving mysteriously to make room.",
+            "reference_question": "Does the stair's usable width and depth accommodate the intended alongside stance, and what exact stance does the brief mean?",
+            "influence_regions": [
+              "both feet and lower legs",
+              "hips",
+              "garment hem",
+              "tread width and depth"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "representation",
+              "unknown_evidence"
+            ],
+            "limits": "If the geometry cannot accommodate two feet, the intended action and stair dimensions need reconciliation; framing cannot resolve that structural gap."
+          },
+          {
+            "criterion": "End in a readable supported stance on the wood",
+            "mechanism": "The second contact changes balance and may produce a small settling response consistent with the structure.",
+            "observable_target": "The arrival reads as both feet alongside and supported, with plausible body settling and any established wooden-surface response.",
+            "failure_probe": "Inspect the final contact through the following hold; look for persistent unsupported sway, feet drifting apart, unexplained board flex or a sound before contact.",
+            "reference_question": "Is the tread rigid or compliant, and what final stance and duration are intended?",
+            "influence_regions": [
+              "both feet",
+              "legs and pelvis",
+              "torso",
+              "wooden stair",
+              "sound"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "visibility_and_tolerance",
+              "craft_inference"
+            ],
+            "limits": "Wood need not creak or visibly bend; a stable arrival need not include a wobble."
+          }
+        ],
+        "gaps": [
+          "Usable stair width/depth and final foot arrangement are critical unresolved geometry questions.",
+          "Wood stiffness, footwear, reference performance and final framing are unspecified.",
+          "No moving candidate or contact/sound evidence is supplied."
+        ]
+      },
+      {
+        "id": "M04",
+        "requirements": [
+          {
+            "criterion": "Establish the foothold while maintaining the close lantern hold",
+            "mechanism": "Holding an object near the chest limits available arm balancing and can obscure the foot placement from some views.",
+            "observable_target": "The leading foot clears and contacts the step while the lantern remains recognizably held near the chest and the action stays legible.",
+            "failure_probe": "Inspect the approach and first contact in production framing and a revealing view; look for hidden foot penetration or an arm release that contradicts the intended hold.",
+            "reference_question": "What step height, carrying arrangement and view allow the footing and close hold to be understood together?",
+            "influence_regions": [
+              "leading foot",
+              "both legs",
+              "torso",
+              "arms and lantern",
+              "step",
+              "camera"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "visibility_and_tolerance",
+              "reference_roles"
+            ],
+            "limits": "The brief does not specify one or two hands, handle design or whether the lantern is lit."
+          },
+          {
+            "criterion": "Transfer weight upward with constrained arm use",
+            "mechanism": "Leg and trunk coordination must account for the close-carried object without requiring an impossible shoulder or wrist posture.",
+            "observable_target": "The body rises through a coherent foot-support sequence; the chest, shoulders and elbows remain compatible with both the step and lantern position.",
+            "failure_probe": "Review lower-foot release through upper support; probe for a floating torso, fixed elbow relationship that strains the shoulder, lantern/chest penetration or garment collapse at the arm.",
+            "reference_question": "How does a matching real ascent coordinate trunk and legs when the hands remain occupied near the chest?",
+            "influence_regions": [
+              "both feet and legs",
+              "pelvis and trunk",
+              "shoulders and elbows",
+              "sleeves",
+              "lantern"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "support_form",
+              "coupled_chain",
+              "representation"
+            ],
+            "limits": "No mandatory trunk lean or elbow angle follows from a close hold."
+          },
+          {
+            "criterion": "Show a mechanically coherent lantern attachment",
+            "mechanism": "The fingers support the chosen handle or body, and the lantern's permitted movement depends on that attachment.",
+            "observable_target": "The hand visibly encloses or cradles the intended support; handle, lantern body and wrist remain connected as the character accelerates and settles.",
+            "failure_probe": "Inspect grip and attachment across preparation, rise and arrival; look for a handle sliding through fingers, a body detached from its handle or a lantern moving independently of its support.",
+            "reference_question": "Is the handle rigid, hinged or suspended, and how is the lantern actually grasped?",
+            "influence_regions": [
+              "fingers and thumb",
+              "palm and wrist",
+              "forearm",
+              "handle and lantern body",
+              "chest"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "representation",
+              "reference_roles"
+            ],
+            "limits": "A hinged handle can allow relative motion; a rigid hold need not swing. Proximity to the palm does not prove enclosure."
+          },
+          {
+            "criterion": "Complete the step with coherent body and lantern settling",
+            "mechanism": "Arrival deceleration affects the carrier and supported object together; any illumination or sound must remain attached to the established lantern state.",
+            "observable_target": "The step resolves into the intended continuation or supported arrival while the lantern stays close and responds consistently with its construction.",
+            "failure_probe": "Review the contact and following motion; look for abrupt object arrest, residual unsupported drift or, if lit, light/effects detached from the lantern. Compare any rattle or footstep with visible events.",
+            "reference_question": "What is the intended endpoint, and what motion, light or sound behavior belongs to this lantern type?",
+            "influence_regions": [
+              "supporting feet",
+              "whole body",
+              "lantern assembly",
+              "illumination and effects",
+              "sound"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "reference_roles",
+              "craft_inference"
+            ],
+            "limits": "Do not assume flame, liquid fuel, rattling parts or a pronounced swing without establishing them."
+          }
+        ],
+        "gaps": [
+          "Step geometry, lantern construction, hold, mass and lit/unlit state are unspecified.",
+          "The endpoint after climbing one step is unspecified.",
+          "No matching action, attachment evidence or synchronized audiovisual candidate is supplied."
+        ]
+      },
+      {
+        "id": "M05",
+        "requirements": [
+          {
+            "criterion": "Make the ledge ascent readable and supported",
+            "mechanism": "The audience needs to understand the height change and how the character acquires the upper support before attending to the doorway.",
+            "observable_target": "The foot clears the ledge, finds usable support and begins a coherent upward transfer without the destination being confused with the doorway.",
+            "failure_probe": "Inspect approach through first load acceptance; look for obscured edge penetration, premature body elevation or framing that conceals whether the foot reached the ledge.",
+            "reference_question": "What ledge geometry and ascent strategy establish the initial step in the intended view?",
+            "influence_regions": [
+              "leading foot and leg",
+              "lower support",
+              "pelvis",
+              "ledge",
+              "camera"
+            ],
+            "learning_principles": [
+              "support_form",
+              "phase_timing",
+              "visibility_and_tolerance",
+              "reference_roles"
+            ],
+            "limits": "Ledge height, depth and the final stance are unspecified."
+          },
+          {
+            "criterion": "Complete the transfer before the settled look becomes the main beat",
+            "mechanism": "The rise and remaining foot placement must resolve into a stance capable of supporting the subsequent orientation change.",
+            "observable_target": "The character arrives on the ledge with sufficient support and edge clearance; the ascent flows into a recognizable settling phase.",
+            "failure_probe": "Review trailing-foot clearance and the transition to the stance; look for a lingering unsupported heel, garment snag or pelvis snap hidden by an early head turn.",
+            "reference_question": "What final foot arrangement and phase order fit the chosen ledge ascent?",
+            "influence_regions": [
+              "both feet and legs",
+              "pelvis and trunk",
+              "garment hem",
+              "ledge edge"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "representation",
+              "phase_timing"
+            ],
+            "limits": "Do not require both feet to be parallel or a universal pause length."
+          },
+          {
+            "criterion": "Let settling read as the consequence of arrival",
+            "mechanism": "Residual body motion should resolve sufficiently for the next intentional beat to feel chosen rather than an accidental imbalance.",
+            "observable_target": "The body decelerates into a credible supported stance, with clothing and arms compatible with the arrival.",
+            "failure_probe": "Review arrival through the start of the look at intended speed; probe for an instant freeze, continued foot sliding or a prolonged float that obscures the beat order.",
+            "reference_question": "How much settling suits the rise, pace and character intention without delaying the doorway beat?",
+            "influence_regions": [
+              "feet",
+              "knees and pelvis",
+              "trunk and arms",
+              "garments"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "craft_inference"
+            ],
+            "limits": "A quiet settle can be sufficient; visible wobbling or motion in every joint is unnecessary."
+          },
+          {
+            "criterion": "Direct a clear look toward the doorway after settling",
+            "mechanism": "Eye, head and optional torso orientation establish attention, while framing and spatial continuity establish its target.",
+            "observable_target": "The viewer understands that the supported character turns attention toward the doorway; the neck and shoulders remain credible and the intended beat order is preserved.",
+            "failure_probe": "Inspect doorway geography and the settle-to-look transition; look for a gaze aimed elsewhere, neck twisting independently of the body or an edit that makes the target ambiguous.",
+            "reference_question": "Where is the doorway relative to the character and camera, and what intensity and duration of look communicate the intended story beat?",
+            "influence_regions": [
+              "eyes",
+              "head and neck",
+              "shoulders and torso",
+              "feet and stance",
+              "doorway",
+              "camera and edit"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "phase_timing",
+              "visibility_and_tolerance",
+              "reference_roles",
+              "craft_inference"
+            ],
+            "limits": "Exact eye detail may be unavailable at shot scale; head/body direction and editorial context must then support the reading without certifying an unseen eyeline."
+          }
+        ],
+        "gaps": [
+          "Ledge dimensions, doorway position, camera geography and intended emotional emphasis are unspecified.",
+          "No ascent or gaze-performance reference is supplied.",
+          "Timing, eye visibility and final support cannot be assessed from the brief."
+        ]
+      },
+      {
+        "id": "M06",
+        "requirements": [
+          {
+            "criterion": "Prepare and establish the one-hand wall support",
+            "mechanism": "Approach momentum and leg propulsion lead into a hand contact capable of contributing support during passage over the wall.",
+            "observable_target": "The supporting palm reaches a usable wall surface at a readable point in the vault; wrist, elbow and shoulder align coherently with that contact.",
+            "failure_probe": "Inspect approach, hand arrival and first support; look for a hovering palm, wrist penetration, a hand planted after the body has already passed or an arm snapping into contact.",
+            "reference_question": "What one-hand vault performance matches wall height, thickness, approach speed and the selected supporting side?",
+            "influence_regions": [
+              "supporting hand and wrist",
+              "elbow and shoulder",
+              "trunk",
+              "takeoff legs",
+              "wall top"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "phase_timing",
+              "reference_roles"
+            ],
+            "limits": "The hand need not carry the entire body weight; leg propulsion and momentum contribute. No fixed elbow or wrist angle is prescribed."
+          },
+          {
+            "criterion": "Carry the body over the wall through a coherent support phase",
+            "mechanism": "The supporting arm, shoulder girdle and trunk interact while the pelvis and legs pass the obstacle.",
+            "observable_target": "The hand remains mechanically related to the wall during its support interval; the body and both legs clear the top without visible anatomical collapse.",
+            "failure_probe": "Review the complete hand-support interval and worst clearance pose; look for hand sliding inconsistent with the action, shoulder detachment, torso tunneling through the arm or hidden leg-wall penetration.",
+            "reference_question": "How does the selected vault coordinate shoulder travel, trunk rotation and leg passage, including portions hidden in the primary view?",
+            "influence_regions": [
+              "palm and fingers",
+              "wrist through shoulder girdle",
+              "torso and pelvis",
+              "both legs",
+              "garments",
+              "wall"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "representation",
+              "phase_timing"
+            ],
+            "limits": "A hand may roll or reposition during a valid vault; immobility is not a universal contact rule. A single view cannot establish all hidden clearances."
+          },
+          {
+            "criterion": "Release support in a plausible transition to landing",
+            "mechanism": "Hand release changes the support state; momentum and remaining flight must connect to the receiving foot or feet.",
+            "observable_target": "The hand unloads and leaves the wall coherently, followed by a landing that accepts the vault's forward and downward motion.",
+            "failure_probe": "Inspect release through landing and recovery; probe for a hand glued to the wall, an abrupt trajectory change after release, a foot contact without body response or a landing that loses forward momentum without cause.",
+            "reference_question": "What release, landing order and continuation belong to the chosen vault performance?",
+            "influence_regions": [
+              "supporting arm",
+              "whole body trajectory",
+              "receiving feet and legs",
+              "wall exit edge",
+              "landing ground"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "support_form",
+              "coupled_chain"
+            ],
+            "limits": "The brief does not select a vault subtype, landing foot pattern or stopping distance."
+          },
+          {
+            "criterion": "Preserve the single-support-hand action and readable passage",
+            "mechanism": "Free limbs, clothing and staging must complement the vault without introducing an unintended second supporting hand or hiding its central mechanism.",
+            "observable_target": "One hand provides the wall-support beat; the free arm and garments clear the obstacle and the intended view communicates approach, passage and exit.",
+            "failure_probe": "Inspect the free hand, hem and wall edges across the shot; look for accidental second-hand load, cloth snagging without consequence, a top-edge collision hidden by a cut or unsupported wall debris.",
+            "reference_question": "What may the free arm do, which garment lengths are present, and how will the one-hand support be visible in production framing?",
+            "influence_regions": [
+              "free arm",
+              "supporting arm",
+              "garments",
+              "pelvis and legs",
+              "wall",
+              "camera and effects"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "representation",
+              "visibility_and_tolerance",
+              "craft_inference"
+            ],
+            "limits": "Incidental proximity of the free hand is not proof of a second support. A garden wall need not break or shed debris."
+          }
+        ],
+        "gaps": [
+          "Wall dimensions/material, supporting side, vault subtype and landing continuation are unspecified.",
+          "An action reference must reveal the support transition; hidden shoulder or leg relationships need additional evidence.",
+          "No candidate, contact witness or full-speed audiovisual evidence is supplied."
+        ]
+      },
+      {
+        "id": "M07",
+        "requirements": [
+          {
+            "criterion": "Launch from a credible foothold on the near bank",
+            "mechanism": "The leap needs a readable source of forward and upward motion while the takeoff support remains on usable ground.",
+            "observable_target": "The approach or preparation leads into a coordinated push-off from the dry bank, with the body leaving support in a coherent sequence.",
+            "failure_probe": "Inspect the final support and release; look for a foot pushing from empty space beyond the lip, sliding through takeoff or body acceleration detached from the supporting leg.",
+            "reference_question": "What standing or moving leap matches the gap width, bank heights, footing and intended effort?",
+            "influence_regions": [
+              "takeoff foot or feet",
+              "legs and pelvis",
+              "trunk and arms",
+              "near-bank lip"
+            ],
+            "learning_principles": [
+              "support_form",
+              "phase_timing",
+              "coupled_chain",
+              "reference_roles"
+            ],
+            "limits": "The brief does not specify standing versus running preparation or single- versus double-foot takeoff."
+          },
+          {
+            "criterion": "Cross the gap with a coherent flight and clear destination",
+            "mechanism": "Once airborne, body articulation can arrange clearance and landing readiness while the overall travel must remain consistent with launch and gravity.",
+            "observable_target": "The body clears both bank edges, travels toward the far support and transitions from ascent toward descent without an unexplained midair boost.",
+            "failure_probe": "Review the complete flight with camera motion distinguished where possible; look for hovering, repeated trajectory acceleration, feet clipping bank lips or a destination hidden enough to make the jump unreadable.",
+            "reference_question": "What real-time flight and clearance pattern fits the actual gap geometry and chosen leap?",
+            "influence_regions": [
+              "whole-body travel",
+              "feet and legs",
+              "arms and trunk",
+              "both bank lips",
+              "camera"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "reference_roles",
+              "visibility_and_tolerance"
+            ],
+            "limits": "Single-view trajectories lack exact depth, scale and force information; no numerical gravity claim is possible without calibration."
+          },
+          {
+            "criterion": "Land on usable far-bank support and absorb the arrival",
+            "mechanism": "The landing must account for downward and forward motion through receiving foot contact and coordinated leg/trunk response.",
+            "observable_target": "The receiving foot or feet reach solid ground beyond the lip, followed by a coherent deceleration or continuation.",
+            "failure_probe": "Inspect first contact and adjacent frames; look for toes landing in empty space, a foot buried in the bank, a locked leg with no compatible body response or residual sliding.",
+            "reference_question": "Which landing strategy and recovery suit the selected leap and bank surface?",
+            "influence_regions": [
+              "receiving feet",
+              "ankles and knees",
+              "hips and trunk",
+              "far-bank edge and ground"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "phase_timing",
+              "representation"
+            ],
+            "limits": "The brief does not mandate a two-foot landing, deep crouch or complete stop."
+          },
+          {
+            "criterion": "Resolve the leap within the dry-bank setting",
+            "mechanism": "Recovery, garment response and surface cues establish where the character has arrived and prevent environmental contradictions.",
+            "observable_target": "The character remains supported after landing, clothing clears the edges, and any surface response or landing sound matches dry terrain.",
+            "failure_probe": "Review landing through the next stable or continuing beat; look for a late edge collision, detached garment motion, water-like splash on established dry ground or effects that conceal a contact failure.",
+            "reference_question": "Are the banks firm, dusty, grassy or loose, and what endpoint and environmental response are intended?",
+            "influence_regions": [
+              "whole body",
+              "garments",
+              "far bank",
+              "effects",
+              "sound",
+              "camera"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "visibility_and_tolerance",
+              "reference_roles",
+              "craft_inference"
+            ],
+            "limits": "Dry ground does not necessarily produce dust, crumbling or an audible heavy impact."
+          }
+        ],
+        "gaps": [
+          "Gap width, relative bank heights, edge stability, approach and landing strategy are unspecified.",
+          "Terrain detail, endpoint and framing are unspecified.",
+          "No real-time reference, candidate flight or landing evidence is supplied."
+        ]
+      },
+      {
+        "id": "M08",
+        "requirements": [
+          {
+            "criterion": "Generate and direct the jump onto the crate",
+            "mechanism": "The launch must provide enough elevation and forward placement for the feet to reach the raised top rather than its front face.",
+            "observable_target": "Preparation and push-off lead into a jump that clears the front edge and positions the feet over usable crate-top area.",
+            "failure_probe": "Review preparation through edge crossing; look for body lift without a supporting push, toes passing through the front face or a trajectory that only clears because the crate is visually obscured.",
+            "reference_question": "What jump suits the crate height, distance, character proportions and intended effort?",
+            "influence_regions": [
+              "takeoff feet and legs",
+              "pelvis and trunk",
+              "arms",
+              "crate front and top"
+            ],
+            "learning_principles": [
+              "support_form",
+              "phase_timing",
+              "coupled_chain",
+              "reference_roles"
+            ],
+            "limits": "Broad and low do not supply measured dimensions or prescribe a particular takeoff pattern."
+          },
+          {
+            "criterion": "Accept the landing on the raised top",
+            "mechanism": "The receiving support must be visibly on the crate and the body must respond to arrival rather than continuing through the surface.",
+            "observable_target": "The chosen foot or feet contact the top with credible support, followed by coordinated leg and torso motion consistent with the incoming jump.",
+            "failure_probe": "Inspect first contact and peak landing compression; look for feet intersecting the lid, a hovering sole, knee collapse disconnected from the hip or an abrupt frozen body on impact.",
+            "reference_question": "What landing sequence and body response match the jump and crate-top material?",
+            "influence_regions": [
+              "soles and ankles",
+              "knees and hips",
+              "trunk",
+              "crate top"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "phase_timing",
+              "representation"
+            ],
+            "limits": "No universal crouch depth or symmetric landing is required."
+          },
+          {
+            "criterion": "Show balance regained after arrival",
+            "mechanism": "The character must resolve landing momentum into a supported state on the crate; corrections depend on how much imbalance the chosen performance contains.",
+            "observable_target": "Residual motion settles into a stable stance, with any foot, arm or trunk correction motivated by the preceding landing.",
+            "failure_probe": "Review landing through the final stance at intended speed; look for unresolved drift, a corrective step outside the top, an arbitrary wobble or a balance recovery supplied only by a cut.",
+            "reference_question": "What recovery magnitude and duration suit the landing and character intention?",
+            "influence_regions": [
+              "feet and support area",
+              "legs and pelvis",
+              "torso and arms",
+              "crate edges",
+              "camera and edit"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "support_form",
+              "coupled_chain",
+              "visibility_and_tolerance"
+            ],
+            "limits": "Regaining balance can be subtle; the brief does not require stumbling or flailing."
+          },
+          {
+            "criterion": "Keep the crate and attachments coherent under the landing",
+            "mechanism": "The crate's stability and compliance affect both contact and recovery, while garments and accessories must survive the compressed pose.",
+            "observable_target": "The crate remains stable or responds in an established plausible manner; feet stay related to its top and clothing/attachments remain coherent during compression and recovery.",
+            "failure_probe": "Inspect the crate base, lid, feet and most compressed pose; look for unexplained box translation, a lid moving through soles, belt/cloth penetration or sound/effects inconsistent with the visible structure.",
+            "reference_question": "Is the crate fixed, weighted, hollow or movable, and what response is appropriate to its construction and surface?",
+            "influence_regions": [
+              "crate top and base",
+              "ground interface",
+              "feet",
+              "hips and torso",
+              "garments and accessories",
+              "sound"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "representation",
+              "reference_roles",
+              "craft_inference"
+            ],
+            "limits": "A rigid stable crate need not move or flex. Its load capacity and mass cannot be inferred from the word crate alone."
+          }
+        ],
+        "gaps": [
+          "Crate dimensions, construction, stability and approach distance are unspecified.",
+          "The intended landing pattern and degree of balance recovery need performance evidence.",
+          "No candidate, revealing contact views or audiovisual evidence is supplied."
+        ]
+      },
+      {
+        "id": "M09",
+        "requirements": [
+          {
+            "criterion": "Prepare a clearly lateral hop with the map retained",
+            "mechanism": "The push direction and body organization must establish sideways travel while the occupied hand remains compatible with balance.",
+            "observable_target": "Preparation leads toward the channel crossing laterally relative to the character's established facing, with the rolled map securely held.",
+            "failure_probe": "Inspect facing, support and release; look for a forward jump disguised by camera angle, an unexplained lateral launch or a map released unintentionally during arm preparation.",
+            "reference_question": "What lateral hopping pattern, facing direction and map hold are intended, and is the hop one- or two-legged?",
+            "influence_regions": [
+              "takeoff feet and legs",
+              "pelvis and trunk",
+              "carrying arm and map",
+              "channel edge",
+              "camera"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "support_form",
+              "coupled_chain",
+              "reference_roles"
+            ],
+            "limits": "The ordinary brief does not settle the limb pattern; a fixed torso orientation or exact lateral angle is not prescribed."
+          },
+          {
+            "criterion": "Clear the channel and both edges during lateral flight",
+            "mechanism": "Both feet and any trailing leg must clear the obstacle as body travel carries the character to the far side.",
+            "observable_target": "The leading and trailing parts pass the channel without collision, and the lateral direction remains readable through the flight.",
+            "failure_probe": "Review both feet and channel edges across the airborne interval; look for a trailing toe clipping the near lip, a far-foot collision, a midair boost or camera motion that masks a direction change.",
+            "reference_question": "What clearance and flight timing fit the channel width, depth, edge heights and chosen hop?",
+            "influence_regions": [
+              "both feet and legs",
+              "pelvis and trunk",
+              "garments",
+              "channel edges",
+              "camera"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "representation",
+              "visibility_and_tolerance"
+            ],
+            "limits": "A small channel does not imply water, a particular depth or a large airborne pose."
+          },
+          {
+            "criterion": "Receive the sideways motion on the far support",
+            "mechanism": "Lateral momentum requires a compatible receiving stance and coordinated ankle, knee, hip and trunk response.",
+            "observable_target": "The receiving foot or feet find usable far-side ground and the body decelerates or continues without an unsupported sideways slide.",
+            "failure_probe": "Inspect landing and recovery in a view revealing lateral displacement; look for feet remaining fixed while the body drifts beyond them, knee/hip discontinuity or a corrective step into the channel.",
+            "reference_question": "How does the selected lateral hop accept momentum on this surface, and what recovery follows?",
+            "influence_regions": [
+              "receiving feet",
+              "ankles and knees",
+              "hips and trunk",
+              "far channel edge",
+              "free arm"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "phase_timing"
+            ],
+            "limits": "Do not impose a specific landing foot, stance width or visible wobble without a chosen performance."
+          },
+          {
+            "criterion": "Preserve the rolled-map grip through the lateral acceleration",
+            "mechanism": "The map's cylindrical form requires credible enclosure or a supported hold, and its orientation follows the carrying arm within that grip's freedom.",
+            "observable_target": "The rolled map stays visibly retained as wrist, elbow and shoulder respond to launch and landing; its ends clear the body and surroundings.",
+            "failure_probe": "Inspect grip during preparation and landing; look for a roll sliding through fingers, impossible wrist torsion, a fixed world-space map while the hand moves or body penetration concealed by the roll.",
+            "reference_question": "What are the roll dimensions, stiffness and grip, and how does that hold behave during a sideways hop?",
+            "influence_regions": [
+              "fingers and thumb",
+              "wrist and forearm",
+              "elbow and shoulder",
+              "rolled map",
+              "torso and sleeves"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "representation",
+              "evidence_owner",
+              "reference_roles"
+            ],
+            "limits": "A light map need not show pronounced lag or bending. Nearness to fingers does not prove a secure grip."
+          }
+        ],
+        "gaps": [
+          "Channel dimensions/material, facing direction and one- or two-leg hop pattern are unspecified.",
+          "Map dimensions, stiffness and carrying hand/grip are unspecified.",
+          "No action reference, candidate contact evidence or intended camera view is supplied."
+        ]
+      },
+      {
+        "id": "M10",
+        "requirements": [
+          {
+            "criterion": "Carry running momentum into a readable takeoff",
+            "mechanism": "The jump grows from the approach cadence and final support, rather than appearing as an unrelated vertical action.",
+            "observable_target": "Running strides progress into a coordinated takeoff with coherent foot support and a clear forward destination.",
+            "failure_probe": "Review several approach contacts through release; look for an unmotivated stop, foot skating, a last-frame position jump or body lift disconnected from the final supporting stride.",
+            "reference_question": "What running-jump reference matches the intended speed, obstacle or distance and takeoff pattern?",
+            "influence_regions": [
+              "approach feet and legs",
+              "pelvis and trunk",
+              "arms",
+              "takeoff ground",
+              "camera"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "support_form",
+              "coupled_chain",
+              "reference_roles"
+            ],
+            "limits": "The brief supplies no jump distance, obstacle or exact cadence; do not prescribe one universal final-step adjustment."
+          },
+          {
+            "criterion": "Preserve forward travel through the airborne phase",
+            "mechanism": "Flight follows the launch while limb organization prepares the character for a landing that can return to running.",
+            "observable_target": "The airborne body advances coherently, clears any established obstacle and approaches a receiving contact compatible with continued travel.",
+            "failure_probe": "Review the complete flight at intended speed with camera effects distinguished; look for hovering, midair propulsion, trajectory snaps or a landing pose that implies a stop inconsistent with the continuation.",
+            "reference_question": "What flight duration and limb coordination connect this takeoff to a running exit?",
+            "influence_regions": [
+              "whole-body travel",
+              "legs and feet",
+              "arms and torso",
+              "obstacle if present",
+              "camera"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "reference_roles"
+            ],
+            "limits": "An obstacle must not be invented to explain the action. Exact ballistic parameters need scale, timing and camera evidence."
+          },
+          {
+            "criterion": "Turn landing into continued running",
+            "mechanism": "The receiving contact accepts downward motion while preserving enough forward progression for the next stride.",
+            "observable_target": "Landing support flows into the next running support without a settled stop, implausible rebound or abrupt restoration of speed.",
+            "failure_probe": "Inspect the last flight frames, first contact and next push-off densely; look for foot sliding, a locked receiving leg, a body freeze or a speed jump between landing and the next step.",
+            "reference_question": "How does the chosen performance manage landing load and the first post-jump stride at the intended speed?",
+            "influence_regions": [
+              "receiving foot and ankle",
+              "knees and hips",
+              "pelvis and trunk",
+              "arms",
+              "landing ground"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "phase_timing",
+              "representation"
+            ],
+            "limits": "No mandatory landing foot or crouch depth is implied; the needed response depends on the chosen run and jump."
+          },
+          {
+            "criterion": "Make two subsequent strides unambiguously continuous",
+            "mechanism": "The requested continuation requires sustained alternating support and forward intention beyond the landing, rather than a terminal recovery pose.",
+            "observable_target": "Two strides after landing are visibly connected to the run, with coherent contacts, body progression, arm/garment response and editorial continuity.",
+            "failure_probe": "Review landing through both subsequent strides at normal speed and across any cut; count the post-landing events against an explicit stride convention. Look for repeated poses, missing supports, a stop before the second stride or a cut concealing discontinuity.",
+            "reference_question": "Does two strides mean two steps or two full gait cycles in the intended brief, and what framing preserves the agreed continuation?",
+            "influence_regions": [
+              "both legs and feet",
+              "pelvis and trunk",
+              "arms",
+              "garments and attachments",
+              "ground",
+              "camera and edit",
+              "footstep sound"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "visibility_and_tolerance",
+              "unknown_evidence",
+              "craft_inference"
+            ],
+            "limits": "The landing contact should be distinguished from the requested subsequent strides. Editorial omission cannot establish unseen continuation."
+          }
+        ],
+        "gaps": [
+          "Approach speed, jump distance or obstacle, landing surface and intended stride-count convention are unspecified.",
+          "Reference footage must include approach, takeoff, landing and the full requested continuation.",
+          "No candidate sequence, playback metadata, camera continuity or synchronized sound evidence is supplied."
+        ]
+      }
+    ]
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.167.0-alpha.3.2 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a1b38d-0c7a-7223-a05d-b3abafe82ad0",
+    "turn_id": "01a1b38d-0cce-72d1-bc6e-0f4f953526c3",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 26840,
+        "inputTokens": 14759,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 12081,
+        "reasoningOutputTokens": 2070
+      },
+      "last": {
+        "totalTokens": 26840,
+        "inputTokens": 14759,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 12081,
+        "reasoningOutputTokens": 2070
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "planner",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "verdict": "PASS",
+  "run_digest": "4375ddc696642aad1e9158b11e2273775aeb5ace98af48798179b7b393158e36",
+  "observation": "Actual frame276save with source intact, scripts disabled and no blocked/known native defects. Technical persistence only.",
+  "comparison": "Exact admitted source; next process must test visible owners and restoration.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/workflow517-c2-save/snapshot.json",
+      "sha256": "958ec8aab10af7cf2c8c08105ac9c6f8e6aea5abd9eeb2ab85bcae3c2080633e"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/workflow517-c2-save/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/workflow517-c2-save/script-diagnostics.json",
+      "sha256": "437993a6fce316245a83eac5cc29bd6cc9eaef4c96f29f07b1152a71fd78a80b"
+    },
+    "native": {
+      "path": ".runtime/factory-native/workflow517-c2-save/scene.blend",
+      "sha256": "a79c0cb02595e4592d7e1711d559561f10eb978c57903ed0bf9883113fc79ba2"
+    }
+  },
+  "proof_kinds397": [
+    "transport"
+  ]
+}

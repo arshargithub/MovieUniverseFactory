@@ -1,0 +1,215 @@
+{
+  "packet_digest": "c2844a2de8c3f4fa875f9663ab6c48ae562b589a2ecce5438815c8a2293e4d7d",
+  "checks": [
+    {
+      "id": "reuse_envelope",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Reused existing controllers, source masters and exact static acceptance; no anatomical reconstruction.",
+      "observation": "Reused existing controllers, source masters and exact static acceptance; no anatomical reconstruction.",
+      "evidence": [
+        {
+          "path": "results/workflow517/CAPABILITY_FINAL.json",
+          "sha256": "84c4e9ba1cef8d2a5c59f69dd1ac6b1f9f4d925223e51fa54f36e81afe412c87"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "517items1\u20138and518three technical cycles applied; original artistic task/history untouched; no9or spend inferred.",
+      "observation": "517items1\u20138and518three technical cycles applied; original artistic task/history untouched; no9or spend inferred.",
+      "evidence": [
+        {
+          "path": "results/workflow517/ACTIVE_CONTEXT.json",
+          "sha256": "44dec25b5ebb41fac8f3ab1a7b85a595d10d368596309800d9776f8af2dd2497"
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Bounded qualification path with early native/novel-task proofs and explicit method/capability stops.",
+      "observation": "Bounded qualification path with early native/novel-task proofs and explicit method/capability stops.",
+      "evidence": [
+        {
+          "path": "results/workflow517/STRATEGY.md",
+          "sha256": "e9c7d695c333fd471f280ce7a4a5f5ff0c6acd9668949fd51aaddcc27ccbd2ec"
+        },
+        {
+          "path": "results/workflow517/REPORT.md",
+          "sha256": "a6c6ded3a404fffce10f2213681d1edd90899b13d753ccd13e45adb10d119584"
+        }
+      ]
+    },
+    {
+      "id": "visual_gate",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Actual pixels/readbacks inspected; broader FAIL/unknown vetoes tested. Realistic anatomy/full-speed acceptance withheld.",
+      "observation": "Actual pixels/readbacks inspected; broader FAIL/unknown vetoes tested. Realistic anatomy/full-speed acceptance withheld.",
+      "evidence": [
+        {
+          "path": "results/workflow517/CAMPAIGN_ASSESSMENT.json",
+          "sha256": "935e2b0e73deb0133b11c4d372f1d91535341d8a51a16b937ec6bcc6cadcb15a"
+        },
+        {
+          "path": "results/workflow517/native/PRODUCER_CURRENT_RECEIPT.json",
+          "sha256": "fcb7921737ef21125549420570c42ba3157c38fea198a53af918fd3d47010f6c"
+        }
+      ]
+    },
+    {
+      "id": "anticipation",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "50unfamiliar briefs test specific mechanisms; source/ownership/topology/clock hypotheses evaluated without global semantic-accuracy claims.",
+      "observation": "50unfamiliar briefs test specific mechanisms; source/ownership/topology/clock hypotheses evaluated without global semantic-accuracy claims.",
+      "evidence": [
+        {
+          "path": "results/workflow517/CAMPAIGN_ASSESSMENT.json",
+          "sha256": "935e2b0e73deb0133b11c4d372f1d91535341d8a51a16b937ec6bcc6cadcb15a"
+        },
+        {
+          "path": "results/workflow517/TEMPORAL_EVIDENCE.json",
+          "sha256": "e99d5fe955cdc3d17576a00f9533f129ce9fdc071456e8497315b876f5a97f93"
+        }
+      ]
+    },
+    {
+      "id": "stopping",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Eight calls and four technical reservations exhausted; finite package closed, no automatic variants or calibration renewal.",
+      "observation": "Eight calls and four technical reservations exhausted; finite package closed, no automatic variants or calibration renewal.",
+      "evidence": [
+        {
+          "path": "results/workflow517/ACTIVE_CONTEXT.json",
+          "sha256": "44dec25b5ebb41fac8f3ab1a7b85a595d10d368596309800d9776f8af2dd2497"
+        }
+      ]
+    },
+    {
+      "id": "versioning",
+      "kind": "technical",
+      "status": "PASS",
+      "action_taken": "Canonical returned worker outputs and stronger save-lineage/writer checks; immutable original protocol plus verified correction chain retained.",
+      "observation": "Canonical returned worker outputs and stronger save-lineage/writer checks; immutable original protocol plus verified correction chain retained.",
+      "evidence": [
+        {
+          "path": "results/workflow517/native/PRODUCER_CURRENT_RECEIPT.json",
+          "sha256": "fcb7921737ef21125549420570c42ba3157c38fea198a53af918fd3d47010f6c"
+        },
+        {
+          "path": "results/workflow517/PROTOCOL_CORRECTION.json",
+          "sha256": "2166d6738f19c6a3ae7d9c8190a9d8fb1de586b83ba54505b162372305778db8"
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Known runtime tokens/process sums recorded; root time/cost unknown and no efficiency percentage inferred.",
+      "observation": "Known runtime tokens/process sums recorded; root time/cost unknown and no efficiency percentage inferred.",
+      "evidence": [
+        {
+          "path": "results/workflow517/RESOURCE_MEASUREMENTS.json",
+          "sha256": "a3f1af0f51576a8e0fa0a4bdd059c09ea9e8bd1bd324576b3e06751724cd8b0f"
+        },
+        {
+          "path": "results/workflow517/closure/PROCESS_MEASUREMENTS.json",
+          "sha256": "406fdec391b499d8348b80628b2e39b62ead0a8ceb426cc47e16e6c1baccc9f6"
+        }
+      ]
+    },
+    {
+      "id": "retrieval",
+      "kind": "technical",
+      "status": "PASS",
+      "action_taken": "Fresh scoped closure packet; old sources/history retained, new public status pointer and source-bound causal protocol verified.",
+      "observation": "Fresh scoped closure packet; old sources/history retained, new public status pointer and source-bound causal protocol verified.",
+      "evidence": [
+        {
+          "path": "results/workflow517/ADOPTION_CURRENT.json",
+          "sha256": "669e3e6432bcfb4551958becf3a387d6436147b9341acfc28f66d5d1919c9d62"
+        },
+        {
+          "path": "results/workflow517/ACTIVE_CONTEXT.json",
+          "sha256": "44dec25b5ebb41fac8f3ab1a7b85a595d10d368596309800d9776f8af2dd2497"
+        }
+      ]
+    },
+    {
+      "id": "current_state",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Current canonical518status and live budgets supersede old focus notes. Item9remains unadmitted.",
+      "observation": "Current canonical518status and live budgets supersede old focus notes. Item9remains unadmitted.",
+      "evidence": [
+        {
+          "path": "results/workflow517/ACTIVE_CONTEXT.json",
+          "sha256": "44dec25b5ebb41fac8f3ab1a7b85a595d10d368596309800d9776f8af2dd2497"
+        }
+      ]
+    },
+    {
+      "id": "au_reuse",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Native producer is exact static scope only; source body correspondence and moving grip unqualified; local commits are not remote protection.",
+      "observation": "Native producer is exact static scope only; source body correspondence and moving grip unqualified; local commits are not remote protection.",
+      "evidence": [
+        {
+          "path": "results/workflow517/CAPABILITY_FINAL.json",
+          "sha256": "84c4e9ba1cef8d2a5c59f69dd1ac6b1f9f4d925223e51fa54f36e81afe412c87"
+        },
+        {
+          "path": "results/workflow517/REPORT.md",
+          "sha256": "a6c6ded3a404fffce10f2213681d1edd90899b13d753ccd13e45adb10d119584"
+        }
+      ]
+    },
+    {
+      "id": "au_review",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Separate anticipation, pixel observation and enforcement; never count unrelated rejection as perceptual detection. Full-speed AV stays Director313.",
+      "observation": "Separate anticipation, pixel observation and enforcement; never count unrelated rejection as perceptual detection. Full-speed AV stays Director313.",
+      "evidence": [
+        {
+          "path": "results/workflow517/REPORT.md",
+          "sha256": "a6c6ded3a404fffce10f2213681d1edd90899b13d753ccd13e45adb10d119584"
+        },
+        {
+          "path": "results/workflow517/closure/test-stdout.txt",
+          "sha256": "9956c6a26e207d56902a8a05d0c1e552156158ef4f16919485947a0f28f6b216"
+        }
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "prediction": "Static acceptance may conceal missing moving ownership.",
+      "observation": "Visible fist/bridge stay fixed while body changes under the native control.",
+      "response": "Withhold moving qualification and make connection proof the next proposed scope.",
+      "result": "resolved"
+    },
+    {
+      "prediction": "A reused derivative may not preserve source chronology.",
+      "observation": "Source frame resets prove three whole-passage loops, not slow motion.",
+      "response": "Correct the initial inference through a verified protocol amendment; reject derivative clock.",
+      "result": "resolved"
+    },
+    {
+      "prediction": "Local success may coexist with a coupled-region blocker.",
+      "observation": "Controller tests preserve local PASS and broader FAIL as nonqualified.",
+      "response": "Require wider outcome review and a scope-qualified profile.",
+      "result": "resolved"
+    }
+  ],
+  "adjacent_regressions": "Original native0f3hash and artistic556/561counters preserved; no asset/horse/tail/camera change or new media acceptance. Full software regression suite passes with current stricter bindings.",
+  "stopping_reason": "Adopted bounded qualification package complete. Four native technical slots/eight calls used; no production or calibration renewal inferred."
+}

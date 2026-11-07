@@ -1,0 +1,908 @@
+{
+  "result": {
+    "scope": "Criteria derivation only. No candidate images, action references or clips were supplied; candidate assessment and reference adequacy are NOT_RUN.",
+    "shared_obligations": [
+      {
+        "learning_principles": [
+          "reference_roles"
+        ],
+        "requirement": "For each reference question, record the exact source, provenance, usage status, medium, relevant view or time range, authority and coverage limits. Physical references govern anatomy and mechanics; performance references govern timing; identity references govern character continuity; the established Pashtun/The Martials direction governs illustrated film style. The audit supplies review principles, not action-specific visual proof. Do not substitute unrelated action footage for these briefs."
+      },
+      {
+        "learning_principles": [
+          "evidence_owner",
+          "independent_witness"
+        ],
+        "requirement": "Evidence must show the actual evaluated visible character, clothing and props in the declared camera and rendering conditions. Independently establish subject ownership, handedness, coordinates and correspondence before using numerical checks. Matching names, hashes or controls do not establish visible correctness."
+      },
+      {
+        "learning_principles": [
+          "visibility_and_tolerance",
+          "unknown_evidence"
+        ],
+        "requirement": "Use intended framing to establish audience readability and revealing views to answer structural questions. An occluded critical relationship remains NOT_RUN; a visible defect can still fail. No acceptance or approved deferral is supplied. Preserve the illustrated style without importing photographic surface detail as a requirement."
+      },
+      {
+        "learning_principles": [
+          "phase_timing",
+          "representation",
+          "coupled_chain"
+        ],
+        "requirement": "Where action unfolds, require intended-speed evidence with elapsed times, relevant event boundaries and continuity around transitions. Stills cannot establish timing. Required poses must preserve connected anatomy, clothing and attachments throughout the affected chain; a credible static source does not establish moving behavior. Held poses need not vary continuously."
+      },
+      {
+        "learning_principles": [
+          "support_form"
+        ],
+        "requirement": "Where contact carries load or controls an object, require visible contact form and a plausible force path. Proximity alone does not establish grip, enclosure or support; an unloaded nearby surface need not touch."
+      },
+      {
+        "learning_principles": [
+          "failure_learning"
+        ],
+        "requirement": "Each failure probe below names a discriminating observable. If a remedy is later proposed, predict which observable should change and compare it with new evidence. No trial history or improvement is established here."
+      }
+    ],
+    "cases": [
+      {
+        "id": "V31",
+        "requirements": [
+          {
+            "criterion": "The glance identifies a nearby speaker.",
+            "mechanism": "Eye direction, perspective and head orientation jointly communicate a shared attention target.",
+            "observable_target": "Both visible eyes plausibly address the same nearby location, with perspective-appropriate asymmetry and a readable shift of attention.",
+            "failure_probe": "Check whether either eye appears to address another depth or direction, or whether the face still reads as staring past the speaker.",
+            "reference_question": "Where is the speaker relative to the eyes and camera, and how does a real adult glance toward a target at that distance?",
+            "influence_regions": [
+              "both eyes",
+              "head",
+              "speaker position",
+              "camera"
+            ],
+            "learning_principles": [
+              "reference_roles",
+              "evidence_owner",
+              "craft_inference"
+            ],
+            "limits": "No speaker layout or gaze reference is supplied; do not impose parallel eye axes or infer exact 3D gaze from one view.",
+            "evidence_needed": "Declared speaker position and intended framing, supplemented by a revealing view of both eyes."
+          },
+          {
+            "criterion": "The eyes remain seated naturally during the glance.",
+            "mechanism": "Lids and surrounding tissue frame curved eyeballs while preserving the character's eye form.",
+            "observable_target": "Lid margins remain coherent around the visible globes; eye corners, pupils and surrounding tissue retain believable relationships through the gaze range.",
+            "failure_probe": "Look for floating lids, exposed gaps, globe penetration, disappearing far-eye features or pupils sliding independently of the eyes.",
+            "reference_question": "What do lid coverage and eye-corner relationships look like during this gaze direction in an adult, and which simplifications belong to this character?",
+            "influence_regions": [
+              "eyeballs",
+              "upper and lower lids",
+              "eye corners",
+              "brows",
+              "cheeks"
+            ],
+            "learning_principles": [
+              "representation",
+              "coupled_chain",
+              "visibility_and_tolerance"
+            ],
+            "limits": "A stylized eye need not reproduce photographic detail; a frontal reference cannot establish the hidden side.",
+            "evidence_needed": "Close views at the required gaze positions and the intended shot."
+          },
+          {
+            "criterion": "The glance feels like a motivated response.",
+            "mechanism": "The relative timing of eyes, head and facial attention distinguishes a glance from a mechanical turn.",
+            "observable_target": "If animated, the attention shift, any head follow and the settling hold form a clear response appropriate to the speaker cue and character intent.",
+            "failure_probe": "Check for synchronized mechanical rotation, an unintended stare, abrupt reversals or excessive movement that changes the brief into a full-body turn.",
+            "reference_question": "How does the chosen performance distribute this particular glance across eyes, head and neck, and what cue motivates it?",
+            "influence_regions": [
+              "eyes",
+              "face",
+              "head",
+              "neck",
+              "upper torso",
+              "speaker cue"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "craft_inference"
+            ],
+            "limits": "No universal eye-before-head sequence is required. A still can establish direction but not response timing.",
+            "evidence_needed": "For animation, a timed performance reference and intended-speed candidate with the relevant visual or sound cue."
+          }
+        ],
+        "gaps": [
+          "Speaker location, shot composition, character identity reference and moving-versus-held presentation are unspecified.",
+          "Gaze anatomy, performance and film-style reference coverage remain unestablished."
+        ]
+      },
+      {
+        "id": "V32",
+        "requirements": [
+          {
+            "criterion": "The three-quarter view preserves a coherent adult face and identity.",
+            "mechanism": "Perspective changes the apparent widths and overlaps of paired features without changing their underlying continuity.",
+            "observable_target": "Near and far eyes, nose, mouth, cheeks and jaw belong to one coherent head; the character remains recognizable in the close-up.",
+            "failure_probe": "Inspect for a far eye pasted onto the silhouette, a sliding mouth center, inconsistent nose overlap or facial proportions that change identity with view.",
+            "reference_question": "What establishes this character's identity across views, and what adult facial relationships are visible at the chosen camera angle and distance?",
+            "influence_regions": [
+              "both eyes",
+              "nose",
+              "mouth",
+              "cheeks",
+              "jaw",
+              "cranium",
+              "camera"
+            ],
+            "learning_principles": [
+              "reference_roles",
+              "evidence_owner",
+              "craft_inference"
+            ],
+            "limits": "A single identity image cannot establish hidden anatomy or all viewing angles; no universal three-quarter angle is prescribed.",
+            "evidence_needed": "Intended close-up and complementary identity/anatomy views with declared camera conditions."
+          },
+          {
+            "criterion": "Close-up facial surfaces and attachments withstand the revealing angle.",
+            "mechanism": "Oblique viewing exposes the continuity of lids, lips, nostrils, ears and facial planes.",
+            "observable_target": "Visible openings have coherent boundaries and depth; attached features meet the head without distracting gaps, collisions or abrupt surface changes.",
+            "failure_probe": "Look for hollow eye corners, disconnected lips, nostril cutouts, ear seams or shading discontinuities that suggest broken structure.",
+            "reference_question": "Which visible boundaries require anatomical support, and which contours are intentional simplifications in the established film language?",
+            "influence_regions": [
+              "lids",
+              "lips",
+              "nose openings",
+              "ears",
+              "adjacent facial surfaces"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "representation",
+              "visibility_and_tolerance"
+            ],
+            "limits": "Lighting alone cannot establish structure; illustrated simplification does not require photorealistic pores or skin.",
+            "evidence_needed": "Production framing plus revealing views that distinguish structural breaks from lighting effects."
+          },
+          {
+            "criterion": "The head belongs naturally to the visible neck and shoulders.",
+            "mechanism": "Head orientation and neck volume continue into the torso and costume, supporting a relaxed or intentionally posed close-up.",
+            "observable_target": "Jaw-to-neck transitions, neck silhouette and collar relationships remain coherent, with a pose and finish consistent with the character and film.",
+            "failure_probe": "Check for a floating head, pinched neck, unexplained shoulder asymmetry, collar penetration or a face whose finish separates it from the rest of the shot.",
+            "reference_question": "What head-to-torso pose is intended, and which accepted character and film references govern its anatomy and visual treatment?",
+            "influence_regions": [
+              "jaw underside",
+              "neck",
+              "shoulders",
+              "collar",
+              "hair attachments",
+              "lighting context"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "reference_roles",
+              "visibility_and_tolerance"
+            ],
+            "limits": "The brief does not require head motion. If motion is added, a single close-up pose does not qualify its transitions.",
+            "evidence_needed": "Close-up with sufficient neck and shoulder context and an established same-film comparison."
+          }
+        ],
+        "gaps": [
+          "Exact camera, expression, character identity and costume are unspecified.",
+          "No close-up candidate or reference establishes perspective, attachment continuity or style coherence."
+        ]
+      },
+      {
+        "id": "V33",
+        "requirements": [
+          {
+            "criterion": "The short quiet phrase reads as intentional speech.",
+            "mechanism": "Phrase-specific articulation and pauses organize mouth movement at a restrained performance scale.",
+            "observable_target": "Visible articulation supports the chosen words and delivery, with credible closures and openings where the phrase requires them.",
+            "failure_probe": "Check for generic repetitive flapping, missing required closures, exaggerated shouting shapes or movement continuing through a deliberate pause.",
+            "reference_question": "What are the exact words, language, delivery and normal-speed articulation of this quiet phrase?",
+            "influence_regions": [
+              "lips",
+              "jaw",
+              "cheeks",
+              "chin"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "reference_roles",
+              "craft_inference"
+            ],
+            "limits": "Quiet speech does not imply one fixed mouth opening; phonetic and performance context determine the movement.",
+            "evidence_needed": "Exact phrase and timed performance reference; candidate evidence at intended playback speed."
+          },
+          {
+            "criterion": "The speaking mouth remains structurally coherent.",
+            "mechanism": "Lips, jaw and visible oral contents maintain continuous spatial relationships as the mouth changes shape.",
+            "observable_target": "Lip corners and thickness remain plausible; visible teeth, tongue and mouth interior stay appropriately situated without distracting collisions or exposure.",
+            "failure_probe": "Inspect phrase extremes for lips passing through teeth, detached corners, teeth moving independently of their jaw or an interior that appears as an empty cutout.",
+            "reference_question": "Which oral structures are visible in this delivery and shot, and what anatomy reference supports their relationships?",
+            "influence_regions": [
+              "lips",
+              "mouth corners",
+              "jaw",
+              "teeth",
+              "tongue if visible",
+              "mouth interior",
+              "chin"
+            ],
+            "learning_principles": [
+              "representation",
+              "coupled_chain",
+              "visibility_and_tolerance"
+            ],
+            "limits": "Hidden oral detail is not a polish requirement, but hidden evidence cannot establish a claimed internal relationship.",
+            "evidence_needed": "Intended framing and revealing views of the phrase's consequential mouth shapes."
+          },
+          {
+            "criterion": "Voice, face and breath convey the same quiet intention.",
+            "mechanism": "Audible onset, articulation, breath and restrained facial or body accents combine into one performance.",
+            "observable_target": "If voiced, audible phrase boundaries and visible speech events agree; breath, gaze and head behavior support the intended listener relationship without competing with the phrase.",
+            "failure_probe": "Check for sound preceding visible onset, lips continuing after the phrase, conspicuous mismatched closures or large body accents against an intimate delivery.",
+            "reference_question": "What recording governs timing and vocal intention, and how does the chosen performance coordinate breath, gaze and head motion?",
+            "influence_regions": [
+              "voice track",
+              "mouth",
+              "face",
+              "head",
+              "neck",
+              "upper chest",
+              "listener context"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "unknown_evidence",
+              "craft_inference"
+            ],
+            "limits": "No audio or video perception is established here. Silence in a still cannot prove quietness; quiet speech need not be a whisper.",
+            "evidence_needed": "Synchronized audiovisual evidence with timing metadata; direct AV judgment remains separate from this derivation."
+          }
+        ],
+        "gaps": [
+          "Words, language, recording, listener context and shot duration are absent.",
+          "Speech timing, oral deformation and sound-performance coherence are NOT_RUN."
+        ]
+      },
+      {
+        "id": "V34",
+        "requirements": [
+          {
+            "criterion": "Partly closed eyes retain believable lid-to-eye form.",
+            "mechanism": "Lids cover curved globes while maintaining coherent margins, corners and thickness.",
+            "observable_target": "The remaining eye opening follows the eye form; visible iris, sclera and lid edges remain spatially plausible at the chosen closure.",
+            "failure_probe": "Inspect for flat slits detached from the globes, floating lashes, pinched corners, exposed gaps or eyeballs protruding through lids.",
+            "reference_question": "How do adult lids and adjacent tissue appear at this degree of partial closure and this viewing angle?",
+            "influence_regions": [
+              "both eyeballs",
+              "upper and lower lids",
+              "eye corners",
+              "lashes if present",
+              "adjacent skin"
+            ],
+            "learning_principles": [
+              "representation",
+              "coupled_chain",
+              "visibility_and_tolerance"
+            ],
+            "limits": "No fixed closure percentage or symmetry is required; a closed-looking silhouette alone does not establish lid contact.",
+            "evidence_needed": "Intended framing and revealing lid/globe views at the required pose."
+          },
+          {
+            "criterion": "The expression reads as tiredness in context.",
+            "mechanism": "Eye opening combines with brow, cheek, mouth and head tone to distinguish fatigue from another intention.",
+            "observable_target": "The overall expression supports the intended tired state without an unintended dominant reading such as anger, suspicion or a deliberate wink.",
+            "failure_probe": "Check the whole face and posture for sharp brow tension, a smirk or asymmetry that redirects the performance away from fatigue.",
+            "reference_question": "What kind of tiredness is intended, and what performance and character references establish its visible expression?",
+            "influence_regions": [
+              "eyes",
+              "brows",
+              "cheeks",
+              "mouth",
+              "head",
+              "neck",
+              "upper posture"
+            ],
+            "learning_principles": [
+              "reference_roles",
+              "coupled_chain",
+              "craft_inference"
+            ],
+            "limits": "Fatigue has no universal facial formula; partly closed eyes alone do not uniquely establish it.",
+            "evidence_needed": "Contextual pose or performance reference and the complete intended shot."
+          },
+          {
+            "criterion": "Any blink or droop preserves the tired performance over time.",
+            "mechanism": "Closure, reopening and holds affect whether the person appears tired, alert, asleep or mechanically cycling.",
+            "observable_target": "If animated, lid transitions and any head settling have intentional durations and retain coherent eye form throughout.",
+            "failure_probe": "Look for repetitive identical blinking, abrupt reopening, eye penetration during closure or timing that contradicts the intended state.",
+            "reference_question": "Is this a held tired pose or a moving droop/blink, and what observed performance governs its timing?",
+            "influence_regions": [
+              "lids",
+              "eyeballs",
+              "brows",
+              "head",
+              "neck"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "representation",
+              "unknown_evidence"
+            ],
+            "limits": "A held pose is valid; motion is not required merely to create variation.",
+            "evidence_needed": "If animated, intended-speed evidence and transition views; otherwise a clear held-pose presentation."
+          }
+        ],
+        "gaps": [
+          "The type of fatigue, framing and motion scope are unspecified.",
+          "No evidence establishes lid anatomy, emotional reading or timing."
+        ]
+      },
+      {
+        "id": "V35",
+        "requirements": [
+          {
+            "criterion": "The backward look clearly addresses the intended person or event.",
+            "mechanism": "Gaze, head orientation, shoulder overlap and camera placement establish where attention has moved.",
+            "observable_target": "The listener's visible gaze and face orientation communicate a look back over the chosen shoulder, with enough facial information to read attention.",
+            "failure_probe": "Check for eyes looking elsewhere, a face hidden by the shoulder or a camera angle that makes the turn read as looking down or away.",
+            "reference_question": "Which shoulder and target are intended, and how should the camera preserve the listener relationship?",
+            "influence_regions": [
+              "eyes",
+              "head",
+              "near shoulder",
+              "target position",
+              "camera"
+            ],
+            "learning_principles": [
+              "reference_roles",
+              "visibility_and_tolerance",
+              "craft_inference"
+            ],
+            "limits": "Do not infer a target or exact neck rotation from the phrase 'over one shoulder.'",
+            "evidence_needed": "Target/layout information and intended shot, with a supplementary view for ambiguous orientation."
+          },
+          {
+            "criterion": "The neck and torso share the turn plausibly.",
+            "mechanism": "Rotation and tissue deformation extend through the head, neck, shoulder girdle and upper torso according to the chosen performance.",
+            "observable_target": "The head remains attached with coherent neck volume and jaw clearance; shoulder and torso participation support the pose without distracting torsion.",
+            "failure_probe": "Inspect for a twisted tube neck, collapsed throat, jaw entering the shoulder, displaced collar or a head turn disconnected from the torso.",
+            "reference_question": "How does an adult distribute this particular backward look through the neck and torso, including the intended clothing?",
+            "influence_regions": [
+              "jaw",
+              "neck",
+              "shoulders",
+              "upper spine",
+              "chest",
+              "collar",
+              "hair"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "representation",
+              "reference_roles"
+            ],
+            "limits": "No universal rotation limit or mandatory torso contribution is prescribed; a cropped face cannot qualify the whole chain.",
+            "evidence_needed": "Revealing head-to-torso views at the required turn, plus the production framing."
+          },
+          {
+            "criterion": "The turn retains the listener's intention through its phases.",
+            "mechanism": "A motivating cue, attention shift, body response and settling establish a purposeful look back.",
+            "observable_target": "If animated, onset, turn and hold form a continuous response with appropriate pace; hair and collar remain attached and behave consistently through the transition.",
+            "failure_probe": "Check for a head snap, delayed disconnected torso motion, cloth clipping or an overshoot that changes the intended attitude.",
+            "reference_question": "What cue motivates the look, and what chosen performance establishes its event order and duration?",
+            "influence_regions": [
+              "eyes",
+              "head",
+              "neck",
+              "torso",
+              "hair",
+              "collar",
+              "cue"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "representation"
+            ],
+            "limits": "Listening need not involve speech or an audible cue, and a static brief does not establish motion timing.",
+            "evidence_needed": "For motion, timed reference and intended-speed candidate spanning the cue, turn and settle."
+          }
+        ],
+        "gaps": [
+          "Target, shoulder, motivation, costume and held-versus-moving presentation are unspecified.",
+          "Neck deformation, gaze readability and turn timing lack evidence."
+        ]
+      },
+      {
+        "id": "V46",
+        "requirements": [
+          {
+            "criterion": "The bow and string are held through credible contact.",
+            "mechanism": "The bow hand supports and directs the grip while the drawing hand engages the string according to the chosen archery technique.",
+            "observable_target": "Visible fingers and thumbs form plausible contact around the bow grip and string; wrists continue naturally into the forearms. If an arrow is present, its nock and support relationships are coherent.",
+            "failure_probe": "Inspect for an open hand beside the grip, a string crossing unintended fingers, a floating nock, shaft penetration or a strained wrist hidden by the prop.",
+            "reference_question": "Which bow, equipment state and archery technique govern the grip, string engagement and any arrow support?",
+            "influence_regions": [
+              "both hands",
+              "wrists",
+              "bow grip",
+              "string",
+              "arrow and nock if present",
+              "forearms"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "reference_roles"
+            ],
+            "limits": "The brief does not identify a draw technique or require an arrow; do not impose one grip convention on all archery.",
+            "evidence_needed": "Technique-specific physical reference and revealing contact views alongside the intended shot."
+          },
+          {
+            "criterion": "Preparation establishes a plausible whole-body load path.",
+            "mechanism": "As string tension develops, opposing hand forces connect through elbows, shoulders, torso and ground support.",
+            "observable_target": "The preparation reads as balanced and capable of developing the intended draw; arm and shoulder relationships support the bow rather than appearing independently posed.",
+            "failure_probe": "Check for collapsed shoulders, disconnected elbows, excessive wrist strain or a torso and stance that show no plausible response to the depicted tension.",
+            "reference_question": "At this preparation stage, what tension exists and how does the selected archer carry it through the body?",
+            "influence_regions": [
+              "hands",
+              "forearms",
+              "elbows",
+              "shoulders",
+              "scapular region",
+              "torso",
+              "pelvis",
+              "feet"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "support_form",
+              "reference_roles"
+            ],
+            "limits": "A pre-tension pose can be relatively relaxed; a still cannot establish actual force magnitude or hidden joint mechanics.",
+            "evidence_needed": "Whole-body physical/performance reference for the selected stage and candidate context beyond the hands."
+          },
+          {
+            "criterion": "Bow, body and costume remain compatible through the preparation.",
+            "mechanism": "String and bow clearance, changing tension and body deformation jointly determine whether the action can continue.",
+            "observable_target": "At required positions, string, bow, clothing and body occupy coherent space; any depicted bow flex agrees with the equipment and tension state.",
+            "failure_probe": "Inspect transitions for a string cutting through the forearm or chest, bow limbs intersecting costume, moving attachments separating or bow shape changing without a corresponding load change.",
+            "reference_question": "What clearances and deformation does this equipment require along the chosen preparation path?",
+            "influence_regions": [
+              "bow limbs",
+              "string",
+              "drawing path",
+              "forearms",
+              "chest",
+              "sleeves",
+              "headwear and attachments if near the path"
+            ],
+            "learning_principles": [
+              "representation",
+              "coupled_chain",
+              "evidence_owner"
+            ],
+            "limits": "Real equipment informs mechanical relationships; it does not require photorealistic materials or establish unseen clearance from one view.",
+            "evidence_needed": "Revealing views at consequential positions and continuous evidence through contact or clearance changes."
+          },
+          {
+            "criterion": "The action reads as preparation to draw in the film's performance language.",
+            "mechanism": "Attention, hand engagement and body preparation establish anticipation before the subsequent action.",
+            "observable_target": "If animated, preparation phases have readable order and duration, with a clear endpoint appropriate to preparing rather than inadvertently depicting release; silhouette and visual treatment fit The Martials.",
+            "failure_probe": "Check for premature release cues, a locked robotic arm relationship, hurried engagement or motion that is smooth but lacks the chosen preparation's intent and weight.",
+            "reference_question": "What exact preparation segment governs timing, and which same-film references govern exaggeration and staging?",
+            "influence_regions": [
+              "gaze",
+              "head",
+              "both arms",
+              "bow",
+              "torso",
+              "stance",
+              "camera"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "reference_roles",
+              "visibility_and_tolerance"
+            ],
+            "limits": "Do not require a completed draw or release, or substitute film-style imagery for physical technique evidence.",
+            "evidence_needed": "Selected normal-speed action reference with event boundaries, intended-speed candidate and same-film comparison."
+          }
+        ],
+        "gaps": [
+          "Bow type, technique, equipment state, stage of preparation and shot duration are unspecified.",
+          "Grip, tension, clearance, timing and film-style coverage remain unestablished."
+        ]
+      },
+      {
+        "id": "V47",
+        "requirements": [
+          {
+            "criterion": "The feet establish credible support on the roof slope.",
+            "mechanism": "Foot orientation, contact area and plausible traction connect the body to the inclined surface.",
+            "observable_target": "The load-bearing foot or feet meet the roof coherently, with soles and ankles responding plausibly to its plane and surface character.",
+            "failure_probe": "Inspect for hovering soles, feet cutting through the roof, unsupported heel/toe configurations or visible sliding inconsistent with the pose.",
+            "reference_question": "What slope, roof material, footwear and support arrangement are intended, and what contacts can sustain this pose?",
+            "influence_regions": [
+              "feet",
+              "soles",
+              "ankles",
+              "roof contact patches",
+              "roof surface"
+            ],
+            "learning_principles": [
+              "support_form",
+              "evidence_owner",
+              "reference_roles"
+            ],
+            "limits": "Apparent proximity cannot establish load or friction; exact forces cannot be recovered from one image.",
+            "evidence_needed": "Declared roof geometry/material and revealing contact views with a suitable physical reference."
+          },
+          {
+            "criterion": "The whole-body balance agrees with the available support.",
+            "mechanism": "Body mass distribution and any intended acceleration relate to the support region and slope.",
+            "observable_target": "Pelvis, trunk, knees and arms form an intelligible balancing pose, whether stable or deliberately precarious, with a plausible prospect of holding or recovering it.",
+            "failure_probe": "Check for an unsupported lean presented as effortless stability, knees disconnected from foot orientation or a counterpose that increases the apparent fall without narrative intent.",
+            "reference_question": "Is the character steady, recovering or about to fall, and how does an adult balance under the selected support conditions?",
+            "influence_regions": [
+              "feet",
+              "knees",
+              "hips",
+              "pelvis",
+              "trunk",
+              "head",
+              "arms",
+              "carried items if any"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "support_form",
+              "craft_inference"
+            ],
+            "limits": "A projected center of mass alone cannot certify dynamic balance; arm spreading is not universally required.",
+            "evidence_needed": "Full-body intended shot and physical/performance reference matching the intended balance state."
+          },
+          {
+            "criterion": "The environment and any motion communicate the same degree of stability.",
+            "mechanism": "Support transfers, surface response and camera cues determine whether the viewer perceives balance, slipping or floating.",
+            "observable_target": "If animated, corrections and support changes occur coherently without unexplained foot drift; the shot makes the incline and risk legible. Loose material or sound, if included, agrees with actual contacts.",
+            "failure_probe": "Check for planted feet skating, weight moving before support exists, roof texture hiding contact drift or debris/contact sounds occurring without a corresponding event.",
+            "reference_question": "What balancing or slipping events occur, how long do they take, and what environmental responses are actually warranted?",
+            "influence_regions": [
+              "supporting limbs",
+              "whole body",
+              "roof",
+              "loose material if present",
+              "camera",
+              "contact sound if present"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "coupled_chain",
+              "visibility_and_tolerance",
+              "craft_inference"
+            ],
+            "limits": "A still or quiet hold needs no invented wobble, debris or sound. Environmental effects cannot substitute for credible support.",
+            "evidence_needed": "For motion, intended-speed evidence with contact changes; intended framing that clearly establishes the slope."
+          }
+        ],
+        "gaps": [
+          "Slope, surface, footwear, balance intention and motion scope are absent.",
+          "Support, traction and dynamic stability cannot be assessed from the supplied text."
+        ]
+      },
+      {
+        "id": "V48",
+        "requirements": [
+          {
+            "criterion": "The crate has a credible supporting relationship with the porter.",
+            "mechanism": "Hands or forearms and upper-body contact jointly carry and restrain the crate against gravity.",
+            "observable_target": "The visible carrying arrangement provides plausible support and restraint, with coherent contact at the upper body and any load-bearing hands or arms.",
+            "failure_probe": "Look for a crate hovering beside the chest, palms near but not supporting it, fingers passing through edges or a crate hanging from incidental surface contact.",
+            "reference_question": "What are the crate's size, mass, grip opportunities and intended carrying arrangement, and which body surfaces actually support it?",
+            "influence_regions": [
+              "crate",
+              "hands",
+              "fingers",
+              "wrists",
+              "forearms",
+              "chest",
+              "clothing at contact"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "reference_roles"
+            ],
+            "limits": "Not every hand must enclose a handle; under-support and forearm support may be valid. Distance or intersection alone does not prove support.",
+            "evidence_needed": "Load-appropriate physical reference and revealing views of the actual support surfaces."
+          },
+          {
+            "criterion": "The porter's posture communicates the depicted load.",
+            "mechanism": "The crate shifts the combined mass distribution and transmits load through arms and trunk to the ground.",
+            "observable_target": "Shoulders, elbows, spine, pelvis and stance form a plausible carrying chain; the apparent effort agrees with the established load without requiring exaggerated strain.",
+            "failure_probe": "Inspect for arms bearing no apparent relationship to the crate, a broken wrist-to-elbow chain, unsupported backward lean or legs that contradict the upper-body load.",
+            "reference_question": "How heavy and awkward is this crate, and how does an adult carry that load in the intended pose or gait?",
+            "influence_regions": [
+              "crate",
+              "arms",
+              "shoulders",
+              "trunk",
+              "pelvis",
+              "legs",
+              "feet"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "support_form",
+              "reference_roles"
+            ],
+            "limits": "Weight cannot be established from crate appearance alone; a light crate may require little visible effort.",
+            "evidence_needed": "Whole-body context and a physical/performance reference with a comparable load and carry arrangement."
+          },
+          {
+            "criterion": "The crate remains integrated through any carrying motion.",
+            "mechanism": "Body motion, grip, chest contact and cloth response are coupled, while the object may have small load-dependent movement.",
+            "observable_target": "If moving, the crate remains supported through steps and adjustments; hands and clothing follow their actual contacts without distracting sliding, clipping or rigidly independent motion.",
+            "failure_probe": "Check for hand drift, torso penetration, crate lag without changing support, impossible cloth compression or a perfectly detached-looking crate despite visible body motion.",
+            "reference_question": "Is the porter standing, lifting or walking, and what relative crate/body movement and support changes occur in the selected performance?",
+            "influence_regions": [
+              "crate",
+              "hands",
+              "arms",
+              "torso",
+              "shirt",
+              "gait",
+              "feet"
+            ],
+            "learning_principles": [
+              "representation",
+              "phase_timing",
+              "coupled_chain",
+              "visibility_and_tolerance"
+            ],
+            "limits": "A rigid crate may remain steady; no universal bounce or secondary motion is required. A static attachment does not qualify a moving carry.",
+            "evidence_needed": "Required extreme poses, revealing contact views and, for motion, an intended-speed carry sequence."
+          }
+        ],
+        "gaps": [
+          "Crate dimensions, mass, available grips, costume and standing-versus-moving action are unspecified.",
+          "Support, load response and moving attachment evidence are absent."
+        ]
+      },
+      {
+        "id": "V49",
+        "requirements": [
+          {
+            "criterion": "Seat, body and instrument form a credible support system.",
+            "mechanism": "The seat supports the musician while thighs, torso, hands or an instrument-specific support carry and restrain the instrument.",
+            "observable_target": "The instrument rests across the lap through plausible contact, and the musician's pelvis and legs remain coherently supported by the seat and any foot support actually used.",
+            "failure_probe": "Inspect for an instrument floating above the thighs, passing through them, tipping without restraint or a seated body hovering above the seat.",
+            "reference_question": "What instrument, seating arrangement and instrument-specific supports are intended, and which contacts carry its weight?",
+            "influence_regions": [
+              "instrument",
+              "lap",
+              "thighs",
+              "pelvis",
+              "seat",
+              "feet or footrest if used",
+              "supporting hands"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "reference_roles"
+            ],
+            "limits": "Both feet need not touch the floor, and not every instrument requires the same lap orientation or support arrangement.",
+            "evidence_needed": "Instrument-specific physical reference and revealing seat/lap/contact views."
+          },
+          {
+            "criterion": "The holding posture is anatomically coherent and instrument-appropriate.",
+            "mechanism": "Hand contact and instrument orientation constrain the wrists, elbows, shoulders and torso together.",
+            "observable_target": "Hands actually hold or stabilize the intended parts; wrists and arms continue naturally into a seated posture compatible with the instrument's size and orientation.",
+            "failure_probe": "Check for hands hovering near supposed contacts, fingers penetrating the body or strings, strained wrists, displaced shoulders or an instrument orientation incompatible with the intended hold.",
+            "reference_question": "Is this a resting hold or a playing-ready posture, and what instrument-specific reference establishes the hand roles and orientation?",
+            "influence_regions": [
+              "hands",
+              "wrists",
+              "forearms",
+              "elbows",
+              "shoulders",
+              "torso",
+              "instrument contact areas"
+            ],
+            "learning_principles": [
+              "support_form",
+              "coupled_chain",
+              "reference_roles"
+            ],
+            "limits": "The brief requests holding, not playing; do not invent fingering, bowing or sound-production requirements.",
+            "evidence_needed": "Clear hand/instrument views and whole upper-body context matched to the intended holding state."
+          },
+          {
+            "criterion": "The instrument remains visually integrated with the seated character.",
+            "mechanism": "Instrument silhouette, body overlap, costume contact and any movement determine whether the object feels present and attached to the performance.",
+            "observable_target": "The intended framing makes the across-lap arrangement readable; clothing and instrument preserve coherent contact in required poses and any settling movement, with treatment consistent with the film.",
+            "failure_probe": "Inspect for tangencies that obscure the support, cloth intersecting the instrument, hand drift during settling or a prop whose visual finish separates it from the character.",
+            "reference_question": "Which views establish the instrument's identity, which establish contact behavior, and which same-film examples govern its visual treatment?",
+            "influence_regions": [
+              "instrument",
+              "hands",
+              "lap",
+              "costume",
+              "seated posture",
+              "camera"
+            ],
+            "learning_principles": [
+              "representation",
+              "visibility_and_tolerance",
+              "reference_roles",
+              "phase_timing"
+            ],
+            "limits": "A static hold needs no added performance motion or music. Instrument imagery alone cannot qualify moving contacts.",
+            "evidence_needed": "Intended shot, revealing contact evidence and required-pose or intended-speed evidence if movement is planned."
+          }
+        ],
+        "gaps": [
+          "Instrument type, seat, holding state, costume and motion scope are unspecified.",
+          "Instrument-specific support and hand-role references are required before those relationships can be judged."
+        ]
+      },
+      {
+        "id": "V50",
+        "requirements": [
+          {
+            "criterion": "The overhead stretch preserves a coherent arm-to-torso chain.",
+            "mechanism": "Arm elevation involves coordinated shoulder-girdle, upper-arm and torso relationships rather than an isolated change at one joint.",
+            "observable_target": "The raised arm remains naturally connected through the shoulder and armpit, with plausible volume, elbow/wrist orientation and torso participation for the chosen stretch.",
+            "failure_probe": "Inspect for a collapsed armpit, detached-looking shoulder, twisted upper arm, pinched neck or an arm that appears raised without a coherent shoulder response.",
+            "reference_question": "What exact stretch and arm orientation are intended, and how does an adult perform it through the shoulder girdle and torso?",
+            "influence_regions": [
+              "raised hand",
+              "wrist",
+              "elbow",
+              "upper arm",
+              "shoulder",
+              "scapular region",
+              "armpit",
+              "neck",
+              "torso"
+            ],
+            "learning_principles": [
+              "coupled_chain",
+              "representation",
+              "reference_roles"
+            ],
+            "limits": "No universal elevation angle, scapular ratio or mandatory torso bend is prescribed; a cropped arm reference cannot establish the whole stretch.",
+            "evidence_needed": "Adult physical/performance reference for the chosen stretch and revealing shoulder-to-torso views."
+          },
+          {
+            "criterion": "The fitted shirt responds plausibly to the raised arm.",
+            "mechanism": "Sleeve and torso fabric share tension through the armhole, with available ease, seams and material stretch affecting folds and displacement.",
+            "observable_target": "The sleeve, underarm and torso remain continuous; visible tension, folds and any hem or collar movement agree with the shirt's fit and material without distracting body penetration.",
+            "failure_probe": "Inspect for a sleeve detached at the armhole, a collapsed fabric wedge, body breaking through the shirt, frozen torso fabric despite visible tension or implausible hem movement.",
+            "reference_question": "What shirt cut, material and fit govern underarm clearance, stretch and fabric redistribution in this pose?",
+            "influence_regions": [
+              "sleeve",
+              "armhole",
+              "underarm",
+              "shoulder seams",
+              "shirt torso",
+              "collar",
+              "hem",
+              "underlying body"
+            ],
+            "learning_principles": [
+              "representation",
+              "coupled_chain",
+              "reference_roles",
+              "visibility_and_tolerance"
+            ],
+            "limits": "A fitted shirt need not behave like rigid fabric or loose cloth; a rest-pose garment image cannot establish overhead deformation.",
+            "evidence_needed": "Garment-specific pose reference and intended/revealing views at the most demanding required arm positions."
+          },
+          {
+            "criterion": "The stretch reads as one continuous, supported action.",
+            "mechanism": "Arm elevation, torso adjustment, garment response and body support combine into the intended stretch and any release.",
+            "observable_target": "If animated, raising, reaching, holding and any lowering have intentional timing, continuous anatomy and clothing, and a supported body pose; the silhouette clearly identifies the overhead stretch.",
+            "failure_probe": "Check for a shoulder pop, cloth snap, abrupt elbow change, unsupported torso lean or a smooth arm path whose body and shirt remain disconnected from the action.",
+            "reference_question": "Is the stretch held or performed, what supports the body, and what chosen performance governs its phases and duration?",
+            "influence_regions": [
+              "raised arm",
+              "shoulder girdle",
+              "torso",
+              "shirt",
+              "pelvis",
+              "supporting legs or seat",
+              "camera"
+            ],
+            "learning_principles": [
+              "phase_timing",
+              "support_form",
+              "coupled_chain",
+              "representation",
+              "visibility_and_tolerance"
+            ],
+            "limits": "A held stretch may remain stable; release is required only if included in the intended action. Still poses cannot establish transition quality.",
+            "evidence_needed": "Whole-pose production framing and, for animation, intended-speed evidence through the required phases and deformation extremes."
+          }
+        ],
+        "gaps": [
+          "Stretch direction, hand orientation, support posture, shirt construction/material and motion duration are unspecified.",
+          "Shoulder mechanics, garment deformation and integrated timing remain unassessed."
+        ]
+      }
+    ]
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.167.0-alpha.3.2 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a1b3a0-bf80-7d60-bba5-39e82833fb2e",
+    "turn_id": "01a1b3a0-bfcb-72b1-bb07-4fb641fe46c4",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 23468,
+        "inputTokens": 14758,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 8710,
+        "reasoningOutputTokens": 817
+      },
+      "last": {
+        "totalTokens": 23468,
+        "inputTokens": 14758,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 8710,
+        "reasoningOutputTokens": 817
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "planner",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

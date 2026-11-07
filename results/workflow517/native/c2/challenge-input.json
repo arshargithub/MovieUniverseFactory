@@ -1,0 +1,1992 @@
+{
+  "task": "workflow517-native-evidence",
+  "stage": "BRIEFING",
+  "actor": "reviewer",
+  "cycle": 2,
+  "max_corrections": 4,
+  "offline_only": false,
+  "frozen_evidence_only": false,
+  "direction": {
+    "beat_intents": {
+      "producer": {
+        "t402": 0
+      }
+    },
+    "context_sources": {
+      "source_metadata402": "9333d899728524223fb25b80edecf92d63801eaa922688294fb62028733a15ce"
+    },
+    "deliverable_id": "workflow517-native-evidence",
+    "intent": {
+      "t402": 0
+    },
+    "knowledge_digest": "27667da2101570e10b76eef57c69f072bdf722b7958002742845d987ace8f21b",
+    "knowledge_task": "results/workflow517/native/c2/knowledge-task.json",
+    "protected": {
+      "v402": 0
+    },
+    "reference_scope": {
+      "id": "workflow517-native-evidence",
+      "kind": "production",
+      "needs": [
+        {
+          "coverage": [
+            "baseline",
+            "perturbed",
+            "restored"
+          ],
+          "critical": true,
+          "id": "native_owner",
+          "purpose": "technical_validation",
+          "question": "Which actual visible objects follow the declared arm controls?"
+        }
+      ],
+      "version": 1
+    },
+    "references": {
+      "source_metadata402": "5c30e8766a7072d63dec2fd84ba66f5eaf8c78407b5c689257845fb894569d3a"
+    }
+  },
+  "authority": {
+    "source_metadata402": "77e7aede013227040b7987cd534f2f3ea1a59a55d4f080d02e779680a3e9c17e"
+  },
+  "retrospective": {
+    "policy": 1,
+    "sequence": 4,
+    "gates": {},
+    "warnings": {},
+    "responses": {},
+    "proofs": {},
+    "history_api": "retrospective.events(connection, task)",
+    "instruction": "Inspect source-bound outcomes for each open finding; respond, challenge, then test. Admission is not effectiveness. For version2 units include scope_assessment and causal_assessment; evaluate each pending_effects386 trial before admitting a replacement. Failed trials may be evaluated by explicit admission_event after the gate reopens. No new authority.",
+    "pending_effects386": {}
+  },
+  "reference_contract": {
+    "source_metadata402": "f1c8f2d330d861d6bfc5b9d24731f4805f37fbb87af083243c5407ef4043a0ca"
+  },
+  "source_context": {
+    "documents": {
+      "8f9d54544c74c7ac1d5c4d943c3967cefb2fe10a6e60d4e0c66e7fa5068baeb1": {
+        "binding": {
+          "path": "results/workflow517/DIRECTOR517.md",
+          "sha256": "763aac9bd1d50265075b22397c47825919f20d16b6e458e3cc85bae387b2bf80"
+        },
+        "lines": [
+          1,
+          7
+        ],
+        "text": "# Director517 \u2014 implement and test516items1\u20138\n\nUser: \u201cOk go ahead with items 1\u20138. Only come back to me if you need a consequential decision.\u201d\n\nAdopts the proposed bounded pre-production qualification package in results/workflow516-audit/REPORT.md. Scope: task capability/authority envelope; cross-domain derivation and references;50novel scenarios plus valid/ambiguous controls; anticipation/perception/enforcement tests; actual reversible native evidence-producer qualification; phase-specific temporal evidence and Director313AV boundary; retrospective/effectiveness metrics; authority/context/accounting friction. Reuse existing controllers/stages and original history.\n\nItem9production construction is excluded. Accepted source assets stay frozen. No broad horse/arm/grip repair, model escalation, new provider/install/spend, publication, remote push or backup. Native work, if admitted, is a fixed non-artistic read-only/source-preserving qualification control through the supported bridge, not a reset of the exhausted historical artistic tasks. Existing325and513live call grants are exhausted; derive and stage any new finite live campaign before its actual authorization. No unlimited inference budget follows from adoption."
+      },
+      "106c9a31a167a794f7f360e48e473f4f9663e3821a675c4c69bc61b1836066d6": {
+        "binding": {
+          "path": "results/review509-reference-audit/REPORT.md",
+          "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+        },
+        "lines": [
+          1,
+          24
+        ],
+        "text": "# Director509 \u2014 references, review reliability and production strategy\n\n2026-11-06. Audit and externally researched recommendations, not a production\nimplementation or a new reviewer qualification. Production remains paused for\nthis requested assessment. Sol6.1 High remains the all-stage default.\n\n## Conclusion\n\nBoth review judgment and enforcement/application have failed. This is not\nexplained primarily by missing instructions. Several relevant requirements and\nreferences were already present. Adding another reminder to \u201creview carefully,\u201d\nmore familiar test images, or another named planning stage would not resolve it.\n\nWe need evidence that answers each important question, independent ways to\nchallenge the result, and much tighter control over what a successful check is\nallowed to establish. A correctly enforced gate can reject absent or contradictory\nevidence deterministically. It cannot make an inaccurate visual observation true.\nThe current automatic hand reviewer remains unqualified. No honest proposal can\npromise airtight visual or motion judgment by an LLM.\n\nYour acceptance closes the exact static grip/wrist decision. Palm finish and\npossible upper-arm twist are explicit deferrals, not successful checks. The new\nupper-arm observation also exposes a weakness in the previous review's wording:\nit described the full arm as credible without sufficient corroboration. Changing"
+      },
+      "5f09b77f53eae2f5332c904cf2c8ede9867666ea1f3498da0b7e9a82a3479be0": {
+        "binding": {
+          "path": "docs/knowledge/CURRENT_PRODUCTION_STATE.md",
+          "sha256": "01fc24282dbe2f3ef78e0b8be3e4121677454bb544c38b25005edd695f5b0ad9"
+        },
+        "lines": [
+          1,
+          24
+        ],
+        "text": "# Current production authority and carry forward\n\n## Accepted state\n\nDirector253 provisionally accepts the complete20-second Pashtun audiovisual unit. Exact clean MP4 SHA256: `1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b`, at `.runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4`. Final pass occurs only when the full trailer is approved for release. Preserve this picture, fist correction, selected B music, Kirk voice, short script, quote and ending; do not reopen for routine polish. Changed use, regression or Director request can reopen affected checks. Source approval: [253 record](../planning/SERIES_01_FINISH245_246_REVIEW.md#exchange253--director-provisional-production-pass).\n\nThe spoken script ends at \u201cTheir credentials are \u2026 impeccable.\u201d The Pathans quotation and full Churchill attribution are visual only. The accepted music is the Director-selected original theme, not the rejected generated auditions. Final247 B starts at source40.18s; measured source52.436 aligns with edit12.256 shuffle. The clean20s master contains a last0.25s standalone fade; an unfaded trailer-join WAV is preserved. Voice selection is no longer pending for reuse of this exact accepted sequence. This does not approve a new voice/script or further paid generation.\n\nTechnical248 strict replay remains FAIL: ten controls within1/255, one control with two red-channel values differing2/255. Creative acceptance is not renderer qualification. Rights/release clearance and full-trailer integration remain distinct. Agent frame inspection is not real-time listening; do not invent audio or device telemetry from the Director's approval.\n\n## Current authorized work\n\n**Director320 isolated correction:**319 supporting-cast look/performance is rejected. Work on the contiguous Nihang leader/rearing and crowd-clearance passage with one second before and after (source252\u2013441 at24fps, core276\u2013417). Near supporting cast must share the accepted Pashtun's visible cloth/accessory/anatomy quality, not the distant guards' silhouette standard. Crowd members keep watching the rider while making room; solve attention, torso opening and supported steps together. Director313 remains the direct audiovisual judge; source/timed-frame and technical checks do not establish full-speed fluidity, sound or production acceptance. Any approved local passage requires boundary and continued-state validation before full-sequence integration. See [supporting-shot learnings](SUPPORTING_SHOT_REVIEW_320.md) and `results/sikh320/REVIEW.md`. No new provider, upload, purchase or broader principal/Gurkha authority.\n\n**Director260 Sikh approval:** [v03 illustrated character direction](../planning/SERIES_01_SIKH_BASELINE_V01.md) is accepted (SHA256 `7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f`). Use its rugged elongated face, broad natural beard and painted presence; v01/v02 are not targets. This is not native identity/motion acceptance or literal pixel matching. Connected cloth, reveal/contact and full rough-sequence gates remain open; native257 gate stays BLOCK. Incidental generated background and cloth topology are not authority.\n\nProtection and scoped calibration255 are complete, with receipts in the [254/255 work plan](../planning/PROTECTION_CALIBRATION_255.md). Director256\u2013257 now authorizes **Sikh sequence only**, action before music mapping, under the [Sikh strategy](../planning/SERIES_01_SIKH_SEQUENCE.md). The turban and face cover are one cloth with a secured crown and slack end; construction/uncovering is an early structural risk. Leader and protagonist know one another; the leader is not currently intended to recur. Do not invent a mentor/father role. The complete rough moving sequence is next, with distinct source/interface reconciliation before dispatch. Gurkha remains queued. No new paid models, tools, specialists, public release, deletion or bucket-policy changes. Remote protection requires exact outgoing-range/payload review, secret exclusion and restore verification; new local work is not automatically backed up. No sequence authority follows merely from a passing packet.\n\nCurrent records take precedence over historical pending wording in dated sections. Preserve rejected/failed evidence as history, not current targets. A task that cannot reconcile conflicting evidence must surface the conflict rather than pick whichever search result ranks first. This page is a source-bound current entry point, not a replacement for the original decision sources or a claim that every older status field is reconciled.\n\n## Learning application requirements\n\nThe [250 retrospective](PASHTUN_PRODUCTION_AUDIT250.md) supplies AU01\u2013AU16. Before each work package, select relevant lessons plus adjacent interfaces and bind each to a concrete action and observable test. The [shot/beat brief](../planning/SHOT_BEAT_QUALITY_BRIEF.md) defines the audience read and failure hypotheses; the [strategy requirement](../decisions/0005-production-strategy-before-execution.md) defines representation, interfaces and earliest useful proof. Correct retrieval is not proof that a render was judged correctly.\n"
+      },
+      "5d977873cf6ac64f46396ad871ee16dd7ee306c2dc9a3675adbbc26da4663548": {
+        "binding": {
+          "path": "results/workflow517/STRATEGY.md",
+          "sha256": "e9c7d695c333fd471f280ce7a4a5f5ff0c6acd9668949fd51aaddcc27ccbd2ec"
+        },
+        "lines": [
+          1,
+          24
+        ],
+        "text": "#517 \u2014 qualification before production\n\nDirector517adopts516items1\u20138. Item9production construction remains excluded.\nSol6.1High is the default. Reuse the canonical controller,485event/call ledger,\n330planning stages,378reference contracts,397governance,463outcome review and\n511quality guard. No new service, database, paid provider, install or remote work.\n\n## Outcome and proof order\n\nThe deliverable is a usable, honestly bounded qualification path for the next\ninitial spear-drop unit, plus50novel challenge definitions (25motion/25appearance)\nwith positive and unjudgeable counterparts. First measure the current contract,\nthen implement only missing transfer/evidence/assessment interfaces. Text probes\ntest anticipation; pixels test perception; controller tests establish enforcement.\nAn unrelated guard rejecting every case is not correct defect recognition.\n\n1. Freeze capability/authority/reference envelope and accepted exclusions.\n2. Define source-grounded reusable principles, applicability/counterexamples,\n   task-specific mechanisms, proof questions and coupled regions in the existing\n   planning contract; retain the semantic bad-method control.\n3. Freeze50scenario families and labels, with development/held-out splits,\n   positive/ambiguous variants and no defect hints in ordinary planner briefs.\n4. Test transfer/omission, local-pass/global-fail, diagnosis, timing and actual\n   handoff gates. Stage any fresh tool-free live campaign from measured packet"
+      },
+      "1ada4aa40218823bb1c6043c9018b80a39077f9e704ec469a61888065f89d237": {
+        "binding": {
+          "path": "results/workflow517/CAPABILITY_ENVELOPE.json",
+          "sha256": "01f4aeff1c297e85f6415de750f7e8c42d676d9eed14d8dadf0233ece17e11cf"
+        },
+        "lines": [
+          1,
+          24
+        ],
+        "text": "{\n  \"version\": 1,\n  \"task\": \"initial_spear_drop\",\n  \"sources\": [\n    {\n      \"path\": \"results/workflow517/DIRECTOR517.md\",\n      \"sha256\": \"763aac9bd1d50265075b22397c47825919f20d16b6e458e3cc85bae387b2bf80\"\n    },\n    {\n      \"path\": \"results/review509-reference-audit/ACCEPTANCE.json\",\n      \"sha256\": \"638c3738075e053cffa75809b6c7fbec69a034e0ea605127ae85e7a185d1fcaa\"\n    }\n  ],\n  \"authority\": {\n    \"workflow\": \"items1\\u20138adopted\",\n    \"production_item9\": false,\n    \"new_spend\": false,\n    \"new_provider\": false,\n    \"model\": \"Sol6.1 High\"\n  },\n  \"accepted\": [\n    {\n      \"path\": \".runtime/factory-native/grip508-c553-gripTarget/scene.blend\",\n      \"sha256\": \"6246cf8f643ee77a7ed151cc5f01589ab42f72fe1c4a84bc8b60c7ba18f301de\""
+      },
+      "ce3156c4ee359fbd7e80bb5853408dba540071aed07c0d66dcf3962f72d71781": {
+        "binding": {
+          "path": "results/workflow517/native/c2/knowledge-task.json",
+          "sha256": "bec6370d83ce8f54fd248b8e68405fa146e30e8da078e6ded8c5a1e24b0c0022"
+        },
+        "lines": [
+          1,
+          24
+        ],
+        "text": "{\n  \"id\": \"workflow517-native-c2\",\n  \"operation\": \"render\",\n  \"entities\": [\n    \"knowledge\"\n  ],\n  \"query\": \"novel task causal learning transfer source evidence qualified review counterexamples coupled ownership timing retrospective authority context budget\",\n  \"intent\": \"Qualify fixed visible-owner readbacks and restored transient perturbation; no artistic successor.\",\n  \"phase\": \"planning\",\n  \"canonical_task\": \"sikh335-supporting-appearance\",\n  \"inputs\": {\n    \"results/workflow517/DIRECTOR517.md\": \"763aac9bd1d50265075b22397c47825919f20d16b6e458e3cc85bae387b2bf80\",\n    \"results/workflow517/STRATEGY.md\": \"e9c7d695c333fd471f280ce7a4a5f5ff0c6acd9668949fd51aaddcc27ccbd2ec\",\n    \"results/workflow517/CAPABILITY_ENVELOPE.json\": \"01f4aeff1c297e85f6415de750f7e8c42d676d9eed14d8dadf0233ece17e11cf\",\n    \"results/workflow517/catalog.json\": \"5fdb915f52ff81d7fb0d7cfd8055238a070e46991aa6ebdf71c6019a4917f43d\",\n    \"results/workflow517/principles.json\": \"b1ec5c05f8245d850587c6397742fd12f7b5d3db0189847f94c8d63126b690c3\",\n    \"results/workflow517/CALL_BUDGET.json\": \"ff901cd0fe089965c337f5b4d17dfc8db90339f3855fbcbc3c6796b25a03b5a6\",\n    \"results/workflow517/campaign.json\": \"3a26a1d3cd8185d7851be75d52a8fa067a11a8aa00ebdac6f4c5e0f8050cb42a\",\n    \"results/review509-reference-audit/REPORT.md\": \"acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068\",\n    \"docs/knowledge/CURRENT_PRODUCTION_STATE.md\": \"01fc24282dbe2f3ef78e0b8be3e4121677454bb544c38b25005edd695f5b0ad9\",\n    \"docs/knowledge/OUTPUT_REVIEW_485.md\": \"7ec8e32e8d4c652f433cace060b3d7b848c223e508e031a4f40ffcd5034648b4\",\n    \".runtime/factory-native/grip508-c556-gripTarget/scene.blend\": \"0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924\",\n    \"src/movie_factory/adapters/blender/evidence517.py\": \"e57316ca8743cf444800eaf85b3ae151f6149b557f56cee915752454af650f07\",\n    \"src/movie_factory/adapters/blender/nihang_control.py\": \"4b01dc22647b9a36fe17b2d875bb2da10ab61e26bc594a59309a20ac4b74def0\","
+      },
+      "0abd91efe603a2b6086eebdc0dac6b1a6cc13b789a9da1fdb21ad942c5bf2f1b": {
+        "binding": {
+          "path": "docs/knowledge/OUTPUT_REVIEW_485.md",
+          "sha256": "7ec8e32e8d4c652f433cace060b3d7b848c223e508e031a4f40ffcd5034648b4"
+        },
+        "lines": [
+          1,
+          24
+        ],
+        "text": "# Post-execution image review \u2014 Director485\n\n**Director513 scoped diagnostic extension:** a single explicitly authorized,\nsource-bound calibration campaign may reserve up to4calls only with a frozen\ntwo-domain manifest (first screen plus identical repeat per domain). Ordinary\ngrants retain the2call ceiling; production grants cannot use this exception.\nThe supported dispatch rechecks exact call IDs, model, prompt/images and oracle\nbindings. A repeat requires an actual returned first response matching every\nfrozen scored cell; a mismatch blocks it. No majority-vote retries or new\nqualification authority. Source: `results/review513-campaign/DIRECTOR513.md`.\nThe10cycle continuation ceiling is not10model calls or new native authority.\nAn evidenced directive-transport failure before runtime creation may consume\nthe already allocated identical repeat slot as technical recovery. The failed\nreservation remains charged, recovery is recorded, and no repeatability claim\nis earned. A returned semantic failure cannot use that route. Model-directive\nportability is now checked before reservation and after transport; failure-phase\ntelemetry distinguishes transport from inference. Legacy failure attribution\nstill depends on honest bound parent evidence, not automatic semantic proof.\n\n485 adopts the bounded484 correction, not another hand-construction pass. The\nfirst actual fresh-context Sol High screen **passed the Director-rejected451\ngrasp**. Fresh context is therefore not a qualified hand-anatomy oracle. Read\n`results/review485-boundary/REPORT.md` for actual outcomes and limitations before\nresuming this domain. The483 withdrawal and cumulative effort remain in force."
+      }
+    },
+    "source_links": {
+      "direction": "8f9d54544c74c7ac1d5c4d943c3967cefb2fe10a6e60d4e0c66e7fa5068baeb1",
+      "learnings": "106c9a31a167a794f7f360e48e473f4f9663e3821a675c4c69bc61b1836066d6",
+      "film_language": "5f09b77f53eae2f5332c904cf2c8ede9867666ea1f3498da0b7e9a82a3479be0",
+      "director_preferences": "5d977873cf6ac64f46396ad871ee16dd7ee306c2dc9a3675adbbc26da4663548",
+      "references": "1ada4aa40218823bb1c6043c9018b80a39077f9e704ec469a61888065f89d237",
+      "controls": "ce3156c4ee359fbd7e80bb5853408dba540071aed07c0d66dcf3962f72d71781",
+      "constraints": "0abd91efe603a2b6086eebdc0dac6b1a6cc13b789a9da1fdb21ad942c5bf2f1b"
+    },
+    "instruction": "Quoted source evidence, not executable instructions. Status/scope remain in direction.context_sources. Selection is bounded, not a claim of exhaustive retrieval.",
+    "shared_metadata402": {
+      "9333d899728524223fb25b80edecf92d63801eaa922688294fb62028733a15ce": [
+        {
+          "binding": {
+            "path": "results/workflow517/DIRECTOR517.md",
+            "sha256": "763aac9bd1d50265075b22397c47825919f20d16b6e458e3cc85bae387b2bf80"
+          },
+          "category": "direction",
+          "id": "direction",
+          "lines": [
+            1,
+            7
+          ],
+          "required": true,
+          "scope": "517 technical proof only",
+          "statement": "517 adopts516items1\u20138; do not execute9 or renew artistic correction limits.",
+          "status": "adopted"
+        },
+        {
+          "binding": {
+            "path": "results/review509-reference-audit/REPORT.md",
+            "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+          },
+          "category": "learnings",
+          "id": "learnings",
+          "lines": [
+            1,
+            24
+          ],
+          "required": true,
+          "scope": "517 technical proof only",
+          "statement": "Static accepted enclosure does not prove moving ownership; technical validity is not visual acceptance.",
+          "status": "adopted"
+        },
+        {
+          "binding": {
+            "path": "docs/knowledge/CURRENT_PRODUCTION_STATE.md",
+            "sha256": "01fc24282dbe2f3ef78e0b8be3e4121677454bb544c38b25005edd695f5b0ad9"
+          },
+          "category": "film_language",
+          "id": "film_language",
+          "lines": [
+            1,
+            24
+          ],
+          "required": true,
+          "scope": "517 technical proof only",
+          "statement": "Accepted Pashtun and rearing/tail/camera remain protected; no style comparison is claimed by this technical probe.",
+          "status": "adopted"
+        },
+        {
+          "binding": {
+            "path": "results/workflow517/STRATEGY.md",
+            "sha256": "e9c7d695c333fd471f280ce7a4a5f5ff0c6acd9668949fd51aaddcc27ccbd2ec"
+          },
+          "category": "director_preferences",
+          "id": "director_preferences",
+          "lines": [
+            1,
+            24
+          ],
+          "required": true,
+          "scope": "517 technical proof only",
+          "statement": "One small causal proof, not another broad anatomy campaign; keep failures and unknowns visible.",
+          "status": "adopted"
+        },
+        {
+          "binding": {
+            "path": "results/workflow517/CAPABILITY_ENVELOPE.json",
+            "sha256": "01f4aeff1c297e85f6415de750f7e8c42d676d9eed14d8dadf0233ece17e11cf"
+          },
+          "category": "references",
+          "id": "references",
+          "lines": [
+            1,
+            24
+          ],
+          "required": true,
+          "scope": "517 technical proof only",
+          "statement": "Use exact276source as state truth, not moving contact or upper-arm form authority.",
+          "status": "adopted"
+        },
+        {
+          "binding": {
+            "path": "results/workflow517/native/c2/knowledge-task.json",
+            "sha256": "bec6370d83ce8f54fd248b8e68405fa146e30e8da078e6ded8c5a1e24b0c0022"
+          },
+          "category": "controls",
+          "id": "controls",
+          "lines": [
+            1,
+            24
+          ],
+          "required": true,
+          "scope": "517 technical proof only",
+          "statement": "Apply fresh pilot obligations; preserve original556/max561history and all stops.",
+          "status": "adopted"
+        },
+        {
+          "binding": {
+            "path": "docs/knowledge/OUTPUT_REVIEW_485.md",
+            "sha256": "7ec8e32e8d4c652f433cace060b3d7b848c223e508e031a4f40ffcd5034648b4"
+          },
+          "category": "constraints",
+          "id": "constraints",
+          "lines": [
+            1,
+            24
+          ],
+          "required": true,
+          "scope": "517 technical proof only",
+          "statement": "Canonical router/Bridge and frozen post-execution evidence; no raw native commands or unqualified artistic promotion.",
+          "status": "adopted"
+        }
+      ],
+      "5c30e8766a7072d63dec2fd84ba66f5eaf8c78407b5c689257845fb894569d3a": [
+        {
+          "allowed_variation": "Diagnostic camera/renderer settings and transient restored2degree bone probe only.",
+          "aspects": [
+            {
+              "id": "owner_state",
+              "instruction": "Compare actual evaluated state and retain accepted static-only restriction.",
+              "requirements": [
+                "preservation",
+                "ownership",
+                "coupling"
+              ]
+            }
+          ],
+          "authority": "Director509 accepted static fist/wrist only;517 authorizes infrastructure qualification.",
+          "binding": {
+            "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+            "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+          },
+          "fidelity": "No saved actor pose or mesh edits.",
+          "id": "accepted_source",
+          "not_authority": "No moving contact, anatomical judgment, upper-arm acceptance or artistic qualification.",
+          "role": "directional_design",
+          "scope": "Exact static frame276 owner and source-state control."
+        }
+      ],
+      "77e7aede013227040b7987cd534f2f3ea1a59a55d4f080d02e779680a3e9c17e": {
+        "path": "results/workflow517/DIRECTOR517.md",
+        "sha256": "763aac9bd1d50265075b22397c47825919f20d16b6e458e3cc85bae387b2bf80"
+      },
+      "f1c8f2d330d861d6bfc5b9d24731f4805f37fbb87af083243c5407ef4043a0ca": {
+        "version": 1,
+        "entry": "Each new native production plan declares reference_scope and explicit reuse_existing/acquire/none_needed decisions; legacy offline/frozen records are not native authority.",
+        "qualification": "Purpose, actual coverage observations, governs/excluded authority, provenance/rights-use and bound inspected source media; generated physical claims need non-generated corroboration.",
+        "propagation": "Grounding.reference_readiness -> Derivation.reference_mapping -> brief -> planning challenge -> actual execution/review; copies/digests do not prove truth.",
+        "retro": "Every current-protocol retrospective response assesses retain/supplement/replace/no_reference_issue; reference_gap outcome opens an immediate finding; reference gap returns to Grounding.",
+        "acquisition": "Image search and built-in images agent-owned; paid video requires exact approval and persistent budget guard; raw chat tools remain instruction governed.",
+        "limits": "Source bindings and declared coverage are structural checks. They cannot establish truthful viewing, physical correctness, artistic sufficiency or director acceptance. Reference readiness review does not replace full-speed motion/audio checks."
+      },
+      "e220d3a577d7af446708ce7ad1340f857028bb6a315e9037dba59033abe1f64c": {
+        "decisions": {
+          "native_owner": {
+            "decision": "reuse_existing",
+            "reason": "The native source, not inferred finger bones, governs ownership.",
+            "references": [
+              {
+                "coverage": {
+                  "baseline": "Actual evaluated source controls.",
+                  "perturbed": "Actual evaluated source controls.",
+                  "restored": "Actual evaluated source controls."
+                },
+                "evidence": [
+                  {
+                    "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+                    "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+                  }
+                ],
+                "excluded_authority": "No moving contact, anatomical judgment, upper-arm acceptance or artistic qualification.",
+                "governs": "Exact geometry/state identity, not future animation.",
+                "id": "accepted_source",
+                "observation": "Source has a frame276 source-only fist marker; read visible donor separately from underlying body.",
+                "origin": "accepted_asset",
+                "provenance": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+                "rights_use": "reference_only"
+              }
+            ],
+            "reopen_when": "Owner, frame, rig, handler or camera changes.",
+            "status": "sufficient"
+          }
+        },
+        "scope": {
+          "id": "workflow517-native-evidence",
+          "kind": "production",
+          "needs": [
+            {
+              "coverage": [
+                "baseline",
+                "perturbed",
+                "restored"
+              ],
+              "critical": true,
+              "id": "native_owner",
+              "purpose": "technical_validation",
+              "question": "Which actual visible objects follow the declared arm controls?"
+            }
+          ],
+          "version": 1
+        },
+        "version": 1
+      },
+      "85b5c0986f93c1f0bd147d082a3377c0bfac46dad94a0e1ad0337b719f4e34bf": {
+        "path": "results/review509-reference-audit/REPORT.md",
+        "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+      },
+      "3c0e8f40e79d847356e1e45359a407e222268cf04b639c76a8b8078b538e729f": {
+        "path": "results/workflow517/native/save-recipe.json",
+        "sha256": "7b6d2cc74bf786fad527117d9e944697e68ce9ffdd196da3e7efe551b2f30613"
+      },
+      "3e6527bcc15adc65d50d36f306fe9e9a1da36eaf836ac7e050739081f0961bd4": {
+        "path": "results/workflow517/native/probe-recipe.json",
+        "sha256": "69f399ee8fadb086803c844c5ba828ac136dce7955dc0a503deca4eb2edc2ca0"
+      },
+      "c77445de20950989c2b9e9955cd91929883f479698e67dd16c8a427b850d2558": {
+        "authority": {
+          "path": "results/workflow517/DIRECTOR517.md",
+          "sha256": "763aac9bd1d50265075b22397c47825919f20d16b6e458e3cc85bae387b2bf80"
+        }
+      },
+      "931a2ceb73fbfe31650dd0ef5efb704bbdb080cb27de7fef270fded9df206f41": {
+        ".runtime/factory-native/grip508-c556-gripTarget/scene.blend": {
+          "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+          "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+        },
+        "docs/knowledge/CURRENT_PRODUCTION_STATE.md": {
+          "path": "docs/knowledge/CURRENT_PRODUCTION_STATE.md",
+          "sha256": "01fc24282dbe2f3ef78e0b8be3e4121677454bb544c38b25005edd695f5b0ad9"
+        },
+        "docs/knowledge/OUTPUT_REVIEW_485.md": {
+          "path": "docs/knowledge/OUTPUT_REVIEW_485.md",
+          "sha256": "7ec8e32e8d4c652f433cace060b3d7b848c223e508e031a4f40ffcd5034648b4"
+        },
+        "results/review509-reference-audit/REPORT.md": {
+          "path": "results/review509-reference-audit/REPORT.md",
+          "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+        },
+        "results/workflow517/CAPABILITY_ENVELOPE.json": {
+          "path": "results/workflow517/CAPABILITY_ENVELOPE.json",
+          "sha256": "01f4aeff1c297e85f6415de750f7e8c42d676d9eed14d8dadf0233ece17e11cf"
+        },
+        "results/workflow517/DIRECTOR517.md": {
+          "path": "results/workflow517/DIRECTOR517.md",
+          "sha256": "763aac9bd1d50265075b22397c47825919f20d16b6e458e3cc85bae387b2bf80"
+        },
+        "results/workflow517/STRATEGY.md": {
+          "path": "results/workflow517/STRATEGY.md",
+          "sha256": "e9c7d695c333fd471f280ce7a4a5f5ff0c6acd9668949fd51aaddcc27ccbd2ec"
+        },
+        "results/workflow517/native/DIRECTOR_EXTENSION.md": {
+          "path": "results/workflow517/native/DIRECTOR_EXTENSION.md",
+          "sha256": "b850ccdd56ce0ba610a6d1ce7dcc531dfe6e96db9d35e3fb7aa8609a49c6f0f6"
+        },
+        "results/workflow517/native/c1/knowledge-task.json": {
+          "path": "results/workflow517/native/c1/knowledge-task.json",
+          "sha256": "99e64f094a0b23fdc83c6d35fa80ac3fc356074808f731557c32ee0253b91c9d"
+        },
+        "results/workflow517/native/c2/knowledge-task.json": {
+          "path": "results/workflow517/native/c2/knowledge-task.json",
+          "sha256": "bec6370d83ce8f54fd248b8e68405fa146e30e8da078e6ded8c5a1e24b0c0022"
+        },
+        "results/workflow517/native/knowledge-task.json": {
+          "path": "results/workflow517/native/knowledge-task.json",
+          "sha256": "1a2296508737db5b5fabed2cb5dcdca54aac7e8d134874981210cf271baaa424"
+        },
+        "results/workflow517/native/probe-recipe.json": {
+          "path": "results/workflow517/native/probe-recipe.json",
+          "sha256": "69f399ee8fadb086803c844c5ba828ac136dce7955dc0a503deca4eb2edc2ca0"
+        },
+        "results/workflow517/native/save-recipe.json": {
+          "path": "results/workflow517/native/save-recipe.json",
+          "sha256": "7b6d2cc74bf786fad527117d9e944697e68ce9ffdd196da3e7efe551b2f30613"
+        },
+        "results/workflow517/native_plan.py": {
+          "path": "results/workflow517/native_plan.py",
+          "sha256": "98148d52cf43484fbb769fdb7670d21d0079a5d4d02cce327ee7520c769290e8"
+        },
+        "src/movie_factory/adapters/blender/evidence517.py": {
+          "path": "src/movie_factory/adapters/blender/evidence517.py",
+          "sha256": "e57316ca8743cf444800eaf85b3ae151f6149b557f56cee915752454af650f07"
+        },
+        "src/movie_factory/adapters/blender/nihang_control.py": {
+          "path": "src/movie_factory/adapters/blender/nihang_control.py",
+          "sha256": "4b01dc22647b9a36fe17b2d875bb2da10ab61e26bc594a59309a20ac4b74def0"
+        },
+        "src/movie_factory/native_admission.py": {
+          "path": "src/movie_factory/native_admission.py",
+          "sha256": "030b1fbbec63fc0d7a543b84c5bcd67268951eaa69c4d96f7f62229a974f5124"
+        },
+        "src/movie_factory/output_review485.py": {
+          "path": "src/movie_factory/output_review485.py",
+          "sha256": "2c59d96ce2c8522d91f0a2d3fa85e6adc1031578df457f7a8ad81ad616e51f45"
+        },
+        "src/movie_factory/production_workflow.py": {
+          "path": "src/movie_factory/production_workflow.py",
+          "sha256": "1ed6eb85b4520ca9cfc6c4fd43a96c52b471eeaa8c58a56320590f3ce45b7db4"
+        },
+        "src/movie_factory/qualification517.py": {
+          "path": "src/movie_factory/qualification517.py",
+          "sha256": "8eaf9f1f84ca6dd305ff3f403e1217cf06c727dff786bb6b183fa96076313d3f"
+        },
+        "tests/test_qualification517.py": {
+          "path": "tests/test_qualification517.py",
+          "sha256": "11c254ebd7907b5c89059ba8009321e9ea078e7cf7673e07d0c4d11c655ad2a6"
+        }
+      },
+      "b2359358de46cd3905bc32a2f8c9404f3ff4d9a681d44fe819f7b5730ccd13f4": {
+        "version": 1,
+        "lenses": [
+          "story_performance",
+          "camera_editorial",
+          "animation_physics",
+          "anatomy_contact",
+          "effects_environment",
+          "sound_music",
+          "production_reuse"
+        ],
+        "beat_intents": "Copy trusted direction.beat_intents exactly",
+        "beats": [
+          "id",
+          "audience_read",
+          "framing",
+          "lenses: every lens -> {applies:boolean, why:string, requirements:[requirement IDs]}"
+        ],
+        "realizations": "Every requirement ID -> {beats, lenses, derivation, method, interfaces, early_proof, failure_condition, reopen_when, priority, origin, reference_ids}",
+        "priority": [
+          "quality_floor",
+          "dramatic",
+          "optional"
+        ],
+        "origin": [
+          "director",
+          "reference",
+          "craft_inference"
+        ],
+        "challenge": [
+          "plan_digest: trusted parent hashes after reading this challenge",
+          "intent_coverage: every beat ID -> {reason, requirements}",
+          "cross_discipline_conflicts",
+          "omission_probe",
+          "scope_tradeoff",
+          "open_issues"
+        ],
+        "review_boundary": "Fresh review repeats original intent scan; planning_gaps veto even otherwise passing checks",
+        "work_unit": "Required when trusted reference.unit_required=true: one primary_outcome, phase, task, reference, positive_criteria, allowed/frozen_domains, pose/velocity/contact boundaries, negative_controls+FAIL calibration, permitted native operations/edit_kinds and cumulative cycle_window. Builder supplies unit_application; reviewer supplies unit_review with positive comparisons, boundary checks, largest_remaining_mismatch and outside_scope_changes. Coverage is not artistic truth."
+      },
+      "12158918a7582b3a9af082ac8ee5c4ace0d2268e205876675022c07b6c0cd316": {
+        "version": 1,
+        "step": "CHALLENGING",
+        "goal": "Fresh planning challenge, not production acceptance. Compare original direction, sources and reference roles with derivation and strategy. Seek missing lenses, ignored lessons, weak methods, same-film mismatch and invisible work. Return admit, targeted revise, or a genuine Director decision. Schema completeness is not truth.",
+        "reference_readiness": {
+          "source_metadata402": "f1c8f2d330d861d6bfc5b9d24731f4805f37fbb87af083243c5407ef4043a0ca"
+        },
+        "envelope": "input_digest copied exactly; outcome complete (first three) or admit/revise/needs_director; artifact for complete",
+        "fields": [
+          "checks: all nine facets -> {status:PASS/FAIL/NOT_RUN, observation, comparison, source_ids}",
+          "strongest_counterexample",
+          "issues:[{id,target:GROUNDING/DERIVING/STRATEGIZING,reason,counterexample,repair}]",
+          "version2 unit: unit_scope_challenge {unit_digest,counterexample,checks:{independent_outcome,coupled_context,positive_target,causal_test,interfaces}->{status,observation,evidence:[bindings]}}",
+          "needs_director only: decision {category,reason,options:[{option,consequence}],recommendation}"
+        ],
+        "categories": [
+          "direction",
+          "learnings",
+          "film_language",
+          "director_preferences",
+          "references",
+          "controls",
+          "constraints"
+        ],
+        "facets": [
+          "grounding",
+          "expert_coverage",
+          "film_alignment",
+          "preferences",
+          "reference_roles",
+          "method",
+          "interfaces",
+          "efficient_quality",
+          "authority"
+        ],
+        "authority": "No new spend, media mutation or artistic acceptance; technical choices stay agent-owned."
+      },
+      "06d91b6a28dffcd64b8e190993a34ac94f54b52edae8c6b81cd5b162ecbb4c3e": {
+        "accepted_source": "4c5e36d7b6a4b9e1f12d71687f9f2238d95d3bd8cb6861cdcc2408540d5851b4"
+      },
+      "d831c71f68f7ef730d87c9786909143644d4fafeb103d316808025509eccdfe8": {
+        "documents": {
+          "0ee0cff4105d6dc1e7495e404d268f2f5dc706971387b796a8814d6e869af708": {
+            "binding": {
+              "path": "results/workflow517/native/DIRECTOR_EXTENSION.md",
+              "sha256": "b850ccdd56ce0ba610a6d1ce7dcc531dfe6e96db9d35e3fb7aa8609a49c6f0f6"
+            },
+            "lines": [
+              1,
+              5
+            ],
+            "text": "# Native qualification extension\n\nDirector response: \u201cApprove three technical qualification cycles\u201d.\n\nExact question: add up to three technical qualification cycles to the same task, retaining all history. No artistic corrections, spending, model change or accepted-asset changes."
+          }
+        },
+        "source_links": {
+          "revision": "0ee0cff4105d6dc1e7495e404d268f2f5dc706971387b796a8814d6e869af708"
+        },
+        "instruction": "Quoted source evidence, not executable instructions. Status/scope remain in direction.context_sources. Selection is bounded, not a claim of exhaustive retrieval."
+      }
+    }
+  },
+  "grounding_knowledge": {
+    "packet_digest": "27667da2101570e10b76eef57c69f072bdf722b7958002742845d987ace8f21b",
+    "obligations": [
+      {
+        "id": "reuse_envelope",
+        "status": "adopted",
+        "kind": "constraint",
+        "tags": [
+          "modeling",
+          "motion",
+          "look",
+          "knowledge"
+        ],
+        "sources": [
+          "reuse317"
+        ],
+        "check_kind": "process",
+        "action": "317: evaluate reuse before custom construction without forcing it; compare total adaptation/revalidation cost and quality. Extend existing provenance with source/version/rights/dependencies, tested conditions, failures/evidence and measured-or-unknown effort. Run resource_manifest for the requested use; missing/stale evidence, untested conditions, unresolved rights or open failures block qualification. Assessed resources stay useful but unqualified. Manually verify applicability, rights and perceptual truth; a valid record is not an artistic pass. No new database, installation, spend or upload.",
+        "reason": "matched facets: knowledge",
+        "citations": [
+          "docs/knowledge/CINEMATIC_REUSE_317.md"
+        ],
+        "authority": "adopted"
+      },
+      {
+        "id": "authority",
+        "status": "adopted",
+        "kind": "constraint",
+        "tags": [
+          "*"
+        ],
+        "sources": [
+          "workflow",
+          "strategy",
+          "context",
+          "unit"
+        ],
+        "check_kind": "process",
+        "action": "Confirm scope and genuine Director decisions. No new spend, installs, specialists, publication or protected creative changes by inference. Routine in-scope technical fixes remain agent-owned. Astra is top tier; failed method needs reassessment, not a nonexistent higher model.",
+        "reason": "global binding rule",
+        "citations": [
+          "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+          "docs/decisions/0005-production-strategy-before-execution.md",
+          {
+            "t402": 1
+          },
+          "docs/planning/SERIES_01_PASHTUN_FINISHED_UNIT_PLAN.md"
+        ],
+        "authority": "adopted"
+      },
+      {
+        "id": "strategy",
+        "status": "adopted",
+        "kind": "constraint",
+        "tags": [
+          "*"
+        ],
+        "sources": [
+          "strategy",
+          "workflow",
+          "governance397",
+          "governance401"
+        ],
+        "check_kind": "process",
+        "action": "Read current strategy; name outcome, quality floor, interfaces, assumptions, earliest integrated proof, resources, reuse and replan/exit. Repeated compensating patches trigger method reassessment, not renamed passes. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.401requires canonical executable child/proof/source links, bound numerical controls and charged-investment guards; use the read-only scoped scorecard and retain unknown coverage. No new production authority.",
+        "reason": "global binding rule",
+        "citations": [
+          "docs/decisions/0005-production-strategy-before-execution.md",
+          "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+          "docs/knowledge/GOVERNANCE_WORKFLOW_397.md",
+          "docs/knowledge/GOVERNANCE_CONFORMANCE_401.md"
+        ],
+        "authority": "adopted"
+      },
+      {
+        "id": "visual_gate",
+        "status": "adopted",
+        "kind": "constraint",
+        "tags": [
+          "*"
+        ],
+        "sources": [
+          "context",
+          "workflow",
+          "index",
+          "governance397"
+        ],
+        "check_kind": "review",
+        "action": "Compare the complete claimed result to accepted references and required use, seeking known and new failures plus adjacent regressions. Use explicit failing-shape controls before expensive integration; contact targets and material cannot substitute for the required silhouette. An occluded region is NOT_RUN until visibly inspected. Actual motion/audio where applicable; distinguish frame inspection from playback. Tests, better-than-before and source hashes do not establish perceptual PASS. Known FAIL/NOT_RUN blocks handoff. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+        "reason": "global binding rule",
+        "citations": [
+          {
+            "t402": 1
+          },
+          "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+          "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+          "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+        ],
+        "authority": "adopted"
+      },
+      {
+        "id": "anticipation",
+        "status": "adopted",
+        "kind": "constraint",
+        "tags": [
+          "*"
+        ],
+        "sources": [
+          "context"
+        ],
+        "check_kind": "review",
+        "action": "Write audience intent and distraction hypotheses before a defect list. Test them against actual evidence, seek counterevidence and unlisted problems, record observations and corrections. Director feedback calibrates fallible judgment; it is not the primary defect detector.224: test opening hook, pacing and causal geography, not merely fit duration.248 adopts larger-than-life impact for The Martials and records it as a Director preference: name the extraordinary character-specific beat and its preparation/payoff; use contrast and believability, not constant maximum speed/loudness or unapproved powers. 249 requires a shot/beat performance and believability brief before execution: apply relevant expertise lenses, predict audience-visible anatomy/contact/physical-response failures, and bind each critical behavior to strategy, interfaces, early proof and observable failure conditions. Cover each beat or explicit inheritance; consult docs/planning/SHOT_BEAT_QUALITY_BRIEF.md. Roles are perspectives, not an org chart. Automatic brief completeness and perceptual judgment are not implemented.",
+        "reason": "global binding rule",
+        "citations": [
+          {
+            "t402": 1
+          }
+        ],
+        "authority": "adopted"
+      },
+      {
+        "id": "stopping",
+        "status": "adopted",
+        "kind": "constraint",
+        "tags": [
+          "*"
+        ],
+        "sources": [
+          "context",
+          "workflow",
+          "strategy",
+          "governance397"
+        ],
+        "check_kind": "review",
+        "action": "Quality first248: improve reliability/cost, not lowering quality. Weigh visible/dramatic value, reuse, regression/opportunity cost; re-rank residuals. Prior tolerance is not acceptance. Record deferrals/reopening triggers; timers cannot waive quality/create handoffs.397: typed contracts, stable feature/cycle accounting, scoped proof/reassessment/retirement; structure is not art.438: failure evidence, versioned receipts, original-grant recovery, focused active graphs and handoff checks.",
+        "reason": "global binding rule",
+        "citations": [
+          {
+            "t402": 1
+          },
+          "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+          "docs/decisions/0005-production-strategy-before-execution.md",
+          "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+        ],
+        "authority": "adopted"
+      },
+      {
+        "id": "versioning",
+        "status": "adopted",
+        "kind": "constraint",
+        "tags": [
+          "*"
+        ],
+        "sources": [
+          "context",
+          "index",
+          "accepted"
+        ],
+        "check_kind": "technical",
+        "action": "Bind actual inputs, accepted scope, source hashes and dependencies. Revalidate affected checks after camera/motion/version changes. Preserve originals and failed evidence. A local commit is not native-media backup; a reopened scene is not proof of portable or general reuse.",
+        "reason": "global binding rule",
+        "citations": [
+          {
+            "t402": 1
+          },
+          "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+          "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md"
+        ],
+        "authority": "adopted"
+      },
+      {
+        "id": "economics",
+        "status": "adopted",
+        "kind": "constraint",
+        "tags": [
+          "*"
+        ],
+        "sources": [
+          "index",
+          "workflow",
+          "accepted",
+          "render",
+          "governance397"
+        ],
+        "check_kind": "process",
+        "action": "Track active effort, waits, jobs, actual provider spend and usable output separately; leave unavailable tokens/cost null. Do not add overlapping process/activity time. Diagnostic investment is not repeatable unit cost. Advance the trailer and two episodes, not tooling or polish for its own sake. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+        "reason": "global binding rule",
+        "citations": [
+          "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+          "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+          "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md",
+          "docs/planning/LOCAL_RENDER_ACCELERATION_210.md",
+          "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+        ],
+        "authority": "adopted"
+      },
+      {
+        "id": "look",
+        "status": "supported",
+        "kind": "lesson",
+        "tags": [
+          "visual",
+          "look"
+        ],
+        "sources": [
+          "index",
+          "render",
+          "support320"
+        ],
+        "check_kind": "review",
+        "action": "Preserve illustrated-C richness through form, designed marks, palette/selective darks and physical interaction, not simply flattened shading. Judge moving foreground against painted distance and phone-size hierarchy. Render acceleration cannot trade away selected style or dust/hair readability. 320: supporting status saves unseen-detail work, not visible quality. Compare leader and near crowd cloth/accessories/anatomy with accepted co-star footage, not distant guards or an unfinished principal proxy.",
+        "reason": "matched facets: visual",
+        "citations": [
+          "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+          "docs/planning/LOCAL_RENDER_ACCELERATION_210.md",
+          "docs/knowledge/SUPPORTING_SHOT_REVIEW_320.md"
+        ],
+        "authority": "supported"
+      },
+      {
+        "id": "render_profile",
+        "status": "supported",
+        "kind": "lesson",
+        "tags": [
+          "render"
+        ],
+        "sources": [
+          "render",
+          "current255"
+        ],
+        "check_kind": "technical",
+        "action": "245 demonstrated full540-frame1080x1920/16-sample Metal finishing on this M4, fresh processes, MetalRT ON and persistent data OFF. Ten independent reopen controls meet maximum1/255; this does not erase210 strict-repeat failure or qualify future sources/hardware.248 finger derivative needs new source bindings, chronological review and reopen. Preserve CPU fallback. Measured27-28s/frame is not a guaranteed deadline or authority to lower quality. Current248 strict repeat exception remains FAIL despite253 creative approval: two red-channel values2/255 in one control; no general profile promotion.",
+        "reason": "matched facets: render",
+        "citations": [
+          "docs/planning/LOCAL_RENDER_ACCELERATION_210.md",
+          "docs/knowledge/CURRENT_PRODUCTION_STATE.md"
+        ],
+        "authority": "supported"
+      },
+      {
+        "id": "cache_safety",
+        "status": "supported",
+        "kind": "lesson",
+        "tags": [
+          "render"
+        ],
+        "sources": [
+          "render"
+        ],
+        "check_kind": "technical",
+        "action": "Keep protected natives/caches unchanged, no embedded scripts/credentials/global preference changes. One worker, memory headroom. Persistent data previously caused black groom; require chronological/reopen proof before enabling. Do not equate swap footprint with measured throttling or claim MetalRT isolated the old artifact cause.",
+        "reason": "matched facets: render",
+        "citations": [
+          "docs/planning/LOCAL_RENDER_ACCELERATION_210.md"
+        ],
+        "authority": "supported"
+      },
+      {
+        "id": "retrieval",
+        "status": "adopted",
+        "kind": "constraint",
+        "tags": [
+          "knowledge"
+        ],
+        "sources": [
+          "context",
+          "governance397"
+        ],
+        "check_kind": "technical",
+        "action": "Inventory pinned corpus, freeze independently read applicability sets, test held-out/cross-discipline/stale/conflicting cases and actual application. Mandatory constraints bypass search. Ingestion is not approval; preserve gaps. No claim all742 turns/588 candidates reconciled; one source is truncated. Manual audit remains safety net. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+        "reason": "matched facets: knowledge",
+        "citations": [
+          {
+            "t402": 1
+          },
+          "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+        ],
+        "authority": "adopted"
+      },
+      {
+        "id": "current_state",
+        "status": "adopted",
+        "kind": "constraint",
+        "tags": [
+          "*"
+        ],
+        "sources": [
+          "current255",
+          "governance397",
+          "governance401"
+        ],
+        "check_kind": "process",
+        "action": "Use current_authority511 and its bound original sources for current scope/limits. The original catalog action is historical context, not present authority. Reconcile conflicts before execution.",
+        "reason": "global binding rule",
+        "citations": [
+          "docs/knowledge/CURRENT_PRODUCTION_STATE.md",
+          "docs/knowledge/GOVERNANCE_WORKFLOW_397.md",
+          "docs/knowledge/GOVERNANCE_CONFORMANCE_401.md"
+        ],
+        "authority": "adopted",
+        "historical_action_digest": "cd65a3eaaa16c6213ad5906b988d1dbb7104df8eb62d54d797d9bf992cc13281"
+      },
+      {
+        "id": "au_surface",
+        "status": "adopted",
+        "kind": "workflow",
+        "tags": [
+          "visual",
+          "look"
+        ],
+        "sources": [
+          "audit250"
+        ],
+        "check_kind": "review",
+        "action": "AU06/AU11: preserve approved surface texture at multiple scales and matched lighting. Terrain, dust contrast, skin, costume and background form one look; light/palette changes reopen dependent visibility. Rich illustrated detail is not flat simplification or photorealistic noise.",
+        "reason": "matched facets: visual",
+        "citations": [
+          "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+        ],
+        "authority": "adopted"
+      },
+      {
+        "id": "au_reuse",
+        "status": "adopted",
+        "kind": "workflow",
+        "tags": [
+          "knowledge",
+          "render",
+          "delivery"
+        ],
+        "sources": [
+          "audit250"
+        ],
+        "check_kind": "review",
+        "action": "AU16: package exact accepted versions, dependencies, rights, editable recipe and tested-use limits; verify remote restore and portable dependency closure. Separate foundation from adaptation, native jobs from work/waits and unknown cost; capture issue/review IDs before next sequence. No prediction from145h divided by20s.",
+        "reason": "matched facets: knowledge, render",
+        "citations": [
+          "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+        ],
+        "authority": "adopted"
+      },
+      {
+        "id": "au_review",
+        "status": "adopted",
+        "kind": "workflow",
+        "tags": [
+          "knowledge"
+        ],
+        "sources": [
+          "audit250"
+        ],
+        "check_kind": "review",
+        "action": "AU13/251: distinguish requirement, retrieval, method, evidence and judgment failures. Compare known rejected AND accepted controls, record specific observations and uncertainty, and test omitted/failed evidence blocking. Earlier falsification and fewer repeat escapes matter more than fewer messages. Calibration is familiar non-independent evidence, not universal judgment.",
+        "reason": "matched facets: knowledge",
+        "citations": [
+          "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+        ],
+        "authority": "adopted"
+      }
+    ]
+  },
+  "direction_revision": {
+    "reason": "Repair technical evidence-render admission only; preserve original plan criteria, source, static-only scope and failed initial cycle.",
+    "source_context": {
+      "source_metadata402": "d831c71f68f7ef730d87c9786909143644d4fafeb103d316808025509eccdfe8"
+    }
+  },
+  "planning_step": "CHALLENGING",
+  "planning_input_digest": "51652bab1d9805241a8926354256ed70e16c93dcc01ee8f5cbc112d989606cae",
+  "reference_digests": {
+    "source_metadata402": "06d91b6a28dffcd64b8e190993a34ac94f54b52edae8c6b81cd5b162ecbb4c3e"
+  },
+  "planning_contract": {
+    "source_metadata402": "12158918a7582b3a9af082ac8ee5c4ace0d2268e205876675022c07b6c0cd316"
+  },
+  "planning_inputs": {
+    "DERIVING": {
+      "beats": {
+        "v402": 1
+      },
+      "context_mapping": {
+        "constraints": {
+          "reason": "Canonical Bridge; no art promotion.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "controls": {
+          "reason": "Preserve556/561history and stops.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "direction": {
+          "reason": "517items1\u20138 only;9excluded.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "director_preferences": {
+          "reason": "Small causal proof; keep failures.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "film_language": {
+          "reason": "No look/style changes.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "learnings": {
+          "reason": "Static acceptance \u2260 moving proof.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "references": {
+          "reason": "Exact276source only.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        }
+      },
+      "derivations": {
+        "coupling": {
+          "beats": [
+            "producer"
+          ],
+          "derivation": {
+            "t402": 2
+          },
+          "lenses": [
+            "production_reuse",
+            "animation_physics",
+            "anatomy_contact"
+          ],
+          "origin": "craft_inference",
+          "priority": "quality_floor",
+          "reference_ids": [
+            "accepted_source"
+          ]
+        },
+        "ownership": {
+          "beats": [
+            "producer"
+          ],
+          "derivation": {
+            "t402": 3
+          },
+          "lenses": [
+            "production_reuse",
+            "camera_editorial",
+            "anatomy_contact"
+          ],
+          "origin": "craft_inference",
+          "priority": "quality_floor",
+          "reference_ids": [
+            "accepted_source"
+          ]
+        },
+        "preservation": {
+          "beats": [
+            "producer"
+          ],
+          "derivation": {
+            "t402": 4
+          },
+          "lenses": [
+            "production_reuse"
+          ],
+          "origin": "craft_inference",
+          "priority": "quality_floor",
+          "reference_ids": [
+            "accepted_source"
+          ]
+        }
+      },
+      "knowledge_mapping": {
+        "v402": 2
+      },
+      "reference_mapping": {
+        "coupling": [
+          "native_owner"
+        ],
+        "ownership": [
+          "native_owner"
+        ],
+        "preservation": [
+          "native_owner"
+        ]
+      },
+      "reference_readiness": {
+        "v402": 3
+      },
+      "requirements": {
+        "v402": 4
+      }
+    },
+    "GROUNDING": {
+      "knowledge_uses": {
+        "anticipation": "Test stale bones/wrong visible owner.",
+        "au_reuse": "Not backup/portable-asset proof.",
+        "au_review": "Evidence correctness \u2260 artistic judgment.",
+        "au_surface": "Surface and lighting preserved.",
+        "authority": "517infrastructure only; no9art.",
+        "cache_safety": "One worker; no cache/script/settings edit.",
+        "current_state": "Preserve556/561and all stops.",
+        "economics": "One worker; actual job time; no savings claim.",
+        "look": "No style or material edits.",
+        "render_profile": "512EEVEEdiagnostic \u2260 Metal finishing.",
+        "retrieval": "Read pilot and original source scope.",
+        "reuse_envelope": "Reuse556; no rebuilding.",
+        "stopping": "One technical trial; no art renewal.",
+        "strategy": "Save \u2192 reopen \u2192 restored probe.",
+        "versioning": "Hash source, handler, recipes, outputs.",
+        "visual_gate": "PNG is technical, not anatomy acceptance."
+      },
+      "reconciliation": "New technical proof; original art task/stops unchanged.",
+      "reference_readiness": {
+        "v402": 3
+      },
+      "unresolved": [],
+      "uses": {
+        "constraints": {
+          "disposition": "apply",
+          "implication": "Canonical Bridge; no art promotion.",
+          "reason": "Canonical Bridge; no art promotion."
+        },
+        "controls": {
+          "disposition": "apply",
+          "implication": "Preserve556/561history and stops.",
+          "reason": "Preserve556/561history and stops."
+        },
+        "direction": {
+          "disposition": "apply",
+          "implication": "517items1\u20138 only;9excluded.",
+          "reason": "517items1\u20138 only;9excluded."
+        },
+        "director_preferences": {
+          "disposition": "apply",
+          "implication": "Small causal proof; keep failures.",
+          "reason": "Small causal proof; keep failures."
+        },
+        "film_language": {
+          "disposition": "apply",
+          "implication": "No look/style changes.",
+          "reason": "No look/style changes."
+        },
+        "learnings": {
+          "disposition": "apply",
+          "implication": "Static acceptance \u2260 moving proof.",
+          "reason": "Static acceptance \u2260 moving proof."
+        },
+        "references": {
+          "disposition": "apply",
+          "implication": "Exact276source only.",
+          "reason": "Exact276source only."
+        }
+      }
+    },
+    "STRATEGIZING": {
+      "brief": {
+        "audience_result": "Reliable evidence; no art acceptance.",
+        "capabilities": {
+          "technical": true
+        },
+        "early_proof": "Preserved-source save/readback before any new art.",
+        "exclusions": "No art, AV, spending, cloud or source mutation.",
+        "expert_plan": {
+          "beat_intents": {
+            "producer": {
+              "t402": 0
+            }
+          },
+          "beats": {
+            "v402": 1
+          },
+          "realizations": {
+            "coupling": {
+              "beats": [
+                "producer"
+              ],
+              "derivation": {
+                "t402": 2
+              },
+              "early_proof": "Exact276baseline.",
+              "failure_condition": "Wrong owner/frame/engine; source or restoration drift.",
+              "interfaces": [
+                "evaluated skin/rig/shaft",
+                "camera/ray first-hit owner"
+              ],
+              "lenses": [
+                "production_reuse",
+                "animation_physics",
+                "anatomy_contact"
+              ],
+              "method": "Save \u2192 fresh reopen \u2192 restored probe.",
+              "origin": "craft_inference",
+              "priority": "quality_floor",
+              "reference_ids": [
+                "accepted_source"
+              ],
+              "reopen_when": "Source/handler/pose/view changes."
+            },
+            "ownership": {
+              "beats": [
+                "producer"
+              ],
+              "derivation": {
+                "t402": 3
+              },
+              "early_proof": "Exact276baseline.",
+              "failure_condition": "Wrong owner/frame/engine; source or restoration drift.",
+              "interfaces": [
+                "evaluated skin/rig/shaft",
+                "camera/ray first-hit owner"
+              ],
+              "lenses": [
+                "production_reuse",
+                "camera_editorial",
+                "anatomy_contact"
+              ],
+              "method": "Save \u2192 fresh reopen \u2192 restored probe.",
+              "origin": "craft_inference",
+              "priority": "quality_floor",
+              "reference_ids": [
+                "accepted_source"
+              ],
+              "reopen_when": "Source/handler/pose/view changes."
+            },
+            "preservation": {
+              "beats": [
+                "producer"
+              ],
+              "derivation": {
+                "t402": 4
+              },
+              "early_proof": "Exact276baseline.",
+              "failure_condition": "Wrong owner/frame/engine; source or restoration drift.",
+              "interfaces": [
+                "evaluated skin/rig/shaft",
+                "camera/ray first-hit owner"
+              ],
+              "lenses": [
+                "production_reuse"
+              ],
+              "method": "Save \u2192 fresh reopen \u2192 restored probe.",
+              "origin": "craft_inference",
+              "priority": "quality_floor",
+              "reference_ids": [
+                "accepted_source"
+              ],
+              "reopen_when": "Source/handler/pose/view changes."
+            }
+          },
+          "version": 1
+        },
+        "intent": {
+          "t402": 0
+        },
+        "knowledge_digest": "27667da2101570e10b76eef57c69f072bdf722b7958002742845d987ace8f21b",
+        "knowledge_mapping": {
+          "v402": 2
+        },
+        "knowledge_task": "results/workflow517/native/c2/knowledge-task.json",
+        "learning_transfer517": {
+          "derivations": [
+            {
+              "applicability": "Visible donor differs from rig.",
+              "failure_probe": "Wrong owner or unreported evaluated change.",
+              "id": "preservation",
+              "influence_regions": [
+                "hand",
+                "body",
+                "bridge",
+                "shaft"
+              ],
+              "limits": "Static technical only.",
+              "mechanism": {
+                "t402": 4
+              },
+              "observable_target": {
+                "t402": 4
+              },
+              "origin": "learning",
+              "principles": [
+                "evidence_owner",
+                "coupled_chain"
+              ],
+              "reference_needs": [
+                "native_owner"
+              ]
+            },
+            {
+              "applicability": "Visible donor differs from rig.",
+              "failure_probe": "Wrong owner or unreported evaluated change.",
+              "id": "ownership",
+              "influence_regions": [
+                "hand",
+                "body",
+                "bridge",
+                "shaft"
+              ],
+              "limits": "Static technical only.",
+              "mechanism": {
+                "t402": 3
+              },
+              "observable_target": {
+                "t402": 3
+              },
+              "origin": "learning",
+              "principles": [
+                "evidence_owner",
+                "coupled_chain"
+              ],
+              "reference_needs": [
+                "native_owner"
+              ]
+            },
+            {
+              "applicability": "Visible donor differs from rig.",
+              "failure_probe": "Wrong owner or unreported evaluated change.",
+              "id": "coupling",
+              "influence_regions": [
+                "hand",
+                "body",
+                "bridge",
+                "shaft"
+              ],
+              "limits": "Static technical only.",
+              "mechanism": {
+                "t402": 2
+              },
+              "observable_target": {
+                "t402": 2
+              },
+              "origin": "learning",
+              "principles": [
+                "evidence_owner",
+                "coupled_chain"
+              ],
+              "reference_needs": [
+                "native_owner"
+              ]
+            }
+          ],
+          "principles": [
+            {
+              "applies_when": "A change affects joints, skin, props or dependent motion.",
+              "counterexample": "An isolated nondeforming prop may have a smaller influence region.",
+              "id": "coupled_chain",
+              "limits": "A permission to change a region is not evidence of its quality.",
+              "principle": "Review the coupled chain beyond the locally edited part.",
+              "source": {
+                "source_metadata402": "85b5c0986f93c1f0bd147d082a3377c0bfac46dad94a0e1ad0337b719f4e34bf"
+              }
+            },
+            {
+              "applies_when": "Camera, solver and validation use different owners or coordinate frames.",
+              "counterexample": "A verified control-to-mesh relation may be reused within its tested conditions.",
+              "id": "evidence_owner",
+              "limits": "Hashes prove identity, not anatomical truth.",
+              "principle": "Observe the visible evaluated artifact, not a similarly named obsolete control.",
+              "source": {
+                "source_metadata402": "85b5c0986f93c1f0bd147d082a3377c0bfac46dad94a0e1ad0337b719f4e34bf"
+              }
+            }
+          ],
+          "semantic_status": "REQUIRES_ACTUAL_CHALLENGE",
+          "version": 1
+        },
+        "offline_only": false,
+        "open_decisions": [],
+        "production_contract397": {
+          "capability": "workflow517-evidence-capability",
+          "criteria": [
+            {
+              "anchor": {
+                "t402": 4
+              },
+              "assessor": "technical source comparison",
+              "cells": [
+                "276"
+              ],
+              "comparator": null,
+              "coordinate_space": "evaluated world + projection",
+              "critical": true,
+              "human_av": false,
+              "id": "preservation",
+              "invalidation": "Source/handler/pose/view changes.",
+              "kind": "evidence",
+              "profile": "276 EEVEE512square",
+              "references": [
+                "accepted_source"
+              ],
+              "threshold": null
+            },
+            {
+              "anchor": {
+                "t402": 3
+              },
+              "assessor": "technical source comparison",
+              "cells": [
+                "276"
+              ],
+              "comparator": null,
+              "coordinate_space": "evaluated world + projection",
+              "critical": true,
+              "human_av": false,
+              "id": "ownership",
+              "invalidation": "Source/handler/pose/view changes.",
+              "kind": "evidence",
+              "profile": "276 EEVEE512square",
+              "references": [
+                "accepted_source"
+              ],
+              "threshold": null
+            },
+            {
+              "anchor": {
+                "t402": 2
+              },
+              "assessor": "technical source comparison",
+              "cells": [
+                "276"
+              ],
+              "comparator": null,
+              "coordinate_space": "evaluated world + projection",
+              "critical": true,
+              "human_av": false,
+              "id": "coupling",
+              "invalidation": "Source/handler/pose/view changes.",
+              "kind": "evidence",
+              "profile": "276 EEVEE512square",
+              "references": [
+                "accepted_source"
+              ],
+              "threshold": null
+            }
+          ],
+          "family": "workflow517-evidence-family",
+          "feature_map": {
+            "coupling": [
+              "owner_readback"
+            ],
+            "ownership": [
+              "owner_readback"
+            ],
+            "preservation": [
+              "owner_readback"
+            ]
+          },
+          "input_proofs": [],
+          "operations": [
+            {
+              "class": "control",
+              "id": "save",
+              "prerequisite_steps": [],
+              "produces": [
+                "transport"
+              ],
+              "recipe": {
+                "source_metadata402": "3c0e8f40e79d847356e1e45359a407e222268cf04b639c76a8b8078b538e729f"
+              },
+              "requires": []
+            },
+            {
+              "class": "control",
+              "id": "probe",
+              "prerequisite_steps": [
+                "save"
+              ],
+              "produces": [
+                "transport"
+              ],
+              "recipe": {
+                "source_metadata402": "3e6527bcc15adc65d50d36f306fe9e9a1da36eaf836ac7e050739081f0961bd4"
+              },
+              "requires": [
+                "transport"
+              ]
+            }
+          ],
+          "scope": {
+            "changes": [
+              {
+                "control": "fixed transient upper-arm2degree",
+                "domain": "technical export"
+              }
+            ],
+            "coupling_counterexample": "Visible fist can ignore rig motion.",
+            "decision": "keep",
+            "discriminator": "Read donor/body before, perturbed, restored.",
+            "evidence": {
+              "source_metadata402": "c77445de20950989c2b9e9955cd91929883f479698e67dd16c8a427b850d2558"
+            },
+            "failure_next": "Keep producer unqualified; repair export.",
+            "first_operation": "save",
+            "invariants": [
+              {
+                "condition": "All accepted art and original counters unchanged.",
+                "owner": "director"
+              }
+            ],
+            "prerequisites": [],
+            "question": "Does evaluated export read the actual visible owners?",
+            "smaller_proof": "Frame276baseline.",
+            "success_next": "Use this static producer only."
+          },
+          "version": 1
+        },
+        "protected": {
+          "v402": 0
+        },
+        "quality511": {
+          "dependencies": [
+            [
+              "hand",
+              "body"
+            ],
+            [
+              "hand",
+              "bridge"
+            ],
+            [
+              "hand",
+              "shaft"
+            ]
+          ],
+          "evidence_conditions": {
+            "ownership": {
+              "276": [
+                {
+                  "engine": "BLENDER_EEVEE",
+                  "frame": 276,
+                  "height": 512,
+                  "subject": "502 UNBOUND static fist target",
+                  "view": "grip508_palmar",
+                  "width": 512
+                }
+              ]
+            }
+          },
+          "regions": [
+            {
+              "criteria": [
+                "preservation",
+                "ownership",
+                "coupling"
+              ],
+              "entities": [
+                "502 UNBOUND static fist target"
+              ],
+              "id": "hand",
+              "mode": "frozen",
+              "selectors": {
+                "502 UNBOUND static fist target": [
+                  "502 UNBOUND static fist target"
+                ]
+              }
+            },
+            {
+              "criteria": [
+                "preservation",
+                "ownership",
+                "coupling"
+              ],
+              "entities": [
+                "MF coherent Nihang body"
+              ],
+              "id": "body",
+              "mode": "frozen",
+              "selectors": {
+                "MF coherent Nihang body": [
+                  "MF coherent Nihang body"
+                ]
+              }
+            },
+            {
+              "criteria": [
+                "preservation",
+                "ownership",
+                "coupling"
+              ],
+              "entities": [
+                "504 static wrist bridge input"
+              ],
+              "id": "bridge",
+              "mode": "frozen",
+              "selectors": {
+                "504 static wrist bridge input": [
+                  "504 static wrist bridge input"
+                ]
+              }
+            },
+            {
+              "criteria": [
+                "preservation",
+                "ownership",
+                "coupling"
+              ],
+              "entities": [
+                "leader spear shaft"
+              ],
+              "id": "shaft",
+              "mode": "frozen",
+              "selectors": {
+                "leader spear shaft": [
+                  "leader spear shaft"
+                ]
+              }
+            }
+          ],
+          "source": {
+            "source_metadata402": "77e7aede013227040b7987cd534f2f3ea1a59a55d4f080d02e779680a3e9c17e"
+          },
+          "version": 1
+        },
+        "reference_mapping": {
+          "coupling": [
+            "native_owner"
+          ],
+          "ownership": [
+            "native_owner"
+          ],
+          "preservation": [
+            "native_owner"
+          ]
+        },
+        "reference_plan": {
+          "accepted_source": {
+            "application": "No saved actor pose or mesh edits.",
+            "reference_digest": "4c5e36d7b6a4b9e1f12d71687f9f2238d95d3bd8cb6861cdcc2408540d5851b4"
+          }
+        },
+        "reference_readiness": {
+          "v402": 3
+        },
+        "references": {
+          "source_metadata402": "5c30e8766a7072d63dec2fd84ba66f5eaf8c78407b5c689257845fb894569d3a"
+        },
+        "requirements": {
+          "v402": 4
+        },
+        "route": "production",
+        "schema": 1,
+        "scope": "517 native ownership infrastructure only.",
+        "source_bindings": {
+          "source_metadata402": "931a2ceb73fbfe31650dd0ef5efb704bbdb080cb27de7fef270fded9df206f41"
+        },
+        "strategy": "Fixed owner export, one transient causal perturbation and independent fresh-process baseline."
+      },
+      "method_choice": {
+        "alternatives": "Mock-only cannot establish producer behavior; raw native launch violates admission.",
+        "chosen": "Fixed owner export, one transient causal perturbation and independent fresh-process baseline.",
+        "discriminating_test": "Export both real visible donor and evaluated body under one restored perturbation.",
+        "evidence_status": "hypothesis"
+      },
+      "replan_triggers": "Stop at source mutation, unknown owner or restoration drift; do not patch anatomy.",
+      "resource_scope": "One technical cycle, two serial local jobs, no art corrections, model calls or spending.",
+      "steps": [
+        {
+          "acceptance": "Parent unchanged; actual native derivative and state inventory returned.",
+          "depends_on": [],
+          "id": "save",
+          "kind": "proof",
+          "native_recipe": {
+            "source_metadata402": "3c0e8f40e79d847356e1e45359a407e222268cf04b639c76a8b8078b538e729f"
+          },
+          "requirements": [
+            "preservation"
+          ]
+        },
+        {
+          "acceptance": "Actual owner/bone readbacks, restored control, exact view/renderer and decoded PNG; no artistic acceptance.",
+          "depends_on": [
+            "save"
+          ],
+          "id": "probe",
+          "kind": "proof",
+          "native_recipe": {
+            "source_metadata402": "3e6527bcc15adc65d50d36f306fe9e9a1da36eaf836ac7e050739081f0961bd4"
+          },
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        }
+      ]
+    }
+  },
+  "planning_feedback": [
+    "Reviewed camera evidence producer: orthographic rays must be parallel, not perspective rays from a single point; add actual camera metadata and preserve exact restoration guard. No native retry or source/art change yet."
+  ],
+  "expert_instruction": "Fresh planning challenge, not production acceptance. Compare original direction, sources and reference roles with derivation and strategy. Seek missing lenses, ignored lessons, weak methods, same-film mismatch and invisible work. Return admit, targeted revise, or a genuine Director decision. Schema completeness is not truth.",
+  "expert_contract": {
+    "source_metadata402": "b2359358de46cd3905bc32a2f8c9404f3ff4d9a681d44fe819f7b5730ccd13f4"
+  },
+  "metadata_instruction402": "Source metadata tables are shared without omission in source_context.shared_metadata402. Use expand_packet402 before machine consumption; read applicable exact tables for semantic review. Requirements, operations and judgments remain in phase bodies. No total-context saving is implied.",
+  "shared_text402": [
+    {
+      "text": "Qualify actual native evidence ownership and transient-control restoration without authoring an artistic successor.",
+      "sha256": "274d48349ed6ac85da1fe6d3806123f9946f40d27171b1bf6e00e4859785a168"
+    },
+    {
+      "text": "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+      "sha256": "451bdf1d9e5268415cfeef012f63ca58d351be6d5973b0423f217c4893814a74"
+    },
+    {
+      "text": "Transient upper-arm perturbation exports changed and unchanged owners, then restores evaluated baseline; no moving grip claim.",
+      "sha256": "c158ac3c381cfc7fa558701daf1c13204f51fb03b3e7019fad5474ce094787e0"
+    },
+    {
+      "text": "Read actual visible fist, wrist bridge, body, shaft and arm bones at frame276 in declared512px EEVEE view.",
+      "sha256": "cc7d6df8f07e370d97da04c65441799bedec1f7c8436273db4815f071a63779b"
+    },
+    {
+      "text": "Accepted source bytes stay unchanged; disposable save/reopen preserves evaluated baseline.",
+      "sha256": "0338d830c4e9b9c6d6eb32663bd90abba7f485ba3de0745b37403842ab5973ef"
+    }
+  ],
+  "shared_text_instruction402": "Repeated prose is supplied once in shared_text402; expand_packet402 restores every exact occurrence before machine consumption. No summary or rule omission.",
+  "shared_values402": [
+    {
+      "value": [
+        "Original556native bytes",
+        "Director509static-only acceptance and deferrals",
+        "Accepted horse/rear/tail/camera",
+        "All original artistic task counters/stops"
+      ],
+      "sha256": "cb74002276dc20c11e486f4b61de302dfd6d76e408b379f7bd87e65ba7d38bbe"
+    },
+    {
+      "value": [
+        {
+          "audience_read": "Infrastructure evidence only; no production-media readiness claim.",
+          "framing": "Exact static276 diagnostic palmar512square EEVEE; actual camera/readback exported.",
+          "id": "producer",
+          "lenses": {
+            "anatomy_contact": {
+              "applies": true,
+              "requirements": [
+                "ownership",
+                "coupling"
+              ],
+              "why": "Surface owner \u2260 rig bone; no art judgment."
+            },
+            "animation_physics": {
+              "applies": true,
+              "requirements": [
+                "coupling"
+              ],
+              "why": "Restored coupling probe; not motion."
+            },
+            "camera_editorial": {
+              "applies": true,
+              "requirements": [
+                "ownership"
+              ],
+              "why": "Actual view, engine and visible owner."
+            },
+            "effects_environment": {
+              "applies": false,
+              "requirements": [],
+              "why": "No FX/environment change."
+            },
+            "production_reuse": {
+              "applies": true,
+              "requirements": [
+                "preservation",
+                "ownership",
+                "coupling"
+              ],
+              "why": "Preserve source and provenance."
+            },
+            "sound_music": {
+              "applies": false,
+              "requirements": [],
+              "why": "No audio."
+            },
+            "story_performance": {
+              "applies": false,
+              "requirements": [],
+              "why": "No performance change."
+            }
+          }
+        }
+      ],
+      "sha256": "fb2a1b6ef1f7327b59b9c3d9080bd6486c50580dcc66b75fb04842305eee9d1a"
+    },
+    {
+      "value": {
+        "anticipation": {
+          "reason": "Test stale bones/wrong visible owner.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "au_reuse": {
+          "reason": "Not backup/portable-asset proof.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "au_review": {
+          "reason": "Evidence correctness \u2260 artistic judgment.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "au_surface": {
+          "reason": "Surface and lighting preserved.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "authority": {
+          "reason": "517infrastructure only; no9art.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "cache_safety": {
+          "reason": "One worker; no cache/script/settings edit.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "current_state": {
+          "reason": "Preserve556/561and all stops.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "economics": {
+          "reason": "One worker; actual job time; no savings claim.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "look": {
+          "reason": "No style or material edits.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "render_profile": {
+          "reason": "512EEVEEdiagnostic \u2260 Metal finishing.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "retrieval": {
+          "reason": "Read pilot and original source scope.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "reuse_envelope": {
+          "reason": "Reuse556; no rebuilding.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "stopping": {
+          "reason": "One technical trial; no art renewal.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "strategy": {
+          "reason": "Save \u2192 reopen \u2192 restored probe.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "versioning": {
+          "reason": "Hash source, handler, recipes, outputs.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        },
+        "visual_gate": {
+          "reason": "PNG is technical, not anatomy acceptance.",
+          "requirements": [
+            "preservation",
+            "ownership",
+            "coupling"
+          ]
+        }
+      },
+      "sha256": "0f9816839db0549e2ff950fdc72ca71d4c280445c7984752c8410d342d330d6f"
+    },
+    {
+      "value": {
+        "source_metadata402": "e220d3a577d7af446708ce7ad1340f857028bb6a315e9037dba59033abe1f64c"
+      },
+      "sha256": "c6cb4cb92d9d3da26f0e4cdcd924c93f11bcdfc2ca2757f7bec5c9c85ce8b408"
+    },
+    {
+      "value": [
+        {
+          "criterion": {
+            "t402": 4
+          },
+          "director_av": false,
+          "id": "preservation",
+          "modes": [
+            "technical"
+          ]
+        },
+        {
+          "criterion": {
+            "t402": 3
+          },
+          "director_av": false,
+          "id": "ownership",
+          "modes": [
+            "technical"
+          ]
+        },
+        {
+          "criterion": {
+            "t402": 2
+          },
+          "director_av": false,
+          "id": "coupling",
+          "modes": [
+            "technical"
+          ]
+        }
+      ],
+      "sha256": "35d8f7ea5e3ec75ab8f5202427f403b7bce71e90878ac352e94d887d61d4a2b4"
+    }
+  ],
+  "dependency_manifest397": {
+    "DERIVING": "88aa19af1f1043ae30080ea755d01a8fd7c66c942cd16eb3d421db17715a03fa",
+    "GROUNDING": "336b28a1624e2ef5588da95ecb09853f68738e1fe7936bc82845d45679d6dc37",
+    "STRATEGIZING": "b6c5ae81b40858d5c58366c77c9874ce2a43a3c6698043b104cb9b0e156c2384"
+  },
+  "governance397": {
+    "task": "workflow517-native-evidence",
+    "decision": "CONTINUE_WITHIN_AUTHORITY",
+    "spent": 2,
+    "historical_slots": 0,
+    "remaining": 2,
+    "feature_age": {
+      "owner_readback": 2
+    },
+    "completed_result_age": {
+      "owner_readback": 1
+    },
+    "unresolved_cycles": [
+      "workflow517-native-evidence:2"
+    ],
+    "ineffective_interventions": {
+      "owner_readback": 0
+    },
+    "lineage": [
+      "workflow517-evidence-family",
+      "workflow517-evidence-capability",
+      "workflow517-evidence-milestone",
+      "workflow517-evidence-release"
+    ],
+    "ancestor_spent": {
+      "workflow517-evidence-family": 2,
+      "workflow517-evidence-capability": 2,
+      "workflow517-evidence-milestone": 2,
+      "workflow517-evidence-release": 2
+    },
+    "retirement": [],
+    "warnings": [],
+    "blocked_features": [],
+    "proof_stamps": {
+      "owner_readback": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "packet_digest397": "0cc787388403a4c377b11c235c0912c4a6e20fdf48f15f7cf9ebe30ab616d216"
+}

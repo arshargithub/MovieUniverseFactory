@@ -1,0 +1,50 @@
+{
+  "verdict": "PASS",
+  "run_digest": "ccc89f45ff4ea3696ea6800169b03bb759b9b54705ddb8c196726f1e21889669",
+  "observation": "Actual registered ownership/dense/frame outputs pass independent source, full restoration and orthographic coordinate checks. Fist/bridge remain static; body topology changes under perturbation so point correspondence is not qualified.",
+  "comparison": "Frame276source-only profile; no anatomy, moving grip, complete influence graph, horse or AV acceptance.",
+  "open_defects": [],
+  "outside_scope_limits": [
+    "Moving hand binding unqualified",
+    "Evaluated body vertex correspondence unqualified",
+    "Whole influence graph unqualified",
+    "Artistic performance unqualified"
+  ],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/workflow517-c4-probe/snapshot.json",
+      "sha256": "958ec8aab10af7cf2c8c08105ac9c6f8e6aea5abd9eeb2ab85bcae3c2080633e"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/workflow517-c4-probe/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/workflow517-c4-probe/script-diagnostics.json",
+      "sha256": "437993a6fce316245a83eac5cc29bd6cc9eaef4c96f29f07b1152a71fd78a80b"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/workflow517-c4-probe/frame.png",
+      "sha256": "3449b7cff9c02f00d5a230eca0f0c8c77ef5e53561add226ae97be21907dc2b4"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/workflow517-c4-probe/frames.json",
+      "sha256": "6c83a9f964049c24b93e6db14d9e9d609f3f0117df54479b4945fdd617b09a64"
+    },
+    "ownership517": {
+      "path": ".runtime/factory-native/workflow517-c4-probe/evidence517.json",
+      "sha256": "2972cb401fc99b6c65b6983269380b7311d09a2dc441106ae75fd9338a3fd79d"
+    },
+    "dense517": {
+      "path": ".runtime/factory-native/workflow517-c4-probe/readback517.npz",
+      "sha256": "1caa72b4265274fcd76c01df315ca74daf8c960d2ee8942e3627e56610a8363a"
+    },
+    "independent_receipt": {
+      "path": "results/workflow517/native/PRODUCER_RECEIPT.json",
+      "sha256": "d4d25a12b8e3ac20a969303a1ff65a0f09dcfbe9f9aa015a6525e525e4e59e0b"
+    }
+  },
+  "proof_kinds397": [
+    "transport"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "calls": 8,
+  "known_separate_runtime_tokens": 165906,
+  "root_chat_tokens": null,
+  "planner_packets": [
+    {
+      "response": "results/workflow517/workflow517-planner-01-response.json",
+      "cases": 10,
+      "actual_result_bytes": 50958,
+      "actual_tokens": 26840
+    },
+    {
+      "response": "results/workflow517/workflow517-planner-02-response.json",
+      "cases": 5,
+      "actual_result_bytes": 33566,
+      "actual_tokens": 21675
+    },
+    {
+      "response": "results/workflow517/workflow517-planner-03-response.json",
+      "cases": 10,
+      "actual_result_bytes": 45203,
+      "actual_tokens": 26036
+    },
+    {
+      "response": "results/workflow517/workflow517-planner-04-response.json",
+      "cases": 10,
+      "actual_result_bytes": 33130,
+      "actual_tokens": 22597
+    },
+    {
+      "response": "results/workflow517/workflow517-planner-05-response.json",
+      "cases": 5,
+      "actual_result_bytes": 23881,
+      "actual_tokens": 20010
+    },
+    {
+      "response": "results/workflow517/workflow517-planner-06-response.json",
+      "cases": 10,
+      "actual_result_bytes": 40161,
+      "actual_tokens": 23468
+    }
+  ],
+  "forecast": {
+    "per_packet_response_bytes": 24000,
+    "token_range": [
+      120000,
+      180000
+    ]
+  },
+  "observed": {
+    "response_forecast_exceeded_packets": 5,
+    "overall_runtime_token_forecast_met": true
+  },
+  "context": {
+    "before_dynamic_bytes": 40805,
+    "after_scoped_concise_dynamic_bytes": 24465,
+    "reduction_percent": 40.04411224114692,
+    "scope": "Read-only hot-packet size probes recorded during planning. Full source context is separately retained; this is not total model-token or production-efficiency saving."
+  },
+  "implementation_limits": "Seven native processes plus deterministic admission/registration repairs are engineering/recovery work. Zero new Director-accepted production outputs. No per-category root time split or net-efficiency percentage is inferred."
+}

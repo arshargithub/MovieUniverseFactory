@@ -1,0 +1,28 @@
+{
+  "verdict": "PASS",
+  "run_digest": "5518c2937762ab34508bb53fbf3641f8fe25c5b0199515cfabb12368071b308f",
+  "observation": "Actual source-preserving276save returned native/snapshot/dependencies; embedded scripts stayed disabled and no blocked drivers/known native defects reported. No art claim.",
+  "comparison": "Exact admitted parent hash remains unchanged. Fresh-process readback still required.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/workflow517-native-save/snapshot.json",
+      "sha256": "958ec8aab10af7cf2c8c08105ac9c6f8e6aea5abd9eeb2ab85bcae3c2080633e"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/workflow517-native-save/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/workflow517-native-save/script-diagnostics.json",
+      "sha256": "437993a6fce316245a83eac5cc29bd6cc9eaef4c96f29f07b1152a71fd78a80b"
+    },
+    "native": {
+      "path": ".runtime/factory-native/workflow517-native-save/scene.blend",
+      "sha256": "ed29fb3339b29e984d2686d37b1c947fc71c543bbfdd7503b49eddf301075438"
+    }
+  },
+  "proof_kinds397": [
+    "transport"
+  ]
+}

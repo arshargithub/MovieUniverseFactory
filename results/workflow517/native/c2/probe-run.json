@@ -1,0 +1,16 @@
+{
+  "id": "workflow517-c2-probe",
+  "task": "workflow517-native-evidence",
+  "step": "probe",
+  "cycle": 2,
+  "fingerprint": "456bbe446e8a4281b1b738e2a11b7022c24da391d4acd0198eea0e47d7858d3e",
+  "parent": {
+    "path": ".runtime/factory-native/workflow517-c2-save/scene.blend",
+    "sha256": "a79c0cb02595e4592d7e1711d559561f10eb978c57903ed0bf9883113fc79ba2"
+  },
+  "job_digest": "eb737b202792528507a8f634af5456311de1ac2de9aca17d103e6e94405cb6d5",
+  "handler_digest": "170c2df505a148759f310912ad7ceec77f91e75c009c4ba5ebd2e74bf6501f8d",
+  "status": "FAILED",
+  "timeout_seconds": 600,
+  "error": "Blocked: NATIVE_WORKER_FAILED"
+}

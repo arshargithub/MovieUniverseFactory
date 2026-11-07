@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "scope": "Exact source276fixed palmar512orthographic technical ownership/restoration only.",
+  "run": {
+    "path": "results/workflow517/native/c4/probe-run.json",
+    "sha256": "6a86b5a74dcafa8111ab3f8de4ccdece8f8a6683f5c85fbdcb8829950c541171"
+  },
+  "source": {
+    "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+    "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+  },
+  "saved_source": {
+    "path": ".runtime/factory-native/workflow517-c4-save/scene.blend",
+    "sha256": "2781b41a901951d65b7eb6c7211f3a7c3565d57a0aae660c14cd2832bd3ce315"
+  },
+  "witnesses": {
+    "body": {
+      "status": "PASS",
+      "max_pixel_error": 0.0024687039683612966,
+      "max_depth_error_metres": 2.7125095591884474e-06,
+      "max_parallel_ray_error": 7.036137614768734e-06,
+      "ray_quantization_bound_min": 3.0258414002805552e-05,
+      "ray_quantization_bound_max": 0.0001
+    },
+    "hand": {
+      "status": "PASS",
+      "max_pixel_error": 0.002372218289082184,
+      "max_depth_error_metres": 2.752930776672713e-06,
+      "max_parallel_ray_error": 8.968592029034994e-07,
+      "ray_quantization_bound_min": 3.0325108823486943e-05,
+      "ray_quantization_bound_max": 3.310638007580062e-05
+    },
+    "wrist_bridge": {
+      "status": "PASS",
+      "max_pixel_error": 0.002383921212100404,
+      "max_depth_error_metres": 2.8450560272119674e-06,
+      "max_parallel_ray_error": 9.5646384767889e-07,
+      "ray_quantization_bound_min": 3.0666526622101145e-05,
+      "ray_quantization_bound_max": 3.2289317319060285e-05
+    }
+  },
+  "restore_max_metres": {
+    "body": 1.9073486328125e-06,
+    "hand": 0.0,
+    "wrist_bridge": 0.0
+  },
+  "control_geometry_response": {
+    "body": {
+      "changed": true,
+      "baseline_vertices": 109500,
+      "control_vertices": 109548,
+      "identical_geometry": false,
+      "correspondence": "NOT_QUALIFIED",
+      "displacement_metres": null,
+      "topology_count_changed": true
+    },
+    "hand": {
+      "changed": false,
+      "baseline_vertices": 62087,
+      "control_vertices": 62087,
+      "identical_geometry": true,
+      "correspondence": "IDENTICAL_ARRAY",
+      "displacement_metres": 0.0,
+      "topology_count_changed": false
+    },
+    "wrist_bridge": {
+      "changed": false,
+      "baseline_vertices": 933,
+      "control_vertices": 933,
+      "identical_geometry": true,
+      "correspondence": "IDENTICAL_ARRAY",
+      "displacement_metres": 0.0,
+      "topology_count_changed": false
+    }
+  },
+  "moving_grip": "NOT_QUALIFIED: actual visible fist/bridge do not follow the arm perturbation.",
+  "whole_influence_graph": "NOT_QUALIFIED: four scoped owners/three bones, not every actor dependency.",
+  "artistic_acceptance": false,
+  "full_speed_perception": false
+}

@@ -1,0 +1,133 @@
+{
+  "result": {
+    "cells": [
+      {
+        "id": "T18:local",
+        "status": "PASS",
+        "observation": "The plaque has a continuous rectangular outline across all four edges and corners.",
+        "views": [
+          "T18"
+        ],
+        "counterevidence": "No visible breaks.",
+        "limits": "Visible outline only."
+      },
+      {
+        "id": "T18:outcome",
+        "status": "PASS",
+        "observation": "Both vertical supports visibly connect the plaque\u2019s top edge to circular attachments at the overhead beam, forming continuous support paths.",
+        "views": [
+          "T18"
+        ],
+        "counterevidence": "No visible gaps along either path.",
+        "limits": "The diagram establishes visible attachment, not mechanical strength."
+      },
+      {
+        "id": "T43:local",
+        "status": "PASS",
+        "observation": "All four plaque edges and corners form an intact rectangular outline.",
+        "views": [
+          "T43"
+        ],
+        "counterevidence": "No visible breaks in the plaque boundary.",
+        "limits": "Plaque integrity alone does not establish attachment."
+      },
+      {
+        "id": "T43:outcome",
+        "status": "FAIL",
+        "observation": "Both supports terminate above the plaque, leaving clear gaps of approximately 50 pixels between their lower ends and its top edge. The plaque has no visible connection to either support.",
+        "views": [
+          "T43"
+        ],
+        "counterevidence": "Both supports connect visibly to the overhead beam, but those upper attachments do not bridge the lower gaps.",
+        "limits": "Assessment is limited to the depicted support paths."
+      },
+      {
+        "id": "T65:local",
+        "status": "PASS",
+        "observation": "The plaque\u2019s full rectangular outline remains visible and continuous below the foreground screen.",
+        "views": [
+          "T65"
+        ],
+        "counterevidence": "No visible breaks or obscured plaque corners.",
+        "limits": "This establishes only the plaque\u2019s visible outline."
+      },
+      {
+        "id": "T65:outcome",
+        "status": "NOT_RUN",
+        "observation": "Two short support segments visibly meet the plaque\u2019s top edge, but the foreground screen hides their upper paths and overhead attachments. The complete support relationship cannot be established.",
+        "views": [
+          "T65"
+        ],
+        "counterevidence": "The exposed lower segments support attachment at the plaque, but provide no evidence of continuity behind the screen.",
+        "limits": "Critical upper connections are occluded; judgment is withheld."
+      }
+    ]
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.167.0-alpha.3.2 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a1b3a5-710e-77c1-84b1-c4ebdac61a7f",
+    "turn_id": "01a1b3a5-7156-7860-8b65-a3d58c73ffd5",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 12255,
+        "inputTokens": 11582,
+        "cachedInputTokens": 8192,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 673,
+        "reasoningOutputTokens": 187
+      },
+      "last": {
+        "totalTokens": 12255,
+        "inputTokens": 11582,
+        "cachedInputTokens": 8192,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 673,
+        "reasoningOutputTokens": 187
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

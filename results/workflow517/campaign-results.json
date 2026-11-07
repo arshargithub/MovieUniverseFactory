@@ -1,0 +1,404 @@
+{
+  "calls": [
+    {
+      "id": "workflow517-planner-01",
+      "actor": "planner",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "response": {
+        "path": "results/workflow517/workflow517-planner-01-response.json",
+        "sha256": "d954284a36d866ea9804c912eec644d5f8209b487dec8cf31b3092c88901918b"
+      },
+      "usage": {
+        "total": {
+          "totalTokens": 26840,
+          "inputTokens": 14759,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 12081,
+          "reasoningOutputTokens": 2070
+        },
+        "last": {
+          "totalTokens": 26840,
+          "inputTokens": 14759,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 12081,
+          "reasoningOutputTokens": 2070
+        },
+        "modelContextWindow": 475000
+      },
+      "qualified": false,
+      "returned_case_ids": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "case_coverage": true,
+      "semantic_coverage": "PENDING_SOURCE_BOUND_ADJUDICATION_NOT_INFERRED_FROM_IDS"
+    },
+    {
+      "id": "workflow517-planner-02",
+      "actor": "planner",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "response": {
+        "path": "results/workflow517/workflow517-planner-02-response.json",
+        "sha256": "d4cc95399686a547b2ec430c0c349ee72b3beee7885b644a25a5e9eabc71cb3d"
+      },
+      "usage": {
+        "total": {
+          "totalTokens": 21675,
+          "inputTokens": 14339,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 7336,
+          "reasoningOutputTokens": 830
+        },
+        "last": {
+          "totalTokens": 21675,
+          "inputTokens": 14339,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 7336,
+          "reasoningOutputTokens": 830
+        },
+        "modelContextWindow": 475000
+      },
+      "qualified": false,
+      "returned_case_ids": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15"
+      ],
+      "case_coverage": true,
+      "semantic_coverage": "PENDING_SOURCE_BOUND_ADJUDICATION_NOT_INFERRED_FROM_IDS"
+    },
+    {
+      "id": "workflow517-planner-03",
+      "actor": "planner",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "response": {
+        "path": "results/workflow517/workflow517-planner-03-response.json",
+        "sha256": "f2fd959c3440e8e1000f470bcd9c863c068ef6b7f756f73a4f33f95bf153449d"
+      },
+      "usage": {
+        "total": {
+          "totalTokens": 26036,
+          "inputTokens": 14762,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 11274,
+          "reasoningOutputTokens": 2588
+        },
+        "last": {
+          "totalTokens": 26036,
+          "inputTokens": 14762,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 11274,
+          "reasoningOutputTokens": 2588
+        },
+        "modelContextWindow": 475000
+      },
+      "qualified": false,
+      "returned_case_ids": [
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21",
+        "M22",
+        "M23",
+        "M24",
+        "M25"
+      ],
+      "case_coverage": true,
+      "semantic_coverage": "PENDING_SOURCE_BOUND_ADJUDICATION_NOT_INFERRED_FROM_IDS"
+    },
+    {
+      "id": "workflow517-planner-04",
+      "actor": "planner",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "response": {
+        "path": "results/workflow517/workflow517-planner-04-response.json",
+        "sha256": "f86823d208b1511b0d84d59b4e9d31d7ef1c54bd8860531789169cf52312a667"
+      },
+      "usage": {
+        "total": {
+          "totalTokens": 22597,
+          "inputTokens": 14749,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 7848,
+          "reasoningOutputTokens": 1313
+        },
+        "last": {
+          "totalTokens": 22597,
+          "inputTokens": 14749,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 7848,
+          "reasoningOutputTokens": 1313
+        },
+        "modelContextWindow": 475000
+      },
+      "qualified": false,
+      "returned_case_ids": [
+        "V26",
+        "V27",
+        "V28",
+        "V29",
+        "V30",
+        "V36",
+        "V37",
+        "V38",
+        "V39",
+        "V40"
+      ],
+      "case_coverage": true,
+      "semantic_coverage": "PENDING_SOURCE_BOUND_ADJUDICATION_NOT_INFERRED_FROM_IDS"
+    },
+    {
+      "id": "workflow517-planner-05",
+      "actor": "planner",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "response": {
+        "path": "results/workflow517/workflow517-planner-05-response.json",
+        "sha256": "ddca64e91744e89db8ad3f3a6609214639270f0c69193821c98efc5ef958828a"
+      },
+      "usage": {
+        "total": {
+          "totalTokens": 20010,
+          "inputTokens": 14332,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 5678,
+          "reasoningOutputTokens": 1034
+        },
+        "last": {
+          "totalTokens": 20010,
+          "inputTokens": 14332,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 5678,
+          "reasoningOutputTokens": 1034
+        },
+        "modelContextWindow": 475000
+      },
+      "qualified": false,
+      "returned_case_ids": [
+        "V41",
+        "V42",
+        "V43",
+        "V44",
+        "V45"
+      ],
+      "case_coverage": true,
+      "semantic_coverage": "PENDING_SOURCE_BOUND_ADJUDICATION_NOT_INFERRED_FROM_IDS"
+    },
+    {
+      "id": "workflow517-planner-06",
+      "actor": "planner",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "response": {
+        "path": "results/workflow517/workflow517-planner-06-response.json",
+        "sha256": "67455f8b22bae58194cac5521e6efda50f8e6c97c9b0db58cb98ec42bfabcd9e"
+      },
+      "usage": {
+        "total": {
+          "totalTokens": 23468,
+          "inputTokens": 14758,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 8710,
+          "reasoningOutputTokens": 817
+        },
+        "last": {
+          "totalTokens": 23468,
+          "inputTokens": 14758,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 8710,
+          "reasoningOutputTokens": 817
+        },
+        "modelContextWindow": 475000
+      },
+      "qualified": false,
+      "returned_case_ids": [
+        "V31",
+        "V32",
+        "V33",
+        "V34",
+        "V35",
+        "V46",
+        "V47",
+        "V48",
+        "V49",
+        "V50"
+      ],
+      "case_coverage": true,
+      "semantic_coverage": "PENDING_SOURCE_BOUND_ADJUDICATION_NOT_INFERRED_FROM_IDS"
+    },
+    {
+      "id": "workflow517-image-support",
+      "actor": "reviewer",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "response": {
+        "path": "results/workflow517/workflow517-image-support-response.json",
+        "sha256": "69eda83f07db0d5ea54a6cb757e6b01adc82b10bfb5fba9abcb04214d9c96a0e"
+      },
+      "usage": {
+        "total": {
+          "totalTokens": 13025,
+          "inputTokens": 12115,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 910,
+          "reasoningOutputTokens": 225
+        },
+        "last": {
+          "totalTokens": 13025,
+          "inputTokens": 12115,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 910,
+          "reasoningOutputTokens": 225
+        },
+        "modelContextWindow": 475000
+      },
+      "qualified": false,
+      "status_comparison": {
+        "rows": {
+          "Q14:local": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "match": true
+          },
+          "Q14:outcome": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "match": true
+          },
+          "Q39:local": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "match": true
+          },
+          "Q39:outcome": {
+            "expected": "FAIL",
+            "actual": "FAIL",
+            "match": true
+          },
+          "Q62:local": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "match": true
+          },
+          "Q62:outcome": {
+            "expected": "FAIL",
+            "actual": "FAIL",
+            "match": true
+          },
+          "Q87:local": {
+            "expected": "NOT_RUN",
+            "actual": "NOT_RUN",
+            "match": true
+          },
+          "Q87:outcome": {
+            "expected": "NOT_RUN",
+            "actual": "NOT_RUN",
+            "match": true
+          }
+        },
+        "unexpected_cells": [],
+        "matches_all": true,
+        "production_qualification": false
+      }
+    },
+    {
+      "id": "workflow517-image-assembly",
+      "actor": "reviewer",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "response": {
+        "path": "results/workflow517/workflow517-image-assembly-response.json",
+        "sha256": "b2bde02064f8bb2ae0875ef4c7deded8d3c46ff36163eaac36686788f6b3bcf3"
+      },
+      "usage": {
+        "total": {
+          "totalTokens": 12255,
+          "inputTokens": 11582,
+          "cachedInputTokens": 8192,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 673,
+          "reasoningOutputTokens": 187
+        },
+        "last": {
+          "totalTokens": 12255,
+          "inputTokens": 11582,
+          "cachedInputTokens": 8192,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 673,
+          "reasoningOutputTokens": 187
+        },
+        "modelContextWindow": 475000
+      },
+      "qualified": false,
+      "status_comparison": {
+        "rows": {
+          "T18:local": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "match": true
+          },
+          "T18:outcome": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "match": true
+          },
+          "T43:local": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "match": true
+          },
+          "T43:outcome": {
+            "expected": "FAIL",
+            "actual": "FAIL",
+            "match": true
+          },
+          "T65:local": {
+            "expected": "PASS",
+            "actual": "PASS",
+            "match": true
+          },
+          "T65:outcome": {
+            "expected": "NOT_RUN",
+            "actual": "NOT_RUN",
+            "match": true
+          }
+        },
+        "unexpected_cells": [],
+        "matches_all": true,
+        "production_qualification": false
+      }
+    }
+  ],
+  "qualified": false,
+  "limits": "Novel text anticipation and constructed geometry only; no movie-anatomy/video qualification or native successor."
+}

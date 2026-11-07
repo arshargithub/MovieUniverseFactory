@@ -1,0 +1,209 @@
+{
+  "purpose": "novel_brief_criteria_derivation",
+  "actual_derivation_stage_goal": "Apply expert perspectives per beat to derive audience-visible requirements, not construction methods. Map every grounding and learning obligation. Predict unreported failures and preserve original direction and reference roles.",
+  "expertise_lenses": [
+    "story_performance",
+    "camera_editorial",
+    "animation_physics",
+    "anatomy_contact",
+    "effects_environment",
+    "sound_music",
+    "production_reuse"
+  ],
+  "diagnostic_boundary": "Exercise criteria derivation only, not a full native plan or artistic admission.",
+  "instruction": "Use the ordinary brief and context to derive action-specific audience-critical requirements. Apply relevant craft perspectives. Identify reference questions, positive observable targets, failure probes, wider coupled regions and evidence needed. Do not claim reference adequacy or motion perception without evidence. Avoid universal joint angles or fixed pose rules. Return cases with id, requirements (criterion, mechanism, observable_target, failure_probe, reference_question, influence_regions, learning_principles (source IDs or craft_inference), limits), and gaps. Be concise and action-specific without dropping critical mechanisms. Do not request routine algorithm approval.",
+  "cases": [
+    {
+      "id": "V41",
+      "brief": "Show a worker with rolled sleeves reaching for a shelf.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction."
+    },
+    {
+      "id": "V42",
+      "brief": "Show a cloaked traveler leaning against a rail.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction."
+    },
+    {
+      "id": "V43",
+      "brief": "Show a seated person wearing a short jacket.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction."
+    },
+    {
+      "id": "V44",
+      "brief": "Show a runner with a small loose shoulder cape.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction."
+    },
+    {
+      "id": "V45",
+      "brief": "Show a character carrying a satchel across the torso.",
+      "context": "Adult character or ordinary prop in The Martials illustrated, larger-than-life production. Preserve believable physical relationships; this brief supplies no claim that a specific implementation is already correct.",
+      "audience_outcome": "The viewer understands the action or pose without an obvious anatomical, support or attachment distraction."
+    }
+  ],
+  "applicable_learning_sources": [
+    {
+      "id": "support_form",
+      "principle": "Contact proximity is not credible enclosure or load support.",
+      "applies_when": "Contact or support matters.",
+      "counterexample": "An unloaded limb can be near a surface without touching it.",
+      "limits": "A distance alone cannot certify anatomy.",
+      "source": {
+        "path": "results/review509-reference-audit/REPORT.md",
+        "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+      },
+      "source_excerpt": {
+        "start_line": 66,
+        "end_line": 78,
+        "text": "### 2. We validated proxies instead of the original outcome\n\nThe spear could be close to fingers without being enclosed by a fist. Contact\nguards could pass while the index projected outward. Surface smoothing could\nimprove relief while retaining the strained wrist pose. A continuous animation\ncurve could still create a locked, robotic arm. Each proxy was locally useful;\nthe error was allowing it to answer a larger question.\n\nThe465 arm audit is especially important for motion transfer. It found an arm\ntarget constrained to a fixed shoulder-relative direction and sparse keys with\nrepeated endpoint values. All92 pictures had been viewed. That was not evidence\nof full-speed naturalness. The reference already existed: the method and review\ndid not adequately apply its coordinated timing and articulation."
+      }
+    },
+    {
+      "id": "coupled_chain",
+      "principle": "Review the coupled chain beyond the locally edited part.",
+      "applies_when": "A change affects joints, skin, props or dependent motion.",
+      "counterexample": "An isolated nondeforming prop may have a smaller influence region.",
+      "limits": "A permission to change a region is not evidence of its quality.",
+      "source": {
+        "path": "results/review509-reference-audit/REPORT.md",
+        "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+      },
+      "source_excerpt": {
+        "start_line": 94,
+        "end_line": 108,
+        "text": "### 4. Small task scope narrowed our attention too far\n\nMicro-tasks helped convergence. They also created a risk of declaring the local\npatch successful while its interface remained wrong. The wrist could not be\njudged without the fist, forearm, elbow and mounted support context. Conversely,\na full character rebuild would have been wasteful.\n\nThe right distinction is **small construction scope, sufficient review scope**.\nThe influence region is defined by actual coupling, not only vertex groups or\nthe file names the edit touched. In508 the preservation digest deliberately\nexcludes allowed same-arm bones. That is appropriate for detecting unrelated\nchanges, but cannot detect an unnatural permitted arm change. Same-arm torsion\ntherefore needed its own evaluated anatomical/visual check. The existing physical\ngrip reference did not establish that full-arm posture.\n"
+      }
+    },
+    {
+      "id": "phase_timing",
+      "principle": "Correct poses and smooth curves do not establish a correct timed action.",
+      "applies_when": "Motion includes anticipation, support changes, impact or release.",
+      "counterexample": "A held pose may intentionally remain stable.",
+      "limits": "Do not require every joint to vary or impose a universal speed.",
+      "source": {
+        "path": "results/review509-reference-audit/REPORT.md",
+        "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+      },
+      "source_excerpt": {
+        "start_line": 244,
+        "end_line": 271,
+        "text": "### Additional motion evidence\n\nUse paired normal-speed reference/candidate clips with frame and elapsed-time\nmetadata. Compare event order and **actual elapsed durations**, not just\nnormalized pose positions. A time-warped alignment can aid shape comparison but\nmust not erase a too-slow rear or a hurried preparation.\n\nAnnotate action-specific events: brace/contact, head dip, push-off, rising body,\napex/brief hold, acceleration into landing, impact, recovery and rider/prop\nresponse. These are illustrative event types, not one universal horse template.\nThe chosen reference determines the actual events. Review dense frames at\ncontact/high-acceleration transitions and continuity handles around micro-units.\nThen assess the integrated sequence at intended speed/framing.\n\nPlot a few informative trajectories\u2014hoof, head, wrist, elbow, spear tip\u2014and\nrelative angles/velocities to reveal plateaus, snaps, foot sliding or a fixed\nelbow relationship. Measure in declared coordinates with camera effects\nseparated where possible. Single-view2D landmarks are evidence with uncertainty,\nnot exact3D joint truth or ground reaction forces. Naturalness, intention and\nweight cannot be inferred from smoothness alone. VBench's separation of video\nquality into distinct dimensions supports this decomposition; it does not\nqualify our biomechanics.[2]\n\nDirector313 remains the full-speed AV judge. Neither this audit nor still-frame\ninspection fabricates that modality. Agent temporal analysis and technical\nvetoes should eliminate predictable defects before that review, without claiming\nthat video-language-model judgment has been qualified. Temporal-understanding\nresearch provides a caution about relying on frame-level spatial ability; its"
+      }
+    },
+    {
+      "id": "evidence_owner",
+      "principle": "Observe the visible evaluated artifact, not a similarly named obsolete control.",
+      "applies_when": "Camera, solver and validation use different owners or coordinate frames.",
+      "counterexample": "A verified control-to-mesh relation may be reused within its tested conditions.",
+      "limits": "Hashes prove identity, not anatomical truth.",
+      "source": {
+        "path": "results/review509-reference-audit/REPORT.md",
+        "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+      },
+      "source_excerpt": {
+        "start_line": 80,
+        "end_line": 92,
+        "text": "### 3. Our evidence could measure the wrong thing consistently\n\nThe502 work exposed an axis overwrite of about158 degrees. Its numeric checks\nand intended cut were not addressing the same visible region. In553, cameras\nfollowed hidden native finger bones while the visible donor fist stayed fixed.\nIn555, new view aliases fell through to a different rendering backend; matching\ncamera and sample declarations did not make the images equivalent. These were\ncaught, but they consumed cycles and made visual comparison less reliable.\n\nUse an independent witness for coordinate frame, object ownership, handedness\nand actual renderer output. An optimizer and its validator using the same wrong\naxis are correlated failures, not corroboration. These checks need no additional\nLLM calls when they can be calculated directly."
+      }
+    },
+    {
+      "id": "reference_roles",
+      "principle": "Physical, motion, identity and film-style references have separate authority.",
+      "applies_when": "Different sources govern different questions.",
+      "counterexample": "An intentionally faithful action can require close motion matching.",
+      "limits": "Generated media is not automatic physical truth.",
+      "source": {
+        "path": "results/review509-reference-audit/REPORT.md",
+        "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+      },
+      "source_excerpt": {
+        "start_line": 146,
+        "end_line": 175,
+        "text": "## Reference readiness: what should change\n\nRetain378's existing reference-readiness gate. Strengthen its application around\nthe **questions a work unit must answer**, rather than the number of references.\n\nFor each consequential criterion, record:\n\n1. The question and positive observable target: for example, thumb opposition\n   with the shaft enclosed, or the forearm dropping while the upper arm remains\n   relatively quiet.\n2. The exact reference, source, usage rights/status, relevant view or time range,\n   and whether it is real capture, scan, illustration or generated media.\n3. Its role: anatomy, mechanical behavior, motion/timing, costume authenticity,\n   identity, film style, staging or audience effect. Multiple roles must be\n   justified separately.\n4. What it cannot establish: a hand cast does not establish live skin finish;\n   an illustration does not establish cloth topology; a cropped wrist does not\n   establish upper-arm torsion; one camera does not recover hidden3D motion.\n5. Coverage gaps and how they will be resolved before construction or before a\n   dependent claim. A critical unanswered question cannot be marked ready simply\n   because a reference field is populated.\n\nFor substantial motion work, a real video reference is the default requirement\nfor pace, load transfer and phase transitions. Use your existing Nihang footage\nas the authoritative action reference. Record normal playback rate and source\ntimecodes, event boundaries, contact changes and the limbs carrying the action.\nSupplement it only where the relevant feature is hidden or an interpretation is\nuncertain. A second view informs the hidden question; it does not silently\nreplace your chosen performance.\n"
+      }
+    },
+    {
+      "id": "representation",
+      "principle": "Qualify the representation in required poses before surface polish.",
+      "applies_when": "A static source must move, deform, bind or interact.",
+      "counterexample": "A distant static insert may need no deformation.",
+      "limits": "A coherent scan is not moving-binding qualification.",
+      "source": {
+        "path": "results/review509-reference-audit/REPORT.md",
+        "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+      },
+      "source_excerpt": {
+        "start_line": 309,
+        "end_line": 325,
+        "text": "## Broader production lessons beyond the reviewer\n\n1. **Choose representations to match the task.** The physical hand donor helped\n   establish full-fist form where repeated procedural finger fitting had not.\n   It introduced wrist registration, ownership and moving-binding obligations.\n   A coherent source is useful raw material, not a free pass for integration.\n2. **Qualify extreme deformation before surface polish.** Body/neck joins, cloth\n   routing and horse shoulder interfaces need worst-pose proof early. If a mesh\n   cannot sustain the planned action, stop patching shading as if it were the\n   cause. Keep original assets and reversible derivatives.\n3. **Plan contact and motion together.** Hand-pole, rider-horse, belt-cloth and\n   hoof-ground are coupled systems. A world-fixed scan good at frame276 does\n   not establish a moving fist, skin normals, shaft binding or sleeve behavior.\n4. **Work in performance phases, then reintegrate.** The prep/apex/landing\n   micro-motion approach improved the horse work. The drop and hoist need the\n   same treatment, preserving complete gestures and continuity handles rather\n   than protecting a rejected angle or a fixed elbow ray."
+      }
+    },
+    {
+      "id": "independent_witness",
+      "principle": "A solver and checker can share the same wrong axis or target.",
+      "applies_when": "Numerical evidence is being used to veto a result.",
+      "counterexample": "A separately calibrated native witness can support a narrow claim.",
+      "limits": "Numbers cannot replace perceived naturalness.",
+      "source": {
+        "path": "results/review509-reference-audit/REPORT.md",
+        "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+      },
+      "source_excerpt": {
+        "start_line": 80,
+        "end_line": 92,
+        "text": "### 3. Our evidence could measure the wrong thing consistently\n\nThe502 work exposed an axis overwrite of about158 degrees. Its numeric checks\nand intended cut were not addressing the same visible region. In553, cameras\nfollowed hidden native finger bones while the visible donor fist stayed fixed.\nIn555, new view aliases fell through to a different rendering backend; matching\ncamera and sample declarations did not make the images equivalent. These were\ncaught, but they consumed cycles and made visual comparison less reliable.\n\nUse an independent witness for coordinate frame, object ownership, handedness\nand actual renderer output. An optimizer and its validator using the same wrong\naxis are correlated failures, not corroboration. These checks need no additional\nLLM calls when they can be calculated directly."
+      }
+    },
+    {
+      "id": "visibility_and_tolerance",
+      "principle": "Intended framing governs visibility; revealing evidence governs structure.",
+      "applies_when": "A visible quality claim or explicit deferral is made.",
+      "counterexample": "A Director-approved surface imperfection can remain at its accepted use.",
+      "limits": "A closer or changed use reopens the affected claim.",
+      "source": {
+        "path": "results/review509-reference-audit/REPORT.md",
+        "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+      },
+      "source_excerpt": {
+        "start_line": 326,
+        "end_line": 338,
+        "text": "5. **Use production framing as a requirement, not camouflage.** Your acceptance\n   can legitimately tolerate palm finish at this shot. The revealing view remains\n   evidence; a closer future shot reopens that deferment. Avoid spending on\n   invisible polish while structural/hero-shot defects remain.\n6. **Test style coherence explicitly.** Pashtun is the accepted same-film floor;\n   new principal/supporting cast, terrain, generative inserts and sound must fit\n   that illustrated larger-than-life language. Anatomical reference does not\n   import photorealism; generated fidelity does not automatically improve a film.\n7. **Separate reference, reuse and approval.** An image establishes a direction,\n   a scan provides geometry, a rig provides controls, and a Director judgment\n   accepts an exact scope. None substitutes for the others. This would have\n   reduced the Pashtun image-matching trap and several later static/moving errors.\n8. **Observe process cost as well as render cost.**508 charged five slots but"
+      }
+    },
+    {
+      "id": "unknown_evidence",
+      "principle": "Missing or occluded critical evidence is NOT_RUN rather than success.",
+      "applies_when": "The requested relationship cannot be inspected.",
+      "counterexample": "A visible defect may still fail even when other surfaces are hidden.",
+      "limits": "Abstention is not demonstrated detection ability.",
+      "source": {
+        "path": "results/review509-reference-audit/REPORT.md",
+        "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+      },
+      "source_excerpt": {
+        "start_line": 229,
+        "end_line": 242,
+        "text": "5. **Original-outcome reconciliation:** does the whole visible result answer\n   the original request? What might still pull a viewer out of the scene even\n   if it is absent from the checklist? A genuine omission routes back to the\n   affected plan, not to a new routine Director approval.\n6. **Claim-specific disposition:** preserve contradiction/uncertainty. Do not\n   average it away with other successful cells. Technical readiness, agent\n   observations, Director acceptance, approved deferrals and release approval\n   remain distinct. A presentation labeled progress must not imply closure.\n\nThis review can run in the main chat with a frozen result and explicit\ncounter-evidence; no extra model session per stage is inherently required.\nStructural checks should be deterministic. Visual confidence must be earned\nempirically in the relevant domain. Current automatic hand-art acceptance stays\nunqualified; this report does not propose bypassing485 by relabeling it manual."
+      }
+    },
+    {
+      "id": "failure_learning",
+      "principle": "An intervention must predict a discriminating observable result.",
+      "applies_when": "A failed method or retrospective suggests a remedy.",
+      "counterexample": "A genuine creative revision is not necessarily a defect escape.",
+      "limits": "Repeated cycles or inconclusive closure do not prove progress.",
+      "source": {
+        "path": "results/review509-reference-audit/REPORT.md",
+        "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068"
+      },
+      "source_excerpt": {
+        "start_line": 274,
+        "end_line": 291,
+        "text": "## Better retrospective and stopping behavior\n\nClassify each failed trial as target/reference insufficiency, wrong construction\nrepresentation, implementation defect, inadequate/mismatched evidence, reviewer\nescape, adjacent regression, or a combination. Cite a concrete witness. Do not\nreuse one root cause across unrelated gates without justification.\n\nEvery proposed remedy must predict a discriminating result. For example:\n\u201cIf the camera follows obsolete bones, the rendered fist will miss the declared\ncrop despite stable donor vertices; a source-fixed camera should recover the\nsame visible subject.\u201d Compare the actual result with that prediction. Repairing\nan import error is an implementation recovery, not improved hand anatomy.\n\nUse existing no-progress/method-retirement and allocation rules. Also ask whether\nthe unit is too large, too isolated from its interface, or aimed at an inaccurate\ntarget. Narrowing is useful when a smaller perceptual outcome can be judged\nindependently; it is harmful if it hides the context causing the defect.\nKeep cumulative failure history and spend. Requesting more cycles cannot itself"
+      }
+    }
+  ]
+}
