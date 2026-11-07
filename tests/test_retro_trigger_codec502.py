@@ -44,3 +44,19 @@ def test_prefix_table_roundtrip_unicode_tamper_and_402_composition():
  assert r.expand_packet_gates(expand_packet402(dict(source_context={},retrospective=encoded))['retrospective'])==source['gates']
  broken=copy.deepcopy(encoded);broken['trigger_events386']['prefix_table502'][0][1]='changed'
  with pytest.raises(ValueError):r.expand_packet_gates(broken)
+
+def test_long_opaque_id_dictionary_compresses_without_losing_any_gate():
+ from movie_factory.retro_trigger_codec502 import encode_table,decode_table
+ table=[f'current-task-{j:06d}-source-bound-failure-and-authority-α' for j in range(4000)]
+ encoded=encode_table(table)
+ assert isinstance(encoded['prefix_table502'],dict)
+ assert decode_table(encoded)==table
+ assert len(json.dumps(encoded))<12000
+ source=dict(gates={str(i):dict(status='OPEN',triggers=table[i::3]) for i in range(8)},instruction='')
+ packet=r.encode_trigger_table502(r.encode_trigger_deltas502(r.encode_trigger_dictionary(source)))
+ assert r.expand_packet_gates(packet)==source['gates']
+ for field,value in [('bytes',1),('codec','unknown'),('data','!!!!')]:
+  bad=copy.deepcopy(encoded);bad['prefix_table502'][field]=value
+  with pytest.raises(ValueError):decode_table(bad)
+ bad=copy.deepcopy(encoded);bad['sha256']='0'*64
+ with pytest.raises(ValueError):decode_table(bad)

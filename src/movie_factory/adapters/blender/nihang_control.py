@@ -21,7 +21,7 @@ GRIP482_VIEWS={'grip482_thumb_oblique','grip482_thumb_over','grip482_finger_obli
 GRIP495_VIEWS={'grip495_shot_medium','grip495_shot_close'}
 WRIST508_VIEWS={'grip508_'+n for n in ['palmar','dorsal','axial','thumb','shotClose','shotMedium']}
 CONNECTION521_VIEWS={'connection521_'+n for n in ['palmar','dorsal','axial','chain_reverse']}
-CONNECTION519_VIEWS={'connection519_'+n for n in ['palmar','dorsal','axial','shotMedium','chain','chain_reverse']}
+CONNECTION519_VIEWS={'connection519_'+n for n in ['palmar','dorsal','axial','shotMedium','chain','chain_reverse','drop_full']}
 GRIP481_VIEWS={f'grip481_native_{p}_{v}' for p in ('open','compact','full') for v in ('front','reverse','top')}
 ANATOMY386_VIEWS = {'anatomy_chest_front386','anatomy_chest_side386','anatomy_chest_oblique386'}
 
@@ -89,6 +89,9 @@ def validate(recipe):
 
 
 def source_form_use(marker,recipe,connection=None,diagnostic=None):
+    if (connection in {'drop524-diagnostic-276:306','drop524-diagnostic-276:300'} and recipe.get('view') in CONNECTION519_VIEWS
+            and recipe['operation']=='nihang_frames' and all(276<=f<=(300 if connection.endswith(':300') else 306) for f in recipe['frames'])):
+        return  # Bounded diagnostic, never production/hoist or artistic acceptance.
     if diagnostic=='failed-boundary521-276:300' and recipe.get('view') in CONNECTION521_VIEWS and recipe['operation']=='nihang_frames' and all(f in {276,299,300} for f in recipe['frames']):
         return  # Explicit failed diagnostic evidence only; never a verified marker.
     if marker and recipe['operation'] in {'nihang_render','nihang_frames','nihang_evidence517'}:
@@ -123,6 +126,8 @@ def playback_clock(scene):
 def diagnostic_camera(bpy,view):
     """Named evidence/coverage camera; never edits actor or source camera keys."""
     from mathutils import Vector
+    if view=='connection519_drop_full':
+        return diagnostic_camera(bpy,'leader_fullrear455')
     if view in CONNECTION521_VIEWS:
         alias=view.replace('connection521_','connection519_',1)
         if alias.endswith('chain_reverse'):return diagnostic_camera(bpy,alias)
@@ -136,7 +141,7 @@ def diagnostic_camera(bpy,view):
     if view in CONNECTION519_VIEWS:
         camera=diagnostic_camera(bpy,view.replace('connection519_','grip508_',1))
         rig=bpy.data.objects['MF coherent Nihang rig']
-        if rig.get('connection519_verified_window')=='connection520-exact509-276:300':
+        if rig.get('connection519_verified_window') in {'connection520-exact509-276:300','drop524-diagnostic-276:306','drop524-diagnostic-276:300'}:
             # Follow the actual visible donor, not obsolete finger-bone targets.
             hand=bpy.data.objects['502 UNBOUND static fist target']
             center=sum((hand.matrix_world@v.co for v in hand.data.vertices),Vector())/len(hand.data.vertices)
@@ -698,7 +703,7 @@ def run(out, job):
         artifacts.append('scene.blend')
     else:
         scene = bpy.context.scene
-        coverage_view='shot425_leader' if recipe.get('view')=='leader_fullrear455' else recipe.get('view','')
+        coverage_view='shot425_leader' if recipe.get('view') in {'leader_fullrear455','connection519_drop_full'} else recipe.get('view','')
         coverage424=coverage_view.startswith(('shot424_','shot425_'))
         scene.render.engine = render_engine_for_view(recipe.get('view',''))
         if scene.render.engine=='BLENDER_EEVEE':scene.eevee.taa_render_samples=recipe['samples']
@@ -735,8 +740,27 @@ def run(out, job):
             coverage_landmarks=None
             if coverage424:
                 coverage_landmarks=coverage424_module(coverage_view).landmarks(bpy,scene.camera)
+            actual_ground524=None
+            rig524=bpy.data.objects.get('MF coherent Nihang rig')
+            if rig524 and rig524.get('connection519_verified_window')=='drop524-diagnostic-276:300':
+                import importlib.util
+                spec524=importlib.util.spec_from_file_location('mf_ground524_probe',Path(__file__).with_name('nihang_grip475_field.py'))
+                ground524=importlib.util.module_from_spec(spec524);spec524.loader.exec_module(ground524)
+                shaft524=bpy.data.objects['leader spear shaft'].evaluated_get(bpy.context.evaluated_depsgraph_get())
+                mesh524=shaft524.to_mesh()
+                try:cap524=min((shaft524.matrix_world@v.co for v in mesh524.vertices),key=lambda p:p.z)
+                finally:shaft524.to_mesh_clear()
+                z524=ground524.ground_owned(bpy,scene,cap524)
+                actual_ground524=dict(point=list(cap524),ground_z=z524,clearance=float(cap524.z-z524),ground_owner=ground524.ground_owned.last_hit[1])
+                if actual_ground524['clearance']<-.003:raise ValueError('DROP524_REOPENED_GROUND_PENETRATION')
+            hidden524=[]
+            if view=='connection519_drop_full':
+                for ob in scene.objects:
+                    if 'flag' in ob.name.lower() or 'pennant' in ob.name.lower():
+                        hidden524.append((ob,ob.hide_render));ob.hide_render=True
             try:bpy.ops.render.render(write_still=True)
             finally:
+                for ob,hidden in hidden524:ob.hide_render=hidden
                 scene.camera=original_camera
                 if temp:
                     data=temp.data;bpy.data.objects.remove(temp,do_unlink=True);bpy.data.cameras.remove(data)
@@ -763,6 +787,7 @@ def run(out, job):
                              'view':view,'camera_matrix':camera_matrix,
                              'engine':scene.render.engine,'samples':recipe['samples'],
                              'source_clock':playback_clock(scene)})
+            if actual_ground524 is not None:manifest[-1]['actual_ground524']=actual_ground524
             if view in GRIP482_VIEWS:manifest[-1]['inspection482']=dict(**grip482_camera_spec(view),pose_unchanged=True,lighting='Temporary camera-side soft fill; inspection only, never saved to source')
             if view in GRIP481_VIEWS:manifest[-1]['native_grip_control481']=json.loads(bpy.data.objects['MF coherent Nihang rig']['grip481_control'])
             if coverage_landmarks is not None:manifest[-1]['coverage424']=coverage_landmarks

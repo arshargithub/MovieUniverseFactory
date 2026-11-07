@@ -37,14 +37,28 @@ def encode_table(table):
   while i<min(len(previous),len(text)) and previous[i]==text[i]:i+=1
   rows.append([i,text[i:]]);previous=text
  raw=json.dumps(table,separators=(',',':')).encode()
+ packed=json.dumps(rows,separators=(',',':'),ensure_ascii=False).encode()
+ if 12000<len(packed)<=8*1024*1024:
+  import zlib
+  payload=base64.b64encode(zlib.compress(packed,9)).decode('ascii')
+  if len(payload)+150<len(json.dumps(rows)):
+   rows=dict(codec='zlib_json_v1',data=payload,bytes=len(packed))
  return dict(prefix_table502=rows,count=len(table),sha256=hashlib.sha256(raw).hexdigest())
 
 
 def decode_table(value):
  import hashlib,json
- if not isinstance(value,dict) or set(value)!={'prefix_table502','count','sha256'} or type(value['count']) is not int or not 0<=value['count']<=100000 or not isinstance(value['prefix_table502'],list) or len(value['prefix_table502'])!=value['count']:raise ValueError('TRIGGER_TABLE_FIELDS')
+ if not isinstance(value,dict) or set(value)!={'prefix_table502','count','sha256'} or type(value['count']) is not int or not 0<=value['count']<=100000:raise ValueError('TRIGGER_TABLE_FIELDS')
+ rows=value['prefix_table502']
+ if isinstance(rows,dict):
+  import zlib
+  if set(rows)!={'codec','data','bytes'} or rows['codec']!='zlib_json_v1' or type(rows['bytes']) is not int or not 0<=rows['bytes']<=8*1024*1024 or not isinstance(rows['data'],str) or len(rows['data'])>12*1024*1024:raise ValueError('TRIGGER_TABLE_PACKED_FIELDS')
+  dec=zlib.decompressobj();raw=dec.decompress(base64.b64decode(rows['data'],validate=True),rows['bytes']+1)
+  if len(raw)!=rows['bytes'] or not dec.eof or dec.unconsumed_tail or dec.unused_data:raise ValueError('TRIGGER_TABLE_PACKED_BYTES')
+  rows=json.loads(raw)
+ if not isinstance(rows,list) or len(rows)!=value['count']:raise ValueError('TRIGGER_TABLE_FIELDS')
  out=[];previous=''
- for row in value['prefix_table502']:
+ for row in rows:
   if not isinstance(row,list) or len(row)!=2 or type(row[0]) is not int or not 0<=row[0]<=len(previous) or not isinstance(row[1],str):raise ValueError('TRIGGER_TABLE_PREFIX')
   previous=previous[:row[0]]+row[1]
   if len(previous)>1024:raise ValueError('TRIGGER_TABLE_SIZE')

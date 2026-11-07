@@ -12,7 +12,7 @@ OWNERS=('MF coherent Nihang body','502 UNBOUND static fist target','504 static w
 BONES=('clavicle.L','shoulder01.L','upperarm01.L','upperarm02.L','lowerarm01.L','lowerarm02.L','wrist.L')
 
 def validate(e):
-    if set(e)!={'kind','target','phase'} or e['kind']!='mounted_connection519' or e['target']!='mounted leader' or e['phase'] not in {'inspect','carry','carry_valid520','diagnose521','carry_weld521','carry_rim521'}:
+    if set(e)!={'kind','target','phase'} or e['kind']!='mounted_connection519' or e['target']!='mounted leader' or e['phase'] not in {'inspect','inspect_drop524','drop_trial524','drop_diagnose524','drop_precision524','drop_matched524','drop_trace524','drop_sync524','drop_branch524','drop_complete524','drop_rimonly524','drop_precision_rims524','drop_stitched524','drop_ground524','drop_compact524','carry','carry_valid520','diagnose521','carry_weld521','carry_rim521'}:
         raise ValueError('CONNECTION519_CLOSED_INSPECTION')
     return e
 
@@ -21,6 +21,20 @@ def points(ob):
 
 def run(bpy,out,e,loader):
     validate(e)
+    if e['phase']=='inspect_drop524':return inspect_drop524(bpy,out,loader)
+    if e['phase']=='drop_trial524':return loader('nihang_drop524').run(bpy,out,loader)
+    if e['phase']=='drop_compact524':return loader('nihang_drop524').run(bpy,out,loader,diagnostic=True,precision=True,matched=True,complete=True,stitched=True,ground_fit=True,compact=True)
+    if e['phase']=='drop_ground524':return loader('nihang_drop524').run(bpy,out,loader,diagnostic=True,precision=True,matched=True,complete=True,stitched=True,ground_fit=True)
+    if e['phase']=='drop_stitched524':return loader('nihang_drop524').run(bpy,out,loader,diagnostic=True,precision=True,matched=True,complete=True,stitched=True)
+    if e['phase']=='drop_precision_rims524':return loader('nihang_drop524').run(bpy,out,loader,diagnostic=True,precision=True,matched=True,complete=True,distal_only=True,precise_rims=True)
+    if e['phase']=='drop_rimonly524':return loader('nihang_drop524').run(bpy,out,loader,diagnostic=True,precision=True,matched=True,complete=True,distal_only=True)
+    if e['phase']=='drop_complete524':return loader('nihang_drop524').run(bpy,out,loader,diagnostic=True,precision=True,matched=True,trace=True,complete=True)
+    if e['phase']=='drop_branch524':return loader('nihang_drop524').run(bpy,out,loader,precision=True,matched=True,trace=True,sync=True,branch_trace=True)
+    if e['phase']=='drop_sync524':return loader('nihang_drop524').run(bpy,out,loader,diagnostic=True,precision=True,matched=True,trace=True,sync=True)
+    if e['phase']=='drop_trace524':return loader('nihang_drop524').run(bpy,out,loader,diagnostic=True,precision=True,matched=True,trace=True)
+    if e['phase']=='drop_matched524':return loader('nihang_drop524').run(bpy,out,loader,diagnostic=True,precision=True,matched=True)
+    if e['phase']=='drop_precision524':return loader('nihang_drop524').run(bpy,out,loader,diagnostic=True,precision=True)
+    if e['phase']=='drop_diagnose524':return loader('nihang_drop524').run(bpy,out,loader,diagnostic=True)
     if e['phase'] in {'carry','carry_valid520','diagnose521','carry_weld521','carry_rim521'}:return carry(bpy,out,loader,valid_window=e['phase']!='carry',diagnostic=e['phase']=='diagnose521',weld=e['phase'] in {'carry_weld521','carry_rim521'},rim=e['phase']=='carry_rim521')
     fail=loader('nihang_spear436').failure_tools();ctx=fail.native_context(out,__file__)
     if ctx['source']['sha256']!=SOURCE:raise ValueError('CONNECTION519_EXACT_SOURCE')
@@ -56,6 +70,39 @@ def run(bpy,out,e,loader):
     np.savez_compressed(out/'connection519.npz',**arrays)
     (out/'connection519.json').write_text(json.dumps(report,indent=2)+'\n')
     return dict(report='connection519.json')
+
+DROP_SOURCE524='1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c'
+
+def inspect_drop524(bpy,out,loader):
+    """Read the accepted connection, source chain and pole/ground interface.
+
+    No mesh, pose keys, modifier settings or object transforms are authored.
+    The prior frame is restored, including on an inspection exception.
+    """
+    fail=loader('nihang_spear436').failure_tools();ctx=fail.native_context(out,__file__)
+    if ctx['source']['sha256']!=DROP_SOURCE524:raise ValueError('DROP524_EXACT_SOURCE')
+    scene=loader('nihang_support').select_production_scene(bpy);original=scene.frame_current
+    rig=bpy.data.objects['MF coherent Nihang rig']
+    objects=[bpy.data.objects[n] for n in OWNERS]
+    hashes={o.name:hashlib.sha256(np.asarray([v.co[:] for v in o.data.vertices],float).tobytes()).hexdigest() for o in objects}
+    rows=[]
+    try:
+        for frame in (276,281,288,294,300,303,306):
+            scene.frame_set(frame);bpy.context.view_layer.update()
+            bones={n:dict(matrix=np.asarray(rig.matrix_world@b.matrix).tolist(),head=list(rig.matrix_world@b.head),tail=list(rig.matrix_world@b.tail),parent=b.parent.name if b.parent else None) for n,b in rig.pose.bones.items() if n in BONES or n in ('root','spine01','spine02','neck01','wrist.R')}
+            owners=[]
+            for o in bpy.data.objects:
+                if o.name in OWNERS or any(t in o.name.lower() for t in ('spear','flag','collar','hill','terrain','ground','mound')):
+                    owners.append(dict(name=o.name,type=o.type,parent=o.parent.name if o.parent else None,matrix=np.asarray(o.matrix_world).tolist(),bounds=[list(o.matrix_world@__import__('mathutils').Vector(v)) for v in o.bound_box],modifiers=[dict(name=m.name,type=m.type,viewport=m.show_viewport,render=m.show_render) for m in o.modifiers]))
+            rows.append(dict(frame=frame,bones=bones,owners=owners))
+        group=bpy.data.objects[OWNERS[0]].modifiers['504 static welded wrist'].node_group
+        graph=dict(nodes=[dict(name=n.name,type=n.bl_idname) for n in group.nodes],links=[dict(source=l.from_node.name,source_socket=l.from_socket.name,target=l.to_node.name,target_socket=l.to_socket.name) for l in group.links])
+    finally:
+        scene.frame_set(original);bpy.context.view_layer.update()
+    if any(hashes[o.name]!=hashlib.sha256(np.asarray([v.co[:] for v in o.data.vertices],float).tobytes()).hexdigest() for o in objects):raise ValueError('DROP524_SOURCE_CHANGED')
+    report=dict(source=ctx['source'],rows=rows,weld_graph=graph,restored_frame=original,source_geometry_unchanged=True,artistic_acceptance=False,scope='Read-only accepted571 chain, spear and terrain bounds; no drop authored or qualified.')
+    (out/'drop524-source.json').write_text(json.dumps(report,indent=2)+'\n')
+    return dict(report='drop524-source.json')
 
 SOURCE_FRAMES=FRAMES
 MOVING_MARKER='connection519-exact509-264:288'
@@ -289,7 +336,9 @@ def prejoin_index521(bpy,body):
             if not 1<len(me.vertices)<1_000_000 or not me.uv_layers.active:raise ValueError('CONNECTION521_PREJOIN_IDENTITY')
             topology=hashlib.sha256(np.asarray([len(me.vertices)],dtype='<i4').tobytes()+np.asarray([e.vertices[:] for e in me.edges],dtype='<i4').tobytes()+np.asarray([l.vertex_index for l in me.loops],dtype='<i4').tobytes()).hexdigest()
             uv=hashlib.sha256(np.asarray([x.uv[:] for x in me.uv_layers.active.data],dtype='<f4').tobytes()).hexdigest()
-            return dict(points=np.asarray([ev.matrix_world@v.co for v in me.vertices]),topology=topology,uv=uv)
+            counts=np.zeros(len(me.edges),int);np.add.at(counts,np.asarray([l.edge_index for l in me.loops],int),1)
+            return dict(points=np.asarray([ev.matrix_world@v.co for v in me.vertices]),topology=topology,uv=uv,
+                        boundary_edges=np.asarray([e.vertices[:] for e in me.edges],int)[counts==1])
         finally:ev.to_mesh_clear()
     finally:
         for m,v in states:m.show_viewport=v

@@ -32,6 +32,13 @@ def test_closed_inspection_no_code_or_authoring_phase():
     for bad in [dict(e,code='bpy.ops'),dict(e,phase='bind'),dict(e,target='horse')]:
         with pytest.raises(ValueError):h.validate(bad)
 
+def test_drop524_inspection_is_closed_and_exact_source():
+    e=dict(kind='mounted_connection519',target='mounted leader',phase='inspect_drop524')
+    assert h.validate(e)==e
+    assert h.DROP_SOURCE524=='1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c'
+    for bad in [dict(e,frame=300),dict(e,code='execute'),dict(e,phase='author_drop')]:
+        with pytest.raises(ValueError):h.validate(bad)
+
 def test_admitted_adapter_dispatch_uses_closed_inspector_and_keeps_original():
     from types import SimpleNamespace
     e=dict(kind='mounted_connection519',target='mounted leader',phase='inspect')
