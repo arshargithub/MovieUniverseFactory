@@ -1,0 +1,125 @@
+{
+  "status": "SOURCE_BINDINGS_NOT_SEMANTIC_QUALIFICATION",
+  "sources": [
+    {
+      "id": "509-audit",
+      "path": "results/review509-reference-audit/REPORT.md",
+      "sha256": "acb7fca6432da12c21010be7b76d6ce332496a97a71c95a1e1d09b4cd0f8e068",
+      "reviewed_scope": "audit and prior external-research record; local conclusions/limits reviewed, no new external product/legal verification"
+    },
+    {
+      "id": "509-acceptance",
+      "path": "results/review509-reference-audit/ACCEPTANCE.json",
+      "sha256": "638c3738075e053cffa75809b6c7fbec69a034e0ea605127ae85e7a185d1fcaa",
+      "reviewed_scope": "exact static acceptance and explicit exclusions/deferrals"
+    },
+    {
+      "id": "510-challenge",
+      "path": "results/review510-quality-boundary/CRITICAL_CHALLENGE.md",
+      "sha256": "6bb5650152f71964dcd7e5b5f6b2991693e6a706b500bd564e83d1a3c5084d2f",
+      "reviewed_scope": "policy challenge and proposed mechanisms"
+    },
+    {
+      "id": "511-report",
+      "path": "results/quality511/REPORT.md",
+      "sha256": "92fbf498b7dad504d97d6c2d42dd587f1e30d0ce4524af92aa95b60136196a0c",
+      "reviewed_scope": "implemented scope, actual tests and producer/semantic limits"
+    },
+    {
+      "id": "511-verification",
+      "path": "results/quality511/VERIFICATION.json",
+      "sha256": "b9bd2dbf12d97c19c37899395231cdafde1f0587a7e5e0a1018989ff697cfb0f",
+      "reviewed_scope": "recorded test receipts and preservation evidence; no tests rerun by516"
+    },
+    {
+      "id": "511-adoption",
+      "path": "results/quality511/ADOPTION.json",
+      "sha256": "de0438510503ecb957eec537d000f0fca62d5c420b8c52c0d18a435bf4c66b25",
+      "reviewed_scope": "canonical adoption receipt"
+    },
+    {
+      "id": "512-plan",
+      "path": "results/review512-plan/PLAN.md",
+      "sha256": "b4c4d322ce0e2d955304bf848f145507d2ff1b75e02671d1e859adde72e4653b",
+      "reviewed_scope": "frozen diagnostic design/limits and earlier budget reasoning"
+    },
+    {
+      "id": "513-report",
+      "path": "results/review513-campaign/REPORT.md",
+      "sha256": "5262d67fac55aadff28035e00c88561dae4cc7b05063dc5b677c4e9d7ccbcefe",
+      "reviewed_scope": "actual diagnostic and retained recovery result"
+    },
+    {
+      "id": "513-verification",
+      "path": "results/review513-campaign/VERIFICATION.json",
+      "sha256": "1c6418554a815f70622be41b91a7d2704de356e8a0db0fe5b690838bb6d658d8",
+      "reviewed_scope": "three returned reviews, nine unique cells, zero holdouts"
+    },
+    {
+      "id": "513-hand-prompt",
+      "path": "results/review513-campaign/hand-prompt.json",
+      "sha256": "e7640e922e4b282e480efbec3b5eb7956cc372368b1cbbc37e117fc5bab2fc0a",
+      "reviewed_scope": "named-criteria-only diagnostic scope; not whole-arm review"
+    },
+    {
+      "id": "513-operating",
+      "path": "results/review513-campaign/operating/summary.json",
+      "sha256": "7e0fd1917b63f576d73a32fbd7cb1b9d4ab001eb43a7559cdf83f211eab67299",
+      "reviewed_scope": "unknown exact net/root usage and recorded coverage"
+    },
+    {
+      "id": "514-515-discussion",
+      "path": "results/workflow516-audit/DISCUSSIONS_514_515.md",
+      "sha256": "a85aa4face0452292eccd28a5e592566289bc9c56823fe6aa79b982b16b7ba32",
+      "reviewed_scope": "conversation-derived proposals only, not adoption or new experiment"
+    },
+    {
+      "id": "expert-contract",
+      "path": "src/movie_factory/expert_planning.py",
+      "sha256": "8a765940b88c34705ecf3e03e465b39f8fa0a2a0a14ca5c1cb5592f8f664c2b9",
+      "reviewed_scope": "instructions/contract/validate witnesses: linked nonempty derivation fields, not semantic truth"
+    },
+    {
+      "id": "planning-pipeline",
+      "path": "docs/knowledge/PLANNING_PIPELINE_330.md",
+      "sha256": "7c28d6809a43fddb2f0d9af18b18390f0680c3ed65ee4cb4ea9e54ba89c57de1",
+      "reviewed_scope": "implemented stages, retained bad-method control and structural/semantic distinction"
+    },
+    {
+      "id": "expert-policy",
+      "path": "docs/knowledge/EXPERT_LENS_PLANNING_328.md",
+      "sha256": "94fc0f677e8b61f95031f50b9de1ea90bf71ec3d4d71692af6c6e9121b2cabce",
+      "reviewed_scope": "new-domain expert derivation and its measured limits"
+    },
+    {
+      "id": "quality-validator",
+      "path": "src/movie_factory/quality_readiness511.py",
+      "sha256": "02b85fe61d9bd4a9006f3a28c91a1e1ddb58404e6cd6cb59c85d550f6daf31b3",
+      "reviewed_scope": "inventory/dependency/evidence and retro-witness checks reviewed; no general producer exporter claim"
+    },
+    {
+      "id": "critic-grants",
+      "path": "src/movie_factory/output_review485.py",
+      "sha256": "01effe74dd7aa5c287d8644d0aa8241dc566744083ddf65a7dc2342529ed1b88",
+      "reviewed_scope": "513frozen four-call/two-domain calibration exception and score boundaries"
+    },
+    {
+      "id": "readiness-instructions",
+      "path": "docs/knowledge/QUALITY_READINESS_511.md",
+      "sha256": "565973d4b59cb045d9e80a723bcbf2090069866844b925c9edef02549ec78557",
+      "reviewed_scope": "adopted readiness and513scoped diagnostic limitations"
+    },
+    {
+      "id": "release-plan",
+      "path": "docs/planning/RELEASE_01_PLAN.md",
+      "sha256": "2be5eedd7a0bb353349cd4abb4e3274ae33dab7c21ffb707778311da91133440",
+      "reviewed_scope": "top current-focus wording inspected; history not fully re-audited"
+    },
+    {
+      "id": "release-status",
+      "path": "docs/planning/RELEASE_01_STATUS.json",
+      "sha256": "769228701646fbde938fccb80d3921aad848299e8f6b5defd280c5ccbe9aa47a",
+      "reviewed_scope": "live513result,516proposed audit pointer and unchanged production next-action"
+    }
+  ]
+}
