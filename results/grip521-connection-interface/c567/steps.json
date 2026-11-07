@@ -1,0 +1,124 @@
+[
+  {
+    "id": "diagnoseConnection",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c567/diagnoseConnection-recipe.json",
+      "sha256": "34b2f11c781bf5e61352d1afde1da72f341cd2065d5fe065f69658ad35a60819"
+    },
+    "acceptance": "Reproduce48local open edges only at300, exact hand/bridge coordinates and other bones unchanged. Inspect actual boundary locations/nearest owners plus300palm/reverse first, then299/276controls and back/axial. Distinguish a genuine wrist gap from unrelated geometry crossing the spatial test; never lower the guard or claim art from transport.",
+    "native_parent": {
+      "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+      "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+    }
+  },
+  {
+    "id": "palmFail",
+    "kind": "proof",
+    "depends_on": [
+      "diagnoseConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c567/palmFail-recipe.json",
+      "sha256": "6be3e37f8596428cedaf97b8c0c4bb1bc78a149432426c36de910daeea62b818"
+    },
+    "acceptance": "Reproduce48local open edges only at300, exact hand/bridge coordinates and other bones unchanged. Inspect actual boundary locations/nearest owners plus300palm/reverse first, then299/276controls and back/axial. Distinguish a genuine wrist gap from unrelated geometry crossing the spatial test; never lower the guard or claim art from transport."
+  },
+  {
+    "id": "reverseFail",
+    "kind": "proof",
+    "depends_on": [
+      "diagnoseConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c567/reverseFail-recipe.json",
+      "sha256": "bee74b3506a5443ace9e95793a3ee3c1fbb0cc36a640f092a67384bbb9e23a81"
+    },
+    "acceptance": "Reproduce48local open edges only at300, exact hand/bridge coordinates and other bones unchanged. Inspect actual boundary locations/nearest owners plus300palm/reverse first, then299/276controls and back/axial. Distinguish a genuine wrist gap from unrelated geometry crossing the spatial test; never lower the guard or claim art from transport."
+  },
+  {
+    "id": "palmControls",
+    "kind": "proof",
+    "depends_on": [
+      "diagnoseConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c567/palmControls-recipe.json",
+      "sha256": "b53b1eff609662e17ed30bdca67cef1206a43f483db5432b38ee0dda28c791f6"
+    },
+    "acceptance": "Reproduce48local open edges only at300, exact hand/bridge coordinates and other bones unchanged. Inspect actual boundary locations/nearest owners plus300palm/reverse first, then299/276controls and back/axial. Distinguish a genuine wrist gap from unrelated geometry crossing the spatial test; never lower the guard or claim art from transport."
+  },
+  {
+    "id": "backControls",
+    "kind": "proof",
+    "depends_on": [
+      "diagnoseConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c567/backControls-recipe.json",
+      "sha256": "d74796370ff0b2c807fb9cc7d1c3f814039e04d64d466e4db6c7a992c1acb918"
+    },
+    "acceptance": "Reproduce48local open edges only at300, exact hand/bridge coordinates and other bones unchanged. Inspect actual boundary locations/nearest owners plus300palm/reverse first, then299/276controls and back/axial. Distinguish a genuine wrist gap from unrelated geometry crossing the spatial test; never lower the guard or claim art from transport."
+  },
+  {
+    "id": "axialFail",
+    "kind": "proof",
+    "depends_on": [
+      "diagnoseConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c567/axialFail-recipe.json",
+      "sha256": "bdb15222d5bd77a0915423a70c6d6fb9944fc7efcbb6d05a140171a2f9f3139d"
+    },
+    "acceptance": "Reproduce48local open edges only at300, exact hand/bridge coordinates and other bones unchanged. Inspect actual boundary locations/nearest owners plus300palm/reverse first, then299/276controls and back/axial. Distinguish a genuine wrist gap from unrelated geometry crossing the spatial test; never lower the guard or claim art from transport."
+  }
+]

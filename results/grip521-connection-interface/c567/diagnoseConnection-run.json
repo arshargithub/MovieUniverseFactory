@@ -1,0 +1,42 @@
+{
+  "id": "grip521-c567-diagnoseConnection",
+  "task": "sikh335-supporting-appearance",
+  "step": "diagnoseConnection",
+  "cycle": 567,
+  "fingerprint": "990eefb9fd619cc915b8ea92c0de6b5051779dd33b39cd5741dccd045992aac8",
+  "parent": {
+    "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+    "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+  },
+  "job_digest": "b988b7edcdb8be31a7e2faab2d3297ccdc21cae87d1a6487859427624e02c89b",
+  "handler_digest": "4be07160a3bb06e0cf3c7edf7f8137b640a583b9b6e91ccaf847ea8bef3623c3",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/grip521-c567-diagnoseConnection/snapshot.json",
+      "sha256": "958ec8aab10af7cf2c8c08105ac9c6f8e6aea5abd9eeb2ab85bcae3c2080633e"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/grip521-c567-diagnoseConnection/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/grip521-c567-diagnoseConnection/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/grip521-c567-diagnoseConnection/scene.blend",
+      "sha256": "380be7aa6ed5744e206a249c1947b64d123539bfd88e82a5a5c2a2ec652a9667"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/grip521-c567-diagnoseConnection/patch-evidence.json",
+      "sha256": "7c2ee04d83b2aff8dae51b24766c04a8acace8fe30a5801245d52d0162cb6162"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/grip521-connection-interface/c567/diagnoseConnection-recipe.json",
+    "sha256": "34b2f11c781bf5e61352d1afde1da72f341cd2065d5fe065f69658ad35a60819"
+  }
+}

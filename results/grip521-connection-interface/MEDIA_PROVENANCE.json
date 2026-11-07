@@ -1,0 +1,43 @@
+{
+  "candidate": {
+    "path": ".runtime/art-direction/grip521-review/connection-two-view.mp4",
+    "sha256": "e7b09503afb554505552f7ee3a2dffbf52a3b46347f04fcb62cdacefb717c7fd"
+  },
+  "reference": {
+    "path": ".runtime/art-direction/grip521-review/reference-command.mp4",
+    "sha256": "2f786eaa8e1b22d5af4c0c6c85aa24ec50823a4e306c835077db5c641b3882eb"
+  },
+  "native": {
+    "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+    "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+  },
+  "native_movement_frames": [
+    276,
+    300
+  ],
+  "actual_native_fps": "24",
+  "endpoint_hold_frames": 24,
+  "film_manifests": [
+    {
+      "path": ".runtime/factory-native/grip521-c571-filmA/frames.json",
+      "sha256": "a886d0568319ea19ff7b04bd51271673c9bb0b866e88202b59d4a8cdb0987c27"
+    },
+    {
+      "path": ".runtime/factory-native/grip521-c571-filmB/frames.json",
+      "sha256": "aadba4542bc1684a15717a628338425e6874d57f333658d3913f016781ec5067"
+    }
+  ],
+  "reverse_manifests": [
+    {
+      "path": ".runtime/factory-native/grip521-c571-reverseA/frames.json",
+      "sha256": "30ebbf02a430c4bc6d5b7a5330533c9dfc607856ce2a31e885cc1f2b67e4aca2"
+    },
+    {
+      "path": ".runtime/factory-native/grip521-c571-reverseB/frames.json",
+      "sha256": "f7ff5823e6392c1c09525320d749292e3c54a2cb0a845494e112c3a47dcbfe1f"
+    }
+  ],
+  "source_shape": "Exact509local hand preserved by actual571carry; this is not drop/hoist/full-action acceptance.",
+  "metadata_status": "PASS for actual decoded label/map/rate verification only; Director AV remains pending.",
+  "no_new_native_render_in_composition": true
+}

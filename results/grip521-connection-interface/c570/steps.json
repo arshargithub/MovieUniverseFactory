@@ -1,0 +1,164 @@
+[
+  {
+    "id": "carryConnection",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c570/carryConnection-recipe.json",
+      "sha256": "5113a77613c76b5a2ff2d8eb8b095037eea0721f0183d1cfa77f7c6bf379d6c4"
+    },
+    "acceptance": "All25frames must have zero local open edges, exact hand/bridge/body source coordinates, unchanged other bones, final-fist nearest-surface and bidirectional outside-wrist differences<=1e-5m. Check300reverse/palm/back before dense intended/reverse playback; matched static276source remains form authority. No whole drop/hoist or flag qualification.",
+    "native_parent": {
+      "path": ".runtime/factory-native/grip508-c556-gripTarget/scene.blend",
+      "sha256": "0f3e7357de7681f33d290be69c6b0c53a5a0853874253e712ea2d11338f17924"
+    }
+  },
+  {
+    "id": "endpoint",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c570/endpoint-recipe.json",
+      "sha256": "f482c5c87fb02de8d0a409099468ebbc00dec8c4ebf30dc5a573b28626ae1696"
+    },
+    "acceptance": "All25frames must have zero local open edges, exact hand/bridge/body source coordinates, unchanged other bones, final-fist nearest-surface and bidirectional outside-wrist differences<=1e-5m. Check300reverse/palm/back before dense intended/reverse playback; matched static276source remains form authority. No whole drop/hoist or flag qualification."
+  },
+  {
+    "id": "palm",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c570/palm-recipe.json",
+      "sha256": "90c46dfcb0b23760eb44577a6142875dabbecda5ae4b7cab2f43f933a0e516a4"
+    },
+    "acceptance": "All25frames must have zero local open edges, exact hand/bridge/body source coordinates, unchanged other bones, final-fist nearest-surface and bidirectional outside-wrist differences<=1e-5m. Check300reverse/palm/back before dense intended/reverse playback; matched static276source remains form authority. No whole drop/hoist or flag qualification."
+  },
+  {
+    "id": "back",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c570/back-recipe.json",
+      "sha256": "42a855e2048308cc788c09c7d31b1b0530d44f25586913ec886828049e585c06"
+    },
+    "acceptance": "All25frames must have zero local open edges, exact hand/bridge/body source coordinates, unchanged other bones, final-fist nearest-surface and bidirectional outside-wrist differences<=1e-5m. Check300reverse/palm/back before dense intended/reverse playback; matched static276source remains form authority. No whole drop/hoist or flag qualification."
+  },
+  {
+    "id": "reverseA",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c570/reverseA-recipe.json",
+      "sha256": "ffdfdb9071f8eef68ff18ac18a0d5e845a7c0e1558cd9a4569128424b80ed95f"
+    },
+    "acceptance": "All25frames must have zero local open edges, exact hand/bridge/body source coordinates, unchanged other bones, final-fist nearest-surface and bidirectional outside-wrist differences<=1e-5m. Check300reverse/palm/back before dense intended/reverse playback; matched static276source remains form authority. No whole drop/hoist or flag qualification."
+  },
+  {
+    "id": "reverseB",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c570/reverseB-recipe.json",
+      "sha256": "c7aec5ac8694280fd414c55fd4e2d6d8255b5ac93b092ec608d2a85fe8ad9489"
+    },
+    "acceptance": "All25frames must have zero local open edges, exact hand/bridge/body source coordinates, unchanged other bones, final-fist nearest-surface and bidirectional outside-wrist differences<=1e-5m. Check300reverse/palm/back before dense intended/reverse playback; matched static276source remains form authority. No whole drop/hoist or flag qualification."
+  },
+  {
+    "id": "filmA",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c570/filmA-recipe.json",
+      "sha256": "0a25103d3f40578811dee9cb131175420b39a008d04c26fa6f4365530fd3f657"
+    },
+    "acceptance": "All25frames must have zero local open edges, exact hand/bridge/body source coordinates, unchanged other bones, final-fist nearest-surface and bidirectional outside-wrist differences<=1e-5m. Check300reverse/palm/back before dense intended/reverse playback; matched static276source remains form authority. No whole drop/hoist or flag qualification."
+  },
+  {
+    "id": "filmB",
+    "kind": "proof",
+    "depends_on": [
+      "carryConnection"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/grip521-connection-interface/c570/filmB-recipe.json",
+      "sha256": "7f8e7ea04c83d97ce94979b64e87ddd24c2531e7b1d93a9795edf77cd84d6451"
+    },
+    "acceptance": "All25frames must have zero local open edges, exact hand/bridge/body source coordinates, unchanged other bones, final-fist nearest-surface and bidirectional outside-wrist differences<=1e-5m. Check300reverse/palm/back before dense intended/reverse playback; matched static276source remains form authority. No whole drop/hoist or flag qualification."
+  }
+]

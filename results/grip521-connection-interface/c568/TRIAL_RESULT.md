@@ -1,0 +1,5 @@
+#568 rejected local-weld trial
+
+Increasing the existing broad-mask merge distance to3e-5closed all25frame wrist boundaries. Source body/hand/bridge coordinates and non-left bones stayed unchanged; bidirectional evaluated outside-wrist surface error was0. However, evaluated final fist nearest-surface error reached0.0000271797m, exceeding the preserved1e-5m guard. The worker correctly aborted before saving/qualifying a candidate. No568images rendered.
+
+Do not lower the fist-preservation guard. The broad wrist selection also encompasses dense hand geometry; a larger distance can merge detail that the source form should retain. Narrow the repair to the identified proximal forearm/bridge rim, preserving the original broader join and all finger/donor settings. This is an applied scope reassessment within the same single connection outcome, not a new sculpting approach or authority reset. Existing509form and567matched visual/ownership references are sufficient; missing visual goals are not the problem.

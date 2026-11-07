@@ -1,0 +1,74 @@
+{
+  "owner": "director",
+  "status": "TECHNICAL_CONNECTION_PROOF_AWAITING_DIRECTOR",
+  "task": "sikh335-supporting-appearance",
+  "cycle": 571,
+  "consequence": "Whether the accepted hand appearance and small moving attachment are satisfactory to carry forward into the reference initial-drop work. This does not accept the full spear performance or leader.",
+  "candidate": {
+    "path": ".runtime/art-direction/grip521-review/connection-two-view.mp4",
+    "sha256": "e7b09503afb554505552f7ee3a2dffbf52a3b46347f04fcb62cdacefb717c7fd"
+  },
+  "reference": {
+    "path": ".runtime/art-direction/grip521-review/reference-command.mp4",
+    "sha256": "2f786eaa8e1b22d5af4c0c6c85aa24ec50823a4e306c835077db5c641b3882eb"
+  },
+  "native": {
+    "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+    "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+  },
+  "close_views": {
+    "path": ".runtime/art-direction/grip521-review/grip-close-300.png",
+    "sha256": "abe4af311e3df52d76173d9bb9f6738f86d2cfdead4a0310f0a5b75f9248a7a0"
+  },
+  "review_metadata": [
+    {
+      "path": ".runtime/art-direction/grip521-review/connection-two-view.metadata.json",
+      "sha256": "a33d41000384a9906f4ea12992961c58be33eb217112cffde8b3592dc63abec2"
+    },
+    {
+      "path": ".runtime/art-direction/grip521-review/reference-command.metadata.json",
+      "sha256": "728ae116e5933f3617c73f94616b463a1f2d4adb3ea0f147e572acf4dde2ba8c"
+    }
+  ],
+  "frame_window": [
+    276,
+    300
+  ],
+  "native_fps": 24,
+  "endpoint_holds_seconds": 1,
+  "construction": {
+    "path": ".runtime/factory-native/grip521-c571-carryConnection/connection519-carry.json",
+    "sha256": "cce51df78d4de3c6639fbf093625cb77ae8be71eb5d6865b24d25f164efc5784"
+  },
+  "observations": {
+    "path": "results/grip521-connection-interface/VISUAL_REVIEW571.md",
+    "sha256": "f078417f0f187c56482ce669ff95466f0b8592e0e47b67468db6ef37d3ae9fb0"
+  },
+  "knowledge": {
+    "path": "results/grip521-connection-interface/KNOWLEDGE_GATE.json",
+    "sha256": "4a7d96c2202f01b8326bbe2202271f09fc258b3f2124c02b4eec5393526a941a"
+  },
+  "open_visible_defects": [],
+  "scope": "Small controlled attachment test only; exact source hand form retained. No full initial drop/hoist, flag simulation, other-hand/whole-leader or production-art qualification.",
+  "pending_human": [
+    "Actual small-window playback/naturalness and acceptance of retained hand/wrist attachment."
+  ],
+  "limitations": [
+    "Automatic anatomy critic remains unqualified; no new review calls or artistic485receipt fabricated.",
+    "Original palm finish tolerated; broader actor/source-other-hand and flag finish remain outside this proof."
+  ],
+  "alternatives": [
+    {
+      "id": "accept_small_connection",
+      "effect": "Accept exactly this bounded attachment proof; next proposed package is initial side drop with both joins/normal-reference/flag dependencies checked."
+    },
+    {
+      "id": "reject_small_connection",
+      "effect": "Identify visible source frames/interface failure and use remaining original521allowance on that connection; keep accepted hand shape fixed."
+    }
+  ],
+  "recommendation": "accept_small_connection_if_Director_playback_agrees",
+  "remaining521_cycles": 5,
+  "artistic_acceptance": false,
+  "production_ready": false
+}
