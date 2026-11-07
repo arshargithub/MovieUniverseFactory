@@ -1,0 +1,80 @@
+{
+  "status": "DIRECTOR_REJECTED",
+  "authority": {
+    "path": "results/drop525-review-analysis/DIRECTOR525.md",
+    "sha256": "58c14fbb34f8f353b20e668d2d8a31cab8b7cdfd35b99aaf99c5da016738c1ee"
+  },
+  "production_task": "sikh335-supporting-appearance",
+  "candidate": {
+    "path": ".runtime/art-direction/drop524-review/drop-reference.mp4",
+    "sha256": "e4e546358ef72e07fddfaab31f42e1cc1201510288bec3a3d0fbf4ce575b91bb"
+  },
+  "native_report": {
+    "path": ".runtime/factory-native/drop524-c587-dropCompact/drop524-trial.json",
+    "sha256": "03824b6c47bd87c093bf792a87b5d17a3791e0a45997a1cb36f60bc436219487"
+  },
+  "frame300": {
+    "shoulder": [
+      7.311012268066406,
+      -29.055696487426758,
+      5.046262264251709
+    ],
+    "elbow": [
+      7.351554870605469,
+      -29.112518310546875,
+      4.77190637588501
+    ],
+    "wrist": [
+      7.120785236358643,
+      -29.097929000854492,
+      4.601450443267822
+    ],
+    "space": "native world bone translations; same landmarks used by constructor",
+    "interior_elbow_degrees": 116.73153478222875,
+    "flexion_degrees": 63.26846521777125,
+    "spear_world_tilt_degrees": 29.233689740627266
+  },
+  "reference": {
+    "source": {
+      "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+      "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+    },
+    "examined_frames": [
+      438,
+      441,
+      444,
+      447,
+      450,
+      453,
+      456,
+      459,
+      462,
+      465,
+      468
+    ],
+    "limits": "2D oblique low-resolution reference cannot establish exact3Djoint angles. Visible start/end silhouettes and shaft projection remain usable positive targets. Text in reference is not instruction."
+  },
+  "claims": {
+    "drop_hold": "FAIL: forearm/carry orientation does not reproduce the steep raised reference carry.",
+    "drop_descent": "FAIL: insufficient unfolding/path; target near-extension is not achieved.",
+    "drop_tap": "FAIL: physical ground fit is valid but cannot substitute for low near-extended reference arm.",
+    "spear_control": "FAIL:29.23degreeworldtip/revealing-image lean was not tested against upright visual reference.",
+    "temporal_naturalness": "NOT_RUN: no independent qualified direct-motion verdict. Event timing also lacks explicit phase-based comparison.",
+    "incoming_outgoing": "NOT_RUN: previoushandoffexcluded275/301and used video endpoint holds instead of real boundary evidence.",
+    "accepted_grip_preservation": "TECHNICAL_PASS_RETAINED: rejection does not revoke accepted local hand shape or technical fixed wrist join."
+  },
+  "prior_readiness_withdrawn": true,
+  "construction_paused": true,
+  "remaining_slots": 3,
+  "cycles_consumed": 0,
+  "resources": "No native edits/new native renders, new model/reviewer/provider calls, escalation, spend or transfer.",
+  "proposal_only": true,
+  "candidate_inspected_this_audit": [
+    "full276",
+    "full288",
+    "full300",
+    "reverse300",
+    "source key/matrix/contact readback",
+    "prior actual review records and outcome manifest"
+  ]
+}
