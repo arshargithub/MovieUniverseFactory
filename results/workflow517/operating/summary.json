@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "WORKFLOW-517",
+  "episodes": [
+    {
+      "episode_id": "preproduction-qualification",
+      "lifecycle": "CLOSED",
+      "disposition": "YELLOW",
+      "calendar_elapsed_seconds": 7044.517333984375,
+      "excluded_input_wait_seconds": null,
+      "observed_excluded_input_wait_seconds": 0,
+      "net_elapsed_seconds": null,
+      "coverage_fraction": 0.9999900550810822,
+      "unknown_gap_seconds": 0.07005715370178223,
+      "uncertainties": [
+        "unexplained_gap",
+        "native_job_intervals_incomplete",
+        "phase_tags_not_exclusive_work_breakdown",
+        "request_bootstrap_not_captured"
+      ],
+      "jobs": [
+        {
+          "job_id": "workflow517-tests-initial",
+          "utc_seconds": 3.2443671226501465,
+          "monotonic_seconds": 3.24329754099017,
+          "outcome": "PASSED",
+          "job_kind": "local"
+        },
+        {
+          "job_id": "workflow517-tests-core",
+          "utc_seconds": 6.180840015411377,
+          "monotonic_seconds": 6.179323583957739,
+          "outcome": "PASSED",
+          "job_kind": "local"
+        },
+        {
+          "job_id": "workflow517-tests-prelive",
+          "utc_seconds": 6.2727930545806885,
+          "monotonic_seconds": 6.272707999974955,
+          "outcome": "PASSED",
+          "job_kind": "local"
+        },
+        {
+          "job_id": "workflow517-final-test-job",
+          "utc_seconds": 50.22124695777893,
+          "monotonic_seconds": 50.221170750039164,
+          "outcome": "PASSED",
+          "job_kind": "local"
+        }
+      ],
+      "native_jobs": [],
+      "native_job_wall_sum_seconds": null,
+      "native_job_wall_union_seconds": null,
+      "assistant_active_union_seconds": 7044.447276830673,
+      "assistant_time_scope": "Recorded activity intervals only; not token generation time",
+      "human_review_seconds": null,
+      "phase_net_seconds": null,
+      "operational_proxies": {}
+    }
+  ],
+  "closed_episode_count": 1,
+  "net_episode_sum_seconds": null,
+  "note": "Episode totals exclude inter-episode gaps. Job sums are process-seconds, not CPU time.",
+  "engineering_usage": {
+    "status": "UNKNOWN",
+    "observed_tokens": {
+      "input_tokens": null,
+      "cached_input_tokens": null,
+      "cache_write_input_tokens": null,
+      "output_tokens": null,
+      "reasoning_output_tokens": null,
+      "total_tokens": null
+    },
+    "category_coverage": {
+      "input_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "cached_input_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "cache_write_input_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "output_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "reasoning_output_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      },
+      "total_tokens": {
+        "observed_blocks": 0,
+        "total_blocks": 0
+      }
+    },
+    "exact_attributable_tokens": null,
+    "expected_tasks": [
+      "workflow517-qualification"
+    ],
+    "captured_tasks": [],
+    "missing_tasks": [
+      "workflow517-qualification"
+    ],
+    "window_start": "2026-11-07T00:38:10.780346+00:00",
+    "window_end": "2026-11-07T02:35:35.297680+00:00",
+    "uncertainties": [
+      "capture_completeness_not_established",
+      "missing_linked_tasks"
+    ],
+    "blocks": [],
+    "token_definitions": {
+      "input_tokens": "Reported input total; cached input is a subset.",
+      "cached_input_tokens": "Subset of input; do not add to total.",
+      "cache_write_input_tokens": "Retained as reported; not added to total.",
+      "output_tokens": "Reported output total; reasoning output is a subset.",
+      "reasoning_output_tokens": "Subset of output; do not add to total.",
+      "total_tokens": "Reported total; input plus output, without subset double counting."
+    },
+    "actual_engineering_charge_usd": null,
+    "subscription": {
+      "treatment": "shared fixed overhead",
+      "allocation_usd": null
+    },
+    "api_equivalent_estimate_usd": null,
+    "account_allowance": {
+      "scope": "account-wide; not experiment token attribution",
+      "observations": []
+    }
+  },
+  "model_setting_observations": [],
+  "factory_api": {
+    "provider_calls": 0,
+    "known_api_cost_usd": 0,
+    "status": "NO_FACTORY_PAID_PROVIDER_CALLS",
+    "scope": "Eight ChatGPT-authenticated engineering runtime calls are separate subscription usage, not zero engineering cost."
+  },
+  "outcome_denominators": {
+    "closed_experiments": 1,
+    "closed_episodes": 1,
+    "technically_successful_outputs": 3,
+    "director_accepted_outputs": 0
+  },
+  "consumption_per_outcome": {
+    "closed_experiments": {
+      "net_seconds": null,
+      "engineering_tokens": null
+    },
+    "closed_episodes": {
+      "net_seconds": null,
+      "engineering_tokens": null
+    },
+    "technically_successful_outputs": {
+      "net_seconds": null,
+      "engineering_tokens": null
+    },
+    "director_accepted_outputs": {
+      "net_seconds": null,
+      "engineering_tokens": null
+    }
+  },
+  "cost_scope": "Development investment; repeatable runtime cost remains in the campaign provider records.",
+  "operating_capture_limits": [
+    "Bootstrap before capture was not measured; whole-request net duration remains UNKNOWN.",
+    "Native worker durations and inference-call durations lack a complete absolute interval timeline; do not add them or infer exclusive waiting.",
+    "The broad activity interval is not a reliable strategy/implementation/administration time breakdown.",
+    "Root chat token usage and total subscription allocation are UNKNOWN.",
+    "No blocking Director/next-prompt idle interval was observed; independent work continued during the technical grant request."
+  ],
+  "whole_request_net_seconds": null
+}
