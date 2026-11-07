@@ -468,12 +468,23 @@ class Controller:
         packet['retrospective'] = retrospective
         from . import reference_readiness as rr
         packet['reference_contract'] = rr.contract()
+        from . import qualification517
+        scoped_brief=state.get('brief') or state.get('planning_artifacts',{}).get('STRATEGIZING',{}).get('brief',{})
+        transfer=scoped_brief.get('learning_transfer517')
+        selected=sorted({i for d in transfer['derivations'] for i in d['principles']}) if transfer else None
+        learning = qualification517.context(self.root, selected)
+        if learning:
+            packet['transfer_instruction517'] = ('Apply or exclude these source-bound causal principles to this actual task. '
+                'Derive mechanism-specific observable criteria, references and coupled regions; do not copy old poses. '
+                'Covered native briefs require learning_transfer517, while semantic quality still needs an actual challenge.')
         from . import planning_pipeline as pp
         if state.get('direction'):
             packet['source_context'] = pp.source_context(self.root, state['direction'])
             _, fresh = pp.sources(self.root, state['direction'])
             packet['grounding_knowledge'] = {'packet_digest': fresh['packet_digest'],
                                             'obligations': fresh['obligations']}
+        if learning:
+            packet.setdefault('source_context',{})['causal_learning517'] = learning
         if state.get('revision_authority'):
             packet['direction_revision'] = {'reason': state['revision_reason'],
                 'source_context': pp.source_context(self.root, {'context_sources': [

@@ -146,6 +146,8 @@ def validate(root, brief, steps=None, *, required=False):
     split_execution(d, criteria, refs)
     from . import quality_readiness511 as quality
     quality.contract(root, brief)
+    from . import qualification517
+    qualification517.transfer_contract(root, brief, required=required and bool(qualification517.policy(root)))
     return d
 
 

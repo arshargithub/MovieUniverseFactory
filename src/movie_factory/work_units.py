@@ -63,7 +63,7 @@ def validate(brief):
     require(set(calibration) == set(controls), 'UNIT_CALIBRATION_COVERAGE')
     for row in calibration.values():
         require(row.get('verdict') == 'FAIL' and nonempty(row.get('observation')), 'UNIT_CONTROL_STILL_PASSES')
-    require(unit.get('operations') and set(unit['operations']) <= {'nihang_patch', 'nihang_save', 'nihang_render', 'nihang_frames', 'nihang_rig_inspect'}, 'UNIT_OPERATIONS')
+    require(unit.get('operations') and set(unit['operations']) <= {'nihang_patch', 'nihang_save', 'nihang_render', 'nihang_frames', 'nihang_rig_inspect', 'nihang_evidence517'}, 'UNIT_OPERATIONS')
     require(isinstance(unit.get('edit_kinds'), list) and unit['edit_kinds'] and all(nonempty(x) for x in unit['edit_kinds']), 'UNIT_EDIT_KINDS')
     lo, hi = unit.get('cycle_window', [None, None])
     require(type(lo) is int and type(hi) is int and 0 <= lo <= hi, 'UNIT_CYCLE_WINDOW')

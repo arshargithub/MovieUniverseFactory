@@ -7,6 +7,7 @@ review. Only registered, scope-qualified receipts can promote artistic work.
 from __future__ import annotations
 
 from copy import deepcopy
+from contextlib import closing
 import json
 from pathlib import Path
 import secrets
@@ -97,6 +98,10 @@ def _fresh_packet(root, packet):
         fields.add('quality511')
         need(isinstance(packet['quality511'], str) and len(packet['quality511']) == 64,
              'QUALITY511_DIGEST')
+    if 'outcome_scope517' in packet:
+        fields.add('outcome_scope517')
+        need(isinstance(packet['outcome_scope517'], dict)
+             and packet['outcome_scope517'].get('regions'), 'OUTCOME517_SCOPE')
     need(set(packet) == fields,
          'PACKET_FIELDS')
     need(packet['version'] == 485 and packet['purpose'] in {'production', 'calibration'}, 'PACKET_MODE')
@@ -139,6 +144,9 @@ def prepare(controller, packet, event_id):
             state = controller._state(con, packet['task'])
             from . import quality_readiness511 as quality
             quality.contract(controller.root, state['brief'], required=bool(quality.policy(controller.root, con)))
+            from . import qualification517
+            if qualification517.policy(controller.root,con):
+                qualification517.transfer_contract(controller.root,state['brief'],required=True)
             need(state['cycle'] == packet['cycle'] and state['stage'] in
                  {'EXECUTING', 'REVIEWING', 'EVIDENCE_NEEDED'}, 'POST_EXECUTION_STATE')
             need(not con.execute('SELECT 1 FROM heavy_job WHERE task=?', (packet['task'],)).fetchone(),
@@ -169,6 +177,9 @@ def packet_from_state(state, candidate, domain, builder, views, references, subs
                 references=references, views=views)
     if 'quality511' in brief:
         packet['quality511'] = pk.digest(brief['quality511'])
+    if 'learning_transfer517' in brief:
+        packet['outcome_scope517'] = dict(regions=sorted({region for d in brief['learning_transfer517']['derivations']
+            for region in d['influence_regions']}), protocol='original_intent_and_unlisted_affected_region_findings_v1')
     return packet
 
 
@@ -190,6 +201,13 @@ def model_input(packet):
         'A physical reference is mechanics authority, not a requirement for photographic style. '
         'Do not assume modelled joints, artifact names or a previous result are correct. '
         'Return readiness and cells only; no overall PASS, Director approval, motion/audio judgment or numerical claims.')
+    if 'outcome_scope517' in packet:
+        prompt['outcome_scope517'] = packet['outcome_scope517']
+        prompt['instructions'] += (' Also inspect the complete visible affected regions against the original intent, including defects absent from the named cells. '
+            'Return outcome_review517:{status:PASS/FAIL/NOT_RUN,observation,views:[all inspected candidate view IDs],'
+            'unlisted_findings:[{region,observation,views,severity:blocking/optional/uncertain}]}. '
+            'Do not waive an unlisted blocking or uncertain affected-region issue because named cells pass. '
+            'Preserve approved scoped exclusions; hidden critical relationships are NOT_RUN, not invented observations.')
     return prompt, [r['image'] for r in packet['references']] + [v['image'] for v in packet['views']]
 
 
@@ -271,6 +289,9 @@ def observe(controller, request, result, call, event_id):
                 need(mismatch['severity'] != 'blocking', 'BLOCKING_CANNOT_PASS')
                 need(not (expected[key]['critical'] and mismatch['required_form']),
                      'CRITICAL_FORM_CANNOT_BE_OPTIONAL')
+        if 'outcome_scope517' in p:
+            from .qualification517 import broader_review
+            broader_review(result, [v['id'] for v in p['views']])
         append(con, event_id, 'observations', dict(request=request, result=result, runtime=runtime, call=call))
 
 
@@ -329,6 +350,9 @@ def seal(controller, request, event_id, *, quality_review=None):
             rc.binding(controller.root, check['evidence'])
         need(req['seq'] < obs['seq'] < tech['seq'], 'REVIEW_ORDER')
         verdicts = [c['status'] for c in cell_rows(obs['data']['result']).values()] + [c['status'] for c in tech['data']['checks']]
+        if 'outcome_scope517' in p:
+            from .qualification517 import broader_review
+            verdicts.append(broader_review(obs['data']['result'], [v['id'] for v in p['views']]))
         visual = 'FAIL' if 'FAIL' in verdicts else ('NOT_RUN' if 'NOT_RUN' in verdicts else 'PASS')
         profiles = [e for e in events(con) if e['kind'] == 'profile' and e['data']['domain'] == p['domain']]
         qualified = bool(profiles and profiles[-1]['data']['qualified'])
@@ -337,6 +361,8 @@ def seal(controller, request, event_id, *, quality_review=None):
             profile_report = pk.read_json(controller.root, profiles[-1]['data']['report']['path'])
             qualified = (qualified and profile_report['criteria_digest'] == pk.digest(p['criteria'])
                          and profile_report['model']==obs['data']['runtime']['model'])
+            if 'outcome_scope517' in p:
+                qualified = qualified and profile_report.get('outcome_review517_qualified') is True
             if qualified:
                 rc.binding(controller.root, profiles[-1]['data']['qualification'])
         stale = any(e['kind'] == 'exposure' and e['seq'] > req['seq']
@@ -398,6 +424,12 @@ def _receipt(root, con, pointer, *, acceptance_required=True):
         need(profile_report['criteria_digest'] == receipt['criteria_digest'], 'CALIBRATION_SCOPE')
     req = _one(con, 'request', receipt['request'])
     _fresh_packet(root, req['data']['packet'])
+    if acceptance_required:
+        from . import qualification517
+        if qualification517.policy(root, con):
+            need('outcome_scope517' in req['data']['packet'], 'QUALIFICATION517_BROADER_SCOPE_REQUIRED')
+            need(profile_report.get('outcome_review517_qualified') is True,
+                 'QUALIFICATION517_BROADER_PROFILE_UNQUALIFIED')
     observations = _one(con, 'observations', receipt['request'])
     if acceptance_required:
         need(profile_report['model']==observations['data']['runtime']['model'], 'CALIBRATION_MODEL')
@@ -510,8 +542,20 @@ def require_prerequisite(root, verdict):
 
 
 def preflight_render(root, con, state, step, recipe):
-    if not policy(root, con) or recipe.get('operation') not in {'nihang_render', 'nihang_frames'}:
+    if not policy(root, con) or recipe.get('operation') not in {'nihang_render', 'nihang_frames', 'nihang_evidence517'}:
         return None
+    if recipe.get('operation') == 'nihang_evidence517':
+        # Closed readback control: a diagnostic raster is not an art judgment.
+        # Keep ordinary render/art gates unchanged. The new handler has fixed
+        # owners, frame and restored perturbation, and cannot produce art proofs.
+        contract=state['brief']['production_contract397']
+        op=next((x for x in contract['operations'] if x['id']==step),None)
+        need(op and op['class']=='control' and op['produces']==['transport']
+             and set(op['requires']) <= {'transport'}, 'EVIDENCE517_TRANSPORT_ONLY')
+        criteria=contract['criteria']
+        need(criteria and all(c['kind']=='evidence' and not c['human_av'] for c in criteria),
+             'EVIDENCE517_TECHNICAL_CRITERIA_ONLY')
+        return dict(criteria=[c['id'] for c in criteria],role='progress',technical_only517=True)
     spec = state['brief'].get('output_review485', {}).get('evidence_steps', {}).get(step)
     need(isinstance(spec, dict) and spec.get('criteria')
          and spec.get('role') in {'revealing', 'intended', 'progress'}, 'RENDER_EVIDENCE_SCOPE_REQUIRED')
@@ -655,6 +699,8 @@ def _calibration_campaign(root, authority, binding):
     """513: one frozen four-call diagnostic; not a general allowance increase."""
     rc.binding(root, binding)
     data = pk.read_json(root, binding['path'])
+    if data.get('version') == 2:
+        return _campaign517(root, authority, data)
     need(set(data) == {'version', 'authority', 'maximum_calls', 'purpose', 'model', 'effort', 'calls', 'oracle'}
          and data['version'] == 1 and data['authority'] == authority
          and data['maximum_calls'] == 4 and data['purpose'] == 'calibration'
@@ -692,6 +738,38 @@ def _calibration_campaign(root, authority, binding):
     return data
 
 
+def _campaign517(root, authority, data):
+    """Explicit finite manifest, not a universal experimental call quota."""
+    need(set(data) == {'version','authority','maximum_calls','purpose','model','effort','calls','oracle'}
+         and data['authority'] == authority and data['purpose'] == 'calibration'
+         and data['model'] == 'gpt-6.1-sol' and data['effort'] == 'high', 'CAMPAIGN517_SCOPE')
+    calls=data['calls']; maximum=data['maximum_calls']
+    need(type(maximum) is int and 1 <= maximum <= 64 and isinstance(calls,list)
+         and len(calls)==maximum, 'CAMPAIGN517_FINITE_MANIFEST')
+    rc.binding(root,data['oracle']);seen={}
+    for call in calls:
+        need(set(call)=={'id','domain','repeat_of','prompt','images','actor','modality'}
+             and isinstance(call['id'],str) and call['id'] not in seen and call['domain']
+             and call['actor'] in {'planner','reviewer'} and call['modality'] in {'text','images'},
+             'CAMPAIGN517_CALL')
+        rc.binding(root,call['prompt'])
+        prompt=pk.read_json(root,call['prompt']['path'])
+        need(len(json.dumps(prompt).encode())<=24000,'CAMPAIGN517_PROMPT_BOUND')
+        need(isinstance(call['images'],list) and
+             ((call['modality']=='text' and call['actor']=='planner' and not call['images'])
+              or (call['modality']=='images' and call['actor']=='reviewer' and 1<=len(call['images'])<=8)),
+             'CAMPAIGN517_MODALITY')
+        for image in call['images']:rc.binding(root,image)
+        if call['repeat_of'] is not None:
+            need(call['modality']=='images','CAMPAIGN517_TEXT_REPEAT_UNSUPPORTED')
+            need(call['repeat_of'] in seen,'CAMPAIGN517_REPEAT_ORDER')
+            prior=seen[call['repeat_of']]
+            need(all(call[k]==prior[k] for k in ['prompt','images','actor','modality','domain'])
+                 and prior['repeat_of'] is None,'CAMPAIGN517_REPEAT_INPUT')
+        seen[call['id']]=call
+    return data
+
+
 def calibration_score(root, campaign, domain, result):
     """Compare frozen labels only. A matching regression is not qualification."""
     rc.binding(root, campaign['oracle'])
@@ -707,12 +785,12 @@ def calibration_score(root, campaign, domain, result):
 
 def authorize_calls(controller, authority, maximum, purpose, event_id, *, campaign=None):
     rc.binding(controller.root, authority)
-    need(type(maximum) is int and 1 <= maximum <= 4 and purpose in {'calibration', 'production'}, 'CALL_GRANT')
-    if maximum > 2:
-        need(maximum == 4 and purpose == 'calibration' and campaign is not None, 'CALL_GRANT')
+    need(type(maximum) is int and maximum >= 1 and purpose in {'calibration', 'production'}, 'CALL_GRANT')
+    if maximum > 2:need(purpose == 'calibration' and campaign is not None, 'CALL_GRANT')
     if campaign is not None:
-        need(maximum == 4 and purpose == 'calibration', 'CALIBRATION_CAMPAIGN_ONLY')
-        _calibration_campaign(controller.root, authority, campaign)
+        need(purpose == 'calibration', 'CALIBRATION_CAMPAIGN_ONLY')
+        data=_calibration_campaign(controller.root, authority, campaign)
+        need(maximum==data['maximum_calls'],'CALL_GRANT')
     with controller.transaction() as con:
         need(not any(e['kind'] == 'call_grant' and e['data']['authority'] == authority
                      for e in events(con)), 'CALL_AUTHORITY_ALREADY_USED')
@@ -739,7 +817,15 @@ def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request
     approved Astra diagnostic, calibration-only; default remains Sol.
     """
     from . import staged_runner as sr, stage_routing
-    need(len(json.dumps(prompt).encode()) <= 24000 and 1 <= len(images) <= 8, 'RUNTIME_PACKET_BOUND')
+    text_diagnostic=False
+    if not images and request is None:
+        with closing(controller.connect()) as con:
+            grants=[e for e in events(con) if e['id']==grant and e['kind']=='call_grant']
+        if len(grants)==1 and grants[0]['data'].get('campaign'):
+            data=_calibration_campaign(controller.root,grants[0]['data']['authority'],grants[0]['data']['campaign'])
+            text_diagnostic=data.get('version')==2 and any(c['id']==event_id and c['modality']=='text' for c in data['calls'])
+    need(len(json.dumps(prompt).encode()) <= 24000 and
+         (1 <= len(images) <= 8 or (not images and text_diagnostic)), 'RUNTIME_PACKET_BOUND')
     need(not Path(output).exists(), 'RESPONSE_ALREADY_EXISTS')
     total = 0
     for binding in images:
@@ -814,7 +900,8 @@ def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request
         need(all(e['id'] in closed for e in reserved), 'UNRESOLVED_CALL')
         need(len(reserved) < grants[0]['data']['maximum'], 'CALL_LIMIT')
         scope = None
-        route = stage_routing.resolve(stage_routing.policy('general'), 'reviewer', controller.root)
+        actor=selected[0].get('actor','reviewer') if campaign is not None else 'reviewer'
+        route = stage_routing.resolve(stage_routing.policy('general'), actor, controller.root)
         if escalation is not None:
             need(request is None and grants[0]['data']['purpose'] == 'calibration'
                  and grants[0]['data']['maximum'] == 1, 'ESCALATION_DIAGNOSTIC_ONLY')
@@ -882,7 +969,7 @@ def run_frozen(controller, grant, prompt, images, cwd, output, event_id, request
         failure_phase = 'runtime_start'
         runtime = sr.CodexProtocol(cwd, lambda e: None,
                     expected_model=route['model'], expected_effort='high')
-        request = dict(scope or {}, actor='reviewer', task=event_id, runtime_route=route,
+        request = dict(scope or {}, actor=actor, task=event_id, runtime_route=route,
                        frozen_review=prompt,
                        image_paths=paths)
         failure_phase = 'inference'

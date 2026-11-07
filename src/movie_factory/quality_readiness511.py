@@ -458,3 +458,13 @@ def retrospective_effect(root, state, response, evaluation):
     need(actual.get('actual') and actual.get('witness') in evaluation.get('evidence', {}).values(),
          'RETRO_EFFECT_OBSERVATION')
     rc.binding(root, actual['witness'])
+    if 'learning_transfer517' in state.get('brief', {}):
+        from .qualification517 import validate_intervention
+        need(isinstance(evaluation.get('intervention517'),dict),'INTERVENTION517_REQUIRED')
+        intervention=evaluation['intervention517']
+        need(intervention.get('signal')==expected['signal']
+             and intervention.get('after',{}).get('evidence')==actual['witness'],
+             'INTERVENTION517_SIGNAL_WITNESS')
+        effect=validate_intervention(root,intervention)
+        if evaluation.get('result')=='effective':
+            need(effect['signal_changed'],'INTERVENTION517_NO_OBSERVED_CHANGE')

@@ -63,17 +63,19 @@ def validate(recipe):
     coverage=isinstance(recipe,dict) and recipe.get('view') in COVERAGE424
     fields={'operation', 'frame', 'width', 'height', 'samples'}
     if coverage and recipe.get('operation')=='nihang_save':fields.add('view')
-    if isinstance(recipe,dict) and recipe.get('operation')=='nihang_frames':
+    if isinstance(recipe,dict) and recipe.get('operation') in {'nihang_frames','nihang_evidence517'}:
         fields.add('frames')
         if 'view' in recipe:fields.add('view')
     if not isinstance(recipe, dict) or set(recipe) != fields:
         raise ValueError('NIHANG_RECIPE_FIELDS')
-    if recipe['operation'] not in {'nihang_save', 'nihang_render', 'nihang_rig_inspect','nihang_cast_inspect','nihang_frames'}:
+    if recipe['operation'] not in {'nihang_save', 'nihang_render', 'nihang_rig_inspect','nihang_cast_inspect','nihang_frames','nihang_evidence517'}:
         raise ValueError('NIHANG_OPERATION')
     for key, lo, hi in [('frame', 252, 441), ('width', 64, 1080), ('height', 64, 1920), ('samples', 1, 32)]:
         if type(recipe[key]) is not int or not ((key=='frame' and coverage and frame_allowed(recipe['view'],recipe[key])) or (not (key=='frame' and coverage) and lo <= recipe[key] <= hi)):
             raise ValueError('NIHANG_RECIPE_BOUND:' + key)
-    if recipe['operation']=='nihang_frames':
+    if recipe['operation']=='nihang_evidence517':
+        if recipe.get('view') not in WRIST508_VIEWS or recipe.get('frame')!=276 or recipe.get('frames')!=[276]:raise ValueError('EVIDENCE517_STATIC_SCOPE')
+    if recipe['operation'] in {'nihang_frames','nihang_evidence517'}:
         if not isinstance(recipe.get('view','production'),str) or recipe.get('view','production') not in ({'grip479_front','grip479_reverse','grip479_top','spear477_review_LB','leader_fullrear455','horse_form_front374','horse_form_side374','horse_form_reverse374','horse_reverse371','horse_phase367','horse_side367','flag363','flag363_reverse','production','horse_chest','horse_chest_side','horse_chest_no_corrective','horse_chest_side_no_corrective','leader_right_contact','leader_left_contact','horse_head','horse_head_reverse','leader_front','leader_reverse','leader_contact','leader_anatomy','leader_face','leader_face_left','leader_face_right','leader_face_profile','crowd_front','crowd_reverse','neutral_front','neutral_back','neutral_side'} | CANONICAL481_VIEWS | GRIP482_VIEWS | GRIP495_VIEWS | WRIST508_VIEWS | GRIP481_VIEWS | ANATOMY_VIEWS | WARHORSE_VIEWS | WARHORSE384_VIEWS | ANATOMY386_VIEWS | {'abhay_front402','abhay_side402','abhay_oblique402'} | COVERAGE424 | {'tail426_side','tail426_rear'} | {'leader_left_chain434','leader_left_chain434_reverse'} | {'rein441_R_A','rein441_R_B','rein441_R_edge','rein441_R_chain','rein441_R_reverse_chain'} | {f'hand433_{s}_{v}' for s in ('L','R') for v in ('A','B','edge')}):
             raise ValueError('NIHANG_DIAGNOSTIC_VIEW')
         frames=recipe['frames']
@@ -85,7 +87,7 @@ def validate(recipe):
 
 
 def source_form_use(marker,recipe):
-    if marker and recipe['operation'] in {'nihang_render','nihang_frames'}:
+    if marker and recipe['operation'] in {'nihang_render','nihang_frames','nihang_evidence517'}:
         if recipe.get('view') not in CANONICAL481_VIEWS|GRIP482_VIEWS|GRIP495_VIEWS|WRIST508_VIEWS|{'spear477_review_LB'} or any(f!=marker for f in recipe.get('frames',[recipe['frame']])):raise ValueError('GRIP481_SOURCE_FORM_NOT_MOTION_OR_FINISH')
 
 
@@ -680,6 +682,16 @@ def run(out, job):
             temp=diagnostic_camera(bpy,view) if view!='production' else None
             if temp:scene.camera=temp
             bpy.context.view_layer.update()
+            if recipe['operation']=='nihang_evidence517':
+                import importlib.util
+                spec=importlib.util.spec_from_file_location('mf_evidence517',Path(__file__).with_name('evidence517.py'))
+                module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+                report=module.probe(bpy,scene,out)
+                (out/'evidence517.json').write_text(json.dumps(report,indent=2)+'\n')
+                artifacts.append('evidence517.json')
+                artifacts.append('readback517.npz')
+                if not report['frozen_after_restore']:
+                    raise ValueError('EVIDENCE517_RESTORE_MISMATCH; retained evidence517.json')
             filename='frame.png' if frame==recipe['frame'] else f'frame-{frame:04d}.png'
             scene.render.filepath = str(out / filename)
             camera_matrix=[[float(v) for v in row] for row in scene.camera.matrix_world]
@@ -720,7 +732,7 @@ def run(out, job):
                 manifest[-1]['anatomy']=anatomy_inventory(bpy)
                 for ob in list(bpy.data.objects):
                     if ob.name.startswith('351 anatomy '):bpy.data.objects.remove(ob,do_unlink=True)
-        if recipe['operation']=='nihang_frames':
+        if recipe['operation'] in {'nihang_frames','nihang_evidence517'}:
             (out/'frames.json').write_text(json.dumps(manifest,indent=2)+'\n')
             artifacts.append('frames.json')
         artifacts.append('frame.png')

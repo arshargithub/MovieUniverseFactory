@@ -45,6 +45,12 @@ def engine_digest():
     return pk.digest(files)
 
 
+def evidence517_outputs(recipe):
+    """Fixed worker-owned evidence names; no caller-supplied artifact paths."""
+    if recipe.get('operation')!='nihang_evidence517':return {}
+    return dict(frames='frames.json',ownership517='evidence517.json',dense517='readback517.npz')
+
+
 def check_capability(capability, job):
     entry = _ACTIVE.get(id(capability))
     require(entry is not None and entry['capability'] is capability, 'ROUTE_FIRST_NATIVE_ADMISSION_REQUIRED')
@@ -180,7 +186,7 @@ class Bridge:
                 from .adapters.blender.nihang_patch import validate
                 require('edit' in state['routing']['request']['operations'], 'UNROUTED_NATIVE_EDIT')
             recipe_data = validate(raw_recipe)
-            if recipe_data['operation'] in {'nihang_render','nihang_frames'}:
+            if recipe_data['operation'] in {'nihang_render','nihang_frames','nihang_evidence517'}:
                 require('render' in state['routing']['request']['operations'], 'UNROUTED_RENDER')
         else:
             require(not steps[step].get('native_recipe'), 'NATIVE_RECIPE_REQUIRED')
@@ -195,7 +201,7 @@ class Bridge:
             evidence485 = output_review485.preflight_render(self.c.root, con, state, step, recipe_data or {})
         from . import production_contracts as pc
         op = next(x for x in state['brief']['production_contract397']['operations'] if x['id']==step)
-        revealing_only = (recipe_data and recipe_data['operation'] in {'nihang_render','nihang_frames'}
+        revealing_only = (recipe_data and recipe_data['operation'] in {'nihang_render','nihang_frames','nihang_evidence517'}
                           and op['class']=='control' and set(op['requires']) <= {'transport'})
         prior_reviews = {}
         for dep in steps[step]['depends_on']:
@@ -218,7 +224,7 @@ class Bridge:
         require(parent in admitted, 'UNBOUND_NATIVE_INPUT')
         require(Path(parent['path']).suffix == '.blend', 'INSPECT_REQUIRES_NATIVE')
         render_source_run=None
-        if recipe_data and recipe_data['operation'] in {'nihang_render','nihang_frames'}:
+        if recipe_data and recipe_data['operation'] in {'nihang_render','nihang_frames','nihang_evidence517'}:
             render_source_run=next((previous[d] for d in steps[step]['depends_on']
                                    if previous[d].get('artifacts',{}).get('native')==parent),None)
             if render_source_run is None:render_source_run=self.reviewed_pose_input455(state,step,parent)
@@ -285,6 +291,7 @@ class Bridge:
                     names['cast']='cast.json'
                 if recipe_data['operation'] == 'nihang_patch': names['patch'] = 'patch-evidence.json'
                 if recipe_data['operation'] == 'nihang_frames':names['frames']='frames.json'
+                names.update(evidence517_outputs(recipe_data))
                 for name, filename in names.items():
                     artifact = output / filename
                     require(artifact.is_file() and not artifact.is_symlink() and artifact.stat().st_size > 0,
@@ -296,7 +303,7 @@ class Bridge:
                 record['dependencies'] = deps['bindings']
                 self.check_dependencies(record)
                 record['recipe'] = recipe
-                if recipe_data['operation'] in {'nihang_render','nihang_frames'}:
+                if recipe_data['operation'] in {'nihang_render','nihang_frames','nihang_evidence517'}:
                     from PIL import Image
                     with Image.open(output / 'frame.png') as im:
                         im.load()
