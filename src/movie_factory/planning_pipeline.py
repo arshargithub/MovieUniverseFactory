@@ -76,8 +76,8 @@ def engine_digest():
     from . import outcome_review463 as outcome
     from . import hash_validation479 as hash479
     from . import qualification517 as qualification,qualification_support517 as support517
-    from . import quality_readiness511 as quality,output_review485 as output
-    return pk.digest({m.__name__: pk.file_hash(Path(m.__file__)) for m in (wf, ep, rc, pk, ch, tr, na, retro, work_units, rr, ra, gov, pc, cp, outcome, hash479,qualification,support517,quality,output)} | {'pipeline': pk.file_hash(Path(__file__))})
+    from . import quality_readiness511 as quality,output_review485 as output,reference_staging527 as staging
+    return pk.digest({m.__name__: pk.file_hash(Path(m.__file__)) for m in (wf, ep, rc, pk, ch, tr, na, retro, work_units, rr, ra, gov, pc, cp, outcome, hash479,qualification,support517,quality,output,staging)} | {'pipeline': pk.file_hash(Path(__file__))})
 
 
 def input_digest(state):
@@ -90,6 +90,7 @@ def contract(step):
     from . import reference_readiness as rr
     return {'version': 1, 'step': step, 'goal': GOALS[step],
         'reference_readiness': rr.contract(),
+        'reference_staging527': 'After527adoption faithful-motion grounding carries facing/handedness/camera/body frame; derivation adds distinct positive targets and separate progress axes; strategy retains exact contract and staging-first dependency. This is not perceptual qualification.',
         'envelope': 'input_digest copied exactly; outcome complete (first three) or admit/revise/needs_director; artifact for complete',
         'fields': {
           'GROUNDING': ['uses: source ID -> {disposition:apply/context_only, reason, implication}',
@@ -128,6 +129,8 @@ def mapping(value, expected, requirement_ids, message):
 def grounding(root, direction, data, *, reference_required=False):
     from . import reference_readiness as rr
     rr.grounding(root, direction, data, required=reference_required)
+    from . import reference_staging527 as staging
+    staging.grounding(root, direction, data)
     src, knowledge = sources(root, direction)
     uses = data.get('uses', {})
     require(set(uses) == set(src), 'GROUNDING_SOURCE_COVERAGE')
@@ -143,6 +146,8 @@ def grounding(root, direction, data, *, reference_required=False):
 def derivation(root, direction, ground, data):
     from . import reference_readiness as rr
     rr.derivation(ground, data)
+    from . import reference_staging527 as staging
+    staging.derivation(ground, data)
     src, knowledge = sources(root, direction)
     reqs, beats = rows(data.get('requirements', [])), rows(data.get('beats', []))
     require(reqs and set(beats) == set(direction['beat_intents']), 'DERIVATION_BEAT_COVERAGE')
@@ -185,6 +190,8 @@ def derivation(root, direction, ground, data):
 def strategy(direction, derived, data, *, root=None):
     from . import reference_readiness as rr
     rr.strategy(derived, data)
+    from . import reference_staging527 as staging
+    staging.strategy(derived, data)
     brief = data['brief']
     require(all(brief.get(k) == direction[k] for k in ('intent', 'references', 'protected', 'knowledge_task', 'knowledge_digest')), 'STRATEGY_AUTHORITY_CHANGED')
     p = brief['expert_plan']

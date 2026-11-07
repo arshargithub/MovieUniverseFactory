@@ -68,3 +68,5 @@ scope changes, adjacent regressions, corrections and active/render occupancy.
 No promised efficiency percentage, independent critic or universal quality claim.
 Qualification includes existing workflow regressions and new structural negative
 cases; a well-formed bad method/false visual assertion can still pass schema.
+
+**527 adopted reference registration/body frame:** before faithful-reference construction, read [reference registration527](REFERENCE_REGISTRATION_527.md). Prove facing/camera/body/attention/contact relationships, preserve distinct positive phase targets and necessary coupling, then correct motion. Accepted hand form does not protect rejected torso/arm placement.

@@ -122,6 +122,9 @@ def validate_brief(root, brief, route, mode='offline'):
     ep.validate(brief)
     from . import production_contracts as pc
     pc.validate(root, brief, required=mode == 'local_native')
+    if mode == 'local_native':
+        from . import reference_staging527 as staging
+        staging.contract(root, brief)
     # Engine changes invalidate old agreements even if the input media is identical.
     return pk.digest({'brief': brief, 'controller': pk.file_hash(Path(__file__)),
                       'expert_planning': pk.file_hash(Path(ep.__file__)),
@@ -1227,6 +1230,9 @@ class Controller:
         director_av=state['stage'] in {'READY_FOR_DIRECTOR','READY_FOR_DIRECTOR_AV'}
         if reason in {'director_review','material_decision'}:
             proposals=[pk.read_json(self.root,b['path']) for b in evidence.values() if b['path'].endswith('.json')]
+            from . import reference_staging527 as staging
+            with closing(self.connect()) as con:
+                staging.handoff(self.root, con, state, reason, proposals)
             if reason=='director_review':
                 from . import quality_readiness511 as quality
                 with closing(self.connect()) as con:

@@ -45,6 +45,7 @@ def plan_digest(brief):
                       'references': brief['references'], 'intent': brief['intent'],
                       'protected': brief['protected'],
                       **({'work_unit': brief['work_unit']} if 'work_unit' in brief else {}),
+                      **({'reference_staging527': brief['reference_staging527']} if 'reference_staging527' in brief else {}),
                       **({k: brief.get(k) for k in ('reference_readiness','reference_mapping')}
                          if 'reference_readiness' in brief else {})})
 
@@ -62,6 +63,7 @@ def contract():
                           'intent_coverage: every beat ID -> {reason, requirements}',
                           'cross_discipline_conflicts', 'omission_probe', 'scope_tradeoff', 'open_issues'],
             'review_boundary': 'Fresh review repeats original intent scan; planning_gaps veto even otherwise passing checks',
+            'reference_staging527': 'For faithful-reference native work after527adoption: explicit facing/mirroring and physical hands, comparable camera/body scale, body/gesture/support frame and attention target, distinct positive phase targets/cells, staging checkpoint before correction and separate performance/contact progress axes. No global fixed joint angle; no acceptance via material-decision label.',
             'work_unit': 'Required when trusted reference.unit_required=true: one primary_outcome, phase, task, reference, positive_criteria, allowed/frozen_domains, pose/velocity/contact boundaries, negative_controls+FAIL calibration, permitted native operations/edit_kinds and cumulative cycle_window. Builder supplies unit_application; reviewer supplies unit_review with positive comparisons, boundary checks, largest_remaining_mismatch and outside_scope_changes. Coverage is not artistic truth.'}
 
 

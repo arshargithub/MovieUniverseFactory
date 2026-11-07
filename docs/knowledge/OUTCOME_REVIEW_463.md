@@ -47,3 +47,5 @@ plant/rein/hoist/settle mismatches; it is not independent vision qualification
 or an accepted corrected native-arm positive. The next target proof is the
 prospective test. Preserve uncertainty and future escaped-defect observations.
 See `results/workflow463-outcome-review/IMPLEMENTATION.md` for measured scope.
+
+**527 outcome handoff extension:** [reference registration527](REFERENCE_REGISTRATION_527.md) requires phase-specific positive comparisons and blocks routine candidate acceptance through a material-decision label. Separate contact/preservation progress from reference pose/path progress; retain original artistic and Director AV boundaries.
