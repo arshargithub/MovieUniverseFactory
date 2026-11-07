@@ -1,0 +1,11 @@
+# Full physical wrist rim, not the old partial numerical tag
+
+Actual source construction report in .runtime/factory-native/grip508-c553-gripTarget/alignment508.json: body_rim_vertices48, hand_rim_vertices501, bridge_vertices933 =48+3*128+501. The accepted556source preserves that geometry, and571adds a29point tag only where its earlier small-arc numerical weld failed. That29point subset is not the complete anatomical attachment.
+
+The new bridge-weight solver mistakenly used those29as the entire proximal endpoint set. Nineteen other proximal boundary vertices were therefore treated as interpolated interior points; under20degree wrist compensation they drift away from their real body edge. Actual581final open boundaries include bridge indices0,1,42..47, while the partial tag starts2,3.. and omits these. This explains why rigid small-arc attachment worked and larger wrist articulation failed.
+
+Precision normalization improves rigid-hand arithmetic but cannot fix the wrong endpoint set. Restricting correspondence to the same partial tag cannot fix it. Dependency invalidation cannot fix it. Actual GNbranch union error is<=6.8micrometres; there were no foreign4mmpositions. My earlier aggregate inference was wrong: separate body/bridge maximum distances cannot establish distance from their UNION. Per-point union comparison disproved that hypothesis. Preserve these rejected diagnostic routes.
+
+Fix: derive both complete closed boundary components from actual bridge topology. Select proximal48component containing the old29subset; distal501component. Derive the actual matching body boundary component from prejoin boundary topology. Pose all48proximal vertices from that physical boundary, all501distal vertices from the rigid accepted hand. Update the local numerical tag to the full true rim, never broaden a spatial weld or sculpt fingers. Verify actual topology/component counts, all31frame closed seams/canonical shape/other bones, then inspect images. Pole17cmhover remains separate physical prop-fit work.
+
+Corrected ray probes in580locate the dark caps around7.65,-28.35,4.68: the opposite rein hand, not discarded spear fingers. Do not delete masks or edit that frozen arm based on the earlier image-only hypothesis. Its broader performance remains outside this initial-drop scope.

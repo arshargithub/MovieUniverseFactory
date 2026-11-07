@@ -1,0 +1,7 @@
+# Frozen review scope — initial side drop only
+
+Review actual587saved source through588fresh reopen frames276–300at24fps. Exclude builder explanations when comparing actual frames with the original438–468reference: compact opening carry, forearm-led descent beside body, upper arm comparatively quiet, supported wrist, unchanged clasp/shaft relation, no rigid shelf/forward reach, no temporal snap inside the tested window, actual hill tap. Check fixed film view and full arm reverse before hand crops; check both joins, cuff, elbow/upper arm, frozen opposite arm and horse for adjacent changes.
+
+All known new source/geometry/interface failures must be corrected before presentation. The Director remains the full-speed audiovisual judge under313; unqualified automatic hand criticism is not substituted. This is a phase choice, not an artistic485promotion or production qualification. Same-agent timed-frame comparison is procedural separation, not an independent/qualified critic.
+
+Reference comparison includes a clearly labelled detail crop at original speed, sampled onto the native24fpsclock without time scaling; original30fpsreference and source hashes remain retained. Reference468begins the next hoist and is shown only as context. Review clips have one-second endpoint holds, not one-second continuity handles. No claim is made about incoming275→276or outgoing300→301integration; those interfaces are explicit next work. No flag, hoist, whole leader/rein-arm, environment or full Sikh-sequence approval follows from this phase.

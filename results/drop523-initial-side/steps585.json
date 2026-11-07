@@ -1,0 +1,24 @@
+[
+  {
+    "id": "dropStitched",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/dropStitched-recipe585.json",
+      "sha256": "120bae15f2aa9d928c0883cfb8cb3067fc0f91920949669f41688934e3d430c1"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+      "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+    },
+    "acceptance": "Combined topology has exactly48open proximal vertices, no distal boundary. Every31frame zero wrist boundary, rigid/canonical accepted hand, sourceUV/material and other bones preserved; actual low full/reverse/palm evidence. Ground hover remains separately open."
+  }
+]

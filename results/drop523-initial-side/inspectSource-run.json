@@ -1,0 +1,42 @@
+{
+  "id": "drop524-c574-inspectSource",
+  "task": "sikh335-supporting-appearance",
+  "step": "inspectSource",
+  "cycle": 574,
+  "fingerprint": "f3ce7fd22de9892d64e06fb80204d2a6fde67446b83c1e4070885cda6228a0ff",
+  "parent": {
+    "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+    "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+  },
+  "job_digest": "6af33df5e76b868bddc7cd26cd98f5808e7140a3b0a524fc540c2613b4ef6b66",
+  "handler_digest": "7fc7e71b2551700908633983e3a9eea44781dad0daffadd88641e6920121f35b",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/drop524-c574-inspectSource/snapshot.json",
+      "sha256": "958ec8aab10af7cf2c8c08105ac9c6f8e6aea5abd9eeb2ab85bcae3c2080633e"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/drop524-c574-inspectSource/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/drop524-c574-inspectSource/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/drop524-c574-inspectSource/scene.blend",
+      "sha256": "5df0a98c74fc2ee5466b9b1c825c0a83cf41e8c520988cdf1374da0ce55514a0"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/drop524-c574-inspectSource/patch-evidence.json",
+      "sha256": "c31012ffdfad109d908a16d171520c44357d7291f91a516af4d2c38c0b11cf53"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/drop523-initial-side/inspectSource-recipe.json",
+    "sha256": "ee5baf04fecfa2599b5de41fc9629a93ed067cea9f3b6b2a0fec171f0a63d4fe"
+  }
+}

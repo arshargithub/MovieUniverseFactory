@@ -1,0 +1,164 @@
+[
+  {
+    "id": "dropTrial",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/dropTrial-recipe575.json",
+      "sha256": "2ef8d9c398707934266ad7f4849f37e3d98a06235fcc1973401fa9b0b857659b"
+    },
+    "acceptance": "Check actual300low pose first: closed wrist seals, exact rigid fist, supported forearm/cuff, upright-enough spear and actual terrain ray contact. Reject bad endpoint before dense intended/reverse276..306. No claim for hoist, stale flag or whole leader.",
+    "native_parent": {
+      "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+      "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+    }
+  },
+  {
+    "id": "lowFull",
+    "kind": "proof",
+    "depends_on": [
+      "dropTrial"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/lowFull-recipe575.json",
+      "sha256": "ad0eb7015f730379019d8d4596825b03da78b4328ff8283f05837deaff642b17"
+    },
+    "acceptance": "Check actual300low pose first: closed wrist seals, exact rigid fist, supported forearm/cuff, upright-enough spear and actual terrain ray contact. Reject bad endpoint before dense intended/reverse276..306. No claim for hoist, stale flag or whole leader."
+  },
+  {
+    "id": "lowReverse",
+    "kind": "proof",
+    "depends_on": [
+      "dropTrial"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/lowReverse-recipe575.json",
+      "sha256": "f482c5c87fb02de8d0a409099468ebbc00dec8c4ebf30dc5a573b28626ae1696"
+    },
+    "acceptance": "Check actual300low pose first: closed wrist seals, exact rigid fist, supported forearm/cuff, upright-enough spear and actual terrain ray contact. Reject bad endpoint before dense intended/reverse276..306. No claim for hoist, stale flag or whole leader."
+  },
+  {
+    "id": "lowPalm",
+    "kind": "proof",
+    "depends_on": [
+      "dropTrial"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/lowPalm-recipe575.json",
+      "sha256": "521db61f6b8c408ed9451fca8d27d05cbf22dc3eef0a072bca8f44978aacadc0"
+    },
+    "acceptance": "Check actual300low pose first: closed wrist seals, exact rigid fist, supported forearm/cuff, upright-enough spear and actual terrain ray contact. Reject bad endpoint before dense intended/reverse276..306. No claim for hoist, stale flag or whole leader."
+  },
+  {
+    "id": "fullA",
+    "kind": "proof",
+    "depends_on": [
+      "dropTrial"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/fullA-recipe575.json",
+      "sha256": "275ef24ce9fb47214bfe09c2499f426c6ca638c9b01c9630c9d26bfe31beadee"
+    },
+    "acceptance": "Check actual300low pose first: closed wrist seals, exact rigid fist, supported forearm/cuff, upright-enough spear and actual terrain ray contact. Reject bad endpoint before dense intended/reverse276..306. No claim for hoist, stale flag or whole leader."
+  },
+  {
+    "id": "fullB",
+    "kind": "proof",
+    "depends_on": [
+      "dropTrial"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/fullB-recipe575.json",
+      "sha256": "500b58e8db47ab361faf994f70a3cd05616976db852f96c118e924210f3fad02"
+    },
+    "acceptance": "Check actual300low pose first: closed wrist seals, exact rigid fist, supported forearm/cuff, upright-enough spear and actual terrain ray contact. Reject bad endpoint before dense intended/reverse276..306. No claim for hoist, stale flag or whole leader."
+  },
+  {
+    "id": "reverseA",
+    "kind": "proof",
+    "depends_on": [
+      "dropTrial"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/reverseA-recipe575.json",
+      "sha256": "ffdfdb9071f8eef68ff18ac18a0d5e845a7c0e1558cd9a4569128424b80ed95f"
+    },
+    "acceptance": "Check actual300low pose first: closed wrist seals, exact rigid fist, supported forearm/cuff, upright-enough spear and actual terrain ray contact. Reject bad endpoint before dense intended/reverse276..306. No claim for hoist, stale flag or whole leader."
+  },
+  {
+    "id": "reverseB",
+    "kind": "proof",
+    "depends_on": [
+      "dropTrial"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/reverseB-recipe575.json",
+      "sha256": "6e5ac2551a2f75f943b50ad84cb027ed38be2c5575770749b33379f7385a7d27"
+    },
+    "acceptance": "Check actual300low pose first: closed wrist seals, exact rigid fist, supported forearm/cuff, upright-enough spear and actual terrain ray contact. Reject bad endpoint before dense intended/reverse276..306. No claim for hoist, stale flag or whole leader."
+  }
+]

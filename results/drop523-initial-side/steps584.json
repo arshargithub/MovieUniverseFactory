@@ -1,0 +1,24 @@
+[
+  {
+    "id": "dropPreciseRims",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/dropPreciseRims-recipe584.json",
+      "sha256": "b8cee7583de004717c6dbc36f66ca1572c71bb9759c15e624c035371215ce5d3"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+      "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+    },
+    "acceptance": "All31frames must have zero local open edges; posed/canonical hand and other bones remain protected. Actual291/295previous3edge failures are tested, not skipped. Physical hover remains separate blocker."
+  }
+]

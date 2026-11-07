@@ -1,0 +1,43 @@
+{
+  "status": "AWAITING_DIRECTOR_INITIAL_DROP",
+  "task": "sikh335-supporting-appearance",
+  "cycle": 588,
+  "grant": [
+    572,
+    591
+  ],
+  "reserved_slots": 17,
+  "remaining_slots": 3,
+  "native": {
+    "path": ".runtime/factory-native/drop524-c588-saveWindow/scene.blend",
+    "sha256": "efca7e2032fc74007d3625a65c05d9445067aa0db7b2510c4b1eac7ddccf8939"
+  },
+  "candidate": {
+    "drop-context": {
+      "path": ".runtime/art-direction/drop524-review/drop-context.mp4",
+      "sha256": "f7bf75a26dc66526893ce8d19d517ffab2ebd959d6f029c22d174035d360a560"
+    },
+    "drop-reference": {
+      "path": ".runtime/art-direction/drop524-review/drop-reference.mp4",
+      "sha256": "e4e546358ef72e07fddfaab31f42e1cc1201510288bec3a3d0fbf4ce575b91bb"
+    }
+  },
+  "code_commit": "c58142f4",
+  "tests": "42targetedpassed; no all-repo green claim.",
+  "knowledge_gate": {
+    "path": "results/drop523-initial-side/KNOWLEDGE_GATE.json",
+    "sha256": "4a7d96c2202f01b8326bbe2202271f09fc258b3f2124c02b4eec5393526a941a"
+  },
+  "handoff": {
+    "path": "results/drop523-initial-side/HANDOFF438.json",
+    "sha256": "da08e5a50cd1f34c877c06ec465f9cacc31458a4f52b9859df3eecf5b383a85f"
+  },
+  "next": {
+    "path": "results/drop523-initial-side/NEXT_HOIST_STRATEGY.md",
+    "sha256": "99856e0afaf9c6cc006ecead77985ea28919fcfbc0e61ae1fe5d982f0ad5d615"
+  },
+  "accepted_source_preserved": true,
+  "artistic_acceptance": false,
+  "production_ready": false,
+  "resources": "No additional model/reviewer/provider calls, spend, installs, cloud, upload or remote push. Local commits only; backup remains parked."
+}

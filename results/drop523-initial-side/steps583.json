@@ -1,0 +1,24 @@
+[
+  {
+    "id": "dropRimOnly",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/dropRimOnly-recipe583.json",
+      "sha256": "00176c75ec4e182435a3722fc3b67ca6c3f54f1dfb2ca669f3fee709e5657389"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+      "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+    },
+    "acceptance": "Every31frame zero local open edges, canonical accepted hand, rigid contact and frozen-bone guards. Inspect low full/reverse/palm after guard; physical17cmhover remains next blocker. No full drop readiness yet."
+  }
+]

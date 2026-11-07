@@ -1,0 +1,144 @@
+[
+  {
+    "id": "saveWindow",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/saveWindow-recipe588.json",
+      "sha256": "8d2601d781e9a22fbed93347e28aa13b0415ea0d8ddf08ad2aa957ecc7941ea0"
+    },
+    "acceptance": "Preserved exact source/UV/material and zero wrist boundaries already measured587; actual588reopen outputs must hash/decode, cover276..300without gaps and preserve ground clearance. Inspect entire claimed arm/drop and blast radius, compare438..462reference. Known frame-visible defects block handoff; Director313normal-speed judgment remains pending.",
+    "native_parent": {
+      "path": ".runtime/factory-native/drop524-c587-dropCompact/scene.blend",
+      "sha256": "9f92cf3605f6d85caec0f1d72aac217bde0e5060ce85e6fb956f577ab4e9792d"
+    }
+  },
+  {
+    "id": "fullA",
+    "kind": "proof",
+    "depends_on": [
+      "saveWindow"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/fullA-recipe588.json",
+      "sha256": "ec830b7d41e8108978d8c036923dc8f478022b4e4756130ac2a80bf5018e54d7"
+    },
+    "acceptance": "Preserved exact source/UV/material and zero wrist boundaries already measured587; actual588reopen outputs must hash/decode, cover276..300without gaps and preserve ground clearance. Inspect entire claimed arm/drop and blast radius, compare438..462reference. Known frame-visible defects block handoff; Director313normal-speed judgment remains pending."
+  },
+  {
+    "id": "fullB",
+    "kind": "proof",
+    "depends_on": [
+      "saveWindow"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/fullB-recipe588.json",
+      "sha256": "780234382b60769b647a6423c66e78048d4ffabf340e6e288fb6e976a751b921"
+    },
+    "acceptance": "Preserved exact source/UV/material and zero wrist boundaries already measured587; actual588reopen outputs must hash/decode, cover276..300without gaps and preserve ground clearance. Inspect entire claimed arm/drop and blast radius, compare438..462reference. Known frame-visible defects block handoff; Director313normal-speed judgment remains pending."
+  },
+  {
+    "id": "reverseA",
+    "kind": "proof",
+    "depends_on": [
+      "saveWindow"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/reverseA-recipe588.json",
+      "sha256": "3b808783275867e35ef8ab6bad93c9129b9ec937fae88d68468e6273ef5d30a3"
+    },
+    "acceptance": "Preserved exact source/UV/material and zero wrist boundaries already measured587; actual588reopen outputs must hash/decode, cover276..300without gaps and preserve ground clearance. Inspect entire claimed arm/drop and blast radius, compare438..462reference. Known frame-visible defects block handoff; Director313normal-speed judgment remains pending."
+  },
+  {
+    "id": "reverseB",
+    "kind": "proof",
+    "depends_on": [
+      "saveWindow"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/reverseB-recipe588.json",
+      "sha256": "d942145c11b39609c420897f539fdde97fece379d8eb20b5f1c21be7f372912d"
+    },
+    "acceptance": "Preserved exact source/UV/material and zero wrist boundaries already measured587; actual588reopen outputs must hash/decode, cover276..300without gaps and preserve ground clearance. Inspect entire claimed arm/drop and blast radius, compare438..462reference. Known frame-visible defects block handoff; Director313normal-speed judgment remains pending."
+  },
+  {
+    "id": "palm",
+    "kind": "proof",
+    "depends_on": [
+      "saveWindow"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/palm-recipe588.json",
+      "sha256": "1dd642b66a0dda6d94c0c102210ed9dbe87bca0817192ef64a21507c7c75c46a"
+    },
+    "acceptance": "Preserved exact source/UV/material and zero wrist boundaries already measured587; actual588reopen outputs must hash/decode, cover276..300without gaps and preserve ground clearance. Inspect entire claimed arm/drop and blast radius, compare438..462reference. Known frame-visible defects block handoff; Director313normal-speed judgment remains pending."
+  },
+  {
+    "id": "axial",
+    "kind": "proof",
+    "depends_on": [
+      "saveWindow"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/axial-recipe588.json",
+      "sha256": "ca918dbdf9ffb810911154e3939f31451a155ee7c84c903a36314ae5603f99c3"
+    },
+    "acceptance": "Preserved exact source/UV/material and zero wrist boundaries already measured587; actual588reopen outputs must hash/decode, cover276..300without gaps and preserve ground clearance. Inspect entire claimed arm/drop and blast radius, compare438..462reference. Known frame-visible defects block handoff; Director313normal-speed judgment remains pending."
+  }
+]

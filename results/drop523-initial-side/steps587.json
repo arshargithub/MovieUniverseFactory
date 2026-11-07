@@ -1,0 +1,24 @@
+[
+  {
+    "id": "dropCompact",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/dropCompact-recipe587.json",
+      "sha256": "359d588f2dadb346a988f9ae9820869ea644f4c07e5cd418190766b572774395"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+      "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+    },
+    "acceptance": "All25frame source/form/UV/material/frozen/seam and ground checks; actual276and300full/reverse/palm images against reference438..462, then dense whole-phase intended/reverse playback. Reject cramped wrist or residual forward shelf; no hoist/flag acceptance."
+  }
+]

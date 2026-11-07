@@ -1,0 +1,24 @@
+[
+  {
+    "id": "dropTrace",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/dropTrace-recipe579.json",
+      "sha256": "7fe9fa01355d10772491fab2311f24e29faa7003165133241e9775e45480db6e"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+      "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+    },
+    "acceptance": "Export actual300point clouds, endpoint pair errors and active morph weights, plus full/reverse/palm frames and ray provenance for unresolved dark shapes. No saved/accepted failure or new artistic variant."
+  }
+]

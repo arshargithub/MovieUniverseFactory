@@ -1,0 +1,77 @@
+{
+  "owner": "director",
+  "status": "TECHNICAL_INITIAL_DROP_PROOF_AWAITING_DIRECTOR",
+  "task": "sikh335-supporting-appearance",
+  "cycle": 588,
+  "consequence": "Whether to carry this compact forearm-led initial side-drop into the separate hoist unit. Does not accept full command, whole leader, flag or untested incoming/outgoing shot interfaces.",
+  "candidate": {
+    "drop-context": {
+      "path": ".runtime/art-direction/drop524-review/drop-context.mp4",
+      "sha256": "f7bf75a26dc66526893ce8d19d517ffab2ebd959d6f029c22d174035d360a560"
+    },
+    "drop-reference": {
+      "path": ".runtime/art-direction/drop524-review/drop-reference.mp4",
+      "sha256": "e4e546358ef72e07fddfaab31f42e1cc1201510288bec3a3d0fbf4ce575b91bb"
+    }
+  },
+  "review_metadata": [
+    {
+      "path": ".runtime/art-direction/drop524-review/drop-context.metadata.json",
+      "sha256": "2e15bd42e43fac3a0655fa67e1213840e56be2ccdae60c4f9164d2b0fb4a7784"
+    },
+    {
+      "path": ".runtime/art-direction/drop524-review/drop-reference.metadata.json",
+      "sha256": "68a1194059098b1b551f3956c91761e3582322b8a4a02da8ff9bb2c619ab889e"
+    }
+  ],
+  "reference": {
+    "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+    "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+  },
+  "native": {
+    "path": ".runtime/factory-native/drop524-c588-saveWindow/scene.blend",
+    "sha256": "efca7e2032fc74007d3625a65c05d9445067aa0db7b2510c4b1eac7ddccf8939"
+  },
+  "construction": {
+    "path": ".runtime/factory-native/drop524-c587-dropCompact/drop524-trial.json",
+    "sha256": "03824b6c47bd87c093bf792a87b5d17a3791e0a45997a1cb36f60bc436219487"
+  },
+  "observations": {
+    "path": "results/drop523-initial-side/VISUAL_REVIEW588.md",
+    "sha256": "7256ff0762bcc27f95d2f4115243bbff26fcdd14c140b5da5fc9ecdc676be710"
+  },
+  "knowledge": {
+    "path": "results/drop523-initial-side/KNOWLEDGE_GATE.json",
+    "sha256": "4a7d96c2202f01b8326bbe2202271f09fc258b3f2124c02b4eec5393526a941a"
+  },
+  "frame_window": [
+    276,
+    300
+  ],
+  "native_fps": 24,
+  "endpoint_review_holds_seconds": 1,
+  "open_visible_defects": [],
+  "scope": "Initial side-drop only, accepted grip preserved; human full-speed judgment pending. No artistic485receipt or automated anatomy qualification.",
+  "pending_human": [
+    "Reference-led drop timing/naturalness at normal speed and permission to carry its phase into hoist."
+  ],
+  "limitations": [
+    "Incoming275to276and outgoing300to301continuity NOT_RUN; explicit next integration.",
+    "Flag cache invalidated and omitted; hoist/full command and broader other-arm/leader finish excluded.",
+    "Source/timed-frame/technical observations are not independent artistic judgment."
+  ],
+  "alternatives": [
+    {
+      "id": "accept_initial_drop",
+      "effect": "Retain exact587/588phase as incoming target for a separately planned reference hoist, with all interfaces tested."
+    },
+    {
+      "id": "reject_initial_drop",
+      "effect": "Keep accepted grip and failed evidence; use remaining original slots only on a specifically visible phase defect."
+    }
+  ],
+  "recommendation": "accept_initial_drop_if_Director_playback_agrees",
+  "remaining524_cycles": 3,
+  "artistic_acceptance": false,
+  "production_ready": false
+}

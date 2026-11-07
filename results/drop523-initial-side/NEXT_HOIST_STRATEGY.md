@@ -1,0 +1,9 @@
+# Separate next work unit: hoist, not a drop extension by accident
+
+Admission needs the Director's verdict on the exact initial-drop review media; technical attachment checks alone do not accept the movement. Keep original task, counters, failures, accepted grip and accepted horse phases. Three slots588+1..591 remain if588finishes without further correction; unused slots are not a new unrestricted gesture grant.
+
+Primary perceptual target: after the grounded side tap, hand rises decisively toward approximately eye level beside the leader, coordinating elbow and shoulder with the accepted powerful rear, without reaching far forward or holding the forearm horizontal. Reference468onward is motion authority, not an exact3Dangle prescription. First extract/inspect that exact phase and fix timing landmarks before authoring; do not reuse the drop's angle law as a hoist.
+
+Interfaces: incoming exact300hand/pole/bone pose and299→300velocity from actual587report; test300/301first so the source's old301keys cannot create a jump. The new276opening carry also needs a separately checked incoming-shot/preceding-pose integration: no275→276continuity claim is earned by this isolated276..300proof. Preserve the accepted local hand/UV/material and shared501-point wrist topology; test all physical48-point proximal endpoints, final fist surface and both moving joins in every new frame. Keep the frozen rein arm/horse/tail and camera unless a specific interface failure requires in-scope reassessment.
+
+Early proof: lowest tap pose, first hoist transition, peak hand-height pose and all intervening arm/hand frames in fixed intended and revealing reverse views, with actual spear/ground clearance. Then full normal-speed drop+hoist context. Old flag cache is invalid: after pole choreography settles, rerun the tied-flag behavior as its own dependent cloth unit. No full command/whole-leader or sequence-ready claim before these interfaces and secondary dependencies pass.

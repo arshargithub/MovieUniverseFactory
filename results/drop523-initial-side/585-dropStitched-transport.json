@@ -1,0 +1,66 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual585fixed topology passes all31frames: zero wrist boundaries, canonical accepted hand/source UV/material preserved, other bones0, final-fist5.82um. Ground17cmhover still fails full initial-drop outcome; this is attachment transport only, not anatomy/art/motion acceptance.",
+  "comparison": "Read-only transport/preservation, no artistic or motion acceptance.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/drop524-c585-dropStitched/snapshot.json",
+      "sha256": "18308f0c26606a7cd96293ad642b913de79e6a69670e03460b1d2532d1dd2a9f"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/drop524-c585-dropStitched/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/drop524-c585-dropStitched/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/drop524-c585-dropStitched/scene.blend",
+      "sha256": "9d191d4ea8fdf61fcb95b37a1cfeb0bf003b0ca9002aba11e9a2e79c48bfcc76"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/drop524-c585-dropStitched/patch-evidence.json",
+      "sha256": "ae54151d720f47603fcacf63b9efcf2d77d1aa40c3b4e3b1f3edb04adeebf319"
+    },
+    "actual_stitch": {
+      "path": ".runtime/factory-native/drop524-c585-dropStitched/drop524-trial.json",
+      "sha256": "298db3cc5f4c2eb874e82e9d41345b6cfffbbaf21b1ca0a644b01fc6817fa67a"
+    }
+  },
+  "run_digest": "0f8f13bbb83166e29a3e051b9a95942afdf806ba0727e4a91238d72e3b90e7c4",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual585fixed topology passes all31frames: zero wrist boundaries, canonical accepted hand/source UV/material preserved, other bones0, final-fist5.82um. Ground17cmhover still fails full initial-drop outcome; this is attachment transport only, not anatomy/art/motion acceptance."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual585fixed topology passes all31frames: zero wrist boundaries, canonical accepted hand/source UV/material preserved, other bones0, final-fist5.82um. Ground17cmhover still fails full initial-drop outcome; this is attachment transport only, not anatomy/art/motion acceptance."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual585fixed topology passes all31frames: zero wrist boundaries, canonical accepted hand/source UV/material preserved, other bones0, final-fist5.82um. Ground17cmhover still fails full initial-drop outcome; this is attachment transport only, not anatomy/art/motion acceptance."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual585fixed topology passes all31frames: zero wrist boundaries, canonical accepted hand/source UV/material preserved, other bones0, final-fist5.82um. Ground17cmhover still fails full initial-drop outcome; this is attachment transport only, not anatomy/art/motion acceptance."
+    },
+    "ownership455": {
+      "status": "PASS",
+      "observation": "Actual585fixed topology passes all31frames: zero wrist boundaries, canonical accepted hand/source UV/material preserved, other bones0, final-fist5.82um. Ground17cmhover still fails full initial-drop outcome; this is attachment transport only, not anatomy/art/motion acceptance."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual585fixed topology passes all31frames: zero wrist boundaries, canonical accepted hand/source UV/material preserved, other bones0, final-fist5.82um. Ground17cmhover still fails full initial-drop outcome; this is attachment transport only, not anatomy/art/motion acceptance."
+    },
+    "grasp_form475": {
+      "status": "NOT_TESTED",
+      "observation": "Actual585fixed topology passes all31frames: zero wrist boundaries, canonical accepted hand/source UV/material preserved, other bones0, final-fist5.82um. Ground17cmhover still fails full initial-drop outcome; this is attachment transport only, not anatomy/art/motion acceptance."
+    }
+  }
+}

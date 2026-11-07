@@ -1,0 +1,24 @@
+[
+  {
+    "id": "dropSync",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/drop523-initial-side/dropSync-recipe580.json",
+      "sha256": "c821a451688abfeaf5c5f92b3191ded0042e3efcb1f4900a56d808fa34c62e48"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+      "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+    },
+    "acceptance": "Actual31frame final body versus evaluated donors, strict zero seam, same canonical hand, source/other-bone checks and corrected300pixel-ray ownership. If synchronization does not close it, reject that hypothesis and inspect actual join branches directly."
+  }
+]

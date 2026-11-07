@@ -1,0 +1,7 @@
+# Fixed source topology before performance
+
+584distal tolerance increase worsened tiny holes. Retire distance tuning. Stitch approved hand to the articulated bridge once using one-to-one cyclic501vertex wrist-border correspondence, preserving every source hand vertex, face, UV and material. The new coherent carrier shares those501vertices structurally. Only its432bridge vertices receive bending shape deltas; its62087hand vertices remain rigid. The original accepted hand object and source masters are unchanged.
+
+The combined source topology must have exactly one open boundary: the48point proximal body attachment. Disable the old distal spatial merge entirely. Keep only the true48point proximal merge, with actual body/bridge endpoint copies. Test all31frames for zero local open boundaries, canonical hand/source surfaces/frozen bones, then actual low intended/reverse/palm images. Do not infer art or motion readiness from topology; physical17cmhover is still a separate blocker before the complete drop can be reviewed. Original grant through591; no new model calls/spending.
+
+Trusted integration: closed exact571source, finite known objects/counts, no arbitrary recipe transforms or code. New helper only copies trusted native arrays and explicit topology; cyclic mapping rejects wrong counts/mismatch, new carrier checks its only open boundary. Existing shapes/cameras/horse/tail/other arm stay fixed.40focused tests pass including cyclic topology mapping and corruption controls for the independent lossless packet repair. No cap/policy relaxation.

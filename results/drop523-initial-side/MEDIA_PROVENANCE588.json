@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "drop-context": {
+      "path": ".runtime/art-direction/drop524-review/drop-context.mp4",
+      "sha256": "f7bf75a26dc66526893ce8d19d517ffab2ebd959d6f029c22d174035d360a560"
+    },
+    "drop-reference": {
+      "path": ".runtime/art-direction/drop524-review/drop-reference.mp4",
+      "sha256": "e4e546358ef72e07fddfaab31f42e1cc1201510288bec3a3d0fbf4ce575b91bb"
+    }
+  },
+  "metadata": {
+    "drop-context": {
+      "path": ".runtime/art-direction/drop524-review/drop-context.metadata.json",
+      "sha256": "2e15bd42e43fac3a0655fa67e1213840e56be2ccdae60c4f9164d2b0fb4a7784"
+    },
+    "drop-reference": {
+      "path": ".runtime/art-direction/drop524-review/drop-reference.metadata.json",
+      "sha256": "68a1194059098b1b551f3956c91761e3582322b8a4a02da8ff9bb2c619ab889e"
+    }
+  },
+  "native": {
+    "path": ".runtime/factory-native/drop524-c588-saveWindow/scene.blend",
+    "sha256": "efca7e2032fc74007d3625a65c05d9445067aa0db7b2510c4b1eac7ddccf8939"
+  },
+  "construction": {
+    "path": ".runtime/factory-native/drop524-c587-dropCompact/drop524-trial.json",
+    "sha256": "03824b6c47bd87c093bf792a87b5d17a3791e0a45997a1cb36f60bc436219487"
+  },
+  "frame_range": [
+    276,
+    300
+  ],
+  "native_fps": 24,
+  "endpoint_review_holds_seconds": 1,
+  "full_manifests": [
+    {
+      "path": ".runtime/factory-native/drop524-c588-fullA/frames.json",
+      "sha256": "0b4d8502550df19565d96ad9cebca6d278f99d75eec4deb4c77ecd65642599be"
+    },
+    {
+      "path": ".runtime/factory-native/drop524-c588-fullB/frames.json",
+      "sha256": "8ebd25cd4197e6419b841af1b6f4f85b063a4b0164c697a5d9471af55152deb7"
+    }
+  ],
+  "reverse_manifests": [
+    {
+      "path": ".runtime/factory-native/drop524-c588-reverseA/frames.json",
+      "sha256": "9dc5d191157f112f8368983c7ab6989fea9c95c1e70ffd2e930df277377e726a"
+    },
+    {
+      "path": ".runtime/factory-native/drop524-c588-reverseB/frames.json",
+      "sha256": "89645c2a9a0320fbec5c03cf26361ad66a2e8c5245b064c189b7d67b8282ef78"
+    }
+  ],
+  "reference": {
+    "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+    "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+  },
+  "reference_frames": [
+    438,
+    468
+  ],
+  "reference_fps": 30,
+  "reference_sampling": "Native24fps chooses nearest original30fpsreferenceframe by elapsed time; detail crop only, no temporal warp. Reference next-hoist onset is context, not new scope.",
+  "artistic_acceptance": false,
+  "full_speed_av": "AWAITING_DIRECTOR_AV",
+  "excluded": [
+    "hoist",
+    "flag simulation",
+    "whole leader",
+    "other arm performance",
+    "full sequence integration"
+  ],
+  "no_new_native_render_in_composition": true
+}
