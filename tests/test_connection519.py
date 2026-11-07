@@ -99,3 +99,29 @@ def test_valid_source_window520_excludes_unsupported_preroll_and_preserves_old_s
     import numpy as np
     angles=[6*np.sin((f-276)*np.pi/24) for f in h.VALID_FRAMES520]
     assert len(angles)==25 and abs(angles[0])<1e-9 and abs(angles[-1])<1e-9 and angles[12]==6
+
+
+def test_failed521_diagnostic_cannot_be_used_as_verified_moving_or_production():
+    from movie_factory.adapters.blender import nihang_control as c
+    q=dict(operation='nihang_frames',view='connection521_palmar',frame=300,frames=[276,299,300],width=640,height=640,samples=4)
+    c.validate(q);c.source_form_use(276,q,diagnostic='failed-boundary521-276:300')
+    for bad in [dict(q,view='connection519_palmar'),dict(q,view='production'),dict(q,frames=[298,300])]:
+        with pytest.raises(ValueError):c.source_form_use(276,bad,diagnostic='failed-boundary521-276:300')
+    with pytest.raises(ValueError):c.source_form_use(276,q)
+    e=dict(kind='mounted_connection519',target='mounted leader',phase='diagnose521')
+    assert h.validate(e)==e
+
+
+def test_weld521_is_a_closed_connection_phase_not_a_free_parameter():
+    e=dict(kind='mounted_connection519',target='mounted leader',phase='carry_weld521')
+    assert h.validate(e)==e
+    for bad in [dict(e,distance=.1),dict(e,code='change_hand()')]:
+        with pytest.raises(ValueError):h.validate(bad)
+
+
+def test_rim521_selection_excludes_nearby_finger_and_unrelated_vertices():
+    import numpy as np
+    cloud=np.array([[0.,0.,0.],[.02,0.,0.]])
+    points=np.array([[0.,0.,.00001],[.02,0.,.000019],[0.,.0001,0.],[.005,0.,0.]])
+    assert h.close_points521(points,cloud).tolist()==[True,True,False,False]
+    assert h.validate(dict(kind='mounted_connection519',target='mounted leader',phase='carry_rim521'))

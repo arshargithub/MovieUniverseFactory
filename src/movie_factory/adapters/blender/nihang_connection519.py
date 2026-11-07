@@ -1,8 +1,8 @@
 """Closed exact-source inspection for the moving accepted grip interface.
 
-Readbacks only. Frame evaluation is restored; no input mesh, rig, shader or
-animation edits. Base vertices are sampled before geometry-changing modifiers,
-so a merge-by-distance topology change cannot masquerade as deformation.
+Exact-source readbacks and bounded connection derivatives preserve accepted local
+hand/bridge geometry. Diagnostic failures never earn a verified-motion marker.
+Base correspondence excludes geometry-changing modifiers transiently.
 """
 import hashlib,json
 import numpy as np
@@ -12,7 +12,7 @@ OWNERS=('MF coherent Nihang body','502 UNBOUND static fist target','504 static w
 BONES=('clavicle.L','shoulder01.L','upperarm01.L','upperarm02.L','lowerarm01.L','lowerarm02.L','wrist.L')
 
 def validate(e):
-    if set(e)!={'kind','target','phase'} or e['kind']!='mounted_connection519' or e['target']!='mounted leader' or e['phase'] not in {'inspect','carry','carry_valid520'}:
+    if set(e)!={'kind','target','phase'} or e['kind']!='mounted_connection519' or e['target']!='mounted leader' or e['phase'] not in {'inspect','carry','carry_valid520','diagnose521','carry_weld521','carry_rim521'}:
         raise ValueError('CONNECTION519_CLOSED_INSPECTION')
     return e
 
@@ -21,7 +21,7 @@ def points(ob):
 
 def run(bpy,out,e,loader):
     validate(e)
-    if e['phase'] in {'carry','carry_valid520'}:return carry(bpy,out,loader,valid_window=e['phase']=='carry_valid520')
+    if e['phase'] in {'carry','carry_valid520','diagnose521','carry_weld521','carry_rim521'}:return carry(bpy,out,loader,valid_window=e['phase']!='carry',diagnostic=e['phase']=='diagnose521',weld=e['phase'] in {'carry_weld521','carry_rim521'},rim=e['phase']=='carry_rim521')
     fail=loader('nihang_spear436').failure_tools();ctx=fail.native_context(out,__file__)
     if ctx['source']['sha256']!=SOURCE:raise ValueError('CONNECTION519_EXACT_SOURCE')
     scene=loader('nihang_support').select_production_scene(bpy);original=scene.frame_current
@@ -70,7 +70,7 @@ def rigid_arc(angle,axis,origin):
     m=np.eye(4);m[:3,:3]=r;m[:3,3]=np.asarray(origin)-r@origin
     return m
 
-def carry(bpy,out,loader,valid_window=False):
+def carry(bpy,out,loader,valid_window=False,diagnostic=False,weld=False,rim=False):
     """A small proof articulation, NOT the reference drop or full rear action.
 
     The exact accepted static arm at276 is carried by its existing shoulder
@@ -90,6 +90,16 @@ def carry(bpy,out,loader,valid_window=False):
     parent=rig.pose.bones['upperarm01.L'].parent.name;P0=base[parent];S=base['upperarm01.L'][:3,3];E=base['lowerarm01.L'][:3,3];W=base['wrist.L'][:3,3]
     axis=np.cross(E-S,W-E);axis/=np.linalg.norm(axis)
     object_base={o.name:np.asarray(o.matrix_world,float).copy() for o in carried}
+    local_body=np.asarray([v.co[:] for v in body.data.vertices],float).copy()
+    rim_node=None;rim_report=None
+    weld_node=None;old_weld=None;max_fist_surface=0.;max_outside_surface=0.;weld_rows=[]
+    if weld:
+        group=body.modifiers['504 static welded wrist'].node_group
+        nodes=[n for n in group.nodes if n.bl_idname=='GeometryNodeMergeByDistance']
+        if len(nodes)!=1:raise ValueError('CONNECTION521_WELD_GRAPH')
+        weld_node=nodes[0];old_weld=float(weld_node.inputs['Distance'].default_value)
+        if abs(old_weld-1e-5)>1e-10:raise ValueError('CONNECTION521_WELD_SOURCE_VALUE')
+        if not rim:weld_node.inputs['Distance'].default_value=3e-5
     local_hand=np.asarray([v.co[:] for v in hand.data.vertices],float).copy();local_bridge=np.asarray([v.co[:] for v in bridge.data.vertices],float).copy()
     hand_normal_attr=hand.data.attributes.get('505 premerge tangent reference')
     bridge_normal_attr=bridge.data.attributes.get('505 premerge tangent reference')
@@ -115,6 +125,8 @@ def carry(bpy,out,loader,valid_window=False):
         for ob in carried:
             ob.rotation_mode='QUATERNION';ob.matrix_world=Matrix((deltas[f]@object_base[ob.name]).tolist())
             for prop in ['location','rotation_quaternion','scale']:ob.keyframe_insert(data_path=prop,frame=f,group='519rigid accepted grip carry')
+    if rim:rim_node,rim_report=proximal_rim_weld521(bpy,body,bridge,scene,out)
+    boundary_details=[]
     rows=[];max_hand=0.;max_contact=0.;max_outside=0.;max_pose=0.;loops0=None;anchor_count=None
     for f in frames:
         scene.frame_set(f);bpy.context.view_layer.update();D=deltas[f]
@@ -125,23 +137,160 @@ def carry(bpy,out,loader,valid_window=False):
             if n in ARM or (n.endswith('.L') and n.startswith(('finger','metacarpal'))):continue
             max_outside=max(max_outside,float(np.max(abs(np.asarray(rig.matrix_world@rig.pose.bones[n].matrix)-np.asarray(m)))))
         for n in ARM:max_pose=max(max_pose,float(np.max(abs(np.asarray(rig.pose.bones[n].matrix)-np.asarray(desired[f][n])))))
+        if rim:
+            identity=prejoin_index521(bpy,body)
+            if identity['topology']!=rim_report['topology_digest'] or identity['uv']!=rim_report['uv_digest']:raise ValueError('CONNECTION521_PREJOIN_IDENTITY_DRIFT')
         ev=body.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh()
         try:
             q=np.asarray([ev.matrix_world@v.co for v in me.vertices]);counts=np.zeros(len(me.edges),int);indices=np.asarray([l.edge_index for l in me.loops],int);np.add.at(counts,indices,1);edges=np.asarray([e.vertices[:] for e in me.edges],int)[counts==1];wr=D@np.r_[W,1.];local=np.linalg.norm(q-wr[:3],axis=1)<.07
             holes=int(np.count_nonzero(np.all(local[edges],axis=1)))
+            corrected_q=q.copy() if weld else None
+            if diagnostic and f in {276,299,300}:
+                chosen=edges[np.all(local[edges],axis=1)]
+                vids=np.unique(chosen);cloud=q[vids]
+                nearest={}
+                for ob in [hand,bridge]:
+                    donor=points(ob)
+                    dist=np.linalg.norm(cloud[:,None,:]-donor[None,:,:],axis=2) if len(cloud) else np.empty((0,len(donor)))
+                    nearest[ob.name]=dist.min(axis=1).tolist() if len(cloud) else []
+                groups={g.index:g.name for g in body.vertex_groups}
+                weights=[sorted([(groups.get(g.group,'unknown'),float(g.weight)) for g in me.vertices[int(i)].groups],key=lambda x:-x[1])[:4] for i in vids]
+                boundary_details.append(dict(frame=f,local_vertex_indices=vids.tolist(),world_points=cloud.tolist(),edges=chosen.tolist(),nearest_donor_m=nearest,evaluated_vertex_groups=weights,wrist_world=wr[:3].tolist(),hand_center=points(hand).mean(axis=0).tolist()))
             rows.append(dict(frame=f,vertices=len(me.vertices),local_open_edges=holes,hand_local_error_m=err,shaft_matrix_error=contact,angle_degrees=float(6*np.sin((f-276)*np.pi/24))))
         finally:ev.to_mesh_clear()
+        if weld:
+            from mathutils import Vector
+            from mathutils.kdtree import KDTree
+            # Exact same-pose source-distance counterfactual, not different indices.
+            if rim:rim_node.mute=True
+            else:weld_node.inputs['Distance'].default_value=old_weld
+            bpy.context.view_layer.update()
+            ev0=body.evaluated_get(bpy.context.evaluated_depsgraph_get());me0=ev0.to_mesh()
+            try:original_q=np.asarray([ev0.matrix_world@v.co for v in me0.vertices])
+            finally:ev0.to_mesh_clear()
+            if rim:rim_node.mute=False
+            else:weld_node.inputs['Distance'].default_value=3e-5
+            bpy.context.view_layer.update()
+            trees=[]
+            for cloud in [corrected_q,original_q]:
+                tree=KDTree(len(cloud))
+                for i,p in enumerate(cloud):tree.insert(Vector(p),i)
+                tree.balance();trees.append(tree)
+            fist_error=max(trees[0].find(Vector(p))[2] for p in actual)
+            outside=0.
+            for cloud,tree in [(original_q,trees[0]),(corrected_q,trees[1])]:
+                protected=cloud[np.linalg.norm(cloud-wr[:3],axis=1)>.12]
+                outside=max(outside,max((tree.find(Vector(p))[2] for p in protected),default=0.))
+            max_fist_surface=max(max_fist_surface,fist_error);max_outside_surface=max(max_outside_surface,outside)
+            weld_rows.append(dict(frame=f,original_vertices=len(original_q),corrected_vertices=len(corrected_q),final_fist_surface_error_m=fist_error,outside_wrist_surface_error_m=outside))
     scene.frame_set(276);bpy.context.view_layer.update()
     source_form=float(np.max(abs(points(hand)-(np.c_[local_hand,np.ones(len(local_hand))]@object_base[hand.name].T)[:,:3])))
     report=dict(source=ctx['source'],frames=list(frames),rows=rows,accepted_hand_local_error_m=max_hand,shaft_relative_contact_error=max_contact,other_bone_world_error=max_outside,authored_bone_pose_error=max_pose,anchor_hand_world_error_m=source_form,
         hand_source_data_unchanged=np.array_equal(local_hand,np.asarray([v.co[:] for v in hand.data.vertices],float)),bridge_source_data_unchanged=np.array_equal(local_bridge,np.asarray([v.co[:] for v in bridge.data.vertices],float)),
         flag='NOT_QUALIFIED after pole input change; proof views exclude flag, no whole performance adoption.',
         boundaries=f'Disposable{frames[0]}..{frames[-1]}connection test only; not integrated drop/hoist or accepted full-arm choreography.',artistic_acceptance=False)
+    report.update(body_source_data_unchanged=np.array_equal(local_body,np.asarray([v.co[:] for v in body.data.vertices],float)),weld_correction=dict(applied=weld,proximal_rim_only=rim,rim_selection=rim_report,original_local_distance=old_weld,corrected_local_distance=3e-5 if weld else None,max_final_fist_surface_error_m=max_fist_surface,max_outside_wrist_surface_error_m=max_outside_surface,rows=weld_rows))
     (out/'connection519-carry.json').write_text(json.dumps(report,indent=2)+'\n')
-    if max_hand>1e-5 or max_contact>1e-5 or max_outside>1e-5 or max_pose>1e-5 or source_form>1e-5 or not report['hand_source_data_unchanged'] or max(r['local_open_edges'] for r in rows)>0:
-        raise ValueError('CONNECTION519_CARRY_GUARD '+str((max_hand,max_contact,max_outside,max_pose,source_form,max(r['local_open_edges'] for r in rows))))
+    protected_fail=max_hand>1e-5 or max_contact>1e-5 or max_outside>1e-5 or max_pose>1e-5 or source_form>1e-5 or not report['hand_source_data_unchanged'] or not report['bridge_source_data_unchanged'] or not report['body_source_data_unchanged'] or max_fist_surface>1e-5 or max_outside_surface>1e-5
+    if diagnostic:
+        if protected_fail:raise ValueError('CONNECTION521_PROTECTED_DOMAIN_FAILURE')
+        report.update(diagnostic_only=True,boundary_details=boundary_details,guard_passed=False,verified_motion=False)
+        (out/'connection521-diagnostic.json').write_text(json.dumps(report,indent=2)+'\n')
+        rig['connection521_diagnostic_only']='failed-boundary521-276:300'
+        rig['connection520_anchor_hand_center']=points(hand).mean(axis=0).tolist()
+        return dict(report='connection521-diagnostic.json',diagnostic_only=True)
+    if protected_fail or max(r['local_open_edges'] for r in rows)>0:
+        raise ValueError('CONNECTION519_CARRY_GUARD '+str(dict(hand=max_hand,contact=max_contact,outside_bones=max_outside,pose=max_pose,anchor=source_form,open_edges=max(r['local_open_edges'] for r in rows),final_fist_surface=max_fist_surface,outside_surface=max_outside_surface)))
     # Keep the old source-only marker. Add a restricted proof-window permission,
     # earned only after all actual-frame guards, never production/finish authority.
     rig['connection519_verified_window']=VALID_MARKER520 if valid_window else MOVING_MARKER
     if valid_window:rig['connection520_anchor_hand_center']=points(hand).mean(axis=0).tolist()
     return dict(report='connection519-carry.json')
+
+
+def close_points521(points,cloud,limit=2e-5):
+    """Exact small rim neighborhood, never a broad wrist/finger radius."""
+    points=np.asarray(points,float);cloud=np.asarray(cloud,float)
+    if points.ndim!=2 or cloud.ndim!=2 or points.shape[1]!=3 or cloud.shape[1]!=3 or not len(cloud):raise ValueError('CONNECTION521_RIM_POINTS')
+    return np.min(np.linalg.norm(points[:,None,:]-cloud[None,:,:],axis=2),axis=1)<=limit
+
+def proximal_rim_weld521(bpy,body,bridge,scene,out):
+    from pathlib import Path
+    root=Path(__file__).resolve().parents[4]
+    path=root/'.runtime/factory-native/grip521-c567-diagnoseConnection/connection521-diagnostic.json'
+    if hashlib.sha256(path.read_bytes()).hexdigest()!='b790d889b5d92053584d54f51990747ac694bab8b4d1a1f58917c68ff76d8219':raise ValueError('CONNECTION521_RIM_EVIDENCE_CHANGED')
+    recorded=json.loads(path.read_text());cloud=np.asarray(next(r for r in recorded['boundary_details'] if r['frame']==300)['world_points'],float)
+    if len(cloud)!=45:raise ValueError('CONNECTION521_RIM_EVIDENCE_SIZE')
+    scene.frame_set(300);bpy.context.view_layer.update()
+    pre=prejoin_index521(bpy,body);base=pre['points'];selected=close_points521(base,cloud);indices=np.flatnonzero(selected)
+    bp=points(bridge);bridge_mask=close_points521(bp,cloud);counts=[len(indices),int(bridge_mask.sum())]
+    report=dict(frame=300,raw_body_vertices=len(body.data.vertices),prejoin_vertices=len(base),matched_prejoin_vertices=counts[0],matched_bridge_vertices=counts[1],topology_digest=pre['topology'],uv_digest=pre['uv'],modifiers=[dict(name=m.name,type=m.type) for m in body.modifiers])
+    (out/'connection521-rim-map.json').write_text(json.dumps(report,indent=2)+'\n')
+    if not all(10<=n<=128 for n in counts):raise ValueError('CONNECTION521_RIM_SELECTION '+str(counts))
+    mates=np.linalg.norm(base[selected][:,None,:]-bp[bridge_mask][None,:,:],axis=2)
+    mate_error=float(max(mates.min(axis=0).max(),mates.min(axis=1).max()))
+    if mate_error>2e-5:raise ValueError('CONNECTION521_UNPAIRED_RIM')
+    attr_name='connection521_proximal_rim'
+    if bridge.data.attributes.get(attr_name):raise ValueError('CONNECTION521_RIM_ATTRIBUTE_ALREADY_EXISTS')
+    attr=bridge.data.attributes.new(attr_name,'BOOLEAN','POINT');attr.data.foreach_set('value',bridge_mask.tolist());bridge.data.update()
+    group=body.modifiers['504 static welded wrist'].node_group
+    join=next(n for n in group.nodes if n.bl_idname=='GeometryNodeJoinGeometry')
+    body_links=[l for l in group.links if l.from_node.bl_idname=='NodeGroupInput' and l.to_node==join and l.from_socket.type=='GEOMETRY']
+    if len(body_links)!=1:raise ValueError('CONNECTION521_PREJOIN_INPUT_GRAPH')
+    body_source=body_links[0].from_socket;body_dest=body_links[0].to_socket
+    store=group.nodes.new('GeometryNodeStoreNamedAttribute');store.data_type='BOOLEAN';store.domain='POINT';store.inputs['Name'].default_value=attr_name
+    group.links.remove(body_links[0]);group.links.new(body_source,store.inputs['Geometry']);group.links.new(store.outputs['Geometry'],body_dest)
+    index=group.nodes.new('GeometryNodeInputIndex');field=None
+    for i in indices:
+        cmp=group.nodes.new('ShaderNodeMath');cmp.operation='COMPARE';cmp.inputs[1].default_value=int(i);cmp.inputs[2].default_value=.1;group.links.new(index.outputs['Index'],cmp.inputs[0])
+        if field is None:field=cmp.outputs[0]
+        else:
+            union=group.nodes.new('ShaderNodeMath');union.operation='MAXIMUM';group.links.new(field,union.inputs[0]);group.links.new(cmp.outputs[0],union.inputs[1]);field=union.outputs[0]
+    group.links.new(field,next(x for x in store.inputs if x.name=='Value' and x.type=='BOOLEAN'))
+    output=next(n for n in group.nodes if n.bl_idname=='NodeGroupOutput' and n.is_active_output)
+    links=[l for l in group.links if l.to_socket==output.inputs['Geometry']];sources=[l.from_socket for l in links]
+    if len(sources)!=1:raise ValueError('CONNECTION521_TAG_PROOF_OUTPUT')
+    for link in links:group.links.remove(link)
+    test_link=group.links.new(store.outputs['Geometry'],output.inputs['Geometry'])
+    try:
+        bpy.context.view_layer.update();ev=body.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh(preserve_all_data_layers=True,depsgraph=bpy.context.evaluated_depsgraph_get())
+        try:
+            tag=me.attributes.get(attr_name)
+            if not tag:raise ValueError('CONNECTION521_TAG_NOT_PROPAGATED')
+            mask=np.asarray([v.value for v in tag.data],bool);q=np.asarray([ev.matrix_world@v.co for v in me.vertices])
+            if len(q)!=len(base) or not np.array_equal(np.flatnonzero(mask),indices):raise ValueError('CONNECTION521_RIM_TAG_PROPAGATION')
+            tag_error=float(np.max(abs(q[mask]-base[selected])))
+            if tag_error>1e-6:raise ValueError('CONNECTION521_RIM_TAG_POSITION')
+        finally:ev.to_mesh_clear()
+    finally:
+        group.links.remove(test_link)
+        for source in sources:group.links.new(source,output.inputs['Geometry'])
+        bpy.context.view_layer.update()
+    old=next(n for n in group.nodes if n.bl_idname=='GeometryNodeMergeByDistance');links=[l for l in group.links if l.from_socket==old.outputs['Geometry']];dest=[l.to_socket for l in links]
+    if not 1<=len(dest)<=4:raise ValueError('CONNECTION521_WELD_OUTPUT_GRAPH')
+    node=group.nodes.new('GeometryNodeMergeByDistance');node.name='521 proximal rim only';node.inputs['Distance'].default_value=3e-5
+    field=group.nodes.new('GeometryNodeInputNamedAttribute');field.data_type='BOOLEAN';field.inputs['Name'].default_value=attr_name
+    for link in links:group.links.remove(link)
+    group.links.new(old.outputs['Geometry'],node.inputs['Geometry']);group.links.new(field.outputs['Attribute'],node.inputs['Selection'])
+    for socket in dest:group.links.new(node.outputs['Geometry'],socket)
+    bpy.context.view_layer.update()
+    report.update(selected_prejoin_indices=indices.tolist(),maximum_mate_error_m=mate_error,tag_position_error_m=tag_error,hand_attributes_modified=False,raw_body_attributes_modified=False,original_weld_distance=float(old.inputs['Distance'].default_value),method='Second merge on evaluated prejoin body/bridge rim; topology/UV verified every frame, original broad weld unchanged.')
+    (out/'connection521-rim-map.json').write_text(json.dumps(report,indent=2)+'\n')
+    return node,report
+
+def prejoin_index521(bpy,body):
+    """Stable evaluated input after masks/subdivision, before all joins."""
+    states=[(m,m.show_viewport) for m in body.modifiers];index=next(i for i,m in enumerate(body.modifiers) if m.name=='504 static welded wrist')
+    try:
+        for i,(m,_) in enumerate(states):
+            if i>=index:m.show_viewport=False
+        bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get();ev=body.evaluated_get(dg);me=ev.to_mesh(preserve_all_data_layers=True,depsgraph=dg)
+        try:
+            if not 1<len(me.vertices)<1_000_000 or not me.uv_layers.active:raise ValueError('CONNECTION521_PREJOIN_IDENTITY')
+            topology=hashlib.sha256(np.asarray([len(me.vertices)],dtype='<i4').tobytes()+np.asarray([e.vertices[:] for e in me.edges],dtype='<i4').tobytes()+np.asarray([l.vertex_index for l in me.loops],dtype='<i4').tobytes()).hexdigest()
+            uv=hashlib.sha256(np.asarray([x.uv[:] for x in me.uv_layers.active.data],dtype='<f4').tobytes()).hexdigest()
+            return dict(points=np.asarray([ev.matrix_world@v.co for v in me.vertices]),topology=topology,uv=uv)
+        finally:ev.to_mesh_clear()
+    finally:
+        for m,v in states:m.show_viewport=v
+        bpy.context.view_layer.update()
