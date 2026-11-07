@@ -240,6 +240,13 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
             need(op['class']=='control' and not op['requires'],'FIELD475_READONLY_FIRST')
         else:
             need(op['class']=='integration' and set(op['requires'])=={'target_form'},'FIELD475_ACTUAL_FORM_REQUIRED')
+    elif kinds == {'mounted_connection519'}:
+        if recipe['edits'][0]['phase']=='inspect':
+            need(op['class']=='control' and not op['requires'] and op['produces']==['transport'],
+                 'CONNECTION519_INSPECTION_ONLY')
+        else:
+            need(op['class']=='binding' and op['requires']==['target_form'] and op['produces']==['transport'],
+                 'CONNECTION519_EXACT_STATIC_FORM_BEFORE_BINDING')
     elif kinds == {'mounted_grip_fk482'} and recipe['edits'][0]['phase'] in {'diagnose501','verify501','anatomy502','source502'}:
         need(state['brief'].get('outcome_review463'), 'GRIP501_OUTCOME_REQUIRED')
         need(op['class']=='control' and not op['requires'] and op['produces']==['transport'], 'GRIP501_DIAGNOSTIC_TRANSPORT_ONLY')

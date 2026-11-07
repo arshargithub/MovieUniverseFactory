@@ -598,6 +598,12 @@ def validate_plan(con, state, brief, root=None):
         need(review['next_operation_binding']==d['operations'][0], 'SCOPE_DECISION_NOT_APPLIED')
         need(review['diagnostic']==d['scope'], 'SCOPE_DIAGNOSIS_NOT_APPLIED')
     for p in d.get('input_proofs',[]):
+        if p.get('director_acceptance519'):
+            from . import director_acceptance519
+            director_acceptance519.validate(root,p)
+            need(set(p['consumer_steps']) <= {o['id'] for o in d['operations']},
+                 'INPUT_PROOF_CONSUMER_BINDING')
+            continue
         need(p.get('id') in s['proofs'], 'UNKNOWN_INPUT_PROOF')
         proof=s['proofs'][p['id']]
         need(proof['valid'] and proof['conditions']==p.get('conditions') and
