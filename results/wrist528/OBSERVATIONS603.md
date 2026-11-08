@@ -1,0 +1,7 @@
+#603source readback: diagnostic success, anatomical readiness not tested
+
+Actual read-only inspection returned from exact source600. Hand has62087vertices and501vertex cut boundary. Boundary plane normal at296is88.56degreesfrom the forearm toward elbow, compared to36.46degreesat276carry and10.28at286. Cap centre is8.78mmfrom wrist bone; this is an actual donor-cap/forearm orientation issue, not a render texture artifact. No source hand vertex changed; source frame restored.
+
+Next causal experiment: bend only the proximal55mm wrist-heel region by a bounded smooth field toward the forearm, capped40degrees. Keep36042distal source vertices exactly fixed, all raw source coordinates, source motion and horse. Analytic/numeric Jacobian controls are engineering guards, not anatomy acceptance. Actual low wrist/palm/dorsal/shot views must reject pinching or altered finger/thumb form. Body/shaft boundary and chronological integration remain required.
+
+Generated supporting hand image was rejected as grip authority because thumb orientation differs. Original motion video remains action authority; accepted physical hand references and exact523source remain digit-form authority. Raw readback is investigative evidence only: a new unused math module was added after603execution, so no current-handler transport/artistic receipt is claimed for603. Do not consume it as a qualified native component. Its source-bound arrays may inform the explicit528unaccepted hypothesis.

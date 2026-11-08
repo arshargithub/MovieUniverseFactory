@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/wrist528/media617/reverse-clean.mp4",
+    "sha256": "c8d8d098163d1867254a8c9ac96c96d378c5abc30719d3ffb1a8a653df872e4a"
+  },
+  "frame_map": {
+    "path": "results/wrist528/media617/reverse-frame-map.json",
+    "sha256": "3f1c1234e1308bfa651ea4376cfef84f5be2101b57f0cb888c23750d8f5aefe4"
+  },
+  "candidate": {
+    "path": "results/wrist528/media617/reverse-review.mp4",
+    "sha256": "1ea178162b58893b73e53a71eaad3c867f23be21ed9e55e7dbe865dcfab23f13"
+  },
+  "clip_id": "Initial drop revealing views",
+  "revision": "c617 source616",
+  "status": "DIRECTOR REVIEW PENDING",
+  "fps": "24",
+  "frame_count": 26,
+  "picture_size": [
+    1280,
+    668
+  ],
+  "gutter_pixels": 136,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 25,
+      "offset": 276,
+      "source_id": ".runtime/factory-native/wrist528-c617-sourceRead/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PENDING",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged."
+}

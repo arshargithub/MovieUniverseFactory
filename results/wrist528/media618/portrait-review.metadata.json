@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/wrist528/media618/portrait-clean.mp4",
+    "sha256": "ffc6c6426534f9193ff1b6f39f217d661ec7088c8d6a9c41a7561c14c69bcd99"
+  },
+  "frame_map": {
+    "path": "results/wrist528/media618/portrait-frame-map.json",
+    "sha256": "c38ea35215198db85fbc8ed317c506927e7f235b508fdcc047b6df311ad6819f"
+  },
+  "candidate": {
+    "path": "results/wrist528/media618/portrait-review.mp4",
+    "sha256": "2977a6e16911cb6bb27e0e43fa9ea8bf6966888db8e11a981894afdc6b2833f8"
+  },
+  "clip_id": "Drop context",
+  "revision": "618/616",
+  "status": "PENDING",
+  "fps": "24",
+  "frame_count": 74,
+  "picture_size": [
+    720,
+    1280
+  ],
+  "gutter_pixels": 88,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 73,
+      "offset": 252,
+      "source_id": ".runtime/factory-native/wrist528-c618-qualityAfter/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "label_observation": "Actually decoded and inspected controls0/42/73at full portrait dimensions: title, clip index/time, native252/294/325,24fps and720x1280picture all visible without clipping. Other timing landmarks decoded as well; no motion/audio approval."
+}

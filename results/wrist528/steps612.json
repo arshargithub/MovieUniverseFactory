@@ -1,0 +1,67 @@
+[
+  {
+    "id": "inspectBoundary",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/boundary-recipe612.json",
+      "sha256": "879598d67b3d90d7c64d87ddd4ed7b59c8cfde07bea33a72caa96219d7fa18a4"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/wrist528-c611-wristAxis/scene.blend",
+      "sha256": "3b2f9ef3ab4df96bcb99c0cf3b426f535da5c7ea885abe27f5143f51e647a317"
+    },
+    "acceptance": "Exact14frame source611ownership readback plus matched and actual-camera275/276/301/302/303/312/324images. No native authoring or full-hoist acceptance. Identify actual owner-relative discontinuities, not camera cuts mistaken for pose jumps."
+  },
+  {
+    "id": "boundaryMatched",
+    "kind": "proof",
+    "depends_on": [
+      "inspectBoundary"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/boundaryMatched-recipe612.json",
+      "sha256": "f3a4590052fc4f99c1a971a63ded3f4c807d0e5633d98f19eb99f94e1d092c77"
+    },
+    "acceptance": "Read-only actual boundary evidence; no expanded pose/motion acceptance."
+  },
+  {
+    "id": "boundaryFilm",
+    "kind": "proof",
+    "depends_on": [
+      "inspectBoundary"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/boundaryFilm-recipe612.json",
+      "sha256": "0b8383ffd3200db449cd57712e164f3dabdaeeeb4a15a7e33a05c049716efd5c"
+    },
+    "acceptance": "Read-only actual boundary evidence; no expanded pose/motion acceptance."
+  }
+]

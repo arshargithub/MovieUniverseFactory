@@ -1,0 +1,296 @@
+{
+  "status": "AWAITING_DIRECTOR_WORK_PACKAGE",
+  "task": "sikh335-supporting-appearance",
+  "cycle": 619,
+  "candidate": {
+    "id": "wrist528-initial-drop616-review619",
+    "artifacts": {
+      "retained_native": {
+        "path": ".runtime/factory-native/wrist528-c616-boundaryOwner/scene.blend",
+        "sha256": "cf44bbac55ec47cde966b8ab66c6154788ba77ef363401ea4d6c0946a911afe7"
+      },
+      "read_only_native617": {
+        "path": ".runtime/factory-native/wrist528-c617-sourceRead/scene.blend",
+        "sha256": "ab1f4bffc861e45d7b2630196160878d5adf8b1e17108ad23036e491c7a06ccc"
+      },
+      "read_only_native618": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/scene.blend",
+        "sha256": "143a74f899cca42bf42d87d91d2a59e46a5a598b49299e6bb14874f7ed376876"
+      },
+      "read_only_native619": {
+        "path": ".runtime/factory-native/wrist528-c619-sourceRead/scene.blend",
+        "sha256": "094f3f2f89053d0e7b7b9aee0c8a7f14ace5704559bdc84e0e1a78283ac8a0c5"
+      },
+      "comparison": {
+        "path": "results/wrist528/media617/pair-review-v2.mp4",
+        "sha256": "de763dbad86ddd5a32ab4936ef0c6e64158a649c978f235ce9aacf7d3f891f81"
+      },
+      "revealing": {
+        "path": "results/wrist528/media617/reverse-review-v2.mp4",
+        "sha256": "e69eeac19f3203d95207c0c6a815de484e608102b96f2b998a5f93c406c860b9"
+      },
+      "context": {
+        "path": "results/wrist528/media618/portrait-review.mp4",
+        "sha256": "2977a6e16911cb6bb27e0e43fa9ea8bf6966888db8e11a981894afdc6b2833f8"
+      }
+    },
+    "scope": "Wrist/initial side drop276..301and real continuity handles; unaccepted read-only aliases explicitly included, not new artistic masters."
+  },
+  "internal_review528": {
+    "path": "results/wrist528/review619/internal-observations.json",
+    "sha256": "a80698beff650428c7f08c5843f9afddd51d94e6e7018489e806d73e5b29a292"
+  },
+  "clips": [
+    {
+      "path": "results/wrist528/media617/pair-review-v2.mp4",
+      "sha256": "de763dbad86ddd5a32ab4936ef0c6e64158a649c978f235ce9aacf7d3f891f81"
+    },
+    {
+      "path": "results/wrist528/media617/reverse-review-v2.mp4",
+      "sha256": "e69eeac19f3203d95207c0c6a815de484e608102b96f2b998a5f93c406c860b9"
+    },
+    {
+      "path": "results/wrist528/media618/portrait-review.mp4",
+      "sha256": "2977a6e16911cb6bb27e0e43fa9ea8bf6966888db8e11a981894afdc6b2833f8"
+    }
+  ],
+  "review_metadata": [
+    {
+      "path": "results/wrist528/media617/pair-review-v2.metadata.json",
+      "sha256": "c8d9788b48da3da4f25bd17ccbb11b07991325a7330e7171178f5efd3dbeb932"
+    },
+    {
+      "path": "results/wrist528/media617/reverse-review-v2.metadata.json",
+      "sha256": "1f986117c9ac9b219806b7bb89e7359815f90202e2f2ec5fe374ad97512a28c5"
+    },
+    {
+      "path": "results/wrist528/media618/portrait-review.metadata.json",
+      "sha256": "c99a57302522f09d6f005b124195d7cf5f7b61e645a2b85721317e3c10cf66e9"
+    }
+  ],
+  "open_visible_defects": [],
+  "pending_human_judgments": [
+    "Full-speed initial-drop fluidity and timing",
+    "Wrist/arm naturalness at chosen micro and intended framing",
+    "Director acceptance of this exact scoped candidate"
+  ],
+  "handoff527": {
+    "purpose": "candidate_review",
+    "comparisons": [
+      {
+        "id": "frame_alignment",
+        "status": "PASS",
+        "reference_observation": "Reference three-quarter upper body and steep side-held staff.",
+        "candidate_observation": "Matched whole-arm view presents the torso/shoulders in a comparable three-quarter gesture plane, with upright shaft beside the body. Original reference is mirrored only for handedness analysis. Actual portrait276/286is distant,294onwardis readable; detailed wrist conclusions rely on the complementary close views. No camera change or claim of exact3Dangle equivalence.",
+        "largest_mismatch": "Torso/arm widths differ; no exact3Dpose reconstruction claimed.",
+        "projection_limits": "Different body proportions/camera/source rates. Mirroring is analysis only. Distant portrait frames do not alone qualify wrist anatomy; matched/reverse/macro views complement them. Full-speed human judgment pending.",
+        "reference_images": [
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+            "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+            "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c619-exactReference/frame-0296.png",
+            "sha256": "f7c475464d867dcce5646f7e7d4c7e594370b3f350023387de602c13d3b497dd"
+          }
+        ]
+      },
+      {
+        "id": "mounted_support",
+        "status": "PASS",
+        "reference_observation": "Reference rider remains seated and supported while lowering staff.",
+        "candidate_observation": "All26matched/reverse frames retain seated pelvis and supported torso while the hand lowers. Actual portrait294..301shows the same seat/horse relationship; no seat slide, detached body or new torso stretch is visible. Guard616preserves horse/working skeleton. Later hoist support is not qualified.",
+        "largest_mismatch": "Different horse shape/phase; accepted horse is protected.",
+        "projection_limits": "Different body proportions/camera/source rates. Mirroring is analysis only. Distant portrait frames do not alone qualify wrist anatomy; matched/reverse/macro views complement them. Full-speed human judgment pending.",
+        "reference_images": [
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+            "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+            "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c619-exactReference/frame-0296.png",
+            "sha256": "f7c475464d867dcce5646f7e7d4c7e594370b3f350023387de602c13d3b497dd"
+          }
+        ]
+      },
+      {
+        "id": "directed_attention",
+        "status": "PASS",
+        "reference_observation": "Reference directs attention toward the person below, independent of analysis camera.",
+        "candidate_observation": "Head/face remain directed toward the lower motorcycle side rather than adopting the reference-analysis camera as an eye-contact target. Matched and reverse low poses show no inverted or extreme neck twist; retained527staging owns the world rider relationship. This is a directional staging observation, not exact gaze tracking or expressive performance acceptance.",
+        "largest_mismatch": "Exact eye-line cannot be solved from low-resolution reference alone.",
+        "projection_limits": "Different body proportions/camera/source rates. Mirroring is analysis only. Distant portrait frames do not alone qualify wrist anatomy; matched/reverse/macro views complement them. Full-speed human judgment pending.",
+        "reference_images": [
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+            "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+            "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c619-exactReference/frame-0296.png",
+            "sha256": "f7c475464d867dcce5646f7e7d4c7e594370b3f350023387de602c13d3b497dd"
+          }
+        ]
+      }
+    ],
+    "motion_comparisons": [
+      {
+        "id": "carry",
+        "status": "PASS",
+        "reference_observation": "A raised hand beside the shoulder and a steep projected forearm carry the upright spear; no forward shelf and no face obstruction.",
+        "candidate_observation": "Reference438..444carries the upright staff beside the shoulder with a steep forearm. Candidate276/279/281does so too, without the old horizontal forearm shelf, forward reach or shaft across the face. Thumb/fingers remain the protected closed clasp. Upper-arm/shoulder width differs from the reference; exact silhouette identity is not claimed.",
+        "largest_mismatch": "Full-speed fluidity remains pending; later hoist excluded.",
+        "projection_limits": "Different body proportions/camera/source rates. Mirroring is analysis only. Distant portrait frames do not alone qualify wrist anatomy; matched/reverse/macro views complement them. Full-speed human judgment pending.",
+        "reference_images": [
+          {
+            "path": "results/wrist528/media617/reference/ref-0438.png",
+            "sha256": "a25d47aa858bf2545dc29589e24269d8c94854b7ba63db2df71f9f9c74890bff"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c618-portrait1/frame-0276.png",
+            "sha256": "cae46cedaf79d25d600bac68503218d22ba0ce8c8b92632be0ba91ab4bd7a171"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c617-reverse0/frame.png",
+            "sha256": "1056525fccd9602e29a5a322740849fb7078d23c4ee6215426ba298b10ef7b49"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c619-exactReference/frame.png",
+            "sha256": "ef7fe9ef5d830772706bee67a34cd76702163fb56a36ae4301bc74715d481664"
+          }
+        ]
+      },
+      {
+        "id": "descent",
+        "status": "PASS",
+        "reference_observation": "The forearm supplies most of the lowering beside the torso; the elbow opens with a comparatively quiet upper arm, without a forward reach, fixed elbow or extreme wrist fold.",
+        "candidate_observation": "Reference447..456lowers the spear beside the torso primarily by opening the elbow, with comparatively quiet upper arm. Candidate282/286/290/294and all intervening frames show that side lowering rather than a whole-arm forward push. The forearm changes angle; the elbow is not held at a fixed90degrees. Complementary wrist views show a connected support transition without the old sharp hook. Full-speed fluidity remains Director-pending.",
+        "largest_mismatch": "Full-speed fluidity remains pending; later hoist excluded.",
+        "projection_limits": "Different body proportions/camera/source rates. Mirroring is analysis only. Distant portrait frames do not alone qualify wrist anatomy; matched/reverse/macro views complement them. Full-speed human judgment pending.",
+        "reference_images": [
+          {
+            "path": "results/wrist528/media617/reference/ref-0450.png",
+            "sha256": "ad496ca99bb57cb6daf36cb087c298d28dd395c8516a36f7a5465b72f62aa02d"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0286.png",
+            "sha256": "ff9acc794ee0f2a3095ce6a771b62aa741ca8e2195abb67ff975bc7b9c709739"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c617-reverse0/frame-0286.png",
+            "sha256": "07350f5c7a862cde15c11b09351084e2059e6684c34e6dfd882e5bb7070ff5ac"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c619-exactReference/frame-0286.png",
+            "sha256": "5b98429c7f9fd0ca5dfe5c06b166ea4c3a23ad2ac43dbb78d8ed04e0c92b3960"
+          }
+        ]
+      },
+      {
+        "id": "plant",
+        "status": "PASS",
+        "reference_observation": "A low, nearly extended spear arm places the fist beside/below the hip at the ground tap, with a natural wrist; ground clearance, an upright shaft or sealed fingers cannot substitute for the opened arm.",
+        "candidate_observation": "Reference462/465places the hand low beside the hip with a substantially opened spear arm. Candidate296/297/300places the fist beside the hip with the elbow opened and an upright staff at the ground anchor. Matched/reverse and high-palmar/dorsal controls show no open cuff gap or extreme wrist kink. Horse action is the separately accepted protected performance; exact horse phase equivalence is not claimed.",
+        "largest_mismatch": "Full-speed fluidity remains pending; later hoist excluded.",
+        "projection_limits": "Different body proportions/camera/source rates. Mirroring is analysis only. Distant portrait frames do not alone qualify wrist anatomy; matched/reverse/macro views complement them. Full-speed human judgment pending.",
+        "reference_images": [
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+            "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+            "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c619-exactReference/frame-0296.png",
+            "sha256": "f7c475464d867dcce5646f7e7d4c7e594370b3f350023387de602c13d3b497dd"
+          }
+        ]
+      },
+      {
+        "id": "exit",
+        "status": "PASS",
+        "reference_observation": "The actual300to301handoff retains the staged body/rein support and a connected source-exact fist, with the planted hand/prop world pose held; no disappearance or snap before the separate hoist.",
+        "candidate_observation": "Actual300/301and neighboring302/303retain the planted fist/shaft and joined sleeve. The previous large axial sleeve flip and immediate torso/hand pop are absent. Raw accepted fingers are unchanged;301roll correction retains planted wrist position. This closes the initial-drop boundary only, not the separate diagonal later hoist.",
+        "largest_mismatch": "Full-speed fluidity remains pending; later hoist excluded.",
+        "projection_limits": "Different body proportions/camera/source rates. Mirroring is analysis only. Distant portrait frames do not alone qualify wrist anatomy; matched/reverse/macro views complement them. Full-speed human judgment pending.",
+        "reference_images": [
+          {
+            "path": "results/wrist528/media617/reference/ref-0469.png",
+            "sha256": "63007c919e64f4d5ea94962d9d97f47973cdf0ae79bff16001ca89a0577cc477"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c618-portrait3/frame-0301.png",
+            "sha256": "3d77f4e542136277eada902c7dc3a9c933e33a0fef60bb448271cb4ad0c7b1a9"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0301.png",
+            "sha256": "6a37f35da50cec6902789c82cfdb805a8453529f0346fec6ed423ee33a0df802"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c619-exactReference/frame-0301.png",
+            "sha256": "306158e52ae01351a473d37a9d939ed1c11d3b4681f751bf6ce8863565b1d1c7"
+          }
+        ]
+      }
+    ]
+  },
+  "artistic_acceptance": false,
+  "production_acceptance": false
+}

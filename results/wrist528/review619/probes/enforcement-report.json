@@ -1,0 +1,40 @@
+{
+  "actual_positive": "PENDING_DIRECTOR_QUEUE_ADMITTED",
+  "negative_probes": [
+    {
+      "case": "known_defect",
+      "blocked": true,
+      "error": "STANDING528_QUEUE_NOT_ACCEPTANCE"
+    },
+    {
+      "case": "missing_revealing",
+      "blocked": true,
+      "error": "STANDING528_QUEUE_MISSING_REVEALING"
+    },
+    {
+      "case": "missing_closure",
+      "blocked": true,
+      "error": "STANDING528_QUEUE_DEFECT_CLOSURE"
+    },
+    {
+      "case": "fake_acceptance",
+      "blocked": true,
+      "error": "STANDING528_QUEUE_NOT_ACCEPTANCE"
+    },
+    {
+      "case": "stale_contract",
+      "blocked": true,
+      "error": "STANDING528_QUEUE_CURRENT_SCOPE"
+    },
+    {
+      "case": "missing_native_profile",
+      "blocked": true,
+      "error": "STANDING528_QUEUE_NATIVE_COVERAGE"
+    }
+  ],
+  "source_queue": {
+    "path": "results/wrist528/review619/internal-observations.json",
+    "sha256": "a80698beff650428c7f08c5843f9afddd51d94e6e7018489e806d73e5b29a292"
+  },
+  "limits": "Actual bound package with deliberately mutated declarations. Tests deterministic evidence/authority enforcement only, not actual defect perception or reviewer accuracy. No native edits, art receipt, model call or acceptance."
+}

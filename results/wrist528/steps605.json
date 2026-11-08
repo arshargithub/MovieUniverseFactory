@@ -1,0 +1,130 @@
+[
+  {
+    "id": "wristCurve",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/curve-recipe605.json",
+      "sha256": "c90b58900d43cf97ec192f387927d74c4e6825ca6d172557685e85ccd24e24a1"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/staging527-c600-stageBody/scene.blend",
+      "sha256": "206b3f0aa2cc46d618b36f91c4506b50e834974b9e8c183fed5c0facf4d89c3f"
+    },
+    "acceptance": "296dorsal/palmar/reverse/film first, then276/291/301revealing controls. Reject pinched wrist, changed digits/contact, seam or collateral body/horse change. All26native source/frozen-region checks precede actual image review; no anatomy PASS from numerical closure."
+  },
+  {
+    "id": "dorsal",
+    "kind": "proof",
+    "depends_on": [
+      "wristCurve"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/dorsal-recipe605.json",
+      "sha256": "d11aabd492a509ce0523a4e7deb2b91331cf9e8056b157d7990dd785b7070e21"
+    },
+    "acceptance": "Actual intended/revealing images, no pose/art qualification."
+  },
+  {
+    "id": "palm",
+    "kind": "proof",
+    "depends_on": [
+      "wristCurve"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/palm-recipe605.json",
+      "sha256": "686f1e88ee49c854f6bac017aa2e55b1b090e05b0235f75ed4d0b03be4e2b164"
+    },
+    "acceptance": "Actual intended/revealing images, no pose/art qualification."
+  },
+  {
+    "id": "reverse",
+    "kind": "proof",
+    "depends_on": [
+      "wristCurve"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/reverse-recipe605.json",
+      "sha256": "c74e935a237f47d201254f98494f2a153fae31d69ebdba7eaa92f72dab73081f"
+    },
+    "acceptance": "Actual intended/revealing images, no pose/art qualification."
+  },
+  {
+    "id": "matched",
+    "kind": "proof",
+    "depends_on": [
+      "wristCurve"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/matched-recipe605.json",
+      "sha256": "4c94cfd1f80d6819b436c95902d794d26219b5b06f2584ddbdf5d66c32dda6be"
+    },
+    "acceptance": "Actual intended/revealing images, no pose/art qualification."
+  },
+  {
+    "id": "film",
+    "kind": "proof",
+    "depends_on": [
+      "wristCurve"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/film-recipe605.json",
+      "sha256": "ebfbad57d9f00e8732589bf1d5ce04f38506cb6c607cd4701beb705261b08d03"
+    },
+    "acceptance": "Actual intended/revealing images, no pose/art qualification."
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "id": "qualityAfter",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/c618-qualification/inspect-quality.json",
+      "sha256": "792e3e84a57bf06bae64d05fcc1e76516fd9430b0a593cb6bf5bd40c4c433e07"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/wrist528-c617-sourceRead/scene.blend",
+      "sha256": "ab1f4bffc861e45d7b2630196160878d5adf8b1e17108ad23036e491c7a06ccc"
+    },
+    "acceptance": "Actual source-tagged before/current geometry, actor pose and attachment rows, canonical horse snapshots; verify all5mapped entities and immutable source. Actual portrait film frames with the existing route, plus current617macro/reference evidence. No generic/empty change dictionaries, no art or motion promotion."
+  },
+  {
+    "id": "qualityBefore",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/c618-qualification/inspect-quality.json",
+      "sha256": "792e3e84a57bf06bae64d05fcc1e76516fd9430b0a593cb6bf5bd40c4c433e07"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+      "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+    },
+    "acceptance": "Actual baseline readback only, no asset promotion."
+  },
+  {
+    "id": "portrait0",
+    "kind": "proof",
+    "depends_on": [
+      "qualityAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/c618-qualification/portrait0-recipe.json",
+      "sha256": "6e1ebdc4fdd9284fd2ddab129312b68965de447acf3803f2ad485775c3a21c55"
+    },
+    "acceptance": "Actual portrait-camera context, no new edit or art qualification."
+  },
+  {
+    "id": "portrait1",
+    "kind": "proof",
+    "depends_on": [
+      "qualityAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/c618-qualification/portrait1-recipe.json",
+      "sha256": "e8fc910f0a6ba34624db4a4a593b1c14e31cc1d4caec1b14082d5a764db7c6a7"
+    },
+    "acceptance": "Actual portrait-camera context, no new edit or art qualification."
+  },
+  {
+    "id": "portrait2",
+    "kind": "proof",
+    "depends_on": [
+      "qualityAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/c618-qualification/portrait2-recipe.json",
+      "sha256": "5963873389d10ee291afe1230bf4499f56f804e554d7210efaa9abd0aeac1013"
+    },
+    "acceptance": "Actual portrait-camera context, no new edit or art qualification."
+  },
+  {
+    "id": "portrait3",
+    "kind": "proof",
+    "depends_on": [
+      "qualityAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/c618-qualification/portrait3-recipe.json",
+      "sha256": "f96adbdefb5414ae8d613eeba54ad491ab5780bd29f16166e6aaa80bea21d188"
+    },
+    "acceptance": "Actual portrait-camera context, no new edit or art qualification."
+  },
+  {
+    "id": "portrait4",
+    "kind": "proof",
+    "depends_on": [
+      "qualityAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/c618-qualification/portrait4-recipe.json",
+      "sha256": "e35218214c20677449e0f46b092a3a455f9da055f12c441393cbd8af1f347e02"
+    },
+    "acceptance": "Actual portrait-camera context, no new edit or art qualification."
+  }
+]

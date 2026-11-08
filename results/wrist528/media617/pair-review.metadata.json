@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/wrist528/media617/pair-clean.mp4",
+    "sha256": "d14781975dd20e34669a992e7de8e3815927df83c2f045ebf2fa30a0a5d817bb"
+  },
+  "frame_map": {
+    "path": "results/wrist528/media617/pair-frame-map.json",
+    "sha256": "d2889a29cae5abf7725e5545e9ab9e2f5a63b72deae292671a73d6bc78ad30d0"
+  },
+  "candidate": {
+    "path": "results/wrist528/media617/pair-review.mp4",
+    "sha256": "9864eeac717055b6ed0b4719cd1c1f7fce40c5295d8315cbe6007b20f1b8f133"
+  },
+  "clip_id": "Initial side drop and reference",
+  "revision": "c617 source616",
+  "status": "DIRECTOR REVIEW PENDING",
+  "fps": "24",
+  "frame_count": 26,
+  "picture_size": [
+    960,
+    534
+  ],
+  "gutter_pixels": 108,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 25,
+      "offset": 276,
+      "source_id": ".runtime/factory-native/wrist528-c617-sourceRead/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PENDING",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged."
+}

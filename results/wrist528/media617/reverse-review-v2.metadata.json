@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/wrist528/media617/reverse-clean.mp4",
+    "sha256": "c8d8d098163d1867254a8c9ac96c96d378c5abc30719d3ffb1a8a653df872e4a"
+  },
+  "frame_map": {
+    "path": "results/wrist528/media617/reverse-frame-map.json",
+    "sha256": "3f1c1234e1308bfa651ea4376cfef84f5be2101b57f0cb888c23750d8f5aefe4"
+  },
+  "candidate": {
+    "path": "results/wrist528/media617/reverse-review-v2.mp4",
+    "sha256": "e69eeac19f3203d95207c0c6a815de484e608102b96f2b998a5f93c406c860b9"
+  },
+  "clip_id": "Drop reverse",
+  "revision": "617/616",
+  "status": "PENDING",
+  "fps": "24",
+  "frame_count": 26,
+  "picture_size": [
+    1280,
+    668
+  ],
+  "gutter_pixels": 136,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 25,
+      "offset": 276,
+      "source_id": ".runtime/factory-native/wrist528-c617-sourceRead/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "visual_label_observation": "Actual decoded v2first frame inspected; complete short clip/revision/status, source frame, clip time and24fpsfields fit. Prior v1decoded middle/last checks verified frame map; no motion/anatomy acceptance."
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sourceRead",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/c619-exact-view-v2/source-read.json",
+      "sha256": "8d2601d781e9a22fbed93347e28aa13b0415ea0d8ddf08ad2aa957ecc7941ea0"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/wrist528-c617-sourceRead/scene.blend",
+      "sha256": "ab1f4bffc861e45d7b2630196160878d5adf8b1e17108ad23036e491c7a06ccc"
+    },
+    "acceptance": "Read-only save/reopen of617before exact views, no authoring or art proof."
+  },
+  {
+    "id": "exactReference",
+    "kind": "proof",
+    "depends_on": [
+      "sourceRead"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/c619-exact-view-v2/exact-reference-recipe.json",
+      "sha256": "48b5eeab470ebdc1eb0b7ce91a53c32504b50db0b382713dcde58c39d3b3d28f"
+    },
+    "acceptance": "Exact connection519_stage_reference276/279/281/282/286/290/294/296/297/300/301images with real native job/frame provenance. Pair with original video,617reverse/macro and618portrait delivery evidence. Actual schema/profile completion is not acceptance."
+  }
+]

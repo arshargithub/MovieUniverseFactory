@@ -1,0 +1,565 @@
+{
+  "task": "sikh335-supporting-appearance",
+  "cycle": 619,
+  "contract": "d0a24d9319a1d3811292456844ba43af1242597b999058752151cd90b6876e26",
+  "package": "wrist-initial-drop528",
+  "candidate": {
+    "id": "wrist528-initial-drop616-review619",
+    "artifacts": {
+      "retained_native": {
+        "path": ".runtime/factory-native/wrist528-c616-boundaryOwner/scene.blend",
+        "sha256": "cf44bbac55ec47cde966b8ab66c6154788ba77ef363401ea4d6c0946a911afe7"
+      },
+      "read_only_native617": {
+        "path": ".runtime/factory-native/wrist528-c617-sourceRead/scene.blend",
+        "sha256": "ab1f4bffc861e45d7b2630196160878d5adf8b1e17108ad23036e491c7a06ccc"
+      },
+      "read_only_native618": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/scene.blend",
+        "sha256": "143a74f899cca42bf42d87d91d2a59e46a5a598b49299e6bb14874f7ed376876"
+      },
+      "read_only_native619": {
+        "path": ".runtime/factory-native/wrist528-c619-sourceRead/scene.blend",
+        "sha256": "094f3f2f89053d0e7b7b9aee0c8a7f14ace5704559bdc84e0e1a78283ac8a0c5"
+      },
+      "comparison": {
+        "path": "results/wrist528/media617/pair-review-v2.mp4",
+        "sha256": "de763dbad86ddd5a32ab4936ef0c6e64158a649c978f235ce9aacf7d3f891f81"
+      },
+      "revealing": {
+        "path": "results/wrist528/media617/reverse-review-v2.mp4",
+        "sha256": "e69eeac19f3203d95207c0c6a815de484e608102b96f2b998a5f93c406c860b9"
+      },
+      "context": {
+        "path": "results/wrist528/media618/portrait-review.mp4",
+        "sha256": "2977a6e16911cb6bb27e0e43fa9ea8bf6966888db8e11a981894afdc6b2833f8"
+      }
+    },
+    "scope": "Wrist/initial side drop276..301and real continuity handles; unaccepted read-only aliases explicitly included, not new artistic masters."
+  },
+  "criteria": [
+    "leader",
+    "grasp_form475",
+    "preservation",
+    "ownership455",
+    "drop_clock527"
+  ],
+  "checks": [
+    {
+      "criterion": "leader",
+      "cell": "staging_projection",
+      "observation": "Matched whole-arm view presents the torso/shoulders in a comparable three-quarter gesture plane, with upright shaft beside the body. Original reference is mirrored only for handedness analysis. Actual portrait276/286is distant,294onwardis readable; detailed wrist conclusions rely on the complementary close views. No camera change or claim of exact3Dangle equivalence.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+        "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+        "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0463.png",
+        "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "leader",
+      "cell": "staging_support",
+      "observation": "All26matched/reverse frames retain seated pelvis and supported torso while the hand lowers. Actual portrait294..301shows the same seat/horse relationship; no seat slide, detached body or new torso stretch is visible. Guard616preserves horse/working skeleton. Later hoist support is not qualified.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+        "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+        "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0463.png",
+        "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "leader",
+      "cell": "staging_attention",
+      "observation": "Head/face remain directed toward the lower motorcycle side rather than adopting the reference-analysis camera as an eye-contact target. Matched and reverse low poses show no inverted or extreme neck twist; retained527staging owns the world rider relationship. This is a directional staging observation, not exact gaze tracking or expressive performance acceptance.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+        "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+        "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0463.png",
+        "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "leader",
+      "cell": "staging_envelope",
+      "observation": "Real275/276and300..303boundaries plus dense276..301show face artifacts, fist, wrist sleeve and pole staying joined. The hovering fist, detached beard/face and open sleeve in612are absent. Head/hand attachment continuation was tested through391; portrait context325still shows the connected hand during the excluded later hoist.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+        "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+        "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0463.png",
+        "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "leader",
+      "cell": "drop527_carry",
+      "observation": "Reference438..444carries the upright staff beside the shoulder with a steep forearm. Candidate276/279/281does so too, without the old horizontal forearm shelf, forward reach or shaft across the face. Thumb/fingers remain the protected closed clasp. Upper-arm/shoulder width differs from the reference; exact silhouette identity is not claimed.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait1/frame-0276.png",
+        "sha256": "cae46cedaf79d25d600bac68503218d22ba0ce8c8b92632be0ba91ab4bd7a171"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse0/frame.png",
+        "sha256": "1056525fccd9602e29a5a322740849fb7078d23c4ee6215426ba298b10ef7b49"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0438.png",
+        "sha256": "a25d47aa858bf2545dc29589e24269d8c94854b7ba63db2df71f9f9c74890bff"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "leader",
+      "cell": "drop527_descent",
+      "observation": "Reference447..456lowers the spear beside the torso primarily by opening the elbow, with comparatively quiet upper arm. Candidate282/286/290/294and all intervening frames show that side lowering rather than a whole-arm forward push. The forearm changes angle; the elbow is not held at a fixed90degrees. Complementary wrist views show a connected support transition without the old sharp hook. Full-speed fluidity remains Director-pending.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0286.png",
+        "sha256": "ff9acc794ee0f2a3095ce6a771b62aa741ca8e2195abb67ff975bc7b9c709739"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse0/frame-0286.png",
+        "sha256": "07350f5c7a862cde15c11b09351084e2059e6684c34e6dfd882e5bb7070ff5ac"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0450.png",
+        "sha256": "ad496ca99bb57cb6daf36cb087c298d28dd395c8516a36f7a5465b72f62aa02d"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "leader",
+      "cell": "drop527_plant",
+      "observation": "Reference462/465places the hand low beside the hip with a substantially opened spear arm. Candidate296/297/300places the fist beside the hip with the elbow opened and an upright staff at the ground anchor. Matched/reverse and high-palmar/dorsal controls show no open cuff gap or extreme wrist kink. Horse action is the separately accepted protected performance; exact horse phase equivalence is not claimed.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+        "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+        "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0463.png",
+        "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "leader",
+      "cell": "drop527_exit",
+      "observation": "Actual300/301and neighboring302/303retain the planted fist/shaft and joined sleeve. The previous large axial sleeve flip and immediate torso/hand pop are absent. Raw accepted fingers are unchanged;301roll correction retains planted wrist position. This closes the initial-drop boundary only, not the separate diagonal later hoist.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait3/frame-0301.png",
+        "sha256": "3d77f4e542136277eada902c7dc3a9c933e33a0fef60bb448271cb4ad0c7b1a9"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0301.png",
+        "sha256": "6a37f35da50cec6902789c82cfdb805a8453529f0346fec6ed423ee33a0df802"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0469.png",
+        "sha256": "63007c919e64f4d5ea94962d9d97f47973cdf0ae79bff16001ca89a0577cc477"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "leader",
+      "cell": "drop600_carry",
+      "observation": "Reference438..444carries the upright staff beside the shoulder with a steep forearm. Candidate276/279/281does so too, without the old horizontal forearm shelf, forward reach or shaft across the face. Thumb/fingers remain the protected closed clasp. Upper-arm/shoulder width differs from the reference; exact silhouette identity is not claimed.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait1/frame-0276.png",
+        "sha256": "cae46cedaf79d25d600bac68503218d22ba0ce8c8b92632be0ba91ab4bd7a171"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse0/frame.png",
+        "sha256": "1056525fccd9602e29a5a322740849fb7078d23c4ee6215426ba298b10ef7b49"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0438.png",
+        "sha256": "a25d47aa858bf2545dc29589e24269d8c94854b7ba63db2df71f9f9c74890bff"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "leader",
+      "cell": "drop600_descent",
+      "observation": "Reference447..456lowers the spear beside the torso primarily by opening the elbow, with comparatively quiet upper arm. Candidate282/286/290/294and all intervening frames show that side lowering rather than a whole-arm forward push. The forearm changes angle; the elbow is not held at a fixed90degrees. Complementary wrist views show a connected support transition without the old sharp hook. Full-speed fluidity remains Director-pending.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0286.png",
+        "sha256": "ff9acc794ee0f2a3095ce6a771b62aa741ca8e2195abb67ff975bc7b9c709739"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse0/frame-0286.png",
+        "sha256": "07350f5c7a862cde15c11b09351084e2059e6684c34e6dfd882e5bb7070ff5ac"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0450.png",
+        "sha256": "ad496ca99bb57cb6daf36cb087c298d28dd395c8516a36f7a5465b72f62aa02d"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "leader",
+      "cell": "drop600_plant",
+      "observation": "Reference462/465places the hand low beside the hip with a substantially opened spear arm. Candidate296/297/300places the fist beside the hip with the elbow opened and an upright staff at the ground anchor. Matched/reverse and high-palmar/dorsal controls show no open cuff gap or extreme wrist kink. Horse action is the separately accepted protected performance; exact horse phase equivalence is not claimed.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+        "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+        "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0463.png",
+        "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "leader",
+      "cell": "drop600_exit",
+      "observation": "Actual300/301and neighboring302/303retain the planted fist/shaft and joined sleeve. The previous large axial sleeve flip and immediate torso/hand pop are absent. Raw accepted fingers are unchanged;301roll correction retains planted wrist position. This closes the initial-drop boundary only, not the separate diagonal later hoist.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait3/frame-0301.png",
+        "sha256": "3d77f4e542136277eada902c7dc3a9c933e33a0fef60bb448271cb4ad0c7b1a9"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0301.png",
+        "sha256": "6a37f35da50cec6902789c82cfdb805a8453529f0346fec6ed423ee33a0df802"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0469.png",
+        "sha256": "63007c919e64f4d5ea94962d9d97f47973cdf0ae79bff16001ca89a0577cc477"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "grasp_form475",
+      "cell": "enclosure",
+      "observation": "Actual276/288/300palmar,dorsal,axial and medium views show the shaft inside a closed enclosing fist rather than loose fingers beside it. The hand and pole stay together throughout26frames;616enclosure guard is supplemental only. Axial near-plane clipping is a diagnostic camera limit, while medium and palmar controls show the continuous shaft.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+        "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-dorsal/frame-0300.png",
+        "sha256": "e827458343e3e5a74180157220480b392e23e96bd1a5bc0b2a1dfc306fd1701c"
+      },
+      "reference": {
+        "path": "results/grip481-joint/references/palmar-grasp-guidance.png",
+        "sha256": "47d1ef9b2adc7e1815b8ef708ec2c35f68e78521d4a13513572556e0eca5c961"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "grasp_form475",
+      "cell": "thumb",
+      "observation": "The protected accepted thumb rests across the closed fingers with a discernible thumb/index boundary in complementary palmar/dorsal views; it is neither inverted under the fingers nor newly fused. Source distal-coordinate/hand guards preserve the accepted local form. Existing skin texture flaws are not newly qualified.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+        "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-dorsal/frame-0300.png",
+        "sha256": "e827458343e3e5a74180157220480b392e23e96bd1a5bc0b2a1dfc306fd1701c"
+      },
+      "reference": {
+        "path": "results/grip481-joint/references/palmar-grasp-guidance.png",
+        "sha256": "47d1ef9b2adc7e1815b8ef708ec2c35f68e78521d4a13513572556e0eca5c961"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "grasp_form475",
+      "cell": "wrist",
+      "observation": "Low-pose dorsal300/301,high-palmar296,quarter301,axial300and medium300show a continuous palm-heel/forearm line within the cuff rather than600sharp hook/open sleeve. Before/current301camera difference is below1e-6in matrix components. Full301roll/entry/exit checks prevent a good static connector from qualifying a snapping assembly. Skin texture/palm surface remains the previously tolerated limitation.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+        "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-dorsal/frame-0300.png",
+        "sha256": "e827458343e3e5a74180157220480b392e23e96bd1a5bc0b2a1dfc306fd1701c"
+      },
+      "reference": {
+        "path": "results/grip481-joint/references/dorsal-grasp-guidance.png",
+        "sha256": "310598465e6770f7c197ceb8cae35da1af352043b7e744734b506863aa4a3849"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "preservation",
+      "cell": "scoped",
+      "observation": "Actual616guard verifies140frames: source hand basis, protected hand/working-pose window and horse remain preserved within its explicit numeric bounds. Actual571/617owner readbacks identify four changed mutable owners and unchanged frozenhorse276at existing worker precision. Numeric transport is not anatomy acceptance.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+        "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+        "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0463.png",
+        "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c616-boundaryOwner/ownership528.json",
+        "sha256": "91a7d115002fc38f233be492853cb3a37b24efaa54d10ed6083308c9822c4718"
+      }
+    },
+    {
+      "criterion": "ownership455",
+      "cell": "scoped",
+      "observation": "Hand, bridge, body, shaft and horse are actual read-back owners.617/618/619are no-authoring saved aliases of retained616, with job/native/frame provenance per image.616guard tests attachment/rig/enclosure interfaces; read-only source aliases confer no artistic prerequisite.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+        "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+        "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0463.png",
+        "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c616-boundaryOwner/ownership528.json",
+        "sha256": "91a7d115002fc38f233be492853cb3a37b24efaa54d10ed6083308c9822c4718"
+      }
+    },
+    {
+      "criterion": "drop_clock527",
+      "cell": "onset",
+      "observation": "Original video438..444establishes carry/release; native276..281starts the same side lowering. Comparison media uses actual30fpsreference and24fpsnative, without speed multipliers or endpoint holds. Onset frame coverage is verified; perceived timing/naturalness is pending human playback.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait1/frame-0281.png",
+        "sha256": "0f66f8353f158586afada4e5076571986d88fa6b64d64ffa08e9b93c50f740e1"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse0/frame-0281.png",
+        "sha256": "90341c8a4191dedecdff395c2f7b5c6cc66fb276269f13687905ff9169355eef"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0444.png",
+        "sha256": "6c01e0646189cb648270e50e467c0718e6b647992561ab0b983eeffff42367a2"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    },
+    {
+      "criterion": "drop_clock527",
+      "cell": "plant",
+      "observation": "Original video462..465and native296..300bound the low plant. Actual frame maps/timestamps preserve the declared clocks and neighboring301exit. This is scoped timing evidence, not an automated full-speed motion verdict.",
+      "mismatches": [],
+      "technical_status": "PASS",
+      "internal_observation": "NO_KNOWN_DEFECT",
+      "director_verdict": "NOT_RUN",
+      "intended": {
+        "path": ".runtime/factory-native/wrist528-c618-portrait2/frame-0296.png",
+        "sha256": "c0944c9aa24b2063baedfff8b8b0ecb224063afc32ab2ac11040609efbf06119"
+      },
+      "revealing": {
+        "path": ".runtime/factory-native/wrist528-c617-reverse1/frame-0296.png",
+        "sha256": "012d09ac28e1270f3a334c960f1cc1abbba21e623f59f9ec6fcc02633cfad46b"
+      },
+      "reference": {
+        "path": "results/wrist528/media617/reference/ref-0463.png",
+        "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+      },
+      "technical": {
+        "path": ".runtime/factory-native/wrist528-c618-qualityAfter/quality528.json",
+        "sha256": "6bbca14d3e290a87e7217e540eb0fa918b391c9909d1bfcc4cf48545214f0fe6"
+      }
+    }
+  ],
+  "closed_defects": [
+    "wrist600",
+    "owner_boundary612",
+    "entry_pose612",
+    "roll301",
+    "exit_pose612"
+  ],
+  "known_scoped_defects": [],
+  "deferred_parent_scope": [
+    "Later spear hoist/flag permission performance",
+    "Whole leader and crowd appearance/performance",
+    "Stand-in protagonist, environment, sound and full sequence approval"
+  ],
+  "artistic_approved": false,
+  "production_approved": false,
+  "director_judgment": "PENDING",
+  "contract_digest": "0348f1603ed3023790877267b7800f48e8556424902655ae638d1e80abbc169d",
+  "changes": {
+    "path": "results/wrist528/review619/changes.json",
+    "sha256": "725b1480df743f426ac4627b231ddf0cf07a83aa38110eb706eaa5debb81c29d"
+  },
+  "evidence_inventory": {
+    "path": "results/wrist528/review619/probes/missing_native_profile-inventory.json",
+    "sha256": "1d4e1624da875f7e48ffc9c3c5eb1a8d499402c0c501a928f7f9f5ff7a4714c2"
+  },
+  "technical_vetoes528": {
+    "ownership528.json": {
+      "native": {
+        "path": ".runtime/factory-native/wrist528-c616-boundaryOwner/scene.blend",
+        "sha256": "cf44bbac55ec47cde966b8ab66c6154788ba77ef363401ea4d6c0946a911afe7"
+      },
+      "binding": {
+        "path": ".runtime/factory-native/wrist528-c616-boundaryOwner/ownership528.json",
+        "sha256": "91a7d115002fc38f233be492853cb3a37b24efaa54d10ed6083308c9822c4718"
+      }
+    }
+  },
+  "observation_source": {
+    "path": "results/wrist528/OBSERVATIONS619.md",
+    "sha256": "e1c027b7e26be4bfa7543f5de07050898a3820fda19676e710fa03539abe6a2f"
+  }
+}

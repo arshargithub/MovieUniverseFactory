@@ -1,0 +1,67 @@
+[
+  {
+    "id": "boundaryOwner",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/curve-recipe615.json",
+      "sha256": "c6368debd6d07b0a3581f6e0771a2a66e0b4d138428d382c9c909169a96c6b02"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/wrist528-c611-wristAxis/scene.blend",
+      "sha256": "3b2f9ef3ab4df96bcb99c0cf3b426f535da5c7ea885abe27f5143f51e647a317"
+    },
+    "acceptance": "140frame native hand/enclosure/horse guard and exact276..300working poses;301planted wrist matrix unchanged. Inspect300/301/302/303and324/325matched/actual controls before dense drop. No new arm roll, open sleeve, hovering gear or abrupt body handoff."
+  },
+  {
+    "id": "boundaryMatched",
+    "kind": "proof",
+    "depends_on": [
+      "boundaryOwner"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/boundaryMatched-recipe615.json",
+      "sha256": "077d22faa23c9a44d6f2de48228218ae6b389993bc82a61868d6af7224b7416d"
+    },
+    "acceptance": "Actual intended/revealing images, no pose/art qualification."
+  },
+  {
+    "id": "boundaryFilm",
+    "kind": "proof",
+    "depends_on": [
+      "boundaryOwner"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/boundaryFilm-recipe615.json",
+      "sha256": "c0541dca24f96875d1ecaa573096654c378a67e2e9b0529f8c9da45d1deb218e"
+    },
+    "acceptance": "Actual intended/revealing images, no pose/art qualification."
+  }
+]

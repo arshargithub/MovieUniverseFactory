@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/wrist528/media617/context-clean.mp4",
+    "sha256": "ab0656c68d5fd15df6437c7e2997b16fddc35364430f0c59cb7c7230b0ddf78d"
+  },
+  "frame_map": {
+    "path": "results/wrist528/media617/context-frame-map.json",
+    "sha256": "8aa85a6e0b36b5ce50ca27d5ae989f9e8d68a389db061a843e0b3381e79da082"
+  },
+  "candidate": {
+    "path": "results/wrist528/media617/context-review-v2.mp4",
+    "sha256": "41e31ddc800ab5f684f12b40fc7c42f8bdb3002c62e4a56dbaa4aa93a703239a"
+  },
+  "clip_id": "Drop context",
+  "revision": "617/616",
+  "status": "PENDING",
+  "fps": "24",
+  "frame_count": 74,
+  "picture_size": [
+    640,
+    690
+  ],
+  "gutter_pixels": 82,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 73,
+      "offset": 252,
+      "source_id": ".runtime/factory-native/wrist528-c617-sourceRead/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PENDING",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged."
+}

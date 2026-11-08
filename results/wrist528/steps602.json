@@ -1,0 +1,25 @@
+[
+  {
+    "id": "inspectWrist",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/inspect-recipe602.json",
+      "sha256": "5d4ccd52fa9f4ab1df0b35a77220d898c7b9b1f7928a54b24628aa07c15e0ace"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/staging527-c600-stageBody/scene.blend",
+      "sha256": "206b3f0aa2cc46d618b36f91c4506b50e834974b9e8c183fed5c0facf4d89c3f"
+    },
+    "acceptance": "Actual read-only geometry source and restored frame; no form/motion acceptance."
+  }
+]

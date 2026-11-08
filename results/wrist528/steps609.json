@@ -1,0 +1,130 @@
+[
+  {
+    "id": "wristDiagnosis",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/curve-recipe609.json",
+      "sha256": "a679ec88f2c1a4326992b12c42db9fd4c70e4e47804a5608baa4156c77be14ba"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/wrist528-c605-wristCurve/scene.blend",
+      "sha256": "c2fa590eeee1ea96c844c56faede95ad3106e954f7b5f93c912cfb1af118e7a0"
+    },
+    "acceptance": "Actual source-bound failed-guard diagnostic scene, elevated palm/quarter, dorsal and actual camera; identify all changed bones and raw weights nearest the295remote witness. This cannot close preservation or qualify motion."
+  },
+  {
+    "id": "dorsal",
+    "kind": "proof",
+    "depends_on": [
+      "wristDiagnosis"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/dorsal-recipe609.json",
+      "sha256": "d11aabd492a509ce0523a4e7deb2b91331cf9e8056b157d7990dd785b7070e21"
+    },
+    "acceptance": "Actual intended/revealing images, no pose/art qualification."
+  },
+  {
+    "id": "palmHigh",
+    "kind": "proof",
+    "depends_on": [
+      "wristDiagnosis"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/palmHigh-recipe609.json",
+      "sha256": "ecd145628cc6f2b83dc93c13122b073ddd50cf6c942f51b2e8bdc9c28512e44e"
+    },
+    "acceptance": "Actual intended/revealing images, no pose/art qualification."
+  },
+  {
+    "id": "palmQuarter",
+    "kind": "proof",
+    "depends_on": [
+      "wristDiagnosis"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/palmQuarter-recipe609.json",
+      "sha256": "dd1fa7f77f9567fd1502b607c2adf5b46ba095fd64c11013f0efb7cc30645121"
+    },
+    "acceptance": "Actual intended/revealing images, no pose/art qualification."
+  },
+  {
+    "id": "matched",
+    "kind": "proof",
+    "depends_on": [
+      "wristDiagnosis"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/matched-recipe609.json",
+      "sha256": "4c94cfd1f80d6819b436c95902d794d26219b5b06f2584ddbdf5d66c32dda6be"
+    },
+    "acceptance": "Actual intended/revealing images, no pose/art qualification."
+  },
+  {
+    "id": "actual",
+    "kind": "proof",
+    "depends_on": [
+      "wristDiagnosis"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/wrist528/actual-recipe609.json",
+      "sha256": "1bea947f4b1e664637920bfc7d162f33397f7411dc67aaa744a122549220afa6"
+    },
+    "acceptance": "Actual intended/revealing images, no pose/art qualification."
+  }
+]
