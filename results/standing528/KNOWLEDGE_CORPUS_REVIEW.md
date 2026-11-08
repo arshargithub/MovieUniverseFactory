@@ -1,0 +1,1 @@
+Reviewed sole changed pinned source: GOVERNANCE_WORKFLOW_397.md has only the explicit528link, no original text removed. Added standing528source/obligation after adopted policy review. Original sources/records/history unchanged. Explicit freeze after review; no stale-source clearing by blind hash refresh.

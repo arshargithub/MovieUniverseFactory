@@ -245,8 +245,6 @@ def task_packet(root, task):
     max_context = task.get("max_context_characters", 24000)
     if type(max_context) is not int or max_context < 1:
         raise KnowledgeError("invalid context budget")
-    if len(json.dumps(obligations)) > max_context:
-        blockers.append("CONTEXT_TOO_LARGE_SPLIT_TASK_DO_NOT_TRUNCATE")
     conn = build_index(root, catalog)
     try:
         supporting = search(conn, task["query"])
@@ -270,6 +268,12 @@ def task_packet(root, task):
             if obligation['id'] == 'current_state':
                 obligation['historical_action_digest'] = digest(obligation['action'])
                 obligation['action'] = 'Use current_authority511 and its bound original sources for current scope/limits. The original catalog action is historical context, not present authority. Reconcile conflicts before execution.'
+    # Measure what is actually supplied, after the existing historical-current
+    # substitution. Previously the omitted superseded prose caused false overflow.
+    # The historical digest/source remains; no obligation or budget is dropped.
+    if len(json.dumps(obligations)) > max_context:
+        packet['blockers'].append("CONTEXT_TOO_LARGE_SPLIT_TASK_DO_NOT_TRUNCATE")
+        packet['dispatch_ready'] = False
     packet["packet_digest"] = digest(packet)
     return packet
 

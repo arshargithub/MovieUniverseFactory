@@ -941,7 +941,7 @@ class Controller:
             return self._stage(state,'BRIEFING')
         return self._change(task,event_id,'repair_predispatch_transport',[admission,evidence,reason],apply)
 
-    def reconcile_predispatch_transport(self, task, evidence, reason, event_id):
+    def reconcile_predispatch_transport(self, task, evidence, reason, event_id, *, context_expansion528=None):
         """Finish the same bounded transport repair; never retries native art."""
         from . import planning_pipeline as pp
         bindings(self.root,evidence);require(nonempty(reason) and evidence,'PREDISPATCH_REVIEW_REQUIRED')
@@ -956,13 +956,18 @@ class Controller:
                 require(state.get('predispatch_transport_reconciliations',0)<3,'PREDISPATCH_RECONCILIATION_EXHAUSTED')
             require(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'JOB_STILL_ACTIVE')
             require(not con.execute('SELECT 1 FROM native_runs WHERE task=? AND cycle=?',(task,state['cycle'])).fetchone(),'PREDISPATCH_NATIVE_ALREADY_ATTEMPTED')
+            if context_expansion528 is not None:
+                require(evidence.get('standing528'), 'STANDING528_BOUND_ADMISSION_REPAIR')
+                from .standing_authority528 import context_expansion
+                context_expansion(self.root, context_expansion528, sources=state['direction']['context_sources'])
+                state['direction']['context_expansion528'] = context_expansion528
             pp.sources(self.root,state['direction']);pp.source_context(self.root,state['direction'])
             state['predispatch_transport_reconciliations']=state.get('predispatch_transport_reconciliations',0)+1
             state['predispatch_transport_history'].append(dict(reason=reason,evidence=evidence,prior_engine=state['planning_engine'],prior_planning_artifacts=state.get('planning_artifacts',{})))
             state['planning_engine']=pp.engine_digest();pp.invalidate(state,'GROUNDING')
             state['planning_feedback']=[reason]
             return self._stage(state,'BRIEFING')
-        return self._change(task,event_id,'reconcile_predispatch_transport',[evidence,reason],apply)
+        return self._change(task,event_id,'reconcile_predispatch_transport',[evidence,reason,context_expansion528],apply)
 
     def reground(self, task, context_sources, knowledge_task, knowledge_digest, reason, event_id):
         """Trusted source reconciliation, not a model response or new creative authority.

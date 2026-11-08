@@ -110,14 +110,15 @@ def queue_case(case):
     Image.new('RGB', (24,24)).save(root/'view.jpg')
     image = dict(path='view.jpg', sha256=p.file_hash(root/'view.jpg'))
     candidate = dict(artifacts=dict(native=image))
-    brief = dict(diagnostic_package528=dict(id='wrist', criteria=['wrist']),
+    guard=put(root,'guard.json',dict(guard_status='PASS',known_failures=[]))
+    brief = dict(diagnostic_package528=dict(id='wrist', criteria=['wrist'],guard_reports528=['guard.json']),
                  production_contract397=dict(criteria=[dict(id='wrist', cells=['plant'])]),
                  output_review485=dict(blocking_defects=[dict(id='bend', criterion='wrist')]))
     s['brief'] = brief
     result = dict(task='t', cycle=11, contract=p.digest(brief), package='wrist',
          candidate=candidate, known_scoped_defects=[], deferred_parent_scope=['hoist'],
          artistic_approved=False, production_approved=False, director_judgment='PENDING',
-         criteria=['wrist'], closed_defects=['bend'], checks=[dict(criterion='wrist', cell='plant',
+         criteria=['wrist'], closed_defects=['bend'],technical_vetoes528={'guard.json':dict(native=image,binding=guard)}, checks=[dict(criterion='wrist', cell='plant',
              observation='SYNTHETIC observed fixture', mismatches=[], technical_status='PASS',
              internal_observation='NO_KNOWN_DEFECT', director_verdict='NOT_RUN',
              intended=image, revealing=image, reference=image, technical=image)])
@@ -125,11 +126,52 @@ def queue_case(case):
     return root,c,s,result,q
 
 
-def test_queue_remains_pending_not_acceptance(case):
+def test_queue_remains_pending_not_acceptance(case, monkeypatch):
+    # Media parser is independently tested with real video metadata. This is
+    # only the surrounding pending-state contract, not real AV qualification.
+    from movie_factory import review_metadata456
+    monkeypatch.setattr(review_metadata456, 'validate_queue', lambda root, queue: queue['clips'])
     root,c,s,result,q = queue_case(case)
     q['internal_review528'] = put(root, 'review.json', result)
     with c.connect() as con:
         assert a.validate_queue(root, con, s, q)['director_judgment'] == 'PENDING'
+
+
+def test_images_cannot_stand_in_for_motion(case):
+    root,c,s,result,q = queue_case(case)
+    q['internal_review528'] = put(root, 'review.json', result)
+    with c.connect() as con:
+        with pytest.raises(ValueError, match='VERIFIED_MOTION_MEDIA'):
+            a.validate_queue(root, con, s, q)
+
+
+def test_diagnostic_capture_cannot_waive_a_failed_native_guard(case):
+    root,c,s,result,q=queue_case(case)
+    failed=put(root,'guard.json',dict(guard_status='FAIL',known_failures=['outside body changed']))
+    result['technical_vetoes528']['guard.json']['binding']=failed
+    q['internal_review528']=put(root,'review.json',result)
+    with c.connect() as con:
+        with pytest.raises(ValueError,match='TECHNICAL_VETO'):a.validate_queue(root,con,s,q)
+
+
+def test_native_inventory_profiles_use_the_actual_nested_schema(case, monkeypatch):
+    from movie_factory import quality_readiness511 as quality, review_metadata456
+    root,c,s,result,q = queue_case(case)
+    profile=dict(frame=296, view='dorsal', subject='hand', engine='BLENDER_EEVEE')
+    native=result['candidate']['artifacts']['native']
+    samples={'s':dict(conditions=profile, native=native)}
+    monkeypatch.setattr(quality, 'policy', lambda *args: True)
+    monkeypatch.setattr(quality, 'inventory', lambda *args: (
+        dict(evidence_conditions={'wrist':{'plant':[profile]}}), {}, set(), samples))
+    seen=[]
+    monkeypatch.setattr(quality, 'verify_sample', lambda root, sample, expected: seen.append((sample,expected)))
+    monkeypatch.setattr(review_metadata456, 'validate_queue', lambda root, queue: queue['clips'])
+    q['internal_review528']=put(root,'review.json',result)
+    with c.connect() as con:a.validate_queue(root,con,s,q)
+    assert seen==[(samples['s'],profile)]
+    samples['s']['native']={'path':'wrong','sha256':'0'*64}
+    with c.connect() as con:
+        with pytest.raises(ValueError,match='QUEUE_NATIVE_OWNER'):a.validate_queue(root,con,s,q)
 
 
 @pytest.mark.parametrize('mutation', ['known_defect','missing_view','missing_cell','fake_acceptance','stale_contract','missing_closure'])

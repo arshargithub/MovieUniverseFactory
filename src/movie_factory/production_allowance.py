@@ -104,6 +104,8 @@ def reconcile_unused_extension(controller, task, decision, grounding, reason, ev
             require(not old['required'] or old['id'] in updated,'REQUIRED_SOURCE_DROPPED')
             if old['id'] in updated:require(all(updated[old['id']].get(k)==old[k] for k in ('category','status','required','statement','scope')),'REGROUND_AUTHORITY_CHANGED')
         state['direction'].update(context_sources=grounding['context_sources'],knowledge_task=grounding['knowledge_task'],knowledge_digest=grounding['knowledge_digest'])
+        if grounding.get('context_expansion528'):
+            state['direction']['context_expansion528'] = grounding['context_expansion528']
         pp.sources(controller.root,state['direction']);pp.source_context(controller.root,state['direction'])
         state.setdefault('unused_extension_repairs',[]).append(dict(decision=decision,reason=reason,evidence=grounding['evidence'],prior_engine=state['planning_engine']))
         state['planning_engine']=pp.engine_digest()

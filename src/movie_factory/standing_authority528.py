@@ -180,6 +180,17 @@ def validate_queue(root, con, state, queue):
          and result.get('director_judgment') == 'PENDING', 'QUEUE_NOT_ACCEPTANCE')
     for b in result['candidate']['artifacts'].values():
         rc.binding(root, b)
+    guards = state['brief']['diagnostic_package528'].get('guard_reports528', [])
+    need(guards and len(guards) == len(set(guards)), 'QUEUE_GUARD_REPORTS_REQUIRED')
+    supplied_guards = result.get('technical_vetoes528', {})
+    need(set(supplied_guards) == set(guards), 'QUEUE_GUARD_COVERAGE')
+    for filename, item in supplied_guards.items():
+        need(Path(filename).name == filename and filename.endswith('.json')
+             and item.get('native') in result['candidate']['artifacts'].values(), 'QUEUE_GUARD_NATIVE')
+        need(item.get('binding', {}).get('path') ==
+             str(Path(item['native']['path']).parent / filename), 'QUEUE_GUARD_OWNER')
+        guard = read(root, item['binding'])
+        need(guard.get('guard_status') == 'PASS' and not guard.get('known_failures'), 'QUEUE_TECHNICAL_VETO')
     criteria = rc.unique(state['brief']['production_contract397']['criteria'])
     selected = result.get('criteria', [])
     need(selected and len(selected) == len(set(selected)) and set(selected) <= set(criteria), 'QUEUE_CRITERIA')
@@ -215,12 +226,12 @@ def validate_queue(root, con, state, queue):
             expected = q.get('evidence_conditions', {}).get(check['criterion'], {}).get(check['cell'], [])
             need(expected, 'QUEUE_NATIVE_CONDITIONS_REQUIRED')
             for profile in expected:
-                matches = [s for s in samples.values() if all(s.get(k) == profile.get(k)
-                           for k in ('frame', 'view', 'subject', 'engine'))]
+                matches = [s for s in samples.values() if s.get('conditions') == profile]
                 need(len(matches) == 1, 'QUEUE_NATIVE_COVERAGE')
+                need(matches[0].get('native') in result['candidate']['artifacts'].values(), 'QUEUE_NATIVE_OWNER')
                 quality.verify_sample(root, matches[0], profile)
     # Motion queues require real frame-numbered media and cannot invent AV PASS.
     need(queue.get('clips'), 'QUEUE_MOTION_MEDIA')
     from .review_metadata456 import validate_queue as metadata
-    metadata(root, queue)
+    need(bool(metadata(root, queue)), 'QUEUE_VERIFIED_MOTION_MEDIA')
     return result
