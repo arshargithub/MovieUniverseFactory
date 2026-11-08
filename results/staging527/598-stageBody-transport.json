@@ -1,0 +1,66 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual carry/plant pose range returned: unchanged accepted hand and source surfaces, all25horse hashes unchanged, non-arm bone transforms preserved, wrist closed and fixed spear endpoint grounded. This is transport/preservation only; paired pose and motion judgment remain required.",
+  "comparison": "Source/transport evidence only; reference alignment and natural performance remain unqualified.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/staging527-c598-stageBody/snapshot.json",
+      "sha256": "18308f0c26606a7cd96293ad642b913de79e6a69670e03460b1d2532d1dd2a9f"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/staging527-c598-stageBody/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/staging527-c598-stageBody/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/staging527-c598-stageBody/scene.blend",
+      "sha256": "aa42feeba8e08a2a9209c4af15e5b025e54a578743d736c26ba907ca7615bb37"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/staging527-c598-stageBody/patch-evidence.json",
+      "sha256": "bfe65d7dffb8dcd575a66025ed32e6991f40487f250fbfe2a48225dd36660737"
+    },
+    "actual_readback": {
+      "path": ".runtime/factory-native/staging527-c598-stageBody/pose527.json",
+      "sha256": "6d18fcee5a3671056422155f90f5ffcaa91b48c3d862833a40ace7e5f23162c7"
+    }
+  },
+  "run_digest": "053018648f30d9370c5c7737c467a1114cbaae4d4e785fb43f66745f93f79585",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual carry/plant pose range returned: unchanged accepted hand and source surfaces, all25horse hashes unchanged, non-arm bone transforms preserved, wrist closed and fixed spear endpoint grounded. This is transport/preservation only; paired pose and motion judgment remain required."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual carry/plant pose range returned: unchanged accepted hand and source surfaces, all25horse hashes unchanged, non-arm bone transforms preserved, wrist closed and fixed spear endpoint grounded. This is transport/preservation only; paired pose and motion judgment remain required."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual carry/plant pose range returned: unchanged accepted hand and source surfaces, all25horse hashes unchanged, non-arm bone transforms preserved, wrist closed and fixed spear endpoint grounded. This is transport/preservation only; paired pose and motion judgment remain required."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual carry/plant pose range returned: unchanged accepted hand and source surfaces, all25horse hashes unchanged, non-arm bone transforms preserved, wrist closed and fixed spear endpoint grounded. This is transport/preservation only; paired pose and motion judgment remain required."
+    },
+    "ownership455": {
+      "status": "PASS",
+      "observation": "Actual carry/plant pose range returned: unchanged accepted hand and source surfaces, all25horse hashes unchanged, non-arm bone transforms preserved, wrist closed and fixed spear endpoint grounded. This is transport/preservation only; paired pose and motion judgment remain required."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual carry/plant pose range returned: unchanged accepted hand and source surfaces, all25horse hashes unchanged, non-arm bone transforms preserved, wrist closed and fixed spear endpoint grounded. This is transport/preservation only; paired pose and motion judgment remain required."
+    },
+    "grasp_form475": {
+      "status": "NOT_TESTED",
+      "observation": "Actual carry/plant pose range returned: unchanged accepted hand and source surfaces, all25horse hashes unchanged, non-arm bone transforms preserved, wrist closed and fixed spear endpoint grounded. This is transport/preservation only; paired pose and motion judgment remain required."
+    }
+  }
+}

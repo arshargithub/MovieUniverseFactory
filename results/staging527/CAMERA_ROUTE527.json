@@ -1,0 +1,47 @@
+{
+  "scope": "Read-only context reconstruction, no camera redesign",
+  "source": "scripts/shot425_plan.py",
+  "source_excerpt": "render only294..367 and replace that interval in both424 music cuts",
+  "routes": [
+    {
+      "first_frame": 252,
+      "last_frame": 275,
+      "camera": "Source scene camera, safe disposable copy"
+    },
+    {
+      "first_frame": 276,
+      "last_frame": 293,
+      "camera": "shot424_bridge: shared geography behind motorcycle"
+    },
+    {
+      "first_frame": 294,
+      "last_frame": 367,
+      "camera": "Director425accepted leader_fullrear455 low-left profile"
+    }
+  ],
+  "correction": "597handlesFilm used raw scene.camera, not the accepted424/425assembly overrides. Its matched301hand-connection failure is valid independently.599uses source through275,424bridge276..293,425leader294..367. The gesture-comparison camera is explicitly diagnostic; early carry/descent is small in the existing wide bridge and must not be advertised as an unchanged final closeup edit.",
+  "acceptance": "No new camera or motion acceptance",
+  "bindings": {
+    "producer": {
+      "path": "scripts/shot425_plan.py",
+      "sha256": "81b4b848c348d5ad1b1d309c9c39b8d5942690d41fb1a8da035393d281d50bd1"
+    },
+    "profile": {
+      "path": "results/shot425/camera-case.json",
+      "sha256": "db36fb5319062b0d55a458b44eb37c57d23ea7b7e0a5e6476878715eba748b62"
+    },
+    "authority": {
+      "path": "results/shot425/REQUEST.md",
+      "sha256": "452c09a866a35de8a4359ae4eb06c78533d71af2206204c1cad946766108b371"
+    },
+    "bridge_producer": {
+      "path": "scripts/shot424_assemble.py",
+      "sha256": "0266240be9583528d179d5bb6c69b40a29083718547226693f3be8e21ac6f548"
+    },
+    "bridge_profile": {
+      "path": "results/shot424/camera-case.json",
+      "sha256": "e58a0290f2b6f21de5f7d9fb3c51f6e4deee57d8bc344c7c613a6c5def36b135"
+    }
+  },
+  "bridge_source_excerpt": "'bridge':(276,293),'leader':(294,367)"
+}

@@ -1,0 +1,42 @@
+{
+  "changes": [
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_control.py",
+        "sha256": "b8d008df26dc6f751c0954de28c8438e075db13cf2903d4ac373d9756b3670a0"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_control.py",
+        "sha256": "ee7876df183cb7f11032a8af097ff74180a60e82f0c8f77992a4b961530b1943"
+      },
+      "reason": "Reviewed595closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_pose527.py",
+        "sha256": "65b0648fa89611f3b5fcdcc94f36bbb01f1fc42341744793c20c096da1fdacbe"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_pose527.py",
+        "sha256": "6305e34e7685efd29e99fb32e1488afc9de71cb020f9185b735bdc13f097317e"
+      },
+      "reason": "Reviewed595closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "tests/test_staging527_native.py",
+        "sha256": "7721234cea56457bbd344c8483e853490dbb96cddae1c859a4d8e60ba4003eec"
+      },
+      "after": {
+        "path": "tests/test_staging527_native.py",
+        "sha256": "293132eb55679474926b764ceadc1c28c6fb174a7b919e637902243901d65030"
+      },
+      "reason": "Reviewed595closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    }
+  ],
+  "scope": "Reapply tested592body support from exact571, then test length-preserving carry/plant poses. Use camera depth rather than inventing3Delbow angles from2D. Level the actual inherited shaft before choosing rigid grasp yaw; keep fist/pole upright, expose wrist-cap angles, deform only existing connector and fit one fixed lower shaft endpoint. No hand sculpt or horse changes.",
+  "authority": {
+    "path": "results/staging527/DIRECTOR527.md",
+    "sha256": "6ea76768ae2314cdfc10e0e8945fe3194fb339d90bcba1d429f40f526ab2bd7d"
+  }
+}

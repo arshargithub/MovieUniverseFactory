@@ -1,0 +1,54 @@
+{
+  "id": "staging527-c600-film",
+  "task": "sikh335-supporting-appearance",
+  "step": "film",
+  "cycle": 600,
+  "fingerprint": "3190503851de86635f0dce55d1a70a66758d7ba6413d46aa9b9104be820ce9bf",
+  "parent": {
+    "path": ".runtime/factory-native/staging527-c600-stageBody/scene.blend",
+    "sha256": "206b3f0aa2cc46d618b36f91c4506b50e834974b9e8c183fed5c0facf4d89c3f"
+  },
+  "job_digest": "6c6ab4518e848271c8b9bff3a2e0fe9e3824d5da8eaf459c76bd2553f7f01f25",
+  "handler_digest": "716c5e73714f11849b8f2a3014934cb3ea5b0a21278cfa8cc00eb5c8c23ea492",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/staging527-c600-film/snapshot.json",
+      "sha256": "18308f0c26606a7cd96293ad642b913de79e6a69670e03460b1d2532d1dd2a9f"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/staging527-c600-film/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/staging527-c600-film/script-diagnostics.json",
+      "sha256": "437993a6fce316245a83eac5cc29bd6cc9eaef4c96f29f07b1152a71fd78a80b"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/staging527-c600-film/frame.png",
+      "sha256": "bdf7e8ab88d001d3c0e28882b3939aa00c8dafbbc35f000f81d766802cf4e6c4"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/staging527-c600-film/frames.json",
+      "sha256": "b9c1e97ccde1d1fb1636d1d0b1b95a24ca1ea68c446e600aff6cc00a59369e3c"
+    },
+    "frame_276": {
+      "path": ".runtime/factory-native/staging527-c600-film/frame.png",
+      "sha256": "bdf7e8ab88d001d3c0e28882b3939aa00c8dafbbc35f000f81d766802cf4e6c4"
+    },
+    "frame_296": {
+      "path": ".runtime/factory-native/staging527-c600-film/frame-0296.png",
+      "sha256": "91ba6687b5ddc57cd75c2a56548f925557c581f3140ea5261153e1afd22acc63"
+    },
+    "frame_301": {
+      "path": ".runtime/factory-native/staging527-c600-film/frame-0301.png",
+      "sha256": "6f90dd1384a4de363dc89e7a01489c3335d0f184041a2305e696bcf6d2a8ad8b"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/staging527/film-recipe600.json",
+    "sha256": "0a9c987b4ddd3e119dddc21f552fa127bd9bea28b4815a304bb73d5031b67fef"
+  }
+}

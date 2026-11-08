@@ -1,0 +1,27 @@
+{
+  "status": "CORRECTION_AUTHORITY_EXHAUSTED_REJECTED_PROGRESS",
+  "task": "sikh335-supporting-appearance",
+  "cycle": 601,
+  "max_corrections": 601,
+  "remaining": 0,
+  "progress": "results/staging527/PROGRESS600.jpg",
+  "comparison": "results/staging527/media601/reference-progress.mp4",
+  "context": "results/staging527/media601/actual-context.mp4",
+  "known_failures": [
+    "Wrist/cuff anatomy",
+    "Unintegrated entry/exit attachments",
+    "Missing context316..324",
+    "Gesture/horse event registration remains unqualified"
+  ],
+  "preserved": "Accepted source fist and horse/rearing/tail/master hashes verified; no accepted master overwritten.",
+  "next_proposed": "10cycles for low-grip/wrist articulation and scoped drop interfaces, with explicit human-review authority decision before construction.",
+  "authority": "Proposed only; no new grant or review exception inferred.",
+  "report": "results/staging527/REPORT527.md",
+  "source_status_updated": true,
+  "implementation_commits": [
+    "054ffd78",
+    "5b273577"
+  ],
+  "tests": "346passed; structural/mechanical only",
+  "manual_review_route_proposal": "results/staging527/NEXT_REVIEW_ROUTE_PROPOSAL.md"
+}

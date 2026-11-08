@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "purpose": "calibration",
+  "conditions": {
+    "metric_key": "absolute_phase_error_seconds",
+    "comparator": "lte",
+    "threshold": 0.1,
+    "coordinate_space": "elapsed_seconds",
+    "profile": "Reference438origin30fps; candidate276origin24fps; onset444/281 and plant462/296. Sampling uncertainty <=1frame per source.",
+    "cells": [
+      "onset",
+      "plant"
+    ]
+  },
+  "applicability": "Clock-only tolerance0.1s exceeds one-frame uncertainty from each source (0.075s); rejects actual595late contact0.2s. No universal performance threshold.",
+  "control": {
+    "candidate": {
+      "version": "staging527-598-clock-control",
+      "artifacts": {
+        "native": {
+          "path": ".runtime/factory-native/staging527-c598-stageBody/scene.blend",
+          "sha256": "aa42feeba8e08a2a9209c4af15e5b025e54a578743d736c26ba907ca7615bb37"
+        },
+        "readback": {
+          "path": ".runtime/factory-native/staging527-c598-stageBody/pose527.json",
+          "sha256": "6d18fcee5a3671056422155f90f5ffcaa91b48c3d862833a40ace7e5f23162c7"
+        }
+      }
+    },
+    "cell": "plant",
+    "measurement": {
+      "path": "results/staging527/clock599-calibration-raw.json",
+      "sha256": "8d761a2093048dcc01232b87f33d9fd2b34f315a742a8effb893e77ff6d44bdb"
+    }
+  }
+}

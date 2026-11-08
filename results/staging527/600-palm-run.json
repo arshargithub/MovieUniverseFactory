@@ -1,0 +1,54 @@
+{
+  "id": "staging527-c600-palm",
+  "task": "sikh335-supporting-appearance",
+  "step": "palm",
+  "cycle": 600,
+  "fingerprint": "3190503851de86635f0dce55d1a70a66758d7ba6413d46aa9b9104be820ce9bf",
+  "parent": {
+    "path": ".runtime/factory-native/staging527-c600-stageBody/scene.blend",
+    "sha256": "206b3f0aa2cc46d618b36f91c4506b50e834974b9e8c183fed5c0facf4d89c3f"
+  },
+  "job_digest": "dc2890ab01628d1ac9280a0a5e6b257cb33b87c155a4489162569b6539186b68",
+  "handler_digest": "716c5e73714f11849b8f2a3014934cb3ea5b0a21278cfa8cc00eb5c8c23ea492",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/staging527-c600-palm/snapshot.json",
+      "sha256": "18308f0c26606a7cd96293ad642b913de79e6a69670e03460b1d2532d1dd2a9f"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/staging527-c600-palm/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/staging527-c600-palm/script-diagnostics.json",
+      "sha256": "437993a6fce316245a83eac5cc29bd6cc9eaef4c96f29f07b1152a71fd78a80b"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/staging527-c600-palm/frame.png",
+      "sha256": "25143fda5cf53fda8d55406d500d5ce43fa116d7bc9510931eab14e487c1ccc5"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/staging527-c600-palm/frames.json",
+      "sha256": "6914f0fe68d33a2bb34f6f970f4982fb1aba47589d7a879fd9362cf977e45f06"
+    },
+    "frame_276": {
+      "path": ".runtime/factory-native/staging527-c600-palm/frame.png",
+      "sha256": "25143fda5cf53fda8d55406d500d5ce43fa116d7bc9510931eab14e487c1ccc5"
+    },
+    "frame_296": {
+      "path": ".runtime/factory-native/staging527-c600-palm/frame-0296.png",
+      "sha256": "f8b8578bdfd3d045a15506f9490a8703f551ec57849d9f1064bb2f406c9bfd83"
+    },
+    "frame_301": {
+      "path": ".runtime/factory-native/staging527-c600-palm/frame-0301.png",
+      "sha256": "32ee36ba5f8ba89b20a884dbad3092fcc32393c2599e433902e9f7285a8fbd97"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/staging527/palm-recipe600.json",
+    "sha256": "7d304a08f290b1643a62932d27a4fb4a77fafe0f3cda91cad7b513880056e266"
+  }
+}

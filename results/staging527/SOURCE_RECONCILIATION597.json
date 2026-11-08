@@ -1,0 +1,31 @@
+{
+  "changes": [
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_control.py",
+        "sha256": "fc463f2f86828938927340d17cbb26d50b2a844fabd8ddaff10d653fa20eed0b"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_control.py",
+        "sha256": "1c24f7ebe4a052c8d7822bf55fc9450e5da2c1776e87dbdd475b8c12b73aa1b6"
+      },
+      "reason": "Reviewed597closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "tests/test_staging527_native.py",
+        "sha256": "ca56e4fc8e5b2c797d0b8b7315b29ead9a71a227fed59f4352533a964030ba8f"
+      },
+      "after": {
+        "path": "tests/test_staging527_native.py",
+        "sha256": "95a415035e2b49c76462f627d08300ae4c2c678d24b5e17729abe88f81ddf9ee"
+      },
+      "reason": "Reviewed597closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    }
+  ],
+  "scope": "Save/reopen the exact595derivative without authoring. Reuse exact596dense frames; read252..324boundary controls from the true camera and matched diagnostic view. Compare original reference and check contact, pose snaps and old flag/cache dependencies. No art promotion from transport.",
+  "authority": {
+    "path": "results/staging527/DIRECTOR527.md",
+    "sha256": "6ea76768ae2314cdfc10e0e8945fe3194fb339d90bcba1d429f40f526ab2bd7d"
+  }
+}

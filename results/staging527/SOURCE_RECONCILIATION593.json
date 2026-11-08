@@ -1,0 +1,31 @@
+{
+  "changes": [
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_connection519.py",
+        "sha256": "5f4d64f1a29cb3b6e10628e04e65e570456ef7a70a4baaa0b22dcd43274d7529"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_connection519.py",
+        "sha256": "d052290e04457717d29c50ef69c7672c8b48809dce8117216eaae710174a9450"
+      },
+      "reason": "Reviewed593closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "tests/test_staging527_native.py",
+        "sha256": "3c7ca400788cf149f844ca73190711eba6f29203605fe236ea0d18625a86bd77"
+      },
+      "after": {
+        "path": "tests/test_staging527_native.py",
+        "sha256": "7721234cea56457bbd344c8483e853490dbb96cddae1c859a4d8e60ba4003eec"
+      },
+      "reason": "Reviewed593closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    }
+  ],
+  "scope": "Reapply tested592body support from exact571, then test length-preserving carry/plant poses. Use camera depth rather than inventing3Delbow angles from2D. Keep rigid fist/pole upright, expose wrist-cap angles, deform only existing connector and fit one fixed lower shaft endpoint. No hand sculpt or horse changes.",
+  "authority": {
+    "path": "results/staging527/DIRECTOR527.md",
+    "sha256": "6ea76768ae2314cdfc10e0e8945fe3194fb339d90bcba1d429f40f526ab2bd7d"
+  }
+}

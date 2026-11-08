@@ -1,0 +1,66 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual body staging completed: source fist geometry/UV/materials preserved, horse probes unchanged, pelvis fixed, wrist closed and measured eye axis aimed at motorcycle proxy. This permits diagnostic renders only; natural pose and reference correspondence remain untested.",
+  "comparison": "Source/transport evidence only; reference alignment and natural performance remain unqualified.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/staging527-c592-stageBody/snapshot.json",
+      "sha256": "18308f0c26606a7cd96293ad642b913de79e6a69670e03460b1d2532d1dd2a9f"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/staging527-c592-stageBody/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/staging527-c592-stageBody/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/staging527-c592-stageBody/scene.blend",
+      "sha256": "f56d04aeca50b6d0c1ba3e77f2dfe416f9bfc11b69db96eb87f4eda50f0f9e2c"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/staging527-c592-stageBody/patch-evidence.json",
+      "sha256": "b1808ba5abe5e77547069d1b65f5d917d9f98a579ce17e85a730a84988cfe8af"
+    },
+    "actual_readback": {
+      "path": ".runtime/factory-native/staging527-c592-stageBody/staging527-body.json",
+      "sha256": "c543e2dca5824172f785e553dea4cb4737b25eccdbcc2c18fb8a259c45796686"
+    }
+  },
+  "run_digest": "6829e4039c33d04c6c7c8f85287e37433a4be9d3d67473a6406d47d60bfc61ce",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual body staging completed: source fist geometry/UV/materials preserved, horse probes unchanged, pelvis fixed, wrist closed and measured eye axis aimed at motorcycle proxy. This permits diagnostic renders only; natural pose and reference correspondence remain untested."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual body staging completed: source fist geometry/UV/materials preserved, horse probes unchanged, pelvis fixed, wrist closed and measured eye axis aimed at motorcycle proxy. This permits diagnostic renders only; natural pose and reference correspondence remain untested."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual body staging completed: source fist geometry/UV/materials preserved, horse probes unchanged, pelvis fixed, wrist closed and measured eye axis aimed at motorcycle proxy. This permits diagnostic renders only; natural pose and reference correspondence remain untested."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual body staging completed: source fist geometry/UV/materials preserved, horse probes unchanged, pelvis fixed, wrist closed and measured eye axis aimed at motorcycle proxy. This permits diagnostic renders only; natural pose and reference correspondence remain untested."
+    },
+    "ownership455": {
+      "status": "PASS",
+      "observation": "Actual body staging completed: source fist geometry/UV/materials preserved, horse probes unchanged, pelvis fixed, wrist closed and measured eye axis aimed at motorcycle proxy. This permits diagnostic renders only; natural pose and reference correspondence remain untested."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual body staging completed: source fist geometry/UV/materials preserved, horse probes unchanged, pelvis fixed, wrist closed and measured eye axis aimed at motorcycle proxy. This permits diagnostic renders only; natural pose and reference correspondence remain untested."
+    },
+    "grasp_form475": {
+      "status": "NOT_TESTED",
+      "observation": "Actual body staging completed: source fist geometry/UV/materials preserved, horse probes unchanged, pelvis fixed, wrist closed and measured eye axis aimed at motorcycle proxy. This permits diagnostic renders only; natural pose and reference correspondence remain untested."
+    }
+  }
+}

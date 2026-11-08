@@ -1,0 +1,319 @@
+[
+  {
+    "id": "stageBody",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/source-recipe599.json",
+      "sha256": "8d2601d781e9a22fbed93347e28aa13b0415ea0d8ddf08ad2aa957ecc7941ea0"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/staging527-c598-stageBody/scene.blend",
+      "sha256": "aa42feeba8e08a2a9209c4af15e5b025e54a578743d736c26ba907ca7615bb37"
+    },
+    "acceptance": "Actual276..301at24fps, reference30fps, all26source/horse/wrist/world-plant guards; true252..324context and matched boundary frames. Mark302+hoist/flag unqualified. Automated485profile remains unqualified; no artistic promotion."
+  },
+  {
+    "id": "denseA",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/denseA-recipe599.json",
+      "sha256": "a647a4e0835885334503bd1361d598501d01415ab4cd2dabfbd3a180f90f0768"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "denseB",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/denseB-recipe599.json",
+      "sha256": "85c5a1646209ec12e0cbeba522f125153ff217e6eec322301a9129d3da891899"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "reverseA",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/reverseA-recipe599.json",
+      "sha256": "ed2ee4137752be476e344106b13209681032a0acf6645fe1dd8af629b3aa5b31"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "reverseB",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/reverseB-recipe599.json",
+      "sha256": "3208dee29b703ec0ee9370c001340645c3784cfb150e390c305f467e4686ca8a"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "handlesReference",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/handlesReference-recipe599.json",
+      "sha256": "e12d083bc8a2e608e34c5978ce5bf2a8e821eac66d16965eb38c42968de00172"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "palm",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/palm-recipe599.json",
+      "sha256": "e8eff3a24d071597c015a965909f5fcc8c7e155ffc936e88e4ae6d2cfafe303e"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "dorsal",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/dorsal-recipe599.json",
+      "sha256": "d2bf47a63be8ec68ee97477a37d3d71f8bd5690c22f182452a9d5fe0a074b6c2"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "axial",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/axial-recipe599.json",
+      "sha256": "ca918dbdf9ffb810911154e3939f31451a155ee7c84c903a36314ae5603f99c3"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "medium",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/medium-recipe599.json",
+      "sha256": "d16fdc6ab327a57c7a10b8c877396010f21bc430b43b1f17e0f98c94b21aeb39"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "handles0",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/handles0-recipe599.json",
+      "sha256": "195904870dfb60b281b51334037906e4c2ca9e2647ca1e7ba9161d0cf3ccf949"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "handles1",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/handles1-recipe599.json",
+      "sha256": "8ed5109134e4e92a8c581b36627fa54dfb182237b2cdf806de9a01da0b924daa"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "handles2",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/handles2-recipe599.json",
+      "sha256": "99d26b8db8916fb8a01b5c3eb51dcb2f11a503c2f98687abbe2e841e57c0250a"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "handles3",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/handles3-recipe599.json",
+      "sha256": "71bd70b56e57d3cc034a2d3dd0337eaa7e2ed6bb9d9084296383eaee94b35fc4"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  },
+  {
+    "id": "handles4",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/handles4-recipe599.json",
+      "sha256": "aa0722ad328a71b275edd096b9971da3e1b3b91606dddd27637f0fd7830d94af"
+    },
+    "acceptance": "Actual bounded diagnostic footage, including unqualified surrounding phases; no expanded pose/art acceptance."
+  }
+]

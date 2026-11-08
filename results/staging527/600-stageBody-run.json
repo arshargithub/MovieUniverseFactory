@@ -1,0 +1,42 @@
+{
+  "id": "staging527-c600-stageBody",
+  "task": "sikh335-supporting-appearance",
+  "step": "stageBody",
+  "cycle": 600,
+  "fingerprint": "3190503851de86635f0dce55d1a70a66758d7ba6413d46aa9b9104be820ce9bf",
+  "parent": {
+    "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+    "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+  },
+  "job_digest": "40f97ccf5c89d7b0269cdb2437c968f1e9d1da200b5b9046fc833008f1d91e22",
+  "handler_digest": "716c5e73714f11849b8f2a3014934cb3ea5b0a21278cfa8cc00eb5c8c23ea492",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/staging527-c600-stageBody/snapshot.json",
+      "sha256": "18308f0c26606a7cd96293ad642b913de79e6a69670e03460b1d2532d1dd2a9f"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/staging527-c600-stageBody/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/staging527-c600-stageBody/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/staging527-c600-stageBody/scene.blend",
+      "sha256": "206b3f0aa2cc46d618b36f91c4506b50e834974b9e8c183fed5c0facf4d89c3f"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/staging527-c600-stageBody/patch-evidence.json",
+      "sha256": "35314f05e97775d6870bb8a7aea3868a3631531e139d2237c2106a7cb890b4a0"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/staging527/stageBody-recipe600.json",
+    "sha256": "30a7245ef3504ddcb5b9ce5f91456d2e59f71d44e9bd46e77d3b17d3648da44d"
+  }
+}

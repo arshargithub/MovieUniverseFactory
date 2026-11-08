@@ -1,0 +1,164 @@
+{
+  "body_frame": {
+    "attention_target": "Actual BIKE travel owner and seated rider below the hill, not camera.",
+    "camera_vs_attention": "Current film camera40.02degreesoff leader-to-bike direction. Camera registration and body pose are separate tests.",
+    "contacts": "Seat/stirrups, both wrists/reins, upright spear-ground plant, gear/flag/face clearances.",
+    "frozen_domains": "Accepted local fist geometry/UV/material; horse local rearing/geometry/tail; source masters, identity, sound/scenery.",
+    "gesture_plane": "Spear arm unfolds beside hip; near-extension terminal is a real target, not fixed elbow angle everywhere.",
+    "support": "Pelvis on existing saddle; accepted local horse80/430tail unchanged.",
+    "torso_shoulders": "Reassess chest/shoulder orientation relative horse and gesture; do not freeze rejected source placement."
+  },
+  "progress_axes": {
+    "contact_integrity": "Raw/final hand and both joins/prop preservation, separate from reference pose progress.",
+    "directed_attention": "Actual paired positive target directed_attention; independent from contact seal.",
+    "frame_alignment": "Actual paired positive target frame_alignment; independent from contact seal.",
+    "mounted_support": "Actual paired positive target mounted_support; independent from contact seal."
+  },
+  "references": [
+    {
+      "body_scale": "Frozen whole mounted silhouette, not the new gesture target.",
+      "camera_comparison": "Preserved accepted rearing framing; current body registration uses leader_reference429.",
+      "id": "accepted_rear",
+      "mirrored_for_analysis": false,
+      "phase_frames": {
+        "preserved_native_controls": [
+          276,
+          333,
+          367
+        ]
+      },
+      "physical_hands": "Mirror reference viewing direction only; retain native spear.L/rein.R and film screen geography.",
+      "projection_limits": "These are native scene frame controls, not claimed MP4frame IDs or recovered3Dreference angles.",
+      "role_limits": "Preservation control only. Do not copy its old rider-arm deficiencies into this work."
+    },
+    {
+      "body_scale": "Torso shoulder-to-belt and shoulder/elbow/wrist landmarks; preserve original pixels and label crops.",
+      "camera_comparison": "Compare low front-three-quarter horse and torso at matched body scale, with independent fixed production/reverse and bike-context views. Current425camera40degreesoff actual bike sightline.",
+      "id": "tail_mechanics",
+      "mirrored_for_analysis": false,
+      "phase_frames": {
+        "carry": [
+          438,
+          441,
+          444
+        ],
+        "descent": [
+          447,
+          450,
+          453,
+          456
+        ],
+        "hoist_context": [
+          468
+        ],
+        "plant": [
+          462,
+          465
+        ]
+      },
+      "physical_hands": "Mirror reference viewing direction only; retain native spear.L/rein.R and film screen geography.",
+      "projection_limits": "2Dreference gives visible silhouette/path, not exact3Dangles; current head gaze requires actual rig ownership/axis evidence.",
+      "role_limits": "Tail mechanics preservation only; current mounted-body comparison uses leader_reference429. No tail edits or new tail claim."
+    },
+    {
+      "body_scale": "Torso shoulder-to-belt and shoulder/elbow/wrist landmarks; preserve original pixels and label crops.",
+      "camera_comparison": "Compare low front-three-quarter horse and torso at matched body scale, with independent fixed production/reverse and bike-context views. Current425camera40degreesoff actual bike sightline.",
+      "id": "leader_reference429",
+      "mirrored_for_analysis": true,
+      "phase_frames": {
+        "carry": [
+          438,
+          441,
+          444
+        ],
+        "descent": [
+          447,
+          450,
+          453,
+          456
+        ],
+        "hoist_context": [
+          468
+        ],
+        "plant": [
+          462,
+          465
+        ]
+      },
+      "physical_hands": "Mirror reference viewing direction only; retain native spear.L/rein.R and film screen geography.",
+      "projection_limits": "2Dreference gives visible silhouette/path, not exact3Dangles; current head gaze requires actual rig ownership/axis evidence.",
+      "role_limits": "Faithful mounted mechanics only; no caption/style/identity/daylight adoption."
+    },
+    {
+      "body_scale": "Torso shoulder-to-belt and shoulder/elbow/wrist landmarks; preserve original pixels and label crops.",
+      "camera_comparison": "Compare low front-three-quarter horse and torso at matched body scale, with independent fixed production/reverse and bike-context views. Current425camera40degreesoff actual bike sightline.",
+      "id": "mounted_performance429",
+      "mirrored_for_analysis": true,
+      "phase_frames": {
+        "carry": [
+          438,
+          441,
+          444
+        ],
+        "descent": [
+          447,
+          450,
+          453,
+          456
+        ],
+        "hoist_context": [
+          468
+        ],
+        "plant": [
+          462,
+          465
+        ]
+      },
+      "physical_hands": "Mirror reference viewing direction only; retain native spear.L/rein.R and film screen geography.",
+      "projection_limits": "2Dreference gives visible silhouette/path, not exact3Dangles; current head gaze requires actual rig ownership/axis evidence.",
+      "role_limits": "Faithful mounted mechanics only; no caption/style/identity/daylight adoption."
+    }
+  ],
+  "staging": {
+    "stage": "correction",
+    "first_proof": "Actual592matched, reverse, film, motorcycle context and carried-palm evidence establish mounted body support/attention before gesture correction.",
+    "next_dependency": "Static carry/plant pose range first, then actual timing and phase boundaries; no pose_form/art authority from this checkpoint.",
+    "checkpoint": {
+      "path": "results/staging527/BODY_CHECKPOINT592.json",
+      "sha256": "65918f6afdd61d99ebedddd1f6f326f1e822bb8d7c986a7f37531ed4dbf42a84"
+    }
+  },
+  "targets": [
+    {
+      "cell": "staging_projection",
+      "criterion": "leader",
+      "id": "frame_alignment",
+      "observation_method": "Paired reference and actual intended/revealing/body/context images, source world frames and phase-specific geometry guards.",
+      "positive_target": "Reference-compatible torso/shoulder presentation and labelled facing/body-scale/camera relationship, not camera eye-contact.",
+      "reference": "leader_reference429",
+      "uncertainty": "Projection/occlusion and source-only inspection are explicit; technical control is not art.",
+      "veto": "Camera-only similarity must not conceal a wrong pose."
+    },
+    {
+      "cell": "staging_support",
+      "criterion": "leader",
+      "id": "mounted_support",
+      "observation_method": "Paired reference and actual intended/revealing/body/context images, source world frames and phase-specific geometry guards.",
+      "positive_target": "Pelvis remains seated with credible torso/shoulder support and unchanged horse local performance.",
+      "reference": "leader_reference429",
+      "uncertainty": "Projection/occlusion and source-only inspection are explicit; technical control is not art.",
+      "veto": "Seat slide, stretched torso or collateral horse/tack change fails."
+    },
+    {
+      "cell": "staging_attention",
+      "criterion": "leader",
+      "id": "directed_attention",
+      "observation_method": "Paired reference and actual intended/revealing/body/context images, source world frames and phase-specific geometry guards.",
+      "positive_target": "Head/neck attention is directed toward the actual lower motorcycle, independently of the filming camera.",
+      "reference": "leader_reference429",
+      "uncertainty": "Projection/occlusion and source-only inspection are explicit; technical control is not art.",
+      "veto": "Camera gaze substitution, inverted aim or extreme neck twist fails."
+    }
+  ],
+  "version": 1
+}

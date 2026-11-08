@@ -1,0 +1,53 @@
+{
+  "changes": [
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_connection519.py",
+        "sha256": "adde1095f82afe7e913854036b39feb9f24a9c37b98aded737ad5564cafd0bd1"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_connection519.py",
+        "sha256": "5f4d64f1a29cb3b6e10628e04e65e570456ef7a70a4baaa0b22dcd43274d7529"
+      },
+      "reason": "Reviewed592closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_control.py",
+        "sha256": "2223bf809c94163fe9146dd95f65852ea03b6eff8fccb6294af178288b1f81fa"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_control.py",
+        "sha256": "b8d008df26dc6f751c0954de28c8438e075db13cf2903d4ac373d9756b3670a0"
+      },
+      "reason": "Reviewed592closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_staging527.py",
+        "sha256": "ec680dfebf12e49c4c88feef5231f1366bf6df9de6b9ffcdeb5b13cea0f9710c"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_staging527.py",
+        "sha256": "ff5e6fecf237003c4db4584b86964ccaea0bac073c5e7eb59f67a72da174ca8c"
+      },
+      "reason": "Reviewed592closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "tests/test_staging527_native.py",
+        "sha256": "684d2ee3bd256d13e13aa13a5523509dbb24fb757d65a21d966f5ee7623c913b"
+      },
+      "after": {
+        "path": "tests/test_staging527_native.py",
+        "sha256": "3c7ca400788cf149f844ca73190711eba6f29203605fe236ea0d18625a86bd77"
+      },
+      "reason": "Reviewed592closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    }
+  ],
+  "scope": "Open thorax30degrees, pelvis/horse fixed. Counter-yaw rein arm30degrees to preserve horseward reach; counterrotate neck and aim eyes at actual motorcycle. Carry head accessories and exact fist/shaft, update reins and follow the rigid hand with inspection camera. Reuse48/501wrist topology; no digit sculpt or drop/hoist.",
+  "authority": {
+    "path": "results/staging527/DIRECTOR527.md",
+    "sha256": "6ea76768ae2314cdfc10e0e8945fe3194fb339d90bcba1d429f40f526ab2bd7d"
+  }
+}

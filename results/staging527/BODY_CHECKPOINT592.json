@@ -1,0 +1,134 @@
+{
+  "status": "METHOD_CHECKPOINT_PASS",
+  "artistic_acceptance": false,
+  "registration_digest": "78926f1fb1f5d2dd4fba23cd8d1f065078086e0c5e6f62c87bc8f3c5b34a3a86",
+  "comparisons": [
+    {
+      "id": "frame_alignment",
+      "status": "PASS",
+      "reference_observation": "Reference438presents the torso relatively openly above its saddle, with the spear-side elbow visible beside the body.",
+      "candidate_observation": "592matched shows the chest/sash and both shoulder directions without requiring a film-footage flip. The film view retains the commanding mounted silhouette.",
+      "largest_mismatch": "The original source spear forearm is still a shelf; that is a pending gesture target, not a body-frame success.",
+      "projection_limits": "Mirrored reference is an analytical facing aid; perspective and body differences prevent exact3Dangle inference. No new arm gesture or audiovisual acceptance.",
+      "reference_images": [
+        {
+          "path": ".runtime/art-direction/drop524-review/reference-frames/ref-0438.png",
+          "sha256": "a25d47aa858bf2545dc29589e24269d8c94854b7ba63db2df71f9f9c74890bff"
+        }
+      ],
+      "intended_images": [
+        {
+          "path": ".runtime/factory-native/staging527-c592-matched/frame.png",
+          "sha256": "f646b9008209e8e181f3257eadcceee5b4e0ce37d1dbb0b14f074ad353ecae03"
+        },
+        {
+          "path": ".runtime/factory-native/staging527-c592-film/frame.png",
+          "sha256": "4c61a2cd6270a2c5b7df3b47553052c38c38429c2568f3ba5a879106b01ae48b"
+        }
+      ],
+      "revealing_images": [
+        {
+          "path": ".runtime/factory-native/staging527-c592-reverse/frame.png",
+          "sha256": "68a9469234c951521edb0584c505e830dd232a749b550e14cf051896d6bac056"
+        },
+        {
+          "path": ".runtime/factory-native/staging527-c592-context/frame.png",
+          "sha256": "916c25de6543a5693bfb91a3aa63f731b3892768f2147bfd15662f2e59f9e3cc"
+        },
+        {
+          "path": ".runtime/factory-native/staging527-c592-palm/frame.png",
+          "sha256": "795bd7a15ae7639f7108cc09d306ed2c50691cba06cf2bee1e2347b1d1aaef7d"
+        }
+      ]
+    },
+    {
+      "id": "mounted_support",
+      "status": "PASS",
+      "reference_observation": "The reference pelvis stays supported in the saddle and the rein-side arm reaches toward the horse.",
+      "candidate_observation": "592reverse shows seated pelvis/legs and a horseward rein reach after counter-yaw;591bunched shoulder was rejected.592palm reveals complete unchanged fist with cuff/wrist attached.",
+      "largest_mismatch": "Full dynamic boundary continuity is not tested by these static body views.",
+      "projection_limits": "Mirrored reference is an analytical facing aid; perspective and body differences prevent exact3Dangle inference. No new arm gesture or audiovisual acceptance.",
+      "reference_images": [
+        {
+          "path": ".runtime/art-direction/drop524-review/reference-frames/ref-0438.png",
+          "sha256": "a25d47aa858bf2545dc29589e24269d8c94854b7ba63db2df71f9f9c74890bff"
+        }
+      ],
+      "intended_images": [
+        {
+          "path": ".runtime/factory-native/staging527-c592-matched/frame.png",
+          "sha256": "f646b9008209e8e181f3257eadcceee5b4e0ce37d1dbb0b14f074ad353ecae03"
+        },
+        {
+          "path": ".runtime/factory-native/staging527-c592-film/frame.png",
+          "sha256": "4c61a2cd6270a2c5b7df3b47553052c38c38429c2568f3ba5a879106b01ae48b"
+        }
+      ],
+      "revealing_images": [
+        {
+          "path": ".runtime/factory-native/staging527-c592-reverse/frame.png",
+          "sha256": "68a9469234c951521edb0584c505e830dd232a749b550e14cf051896d6bac056"
+        },
+        {
+          "path": ".runtime/factory-native/staging527-c592-context/frame.png",
+          "sha256": "916c25de6543a5693bfb91a3aa63f731b3892768f2147bfd15662f2e59f9e3cc"
+        },
+        {
+          "path": ".runtime/factory-native/staging527-c592-palm/frame.png",
+          "sha256": "795bd7a15ae7639f7108cc09d306ed2c50691cba06cf2bee1e2347b1d1aaef7d"
+        }
+      ]
+    },
+    {
+      "id": "directed_attention",
+      "status": "PASS",
+      "reference_observation": "Reference attention belongs to the exchange below the hill, not a requirement to make camera eye contact.",
+      "candidate_observation": "592head faces the actual motorcycle proxy. Context shows the common hill/crowd/bike geography; source readback separates the40degreeoff-axis camera from the26.6m bike target.",
+      "largest_mismatch": "The seated eye target is a1.65m proxy, not exact facial tracking; future changing rider position must refresh it.",
+      "projection_limits": "Mirrored reference is an analytical facing aid; perspective and body differences prevent exact3Dangle inference. No new arm gesture or audiovisual acceptance.",
+      "reference_images": [
+        {
+          "path": ".runtime/art-direction/drop524-review/reference-frames/ref-0438.png",
+          "sha256": "a25d47aa858bf2545dc29589e24269d8c94854b7ba63db2df71f9f9c74890bff"
+        }
+      ],
+      "intended_images": [
+        {
+          "path": ".runtime/factory-native/staging527-c592-matched/frame.png",
+          "sha256": "f646b9008209e8e181f3257eadcceee5b4e0ce37d1dbb0b14f074ad353ecae03"
+        },
+        {
+          "path": ".runtime/factory-native/staging527-c592-film/frame.png",
+          "sha256": "4c61a2cd6270a2c5b7df3b47553052c38c38429c2568f3ba5a879106b01ae48b"
+        }
+      ],
+      "revealing_images": [
+        {
+          "path": ".runtime/factory-native/staging527-c592-reverse/frame.png",
+          "sha256": "68a9469234c951521edb0584c505e830dd232a749b550e14cf051896d6bac056"
+        },
+        {
+          "path": ".runtime/factory-native/staging527-c592-context/frame.png",
+          "sha256": "916c25de6543a5693bfb91a3aa63f731b3892768f2147bfd15662f2e59f9e3cc"
+        },
+        {
+          "path": ".runtime/factory-native/staging527-c592-palm/frame.png",
+          "sha256": "795bd7a15ae7639f7108cc09d306ed2c50691cba06cf2bee1e2347b1d1aaef7d"
+        }
+      ]
+    }
+  ],
+  "open_visible_defects": [],
+  "blast_radius": {
+    "body": "Source mesh/UV/material preserved; pelvis position error0; all25grip guards pass; declared horse probes unchanged.",
+    "owners": "All17head accessories follow head; reins follow supported wrist; actual grip camera follows donor, not obsolete anchor.",
+    "not_qualified": "Gesture envelope, carry/drop timing, source boundary continuity, flag motion, whole leader and production review remain unqualified. This is a body-frame checkpoint only."
+  },
+  "evidence": {
+    "actual": {
+      "path": ".runtime/factory-native/staging527-c592-stageBody/staging527-body.json",
+      "sha256": "c543e2dca5824172f785e553dea4cb4737b25eccdbcc2c18fb8a259c45796686"
+    }
+  },
+  "scope": "Only body/attention/support prerequisites. Gesture envelope stays an execution outcome, not an assumed prerequisite already passed."
+}

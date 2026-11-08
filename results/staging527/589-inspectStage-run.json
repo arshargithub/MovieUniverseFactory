@@ -1,0 +1,42 @@
+{
+  "id": "staging527-c589-inspectStage",
+  "task": "sikh335-supporting-appearance",
+  "step": "inspectStage",
+  "cycle": 589,
+  "fingerprint": "92bd6bec7cbd47861c1619b66b0bffa44d42bdc3decaf18257da9bf185c3c86f",
+  "parent": {
+    "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+    "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+  },
+  "job_digest": "e02ae5930e849595c36ac3057b167996b578cbb8c407b96532caa25c174d79bf",
+  "handler_digest": "b48b5b89afb9c380a05f7f6d4c5ca2b1409b57b48000596fdec21779e51a9723",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/staging527-c589-inspectStage/snapshot.json",
+      "sha256": "958ec8aab10af7cf2c8c08105ac9c6f8e6aea5abd9eeb2ab85bcae3c2080633e"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/staging527-c589-inspectStage/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/staging527-c589-inspectStage/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/staging527-c589-inspectStage/scene.blend",
+      "sha256": "2c9ff73b7db7fbdd8e1790db42f5225973159b0460c5509a115f823fc7ad8485"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/staging527-c589-inspectStage/patch-evidence.json",
+      "sha256": "e253be8b39fc24fbaa64c7964b5f75165959f545dc2ae58eaacb297c9dc3f7b7"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/staging527/inspectStage-recipe589.json",
+    "sha256": "9b90b2c90bc202a99f737946934e94ac97b08726e9de0bff7aaed2e87c3a1896"
+  }
+}

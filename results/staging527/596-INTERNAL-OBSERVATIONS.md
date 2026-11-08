@@ -1,0 +1,3 @@
+#596dense phase and incomplete boundary audit
+
+Dense276..300and actual24/30fpscomparison returned. Static improvement persists across sampled phase: the elbow opens and hand descends; at0.5sthe candidate is behind the reference's lowering, so timing/contact must be refined. Full-speed AVremains Director-owned. The boundary audit's first frame252rendered, then failed because a disposable-camera loop deleted the original camera returned by the new alias. This happened only inside the render worker; source595/596saved files and accepted masters were not modified. Actual275/276and300/301controls remain NOT_RUN, not passed. A reviewed camera copy fixes the diagnostic; redo only the missing controls before authoring.

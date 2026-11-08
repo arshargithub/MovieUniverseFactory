@@ -1,0 +1,144 @@
+[
+  {
+    "id": "stageBody",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/stageBody-recipe595.json",
+      "sha256": "2057d66949f334d3a860ad5632c40cfd9a1d415d030f3bac335b17eb0cc4a423"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+      "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+    },
+    "acceptance": "Check source hand/UV/material, all25horse hashes, other bones, final fist surface, wrist boundaries and ground contact; then matched276/294/300plus reverse/palm/film. Static pose range is not timing or boundary acceptance; reference438carry and462plant are distinct targets."
+  },
+  {
+    "id": "matched",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/matched-recipe595.json",
+      "sha256": "f5c4550d2f50e6c56865ddc7d15b968c6dbafa337df93c798de36996f676db0c"
+    },
+    "acceptance": "Actual276saved/reopenedconnection519_stage_referenceevidence; no source/hash/art acceptance substitution."
+  },
+  {
+    "id": "film",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/film-recipe595.json",
+      "sha256": "a1c621087a53324c71ee5bd87f537b981e78c1eb3f7f2f16dff0b40707f1b6d2"
+    },
+    "acceptance": "Actual276saved/reopenedconnection519_drop_fullevidence; no source/hash/art acceptance substitution."
+  },
+  {
+    "id": "reverse",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/reverse-recipe595.json",
+      "sha256": "076e2b7adcb94a09940a08ef8c5d10ad73c99e7fc218d9d004b9c3701d5f62f6"
+    },
+    "acceptance": "Actual276saved/reopenedconnection519_stage_reverseevidence; no source/hash/art acceptance substitution."
+  },
+  {
+    "id": "context",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/context-recipe595.json",
+      "sha256": "39cd7fd208795a9706bee43fea3fb63285c64c400b2238669b087e587c2620e2"
+    },
+    "acceptance": "Actual276saved/reopenedconnection519_stage_contextevidence; no source/hash/art acceptance substitution."
+  },
+  {
+    "id": "palm",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/palm-recipe595.json",
+      "sha256": "6849ecac6371168b969096dafc058908ed40f99f4df4a07504c23a69c2d42fab"
+    },
+    "acceptance": "Actual276saved/reopenedconnection519_palmarevidence; no source/hash/art acceptance substitution."
+  },
+  {
+    "id": "dorsal",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/dorsal-recipe595.json",
+      "sha256": "ccf60f17b8e0182e23fb66fab265a78493e94d34eed1249475e76d5f447cf51a"
+    },
+    "acceptance": "Actual276saved/reopenedconnection519_dorsalevidence; no source/hash/art acceptance substitution."
+  }
+]

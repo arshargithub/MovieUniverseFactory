@@ -1,0 +1,74 @@
+{
+  "verdict": "PASS",
+  "observation": "Saved/reopened diagnostic images returned for palm. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance.",
+  "comparison": "Source/transport evidence only; reference alignment and natural performance remain unqualified.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/staging527-c595-palm/snapshot.json",
+      "sha256": "18308f0c26606a7cd96293ad642b913de79e6a69670e03460b1d2532d1dd2a9f"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/staging527-c595-palm/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/staging527-c595-palm/script-diagnostics.json",
+      "sha256": "437993a6fce316245a83eac5cc29bd6cc9eaef4c96f29f07b1152a71fd78a80b"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/staging527-c595-palm/frame.png",
+      "sha256": "b9c7ea9d1b19ef5b575f61482cabd62a076cffedbfd840950149234cd12a03aa"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/staging527-c595-palm/frames.json",
+      "sha256": "7ffc39ab78683c3ed32dd6689a8221657646a2913bd8a7857d033265c628c986"
+    },
+    "frame_276": {
+      "path": ".runtime/factory-native/staging527-c595-palm/frame.png",
+      "sha256": "b9c7ea9d1b19ef5b575f61482cabd62a076cffedbfd840950149234cd12a03aa"
+    },
+    "frame_300": {
+      "path": ".runtime/factory-native/staging527-c595-palm/frame-0300.png",
+      "sha256": "65d27e6a57bbfcc4d12903dfac8ca50ea276710fd114ba152f3e66ed317afc97"
+    },
+    "actual_readback": {
+      "path": ".runtime/factory-native/staging527-c595-palm/frames.json",
+      "sha256": "7ffc39ab78683c3ed32dd6689a8221657646a2913bd8a7857d033265c628c986"
+    }
+  },
+  "run_digest": "a6243d411a8a5444f1a7f8ab8a4f078c5ced88e7e3947d3aaec99892348d8b2a",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Saved/reopened diagnostic images returned for palm. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Saved/reopened diagnostic images returned for palm. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Saved/reopened diagnostic images returned for palm. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Saved/reopened diagnostic images returned for palm. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    },
+    "ownership455": {
+      "status": "PASS",
+      "observation": "Saved/reopened diagnostic images returned for palm. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Saved/reopened diagnostic images returned for palm. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    },
+    "grasp_form475": {
+      "status": "NOT_TESTED",
+      "observation": "Saved/reopened diagnostic images returned for palm. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    }
+  }
+}

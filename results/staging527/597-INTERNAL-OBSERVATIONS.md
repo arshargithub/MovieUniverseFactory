@@ -1,0 +1,5 @@
+#597real boundary audit
+
+Actual source-camera275→276is a cut from motorcycle to leader; the edited carry is not an observed continuous-shot actor snap at that entry. The matched diagnostic nevertheless shows the source275pose, kept explicitly as unqualified context.
+
+At300→301the actual matched control is a hard failure: torso/right reach revert and the spear hand loses its connection/visibility when the authored carrier keys end. This is a newly exposed exit-interface defect, not a phase pass. Native595remains best retained pose-only progress. The next narrow correction must retain the tested body/head/rein owners through301and author the actual hand/wrist bridge there, not expand a verified marker without proof. Re-time the plant toward reference0.8s; after contact hold the actual rigid hand/prop world pose while the body settles, rather than letting an apparently planted spear sink with the horse's prep. Preserve source hand and horse; the next hoist remains a separate unqualified motion unit.

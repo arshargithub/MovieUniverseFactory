@@ -1,0 +1,82 @@
+{
+  "verdict": "PASS",
+  "observation": "Saved/reopened diagnostic images returned for matched. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance.",
+  "comparison": "Source/transport evidence only; reference alignment and natural performance remain unqualified.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/staging527-c600-matched/snapshot.json",
+      "sha256": "18308f0c26606a7cd96293ad642b913de79e6a69670e03460b1d2532d1dd2a9f"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/staging527-c600-matched/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/staging527-c600-matched/script-diagnostics.json",
+      "sha256": "437993a6fce316245a83eac5cc29bd6cc9eaef4c96f29f07b1152a71fd78a80b"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/staging527-c600-matched/frame.png",
+      "sha256": "54f342510328d9a94032f2eb54003910a35617d595402969b34a5e65feb8fe37"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/staging527-c600-matched/frames.json",
+      "sha256": "43ec8a427905a04bcb8704cbb866be9517ddc53ec25315080c7fcf9a48ca657e"
+    },
+    "frame_276": {
+      "path": ".runtime/factory-native/staging527-c600-matched/frame.png",
+      "sha256": "54f342510328d9a94032f2eb54003910a35617d595402969b34a5e65feb8fe37"
+    },
+    "frame_296": {
+      "path": ".runtime/factory-native/staging527-c600-matched/frame-0296.png",
+      "sha256": "30702420a97f5ac38687226067777504ea96702b1776abb59230ebb63faea858"
+    },
+    "frame_301": {
+      "path": ".runtime/factory-native/staging527-c600-matched/frame-0301.png",
+      "sha256": "fcc6782baee3e2a989890296358cb3b9c33af4417162b1ac273593961cf97704"
+    },
+    "actual_readback": {
+      "path": ".runtime/factory-native/staging527-c600-matched/frames.json",
+      "sha256": "43ec8a427905a04bcb8704cbb866be9517ddc53ec25315080c7fcf9a48ca657e"
+    }
+  },
+  "run_digest": "9d3d6180672d03d34dc3c0a3d8fa0048a7e7cc5ad693b0b26c0d473063bcd330",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Saved/reopened diagnostic images returned for matched. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Saved/reopened diagnostic images returned for matched. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Saved/reopened diagnostic images returned for matched. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Saved/reopened diagnostic images returned for matched. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    },
+    "ownership455": {
+      "status": "PASS",
+      "observation": "Saved/reopened diagnostic images returned for matched. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Saved/reopened diagnostic images returned for matched. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    },
+    "grasp_form475": {
+      "status": "NOT_TESTED",
+      "observation": "Saved/reopened diagnostic images returned for matched. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    },
+    "drop_clock527": {
+      "status": "NOT_TESTED",
+      "observation": "Saved/reopened diagnostic images returned for matched. Transport only: image observations/reference correspondence must be assessed separately; no pose/art acceptance."
+    }
+  }
+}

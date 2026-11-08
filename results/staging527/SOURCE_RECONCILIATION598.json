@@ -1,0 +1,64 @@
+{
+  "changes": [
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_connection519.py",
+        "sha256": "d052290e04457717d29c50ef69c7672c8b48809dce8117216eaae710174a9450"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_connection519.py",
+        "sha256": "400270c91b999093ddf581b90bcf58684a909c173c65f1f2a8d5621df41b4574"
+      },
+      "reason": "Reviewed598closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_control.py",
+        "sha256": "ee7876df183cb7f11032a8af097ff74180a60e82f0c8f77992a4b961530b1943"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_control.py",
+        "sha256": "26cc4d8e3f383eccd5a0c853042757b3eaa475b18939d94deb7c0f0758bfc09f"
+      },
+      "reason": "Reviewed598closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_pose527.py",
+        "sha256": "6305e34e7685efd29e99fb32e1488afc9de71cb020f9185b735bdc13f097317e"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_pose527.py",
+        "sha256": "cc079d009e41cb0bc1bb37bd6b409474c75e2a9953138fec3286074b1dd118dc"
+      },
+      "reason": "Reviewed598closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_staging527.py",
+        "sha256": "ff5e6fecf237003c4db4584b86964ccaea0bac073c5e7eb59f67a72da174ca8c"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_staging527.py",
+        "sha256": "b07210f55ffa0bb25b2bfcfc4c900b9f417d9f4ac62e3973e6443e38a2c71841"
+      },
+      "reason": "Reviewed598closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "tests/test_staging527_native.py",
+        "sha256": "293132eb55679474926b764ceadc1c28c6fb174a7b919e637902243901d65030"
+      },
+      "after": {
+        "path": "tests/test_staging527_native.py",
+        "sha256": "bce66e112c2898f621b310b3a15c5234d86951504f3b7186de690862e88fac6b"
+      },
+      "reason": "Reviewed598closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    }
+  ],
+  "scope": "Retain tested571body staging. Plant296; hold the exact fist/prop world pose through301while the body settles; solve elbow to that anchor. Reuse48/501connector topology. All26frames retain strict raw/form/horse/other-bone/ground guards.301wrist is transiently deferred only inside the unsaved constructor; final26frameproof is mandatory. No new hand shape, hoist or flag claim.",
+  "authority": {
+    "path": "results/staging527/DIRECTOR527.md",
+    "sha256": "6ea76768ae2314cdfc10e0e8945fe3194fb339d90bcba1d429f40f526ab2bd7d"
+  }
+}

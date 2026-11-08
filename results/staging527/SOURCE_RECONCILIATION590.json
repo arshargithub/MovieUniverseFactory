@@ -1,0 +1,42 @@
+{
+  "changes": [
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_connection519.py",
+        "sha256": "dfb65e66680979d9e0a61c85f43d42a1da0120a417f50a9c5295049f3927e2a4"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_connection519.py",
+        "sha256": "adde1095f82afe7e913854036b39feb9f24a9c37b98aded737ad5564cafd0bd1"
+      },
+      "reason": "Reviewed590closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_control.py",
+        "sha256": "f38f59c15c709fa2d99375ec6f150f2817569b3a09afaf653329a7e17caf9ab5"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_control.py",
+        "sha256": "2223bf809c94163fe9146dd95f65852ea03b6eff8fccb6294af178288b1f81fa"
+      },
+      "reason": "Reviewed590closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    },
+    {
+      "before": {
+        "path": "src/movie_factory/adapters/blender/nihang_staging527.py",
+        "sha256": "c9a1663aa7f023a032c404a4d78b913f042d66e8b2f63e669ee3b1ff49962e44"
+      },
+      "after": {
+        "path": "src/movie_factory/adapters/blender/nihang_staging527.py",
+        "sha256": "ec680dfebf12e49c4c88feef5231f1366bf6df9de6b9ffcdeb5b13cea0f9710c"
+      },
+      "reason": "Reviewed590closed torso/head/owner pose and bounded named diagnostic cameras, no source shape or horse authoring."
+    }
+  ],
+  "scope": "Test30degreedistributed thorax opening toward the low425view while pelvis/horse stay fixed. Counterrotate neck and aim actual eye-front geometry toward seated-rider proxy at the motorcycle, not camera. Carry rigid eyes/turban/beard with head and exact fist/shaft with wrist; update separate rein endpoints. Reuse proven48/501fixed wrist topology, no digit reconstruction. This is mounted-frame proof, no new drop/hoist.",
+  "authority": {
+    "path": "results/staging527/DIRECTOR527.md",
+    "sha256": "6ea76768ae2314cdfc10e0e8945fe3194fb339d90bcba1d429f40f526ab2bd7d"
+  }
+}

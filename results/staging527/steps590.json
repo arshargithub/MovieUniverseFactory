@@ -1,0 +1,124 @@
+[
+  {
+    "id": "stageBody",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/stageBody-recipe590.json",
+      "sha256": "eeafda68743b27cb3afb2f77859f0cb98176afaa57606860d73109c0c50d742d"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/grip521-c571-carryConnection/scene.blend",
+      "sha256": "1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c"
+    },
+    "acceptance": "All25frames276..300source hand/body UV/material, frozen horse7pose hashes, pelvis anchor, eye direction, zero wrist boundaries and independent final-fist surface guard first. Actual fresh matched-body, film, reverse, bike-context and palm images at276then reveal framing/support/contact regressions. Reject wrong body/gaze even if numeric guard passes; no phase or art acceptance from transport."
+  },
+  {
+    "id": "matched",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/matched-recipe590.json",
+      "sha256": "34168ef10d7ba46ab8dbf0ccdd6c2fbc441152a78317b54724f3829c24d47aa4"
+    },
+    "acceptance": "Actual276saved/reopenedconnection519_stage_referenceevidence; no source/hash/art acceptance substitution."
+  },
+  {
+    "id": "film",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/film-recipe590.json",
+      "sha256": "d905b4a8bf46f1d6c29dde445d41561d9a31788ca44af112dc0f6c393ddd4832"
+    },
+    "acceptance": "Actual276saved/reopenedconnection519_drop_fullevidence; no source/hash/art acceptance substitution."
+  },
+  {
+    "id": "reverse",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/reverse-recipe590.json",
+      "sha256": "c02aee22af5b4bfafdd2f353328d9ae5911d68195348a888076d9228339716e1"
+    },
+    "acceptance": "Actual276saved/reopenedconnection519_stage_reverseevidence; no source/hash/art acceptance substitution."
+  },
+  {
+    "id": "context",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/context-recipe590.json",
+      "sha256": "39cd7fd208795a9706bee43fea3fb63285c64c400b2238669b087e587c2620e2"
+    },
+    "acceptance": "Actual276saved/reopenedconnection519_stage_contextevidence; no source/hash/art acceptance substitution."
+  },
+  {
+    "id": "palm",
+    "kind": "proof",
+    "depends_on": [
+      "stageBody"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475"
+    ],
+    "native_recipe": {
+      "path": "results/staging527/palm-recipe590.json",
+      "sha256": "a6fb9c255e2a9564f95c500199bd01623f7717a4e93bac9d2ca8e57e9b4af503"
+    },
+    "acceptance": "Actual276saved/reopenedconnection519_palmarevidence; no source/hash/art acceptance substitution."
+  }
+]

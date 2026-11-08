@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "reason": "authority_exhausted",
+  "evidence": {
+    "report": {
+      "path": "results/staging527/REPORT527.md",
+      "sha256": "b9f41b7810119d2cd75485e0dacc9043e4bf8d36e5adc967793c312d67d5f983"
+    },
+    "media": {
+      "path": "results/staging527/MEDIA601.json",
+      "sha256": "2245176786451ea8eb5383139fc5addd1c7d70981e1015d44291d6bf84516203"
+    },
+    "progress": {
+      "path": "results/staging527/PROGRESS600.jpg",
+      "sha256": "c71c9ab4c2268648150bbe350d1f1cd649989d4ab4546d8d140561070caf29e2"
+    },
+    "final": {
+      "path": "results/staging527/FINAL527.json",
+      "sha256": "5cf644e4ae70eac3eb3d5929d6a691caa568591ac85fea5faffbb8ff80bf2412"
+    },
+    "storage": {
+      "path": "results/staging527/STORAGE_RECONCILIATION.json",
+      "sha256": "9b73680508419bf8b532cd2b6966c0d4f41d28fed508164cc174c54fe7899551"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh335-supporting-appearance",
+  "cycle": 601,
+  "progress": {
+    "task": "sikh335-supporting-appearance",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 324,
+    "historical_slots": 261,
+    "remaining": 0,
+    "feature_age": {
+      "leader-grasp-anatomy": 248
+    },
+    "completed_result_age": {
+      "leader-grasp-anatomy": 248
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "leader-grasp-anatomy": 1
+    },
+    "lineage": [
+      "leader-finish429",
+      "nihang-form",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "leader-finish429": 258,
+      "nihang-form": 324,
+      "trailer01": 324,
+      "release01": 324
+    },
+    "retirement": [],
+    "warnings": [
+      "leader-grasp-anatomy"
+    ],
+    "blocked_features": [
+      "leader-grasp-anatomy"
+    ],
+    "proof_stamps": {
+      "leader-grasp-anatomy": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  }
+}

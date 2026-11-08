@@ -1,0 +1,131 @@
+{
+  "manifest": {
+    "path": "results/staging527/outcome599.json",
+    "sha256": "4b688b56742097426e952387a0021a30a3afb68ff487048315a9a72e7f3353f5"
+  },
+  "amendment": {
+    "path": "results/staging527/outcome599-amendment.json",
+    "sha256": "f7f35aadcd046a5a6be27eaf54697a3f4eafceaa5d5b9fc22799db482db46d92"
+  },
+  "claims": [
+    "drop527_carry",
+    "drop527_descent",
+    "drop527_plant",
+    "drop527_exit"
+  ],
+  "motion_phases": {
+    "unit_phase": "initial_side_drop527",
+    "targets": [
+      {
+        "id": "carry",
+        "claim": "drop527_carry",
+        "positive_target": "A raised hand beside the shoulder and a steep projected forearm carry the upright spear; no forward shelf and no face obstruction.",
+        "criterion": "leader",
+        "cell": "drop527_carry",
+        "reference": "leader_reference429",
+        "reference_frames": [
+          438,
+          441,
+          444
+        ],
+        "candidate_frames": [
+          276,
+          279,
+          281
+        ],
+        "views": [
+          "connection519_stage_reference",
+          "connection519_stage_reverse",
+          "connection519_drop_full",
+          "connection519_palmar",
+          "connection519_dorsal"
+        ],
+        "reference_phase": "carry",
+        "observation_method": "Actual timed reference/candidate phase frames, intended/reverse plus both hand views; numeric world-contact/source guards are vetoes, not performance acceptance."
+      },
+      {
+        "id": "descent",
+        "claim": "drop527_descent",
+        "positive_target": "The forearm supplies most of the lowering beside the torso; the elbow opens with a comparatively quiet upper arm, without a forward reach, fixed elbow or extreme wrist fold.",
+        "criterion": "leader",
+        "cell": "drop527_descent",
+        "reference": "leader_reference429",
+        "reference_frames": [
+          447,
+          450,
+          453,
+          456
+        ],
+        "candidate_frames": [
+          282,
+          286,
+          290,
+          294
+        ],
+        "views": [
+          "connection519_stage_reference",
+          "connection519_stage_reverse",
+          "connection519_drop_full",
+          "connection519_palmar",
+          "connection519_dorsal"
+        ],
+        "reference_phase": "descent",
+        "observation_method": "Actual timed reference/candidate phase frames, intended/reverse plus both hand views; numeric world-contact/source guards are vetoes, not performance acceptance."
+      },
+      {
+        "id": "plant",
+        "claim": "drop527_plant",
+        "positive_target": "The deliberately lowered spear meets the actual hill at about0.8s and remains planted while the body settles; the enclosing fist and upright shaft contact stay intact.",
+        "criterion": "leader",
+        "cell": "drop527_plant",
+        "reference": "leader_reference429",
+        "reference_frames": [
+          462,
+          465
+        ],
+        "candidate_frames": [
+          296,
+          297,
+          300
+        ],
+        "views": [
+          "connection519_stage_reference",
+          "connection519_stage_reverse",
+          "connection519_drop_full",
+          "connection519_palmar",
+          "connection519_dorsal"
+        ],
+        "reference_phase": "plant",
+        "observation_method": "Actual timed reference/candidate phase frames, intended/reverse plus both hand views; numeric world-contact/source guards are vetoes, not performance acceptance."
+      },
+      {
+        "id": "exit",
+        "claim": "drop527_exit",
+        "positive_target": "The actual300to301handoff retains the staged body/rein support and a connected source-exact fist, with the planted hand/prop world pose held; no disappearance or snap before the separate hoist.",
+        "criterion": "leader",
+        "cell": "drop527_exit",
+        "reference": "leader_reference429",
+        "reference_frames": [
+          465
+        ],
+        "candidate_frames": [
+          300,
+          301
+        ],
+        "views": [
+          "connection519_stage_reference",
+          "connection519_stage_reverse",
+          "connection519_drop_full",
+          "connection519_palmar",
+          "connection519_dorsal"
+        ],
+        "reference_phase": "plant",
+        "observation_method": "Actual timed reference/candidate phase frames, intended/reverse plus both hand views; numeric world-contact/source guards are vetoes, not performance acceptance."
+      }
+    ],
+    "camera_routes": {
+      "path": "results/staging527/CAMERA_ROUTE527.json",
+      "sha256": "a1ccf8518537de9ff23d51fbf92a473232d51d54480b49b04e102d99c4f4343d"
+    }
+  }
+}

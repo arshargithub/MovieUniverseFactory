@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "purpose": "negative_control",
+  "conditions": {
+    "metric_key": "absolute_phase_error_seconds",
+    "comparator": "lte",
+    "threshold": 0.1,
+    "coordinate_space": "elapsed_seconds",
+    "profile": "Reference438origin30fps; candidate276origin24fps; onset444/281 and plant462/296. Sampling uncertainty <=1frame per source.",
+    "cells": [
+      "onset",
+      "plant"
+    ]
+  },
+  "applicability": "Clock-only tolerance0.1s exceeds one-frame uncertainty from each source (0.075s); rejects actual595late contact0.2s. No universal performance threshold.",
+  "control": {
+    "candidate": {
+      "version": "staging527-595-clock-control",
+      "artifacts": {
+        "native": {
+          "path": ".runtime/factory-native/staging527-c595-stageBody/scene.blend",
+          "sha256": "e4c21ca0a41c3ed7f23422f4583d3ee6871c8f0e3ac50a3d97c6f44008a47340"
+        },
+        "readback": {
+          "path": ".runtime/factory-native/staging527-c595-stageBody/pose527.json",
+          "sha256": "aad02f6040eaa96be93d0d0883ab461f22770608cc097b6146ed0ba0012a8d25"
+        }
+      }
+    },
+    "cell": "plant",
+    "measurement": {
+      "path": "results/staging527/clock599-negative_control-raw.json",
+      "sha256": "42005c2d5d82b0ef39fba749be2c051e884d228289830e3f9a5b7f113a251a87"
+    }
+  }
+}

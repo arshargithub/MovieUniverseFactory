@@ -1,0 +1,54 @@
+{
+  "id": "staging527-c600-reverse",
+  "task": "sikh335-supporting-appearance",
+  "step": "reverse",
+  "cycle": 600,
+  "fingerprint": "3190503851de86635f0dce55d1a70a66758d7ba6413d46aa9b9104be820ce9bf",
+  "parent": {
+    "path": ".runtime/factory-native/staging527-c600-stageBody/scene.blend",
+    "sha256": "206b3f0aa2cc46d618b36f91c4506b50e834974b9e8c183fed5c0facf4d89c3f"
+  },
+  "job_digest": "11984f39e219932379c3f56cbd87f621257516a3c92fe669c985318dff1c22c4",
+  "handler_digest": "716c5e73714f11849b8f2a3014934cb3ea5b0a21278cfa8cc00eb5c8c23ea492",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/staging527-c600-reverse/snapshot.json",
+      "sha256": "18308f0c26606a7cd96293ad642b913de79e6a69670e03460b1d2532d1dd2a9f"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/staging527-c600-reverse/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/staging527-c600-reverse/script-diagnostics.json",
+      "sha256": "437993a6fce316245a83eac5cc29bd6cc9eaef4c96f29f07b1152a71fd78a80b"
+    },
+    "frame": {
+      "path": ".runtime/factory-native/staging527-c600-reverse/frame.png",
+      "sha256": "5b79ecbb599d703c794cf0a6902219cfcd6960570769ea4dd7277abf998cce13"
+    },
+    "frames": {
+      "path": ".runtime/factory-native/staging527-c600-reverse/frames.json",
+      "sha256": "dd417ce9fc22b01b3d0e78f423fe227a55eb0a6449bb78f53047c644966cb0c1"
+    },
+    "frame_276": {
+      "path": ".runtime/factory-native/staging527-c600-reverse/frame.png",
+      "sha256": "5b79ecbb599d703c794cf0a6902219cfcd6960570769ea4dd7277abf998cce13"
+    },
+    "frame_296": {
+      "path": ".runtime/factory-native/staging527-c600-reverse/frame-0296.png",
+      "sha256": "9aad92a03109bd75ee9a46261fd5df434b81bf7f94c34451d7738aaaf9ecfd74"
+    },
+    "frame_301": {
+      "path": ".runtime/factory-native/staging527-c600-reverse/frame-0301.png",
+      "sha256": "14c438a00651286e8cc0cc6dd58651cb035ab7350c3eca6d4252b3c87f3abaff"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/staging527/reverse-recipe600.json",
+    "sha256": "75d8ee5c3c348b896df12a0cfc44ecda4f542f0f3b3fc4aebda6ed4e95a9250d"
+  }
+}
