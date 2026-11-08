@@ -11,7 +11,7 @@ def save(name,value):
  return bind(f)
 b=json.loads((D/'brief619.json').read_text())
 paths={'retained_native':'.runtime/factory-native/wrist528-c616-boundaryOwner/scene.blend','read_only_native617':'.runtime/factory-native/wrist528-c617-sourceRead/scene.blend','read_only_native618':'.runtime/factory-native/wrist528-c618-qualityAfter/scene.blend',
- 'comparison':'results/wrist528/media617/pair-review-v2.mp4','revealing':'results/wrist528/media617/reverse-review-v2.mp4','context':'results/wrist528/media618/portrait-review.mp4'}
+ 'read_only_native619':'.runtime/factory-native/wrist528-c619-sourceRead/scene.blend','comparison':'results/wrist528/media617/pair-review-v2.mp4','revealing':'results/wrist528/media617/reverse-review-v2.mp4','context':'results/wrist528/media618/portrait-review.mp4'}
 candidate=dict(id='wrist528-initial-drop616-review619',artifacts={k:bind(R/v) for k,v in paths.items()},scope='Wrist/initial side drop276..301and real continuity handles; unaccepted read-only aliases explicitly included, not new artistic masters.')
 save('candidate.json',candidate)
 before=json.loads((R/'.runtime/factory-native/wrist528-c618-qualityBefore/quality528.json').read_text());after=json.loads((R/'.runtime/factory-native/wrist528-c618-qualityAfter/quality528.json').read_text())

@@ -18,7 +18,7 @@ with scope():
  elif name=='sourceRead':
   q=R/run['artifacts']['snapshot']['path'];a=json.loads(q.read_text());assert a and run['artifacts'].get('native')
   assert p.read_json(R,run['recipe']['path'])['operation']=='nihang_save'
-  note='Actual source616read-only save/reopen and snapshot returned under the qualified save handler. No authoring operation, source promotion, motion or artistic qualification. Dense images consume transport only.'
+  note='Actual planned parent read-only save/reopen and snapshot returned under the qualified save handler. No authoring operation, source promotion, motion or artistic qualification. Dense images consume transport only.'
  elif name=='boundaryOwner':
   q=R/f'.runtime/factory-native/wrist528-c{N}-boundaryOwner/ownership528.json';a=json.loads(q.read_text())
   assert a['guard_status']=='PASS' and not a['known_failures'] and a['raw_hand_unchanged']
