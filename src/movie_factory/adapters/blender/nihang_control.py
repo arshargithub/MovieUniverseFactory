@@ -21,7 +21,7 @@ GRIP482_VIEWS={'grip482_thumb_oblique','grip482_thumb_over','grip482_finger_obli
 GRIP495_VIEWS={'grip495_shot_medium','grip495_shot_close'}
 WRIST508_VIEWS={'grip508_'+n for n in ['palmar','dorsal','axial','thumb','shotClose','shotMedium']}
 CONNECTION521_VIEWS={'connection521_'+n for n in ['palmar','dorsal','axial','chain_reverse']}
-CONNECTION519_VIEWS={'connection519_'+n for n in ['palmar','dorsal','axial','shotMedium','chain','chain_reverse','drop_full','stage_reference','stage_reverse','stage_context','audit_handles527','audit_reference527','palm_high528','palm_quarter528']}
+CONNECTION519_VIEWS={'connection519_'+n for n in ['palmar','dorsal','axial','shotMedium','chain','chain_reverse','drop_full','stage_reference','stage_reverse','stage_context','audit_handles527','audit_reference527','palm_high528','palm_quarter528','headTorso529']}
 GRIP481_VIEWS={f'grip481_native_{p}_{v}' for p in ('open','compact','full') for v in ('front','reverse','top')}
 ANATOMY386_VIEWS = {'anatomy_chest_front386','anatomy_chest_side386','anatomy_chest_oblique386'}
 
@@ -135,6 +135,24 @@ def staging527_camera_route(frame):
 def diagnostic_camera(bpy,view):
     """Named evidence/coverage camera; never edits actor or source camera keys."""
     from mathutils import Vector
+    if view=='connection519_headTorso529':
+        camera=diagnostic_camera(bpy,'connection519_stage_reference')
+        rig=bpy.data.objects['MF coherent Nihang rig']
+        pos=lambda n:rig.matrix_world@rig.pose.bones[n].head
+        side=pos('upperarm01.L')-pos('upperarm01.R');up=pos('spine01')-pos('spine05')
+        front=side.cross(up);front.z=0;front.normalize()
+        # Same source facing sign as the head-target helper, observed on616.
+        def center_of(name):
+            ob=bpy.data.objects[name]
+            return sum((ob.matrix_world@v.co for v in ob.data.vertices),Vector())/len(ob.data.vertices)
+        eyes=sum((center_of(n) for n in ['eyeball.L','eyeball.R']),Vector())/2
+        pupils=sum((center_of(n) for n in ['pupil.L','pupil.R']),Vector())/2
+        if front.dot(pupils-eyes)<0:front=-front
+        center=(pos('head')+pos('spine01'))/2+Vector((0,0,.07))
+        camera.location=center+front*.95+Vector((0,0,.10))
+        camera.rotation_euler=(center-camera.location).to_track_quat('-Z','Y').to_euler()
+        camera.data.ortho_scale=.82;camera.data.clip_start=.01
+        return camera
     if view=='connection519_audit_handles527':
         # External424/425assembly selects these camera profiles; scene.camera
         # alone does not describe the intended film view of this interval.
