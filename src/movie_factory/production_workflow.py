@@ -421,7 +421,11 @@ class Controller:
                                 'mode': mode, 'offline_only': mode == 'offline',
                                 'frozen_evidence_only': mode == 'frozen_evidence', 'production_approved': False},
                                'BRIEFING' if route == 'production' else 'LIGHTWEIGHT')
-        return self._change(task, event_id, 'create', [route, authority, max_corrections, direction, mode, admission], apply)
+        result = self._change(task, event_id, 'create', [route, authority, max_corrections, direction, mode, admission], apply)
+        from . import standing_authority528 as standing
+        if route == 'production' and mode == 'local_native' and standing.policy(self.root):
+            standing.grant(self, task, event_id + ':standing528')
+        return result
 
     @pk.hash_checked
     def _fresh(self, state):
@@ -679,7 +683,7 @@ class Controller:
             return self._planning_repair(state, target, [reason])
         return self._change(task, event_id, 'replan', [target, reason], apply)
 
-    def recover_native_control(self, task, admission, direction, reason, event_id, *, registration_evidence=None, startup_allowance=None):
+    def recover_native_control(self, task, admission, direction, reason, event_id, *, registration_evidence=None, startup_allowance=None, recovery528=None):
         """Bounded technical recovery, never an artistic review/correction reset.
 
         Only failed source-preserving controls qualify. A fresh continuation
@@ -705,7 +709,7 @@ class Controller:
             if startup_allowance is not None:
                 from .native_startup_recovery import allowance_limit
                 recovery_limit = allowance_limit(self.root, state, startup_allowance, retry=True)
-            require(state.get('technical_recoveries', 0) < recovery_limit, 'TECHNICAL_RECOVERY_LIMIT')
+            require(recovery528 is not None or state.get('technical_recoveries', 0) < recovery_limit, 'TECHNICAL_RECOVERY_LIMIT')
             for key in ('intent', 'deliverable_id', 'references', 'protected', 'beat_intents'):
                 require(direction[key] == state['direction'][key], 'RECOVERY_SCOPE_CHANGED:' + key)
             runs = [json.loads(r[0]) for r in con.execute(
@@ -743,13 +747,21 @@ class Controller:
             # Authoring can be retried only when the exact unchanged handler
             # demonstrably never reached Python. Retain the failed charged cycle.
             fixed=all(x.get('native_recipe') and pk.read_json(self.root,x['native_recipe']['path'])['operation'] in {'nihang_save','nihang_render'} for x in planned)
-            if not fixed and not registration:
+            if (not fixed or recovery528 is not None) and not registration:
                 from .native_startup_recovery import verify
                 from .native_admission import engine_digest
                 require(len(runs)==1 and runs[0]['status']=='FAILED','RECOVERY_ONLY_UNSTARTED_JOB')
                 step=next(x for x in planned if x['id']==runs[0]['step'])
                 startup_evidence=verify(self.root,runs[0],step,engine_digest())
             require(startup_allowance is None or bool(startup_evidence), 'ALLOWANCE_ONLY_VERIFIED_STARTUP')
+            if recovery528 is not None:
+                require(bool(startup_evidence), 'STANDING528_ONLY_VERIFIED_STARTUP')
+                recovery_record = pk.read_json(self.root, recovery528['path'])
+                require(recovery_record.get('failed_run') == runs[0]['id']
+                        and recovery_record.get('startup_evidence') == startup_evidence,
+                        'STANDING528_EXACT_STARTUP_FAILURE')
+                from .standing_authority528 import consume
+                consume(self.root, con, state, 'startup', recovery528, event_id + ':reserve528')
             for step in planned:
                 recipe=step.get('native_recipe');require(recipe is not None,'RECOVERY_ONLY_FIXED_CONTROLS');rc.binding(self.root,recipe)
             old_sources = {s['id']: s for s in state['direction']['context_sources']}
@@ -765,7 +777,8 @@ class Controller:
                 'verified_startup_failure':bool(startup_evidence),'startup_evidence':startup_evidence,
                 'registration_recovery':registration,'registration_evidence':registration_evidence if registration else None,
                 'cycle':state['cycle'],'recipes':[x['native_recipe'] for x in planned],
-                **({'startup_allowance':startup_allowance} if startup_allowance is not None else {})})
+                **({'startup_allowance':startup_allowance} if startup_allowance is not None else {}),
+                **({'recovery528':recovery528} if recovery528 is not None else {})})
             state['revision_authority'] = routed['request']['authority']
             state['revision_reason'] = reason
             state['direction'] = direction
@@ -774,6 +787,7 @@ class Controller:
             return self._stage(state, 'BRIEFING')
         payload=[admission,direction,reason]+([registration_evidence] if registration_evidence is not None else [])
         if startup_allowance is not None: payload.append(startup_allowance)
+        if recovery528 is not None: payload.append(recovery528)
         return self._change(task, event_id, 'recover_native_control', payload, apply)
 
     def reconcile_recovery_planner(self, task, admission, reason, event_id, *, direction=None):
@@ -835,6 +849,8 @@ class Controller:
             state['direction'].update(intent=brief['intent'], references=brief['references'], protected=brief['protected'],
                                       beat_intents=brief['expert_plan']['beat_intents'],
                                       knowledge_task=brief['knowledge_task'], knowledge_digest=brief['knowledge_digest'])
+            if grounding is not None and grounding.get('context_expansion528'):
+                state['direction']['context_expansion528'] = grounding['context_expansion528']
             if brief.get('reference_readiness') is not None:
                 state['direction']['reference_scope'] = brief['reference_readiness']['scope']
             # Explicit reviewed rebase only. Metadata/status cannot be silently
@@ -908,7 +924,11 @@ class Controller:
             state=self._state(con,task);retro.fresh(con,state)
             require(state['stage']=='BRIEFING' and state['cycle']<=state['max_corrections']
                     and not state.get('candidate') and not state.get('review'),'PREDISPATCH_ONLY')
-            require(state.get('predispatch_transport_repairs',0)<1,'PREDISPATCH_REPAIR_EXHAUSTED')
+            if evidence.get('standing528'):
+                from .standing_authority528 import consume
+                consume(self.root, con, state, 'admission', evidence['standing528'], event_id + ':reserve528')
+            else:
+                require(state.get('predispatch_transport_repairs',0)<1,'PREDISPATCH_REPAIR_EXHAUSTED')
             require(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'JOB_STILL_ACTIVE')
             require(not con.execute('SELECT 1 FROM native_runs WHERE task=? AND cycle=?',(task,state['cycle'])).fetchone(),'PREDISPATCH_NATIVE_ALREADY_ATTEMPTED')
             require(routed['request']['authority']==(state.get('revision_authority') or state['authority']),'PREDISPATCH_AUTHORITY_CHANGED')
@@ -929,7 +949,11 @@ class Controller:
             state=self._state(con,task);retro.fresh(con,state)
             require(state.get('predispatch_transport_repairs')==1 and state['stage']=='BRIEFING'
                     and not state.get('candidate') and not state.get('review'),'PREDISPATCH_ONLY')
-            require(state.get('predispatch_transport_reconciliations',0)<3,'PREDISPATCH_RECONCILIATION_EXHAUSTED')
+            if evidence.get('standing528'):
+                from .standing_authority528 import consume
+                consume(self.root, con, state, 'admission', evidence['standing528'], event_id + ':reserve528')
+            else:
+                require(state.get('predispatch_transport_reconciliations',0)<3,'PREDISPATCH_RECONCILIATION_EXHAUSTED')
             require(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'JOB_STILL_ACTIVE')
             require(not con.execute('SELECT 1 FROM native_runs WHERE task=? AND cycle=?',(task,state['cycle'])).fetchone(),'PREDISPATCH_NATIVE_ALREADY_ATTEMPTED')
             pp.sources(self.root,state['direction']);pp.source_context(self.root,state['direction'])
@@ -1240,12 +1264,18 @@ class Controller:
                 with closing(self.connect()) as con:
                     if quality.policy(self.root, con):
                         require(any(x.get('status') in {'AWAITING_DIRECTOR_AV', 'AWAITING_DIRECTOR_PHASE_AV',
-                                                       'AWAITING_DIRECTOR_STATIC_REVIEW'} for x in proposals),
+                                                       'AWAITING_DIRECTOR_STATIC_REVIEW', 'AWAITING_DIRECTOR_WORK_PACKAGE'} for x in proposals),
                                 'QUALITY511_REGISTERED_REVIEW_PROPOSAL_REQUIRED')
                 # Director456: every newly submitted video needs frame-exact
                 # review metadata. Historical receipts/files remain unchanged.
                 from .review_metadata456 import validate_queue
                 for proposal in proposals:
+                    if proposal.get('status') == 'AWAITING_DIRECTOR_WORK_PACKAGE':
+                        from .standing_authority528 import validate_queue as standing_queue
+                        with closing(self.connect()) as con:
+                            standing_queue(self.root, con, state, proposal)
+                        director_av = True
+                        continue
                     if proposal.get('status') == 'AWAITING_DIRECTOR_STATIC_REVIEW':
                         from . import output_review485
                         with closing(self.connect()) as con:

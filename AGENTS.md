@@ -225,6 +225,15 @@ task source decisions before treating historical pending fields as current.
 
 ## Adopted397 integrated governance
 
+Director528 adopts standing bounded operational authority. Read
+`docs/knowledge/STANDING_OPERATIONAL_AUTHORITY_528.md` for task-only context
+headroom, grant-wide technical recovery reserves, explicitly unaccepted
+within-package diagnostic chaining and evidence-checked pending Director queues.
+These supersede conflicting administrative prerequisites only within their
+specified bounds. Quality, actual review, accepted masters, history, retirement,
+finite artistic allocations, model/spend authority and production acceptance
+remain binding. Agent-owned micro-task decomposition is not a routine handoff.
+
 Director485 adopts the post-execution image-review boundary. Read
 `docs/knowledge/OUTPUT_REVIEW_485.md` before new artistic promotion, consumption
 of artistic prerequisites or production-media handoff. Registered frozen-image

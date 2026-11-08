@@ -1,5 +1,7 @@
 # Post-execution image review — Director485
 
+Director528 adds [standing bounded operational authority](STANDING_OPERATIONAL_AUTHORITY_528.md). Read its explicit diagnostic/pending-review distinction before applying older administrative prerequisites; artistic promotion and acceptance remain unchanged.
+
 **Director513 scoped diagnostic extension:** a single explicitly authorized,
 source-bound calibration campaign may reserve up to4calls only with a frozen
 two-domain manifest (first screen plus identical repeat per domain). Ordinary

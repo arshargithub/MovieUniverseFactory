@@ -261,6 +261,19 @@ def handoff(root, con, state, reason, proposals):
     registration = contract(root, state['brief'])
     if not registration:
         return
+    if any(p.get('status') == 'AWAITING_DIRECTOR_WORK_PACKAGE' for p in proposals):
+        from .standing_authority528 import validate_queue
+        for p in proposals:
+            if p.get('status') == 'AWAITING_DIRECTOR_WORK_PACKAGE':
+                declaration = p.get('handoff527', {})
+                need(declaration.get('purpose') == 'candidate_review', 'REVIEW_PURPOSE')
+                comparisons(root, registration, declaration.get('comparisons', []))
+                if registration.get('motion_phases'):
+                    motion = motion_phases(root, state['brief'], registration)
+                    comparisons(root, {'targets':[dict(id=k) for k in motion]},
+                                declaration.get('motion_comparisons', []))
+                validate_queue(root, con, state, p)
+        return  # Pending human judgment; no legacy phase-PASS contradiction.
     queues = [p for p in proposals if p.get('status') in {'AWAITING_DIRECTOR_AV',
                'AWAITING_DIRECTOR_PHASE_AV', 'AWAITING_DIRECTOR_STATIC_REVIEW'}]
     need(queues, 'REVIEW_QUEUE_REQUIRED')

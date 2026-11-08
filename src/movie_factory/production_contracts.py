@@ -336,6 +336,9 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
     for proof in d.get('input_proofs', []):
         if step in proof.get('consumer_steps',[]):
             need(proof.get('artifact') == parent, 'INPUT_PROOF_NATIVE_SOURCE_MISMATCH')
+            if proof.get('diagnostic528'):
+                from .standing_authority528 import diagnostic_input
+                diagnostic_input(root, state['brief'], proof, step, state)
             supplied.add(proof['kind'])
     for dep in op.get('prerequisite_steps', []):
         need(dep in prior_runs and dep in prior_reviews, 'PREREQUISITE_NOT_REVIEWED')

@@ -1,5 +1,7 @@
 # Integrated workflow397 — implementation and operating contract
 
+Director528 adds [standing bounded operational authority](STANDING_OPERATIONAL_AUTHORITY_528.md). Read its explicit diagnostic/pending-review distinction before applying older administrative prerequisites; artistic promotion and acceptance remain unchanged.
+
 Director392–397 adopts this framework and its scoped implementation, testing,
 migration, Git push and verified replacement-backup retention. The primary goal
 is finished footage at the accepted quality floor, with fewer avoidable Director

@@ -69,7 +69,11 @@ def extend(controller, task, admission, decision, event_id, *, grounding=None):
         pp.invalidate(state,'GROUNDING')
         state['planning_feedback']=['Explicit Director allowance amendment. Preserve all original constraints and failures; reground before another native attempt.']
         return controller._stage(state,'BRIEFING')
-    return controller._change(task,event_id,'extend_allowance',[admission,decision,grounding],apply)
+    result = controller._change(task,event_id,'extend_allowance',[admission,decision,grounding],apply)
+    from . import standing_authority528 as standing
+    if standing.policy(controller.root):
+        standing.grant(controller, task, event_id + ':standing528')
+    return result
 
 
 def reconcile_unused_extension(controller, task, decision, grounding, reason, event_id):

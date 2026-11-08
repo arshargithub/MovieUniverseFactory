@@ -351,6 +351,11 @@ def guard(con, state, *, operation='construction', allow_existing=False, recipe_
             and recovery.get('startup_allowance') is not None and root is not None):
         from .native_startup_recovery import allowance_limit
         recovery_limit = allowance_limit(root, state, recovery['startup_allowance'])
+    if allow_existing and root is not None and recovery.get('recovery528') and recovery.get('cycle') == state['cycle']:
+        from .standing_authority528 import active
+        need(active(root, con, state), 'STANDING_RECOVERY_EXPIRED')
+        rc.binding(root, recovery['recovery528'])
+        recovery_limit = state.get('technical_recoveries', 0)
     startup_recovery=(allow_existing and key in s['cycles'] and
         s['cycles'][key].get('result')=='TECHNICAL_FAILURE' and
         (recovery.get('verified_startup_failure') is True or recovery.get('registration_recovery') is True) and recovery.get('cycle')==state['cycle'] and
@@ -469,9 +474,15 @@ def amend_profile(root, con, state, ident, data):
     rc.binding(root,data['authority']);a=pk.read_json(root,data['authority']['path'])
     s=snapshot(con);t=s['tasks'][state['task']];old=t['profile'];new=data.get('profile',{})
     need(data.get('task')==state['task'] and set(new)==set(DEFAULTS),'PROFILE_TASK_FIELDS')
-    need(a.get('decision')=='approve_governance_profile' and a.get('task')==state['task']
-         and a.get('prior_profile')==old and a.get('profile')==new,'PROFILE_EXACT_APPROVAL')
-    rc.binding(root,a['human_source'])
+    if a.get('decision') == 'standing_context_expansion528':
+        from .standing_authority528 import context_expansion
+        approved = context_expansion(root, data['authority'])
+        need(approved['task'] == state['task'] and approved['packet_bytes'] == new['context_bytes']
+             and new['context_bytes'] > old['context_bytes'], 'PROFILE_STANDING_SCOPE')
+    else:
+        need(a.get('decision')=='approve_governance_profile' and a.get('task')==state['task']
+             and a.get('prior_profile')==old and a.get('profile')==new,'PROFILE_EXACT_APPROVAL')
+        rc.binding(root,a['human_source'])
     need(new['review_after']==old['review_after'] and new['stop_after']==old['stop_after']
          and integer(new['context_bytes'],1) and new['context_bytes']!=old['context_bytes'],'CONTEXT_ONLY_PROFILE_CHANGE')
     need(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'ACTIVE_JOB')
@@ -598,6 +609,13 @@ def validate_plan(con, state, brief, root=None):
         need(review['next_operation_binding']==d['operations'][0], 'SCOPE_DECISION_NOT_APPLIED')
         need(review['diagnostic']==d['scope'], 'SCOPE_DIAGNOSIS_NOT_APPLIED')
     for p in d.get('input_proofs',[]):
+        if p.get('diagnostic528'):
+            from .standing_authority528 import diagnostic_input
+            need(root is not None and p.get('consumer_steps'), 'DIAGNOSTIC_INPUT_ROOT_SCOPE')
+            for step in p['consumer_steps']:
+                need(step in {o['id'] for o in d['operations']}, 'INPUT_PROOF_CONSUMER_BINDING')
+                diagnostic_input(root, brief, p, step, state)
+            continue  # Deliberately unqualified input, restricted to same experiment.
         if p.get('director_acceptance519'):
             from . import director_acceptance519
             director_acceptance519.validate(root,p)

@@ -602,6 +602,10 @@ def require_art_inputs(root, con, brief, step):
     for item in brief.get('production_contract397', {}).get('input_proofs', []):
         if item.get('kind') not in ART or step not in item.get('consumer_steps', []):
             continue
+        if item.get('diagnostic528'):
+            from .standing_authority528 import diagnostic_input
+            diagnostic_input(root, brief, item, step)
+            continue  # Explicit unaccepted experiment, never a qualified art proof.
         if item.get('director_acceptance519'):
             from . import director_acceptance519
             director_acceptance519.validate(root,item)

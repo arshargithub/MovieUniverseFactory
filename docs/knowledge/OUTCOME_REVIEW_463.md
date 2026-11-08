@@ -1,5 +1,7 @@
 # Outcome-preserving comparison review — Director463
 
+Director528 adds [standing bounded operational authority](STANDING_OPERATIONAL_AUTHORITY_528.md). Read its explicit diagnostic/pending-review distinction before applying older administrative prerequisites; artistic promotion and acceptance remain unchanged.
+
 Adopts the bounded462 recommendation. Use the existing397typed review and
 438handoff; no new service, reviewer agent, model allowance or native authority.
 
