@@ -1057,7 +1057,9 @@ class Controller:
         if action=='outcome':
             require(data.get('evidence'), 'RETRO_EVIDENCE_REQUIRED')
             bindings(self.root,data['evidence'])
-            retro.outcome(con,state,event_id,data)
+            from . import reference_staging527 as staging
+            historical=staging.historical_outcome_state(self.root,con,state,data)
+            retro.outcome(con,historical,event_id,data)
         elif action=='response': retro.response(self.root,con,state,event_id,data['key'],data['response'])
         elif action=='admit':
             self._fresh(state)

@@ -50,3 +50,38 @@ def test_comparison_evidence_and_checkpoint_bound(tmp_path):
  q=tmp_path/'checkpoint.json';q.write_text(json.dumps(data));binding=dict(path=q.name,sha256=p.file_hash(q));assert s.checkpoint(tmp_path,registration,binding)
  registration['body_frame']['support']='changed'
  with pytest.raises(ValueError,match='DRIFT'):s.checkpoint(tmp_path,registration,binding)
+
+
+def test_late_diagnostic_cannot_change_live_plan_or_record_pass(tmp_path,monkeypatch):
+ import copy,json
+ from movie_factory import retrospective as rt,production_knowledge as p
+ from movie_factory import reference_staging527 as s
+ old={'intent':'old exact plan'};f=tmp_path/'plan.json';f.write_text(json.dumps(old));binding=dict(path='plan.json',sha256=p.file_hash(f));live={'task':'t','brief':{'intent':'new plan'}}
+ monkeypatch.setattr(rt,'snapshot',lambda *_:{'interventions':{'a':{'key':'leader','plan':p.digest(old)}}})
+ data=dict(prior_plan527=binding,prior_admissions527=['a'],role='diagnostic',observations=[dict(requirement='leader',status='UNKNOWN')]);view=s.historical_outcome_state(tmp_path,None,live,data)
+ assert view['brief']==old and live['brief']!={**old}
+ for change in [dict(role='production'),dict(observations=[dict(requirement='leader',status='PASS')]),dict(prior_admissions527=['unknown'])]:
+  with pytest.raises(ValueError):s.historical_outcome_state(tmp_path,None,live,dict(data,**change))
+ f.write_text(json.dumps({'intent':'forged'}));binding['sha256']=p.file_hash(f)
+ with pytest.raises(ValueError,match='HISTORICAL_PLAN'):s.historical_outcome_state(tmp_path,None,live,data)
+
+
+def test_gesture_needs_distinct_active_phase_claims_not_body_targets(tmp_path):
+ b=brief();b['work_unit']={'phase':'drop'}
+ recipe=tmp_path/'recipe.json';recipe.write_text(json.dumps(dict(edits=[dict(kind='mounted_connection519',phase='pose_drop527')])))
+ b['production_contract397']['operations']=[dict(recipe=dict(path='recipe.json',sha256=p.file_hash(recipe)))]
+ with pytest.raises(ValueError,match='GESTURE_PHASE_TARGETS_REQUIRED'):s.motion_phases(tmp_path,b,b['reference_staging527'])
+ claims=[dict(id=k,phase=phase,criterion='pose',cell=phase,reference='R',reference_frames=frames,candidate_frames=[276,300],views=['synthetic'],positive_feature=positive) for k,phase,frames,positive in [('c','carry',[438,444],'Raised forearm beside torso.'),('p','plant',[462],'Lowered arm with grounded prop.')]]
+ m=tmp_path/'manifest.json';m.write_text(json.dumps(dict(claims=claims)));b['outcome_review463']=dict(manifest=dict(path='manifest.json',sha256=p.file_hash(m)),claims=['c','p'])
+ reg=b['reference_staging527'];reg['motion_phases']=dict(unit_phase='drop',targets=[dict(id=k,claim=c,reference_phase=k,observation_method='Actual timed paired reference/target views.',positive_target=next(x['positive_feature'] for x in claims if x['id']==c),**{key:next(x[key] for x in claims if x['id']==c) for key in ['criterion','cell','reference','reference_frames','candidate_frames','views']}) for k,c in [('carry','c'),('plant','p')]])
+ with pytest.raises(ValueError,match='GESTURE_REQUIRES_STAGING'):s.motion_phases(tmp_path,b,reg)
+ reg['staging']['stage']='correction'
+ producer=tmp_path/'producer.txt';producer.write_text('Synthetic original source camera then explicit override.')
+ route=tmp_path/'route.json';route.write_text(json.dumps(dict(source_excerpt='explicit override',bindings={'producer':dict(path=producer.name,sha256=p.file_hash(producer))},routes=[dict(first_frame=252,last_frame=324,camera='Synthetic stated route')])));reg['motion_phases']['camera_routes']=dict(path=route.name,sha256=p.file_hash(route))
+ assert set(s.motion_phases(tmp_path,b,reg))=={'carry','plant'}
+ bad=copy.deepcopy(reg);bad['motion_phases']['targets'].pop()
+ with pytest.raises(ValueError,match='ACTIVE_CLAIM_COVERAGE'):s.motion_phases(tmp_path,b,bad)
+ bad=copy.deepcopy(reg);bad['motion_phases']['targets'][1]['reference_phase']='carry'
+ with pytest.raises(ValueError,match='PHASE_REFERENCE_FRAMES'):s.motion_phases(tmp_path,b,bad)
+ claims[1]['positive_feature']=claims[0]['positive_feature'];reg['motion_phases']['targets'][1]['positive_target']=claims[0]['positive_feature'];m.write_text(json.dumps(dict(claims=claims)));b['outcome_review463']['manifest']['sha256']=p.file_hash(m)
+ with pytest.raises(ValueError,match='GENERIC_GESTURE_TARGET'):s.motion_phases(tmp_path,b,reg)

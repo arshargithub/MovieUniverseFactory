@@ -50,6 +50,31 @@ def text(value):
     return isinstance(value, str) and bool(value.strip())
 
 
+def historical_outcome_state(root, con, state, data):
+    """Close a pending diagnostic after planning advanced, without late PASS.
+
+    Only an exact plan digest already present in this task's pending immutable
+    admissions may be selected. This never changes the controller's live state.
+    """
+    binding = data.get('prior_plan527')
+    if binding is None:
+        return state
+    rc.binding(root, binding)
+    brief = pk.read_json(root, binding['path'])
+    from . import retrospective as retro
+    pending = retro.snapshot(con, state['task'])['interventions']
+    ids = data.get('prior_admissions527', [])
+    need(ids and len(ids) == len(set(ids)), 'HISTORICAL_ADMISSIONS')
+    need(all(i in pending and 'result' not in pending[i]
+             and pending[i]['plan'] == pk.digest(brief) for i in ids), 'HISTORICAL_PLAN')
+    need(data.get('role') in {'technical', 'diagnostic'} and data.get('observations')
+         and all(x.get('status') in {'UNKNOWN', 'NOT_TESTED', 'FAIL'}
+                 for x in data['observations']), 'HISTORICAL_NO_PASS')
+    need(set(x['requirement'] for x in data['observations']) ==
+         set(pending[i]['key'] for i in ids), 'HISTORICAL_SCOPE')
+    return dict(state, brief=brief)
+
+
 def contract(root, brief, *, required=None):
     faithful = {r['id'] for r in brief.get('references', []) if r.get('role') == 'faithful_motion'}
     if required is None:
@@ -93,7 +118,67 @@ def contract(root, brief, *, required=None):
          'STAGING_DEPENDENCY')
     if staging['stage'] == 'correction':
         checkpoint(root, registration, staging.get('checkpoint'))
+    motion_phases(root, brief, registration)
     return registration
+
+
+def motion_phases(root, brief, registration):
+    """A mounted-frame checklist cannot stand in for a new gesture's targets.
+
+    This closes the known519/524/527 native profile gap. Unknown future authoring
+    still needs reviewed integration and a semantic completeness challenge.
+    """
+    authored = False
+    if root is not None:
+        for op in brief.get('production_contract397', {}).get('operations', []):
+            if not op.get('recipe'):
+                continue
+            rc.binding(root, op['recipe'])
+            recipe = pk.read_json(root, op['recipe']['path'])
+            authored |= any(e.get('kind') == 'mounted_connection519' and
+                 e.get('phase') in {'pose_drop527', 'contact_drop527'}
+                 for e in recipe.get('edits', []))
+    phase = registration.get('motion_phases')
+    need(phase is not None or not authored, 'GESTURE_PHASE_TARGETS_REQUIRED')
+    if phase is None:
+        return None
+    need(not authored or registration['staging']['stage']=='correction',
+         'GESTURE_REQUIRES_STAGING_CHECKPOINT')
+    need(phase.get('unit_phase') == brief.get('work_unit', {}).get('phase'), 'ACTIVE_UNIT_PHASE')
+    use = brief.get('outcome_review463', {})
+    rc.binding(root, use.get('manifest'))
+    claims = rc.unique(pk.read_json(root, use['manifest']['path'])['claims'])
+    rows = rc.unique(phase.get('targets', []))
+    need(rows and {r.get('claim') for r in rows.values()} == set(use.get('claims', []))
+         and len(rows) == len(use['claims']), 'ACTIVE_CLAIM_COVERAGE')
+    refs = rc.unique(registration['references'])
+    criteria = rc.unique(brief['production_contract397']['criteria'])
+    route_binding=phase.get('camera_routes')
+    need(route_binding, 'PHASE_CAMERA_ROUTES')
+    rc.binding(root,route_binding);routing=pk.read_json(root,route_binding['path'])
+    producer=routing.get('bindings',{}).get('producer');rc.binding(root,producer)
+    need(text(routing.get('source_excerpt')) and routing['source_excerpt'] in
+         rc.path(root,producer['path']).read_text(), 'CAMERA_PRODUCER_SOURCE')
+    routes=routing.get('routes',[])
+    need(routes and all(type(r.get('first_frame')) is int and type(r.get('last_frame')) is int
+         and r['first_frame']<=r['last_frame'] and text(r.get('camera')) for r in routes), 'CAMERA_ROUTE_RANGES')
+    positives = []
+    for row in rows.values():
+        c = claims.get(row['claim'], {})
+        need(c.get('phase') == row['id'] and c.get('reference') in refs, 'PHASE_CLAIM_MAPPING')
+        need(row.get('positive_target') == c.get('positive_feature'), 'PHASE_ORIGINAL_TARGET')
+        need(all(row.get(k) == c.get(k) for k in ('criterion','cell','reference',
+             'reference_frames','candidate_frames','views')), 'PHASE_SOURCE_FIELDS')
+        criterion = criteria.get(c.get('criterion'), {})
+        need(c.get('cell') in criterion.get('cells', []), 'PHASE_CELL')
+        available = refs[c['reference']]['phase_frames'].get(row.get('reference_phase'), [])
+        need(c.get('reference_frames') and set(c['reference_frames']) <= set(available), 'PHASE_REFERENCE_FRAMES')
+        need(all(sum(r['first_frame']<=f<=r['last_frame'] for r in routes)==1
+                 for f in c['candidate_frames']), 'PHASE_CAMERA_COVERAGE')
+        need(text(row.get('observation_method')) and text(c.get('positive_feature')), 'PHASE_OBSERVATION')
+        positives.append(c['positive_feature'].strip())
+    need(len(positives) == len(set(positives)), 'GENERIC_GESTURE_TARGET_REUSED')
+    return rows
 
 
 def checkpoint(root, registration, binding):
@@ -103,7 +188,8 @@ def checkpoint(root, registration, binding):
     value = pk.read_json(root, binding['path'])
     need(value.get('status') == 'METHOD_CHECKPOINT_PASS' and value.get('artistic_acceptance') is False,
          'CHECKPOINT_SCOPE')
-    need(value.get('registration_digest') == pk.digest({k:v for k,v in registration.items() if k != 'staging'}),
+    need(value.get('registration_digest') == pk.digest({k:v for k,v in registration.items()
+                                                     if k not in {'staging','motion_phases'}}),
          'CHECKPOINT_REGISTRATION_DRIFT')
     comparisons(root, registration, value.get('comparisons', []))
     need(value.get('blast_radius') and not value.get('open_visible_defects'), 'CHECKPOINT_OPEN_DEFECTS')
@@ -138,7 +224,7 @@ def derivation(ground, data):
     if before is None:
         return
     value = data.get('reference_staging527', {})
-    need(all(value.get(k) == before.get(k) for k in ('references', 'body_frame')),
+    need(all(value.get(k) == before.get(k) for k in ('references', 'body_frame','motion_phases')),
          'DERIVATION_REGISTRATION_LOST')
     need(value.get('targets'), 'DERIVATION_POSITIVE_TARGETS')
 
@@ -182,4 +268,8 @@ def handoff(root, con, state, reason, proposals):
         declaration = queue.get('handoff527', {})
         need(declaration.get('purpose') == 'candidate_review', 'REVIEW_PURPOSE')
         comparisons(root, registration, declaration.get('comparisons', []))
+        if registration.get('motion_phases'):
+            motion = motion_phases(root, state['brief'], registration)
+            comparisons(root, {'targets':[dict(id=k) for k in motion]},
+                        declaration.get('motion_comparisons', []))
         need(not queue.get('open_visible_defects'), 'HANDOFF_OPEN_DEFECTS')

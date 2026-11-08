@@ -57,12 +57,12 @@ def static_carrier(bpy,out,loader):
  return carrier,report
 
 
-def stage_body(bpy,out,loader,yaw=30.,right_support=False):
+def stage_body(bpy,out,loader,yaw=30.,right_support=False,frame_end=300,defer_wrist_tail=False):
  from mathutils import Matrix,Vector
  from mathutils.kdtree import KDTree
  ctx=loader('nihang_spear436').failure_tools().native_context(out,__file__)
- if ctx['source']['sha256']!=SOURCE or yaw not in {30.,40.}:raise ValueError('STAGING527_CLOSED_SOURCE_PROFILE')
- scene=loader('nihang_support').select_production_scene(bpy);rig=bpy.data.objects['MF coherent Nihang rig'];horse=bpy.data.objects['horse.rig'];body,hand,bridge=[bpy.data.objects[n] for n in OWNERS];pole=bpy.data.objects['LEADER spear world contact owner'];collar=bpy.data.objects['502 static local wood grip collar'];frames=list(range(276,301));probe=[276,294,300,303,333,339,367]
+ if ctx['source']['sha256']!=SOURCE or yaw not in {30.,40.} or frame_end not in {300,301} or (defer_wrist_tail and frame_end!=301):raise ValueError('STAGING527_CLOSED_SOURCE_PROFILE')
+ scene=loader('nihang_support').select_production_scene(bpy);rig=bpy.data.objects['MF coherent Nihang rig'];horse=bpy.data.objects['horse.rig'];body,hand,bridge=[bpy.data.objects[n] for n in OWNERS];pole=bpy.data.objects['LEADER spear world contact owner'];collar=bpy.data.objects['502 static local wood grip collar'];frames=list(range(276,frame_end+1));probe=[276,294,300,303,333,339,367]
  raw={n:np.asarray([v.co[:] for v in bpy.data.objects[n].data.vertices],float).copy() for n in OWNERS};surfaces={n:loader('nihang_drop524').source_surface_hash(bpy.data.objects[n]) for n in OWNERS}
  def horse_hash():return hashlib.sha256(np.asarray([horse.matrix_world[:]]+[p.matrix[:] for p in horse.pose.bones],dtype='<f8').tobytes()).hexdigest()
  protected={}
@@ -120,6 +120,9 @@ def stage_body(bpy,out,loader,yaw=30.,right_support=False):
  for f in probe:scene.frame_set(f);bpy.context.view_layer.update();horse_ok=horse_ok and horse_hash()==protected[f]
  report=dict(source=ctx['source'],profile=dict(torso_world_yaw_deg=yaw,rein_arm_counteryaw=right_support,distributed_spines=['spine03','spine02','spine01'],neck_counterrotation=True,head_target='Bike seated-rider proxy+1.65m, not camera'),frames=frames,rows=rows,head_accessories=[o.name for o in head_objects],reins=[o.name for o in rein],fixed_stitch=stitch,source_geometry_max_error_m=geometry,source_uv_materials_unchanged=surface,accepted_horse_unchanged=horse_ok,max_fist_surface_error_m=max_fist,final_fist_tolerance_m=fist_limit,max_local_boundaries=max_seam,artistic_acceptance=False,scope='Mounted-frame diagnostic276..300; no reference-drop/hoist/flag or phase-boundary acceptance.')
  (out/'staging527-body.json').write_text(json.dumps(report,indent=2)+'\n')
- if geometry>1e-7 or not surface or not horse_ok or max_fist>fist_limit or max_seam or max(r['seat_anchor_error_m'] for r in rows)>1e-5 or max(r['gaze_error_deg'] for r in rows)>2:raise ValueError('STAGING527_PRESERVATION_OR_SUPPORT '+str(dict(geometry=geometry,horse=horse_ok,fist=max_fist,seams=max_seam,gaze=max(r['gaze_error_deg'] for r in rows))))
+ report['deferred_wrist_frames']=[301] if defer_wrist_tail else []
+ (out/'staging527-body.json').write_text(json.dumps(report,indent=2)+'\n')
+ guarded=[r for r in rows if r['frame'] not in report['deferred_wrist_frames']]
+ if geometry>1e-7 or not surface or not horse_ok or max(r['final_fist_surface_error_m'] for r in guarded)>fist_limit or max(r['wrist_boundaries'] for r in guarded) or max(r['seat_anchor_error_m'] for r in rows)>1e-5 or max(r['gaze_error_deg'] for r in rows)>2:raise ValueError('STAGING527_PRESERVATION_OR_SUPPORT '+str(dict(geometry=geometry,horse=horse_ok,fist=max_fist,seams=max_seam,gaze=max(r['gaze_error_deg'] for r in rows))))
  rig['staging527_hand_deltas']=json.dumps({str(r['frame']):r['hand_delta'] for r in rows})
- rig['connection519_verified_window']='staging527-diagnostic-276:300';scene.frame_set(276);bpy.context.view_layer.update();return dict(report='staging527-body.json',diagnostic_only=True)
+ rig['connection519_verified_window']='staging527-intermediate-unqualified' if defer_wrist_tail else f'staging527-diagnostic-276:{frame_end}';scene.frame_set(276);bpy.context.view_layer.update();return dict(report='staging527-body.json',diagnostic_only=True)

@@ -21,7 +21,7 @@ GRIP482_VIEWS={'grip482_thumb_oblique','grip482_thumb_over','grip482_finger_obli
 GRIP495_VIEWS={'grip495_shot_medium','grip495_shot_close'}
 WRIST508_VIEWS={'grip508_'+n for n in ['palmar','dorsal','axial','thumb','shotClose','shotMedium']}
 CONNECTION521_VIEWS={'connection521_'+n for n in ['palmar','dorsal','axial','chain_reverse']}
-CONNECTION519_VIEWS={'connection519_'+n for n in ['palmar','dorsal','axial','shotMedium','chain','chain_reverse','drop_full','stage_reference','stage_reverse','stage_context']}
+CONNECTION519_VIEWS={'connection519_'+n for n in ['palmar','dorsal','axial','shotMedium','chain','chain_reverse','drop_full','stage_reference','stage_reverse','stage_context','audit_handles527','audit_reference527']}
 GRIP481_VIEWS={f'grip481_native_{p}_{v}' for p in ('open','compact','full') for v in ('front','reverse','top')}
 ANATOMY386_VIEWS = {'anatomy_chest_front386','anatomy_chest_side386','anatomy_chest_oblique386'}
 
@@ -89,8 +89,11 @@ def validate(recipe):
 
 
 def source_form_use(marker,recipe,connection=None,diagnostic=None):
-    if (connection in {'drop524-diagnostic-276:306','drop524-diagnostic-276:300','staging527-diagnostic-276:300'} and recipe.get('view') in CONNECTION519_VIEWS
-            and recipe['operation']=='nihang_frames' and all(276<=f<=(300 if connection.endswith(':300') else 306) for f in recipe['frames'])):
+    if (connection in {'staging527-diagnostic-276:300','staging527-diagnostic-276:301'} and recipe.get('view') in {'connection519_audit_handles527','connection519_audit_reference527'}
+            and recipe['operation']=='nihang_frames' and all(252<=f<=324 for f in recipe['frames'])):
+        return  # Read-only boundary-failure audit; not expanded pose/production qualification.
+    if (connection in {'drop524-diagnostic-276:306','drop524-diagnostic-276:300','staging527-diagnostic-276:300','staging527-diagnostic-276:301'} and recipe.get('view') in CONNECTION519_VIEWS
+            and recipe['operation']=='nihang_frames' and all(276<=f<=({'staging527-diagnostic-276:301':301,'staging527-diagnostic-276:300':300,'drop524-diagnostic-276:300':300}.get(connection,306)) for f in recipe['frames'])):
         return  # Bounded diagnostic, never production/hoist or artistic acceptance.
     if diagnostic=='failed-boundary521-276:300' and recipe.get('view') in CONNECTION521_VIEWS and recipe['operation']=='nihang_frames' and all(f in {276,299,300} for f in recipe['frames']):
         return  # Explicit failed diagnostic evidence only; never a verified marker.
@@ -123,9 +126,28 @@ def playback_clock(scene):
         raise ValueError('NIHANG_SOURCE_CLOCK')
     return dict(fps=fps,fps_base=float(base),rate=str(Fraction(fps)/Fraction(str(base))))
 
+def staging527_camera_route(frame):
+    if 276<=frame<=293:return 'shot424_bridge'
+    if 294<=frame<=367:return 'leader_fullrear455'
+    return 'source_scene'
+
+
 def diagnostic_camera(bpy,view):
     """Named evidence/coverage camera; never edits actor or source camera keys."""
     from mathutils import Vector
+    if view=='connection519_audit_handles527':
+        # External424/425assembly selects these camera profiles; scene.camera
+        # alone does not describe the intended film view of this interval.
+        route=staging527_camera_route(bpy.context.scene.frame_current)
+        if route!='source_scene':return diagnostic_camera(bpy,route)
+        # The render loop disposes diagnostic cameras after every frame.
+        # Returning the actual source camera would delete it on the first frame.
+        source=bpy.context.scene.camera
+        if source is None:raise ValueError('STAGING527_SOURCE_CAMERA_MISSING')
+        camera=source.copy();camera.data=source.data.copy()
+        bpy.context.scene.collection.objects.link(camera)
+        return camera
+    if view=='connection519_audit_reference527':return diagnostic_camera(bpy,'connection519_stage_reference')
     if view in {'connection519_stage_reference','connection519_stage_reverse','connection519_stage_context'}:
         import importlib.util
         spec=importlib.util.spec_from_file_location('mf_staging527_camera',Path(__file__).with_name('nihang_staging527.py'));module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module.camera(bpy,view)
@@ -144,7 +166,7 @@ def diagnostic_camera(bpy,view):
     if view in CONNECTION519_VIEWS:
         camera=diagnostic_camera(bpy,view.replace('connection519_','grip508_',1))
         rig=bpy.data.objects['MF coherent Nihang rig']
-        if rig.get('connection519_verified_window')=='staging527-diagnostic-276:300':
+        if rig.get('connection519_verified_window') in {'staging527-diagnostic-276:300','staging527-diagnostic-276:301'}:
             # Fixed508 inspection cameras must follow the actual rigid hand,
             # including its rotation, rather than the old world-space anchor.
             import json
@@ -152,8 +174,15 @@ def diagnostic_camera(bpy,view):
             hand=bpy.data.objects['502 UNBOUND static fist target']
             center=sum((hand.matrix_world@v.co for v in hand.data.vertices),Vector())/len(hand.data.vertices)
             delta=Matrix(json.loads(rig['staging527_hand_deltas'])[str(bpy.context.scene.frame_current)])
-            camera.location+=delta.inverted()@center-Vector(rig['connection520_anchor_hand_center'])
-            camera.matrix_world=delta@camera.matrix_world
+            pose=camera.matrix_world.copy()
+            pose.translation+=delta.inverted()@center-Vector(rig['connection520_anchor_hand_center'])
+            pose=delta@pose
+            # A palm-facing camera can otherwise end up beyond the torso after
+            # grasp yaw. Keep this named close diagnostic between hand and body;
+            # the independent reverse/film views still show the actual interface.
+            if view!='connection519_shotMedium':
+                pose.translation=center+(pose.translation-center).normalized()*.12
+            camera.matrix_world=pose;camera.data.clip_start=.002
             return camera
         if rig.get('connection519_verified_window') in {'connection520-exact509-276:300','drop524-diagnostic-276:306','drop524-diagnostic-276:300'}:
             # Follow the actual visible donor, not obsolete finger-bone targets.
