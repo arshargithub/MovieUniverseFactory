@@ -3,10 +3,22 @@ import pytest
 from movie_factory.adapters.blender import nihang_connection519 as a,nihang_control as c
 
 def test_closed_inspection_and_body_profile():
- for phase in ['exit_boundary528','entry_boundary528','inspect_boundary528','ownership_boundary528','inspect_staging527','stage_body527','stage_support527']:
+ for phase in ['inspect_quality528','exit_boundary528','entry_boundary528','inspect_boundary528','ownership_boundary528','inspect_staging527','stage_body527','stage_support527']:
   assert a.validate(dict(kind='mounted_connection519',target='mounted leader',phase=phase))
  with pytest.raises(ValueError):a.validate(dict(kind='mounted_connection519',target='mounted leader',phase='stage_body527',yaw=999))
  with pytest.raises(ValueError):a.validate(dict(kind='mounted_connection519',target='mounted leader',phase='arbitrary'))
+
+
+def test_quality_readback_cannot_be_an_artistic_or_binding_operation(tmp_path):
+ from movie_factory.production_contracts import native_operation
+ recipe=dict(operation='nihang_patch',frame=276,width=640,height=640,samples=4,
+             edits=[dict(kind='mounted_connection519',target='mounted leader',phase='inspect_quality528')])
+ for kind,produces,ok in [('control',['transport'],True),('binding',['transport'],False),('control',['target_form'],False)]:
+  op=dict(id='read',**{'class':kind},requires=[],produces=produces,prerequisite_steps=[])
+  state=dict(brief=dict(production_contract397=dict(operations=[op],input_proofs=[])))
+  if ok:assert native_operation(tmp_path,state,'read',recipe,{}, {})==op
+  else:
+   with pytest.raises(ValueError):native_operation(tmp_path,state,'read',recipe,{}, {})
 
 def test_staging_proof_is_not_unbounded_production_or_hoist():
  q=dict(operation='nihang_frames',view='connection519_stage_reference',frame=276,frames=[276,300],width=640,height=640,samples=4)

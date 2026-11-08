@@ -241,7 +241,7 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
         else:
             need(op['class']=='integration' and set(op['requires'])=={'target_form'},'FIELD475_ACTUAL_FORM_REQUIRED')
     elif kinds == {'mounted_connection519'}:
-        if recipe['edits'][0]['phase'] in {'inspect_boundary528','inspect_wrist528','inspect','inspect_staging527','inspect_drop524'}:
+        if recipe['edits'][0]['phase'] in {'inspect_quality528','inspect_boundary528','inspect_wrist528','inspect','inspect_staging527','inspect_drop524'}:
             need(op['class']=='control' and not op['requires'] and op['produces']==['transport'],
                  'CONNECTION519_INSPECTION_ONLY')
         else:

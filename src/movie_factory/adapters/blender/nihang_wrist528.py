@@ -7,6 +7,41 @@ SOURCE600 = '206b3f0aa2cc46d618b36f91c4506b50e834974b9e8c183fed5c0facf4d89c3f'
 FRAMES = (276,286,296,301)
 SOURCE605 = 'c2fa590eeee1ea96c844c56faede95ad3106e954f7b5f93c912cfb1af118e7a0'
 SOURCE611 = '3b2f9ef3ab4df96bcb99c0cf3b426f535da5c7ea885abe27f5143f51e647a317'
+QUALITY_SOURCES528={
+    '1bab3d4982a909eaae4d88e9c290b133b69d2632c1c82d7d88f40cbbfa2c876c',
+    'ab1f4bffc861e45d7b2630196160878d5adf8b1e17108ad23036e491c7a06ccc',
+}
+
+
+def inspect_quality(bpy,out,loader):
+    """Actual baseline/current change witnesses, without a pose perturbation."""
+    ctx=loader('nihang_spear436').failure_tools().native_context(out,__file__)
+    if ctx['source']['sha256'] not in QUALITY_SOURCES528:raise ValueError('WRIST528_QUALITY_SOURCE')
+    scene=loader('nihang_support').select_production_scene(bpy);original=scene.frame_current
+    try:
+        scene.frame_set(276);bpy.context.view_layer.update()
+        capture=loader('evidence517').capture(bpy,scene)
+        owners={capture[k]['owner']:capture[k] for k in ('body','hand','wrist_bridge','shaft')}
+        rig=bpy.data.objects['MF coherent Nihang rig']
+        owners['MF coherent Nihang body']['armature_pose']={n:np.asarray(rig.matrix_world@p.matrix).tolist() for n,p in rig.pose.bones.items()}
+        owners['MF coherent Nihang body']['dependent_head_artifacts']={o.name:dict(parent=o.parent.name,world=np.asarray(o.matrix_world).tolist()) for o in bpy.data.objects if o.parent==rig and o.name.startswith(('pupil.','iris.','eyeball.','brow.','MF Nihang ','MF347 integrated beard'))}
+        for name,row in owners.items():
+            ob=bpy.data.objects[name]
+            row['materials']=[m.name if m else None for m in ob.data.materials]
+            if ob.type=='CURVE':row['curve_points']=[[list(p.co) for p in spline.points] for spline in ob.data.splines]
+        horse=bpy.data.objects['horse.rig']
+        # Same six-decimal representation as the qualified worker snapshot;
+        # full source-time horse identity is independently checked by616.
+        def rounded(matrix):
+            values=np.round(np.asarray(matrix,float),6)
+            values[values==0]=0.  # Canonicalize signed zero, not nonzero motion.
+            return values.tolist()
+        owners['horse.rig']=dict(type='ARMATURE',world=rounded(horse.matrix_world),bones={p.name:dict(matrix=rounded(p.matrix),basis=rounded(p.matrix_basis)) for p in horse.pose.bones})
+        (out/'quality528.json').write_text(json.dumps(dict(source=ctx['source'],frame=276,owners=owners,artistic_acceptance=False,
+            scope='Read-only evaluated geometry/pose/ownership at276. No perturbation, raw source edits or artistic qualification; horse uses existing snapshot precision.'),indent=2)+'\n')
+    finally:
+        scene.frame_set(original);bpy.context.view_layer.update()
+    return dict(report='quality528.json',diagnostic_only=True)
 
 
 def inspect(bpy, out, loader, boundary=False):

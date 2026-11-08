@@ -8,7 +8,14 @@ R=Path.cwd();D=R/'results/wrist528';T='sikh335-supporting-appearance';C=w.Contro
 with scope():
  s=C.state(T);N=s['cycle'];B=Bridge(C);run=B.runs(s)[name];assert run['status']=='RETURNED';ev=dict(run['artifacts'])
  for v in ev.values():rc.binding(R,v)
- if name=='sourceRead':
+ if name in {'qualityBefore','qualityAfter'}:
+  q=R/f'.runtime/factory-native/wrist528-c{N}-{name}/quality528.json';a=json.loads(q.read_text())
+  expected=s['brief']['quality511']['source'] if name=='qualityBefore' else p.read_json(R,f'results/wrist528/steps{N}.json')[0]['native_parent']
+  assert (R/a['source']['path']).resolve()==(R/expected['path']).resolve() and a['source']['sha256']==expected['sha256']
+  assert a['frame']==276 and a['artistic_acceptance'] is False
+  assert set(a['owners'])=={'502 UNBOUND static fist target','504 static wrist bridge input','MF coherent Nihang body','leader spear shaft','horse.rig'}
+  note='Actual source-bound five-entity read-only capture returned at276. Baseline/current geometry, actor attachments and canonical frozen-horse transforms are data witnesses only; no asset change, anatomy, motion or artistic approval.'
+ elif name=='sourceRead':
   q=R/run['artifacts']['snapshot']['path'];a=json.loads(q.read_text());assert a and run['artifacts'].get('native')
   assert p.read_json(R,run['recipe']['path'])['operation']=='nihang_save'
   note='Actual source616read-only save/reopen and snapshot returned under the qualified save handler. No authoring operation, source promotion, motion or artistic qualification. Dense images consume transport only.'
