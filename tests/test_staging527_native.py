@@ -3,7 +3,7 @@ import pytest
 from movie_factory.adapters.blender import nihang_connection519 as a,nihang_control as c
 
 def test_closed_inspection_and_body_profile():
- for phase in ['inspect_staging527','stage_body527','stage_support527']:
+ for phase in ['exit_boundary528','entry_boundary528','inspect_boundary528','ownership_boundary528','inspect_staging527','stage_body527','stage_support527']:
   assert a.validate(dict(kind='mounted_connection519',target='mounted leader',phase=phase))
  with pytest.raises(ValueError):a.validate(dict(kind='mounted_connection519',target='mounted leader',phase='stage_body527',yaw=999))
  with pytest.raises(ValueError):a.validate(dict(kind='mounted_connection519',target='mounted leader',phase='arbitrary'))
@@ -43,7 +43,7 @@ def test_boundary_audit_is_read_only_and_does_not_expand_pose_authority():
  q=dict(operation='nihang_frames',view='connection519_audit_handles527',frames=[252,275,276,300,301,324],frame=276,width=640,height=640,samples=4)
  assert c.validate(q)
  c.source_form_use(276,q,'staging527-diagnostic-276:300')
- for bad in [dict(q,view='production'),dict(q,frames=[325])]:
+ for bad in [dict(q,view='production'),dict(q,frames=[326])]:
   with pytest.raises(ValueError):c.source_form_use(276,bad,'staging527-diagnostic-276:300')
 
 

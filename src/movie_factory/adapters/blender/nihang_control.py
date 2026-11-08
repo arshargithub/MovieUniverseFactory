@@ -21,7 +21,7 @@ GRIP482_VIEWS={'grip482_thumb_oblique','grip482_thumb_over','grip482_finger_obli
 GRIP495_VIEWS={'grip495_shot_medium','grip495_shot_close'}
 WRIST508_VIEWS={'grip508_'+n for n in ['palmar','dorsal','axial','thumb','shotClose','shotMedium']}
 CONNECTION521_VIEWS={'connection521_'+n for n in ['palmar','dorsal','axial','chain_reverse']}
-CONNECTION519_VIEWS={'connection519_'+n for n in ['palmar','dorsal','axial','shotMedium','chain','chain_reverse','drop_full','stage_reference','stage_reverse','stage_context','audit_handles527','audit_reference527']}
+CONNECTION519_VIEWS={'connection519_'+n for n in ['palmar','dorsal','axial','shotMedium','chain','chain_reverse','drop_full','stage_reference','stage_reverse','stage_context','audit_handles527','audit_reference527','palm_high528','palm_quarter528']}
 GRIP481_VIEWS={f'grip481_native_{p}_{v}' for p in ('open','compact','full') for v in ('front','reverse','top')}
 ANATOMY386_VIEWS = {'anatomy_chest_front386','anatomy_chest_side386','anatomy_chest_oblique386'}
 
@@ -90,7 +90,7 @@ def validate(recipe):
 
 def source_form_use(marker,recipe,connection=None,diagnostic=None):
     if (connection in {'staging527-diagnostic-276:300','staging527-diagnostic-276:301'} and recipe.get('view') in {'connection519_audit_handles527','connection519_audit_reference527'}
-            and recipe['operation']=='nihang_frames' and all(252<=f<=324 for f in recipe['frames'])):
+            and recipe['operation']=='nihang_frames' and all(252<=f<=325 for f in recipe['frames'])):
         return  # Read-only boundary-failure audit; not expanded pose/production qualification.
     if (connection in {'drop524-diagnostic-276:306','drop524-diagnostic-276:300','staging527-diagnostic-276:300','staging527-diagnostic-276:301'} and recipe.get('view') in CONNECTION519_VIEWS
             and recipe['operation']=='nihang_frames' and all(276<=f<=({'staging527-diagnostic-276:301':301,'staging527-diagnostic-276:300':300,'drop524-diagnostic-276:300':300}.get(connection,306)) for f in recipe['frames'])):
@@ -151,6 +151,21 @@ def diagnostic_camera(bpy,view):
     if view in {'connection519_stage_reference','connection519_stage_reverse','connection519_stage_context'}:
         import importlib.util
         spec=importlib.util.spec_from_file_location('mf_staging527_camera',Path(__file__).with_name('nihang_staging527.py'));module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module.camera(bpy,view)
+    if view in {'connection519_palm_high528','connection519_palm_quarter528'}:
+        camera=diagnostic_camera(bpy,'connection519_palmar')
+        hand=bpy.data.objects['502 UNBOUND static fist target']
+        center=sum((hand.matrix_world@v.co for v in hand.data.vertices),Vector())/len(hand.data.vertices)
+        offset=camera.location-center
+        if view.endswith('quarter528'):
+            from mathutils import Matrix
+            offset=Matrix.Rotation(-.65,3,'Z')@offset
+        # A higher3/4inspection avoids the occluding horse flank. No object is
+        # hidden and no production camera/geometry is changed.
+        offset+=Vector((0,0,.13))
+        camera.location=center+offset.normalized()*.18
+        camera.rotation_euler=(center-camera.location).to_track_quat('-Z','Y').to_euler()
+        camera.data.ortho_scale=.25;camera.data.clip_start=.002
+        return camera
     if view=='connection519_drop_full':
         return diagnostic_camera(bpy,'leader_fullrear455')
     if view in CONNECTION521_VIEWS:

@@ -136,7 +136,7 @@ def motion_phases(root, brief, registration):
             rc.binding(root, op['recipe'])
             recipe = pk.read_json(root, op['recipe']['path'])
             authored |= any(e.get('kind') == 'mounted_connection519' and
-                 e.get('phase') in {'pose_drop527', 'contact_drop527', 'lowplant_drop527'}
+                 e.get('phase') in {'exit_boundary528', 'entry_boundary528', 'ownership_boundary528', 'wrist_axis_audit528', 'wrist_axis528', 'wrist_curve528', 'pose_drop527', 'contact_drop527', 'lowplant_drop527'}
                  for e in recipe.get('edits', []))
     phase = registration.get('motion_phases')
     need(phase is not None or not authored, 'GESTURE_PHASE_TARGETS_REQUIRED')
