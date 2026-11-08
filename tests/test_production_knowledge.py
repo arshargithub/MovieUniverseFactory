@@ -41,6 +41,17 @@ def task(root, operation="contact", entities=None):
             "phase": "planning", "inputs": {pk.CATALOG: pk.file_hash(root / pk.CATALOG)}, "open_decisions": []}
 
 
+def test_observed_interface_lessons_transfer_without_leaking_into_music(root):
+    future=task(root,'motion',['nihang_leader'])
+    future['query']='future step climbing: foot support and entry exit interfaces'
+    ids={x['id'] for x in pk.task_packet(root,future)['obligations']}
+    assert {'posed_interface528','native_precision528'}<=ids
+    music=task(root,'audio_analysis',['music_reference'])
+    ids={x['id'] for x in pk.task_packet(root,music)['obligations']}
+    assert not {'posed_interface528','native_precision528'} & ids
+    # Retrieval is being tested, not anatomical criteria or future motion skill.
+
+
 def test_only_catalog_authorized_audition_bypasses_final_voice_choice(root):
     historical_voice_fixture(root)
     t = task(root, 'audio', ['officer'])
