@@ -1,0 +1,29 @@
+"""Main-chat grounded stages; no additional model call or art judgment."""
+import copy,json
+from pathlib import Path
+from movie_factory import production_workflow as w,production_knowledge as p,production_contracts as pc,production_governance as gov
+from movie_factory.hash_validation479 import scope
+R=Path.cwd();D=R/'results/staging527';T='sikh335-supporting-appearance';C=w.Controller(R,'.runtime/factory-entry.sqlite3')
+with scope():
+ bind=lambda q:dict(path=q,sha256=p.file_hash(R/q))
+ def save(n,x):(D/n).write_text(json.dumps(x,indent=2)+'\n')
+ s=C.state(T);N=s['cycle'];b=p.read_json(R,f'results/staging527/brief{N}.json');steps=p.read_json(R,f'results/staging527/steps{N}.json');auth=bind('results/staging527/DIRECTOR527.md')
+ with C.connect() as con:z=gov.snapshot(con);pr=gov.task_progress(z,T);old=z['reviews'].get(T,{})
+ C.governance(T,'scope_review',dict(task=T,decision='keep',diagnostic=b['production_contract397']['scope'],effect_counts={k:v+old.get('effect_counts',{}).get(k,0) for k,v in pr['ineffective_interventions'].items()},next_operation=steps[0]['id'],next_operation_binding=b['production_contract397']['operations'][0]),f'staging527-scope{N}')
+ ex=p.read_json(R,'results/grip521-connection-interface/c571/EXCEPTION571.json');ex['assignment'].update(limit=1,expiry=f'End{N}exact527mounted-frame experiment, no automatic variants or retired broad hand fitting.',recipes=[p.digest(p.read_json(R,x['native_recipe']['path'])) for x in steps],scope='527staging-first body/camera/attention proof before drop; exact accepted523local fist and local horse rearing protected.',reason='527explicit new causal method after525rejection, within3old+10new slots, no reset of history.',evidence=dict(authority=auth,rejection=bind('results/drop525-review-analysis/REJECTION_AND_MEASUREMENTS.json')));save(f'EXCEPTION{N}.json',ex);C.governance(T,'exception',dict(authority=bind(f'results/staging527/EXCEPTION{N}.json'),assignment=ex['assignment']),f'staging527-exact{N}')
+ load=lambda name:copy.deepcopy(p.read_json(R,'results/grip508-wrist-alignment/c556/'+name+'.json')['artifact'])
+ g,der,st=[load(n) for n in ['grounding','deriving','strategizing']];sources={x['id']:x for x in s['direction']['context_sources']};g['uses']={i:dict(disposition='apply' if x['required'] else 'context_only',reason='Retain exact source role/status; latest527scope governs current body frame, with historical failures and accepted local form protected.',implication='Separate accepted asset shape from rejected support pose; ground camera/attention/owner relationships and reference feature before another angular recipe.') for i,x in sources.items()};g['reconciliation']=b['strategy'];g['reference_readiness']=b['reference_readiness'];g['reference_staging527']={k:b['reference_staging527'][k] for k in ['references','body_frame','motion_phases'] if k in b['reference_staging527']};packet=p.task_packet(R,p.read_json(R,b['knowledge_task']));g['knowledge_uses']={o['id']:'Apply '+o['id']+' to current mounted-frame support/reference/projection/attention/geometry ownership; keep technical contact, visual correspondence and Director acceptance separate.' for o in packet['obligations']}
+ # Each ID already names its obligation. Share identical application prose,
+ # rather than repeat that ID inside prose and defeat lossless packet sharing.
+ g['knowledge_uses']={i:'Apply the named obligation to mounted staging; preserve approved form/rearing, reference roles, actual ownership and the separation of transport from visual acceptance.' for i in g['knowledge_uses']}
+ der.update(requirements=b['requirements'],beats=b['expert_plan']['beats'],derivations={i:{k:v[k] for k in __import__('movie_factory.planning_pipeline',fromlist=['DERIVATION_FIELDS']).DERIVATION_FIELDS} for i,v in b['expert_plan']['realizations'].items()},reference_readiness=b['reference_readiness'],reference_mapping=b['reference_mapping'],knowledge_mapping=b['knowledge_mapping'],reference_staging527=b['reference_staging527']);der['context_mapping']={i:dict(requirements=[x['id'] for x in b['requirements']],reason='Current527scope applies source constraints to mounted-frame proof; no silent omission of accepted shape or prior failures.') for i in sources}
+ st.update(brief=b,steps=steps,method_choice=dict(chosen=b['strategy'],alternatives='Further forearm-only rotation in source-fixed torso retains the wrong gesture plane; moving horse globally before testing camera/body risks contacts and geography; new hand sculpt discards accepted work.',evidence_status='hypothesis',discriminating_test=b['early_proof']),resource_scope=f'527adds10to3remaining:589..601, current{N}; one worker, Sol6.1High, no extra calls/spend.',replan_triggers='Unknown owner, false camera gaze, seam or collateral mounted-contact change returns to actual causal frame; no pose promotion from numeric source success.')
+ for stage,artifact in [('GROUNDING',g),('DERIVING',der),('STRATEGIZING',st)]:
+  s=C.state(T)
+  if s['stage']!='BRIEFING' or s.get('planning_step')!=stage:continue
+  q=pc.expand_packet402(C.packet(T));response=dict(input_digest=q['planning_input_digest'],outcome='complete',artifact=artifact);save(f'{N}-'+stage.lower()+'.json',response);C.submit(T,q['actor'],q['ticket'],response,f'staging527-{N}-'+stage.lower())
+  if stage=='GROUNDING' and N==589:
+   with C.connect() as con:z=gov.snapshot(con)
+   old=z['tasks'][T]['remaining_allocation'];assert old==314
+   ap=dict(decision='approve_task_allocation',task=T,old_allocation=old,new_allocation=324,human_source=auth,reason='527adds10after589reservation; spent312+12remaining=324. Preserve original3and charges.');save('task-allocation.json',ap);C.governance(T,'task_allocation',dict(task=T,allocation=324,authority=bind('results/staging527/task-allocation.json')),'staging527-task-allocation')
+ print(C.state(T)['stage'],C.state(T).get('planning_step'),C.governance_status(T)['remaining'])
