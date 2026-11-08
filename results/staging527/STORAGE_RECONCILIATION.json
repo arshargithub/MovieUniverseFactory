@@ -1,0 +1,51 @@
+{
+  "stage": "EXECUTING",
+  "cycle": 601,
+  "max": 601,
+  "heavy_job_count": 0,
+  "runs": {
+    "denseA": "RETURNED",
+    "denseB": "RETURNED",
+    "handles0": "RETURNED",
+    "handles1": "RETURNED",
+    "handles2": "RETURNED",
+    "handles3": "RETURNED",
+    "handles4": "FAILED",
+    "handlesReference": "RETURNED",
+    "reverseA": "RETURNED",
+    "reverseB": "RETURNED",
+    "stageBody": "RETURNED"
+  },
+  "last_status": {
+    "command": [
+      "/Applications/Blender.app/Contents/MacOS/Blender",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "7",
+      "--python",
+      "/Volumes/MovieFactorySSD/MovieUniverseFactory/src/movie_factory/adapters/blender/worker.py",
+      "--",
+      "--job",
+      "/Volumes/MovieFactorySSD/MovieUniverseFactory/.runtime/factory-native/staging527-c601-handles4/job.json"
+    ],
+    "elapsed": 433.9201071659336,
+    "environment_names": [
+      "BLENDER_USER_CONFIG",
+      "BLENDER_USER_DATAFILES",
+      "BLENDER_USER_SCRIPTS",
+      "HOME",
+      "LANG",
+      "LC_ALL",
+      "PATH",
+      "TMPDIR",
+      "XDG_CACHE_HOME"
+    ],
+    "error": "Worker did not produce status",
+    "exit_code": -15,
+    "isolation_mode": "trusted_structured_operations",
+    "ok": false,
+    "os_sandbox": false
+  }
+}
