@@ -1,0 +1,92 @@
+[
+  {
+    "id": "headAlign",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c621/head-align.json",
+      "sha256": "aa585285b0efaab12b592a7cdcb5c0a95c5c2eeb63ba24243b15be3e0459ca24"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/wrist528-c616-boundaryOwner/scene.blend",
+      "sha256": "cf44bbac55ec47cde966b8ab66c6154788ba77ef363401ea4d6c0946a911afe7"
+    },
+    "acceptance": "Actual failed-guard data capture only; no preservation or artistic PASS."
+  },
+  {
+    "id": "matched",
+    "kind": "proof",
+    "depends_on": [
+      "headAlign"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c621/matched-recipe.json",
+      "sha256": "9148c78aa13834282abc5325cc343f53cd707c3c70481d291347e9259a1a0b40"
+    },
+    "acceptance": "Failed-guard diagnostic image acquisition only; no ready/approved candidate."
+  },
+  {
+    "id": "reverse",
+    "kind": "proof",
+    "depends_on": [
+      "headAlign"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c621/reverse-recipe.json",
+      "sha256": "75d8ee5c3c348b896df12a0cfc44ecda4f542f0f3b3fc4aebda6ed4e95a9250d"
+    },
+    "acceptance": "Failed-guard diagnostic image acquisition only; no ready/approved candidate."
+  },
+  {
+    "id": "front",
+    "kind": "proof",
+    "depends_on": [
+      "headAlign"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c621/front-recipe.json",
+      "sha256": "9093e0f3efce2ba3bfc775e49e113339187316cc4d0aff52e1ba2e4e42cdfa65"
+    },
+    "acceptance": "Failed-guard diagnostic image acquisition only; no ready/approved candidate."
+  }
+]

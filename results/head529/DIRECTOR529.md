@@ -1,0 +1,3 @@
+Director529: This is approved. Before we go to hoist though, the head is not facing the same direction as the torso. I would rather we fix this first, otherwise it’s hard to visually judge if the entire motion is coming together or not
+
+Approval binds the exact528/619wrist and initial-side-drop review package/native616and its no-authoring review copies. It does not approve later hoist/flag, full leader/crowd or general reviewer qualification. New correction: align head facing with torso before hoist; preserve approved grip/drop/rearing. Continue same task within existing602..626authority; no additional cycles/spend/model calls inferred.

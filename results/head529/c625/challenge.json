@@ -1,0 +1,679 @@
+{
+  "outcome": "admit",
+  "issues": [],
+  "checks": {
+    "grounding": {
+      "status": "PASS",
+      "observation": "529explicitly accepts the wrist/drop but reopens head/torso facing before hoist.527independent bike-head aim is superseded for this aspect; accepted616limb/horse and existing finite grant remain.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/head529/DIRECTOR529.md",
+          "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+        },
+        {
+          "path": "results/head529/ACCEPTANCE529.json",
+          "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+        },
+        {
+          "path": "results/head529/STRATEGY529.md",
+          "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+        },
+        {
+          "path": "results/head529/HANDLER_REVIEW529.md",
+          "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+        },
+        {
+          "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+          "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        }
+      ]
+    },
+    "expert_coverage": {
+      "status": "PASS",
+      "observation": "Anatomy: actual shoulder/chest and eye/pupil centres, credible neck skin. Animation: retained pitch/roll and smooth real entry/exit. Ownership:17head accessories must follow actual head delta. Camera: matched/reverse/front plus real portrait, no camera-only fix.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/head529/DIRECTOR529.md",
+          "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+        },
+        {
+          "path": "results/head529/ACCEPTANCE529.json",
+          "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+        },
+        {
+          "path": "results/head529/STRATEGY529.md",
+          "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+        },
+        {
+          "path": "results/head529/HANDLER_REVIEW529.md",
+          "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+        },
+        {
+          "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+          "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        }
+      ]
+    },
+    "film_alignment": {
+      "status": "PASS",
+      "observation": "No identity, source geometry/material, costume, horse, crowd, style, lighting, camera or sound change. Whole leader/hoist remains unfinished.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/head529/DIRECTOR529.md",
+          "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+        },
+        {
+          "path": "results/head529/ACCEPTANCE529.json",
+          "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+        },
+        {
+          "path": "results/head529/STRATEGY529.md",
+          "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+        },
+        {
+          "path": "results/head529/HANDLER_REVIEW529.md",
+          "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+        },
+        {
+          "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+          "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        }
+      ]
+    },
+    "preferences": {
+      "status": "PASS",
+      "observation": "Agent repairs substantially agreed defect without algorithm handover. Actual images must reject a numeric false pass; no incremental failed head pose presented as ready.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/head529/DIRECTOR529.md",
+          "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+        },
+        {
+          "path": "results/head529/ACCEPTANCE529.json",
+          "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+        },
+        {
+          "path": "results/head529/STRATEGY529.md",
+          "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+        },
+        {
+          "path": "results/head529/HANDLER_REVIEW529.md",
+          "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+        },
+        {
+          "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+          "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        }
+      ]
+    },
+    "reference_roles": {
+      "status": "PASS",
+      "observation": "Original supplied video grounds mounted support and head/torso relation;529explicit head-facing goal governs this correction. Accepted616is positive for arms/grip/drop/rearing and negative for the reopened head aim. No exact3Dangle or photographic identity inference.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/head529/DIRECTOR529.md",
+          "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+        },
+        {
+          "path": "results/head529/ACCEPTANCE529.json",
+          "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+        },
+        {
+          "path": "results/head529/STRATEGY529.md",
+          "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+        },
+        {
+          "path": "results/head529/HANDLER_REVIEW529.md",
+          "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+        },
+        {
+          "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+          "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        }
+      ]
+    },
+    "method": {
+      "status": "PASS",
+      "observation": "Read-only exact624evidence completion: head pose already passed140frame source/preservation checks and12revealing early views. Save/reopen624without authoring; render26matched/reverse drop frames, four torso-front views and74actual portrait continuity frames. Explicit output-review scopes for every render. Retain624dense predispatch failure, no repeated head correction.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/head529/DIRECTOR529.md",
+          "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+        },
+        {
+          "path": "results/head529/ACCEPTANCE529.json",
+          "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+        },
+        {
+          "path": "results/head529/STRATEGY529.md",
+          "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+        },
+        {
+          "path": "results/head529/HANDLER_REVIEW529.md",
+          "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+        },
+        {
+          "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+          "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        }
+      ]
+    },
+    "interfaces": {
+      "status": "PASS",
+      "observation": "Head subtree/head-neck skin and17carried owners only; all other bones, source hand/spear/bridge/world clasp and horse guarded at140frames. Head-forward sign is source-specific and must be visually validated.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/head529/DIRECTOR529.md",
+          "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+        },
+        {
+          "path": "results/head529/ACCEPTANCE529.json",
+          "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+        },
+        {
+          "path": "results/head529/STRATEGY529.md",
+          "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+        },
+        {
+          "path": "results/head529/HANDLER_REVIEW529.md",
+          "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+        },
+        {
+          "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+          "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        }
+      ]
+    },
+    "efficient_quality": {
+      "status": "PASS",
+      "observation": "One causal head-yaw method, four landmark poses first; dense renders only after actual early review. No full-sequence/Pashtun rerender, universal rig rebuild or hand optimization.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/head529/DIRECTOR529.md",
+          "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+        },
+        {
+          "path": "results/head529/ACCEPTANCE529.json",
+          "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+        },
+        {
+          "path": "results/head529/STRATEGY529.md",
+          "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+        },
+        {
+          "path": "results/head529/HANDLER_REVIEW529.md",
+          "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+        },
+        {
+          "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+          "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        }
+      ]
+    },
+    "authority": {
+      "status": "PASS",
+      "observation": "Existing task/602..626grant, current529head correction, Sol6.1High and one worker. No new calls, spending, installation, upload or extra artistic cycles. Current stage routing was reconciled without creating a new task.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/head529/DIRECTOR529.md",
+          "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+        },
+        {
+          "path": "results/head529/ACCEPTANCE529.json",
+          "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+        },
+        {
+          "path": "results/head529/STRATEGY529.md",
+          "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+        },
+        {
+          "path": "results/head529/HANDLER_REVIEW529.md",
+          "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+        },
+        {
+          "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+          "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        }
+      ]
+    }
+  },
+  "strongest_counterexample": "A head can meet a scalar yaw error while its neck kinks, eyes/beard/turban detach or the hand/horse changes. A camera-only frontal match can conceal all of this; actual source-bound revealing and intended comparisons veto it.",
+  "unit_scope_challenge": {
+    "unit_digest": "25e97da18a02f8f3cb4c8ba1c14d0a2d4af463a5662ba7e1b492c0936b16dbda",
+    "counterexample": "A head can meet a scalar yaw error while its neck kinks, eyes/beard/turban detach or the hand/horse changes. A camera-only frontal match can conceal all of this; actual source-bound revealing and intended comparisons veto it.",
+    "checks": {
+      "independent_outcome": {
+        "status": "PASS",
+        "observation": "Exact624source preserved by read-only save/reopen, actual frame provenance and complete30required evidence profiles. Actual consecutive reference/revealing/intended comparisons and frame-numbered24fpsclips before pending Director handoff; no automated artistic or full-speed qualification.",
+        "evidence": [
+          {
+            "path": "results/head529/DIRECTOR529.md",
+            "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+          },
+          {
+            "path": "results/head529/ACCEPTANCE529.json",
+            "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+          },
+          {
+            "path": "results/head529/STRATEGY529.md",
+            "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+          },
+          {
+            "path": "results/head529/HANDLER_REVIEW529.md",
+            "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+            "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ]
+      },
+      "coupled_context": {
+        "status": "PASS",
+        "observation": "Exact624source preserved by read-only save/reopen, actual frame provenance and complete30required evidence profiles. Actual consecutive reference/revealing/intended comparisons and frame-numbered24fpsclips before pending Director handoff; no automated artistic or full-speed qualification.",
+        "evidence": [
+          {
+            "path": "results/head529/DIRECTOR529.md",
+            "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+          },
+          {
+            "path": "results/head529/ACCEPTANCE529.json",
+            "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+          },
+          {
+            "path": "results/head529/STRATEGY529.md",
+            "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+          },
+          {
+            "path": "results/head529/HANDLER_REVIEW529.md",
+            "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+            "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ]
+      },
+      "positive_target": {
+        "status": "PASS",
+        "observation": "Exact624source preserved by read-only save/reopen, actual frame provenance and complete30required evidence profiles. Actual consecutive reference/revealing/intended comparisons and frame-numbered24fpsclips before pending Director handoff; no automated artistic or full-speed qualification.",
+        "evidence": [
+          {
+            "path": "results/head529/DIRECTOR529.md",
+            "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+          },
+          {
+            "path": "results/head529/ACCEPTANCE529.json",
+            "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+          },
+          {
+            "path": "results/head529/STRATEGY529.md",
+            "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+          },
+          {
+            "path": "results/head529/HANDLER_REVIEW529.md",
+            "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+            "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ]
+      },
+      "causal_test": {
+        "status": "PASS",
+        "observation": "Exact624source preserved by read-only save/reopen, actual frame provenance and complete30required evidence profiles. Actual consecutive reference/revealing/intended comparisons and frame-numbered24fpsclips before pending Director handoff; no automated artistic or full-speed qualification.",
+        "evidence": [
+          {
+            "path": "results/head529/DIRECTOR529.md",
+            "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+          },
+          {
+            "path": "results/head529/ACCEPTANCE529.json",
+            "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+          },
+          {
+            "path": "results/head529/STRATEGY529.md",
+            "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+          },
+          {
+            "path": "results/head529/HANDLER_REVIEW529.md",
+            "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+            "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ]
+      },
+      "interfaces": {
+        "status": "PASS",
+        "observation": "Head subtree/head-neck skin and17carried owners only; all other bones, source hand/spear/bridge/world clasp and horse guarded at140frames. Head-forward sign is source-specific and must be visually validated.",
+        "evidence": [
+          {
+            "path": "results/head529/DIRECTOR529.md",
+            "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+          },
+          {
+            "path": "results/head529/ACCEPTANCE529.json",
+            "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+          },
+          {
+            "path": "results/head529/STRATEGY529.md",
+            "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+          },
+          {
+            "path": "results/head529/HANDLER_REVIEW529.md",
+            "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+            "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ]
+      }
+    }
+  },
+  "reference_challenge": {
+    "readiness_digest": "423d5d9f4269ea70cfe42e76b06dd8de371ad241ffa1aba06f6abcc4ecafc2b3",
+    "checks": {
+      "ownership": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this head-facing hypothesis, not automatic anatomy/AVqualification. Original supplied video grounds mounted support and head/torso relation;529explicit head-facing goal governs this correction. Accepted616is positive for arms/grip/drop/rearing and negative for the reopened head aim. No exact3Dangle or photographic identity inference.",
+        "counterexample": "A head can meet a scalar yaw error while its neck kinks, eyes/beard/turban detach or the hand/horse changes. A camera-only frontal match can conceal all of this; actual source-bound revealing and intended comparisons veto it.",
+        "evidence": [
+          {
+            "path": "results/head529/DIRECTOR529.md",
+            "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+          },
+          {
+            "path": "results/head529/ACCEPTANCE529.json",
+            "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+          },
+          {
+            "path": "results/head529/STRATEGY529.md",
+            "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+          },
+          {
+            "path": "results/head529/HANDLER_REVIEW529.md",
+            "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+            "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ]
+      },
+      "command": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this head-facing hypothesis, not automatic anatomy/AVqualification. Original supplied video grounds mounted support and head/torso relation;529explicit head-facing goal governs this correction. Accepted616is positive for arms/grip/drop/rearing and negative for the reopened head aim. No exact3Dangle or photographic identity inference.",
+        "counterexample": "A head can meet a scalar yaw error while its neck kinks, eyes/beard/turban detach or the hand/horse changes. A camera-only frontal match can conceal all of this; actual source-bound revealing and intended comparisons veto it.",
+        "evidence": [
+          {
+            "path": "results/head529/DIRECTOR529.md",
+            "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+          },
+          {
+            "path": "results/head529/ACCEPTANCE529.json",
+            "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+          },
+          {
+            "path": "results/head529/STRATEGY529.md",
+            "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+          },
+          {
+            "path": "results/head529/HANDLER_REVIEW529.md",
+            "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+            "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ]
+      },
+      "look": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this head-facing hypothesis, not automatic anatomy/AVqualification. Original supplied video grounds mounted support and head/torso relation;529explicit head-facing goal governs this correction. Accepted616is positive for arms/grip/drop/rearing and negative for the reopened head aim. No exact3Dangle or photographic identity inference.",
+        "counterexample": "A head can meet a scalar yaw error while its neck kinks, eyes/beard/turban detach or the hand/horse changes. A camera-only frontal match can conceal all of this; actual source-bound revealing and intended comparisons veto it.",
+        "evidence": [
+          {
+            "path": "results/head529/DIRECTOR529.md",
+            "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+          },
+          {
+            "path": "results/head529/ACCEPTANCE529.json",
+            "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+          },
+          {
+            "path": "results/head529/STRATEGY529.md",
+            "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+          },
+          {
+            "path": "results/head529/HANDLER_REVIEW529.md",
+            "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+            "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ]
+      },
+      "grasp": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this head-facing hypothesis, not automatic anatomy/AVqualification. Original supplied video grounds mounted support and head/torso relation;529explicit head-facing goal governs this correction. Accepted616is positive for arms/grip/drop/rearing and negative for the reopened head aim. No exact3Dangle or photographic identity inference.",
+        "counterexample": "A head can meet a scalar yaw error while its neck kinks, eyes/beard/turban detach or the hand/horse changes. A camera-only frontal match can conceal all of this; actual source-bound revealing and intended comparisons veto it.",
+        "evidence": [
+          {
+            "path": "results/head529/DIRECTOR529.md",
+            "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+          },
+          {
+            "path": "results/head529/ACCEPTANCE529.json",
+            "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+          },
+          {
+            "path": "results/head529/STRATEGY529.md",
+            "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+          },
+          {
+            "path": "results/head529/HANDLER_REVIEW529.md",
+            "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+            "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ]
+      },
+      "arm_support455": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this head-facing hypothesis, not automatic anatomy/AVqualification. Original supplied video grounds mounted support and head/torso relation;529explicit head-facing goal governs this correction. Accepted616is positive for arms/grip/drop/rearing and negative for the reopened head aim. No exact3Dangle or photographic identity inference.",
+        "counterexample": "A head can meet a scalar yaw error while its neck kinks, eyes/beard/turban detach or the hand/horse changes. A camera-only frontal match can conceal all of this; actual source-bound revealing and intended comparisons veto it.",
+        "evidence": [
+          {
+            "path": "results/head529/DIRECTOR529.md",
+            "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+          },
+          {
+            "path": "results/head529/ACCEPTANCE529.json",
+            "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+          },
+          {
+            "path": "results/head529/STRATEGY529.md",
+            "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+          },
+          {
+            "path": "results/head529/HANDLER_REVIEW529.md",
+            "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+            "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ]
+      },
+      "drop_clock527": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this head-facing hypothesis, not automatic anatomy/AVqualification. Original supplied video grounds mounted support and head/torso relation;529explicit head-facing goal governs this correction. Accepted616is positive for arms/grip/drop/rearing and negative for the reopened head aim. No exact3Dangle or photographic identity inference.",
+        "counterexample": "A head can meet a scalar yaw error while its neck kinks, eyes/beard/turban detach or the hand/horse changes. A camera-only frontal match can conceal all of this; actual source-bound revealing and intended comparisons veto it.",
+        "evidence": [
+          {
+            "path": "results/head529/DIRECTOR529.md",
+            "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+          },
+          {
+            "path": "results/head529/ACCEPTANCE529.json",
+            "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+          },
+          {
+            "path": "results/head529/STRATEGY529.md",
+            "sha256": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36"
+          },
+          {
+            "path": "results/head529/HANDLER_REVIEW529.md",
+            "sha256": "1c74f42d405dbad0783af7203d539b04e38ff4579f8e18557237226c940383a2"
+          },
+          {
+            "path": ".runtime/factory-native/wrist528-c617-dense2/frame-0296.png",
+            "sha256": "86a4e9a59de802e20abb9b4bdca2ef4bc91e245c1c184ac9050b4b293babf64b"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          }
+        ]
+      }
+    }
+  },
+  "input_digest": "7eed064039c635a6d473e0b9fe3b7c4f6871b959be0cd97c5e8f8f7908202ee2"
+}

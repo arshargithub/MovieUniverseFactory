@@ -1,0 +1,55 @@
+{
+  "decision": "DIRECTOR_ACCEPTED_WRIST_INITIAL_DROP",
+  "human_source": {
+    "path": "results/head529/DIRECTOR529.md",
+    "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+  },
+  "human_excerpt": "This is approved.",
+  "review_queue": {
+    "path": "results/wrist528/review619/director-queue.json",
+    "sha256": "433d8927b2b1a6afe6d384d7b214c1ef3ad88084116e01227a849b7ad8b50b23"
+  },
+  "native": {
+    "path": ".runtime/factory-native/wrist528-c616-boundaryOwner/scene.blend",
+    "sha256": "cf44bbac55ec47cde966b8ab66c6154788ba77ef363401ea4d6c0946a911afe7"
+  },
+  "read_only_aliases": [
+    {
+      "path": ".runtime/factory-native/wrist528-c617-sourceRead/scene.blend",
+      "sha256": "ab1f4bffc861e45d7b2630196160878d5adf8b1e17108ad23036e491c7a06ccc"
+    },
+    {
+      "path": ".runtime/factory-native/wrist528-c618-qualityAfter/scene.blend",
+      "sha256": "143a74f899cca42bf42d87d91d2a59e46a5a598b49299e6bb14874f7ed376876"
+    },
+    {
+      "path": ".runtime/factory-native/wrist528-c619-sourceRead/scene.blend",
+      "sha256": "094f3f2f89053d0e7b7b9aee0c8a7f14ace5704559bdc84e0e1a78283ac8a0c5"
+    }
+  ],
+  "clips": [
+    {
+      "path": "results/wrist528/media617/pair-review-v2.mp4",
+      "sha256": "de763dbad86ddd5a32ab4936ef0c6e64158a649c978f235ce9aacf7d3f891f81"
+    },
+    {
+      "path": "results/wrist528/media617/reverse-review-v2.mp4",
+      "sha256": "e69eeac19f3203d95207c0c6a815de484e608102b96f2b998a5f93c406c860b9"
+    },
+    {
+      "path": "results/wrist528/media618/portrait-review.mp4",
+      "sha256": "2977a6e16911cb6bb27e0e43fa9ea8bf6966888db8e11a981894afdc6b2833f8"
+    }
+  ],
+  "frames": [
+    276,
+    301
+  ],
+  "scope": "Exact528wrist/initial side drop and checked interfaces; protect accepted grip/drop/rearing. Head-facing alignment explicitly reopened by the same529message.",
+  "excludes": [
+    "Head/torso facing until529correction",
+    "Later hoist/flag",
+    "Whole leader/crowd appearance",
+    "General automated review qualification"
+  ]
+}

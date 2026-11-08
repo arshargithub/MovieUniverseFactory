@@ -1,0 +1,52 @@
+{
+  "status": "AWAITING_DIRECTOR_HEAD_FACING_REVIEW",
+  "exchange": 529,
+  "task": "sikh335-supporting-appearance",
+  "cycle": 625,
+  "max_correction": 626,
+  "accepted_previous": {
+    "path": "results/head529/ACCEPTANCE529.json",
+    "sha256": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466"
+  },
+  "retained_native": {
+    "path": ".runtime/factory-native/head529-c624-headAlign/scene.blend",
+    "sha256": "18d2736df0427fc54658125c531a198fe5476c103e29dc6b3ff1039157504eb0"
+  },
+  "read_only_alias": {
+    "path": ".runtime/factory-native/head529-c625-sourceRead/scene.blend",
+    "sha256": "ac9db8ca3098dbc1c8e78d230810c4428c39e11dfa80d9ddf0c8dd5b98416dc3"
+  },
+  "review_queue": {
+    "path": "results/head529/review625/director-queue.json",
+    "sha256": "1c8fb9578933c7a8b8092f808fe15a22ea7c70cab2877995ea3733aeb9a4608e"
+  },
+  "knowledge_gate": {
+    "path": "results/head529/review625/knowledge-gate.json",
+    "sha256": "9bc9cbbed81abf80b26b66e696750d89c341579c77d38ee18dcc5a15e460cfd9"
+  },
+  "observations": {
+    "path": "results/head529/OBSERVATIONS625.md",
+    "sha256": "bf0bb15c0a36da12bf1ec10dee565761260d9de4c1fcf7ce95a5db17fa7b58f5"
+  },
+  "before_after": {
+    "path": "results/head529/PROGRESS625.jpg",
+    "sha256": "e955def20104654991f7d901b4e6e042fc863ffb01a8f13714cbc36bd4d4f213"
+  },
+  "implementation_commit": "898f8fb0",
+  "native_leases": {
+    "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+    "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+  },
+  "scope": "Head faces with torso through approved initial drop; exact accepted grip/drop/rearing retained. No whole-leader, hoist or full-speed Director acceptance.",
+  "next": "Reference-matched hoist micro-task after head-facing review; preserve grip/drop/rearing and inspect changing elbow/shoulder articulation, supported head/torso and actual continuity.",
+  "excluded": [
+    "Later hoist/flag",
+    "Whole leader/crowd appearance and performance",
+    "Previously tolerated palm/upper-arm issues",
+    "Stand-in protagonist/environment/sound/full sequence"
+  ],
+  "new_spend": 0,
+  "new_model_calls": 0,
+  "tests": "177passed",
+  "remote_protection_claim": false
+}

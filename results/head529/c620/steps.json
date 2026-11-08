@@ -1,0 +1,92 @@
+[
+  {
+    "id": "headAlign",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c620/head-align.json",
+      "sha256": "05689836fe4a03b8a129a0b7012c0670ace28597c34a4cce41ee38d72bf38359"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/wrist528-c616-boundaryOwner/scene.blend",
+      "sha256": "cf44bbac55ec47cde966b8ab66c6154788ba77ef363401ea4d6c0946a911afe7"
+    },
+    "acceptance": "Actual140frame before/current guard plus276/286/296/301matched/reverse and torso-front images. Verify neck/face/turban coherence and unchanged arms/fist/shaft/horse. Native numeric facing is not an artistic pass; original video and actual revealing/intended images decide readiness."
+  },
+  {
+    "id": "matched",
+    "kind": "proof",
+    "depends_on": [
+      "headAlign"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c620/matched-recipe.json",
+      "sha256": "f8ba0937ff2d4a9e109c50e44b9fba0fac121b5851154bc873f4f1c94224f0b4"
+    },
+    "acceptance": "Actual source-bound head/body early proof; no artistic promotion."
+  },
+  {
+    "id": "reverse",
+    "kind": "proof",
+    "depends_on": [
+      "headAlign"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c620/reverse-recipe.json",
+      "sha256": "db85857b1f1488280640745845cd78566ffd592d20168c93b16a101252eba844"
+    },
+    "acceptance": "Actual source-bound head/body early proof; no artistic promotion."
+  },
+  {
+    "id": "front",
+    "kind": "proof",
+    "depends_on": [
+      "headAlign"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c620/front-recipe.json",
+      "sha256": "d75f0f517b3c4f074476576fb3f351858cda2561517b5bd5dfee7bf67cd7bcba"
+    },
+    "acceptance": "Actual source-bound head/body early proof; no artistic promotion."
+  }
+]

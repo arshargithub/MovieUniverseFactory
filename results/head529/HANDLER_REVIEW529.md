@@ -1,0 +1,7 @@
+#529reviewed closed head-facing handler
+
+Reviewed nihang_head529, connection519closed dispatch and headTorso529fixed diagnostic camera before native execution. Accepted616input hash is exact. No arbitrary recipe angle/code/string or provider calls. Actual bilateral shoulder/up and eye/pupil centres define facing; sign is nearest observed source face, limited to75degrees, not a universal front-direction detector. Yaw alone retains source inclination; smooth entry/exit is outside visible264..380.17known carried head artifacts follow the same actual head delta.
+
+Raw geometry/material hashes, non-head subtree bones, actual shaft/bridge/hand owners, full evaluated hand and horse are protected across140frames. Actual evaluated body outside a finite head/neck envelope is checked independently at existing f32transport scale; the envelope is an explicit hypothesis subject to revealing anatomical review, not a permission to ignore shoulder/arm changes. Geometry/ray data are not artistic acceptance. Any failed actual guard blocks readiness.
+
+47initial finite math/operation/staging/authority tests passed; after boundary-blend/centroid-camera refinements,20focused tests passed. Numeric alignment cannot qualify a twisted neck or detached beard; matched/reverse/front comparisons and true portrait continuation remain mandatory. Source616misalignment is a negative for head facing, while its approved grip/drop/rearing are positive frozen controls. No new model, specialist, install, spending or asset rights path.

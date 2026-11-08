@@ -1,0 +1,1145 @@
+{
+  "scope": "Recorded529work/wait/native-lease events only; not token or pure-renderer time. Human/next-prompt idle excluded; brief final bookkeeping gap is not silently counted as measured work.",
+  "events": [
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-prior-wait-end",
+      "event_type": "wait_ended",
+      "evidence_ref": null,
+      "experiment_id": "SERIES01-NIHANG",
+      "phase": "head529-alignment",
+      "reason": null,
+      "run_id": null,
+      "schema_version": "1.0",
+      "task_id": null,
+      "turn_id": null,
+      "utc": "2026-11-08T13:46:32.491741+00:00",
+      "wait_id": "standing528-review619"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-approval",
+      "event_type": "human_review",
+      "evidence_ref": {
+        "path": "results/head529/DIRECTOR529.md",
+        "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "phase": "head529-alignment",
+      "reason": null,
+      "run_id": null,
+      "schema_version": "1.0",
+      "status": "APPROVED_SCOPED",
+      "task_id": null,
+      "turn_id": null,
+      "utc": "2026-11-08T13:46:32.491741+00:00"
+    },
+    {
+      "activity_id": "head529-work",
+      "episode_id": "grip519",
+      "event_id": "head529-work",
+      "event_type": "work_started",
+      "evidence_ref": null,
+      "experiment_id": "SERIES01-NIHANG",
+      "phase": "head529-alignment",
+      "reason": null,
+      "run_id": null,
+      "schema_version": "1.0",
+      "task_id": null,
+      "turn_id": null,
+      "utc": "2026-11-08T13:46:32.491741+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c620-headAlign-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c620-headAlign",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 115.89804608409759,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c620-headAlign/runner-status.json",
+        "sha256": "5bd61c3a9d69b38500afb27fffd382b682af2e781b7f83e6770e349417c2de96"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:11:47.646757+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c620-headAlign-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c620-headAlign",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 115.89804608409759,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c620-headAlign/runner-status.json",
+        "sha256": "5bd61c3a9d69b38500afb27fffd382b682af2e781b7f83e6770e349417c2de96"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:13:49.853189+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c621-headAlign-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c621-headAlign",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 21.03989216708578,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c621-headAlign/runner-status.json",
+        "sha256": "d910032023179077a714e3e7b7c5e0c9bacf6761f75fcc9475f16d082192ac88"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:23:51.980800+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c621-headAlign-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c621-headAlign",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 21.03989216708578,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c621-headAlign/runner-status.json",
+        "sha256": "d910032023179077a714e3e7b7c5e0c9bacf6761f75fcc9475f16d082192ac88"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:24:27.214536+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c621-matched-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c621-matched",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 25.90074391697999,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c621-matched/runner-status.json",
+        "sha256": "e3d88fbd1583df1ffaf9aaf8acd70f7fbb12e09cb0dcd95d059f518430cb7180"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:25:08.560019+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c621-matched-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c621-matched",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 25.90074391697999,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c621-matched/runner-status.json",
+        "sha256": "e3d88fbd1583df1ffaf9aaf8acd70f7fbb12e09cb0dcd95d059f518430cb7180"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:25:48.717060+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c621-reverse-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c621-reverse",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 21.836948917014524,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c621-reverse/runner-status.json",
+        "sha256": "dd35996560cdc92e4d4b34a32e110853444cd2af0e3f2b16ea7c848722c40f0d"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:27:18.664659+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c621-reverse-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c621-reverse",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 21.836948917014524,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c621-reverse/runner-status.json",
+        "sha256": "dd35996560cdc92e4d4b34a32e110853444cd2af0e3f2b16ea7c848722c40f0d"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:27:51.881805+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c621-front-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c621-front",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 18.91218054201454,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c621-front/runner-status.json",
+        "sha256": "483cbd145f0fd8bcae65705d7c03788c34b28abe46e715ab0d0ebd444687dd22"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:28:51.554524+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c621-front-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c621-front",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 18.91218054201454,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c621-front/runner-status.json",
+        "sha256": "483cbd145f0fd8bcae65705d7c03788c34b28abe46e715ab0d0ebd444687dd22"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:29:21.675430+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c622-headAlign-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c622-headAlign",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 100.57698262494523,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c622-headAlign/runner-status.json",
+        "sha256": "4a0f8bd72a940d433e4dfc8495558a9f8cb76b22dffa51751d4020e3bdd1f5b6"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:38:20.412256+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c622-headAlign-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c622-headAlign",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 100.57698262494523,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c622-headAlign/runner-status.json",
+        "sha256": "4a0f8bd72a940d433e4dfc8495558a9f8cb76b22dffa51751d4020e3bdd1f5b6"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:40:05.624396+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c623-headAlign-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c623-headAlign",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 101.32193050009664,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c623-headAlign/runner-status.json",
+        "sha256": "2b614918ca362720942837ab69b7a33c190912f50e47e68d450815e442172132"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:49:08.839813+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c623-headAlign-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c623-headAlign",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 101.32193050009664,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c623-headAlign/runner-status.json",
+        "sha256": "2b614918ca362720942837ab69b7a33c190912f50e47e68d450815e442172132"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T14:50:54.542590+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c624-headAlign-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c624-headAlign",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 106.1901987080928,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c624-headAlign/runner-status.json",
+        "sha256": "799cebeb65f176793a619dc7bff96e5d67b3644ce589653ad49a41368f7ca920"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:05:02.510807+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c624-headAlign-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c624-headAlign",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 106.1901987080928,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c624-headAlign/runner-status.json",
+        "sha256": "799cebeb65f176793a619dc7bff96e5d67b3644ce589653ad49a41368f7ca920"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:06:59.254043+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c624-matched-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c624-matched",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 22.92028908408247,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c624-matched/runner-status.json",
+        "sha256": "4e930ae5496cdd8d2f8c6a555ff276f1cf51e6463ef4170c5075aeb5ada699ec"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:07:41.441125+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c624-matched-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c624-matched",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 22.92028908408247,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c624-matched/runner-status.json",
+        "sha256": "4e930ae5496cdd8d2f8c6a555ff276f1cf51e6463ef4170c5075aeb5ada699ec"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:08:15.427412+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c624-reverse-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c624-reverse",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 21.45455279201269,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c624-reverse/runner-status.json",
+        "sha256": "9224b380731e5fab3293533d53a5fa1148d53757a5d36896d026bdb626691bc5"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:08:22.326742+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c624-reverse-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c624-reverse",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 21.45455279201269,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c624-reverse/runner-status.json",
+        "sha256": "9224b380731e5fab3293533d53a5fa1148d53757a5d36896d026bdb626691bc5"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:08:54.762553+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c624-front-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c624-front",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 21.082305083982646,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c624-front/runner-status.json",
+        "sha256": "16d64a82c6a72144f5310c65c23edba56678b4f4de1f773897983cd16c0df467"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:09:01.632960+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c624-front-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c624-front",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 21.082305083982646,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c624-front/runner-status.json",
+        "sha256": "16d64a82c6a72144f5310c65c23edba56678b4f4de1f773897983cd16c0df467"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:09:33.529639+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-sourceRead-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-sourceRead",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 4.191855250042863,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-sourceRead/runner-status.json",
+        "sha256": "90f136571d7d6a546280ae60c680e33231f49bd1c8dc90f4c9ee52fc4d44f1b5"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:15:37.854445+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-sourceRead-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-sourceRead",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 4.191855250042863,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-sourceRead/runner-status.json",
+        "sha256": "90f136571d7d6a546280ae60c680e33231f49bd1c8dc90f4c9ee52fc4d44f1b5"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:15:50.581495+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-front-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-front",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 20.360241999966092,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-front/runner-status.json",
+        "sha256": "03f111743cf1fa26ca2852b27c226ad95f64aef416d676d3e7b267e4b2c952c9"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:15:57.968076+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-front-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-front",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 20.360241999966092,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-front/runner-status.json",
+        "sha256": "03f111743cf1fa26ca2852b27c226ad95f64aef416d676d3e7b267e4b2c952c9"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:16:30.081601+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-dense0-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-dense0",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 62.7102465829812,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-dense0/runner-status.json",
+        "sha256": "623016c349d73369abef365be5dc7d623ce0d2ddae2242a829964981cf0bd2df"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:16:37.163630+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-dense0-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-dense0",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 62.7102465829812,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-dense0/runner-status.json",
+        "sha256": "623016c349d73369abef365be5dc7d623ce0d2ddae2242a829964981cf0bd2df"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:17:52.202778+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-dense1-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-dense1",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 41.77187854098156,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-dense1/runner-status.json",
+        "sha256": "0c2bd5b074fe49ef61685856be73812a191b3a70a7ce61cff0cbf14403273f87"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:17:59.402157+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-dense1-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-dense1",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 41.77187854098156,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-dense1/runner-status.json",
+        "sha256": "0c2bd5b074fe49ef61685856be73812a191b3a70a7ce61cff0cbf14403273f87"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:18:53.072975+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-revDense0-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-revDense0",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 70.60731495800428,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-revDense0/runner-status.json",
+        "sha256": "e75f1a1fadea7c2d300a0fdad458dcf5b4d37c699d28cb846e9cd3bb71770d2c"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:19:00.376955+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-revDense0-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-revDense0",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 70.60731495800428,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-revDense0/runner-status.json",
+        "sha256": "e75f1a1fadea7c2d300a0fdad458dcf5b4d37c699d28cb846e9cd3bb71770d2c"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:20:22.957364+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-revDense1-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-revDense1",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 50.878236250020564,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-revDense1/runner-status.json",
+        "sha256": "1a79964682391f9529e6bf682a064faab9a283f41c123169dc9e5c83c5087a8c"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:20:30.263894+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-revDense1-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-revDense1",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 50.878236250020564,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-revDense1/runner-status.json",
+        "sha256": "1a79964682391f9529e6bf682a064faab9a283f41c123169dc9e5c83c5087a8c"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:21:34.087022+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-portrait0-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-portrait0",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 97.06199637497775,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-portrait0/runner-status.json",
+        "sha256": "9a1237298afb07ec27b640ce57eaeb2edd383d065af1ef2cb5cb1972f8139e49"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:21:42.489986+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-portrait0-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-portrait0",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 97.06199637497775,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-portrait0/runner-status.json",
+        "sha256": "9a1237298afb07ec27b640ce57eaeb2edd383d065af1ef2cb5cb1972f8139e49"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:23:32.409771+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-portrait1-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-portrait1",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 108.40450537507422,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-portrait1/runner-status.json",
+        "sha256": "97f33509e1e3b66b064661d2aacb1c78b14890d477934179c71da026777c598d"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:23:39.751419+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-portrait1-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-portrait1",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 108.40450537507422,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-portrait1/runner-status.json",
+        "sha256": "97f33509e1e3b66b064661d2aacb1c78b14890d477934179c71da026777c598d"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:25:40.350627+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-portrait2-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-portrait2",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 113.10984941700008,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-portrait2/runner-status.json",
+        "sha256": "56673ee304ad714d565d591427b150528021d34ae013303e458e9274447fd2b2"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:25:47.715057+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-portrait2-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-portrait2",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 113.10984941700008,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-portrait2/runner-status.json",
+        "sha256": "56673ee304ad714d565d591427b150528021d34ae013303e458e9274447fd2b2"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:27:52.872380+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-portrait3-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-portrait3",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 91.89568674995098,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-portrait3/runner-status.json",
+        "sha256": "0d0bc7ef1bfbe403f4d353965f6adaf8b5f90420f20cc2b40a9541f5f26d24ee"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:28:00.272679+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-portrait3-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-portrait3",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 91.89568674995098,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-portrait3/runner-status.json",
+        "sha256": "0d0bc7ef1bfbe403f4d353965f6adaf8b5f90420f20cc2b40a9541f5f26d24ee"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:29:44.208039+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-portrait4-start",
+      "event_type": "job_started",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-portrait4",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 61.275342707987875,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-portrait4/runner-status.json",
+        "sha256": "1fdd19f5302dafbb6600acbbb27c7d236480c08f35f00c8e513b15be57145b8f"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:29:51.577706+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-lease-head529-c625-portrait4-end",
+      "event_type": "job_completed",
+      "evidence_ref": {
+        "path": "results/head529/OPERATING_NATIVE_LEASES529.json",
+        "sha256": "a87f3d14574a8642186662f453eb88213d187875dbc351f573f83f441ef31762"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "job_id": "head529-c625-portrait4",
+      "measurement": "Canonical lease interval; not pure renderer or CPU core time.",
+      "phase": "native_heavy_job_lease",
+      "reason": null,
+      "run_id": null,
+      "runner_elapsed_seconds": 61.275342707987875,
+      "runner_evidence": {
+        "path": ".runtime/factory-native/head529-c625-portrait4/runner-status.json",
+        "sha256": "1fdd19f5302dafbb6600acbbb27c7d236480c08f35f00c8e513b15be57145b8f"
+      },
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:31:04.827683+00:00"
+    },
+    {
+      "activity_id": "head529-work",
+      "episode_id": "grip519",
+      "event_id": "head529-work-ended",
+      "event_type": "work_ended",
+      "evidence_ref": {
+        "path": "results/head529/CURRENT.json",
+        "sha256": "6737f7e9a2a42376600ef34e2b2a9b3f9e747fb2bfe09a01db576ad72ce7286f"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "phase": "head_facing529",
+      "reason": null,
+      "run_id": null,
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:35:52.572203Z"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "head529-review625-wait",
+      "event_type": "wait_started",
+      "evidence_ref": {
+        "path": "results/head529/CURRENT.json",
+        "sha256": "6737f7e9a2a42376600ef34e2b2a9b3f9e747fb2bfe09a01db576ad72ce7286f"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "phase": "head_facing529",
+      "reason": "director_response",
+      "run_id": null,
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T15:36:36.568821Z",
+      "wait_id": "head529-review625"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+[
+  {
+    "id": "sourceRead",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c625/source-read.json",
+      "sha256": "8d2601d781e9a22fbed93347e28aa13b0415ea0d8ddf08ad2aa957ecc7941ea0"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/head529-c624-headAlign/scene.blend",
+      "sha256": "18d2736df0427fc54658125c531a198fe5476c103e29dc6b3ff1039157504eb0"
+    },
+    "acceptance": "Actual exact624read-only save/reopen; no authoring or new artistic prerequisite."
+  },
+  {
+    "id": "front",
+    "kind": "proof",
+    "depends_on": [
+      "sourceRead"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c625/front-recipe.json",
+      "sha256": "d75f0f517b3c4f074476576fb3f351858cda2561517b5bd5dfee7bf67cd7bcba"
+    },
+    "acceptance": "Actual current source-bound evidence for head/neck and frozen approved drop; no automated art acceptance."
+  },
+  {
+    "id": "dense0",
+    "kind": "proof",
+    "depends_on": [
+      "sourceRead"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c625/dense0-recipe.json",
+      "sha256": "a647a4e0835885334503bd1361d598501d01415ab4cd2dabfbd3a180f90f0768"
+    },
+    "acceptance": "Actual current source-bound evidence for head/neck and frozen approved drop; no automated art acceptance."
+  },
+  {
+    "id": "dense1",
+    "kind": "proof",
+    "depends_on": [
+      "sourceRead"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c625/dense1-recipe.json",
+      "sha256": "85c5a1646209ec12e0cbeba522f125153ff217e6eec322301a9129d3da891899"
+    },
+    "acceptance": "Actual current source-bound evidence for head/neck and frozen approved drop; no automated art acceptance."
+  },
+  {
+    "id": "revDense0",
+    "kind": "proof",
+    "depends_on": [
+      "sourceRead"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c625/revDense0-recipe.json",
+      "sha256": "ed2ee4137752be476e344106b13209681032a0acf6645fe1dd8af629b3aa5b31"
+    },
+    "acceptance": "Actual current source-bound evidence for head/neck and frozen approved drop; no automated art acceptance."
+  },
+  {
+    "id": "revDense1",
+    "kind": "proof",
+    "depends_on": [
+      "sourceRead"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c625/revDense1-recipe.json",
+      "sha256": "3208dee29b703ec0ee9370c001340645c3784cfb150e390c305f467e4686ca8a"
+    },
+    "acceptance": "Actual current source-bound evidence for head/neck and frozen approved drop; no automated art acceptance."
+  },
+  {
+    "id": "portrait0",
+    "kind": "proof",
+    "depends_on": [
+      "sourceRead"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c625/portrait0-recipe.json",
+      "sha256": "6e1ebdc4fdd9284fd2ddab129312b68965de447acf3803f2ad485775c3a21c55"
+    },
+    "acceptance": "Actual current source-bound evidence for head/neck and frozen approved drop; no automated art acceptance."
+  },
+  {
+    "id": "portrait1",
+    "kind": "proof",
+    "depends_on": [
+      "sourceRead"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c625/portrait1-recipe.json",
+      "sha256": "e8fc910f0a6ba34624db4a4a593b1c14e31cc1d4caec1b14082d5a764db7c6a7"
+    },
+    "acceptance": "Actual current source-bound evidence for head/neck and frozen approved drop; no automated art acceptance."
+  },
+  {
+    "id": "portrait2",
+    "kind": "proof",
+    "depends_on": [
+      "sourceRead"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c625/portrait2-recipe.json",
+      "sha256": "5963873389d10ee291afe1230bf4499f56f804e554d7210efaa9abd0aeac1013"
+    },
+    "acceptance": "Actual current source-bound evidence for head/neck and frozen approved drop; no automated art acceptance."
+  },
+  {
+    "id": "portrait3",
+    "kind": "proof",
+    "depends_on": [
+      "sourceRead"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c625/portrait3-recipe.json",
+      "sha256": "f96adbdefb5414ae8d613eeba54ad491ab5780bd29f16166e6aaa80bea21d188"
+    },
+    "acceptance": "Actual current source-bound evidence for head/neck and frozen approved drop; no automated art acceptance."
+  },
+  {
+    "id": "portrait4",
+    "kind": "proof",
+    "depends_on": [
+      "sourceRead"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/head529/c625/portrait4-recipe.json",
+      "sha256": "e35218214c20677449e0f46b092a3a455f9da055f12c441393cbd8af1f347e02"
+    },
+    "acceptance": "Actual current source-bound evidence for head/neck and frozen approved drop; no automated art acceptance."
+  }
+]

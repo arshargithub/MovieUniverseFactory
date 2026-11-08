@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "frame": 276,
+      "max_outside_norm_m": 0.00013523105169384623,
+      "conservative_pixel_bound": 0.10554618668787999,
+      "maximum_allowed_px": 0.25
+    },
+    {
+      "frame": 296,
+      "max_outside_norm_m": 0.00019387110516821087,
+      "conservative_pixel_bound": 0.15131403330201826,
+      "maximum_allowed_px": 0.25
+    },
+    {
+      "frame": 301,
+      "max_outside_norm_m": 0.00014248417713197246,
+      "conservative_pixel_bound": 0.11120716263958828,
+      "maximum_allowed_px": 0.25
+    },
+    {
+      "frame": 302,
+      "max_outside_norm_m": 0.00014294700010286266,
+      "conservative_pixel_bound": 0.1115683903241855,
+      "maximum_allowed_px": 0.25
+    }
+  ],
+  "profile": {
+    "width": 640,
+    "ortho_scale_m": 0.82,
+    "quarter_pixel_bound": 0.25
+  },
+  "negative_control": {
+    "world_displacement_m": 0.001,
+    "conservative_pixel_bound": 0.7804878048780488,
+    "expected": "FAIL"
+  },
+  "scope": "Source-specific close diagnostic sampling bound, not a universal anatomical tolerance. Original roundoff failures remain. Exact raw/rig/prop/hand/horse preservation and actual revealing/film review still required."
+}

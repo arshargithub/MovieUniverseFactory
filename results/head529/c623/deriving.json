@@ -1,0 +1,3711 @@
+{
+  "input_digest": "ca6f47d15192497834b91aa04c29975ce309fd8ca3a9a109c815fc0586b7244d",
+  "outcome": "complete",
+  "artifact": {
+    "requirements": [
+      {
+        "criterion": "Exact accepted80horse geometry/rig/rearing and430tail,425camera/light/geography, soundtrack and protected masters unchanged. Leader-only motion/appearance may vary under428microtasks.",
+        "director_av": false,
+        "id": "preservation",
+        "modes": [
+          "technical",
+          "authority"
+        ]
+      },
+      {
+        "criterion": "Reference-led both-arm performance: a low, near-extended spear arm at ground tap; an open responsive rein reach; coordinated shoulder/elbow/forearm in the hoist and landing, without a persistent shelf-like forearm or fixed right-angle arm.",
+        "director_av": false,
+        "id": "leader",
+        "modes": [
+          "image",
+          "technical"
+        ]
+      },
+      {
+        "criterion": "Director reviews corrected head/torso direction through the full initial side-drop and real continuity handles; approved grip/drop/rearing retained, later hoist/flag separate.",
+        "director_av": true,
+        "id": "director_av",
+        "modes": [
+          "direct_motion",
+          "direct_audio"
+        ]
+      },
+      {
+        "criterion": "Actual574accepted571source chain, pole and spatial weld readback informs drop; current terrain ray and both visible seam owners verified.",
+        "director_av": false,
+        "id": "ownership455",
+        "modes": [
+          "technical"
+        ]
+      },
+      {
+        "criterion": "Pole-input change invalidates flag finish. No stale flag may be claimed as current simulation; hand/whole-chain proof views exclude it, and larger gesture integration must resimulate/revalidate it.",
+        "director_av": false,
+        "id": "flag455",
+        "modes": [
+          "image",
+          "technical"
+        ]
+      },
+      {
+        "criterion": "A natural enclosing spear grip with four fingers curling from their native knuckles, a naturally flexed/opposed thumb above the finger stack, distinct thumb/index forms and a rounded web. No erect thumb, backwards curl, crushed digits, flattened hooks or abrupt triangular web. Preserve supported wrist and cuff. Canonical276revealing opposing views first;303/333and moving contact remain downstream unqualified checks.",
+        "director_av": false,
+        "id": "grasp_form475",
+        "modes": [
+          "image"
+        ]
+      },
+      {
+        "criterion": "Original video relative release/plant clocks, independently from contact, anatomy and biological fluidity.",
+        "director_av": false,
+        "id": "drop_clock527",
+        "modes": [
+          "technical"
+        ]
+      },
+      {
+        "criterion": "Head and torso face the same horizontal direction through the approved initial side drop, with credible source head inclination and coherent face/eyes/beard/turban. Preserve approved grip, both arms/drop and horse/rearing; no camera-dependent head aim or neck/attachment break.",
+        "director_av": false,
+        "id": "head529",
+        "modes": [
+          "image",
+          "technical"
+        ]
+      }
+    ],
+    "beats": [
+      {
+        "audience_read": "Head and torso face the same horizontal direction through the approved initial side drop, with credible source head inclination and coherent face/eyes/beard/turban. Preserve approved grip, both arms/drop and horse/rearing; no camera-dependent head aim or neck/attachment break.",
+        "framing": "Actual shot plus matched mirrored-video perspective and revealing wrist angles; no silhouette-only acceptance.",
+        "id": "exchange",
+        "lenses": {
+          "anatomy_contact": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455",
+              "grasp_form475",
+              "head529"
+            ],
+            "why": "Head/torso gesture plane must read coherently while frozen contact/action remains unchanged. Use actual anatomical face/shoulder axes, head/neck skin and carried attachments; intended plus revealing phase evidence."
+          },
+          "animation_physics": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455",
+              "grasp_form475",
+              "drop_clock527",
+              "head529"
+            ],
+            "why": "Head/torso gesture plane must read coherently while frozen contact/action remains unchanged. Use actual anatomical face/shoulder axes, head/neck skin and carried attachments; intended plus revealing phase evidence."
+          },
+          "camera_editorial": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455",
+              "grasp_form475",
+              "drop_clock527",
+              "head529"
+            ],
+            "why": "Head/torso gesture plane must read coherently while frozen contact/action remains unchanged. Use actual anatomical face/shoulder axes, head/neck skin and carried attachments; intended plus revealing phase evidence."
+          },
+          "effects_environment": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455",
+              "grasp_form475"
+            ],
+            "why": "Apply effects_environment to actual closed-contact form, current moving field reach/support/ground and downstream action/cloth interfaces. Inspection only; source action and actual contact retain distinct reference roles."
+          },
+          "production_reuse": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455",
+              "grasp_form475",
+              "head529"
+            ],
+            "why": "Head/torso gesture plane must read coherently while frozen contact/action remains unchanged. Use actual anatomical face/shoulder axes, head/neck skin and carried attachments; intended plus revealing phase evidence."
+          },
+          "sound_music": {
+            "applies": false,
+            "requirements": [],
+            "why": "Audio unchanged; AV not tested."
+          },
+          "story_performance": {
+            "applies": true,
+            "requirements": [
+              "preservation",
+              "leader",
+              "director_av",
+              "ownership455",
+              "flag455",
+              "grasp_form475",
+              "head529"
+            ],
+            "why": "Head/torso gesture plane must read coherently while frozen contact/action remains unchanged. Use actual anatomical face/shoulder axes, head/neck skin and carried attachments; intended plus revealing phase evidence."
+          }
+        }
+      }
+    ],
+    "derivations": {
+      "director_av": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance",
+          "effects_environment"
+        ],
+        "derivation": "Exact static hand acceptance509 is a form prerequisite, not moving/whole-arm acceptance.561tests source-shape preservation and coupled visible support under a small articulation.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435",
+          "low_staff474",
+          "grip_detail474",
+          "grip481_palmar",
+          "grip481_dorsal"
+        ]
+      },
+      "drop_clock527": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "animation_physics",
+          "camera_editorial"
+        ],
+        "derivation": "Reference video phase clocks are required for motion, separately from still-pose and grip-form controls.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "current_high_view",
+          "grip481_palmar",
+          "tail_accepted430",
+          "mounted_performance429",
+          "pashtun_tail",
+          "accepted_rear",
+          "hand431_negative",
+          "power435",
+          "spatial_source",
+          "tail_mechanics",
+          "leader_design429",
+          "low_staff474",
+          "story_night",
+          "disconnected_cut",
+          "grip481_dorsal",
+          "grip_detail474",
+          "leader_reference429",
+          "anatomy433"
+        ]
+      },
+      "flag455": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance",
+          "effects_environment"
+        ],
+        "derivation": "Exact static hand acceptance509 is a form prerequisite, not moving/whole-arm acceptance.561tests source-shape preservation and coupled visible support under a small articulation.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435",
+          "low_staff474",
+          "grip_detail474",
+          "grip481_palmar",
+          "grip481_dorsal"
+        ]
+      },
+      "grasp_form475": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance",
+          "effects_environment"
+        ],
+        "derivation": "Exact static hand acceptance509 is a form prerequisite, not moving/whole-arm acceptance.561tests source-shape preservation and coupled visible support under a small articulation.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435",
+          "low_staff474",
+          "grip_detail474",
+          "grip481_palmar",
+          "grip481_dorsal"
+        ]
+      },
+      "head529": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance"
+        ],
+        "derivation": "Director529accepts wrist/drop but reopens head-facing as a prerequisite to judging the whole gesture;529supersedes527independent bike-directed head aim.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "leader_reference429",
+          "mounted_performance429",
+          "tail_accepted430"
+        ]
+      },
+      "leader": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance",
+          "effects_environment"
+        ],
+        "derivation": "527adopts525/526: torso/shoulder/attention/camera configuration is the causal prerequisite for the reference gesture. Source clasp intent alone cannot qualify a new mounted phase.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435",
+          "low_staff474",
+          "grip_detail474",
+          "grip481_palmar",
+          "grip481_dorsal"
+        ]
+      },
+      "ownership455": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance",
+          "effects_environment"
+        ],
+        "derivation": "Exact static hand acceptance509 is a form prerequisite, not moving/whole-arm acceptance.561tests source-shape preservation and coupled visible support under a small articulation.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435",
+          "low_staff474",
+          "grip_detail474",
+          "grip481_palmar",
+          "grip481_dorsal"
+        ]
+      },
+      "preservation": {
+        "beats": [
+          "exchange"
+        ],
+        "lenses": [
+          "anatomy_contact",
+          "animation_physics",
+          "camera_editorial",
+          "production_reuse",
+          "story_performance",
+          "effects_environment"
+        ],
+        "derivation": "Exact static hand acceptance509 is a form prerequisite, not moving/whole-arm acceptance.561tests source-shape preservation and coupled visible support under a small articulation.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_rear",
+          "story_night",
+          "spatial_source",
+          "disconnected_cut",
+          "current_high_view",
+          "tail_mechanics",
+          "pashtun_tail",
+          "leader_reference429",
+          "leader_design429",
+          "tail_accepted430",
+          "mounted_performance429",
+          "hand431_negative",
+          "anatomy433",
+          "power435",
+          "low_staff474",
+          "grip_detail474",
+          "grip481_palmar",
+          "grip481_dorsal"
+        ]
+      }
+    },
+    "context_mapping": {
+      "direction": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "learnings": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "film_language": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director_preferences": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "references": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "controls": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "constraints": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "cast_findings": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "audit348": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "reconciliation351": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy352": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy353": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "lessons352": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy354": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "retro354": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "lessons353": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy357": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "lessons354": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy358": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "lessons357": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy361": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "lessons358": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "routing360": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy362": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "lessons361": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "audit363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "structural111": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "causal363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "cloth363": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director374": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy374": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "carry373": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "form_failure365": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director375": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "carry374": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director376": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "carry375": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director379": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "reference378": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "target379": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director380": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director381": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "target381": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director383": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy383": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "carry381": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director384": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy384": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "refs384": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director386": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "scope386": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "effects386": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "audit385": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy386": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director387": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "closure226": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director390": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy390": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director402": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director404": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director409": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director411": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director412": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "progress412": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "nano_reassessment412": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director416": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director-extra25": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director424": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "continuity423": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "rear_approval423": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "camera_handler424": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director425": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "handler425": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director426": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "tail426_followup": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "tail426_reuse": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "tail426_handler": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "tail426_build_handler": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director429": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "tail430": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "micro428": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "audit427": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "handler429": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director431grip": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director432both": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "visual431": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "hand433": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director433wrist": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director438": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director439": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "grasp439": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "learn438": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director440": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director441": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director454": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director455": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director457": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director463": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "outcome463": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "rejection460": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "calibration463": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "prelude398": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director466": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "failure465": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "response466": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "response466b": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "response466c": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director467": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "start467": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "paired467": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director469": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "carry469": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "spear468": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "carry469b": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director470": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director471": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "timing472": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "side471": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "startup473": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director474": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "grip474": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "ref474": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "refine418": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "refine419": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director475": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy475": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "frame475": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "refine421": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "refine422": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "thumb475": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "field475": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director476": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy476": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "thumb477": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director477": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "field477": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "repair478": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "carry479": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "render476": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director479": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy479": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy480": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy481": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy482": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy483": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy484": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy485": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy486": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy487": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy481_joint": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director481": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director482": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "views482": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director490": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director494": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy494": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy455": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy458": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy459": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "strategy495": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director497": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director498": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director499": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director500": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director501": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director502": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director503": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director504": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director505": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "standing528": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "wrist_observed528": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      },
+      "director529": {
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "flag455",
+          "grasp_form475",
+          "drop_clock527",
+          "head529"
+        ],
+        "reason": "Apply retained source boundaries plus529head-facing supersession; no previous accepted component or known parent failure is silently dropped."
+      }
+    },
+    "knowledge_mapping": {
+      "anatomy": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "head529"
+        ]
+      },
+      "animal_coordination": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "anticipation": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "drop_clock527"
+        ]
+      },
+      "au_contact": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_deformation": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_performance": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "drop_clock527"
+        ]
+      },
+      "au_reference": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455",
+          "drop_clock527"
+        ]
+      },
+      "au_reuse": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_staging": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "au_surface": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "authority": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "cache_safety": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "construction_interfaces": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "crowd_support": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "current_state": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "drainage_use": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "economics": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "look": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "motion": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "native_precision528": {
+        "reason": "Apply actual evaluated before/current and frozen-horse readbacks with original failed controls. Native numeric bounds are representation checks only; anatomical shape, source ownership and reference motion still require separate observations.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "grasp_form475",
+          "ownership455"
+        ]
+      },
+      "posed_interface528": {
+        "reason": "Apply observed posed-interface lessons: compare actual571/617 owners and complementary wrist views; inspect complete entry/exit and axial roll, plus actual720x1280delivery projection. Accepted local fingers are not a whole-arm performance pass.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "grasp_form475",
+          "ownership455",
+          "head529"
+        ]
+      },
+      "render_profile": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "representation": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "reuse_envelope": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "rights": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "secondary": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "sikh_cloth": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "sikh_geography": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "sikh_motion": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "sikh_scope": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "standing_ops528": {
+        "reason": "Apply528bounded diagnostic/review and recovery authority; no promotion from hypothesis/technical preservation, preserve accepted scope and25slot grant.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av"
+        ]
+      },
+      "stopping": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "strategy": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "vehicle_response": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "versioning": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      },
+      "visual_gate": {
+        "reason": "Current static grasp and adjacent support/reference/protection obligations; deferred whole leader remains unfinished.",
+        "requirements": [
+          "preservation",
+          "leader",
+          "director_av",
+          "ownership455"
+        ]
+      }
+    },
+    "reference_readiness": {
+      "decisions": {
+        "arm_support455": {
+          "decision": "reuse_existing",
+          "reason": "Original film governs low side hand/forearm then hoist. No universal90degree elbow, zero wrist deviation or frozen unaccepted endpoint.",
+          "references": [
+            {
+              "coverage": {
+                "grip": "Closed hand remains related to shaft.",
+                "phase": "Raised rear and recovery/permission phases shown.",
+                "whole_arm": "Visible upper arm/forearm bend, not a detached hand pose."
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                },
+                {
+                  "path": "results/nihang455-spear-arm/references/reference-17.0.jpg",
+                  "sha256": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599"
+                },
+                {
+                  "path": "results/nihang455-spear-arm/references/reference-18.3.jpg",
+                  "sha256": "45f260e70e98144289e1a4c560d493ddd6d48f860baa1c011d59835f92d56756"
+                }
+              ],
+              "excluded_authority": "No actor identity, photorealistic style, lighting or precise 3Dangle measurement.",
+              "governs": "Declared opening carry/plant mechanics only",
+              "id": "leader_reference429",
+              "observation": "Original450..501images inspected: compact spear carry then downward plant. No forward spear stretch at start. Wrist is small in frame, so no exact3Djoint-angle recovery.",
+              "origin": "director",
+              "provenance": "Director-supplied reference-b.mov; exact still timestamps extracted locally, no generated physical authority.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Whole-arm or wrist support is ambiguous in these controls or reference does not cover the proposed grip/phase.",
+          "status": "sufficient"
+        },
+        "command": {
+          "decision": "reuse_existing",
+          "reason": "Reuse original video438..469for mounted head/torso relationship;529explicit facing choice supersedes old independent head target. Approved616gesture/rearing is a frozen control; hoist remains deferred.",
+          "references": [
+            {
+              "coverage": {
+                "hoist": "Reference16.3..18.3raised spear; actual current314..367controls",
+                "plant": "M1exact303/305invariant",
+                "support": "Same fixed horse/current seat and hand source"
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                }
+              ],
+              "excluded_authority": "No unobserved rear construction, exact likeness, captions or arbitrary simulation qualification.",
+              "governs": "command",
+              "id": "mounted_performance429",
+              "observation": "Actual supplied plant\u2192raised spear through rear, paired with338qualified plant source. Current M2test asks whether retained recovery/attention already reads; no new reference deficit observed.",
+              "origin": "director",
+              "provenance": "Existing local Director/accepted source bound and inspected; no new provider.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Recipient inventory or visible proof exposes a missing reference/view, invalid old cache or unresolved owner.",
+          "status": "sufficient"
+        },
+        "drop_clock527": {
+          "decision": "reuse_existing",
+          "reason": "Director supplied real motion video governs this action, not static grip photos.",
+          "references": [
+            {
+              "coverage": {
+                "onset": "Reference438 origin;444 release begins lowering.",
+                "plant": "Reference462 first planted frame;465 still low."
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+                  "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+                }
+              ],
+              "excluded_authority": "No unobserved rear construction, exact likeness, captions or arbitrary simulation qualification.",
+              "governs": "Phase-relative clocks only; image pose/path and full-speed naturalness are separate checks.",
+              "id": "mounted_performance429",
+              "observation": "Original30fps source, mirrored for analysis only: deliberate release then grounded plant. Frames have sampling/projection uncertainty.",
+              "origin": "director",
+              "provenance": "Existing local Director/accepted source bound and inspected; no new provider.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Phase landmarks or source clocks prove ambiguous; no exact3Dangle inference.",
+          "status": "sufficient"
+        },
+        "grasp": {
+          "decision": "reuse_existing",
+          "reason": "Actual pole photograph supports relaxed forearm-to-hand continuity with enclosed shaft; no exact3Dangle/style copying. Native axes and donor source isolate imposed attachment deformation.",
+          "references": [
+            {
+              "coverage": {
+                "enclosure": "Four curled fingers envelop shaft and thumb opposes them.",
+                "thumb": "Distinct thumb over index region, no fused or backward joint.",
+                "wrist": "Actual pole photograph: wrist flows into forearm without a sharp collapsed corner; candidate550has kink. Pose differs; derive actual3Dadjustment from native axes, not copied image angle."
+              },
+              "evidence": [
+                {
+                  "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+                  "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+                },
+                {
+                  "path": "results/grip475-enclosing/ANATOMICAL_FRAME.json",
+                  "sha256": "06bf20377753e132dc3f5478a131d9f179a270831ad9a6055d56d2e770ea0083"
+                },
+                {
+                  "path": "results/grip506-wrist-form/references/living-fist-leunix.jpg",
+                  "sha256": "980fdb59437e3593d429fc6e06678a160511187449c41135d06a884965e6541f"
+                },
+                {
+                  "path": "results/grip506-wrist-form/references/PROVENANCE.json",
+                  "sha256": "023d2c54ac6451d3dadb5ee983473e3ccd48df3b69b16b760258b3c305de5e1a"
+                }
+              ],
+              "excluded_authority": "No likeness/style/lighting, photograph pixels, exact arm pose or3Dangle copy.",
+              "governs": "grasp",
+              "id": "grip_detail474",
+              "observation": "Inspected physical gripping hand: shaft passes inside palm/finger channel, four curled fingers oppose distinct thumb; finger bases rather than extended tips supply load. Supplement actually inspected: living-fist photo has softer continuous wrist mass and shallow surface creases, unlike current carved cast ridges. Supplement actually inspected: living-fist photo has softer continuous wrist mass and shallow surface creases, unlike current carved cast ridges.",
+              "origin": "image_search",
+              "provenance": "https://www.modernhojoundo.com/",
+              "rights_use": "reference_only"
+            },
+            {
+              "coverage": {
+                "enclosure": "Coherent finger stack as pose guidance, not measured anatomy",
+                "thumb": "Curled thumb caps index",
+                "wrist": "Forearm-angle orientation guidance only; no exact joint-angle claim"
+              },
+              "evidence": [
+                {
+                  "path": "results/grip481-joint/references/palmar-grasp-guidance.png",
+                  "sha256": "47d1ef9b2adc7e1815b8ef708ec2c35f68e78521d4a13513572556e0eca5c961"
+                },
+                {
+                  "path": "results/grip481-joint/references/ROLE.md",
+                  "sha256": "1f7ad3ca2f23725424c1b6a437c1e20aea7d7030ba0094086f8e519150151d6b"
+                }
+              ],
+              "excluded_authority": "No style/identity/physics or factual anatomy approval; real photo/native controls remain required.",
+              "governs": "grasp",
+              "id": "grip481_palmar",
+              "observation": "Generated compact hand enclosure at a descending forearm angle; view differs between palmar and dorsal surfaces.",
+              "origin": "built_in_image",
+              "provenance": "results/grip481-joint/references/ROLE.md",
+              "rights_use": "reference_only",
+              "validated_against": [
+                "grip_detail474"
+              ]
+            },
+            {
+              "coverage": {
+                "enclosure": "Coherent finger stack as pose guidance, not measured anatomy",
+                "thumb": "Curled thumb caps index",
+                "wrist": "Forearm-angle orientation guidance only; no exact joint-angle claim"
+              },
+              "evidence": [
+                {
+                  "path": "results/grip481-joint/references/dorsal-grasp-guidance.png",
+                  "sha256": "310598465e6770f7c197ceb8cae35da1af352043b7e744734b506863aa4a3849"
+                },
+                {
+                  "path": "results/grip481-joint/references/ROLE.md",
+                  "sha256": "1f7ad3ca2f23725424c1b6a437c1e20aea7d7030ba0094086f8e519150151d6b"
+                }
+              ],
+              "excluded_authority": "No style/identity/physics or factual anatomy approval; real photo/native controls remain required.",
+              "governs": "grasp",
+              "id": "grip481_dorsal",
+              "observation": "Generated compact hand enclosure at a descending forearm angle; view differs between palmar and dorsal surfaces.",
+              "origin": "built_in_image",
+              "provenance": "results/grip481-joint/references/ROLE.md",
+              "rights_use": "reference_only",
+              "validated_against": [
+                "grip_detail474"
+              ]
+            }
+          ],
+          "reopen_when": "Ambiguous anatomical side/contact cannot be resolved from these revealing source controls.",
+          "status": "sufficient"
+        },
+        "look": {
+          "decision": "reuse_existing",
+          "reason": "Original450..505reference adequate: slower hand lowering beside hip/489ground strike, quicker rear/hoist.412agentfreeze was wrong; no exact3Dangle inference.",
+          "references": [
+            {
+              "coverage": {
+                "cloth": "Reference gathered waist/chola/lap and supporting mount.",
+                "film": "Actual accepted Pashtun7.5s inspected in427; directional surface hierarchy, not identity/lighting.",
+                "head": "Actual8s/25s wrapped crown/beard and current comparison."
+              },
+              "evidence": [
+                {
+                  "path": "results/nihang427-audit/leader-reference-current.jpg",
+                  "sha256": "c85eeae5116e9676f1fcc8b2775da683040b3c713107e4a709a6df2f6bd21b84"
+                }
+              ],
+              "excluded_authority": "No unobserved rear construction, exact likeness, captions or arbitrary simulation qualification.",
+              "governs": "look",
+              "id": "leader_design429",
+              "observation": "{'head': 'Actual8s/25s wrapped crown/beard and current comparison.', 'cloth': 'Reference gathered waist/chola/lap and supporting mount.', 'film': 'Actual accepted Pashtun7.5s inspected in427; directional surface hierarchy, not identity/lighting.'}",
+              "origin": "accepted_asset",
+              "provenance": "Existing local Director/accepted source bound and inspected; no new provider.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Recipient inventory or visible proof exposes a missing reference/view, invalid old cache or unresolved owner.",
+          "status": "sufficient"
+        },
+        "ownership": {
+          "decision": "reuse_existing",
+          "reason": "Original450..505reference adequate: slower hand lowering beside hip/489ground strike, quicker rear/hoist.412agentfreeze was wrong; no exact3Dangle inference.",
+          "references": [
+            {
+              "coverage": {
+                "clock": "Current276..367 action, actual selected333 state and retained source hashes.",
+                "source": "Exact current source with accepted body/tail and existing coherent rig; fixed diagnostic will resolve current owner unknown."
+              },
+              "evidence": [
+                {
+                  "path": ".runtime/factory-native/tail426-c329-tail-target/scene.blend",
+                  "sha256": "ec00536b22b80a272a95e94231f68f270992dd11052d9b406915f27ce2d35eaa"
+                }
+              ],
+              "excluded_authority": "No unobserved rear construction, exact likeness, captions or arbitrary simulation qualification.",
+              "governs": "ownership",
+              "id": "tail_accepted430",
+              "observation": "{'source': 'Exact current source with accepted body/tail and existing coherent rig; fixed diagnostic will resolve current owner unknown.', 'clock': 'Current276..367 action, actual selected333 state and retained source hashes.'}",
+              "origin": "accepted_asset",
+              "provenance": "Existing local Director/accepted source bound and inspected; no new provider.",
+              "rights_use": "reference_only"
+            }
+          ],
+          "reopen_when": "Recipient inventory or visible proof exposes a missing reference/view, invalid old cache or unresolved owner.",
+          "status": "sufficient"
+        }
+      },
+      "scope": {
+        "id": "leader429",
+        "kind": "micro_motion",
+        "needs": [
+          {
+            "coverage": [
+              "source",
+              "clock"
+            ],
+            "critical": true,
+            "id": "ownership",
+            "purpose": "technical_validation",
+            "question": "Which actual controls/visible owners and caches does the current source use?"
+          },
+          {
+            "coverage": [
+              "plant",
+              "hoist",
+              "support"
+            ],
+            "critical": true,
+            "id": "command",
+            "purpose": "staging",
+            "question": "Which mounted support and phase relationships must this initial side-drop retain? Hoist is a deferred parent dependency."
+          },
+          {
+            "coverage": [
+              "head",
+              "cloth",
+              "film"
+            ],
+            "critical": true,
+            "id": "look",
+            "purpose": "design",
+            "question": "What visible construction and same-film quality should this leader reach?"
+          },
+          {
+            "coverage": [
+              "enclosure",
+              "thumb",
+              "wrist"
+            ],
+            "critical": true,
+            "id": "grasp",
+            "purpose": "physical_form",
+            "question": "How must fingers and thumb oppose/enclose a cylindrical shaft with natural joints?"
+          },
+          {
+            "coverage": [
+              "whole_arm",
+              "grip",
+              "phase"
+            ],
+            "critical": true,
+            "id": "arm_support455",
+            "purpose": "physical_form",
+            "question": "How do the upper arm, changing elbow, wrist and closed grasp support carry and lowering? No fixed bent-elbow rule."
+          },
+          {
+            "coverage": [
+              "onset",
+              "plant"
+            ],
+            "critical": true,
+            "id": "drop_clock527",
+            "purpose": "motion_mechanics",
+            "question": "Does deliberate lowering start and reach ground at the reference-relative elapsed times, without global retiming?"
+          }
+        ],
+        "version": 1
+      },
+      "version": 1
+    },
+    "reference_mapping": {
+      "director_av": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ],
+      "drop_clock527": [
+        "drop_clock527"
+      ],
+      "flag455": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ],
+      "grasp_form475": [
+        "grasp"
+      ],
+      "head529": [
+        "command",
+        "ownership",
+        "arm_support455"
+      ],
+      "leader": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455",
+        "drop_clock527"
+      ],
+      "ownership455": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ],
+      "preservation": [
+        "command",
+        "grasp",
+        "look",
+        "ownership",
+        "arm_support455"
+      ]
+    },
+    "reference_staging527": {
+      "body_frame": {
+        "attention_target": "529head facing follows torso; this explicitly replaces527independent head aim at the lower bike. Preserve body/horse position and camera/world interaction geography; no camera eye-contact target.",
+        "camera_vs_attention": "Current film camera40.02degreesoff leader-to-bike direction. Camera registration and body pose are separate tests.",
+        "contacts": "Seat/stirrups, both wrists/reins, upright spear-ground plant, gear/flag/face clearances.",
+        "frozen_domains": "Accepted local fist geometry/UV/material; horse local rearing/geometry/tail; source masters, identity, sound/scenery.",
+        "gesture_plane": "Spear arm unfolds beside hip; near-extension terminal is a real target, not fixed elbow angle everywhere.",
+        "support": "Pelvis on existing saddle; accepted local horse80/430tail unchanged.",
+        "torso_shoulders": "Reassess chest/shoulder orientation relative horse and gesture; do not freeze rejected source placement."
+      },
+      "motion_phases": {
+        "camera_routes": {
+          "path": "results/staging527/CAMERA_ROUTE527.json",
+          "sha256": "a1ccf8518537de9ff23d51fbf92a473232d51d54480b49b04e102d99c4f4343d"
+        },
+        "targets": [
+          {
+            "candidate_frames": [
+              276,
+              279,
+              281
+            ],
+            "cell": "drop600_carry",
+            "claim": "drop600_carry",
+            "criterion": "leader",
+            "id": "carry",
+            "observation_method": "Original full-arm assertion, matched/reverse projected hand/elbow/hip and actual native upper/lower/wrist plus pole ground; inspect wrist first, then source/horse guards.",
+            "positive_target": "A raised hand beside the shoulder and a steep projected forearm carry the upright spear; no forward shelf and no face obstruction.",
+            "reference": "leader_reference429",
+            "reference_frames": [
+              438,
+              441,
+              444
+            ],
+            "reference_phase": "carry",
+            "views": [
+              "connection519_stage_reference",
+              "connection519_stage_reverse",
+              "connection519_drop_full",
+              "connection519_palmar",
+              "connection519_dorsal"
+            ]
+          },
+          {
+            "candidate_frames": [
+              282,
+              286,
+              290,
+              294
+            ],
+            "cell": "drop600_descent",
+            "claim": "drop600_descent",
+            "criterion": "leader",
+            "id": "descent",
+            "observation_method": "Original full-arm assertion, matched/reverse projected hand/elbow/hip and actual native upper/lower/wrist plus pole ground; inspect wrist first, then source/horse guards.",
+            "positive_target": "The forearm supplies most of the lowering beside the torso; the elbow opens with a comparatively quiet upper arm, without a forward reach, fixed elbow or extreme wrist fold.",
+            "reference": "leader_reference429",
+            "reference_frames": [
+              447,
+              450,
+              453,
+              456
+            ],
+            "reference_phase": "descent",
+            "views": [
+              "connection519_stage_reference",
+              "connection519_stage_reverse",
+              "connection519_drop_full",
+              "connection519_palmar",
+              "connection519_dorsal"
+            ]
+          },
+          {
+            "candidate_frames": [
+              296,
+              297,
+              300
+            ],
+            "cell": "drop600_plant",
+            "claim": "drop600_plant",
+            "criterion": "leader",
+            "id": "plant",
+            "observation_method": "Original full-arm assertion, matched/reverse projected hand/elbow/hip and actual native upper/lower/wrist plus pole ground; inspect wrist first, then source/horse guards.",
+            "positive_target": "A low, nearly extended spear arm places the fist beside/below the hip at the ground tap, with a natural wrist; ground clearance, an upright shaft or sealed fingers cannot substitute for the opened arm.",
+            "reference": "leader_reference429",
+            "reference_frames": [
+              462,
+              465
+            ],
+            "reference_phase": "plant",
+            "views": [
+              "connection519_stage_reference",
+              "connection519_stage_reverse",
+              "connection519_drop_full",
+              "connection519_palmar",
+              "connection519_dorsal"
+            ]
+          },
+          {
+            "candidate_frames": [
+              300,
+              301
+            ],
+            "cell": "drop600_exit",
+            "claim": "drop600_exit",
+            "criterion": "leader",
+            "id": "exit",
+            "observation_method": "Original full-arm assertion, matched/reverse projected hand/elbow/hip and actual native upper/lower/wrist plus pole ground; inspect wrist first, then source/horse guards.",
+            "positive_target": "The actual300to301handoff retains the staged body/rein support and a connected source-exact fist, with the planted hand/prop world pose held; no disappearance or snap before the separate hoist.",
+            "reference": "leader_reference429",
+            "reference_frames": [
+              465
+            ],
+            "reference_phase": "plant",
+            "views": [
+              "connection519_stage_reference",
+              "connection519_stage_reverse",
+              "connection519_drop_full",
+              "connection519_palmar",
+              "connection519_dorsal"
+            ]
+          },
+          {
+            "candidate_frames": [
+              276,
+              286,
+              296,
+              301
+            ],
+            "cell": "facing",
+            "claim": "head_facing529",
+            "criterion": "head529",
+            "id": "head_facing529",
+            "observation_method": "Actual matched/reverse and torso-front original-reference pairs; inspect head/neck and all face/cloth owners, then frozen-domain guards.",
+            "positive_target": "Head and torso face the same horizontal direction through the approved initial side drop, with credible source head inclination and coherent face/eyes/beard/turban. Preserve approved grip, both arms/drop and horse/rearing; no camera-dependent head aim or neck/attachment break.",
+            "reference": "leader_reference429",
+            "reference_frames": [
+              438,
+              450,
+              463,
+              469
+            ],
+            "reference_phase": "facing529",
+            "views": [
+              "connection519_stage_reference",
+              "connection519_stage_reverse",
+              "connection519_headTorso529"
+            ]
+          }
+        ],
+        "unit_phase": "initial_side_drop527"
+      },
+      "progress_axes": {
+        "contact_integrity": "Raw/final hand and both joins/prop preservation, separate from reference pose progress.",
+        "directed_attention": "Actual paired positive target directed_attention; independent from contact seal.",
+        "frame_alignment": "Actual paired positive target frame_alignment; independent from contact seal.",
+        "mounted_support": "Actual paired positive target mounted_support; independent from contact seal."
+      },
+      "references": [
+        {
+          "body_scale": "Frozen whole mounted silhouette, not the new gesture target.",
+          "camera_comparison": "Preserved accepted rearing framing; current body registration uses leader_reference429.",
+          "id": "accepted_rear",
+          "mirrored_for_analysis": false,
+          "phase_frames": {
+            "preserved_native_controls": [
+              276,
+              333,
+              367
+            ]
+          },
+          "physical_hands": "Mirror reference viewing direction only; retain native spear.L/rein.R and film screen geography.",
+          "projection_limits": "These are native scene frame controls, not claimed MP4frame IDs or recovered3Dreference angles.",
+          "role_limits": "Preservation control only. Do not copy its old rider-arm deficiencies into this work."
+        },
+        {
+          "body_scale": "Torso shoulder-to-belt and shoulder/elbow/wrist landmarks; preserve original pixels and label crops.",
+          "camera_comparison": "Compare low front-three-quarter horse and torso at matched body scale, with independent fixed production/reverse and bike-context views. Current425camera40degreesoff actual bike sightline.",
+          "id": "tail_mechanics",
+          "mirrored_for_analysis": false,
+          "phase_frames": {
+            "carry": [
+              438,
+              441,
+              444
+            ],
+            "descent": [
+              447,
+              450,
+              453,
+              456
+            ],
+            "hoist_context": [
+              468
+            ],
+            "plant": [
+              462,
+              465
+            ]
+          },
+          "physical_hands": "Mirror reference viewing direction only; retain native spear.L/rein.R and film screen geography.",
+          "projection_limits": "2Dreference gives visible silhouette/path, not exact3Dangles; current head gaze requires actual rig ownership/axis evidence.",
+          "role_limits": "Tail mechanics preservation only; current mounted-body comparison uses leader_reference429. No tail edits or new tail claim."
+        },
+        {
+          "body_scale": "Torso shoulder-to-belt and shoulder/elbow/wrist landmarks; preserve original pixels and label crops.",
+          "camera_comparison": "Compare low front-three-quarter horse and torso at matched body scale, with independent fixed production/reverse and bike-context views. Current425camera40degreesoff actual bike sightline.",
+          "id": "leader_reference429",
+          "mirrored_for_analysis": true,
+          "phase_frames": {
+            "carry": [
+              438,
+              441,
+              444
+            ],
+            "descent": [
+              447,
+              450,
+              453,
+              456
+            ],
+            "facing529": [
+              438,
+              450,
+              463,
+              469
+            ],
+            "hoist_context": [
+              468
+            ],
+            "plant": [
+              462,
+              465
+            ]
+          },
+          "physical_hands": "Mirror reference viewing direction only; retain native spear.L/rein.R and film screen geography.",
+          "projection_limits": "2Dreference gives visible silhouette/path, not exact3Dangles; current head gaze requires actual rig ownership/axis evidence.",
+          "role_limits": "Faithful mounted mechanics only; no caption/style/identity/daylight adoption."
+        },
+        {
+          "body_scale": "Torso shoulder-to-belt and shoulder/elbow/wrist landmarks; preserve original pixels and label crops.",
+          "camera_comparison": "Compare low front-three-quarter horse and torso at matched body scale, with independent fixed production/reverse and bike-context views. Current425camera40degreesoff actual bike sightline.",
+          "id": "mounted_performance429",
+          "mirrored_for_analysis": true,
+          "phase_frames": {
+            "carry": [
+              438,
+              441,
+              444
+            ],
+            "descent": [
+              447,
+              450,
+              453,
+              456
+            ],
+            "hoist_context": [
+              468
+            ],
+            "plant": [
+              462,
+              465
+            ]
+          },
+          "physical_hands": "Mirror reference viewing direction only; retain native spear.L/rein.R and film screen geography.",
+          "projection_limits": "2Dreference gives visible silhouette/path, not exact3Dangles; current head gaze requires actual rig ownership/axis evidence.",
+          "role_limits": "Faithful mounted mechanics only; no caption/style/identity/daylight adoption."
+        }
+      ],
+      "staging": {
+        "checkpoint": {
+          "path": "results/staging527/BODY_CHECKPOINT592.json",
+          "sha256": "65918f6afdd61d99ebedddd1f6f326f1e822bb8d7c986a7f37531ed4dbf42a84"
+        },
+        "first_proof": "Actual592matched, reverse, film, motorcycle context and carried-palm evidence establish mounted body support/attention before gesture correction.",
+        "next_dependency": "Static carry/plant pose range first, then actual timing and phase boundaries; no pose_form/art authority from this checkpoint.",
+        "stage": "preservation_only"
+      },
+      "targets": [
+        {
+          "cell": "staging_projection",
+          "criterion": "leader",
+          "id": "frame_alignment",
+          "observation_method": "Paired reference and actual intended/revealing/body/context images, source world frames and phase-specific geometry guards.",
+          "positive_target": "Reference-compatible torso/shoulder presentation and labelled facing/body-scale/camera relationship, not camera eye-contact.",
+          "reference": "leader_reference429",
+          "uncertainty": "Projection/occlusion and source-only inspection are explicit; technical control is not art.",
+          "veto": "Camera-only similarity must not conceal a wrong pose."
+        },
+        {
+          "cell": "staging_support",
+          "criterion": "leader",
+          "id": "mounted_support",
+          "observation_method": "Paired reference and actual intended/revealing/body/context images, source world frames and phase-specific geometry guards.",
+          "positive_target": "Pelvis remains seated with credible torso/shoulder support and unchanged horse local performance.",
+          "reference": "leader_reference429",
+          "uncertainty": "Projection/occlusion and source-only inspection are explicit; technical control is not art.",
+          "veto": "Seat slide, stretched torso or collateral horse/tack change fails."
+        },
+        {
+          "cell": "staging_attention",
+          "criterion": "leader",
+          "id": "directed_attention",
+          "observation_method": "Paired reference and actual intended/revealing/body/context images, source world frames and phase-specific geometry guards.",
+          "positive_target": "Head and torso face coherently as529directed, retaining plausible neck support and scene exchange direction; no camera-eye-contact substitution.",
+          "reference": "leader_reference429",
+          "uncertainty": "Projection/occlusion and source-only inspection are explicit; technical control is not art.",
+          "veto": "Camera gaze substitution, inverted aim or extreme neck twist fails."
+        }
+      ],
+      "version": 1
+    }
+  }
+}

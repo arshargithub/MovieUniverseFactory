@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/head529/media625/portrait-clean.mp4",
+    "sha256": "cbea8d9f78362a6840bb9a5f954794b6e0971ca2ed99ba586add6e05ad497137"
+  },
+  "frame_map": {
+    "path": "results/head529/media625/portrait-frame-map.json",
+    "sha256": "c9fb6d642d496e708a3d528950b3f8dd93e7e8d1769155663010a637dc3146de"
+  },
+  "candidate": {
+    "path": "results/head529/media625/portrait-review.mp4",
+    "sha256": "fa6dcf04171c84037f7675caf4112a347856419b3a621357e10cccc29258ff13"
+  },
+  "clip_id": "Head context",
+  "revision": "529-625",
+  "status": "PENDING",
+  "fps": "24",
+  "frame_count": 74,
+  "picture_size": [
+    720,
+    1280
+  ],
+  "gutter_pixels": 88,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 73,
+      "offset": 252,
+      "source_id": ".runtime/factory-native/head529-c624-headAlign/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "visual_label_observation": "Actually inspected decoded first/middle/last controls in METADATA_CONTROLS.jpg and the full paired middle frame. Clip/revision/status, native source frame, clip frame/time and24fpslabels fit without clipping. Real source clocks and native frame ranges match sidecars. This is label/transport verification only, not motion/artistic acceptance."
+}
