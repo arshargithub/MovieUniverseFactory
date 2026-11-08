@@ -80,3 +80,15 @@ def test_contact_elbow_solution_keeps_its_initial_pose_and_lengths():
 
 def test_camera_route_follows_actual_424_425_assembly():
  assert [c.staging527_camera_route(f) for f in [275,276,293,294,367,368]]==['source_scene','shot424_bridge','shot424_bridge','leader_fullrear455','leader_fullrear455','source_scene']
+
+
+def test_low_plant_hypothesis_opens_arm_without_length_or_carry_changes():
+ import numpy as np
+ from movie_factory.adapters.blender.nihang_pose527 import targets
+ S=np.array((7.,-29.,5.2));E,W=targets(S,.283,.287,1.);E2,W2=targets(S,.283,.287,1.,low_plant=True)
+ assert np.max(abs(E-E2))<1e-12 and W2[2]<W[2]-.15
+ assert abs(np.linalg.norm(W2-E2)-.287)<1e-12
+ for u in [0.]:
+  old=targets(S,.283,.287,u);new=targets(S,.283,.287,u,low_plant=True)
+  assert all(np.max(abs(x-y))<1e-12 for x,y in zip(old,new))
+ assert a.validate(dict(kind='mounted_connection519',target='mounted leader',phase='lowplant_drop527'))

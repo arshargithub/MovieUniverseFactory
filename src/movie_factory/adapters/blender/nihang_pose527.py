@@ -21,7 +21,7 @@ def upright_rotation(axis,cap,toward):
  return np.array([[co,-si,0],[si,co,0],[0,0,1.]])@R
 
 
-def targets(S,l1,l2,u):
+def targets(S,l1,l2,u,low_plant=False):
  """Projected steep carry→side plant, with depth explicitly unconstrained by2D.
 
  Forearm depth avoids inventing an extended elbow from a foreshortened image.
@@ -29,14 +29,15 @@ def targets(S,l1,l2,u):
  """
  cam=unit((-6.6,4.2,0));right=unit((-4.2,-6.6,0));z=np.array((0.,0.,1.))
  upper=unit(right*(.55*(1-u)+.17*u)-z*(.835*(1-u)+.985*u))
- pitch=np.radians(60*(1-u)-20*u);lower=cam*np.cos(pitch)+z*np.sin(pitch)
+ pitch=np.radians(60*(1-u)-(65 if low_plant else 20)*u);lower=cam*np.cos(pitch)+z*np.sin(pitch)
  E=np.asarray(S)+l1*upper;W=E+l2*lower
  return E,W
 
 
-def run(bpy,out,loader,contact=False):
+def run(bpy,out,loader,contact=False,low_plant=False):
  from mathutils import Matrix,Vector
  from mathutils.kdtree import KDTree
+ if low_plant and not contact:raise ValueError('POSE527_LOW_PLANT_REQUIRES_CONTACT')
  stage=loader('nihang_staging527');drop=loader('nihang_drop524');old=loader('nihang_connection519')
  stage.stage_body(bpy,out,loader,right_support=True,frame_end=301 if contact else 300,defer_wrist_tail=contact)
  scene=loader('nihang_support').select_production_scene(bpy);rig=bpy.data.objects['MF coherent Nihang rig'];body,hand,bridge=[bpy.data.objects[n] for n in stage.OWNERS];pole=bpy.data.objects['LEADER spear world contact owner'];collar=bpy.data.objects['502 static local wood grip collar'];shaft=bpy.data.objects['leader spear shaft'];carrier=bpy.data.objects['524 coherent spear hand and wrist carrier'];frames=list(range(276,302 if contact else 301));ARM=drop.ARM
@@ -57,7 +58,7 @@ def run(bpy,out,loader,contact=False):
  wanted={};Hf={};Ff={};metrics=[];M=rig.matrix_world;B=body.matrix_world.copy();planted=None
  offset_local=(bw-bw[prox][nearest])@np.linalg.inv(np.asarray(base[276]['bones']['lowerarm01.L'].to_3x3())).T
  for f in frames:
-  original=base[f];S,E,W=[np.asarray(original['bones'][n].translation) for n in ['upperarm01.L','lowerarm01.L','wrist.L']];u=drop.smooth((f-281)/(15 if contact else 19));E2,W2=targets(S,np.linalg.norm(E-S),np.linalg.norm(W-E),u)
+  original=base[f];S,E,W=[np.asarray(original['bones'][n].translation) for n in ['upperarm01.L','lowerarm01.L','wrist.L']];u=drop.smooth((f-281)/(15 if contact else 19));E2,W2=targets(S,np.linalg.norm(E-S),np.linalg.norm(W-E),u,low_plant=low_plant)
   if contact and f>296:
    W2=planted['wrist'];E2=loader('nihang_alignment508').elbow_solution(S,E,W,W2,planted['elbow']-W2)
   Q1=Vector(E-S).rotation_difference(Vector(E2-S)).to_matrix().to_4x4();Q2=Vector(W-E).rotation_difference(Vector(W2-E2)).to_matrix().to_4x4();U=Matrix.Translation(Vector(S))@Q1@Matrix.Translation(Vector(-S));F=Matrix.Translation(Vector(E2))@Q2@Matrix.Translation(Vector(-E))

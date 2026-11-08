@@ -12,7 +12,7 @@ OWNERS=('MF coherent Nihang body','502 UNBOUND static fist target','504 static w
 BONES=('clavicle.L','shoulder01.L','upperarm01.L','upperarm02.L','lowerarm01.L','lowerarm02.L','wrist.L')
 
 def validate(e):
-    if set(e)!={'kind','target','phase'} or e['kind']!='mounted_connection519' or e['target']!='mounted leader' or e['phase'] not in {'inspect','inspect_staging527','stage_body527','stage_support527','pose_drop527','contact_drop527','inspect_drop524','drop_trial524','drop_diagnose524','drop_precision524','drop_matched524','drop_trace524','drop_sync524','drop_branch524','drop_complete524','drop_rimonly524','drop_precision_rims524','drop_stitched524','drop_ground524','drop_compact524','carry','carry_valid520','diagnose521','carry_weld521','carry_rim521'}:
+    if set(e)!={'kind','target','phase'} or e['kind']!='mounted_connection519' or e['target']!='mounted leader' or e['phase'] not in {'inspect','inspect_staging527','stage_body527','stage_support527','pose_drop527','contact_drop527','lowplant_drop527','inspect_drop524','drop_trial524','drop_diagnose524','drop_precision524','drop_matched524','drop_trace524','drop_sync524','drop_branch524','drop_complete524','drop_rimonly524','drop_precision_rims524','drop_stitched524','drop_ground524','drop_compact524','carry','carry_valid520','diagnose521','carry_weld521','carry_rim521'}:
         raise ValueError('CONNECTION519_CLOSED_INSPECTION')
     return e
 
@@ -23,6 +23,7 @@ def run(bpy,out,e,loader):
     validate(e)
     if e['phase']=='stage_body527':return loader('nihang_staging527').stage_body(bpy,out,loader)
     if e['phase']=='stage_support527':return loader('nihang_staging527').stage_body(bpy,out,loader,right_support=True)
+    if e['phase']=='lowplant_drop527':return loader('nihang_pose527').run(bpy,out,loader,contact=True,low_plant=True)
     if e['phase']=='contact_drop527':return loader('nihang_pose527').run(bpy,out,loader,contact=True)
     if e['phase']=='pose_drop527':return loader('nihang_pose527').run(bpy,out,loader)
     if e['phase']=='inspect_staging527':return loader('nihang_staging527').inspect(bpy,out,loader)
