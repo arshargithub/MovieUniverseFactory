@@ -1,0 +1,78 @@
+{
+  "verdict": "PASS",
+  "observation": "Actual18pose source624read-only joint/contact/owner study and evaluated hand/bridge/carrier/prejoin arrays returned; raw source unchanged. This is transport/ownership evidence only, no hoist pose or performance qualification.",
+  "comparison": "Declared native/source/transport conditions only; no anatomy or full-speed AVpass.",
+  "open_defects": [],
+  "evidence": {
+    "snapshot": {
+      "path": ".runtime/factory-native/hoist530-c626-inspect/snapshot.json",
+      "sha256": "f624683b9b741af8be997001ca44f2ac10f6f2a3b61b77f31a1c69b7dfe8c4c7"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/hoist530-c626-inspect/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/hoist530-c626-inspect/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/hoist530-c626-inspect/scene.blend",
+      "sha256": "c6e66ffbeeddbfd26ce7609c04e62420d07d750036710b89d59880dc29015eaa"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/hoist530-c626-inspect/patch-evidence.json",
+      "sha256": "89e3a742646c7a3e739373c623cd7fcd3c25ae6bc187aaf75c9e0abeefe2f187"
+    },
+    "arrays": {
+      "path": ".runtime/factory-native/hoist530-c626-inspect/hoist530-readback.npz",
+      "sha256": "1811fda2ef56370db58f3a2a668b6c27fa59cd60e560bc81cb71eba127163917"
+    },
+    "actual_readback": {
+      "path": ".runtime/factory-native/hoist530-c626-inspect/hoist530-inspection.json",
+      "sha256": "f72505c98752599bef025b925cbad58423ed5bbd98908f92cca5d7bcf2b6e251"
+    }
+  },
+  "run_digest": "8e50121eab65e4977bc94b417451df2c648bd797d560e581abab74da6b9a199a",
+  "proof_kinds397": [
+    "transport"
+  ],
+  "cycle_disposition": {
+    "category": "causal_control_only",
+    "observation": "Actual18pose source624read-only joint/contact/owner study and evaluated hand/bridge/carrier/prejoin arrays returned; raw source unchanged. This is transport/ownership evidence only, no hoist pose or performance qualification."
+  },
+  "requirement_outcomes": {
+    "preservation": {
+      "status": "PASS",
+      "observation": "Actual18pose source624read-only joint/contact/owner study and evaluated hand/bridge/carrier/prejoin arrays returned; raw source unchanged. This is transport/ownership evidence only, no hoist pose or performance qualification."
+    },
+    "leader": {
+      "status": "NOT_TESTED",
+      "observation": "Actual18pose source624read-only joint/contact/owner study and evaluated hand/bridge/carrier/prejoin arrays returned; raw source unchanged. This is transport/ownership evidence only, no hoist pose or performance qualification."
+    },
+    "director_av": {
+      "status": "NOT_TESTED",
+      "observation": "Actual18pose source624read-only joint/contact/owner study and evaluated hand/bridge/carrier/prejoin arrays returned; raw source unchanged. This is transport/ownership evidence only, no hoist pose or performance qualification."
+    },
+    "ownership455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual18pose source624read-only joint/contact/owner study and evaluated hand/bridge/carrier/prejoin arrays returned; raw source unchanged. This is transport/ownership evidence only, no hoist pose or performance qualification."
+    },
+    "flag455": {
+      "status": "NOT_TESTED",
+      "observation": "Actual18pose source624read-only joint/contact/owner study and evaluated hand/bridge/carrier/prejoin arrays returned; raw source unchanged. This is transport/ownership evidence only, no hoist pose or performance qualification."
+    },
+    "grasp_form475": {
+      "status": "NOT_TESTED",
+      "observation": "Actual18pose source624read-only joint/contact/owner study and evaluated hand/bridge/carrier/prejoin arrays returned; raw source unchanged. This is transport/ownership evidence only, no hoist pose or performance qualification."
+    },
+    "drop_clock527": {
+      "status": "NOT_TESTED",
+      "observation": "Actual18pose source624read-only joint/contact/owner study and evaluated hand/bridge/carrier/prejoin arrays returned; raw source unchanged. This is transport/ownership evidence only, no hoist pose or performance qualification."
+    },
+    "head529": {
+      "status": "NOT_TESTED",
+      "observation": "Actual18pose source624read-only joint/contact/owner study and evaluated hand/bridge/carrier/prejoin arrays returned; raw source unchanged. This is transport/ownership evidence only, no hoist pose or performance qualification."
+    }
+  }
+}

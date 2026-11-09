@@ -1,0 +1,67 @@
+{
+  "clips": {
+    "pair": {
+      "path": "results/hoist530/media638/pair-phase-review.mp4",
+      "sha256": "f024b79c62136440afcd90c386efca8e2e8e19c21ea9fac509776628491eb8c5"
+    },
+    "portrait": {
+      "path": "results/hoist530/media638/portrait-review.mp4",
+      "sha256": "c0ec6cf17f68e74e0c6b9ec0ae9f3e20468ccbc0af0265d84df963e82baa2f07"
+    },
+    "arm": {
+      "path": "results/hoist530/media639/arm-review.mp4",
+      "sha256": "aba14e440e28891e43df0ad2a5bcce9c9abfe9b7e86f05954117ab31467eb078"
+    }
+  },
+  "native": {
+    "path": ".runtime/factory-native/hoist530-c637-flag/scene.blend",
+    "sha256": "d1129db05ea6dec12712fa39472e08fabc85acf56c1c32845796f83721a8209a"
+  },
+  "read_only_alias": {
+    "path": ".runtime/factory-native/hoist530-c638-ownersAfter/scene.blend",
+    "sha256": "d962e78f044e2c05f25ff79ce69ca77b9a811613f33746bdd10fe2753bf329de"
+  },
+  "arm_native": {
+    "path": ".runtime/factory-native/hoist530-c639-sourceRead/scene.blend",
+    "sha256": "b244d201a68f0809bca774658dd1b3fed39ed81d5d0dc48eb2e246a6ab07aca5"
+  },
+  "arm_preservation_guard": {
+    "path": ".runtime/factory-native/hoist530-c637-flag/flag530.json",
+    "sha256": "07433bbebe8430b63488e3de1a02408777105fdca0452ef08d40f7035a6e7a9e"
+  },
+  "frames": [
+    276,
+    376
+  ],
+  "fps": 24,
+  "reference_fps": 30,
+  "reference_start_frame": 448,
+  "retimed": false,
+  "audio": false,
+  "scope": "Current637hoist/physical flag in retained638film, plus current-source639clear reverse motion. Accepted grip/drop/head/rearing preserved. Silent scoped motion review; no whole leader/crowd/sequence or production acceptance.",
+  "original_comparison_manifest": {
+    "path": "results/hoist530/MEDIA638-original.json",
+    "sha256": "fdecbfe4fe0cb73bc87f5c7918c3303e3fa2cc9b85593eed9bddcf4372b2956b"
+  },
+  "alignment": {
+    "type": "constant reference start offset only",
+    "native_anchor_frame": 330,
+    "reference_anchor_frame": 516,
+    "retimed": false,
+    "limitation": "Reference and accepted native horse pacing differ; no nonlinear phase warping or speed change. Picture/arm sourceframes and IDs remain explicit."
+  },
+  "prior_media638": {
+    "path": "results/hoist530/MEDIA638.json",
+    "sha256": "ca4922a1c11e7172d7b9dc2155c1e436392d845b55fad2f43d88ca6f3f632af6"
+  },
+  "arm_frames": [
+    301,
+    376
+  ],
+  "arm_alignment": {
+    "native_frame": 330,
+    "reference_frame": 516,
+    "retimed": false,
+    "limitation": "Revealing rear angle is deliberately different from the original front view; film camera is unchanged."
+  }
+}

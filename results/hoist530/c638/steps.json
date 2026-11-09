@@ -1,0 +1,366 @@
+[
+  {
+    "id": "ownersBefore",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/ownersBefore.json",
+      "sha256": "172486a7d1e7af7b66a8d49d8a49ea8a430d3fcb54725855a9724b8fdc449187"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/head529-c624-headAlign/scene.blend",
+      "sha256": "18d2736df0427fc54658125c531a198fe5476c103e29dc6b3ff1039157504eb0"
+    },
+    "acceptance": "Exact source/frame owner capture, unchanged source; no art or new candidate construction."
+  },
+  {
+    "id": "ownersAfter",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/ownersAfter.json",
+      "sha256": "172486a7d1e7af7b66a8d49d8a49ea8a430d3fcb54725855a9724b8fdc449187"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/hoist530-c637-flag/scene.blend",
+      "sha256": "d1129db05ea6dec12712fa39472e08fabc85acf56c1c32845796f83721a8209a"
+    },
+    "acceptance": "Exact source/frame owner capture, unchanged source; no art or new candidate construction."
+  },
+  {
+    "id": "intended",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/intended.json",
+      "sha256": "2701ffea77453c70032a94ac189e087a25046bd57b297fcb371afcd76f1814f4"
+    },
+    "acceptance": "Actual complete prop/intended and revealing diagnostic images; no automatic art approval."
+  },
+  {
+    "id": "flagFront",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/flagFront.json",
+      "sha256": "e85a55603b996c42c7f36d7bb9a3eb9edee092d4ae28992a5bbef8ef865704aa"
+    },
+    "acceptance": "Actual complete prop/intended and revealing diagnostic images; no automatic art approval."
+  },
+  {
+    "id": "flagReverse",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/flagReverse.json",
+      "sha256": "8e78d35b9f1959fb9f3af0ade4a3136502a276115697f875a29363b54cacf255"
+    },
+    "acceptance": "Actual complete prop/intended and revealing diagnostic images; no automatic art approval."
+  },
+  {
+    "id": "armSide",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/armSide.json",
+      "sha256": "98bae48911851900e1dbfea0fcf8481c6366ae5c6ca16cffdfe434616dde77fc"
+    },
+    "acceptance": "Actual complete prop/intended and revealing diagnostic images; no automatic art approval."
+  },
+  {
+    "id": "palmar",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/palmar.json",
+      "sha256": "afa449db67751c2480f7d8c5da761c6735a5dd3411ddd4d99ce2de42ed20d489"
+    },
+    "acceptance": "Actual complete prop/intended and revealing diagnostic images; no automatic art approval."
+  },
+  {
+    "id": "dorsal",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/dorsal.json",
+      "sha256": "5c6f119f4f4bcdb16bec7df847e82598654820914222a365b4db56527893d734"
+    },
+    "acceptance": "Actual complete prop/intended and revealing diagnostic images; no automatic art approval."
+  },
+  {
+    "id": "film0",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/film0.json",
+      "sha256": "be987f54dc32f026e3a0b447f768a4b3424581b959ccdcba105d0a6e0d1ae961"
+    },
+    "acceptance": "Actual complete intended24fpssource frames; review all phases/interfaces and original reference before pending Director queue."
+  },
+  {
+    "id": "film1",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/film1.json",
+      "sha256": "9faf19d8da125cef2ab5b220bc53c01bcb98ff7ac3694c10c6c8a562166a60c0"
+    },
+    "acceptance": "Actual complete intended24fpssource frames; review all phases/interfaces and original reference before pending Director queue."
+  },
+  {
+    "id": "film2",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/film2.json",
+      "sha256": "2cc2e5a78ddb608bf86ab9c4d5ff423acf6aacdd6ab8565c726c94fee42fa7e9"
+    },
+    "acceptance": "Actual complete intended24fpssource frames; review all phases/interfaces and original reference before pending Director queue."
+  },
+  {
+    "id": "film3",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/film3.json",
+      "sha256": "fc91ed1aa987b09b5d40429e80704e96d9dde49b5655906d085fec4aa020e41b"
+    },
+    "acceptance": "Actual complete intended24fpssource frames; review all phases/interfaces and original reference before pending Director queue."
+  },
+  {
+    "id": "film4",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/film4.json",
+      "sha256": "8fa2c883fb879c1b37dfcc853bc8927d2b6150f8019f120f433cd1c90af32ba0"
+    },
+    "acceptance": "Actual complete intended24fpssource frames; review all phases/interfaces and original reference before pending Director queue."
+  },
+  {
+    "id": "film5",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/film5.json",
+      "sha256": "87f1ca69548fa6b42de4720fef41dc7d32384f80f56c7ad01e21ad7d20357ec1"
+    },
+    "acceptance": "Actual complete intended24fpssource frames; review all phases/interfaces and original reference before pending Director queue."
+  },
+  {
+    "id": "film6",
+    "kind": "proof",
+    "depends_on": [
+      "ownersAfter"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c638/film6.json",
+      "sha256": "64bdaf41f5eb76fcb28a86f60ef816c5beca4c3204f0273856981fe2a0939c54"
+    },
+    "acceptance": "Actual complete intended24fpssource frames; review all phases/interfaces and original reference before pending Director queue."
+  }
+]

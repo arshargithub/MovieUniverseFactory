@@ -1,0 +1,7 @@
+#633 accepted-baseline reconciliation, not a new quality waiver
+
+Actually inspected accepted617dorsal276and current633dorsal330. The small underside wrist/cuff crease is already visible in the accepted617grip. The current633version also restores accepted posed276wrist support through the source corrective; it must not be described as visibly erasing this inherited crease.632was withheld conservatively after an unverified attribution of the crease to a new carpal flap. That attribution was not adequately grounded in the approved baseline. Keep the failure record, source evidence and spent cycle; correct the classification to UNKNOWNrather than treating it as a proven new defect or a new Director acceptance.
+
+Do not reopen the accepted wrist/palm appearance while doing the hoist. This is not a blanket waiver for a new wrist bend, gap, distortion or worsened crease during the moving gesture. Actual633high source form is consistent with the accepted closing fist/wrist context; intermediate/recovery and continuous motion still need actual evidence. Keep the useful source wrist articulation rather than rigidly freezing the complete hand surface, but do not claim an unsupported visible cosmetic improvement.
+
+Carry-forward review rule: before classifying an adjacent artifact as a new regression, inspect the actual accepted same-domain control and the changed-domain footprint. Both false-positive polishing and false-negative defect escape spend production effort. Preserve strict new-defect tests and knowingly accepted limitations separately.

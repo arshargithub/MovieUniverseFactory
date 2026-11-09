@@ -1,0 +1,11 @@
+{
+  "reference_interval_seconds": [
+    0.4,
+    0.8
+  ],
+  "threshold": 0.05,
+  "slow_rise_seconds": 1.0833333333333333,
+  "slow_error_seconds": 0.2833333333333332,
+  "expected": "FAIL",
+  "counterexample": "A rigid-corner arm could satisfy all durations and must still fail separate actual visual/motion review."
+}

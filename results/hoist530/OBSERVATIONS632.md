@@ -1,0 +1,5 @@
+#632 actual prop orientation fixed; wrist-interface regression rejects candidate
+
+Native three-pose/140frame preservation PASS. Actual330side shows upright shaft again. Actual330palm-quarter/dorsal, same-hand-side reverse330,314dorsal and the source wrist corrective localization plot were inspected. These expose an angular carpal skin flap at the330cuff. This is not the intentionally accepted rough palm texture; it is the posed wrist support interface. No static/continuous hoist or production readiness is claimed.
+
+All declared sourceRead/pose/high3/side/reverse/palmar/dorsal/context steps returned. Separate middle3steps are redundant evidence only and remain NOT_RUN(the same314profiles exist in side/palmar/dorsal). Retain the improved joint path and corrected actual pole frame, not the failed rigid carpal support assumption. Existing source626hand/bridge276/286/301provide the required correction without new sculpting: WRIST_CORRECTION633.md. Same53050grant/canonical task and accepted masters remain. No motion candidate yet.

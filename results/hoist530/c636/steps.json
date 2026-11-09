@@ -1,0 +1,28 @@
+[
+  {
+    "id": "props",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c636/inspect.json",
+      "sha256": "6a527862f5c6613d3446d946b5e035cb4ca2e5b4cc2b35a23259b996f7aed47c"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/hoist530-c634-motion/scene.blend",
+      "sha256": "1b32cdb0ac68d94da9b81a8c6566b0a9d5a72debfa75159e8f0d0b84d9a90007"
+    },
+    "acceptance": "Actual source-bound props530.json with per-frame geometry bounds, matrices, visibility, parent inverses, constraints and driver paths plus matching before/after raw hashes. No render or art claim; use existing634intended/crop evidence to interpret readback."
+  }
+]

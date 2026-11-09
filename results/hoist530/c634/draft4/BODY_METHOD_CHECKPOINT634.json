@@ -1,0 +1,140 @@
+{
+  "status": "METHOD_CHECKPOINT_PASS",
+  "artistic_acceptance": false,
+  "registration_digest": "c359afa8dd22238ea0d88bb35d78ba9734e47e34a2870be87432186a7cbe1931",
+  "comparisons": [
+    {
+      "id": "frame_alignment",
+      "status": "PASS",
+      "reference_observation": "Original mirrored leader presents chest/shoulders and a side gesture while supported on horse;2Dcamera versus anatomical frame is distinct.",
+      "candidate_observation": "Actual633side301and same-hand-side reverse330show the staged torso/shoulder side and mounted body. Raw/current non-arm/horse source is unchanged; body presentation is the accepted527/529frame.",
+      "largest_mismatch": "Native film remains more frontal and can occlude face/arm at crest; revealing side/reverse are necessary, not a camera-only pose qualification.",
+      "projection_limits": "Mirroring is analysis only; no exact3Dangles or identity/daylight transfer. This is method registration, not artistic/motion acceptance.",
+      "reference_images": [
+        {
+          "path": "results/hoist530/references/phases-square-0.jpg",
+          "sha256": "f53a3760e8d2f1c5660e95eb6487b8d7ff744ba84eb8e04e2fdca1e72fd940df"
+        },
+        {
+          "path": "results/hoist530/references/phases-square-1.jpg",
+          "sha256": "8723c252d12d972d4056e685a6f4e80b9706098f03f056b1174d049f0e4ae2bc"
+        }
+      ],
+      "intended_images": [
+        {
+          "path": ".runtime/factory-native/hoist530-c633-context/frame.png",
+          "sha256": "7fecc9482523b4b57053b2b0e89b998764e6501d582f5b6dd4a67151922276d7"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c633-context/frame-0330.png",
+          "sha256": "1ef35c7ae2fecf4529316f0c8d10936c89a28b656e905805d719de2f38834247"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c633-context/frame-0348.png",
+          "sha256": "dca033dfebd3094685f568e08c4dff76ca9c90248727445976b803838d2f9c70"
+        }
+      ],
+      "revealing_images": [
+        {
+          "path": ".runtime/factory-native/hoist530-c633-side/frame.png",
+          "sha256": "afeab7eb70a9283f994bc7aee10039cd07187d231ac7363371b2756b0efba7c8"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c633-reverse/frame-0330.png",
+          "sha256": "fb6dbfffb3fecfbb8a835203ec9ec2d6b29ebb12f987ad81c4dc4ab541836505"
+        }
+      ]
+    },
+    {
+      "id": "mounted_support",
+      "status": "PASS",
+      "reference_observation": "Original leader remains seated through gather and high rear, supported by legs/stirrups and torso.",
+      "candidate_observation": "Actual633side/reverse/intended images retain pelvis/saddle placement and body support;140frame report has non-arm pose error0and exact horse signatures. No new seat slide or torso stretch is introduced.",
+      "largest_mismatch": "Cloth/saddle rendering differs from daytime reference and whole costume polish is not qualified here; unchanged support is a bounded prerequisite.",
+      "projection_limits": "Mirroring is analysis only; no exact3Dangles or identity/daylight transfer. This is method registration, not artistic/motion acceptance.",
+      "reference_images": [
+        {
+          "path": "results/hoist530/references/phases-square-0.jpg",
+          "sha256": "f53a3760e8d2f1c5660e95eb6487b8d7ff744ba84eb8e04e2fdca1e72fd940df"
+        },
+        {
+          "path": "results/hoist530/references/phases-square-1.jpg",
+          "sha256": "8723c252d12d972d4056e685a6f4e80b9706098f03f056b1174d049f0e4ae2bc"
+        }
+      ],
+      "intended_images": [
+        {
+          "path": ".runtime/factory-native/hoist530-c633-context/frame.png",
+          "sha256": "7fecc9482523b4b57053b2b0e89b998764e6501d582f5b6dd4a67151922276d7"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c633-context/frame-0330.png",
+          "sha256": "1ef35c7ae2fecf4529316f0c8d10936c89a28b656e905805d719de2f38834247"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c633-context/frame-0348.png",
+          "sha256": "dca033dfebd3094685f568e08c4dff76ca9c90248727445976b803838d2f9c70"
+        }
+      ],
+      "revealing_images": [
+        {
+          "path": ".runtime/factory-native/hoist530-c633-side/frame.png",
+          "sha256": "afeab7eb70a9283f994bc7aee10039cd07187d231ac7363371b2756b0efba7c8"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c633-reverse/frame-0330.png",
+          "sha256": "fb6dbfffb3fecfbb8a835203ec9ec2d6b29ebb12f987ad81c4dc4ab541836505"
+        }
+      ]
+    },
+    {
+      "id": "directed_attention",
+      "status": "PASS",
+      "reference_observation": "Reference supplies body/attention coherence;529explicitlyadopts head following torso rather than independent low-bike aim or camera gaze.",
+      "candidate_observation": "Accepted529head-facing source624is retained. Actual633low/recovery face follows torso without the earlier contrary head direction; head/neck/non-arm matrices remain source-exact through all140checkedframes.",
+      "largest_mismatch": "Face is occluded behind horse neck at crest in intended view; no head visibility or camera-eye-contact PASSis inferred there. Revealing/source comparisons and frozen accepted529prerequisite govern.",
+      "projection_limits": "Mirroring is analysis only; no exact3Dangles or identity/daylight transfer. This is method registration, not artistic/motion acceptance.",
+      "reference_images": [
+        {
+          "path": "results/hoist530/references/phases-square-0.jpg",
+          "sha256": "f53a3760e8d2f1c5660e95eb6487b8d7ff744ba84eb8e04e2fdca1e72fd940df"
+        },
+        {
+          "path": "results/hoist530/references/phases-square-1.jpg",
+          "sha256": "8723c252d12d972d4056e685a6f4e80b9706098f03f056b1174d049f0e4ae2bc"
+        }
+      ],
+      "intended_images": [
+        {
+          "path": ".runtime/factory-native/hoist530-c633-context/frame.png",
+          "sha256": "7fecc9482523b4b57053b2b0e89b998764e6501d582f5b6dd4a67151922276d7"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c633-context/frame-0330.png",
+          "sha256": "1ef35c7ae2fecf4529316f0c8d10936c89a28b656e905805d719de2f38834247"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c633-context/frame-0348.png",
+          "sha256": "dca033dfebd3094685f568e08c4dff76ca9c90248727445976b803838d2f9c70"
+        }
+      ],
+      "revealing_images": [
+        {
+          "path": ".runtime/factory-native/hoist530-c633-side/frame.png",
+          "sha256": "afeab7eb70a9283f994bc7aee10039cd07187d231ac7363371b2756b0efba7c8"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c633-reverse/frame-0330.png",
+          "sha256": "fb6dbfffb3fecfbb8a835203ec9ec2d6b29ebb12f987ad81c4dc4ab541836505"
+        }
+      ]
+    }
+  ],
+  "blast_radius": "Body/head/horse current source624accepted prerequisites and actual633140frame source guards; new Larm gesture is experimental and final flag remains dependent.",
+  "open_visible_defects": [],
+  "authority": {
+    "path": "results/hoist530/DIRECTOR530.md",
+    "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+  },
+  "scope": "Body registration/support/directed attention only; no whole leader, arm motion, wrist/flag or production acceptance."
+}

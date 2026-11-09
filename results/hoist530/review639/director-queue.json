@@ -1,0 +1,268 @@
+{
+  "status": "AWAITING_DIRECTOR_WORK_PACKAGE",
+  "task": "sikh335-supporting-appearance",
+  "cycle": 639,
+  "candidate": {
+    "id": "hoist530-current-flag637-evidence639",
+    "artifacts": {
+      "retained_native": {
+        "path": ".runtime/factory-native/hoist530-c637-flag/scene.blend",
+        "sha256": "d1129db05ea6dec12712fa39472e08fabc85acf56c1c32845796f83721a8209a"
+      },
+      "read_only_native638": {
+        "path": ".runtime/factory-native/hoist530-c638-ownersAfter/scene.blend",
+        "sha256": "d962e78f044e2c05f25ff79ce69ca77b9a811613f33746bdd10fe2753bf329de"
+      },
+      "arm_motion": {
+        "path": ".runtime/factory-native/hoist530-c639-sourceRead/scene.blend",
+        "sha256": "b244d201a68f0809bca774658dd1b3fed39ed81d5d0dc48eb2e246a6ab07aca5"
+      },
+      "pair": {
+        "path": "results/hoist530/media638/pair-phase-review.mp4",
+        "sha256": "f024b79c62136440afcd90c386efca8e2e8e19c21ea9fac509776628491eb8c5"
+      },
+      "portrait": {
+        "path": "results/hoist530/media638/portrait-review.mp4",
+        "sha256": "c0ec6cf17f68e74e0c6b9ec0ae9f3e20468ccbc0af0265d84df963e82baa2f07"
+      },
+      "arm": {
+        "path": "results/hoist530/media639/arm-review.mp4",
+        "sha256": "aba14e440e28891e43df0ad2a5bcce9c9abfe9b7e86f05954117ab31467eb078"
+      },
+      "read_only_native639": {
+        "path": ".runtime/factory-native/hoist530-c639-sourceRead/scene.blend",
+        "sha256": "b244d201a68f0809bca774658dd1b3fed39ed81d5d0dc48eb2e246a6ab07aca5"
+      }
+    },
+    "scope": "Unaccepted reference-led hoist and current physical flag, protected accepted grip/drop/head/horse. Clear moving reverse view supplements the unchanged film camera; pending Director review, no whole-character or production acceptance."
+  },
+  "internal_review528": {
+    "path": "results/hoist530/review639/internal-observations.json",
+    "sha256": "3f6fb6630398c519bde23c8e137673d65252446925a3642f635fef98f89d784a"
+  },
+  "clips": [
+    {
+      "path": "results/hoist530/media638/pair-phase-review.mp4",
+      "sha256": "f024b79c62136440afcd90c386efca8e2e8e19c21ea9fac509776628491eb8c5"
+    },
+    {
+      "path": "results/hoist530/media638/portrait-review.mp4",
+      "sha256": "c0ec6cf17f68e74e0c6b9ec0ae9f3e20468ccbc0af0265d84df963e82baa2f07"
+    },
+    {
+      "path": "results/hoist530/media639/arm-review.mp4",
+      "sha256": "aba14e440e28891e43df0ad2a5bcce9c9abfe9b7e86f05954117ab31467eb078"
+    }
+  ],
+  "review_metadata": [
+    {
+      "path": "results/hoist530/review639/pair-reviewed-metadata.json",
+      "sha256": "900a86f2056c61ae3e5ed8427a04e0bcf4b1a67cdf396a364f9ba1b85c70b436"
+    },
+    {
+      "path": "results/hoist530/review639/portrait-reviewed-metadata.json",
+      "sha256": "24dc92b0a67af0e926bfd11b167af8bffdefc044ae8d22ced731f8b7750e7e01"
+    },
+    {
+      "path": "results/hoist530/review639/arm-reviewed-metadata.json",
+      "sha256": "90fe8a096e51f4578d08307f1f5f77dcff607ecdbcabfd0ebc8f79e1a2450d28"
+    }
+  ],
+  "open_visible_defects": [],
+  "pending_human_judgments": [
+    "Reference fidelity and full-speed naturalness of rise, high carry and recovery",
+    "Physical flag response and complete command gesture",
+    "Director acceptance of exact637derivative"
+  ],
+  "handoff527": {
+    "purpose": "candidate_review",
+    "comparisons": [
+      {
+        "id": "frame_alignment",
+        "status": "PASS",
+        "reference_observation": "Reference three-quarter upper body and steep side-held staff.",
+        "candidate_observation": "Current film camera/body geography remain the accepted source. Full intended sequence and clear reverse330show the new gesture in the actual moving torso frame; no camera relocation conceals a wrong arm. Mirrored reference is mechanics-only and differences in view/proportions are explicit.",
+        "largest_mismatch": "Different identity, proportions and view; no exact 3D reconstruction. Current film camera preserved.",
+        "projection_limits": "Current clear rear view intentionally reveals the arm from a different side; original front reference remains mechanics authority. Human full-speed judgment is pending.",
+        "reference_images": [
+          {
+            "path": "results/hoist530/references/ref-0516.png",
+            "sha256": "23e2506fa7f926d026f700b38ac5b0622a7c76b437bcc2457b3729bdda0a1b0b"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c638-film3/frame-0330.png",
+            "sha256": "f3cade9e76d42d48b23620789e2afc669899541ff626f248a4b652ecd4458c02"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c639-reverse1/frame-0330.png",
+            "sha256": "9bf6f494490f0a59779dbe496464f7efbbeefb38d622ef819c7110596e1281f8"
+          }
+        ]
+      },
+      {
+        "id": "mounted_support",
+        "status": "PASS",
+        "reference_observation": "Reference rider remains seated and supported while lowering staff.",
+        "candidate_observation": "Pelvis stays on the source saddle through rise/crest/landing; actual reverse motion shows no seat slide or torso stretch. Source horse/rearing and accepted right rein arm are frozen and visually rechecked. Existing upper-arm/sleeve appearance remains deferred, not silently improved.",
+        "largest_mismatch": "Different identity, proportions and view; no exact 3D reconstruction. Current film camera preserved.",
+        "projection_limits": "Current clear rear view intentionally reveals the arm from a different side; original front reference remains mechanics authority. Human full-speed judgment is pending.",
+        "reference_images": [
+          {
+            "path": "results/hoist530/references/ref-0516.png",
+            "sha256": "23e2506fa7f926d026f700b38ac5b0622a7c76b437bcc2457b3729bdda0a1b0b"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c638-film3/frame-0330.png",
+            "sha256": "f3cade9e76d42d48b23620789e2afc669899541ff626f248a4b652ecd4458c02"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c639-reverse1/frame-0330.png",
+            "sha256": "9bf6f494490f0a59779dbe496464f7efbbeefb38d622ef819c7110596e1281f8"
+          }
+        ]
+      },
+      {
+        "id": "directed_attention",
+        "status": "PASS",
+        "reference_observation": "Reference directs attention toward the person below, independent of analysis camera.",
+        "candidate_observation": "Accepted529head and chest facing stay coherent through current hoist. No new independent camera gaze or head counter-twist is introduced; the horse partly occludes the face in the preserved high-rear film angle. Clear rear view is diagnostic, not a different production camera.",
+        "largest_mismatch": "Different identity, proportions and view; no exact 3D reconstruction. Current film camera preserved.",
+        "projection_limits": "Current clear rear view intentionally reveals the arm from a different side; original front reference remains mechanics authority. Human full-speed judgment is pending.",
+        "reference_images": [
+          {
+            "path": "results/hoist530/references/ref-0516.png",
+            "sha256": "23e2506fa7f926d026f700b38ac5b0622a7c76b437bcc2457b3729bdda0a1b0b"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c638-film3/frame-0330.png",
+            "sha256": "f3cade9e76d42d48b23620789e2afc669899541ff626f248a4b652ecd4458c02"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c639-reverse1/frame-0330.png",
+            "sha256": "9bf6f494490f0a59779dbe496464f7efbbeefb38d622ef819c7110596e1281f8"
+          }
+        ]
+      }
+    ],
+    "motion_comparisons": [
+      {
+        "id": "rise",
+        "status": "PASS",
+        "reference_observation": "Hand rises BESIDE torso through changing forearm/elbow and shoulder contribution; no forward push or locked shelf.",
+        "candidate_observation": "Actual clear moving301\u2013323 rear view shows low side carry changing into a rising forearm, with shoulder and elbow contribution. The hand travels upward beside the torso, without the earlier forward-dip/reach or fixed horizontal forearm shelf. Film310/317/323 and source reference492/498/504 support the phase; original clocks remain unchanged. Framewise observations are not a full-speed human verdict.",
+        "largest_mismatch": "Accepted native horse and original reference have different pacing; constant crest alignment preserves both clocks rather than warping either.",
+        "projection_limits": "Film arm is partly occluded by horse at high rear; clear moving reverse supplements it. Numerical clocks and framewise observations do not constitute Director AV acceptance.",
+        "reference_images": [
+          {
+            "path": "results/hoist530/references/ref-0498.png",
+            "sha256": "5a25431808388f96785ef95076cf08ee9cbde11f359404e1707ad8a860b4824c"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c638-film2/frame-0317.png",
+            "sha256": "742bb166d4aace2f915e1cf91f20d5c1b8487cce44a445cb462b4048554f4aa9"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c639-reverse1/frame.png",
+            "sha256": "4d74a935d2fe8e37c9773c893e2a278f19890e2ad76596c735ece1b151fdd350"
+          }
+        ]
+      },
+      {
+        "id": "crest",
+        "status": "PASS",
+        "reference_observation": "Near-eye-level side carry, credible wrist/enclosing grip and upright spear clear of face; supported seat and head.",
+        "candidate_observation": "Actual323\u2013337clear reverse motion shows the high clasp beside the face, around cheek/eye height, with a bent supported elbow rather than an arm stretched forward. Upright pole stays outside the facial silhouette; intended view partly hides the upper arm behind the accepted horse. The reverse view reveals that arm instead of treating occlusion as success. Different body proportions and camera prevent an exact3Dangle claim.",
+        "largest_mismatch": "Accepted native horse and original reference have different pacing; constant crest alignment preserves both clocks rather than warping either.",
+        "projection_limits": "Film arm is partly occluded by horse at high rear; clear moving reverse supplements it. Numerical clocks and framewise observations do not constitute Director AV acceptance.",
+        "reference_images": [
+          {
+            "path": "results/hoist530/references/ref-0516.png",
+            "sha256": "23e2506fa7f926d026f700b38ac5b0622a7c76b437bcc2457b3729bdda0a1b0b"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c638-film3/frame-0330.png",
+            "sha256": "f3cade9e76d42d48b23620789e2afc669899541ff626f248a4b652ecd4458c02"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c639-reverse1/frame-0330.png",
+            "sha256": "9bf6f494490f0a59779dbe496464f7efbbeefb38d622ef819c7110596e1281f8"
+          }
+        ]
+      },
+      {
+        "id": "recovery",
+        "status": "PASS",
+        "reference_observation": "Hand settles with the descending horse into a controlled carry, without wrist flip, disconnected sleeve or frozen horizontal forearm.",
+        "candidate_observation": "Actual338\u2013352clear frames show forearm, elbow and hand lowering together as the accepted horse descends, then352\u2013376settled carry. No visible wrist inversion, detached fist/cuff or sudden final switch back to the old unqualified source arm. The whole visible301\u2013376path was inspected chronologically. Do not consume source motion beyond declared376.",
+        "largest_mismatch": "Accepted native horse and original reference have different pacing; constant crest alignment preserves both clocks rather than warping either.",
+        "projection_limits": "Film arm is partly occluded by horse at high rear; clear moving reverse supplements it. Numerical clocks and framewise observations do not constitute Director AV acceptance.",
+        "reference_images": [
+          {
+            "path": "results/hoist530/references/ref-0552.png",
+            "sha256": "dd08f4c9447f7660267adf415c0868f07f1a333720c69aea3f617ec7f6458859"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c638-film4/frame-0348.png",
+            "sha256": "a728e75729e1ee8714d70fc9b65d5a4bd9658b03d0baba543d080c54f68173a5"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c639-reverse2/frame-0348.png",
+            "sha256": "29a934725757f12aa7dda4b05f4387f54a453c4cfa6a8776a168b000978dfdf2"
+          }
+        ]
+      },
+      {
+        "id": "flag",
+        "status": "PASS",
+        "reference_observation": "Current634pole tied pennant under original363physical solver/guards; stable material attachments and credible free-cloth response, no stale cache, pole/face penetration, rope collapse or popping. Preserve source spearhead; reassess its actual intended-framing readability with the restored full prop.",
+        "candidate_observation": "Actual current637cloth in every intended276\u2013376frame and opposing301/317/330/348/376cloth controls stays tied to the current pole. Free edge changes shape with folds during rise/hold/recovery, without observed pole/face penetration, attachment separation or cache pop. Opposite view shows complete metal point; dark edge-on head in film is a readability limitation, not missing geometry. Actual source/cache/pin/stretch evidence is reconciled after these visible observations.",
+        "largest_mismatch": "Accepted native horse and original reference have different pacing; constant crest alignment preserves both clocks rather than warping either.",
+        "projection_limits": "Film arm is partly occluded by horse at high rear; clear moving reverse supplements it. Numerical clocks and framewise observations do not constitute Director AV acceptance.",
+        "reference_images": [
+          {
+            "path": "results/hoist530/references/ref-0516.png",
+            "sha256": "23e2506fa7f926d026f700b38ac5b0622a7c76b437bcc2457b3729bdda0a1b0b"
+          }
+        ],
+        "intended_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c638-film3/frame-0330.png",
+            "sha256": "f3cade9e76d42d48b23620789e2afc669899541ff626f248a4b652ecd4458c02"
+          }
+        ],
+        "revealing_images": [
+          {
+            "path": ".runtime/factory-native/hoist530-c638-flagReverse/frame-0330.png",
+            "sha256": "22ad1d9f0e3f3845d618e6d8ce25f85c04cdf781e1ff94fc6ee041d2b73d404a"
+          }
+        ]
+      }
+    ]
+  },
+  "artistic_acceptance": false,
+  "production_acceptance": false
+}

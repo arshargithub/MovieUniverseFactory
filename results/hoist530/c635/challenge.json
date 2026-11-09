@@ -1,0 +1,917 @@
+{
+  "outcome": "admit",
+  "issues": [],
+  "checks": {
+    "grounding": {
+      "status": "PASS",
+      "observation": "Actual634motion diagnostic and intended301/330show the prop discrepancy. No actor, hand, camera or horse edits are included in this read-only source investigation.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/hoist530/DIRECTOR530.md",
+          "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+        },
+        {
+          "path": "results/hoist530/ACCEPTANCE530.json",
+          "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+        },
+        {
+          "path": "results/hoist530/STRATEGY530.md",
+          "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+        },
+        {
+          "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+          "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+          "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        },
+        {
+          "path": "results/hoist530/c634/spearhead330.png",
+          "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+        },
+        {
+          "path": "results/hoist530/OBSERVATIONS634.md",
+          "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+        }
+      ]
+    },
+    "expert_coverage": {
+      "status": "PASS",
+      "observation": "Prop assembly/rigging: actual evaluated point/shaft/cloth geometry in pole coordinates, source visibility/parents/constraints/driver paths. Perceptual evidence motivates diagnosis but cannot identify exact cause alone.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/hoist530/DIRECTOR530.md",
+          "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+        },
+        {
+          "path": "results/hoist530/ACCEPTANCE530.json",
+          "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+        },
+        {
+          "path": "results/hoist530/STRATEGY530.md",
+          "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+        },
+        {
+          "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+          "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+          "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        },
+        {
+          "path": "results/hoist530/c634/spearhead330.png",
+          "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+        },
+        {
+          "path": "results/hoist530/OBSERVATIONS634.md",
+          "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+        }
+      ]
+    },
+    "film_alignment": {
+      "status": "PASS",
+      "observation": "No identity/look/costume/horse/camera/geography/audio authoring. Whole leader/flag/crowd still unfinished.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/hoist530/DIRECTOR530.md",
+          "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+        },
+        {
+          "path": "results/hoist530/ACCEPTANCE530.json",
+          "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+        },
+        {
+          "path": "results/hoist530/STRATEGY530.md",
+          "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+        },
+        {
+          "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+          "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+          "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        },
+        {
+          "path": "results/hoist530/c634/spearhead330.png",
+          "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+        },
+        {
+          "path": "results/hoist530/OBSERVATIONS634.md",
+          "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+        }
+      ]
+    },
+    "preferences": {
+      "status": "PASS",
+      "observation": "Agent owns technical diagnosis, iteration and robust internal review. Finite governance retained for monitoring; no promised50cycle success or use-it-up quota.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/hoist530/DIRECTOR530.md",
+          "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+        },
+        {
+          "path": "results/hoist530/ACCEPTANCE530.json",
+          "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+        },
+        {
+          "path": "results/hoist530/STRATEGY530.md",
+          "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+        },
+        {
+          "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+          "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+          "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        },
+        {
+          "path": "results/hoist530/c634/spearhead330.png",
+          "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+        },
+        {
+          "path": "results/hoist530/OBSERVATIONS634.md",
+          "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+        }
+      ]
+    },
+    "reference_roles": {
+      "status": "PASS",
+      "observation": "Actually inspected original mirrored438..564reference. Plant468, gather474..486, rise492..504, high carry510..534, recovery540..552are observed windows, not exact3Dangles or likeness/style authority. Current624accepted local components are positive frozen controls.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/hoist530/DIRECTOR530.md",
+          "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+        },
+        {
+          "path": "results/hoist530/ACCEPTANCE530.json",
+          "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+        },
+        {
+          "path": "results/hoist530/STRATEGY530.md",
+          "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+        },
+        {
+          "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+          "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+          "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        },
+        {
+          "path": "results/hoist530/c634/spearhead330.png",
+          "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+        },
+        {
+          "path": "results/hoist530/OBSERVATIONS634.md",
+          "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+        }
+      ]
+    },
+    "method": {
+      "status": "PASS",
+      "observation": "Read13actual source poses in pole coordinates, preserving raw data and original frame; distinguish a disappearing spearhead caused by animation/visibility/ownership from edge-on geometry and establish cloth attachment coordinates before construction.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/hoist530/DIRECTOR530.md",
+          "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+        },
+        {
+          "path": "results/hoist530/ACCEPTANCE530.json",
+          "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+        },
+        {
+          "path": "results/hoist530/STRATEGY530.md",
+          "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+        },
+        {
+          "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+          "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+          "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        },
+        {
+          "path": "results/hoist530/c634/spearhead330.png",
+          "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+        },
+        {
+          "path": "results/hoist530/OBSERVATIONS634.md",
+          "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+        }
+      ]
+    },
+    "interfaces": {
+      "status": "PASS",
+      "observation": "Point/shaft/ties/cloth/pole source data are read without authoring. All accepted actor and useful634motion remain frozen. Stale cloth cannot qualify as current simulation.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/hoist530/DIRECTOR530.md",
+          "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+        },
+        {
+          "path": "results/hoist530/ACCEPTANCE530.json",
+          "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+        },
+        {
+          "path": "results/hoist530/STRATEGY530.md",
+          "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+        },
+        {
+          "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+          "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+          "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        },
+        {
+          "path": "results/hoist530/c634/spearhead330.png",
+          "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+        },
+        {
+          "path": "results/hoist530/OBSERVATIONS634.md",
+          "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+        }
+      ]
+    },
+    "efficient_quality": {
+      "status": "PASS",
+      "observation": "One closed read-only native study distinguishes visibility, owner drift and edge-on projection before any assembly patch or rebake.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/hoist530/DIRECTOR530.md",
+          "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+        },
+        {
+          "path": "results/hoist530/ACCEPTANCE530.json",
+          "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+        },
+        {
+          "path": "results/hoist530/STRATEGY530.md",
+          "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+        },
+        {
+          "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+          "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+          "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        },
+        {
+          "path": "results/hoist530/c634/spearhead330.png",
+          "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+        },
+        {
+          "path": "results/hoist530/OBSERVATIONS634.md",
+          "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+        }
+      ]
+    },
+    "authority": {
+      "status": "PASS",
+      "observation": "Existing530grant and original task, one read-only cycle; no pose correction, provider/model calls, spending or uploads.",
+      "comparison": "Original519goal/509scope/517measured failure versus actual source-only child; not output acceptance.",
+      "source_ids": [
+        "strategy495",
+        "controls",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "path": "results/hoist530/DIRECTOR530.md",
+          "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+        },
+        {
+          "path": "results/hoist530/ACCEPTANCE530.json",
+          "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+        },
+        {
+          "path": "results/hoist530/STRATEGY530.md",
+          "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+        },
+        {
+          "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+          "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+        },
+        {
+          "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+          "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+        },
+        {
+          "path": "results/wrist528/media617/reference/ref-0463.png",
+          "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+        },
+        {
+          "path": "results/hoist530/c634/spearhead330.png",
+          "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+        },
+        {
+          "path": "results/hoist530/OBSERVATIONS634.md",
+          "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+        }
+      ]
+    }
+  },
+  "strongest_counterexample": "A head that looks absent may merely be edge-on; a shared parent does not prove actual geometry/visibility correspondence. Actual evaluated point and shaft bounds, hide state and source data must distinguish causes. Readback itself repairs and qualifies no art.",
+  "unit_scope_challenge": {
+    "unit_digest": "92c8f124d7912c6e2211a2220c9dde9862bda3864c11b0cfa2623b6acd1ccc30",
+    "counterexample": "A head that looks absent may merely be edge-on; a shared parent does not prove actual geometry/visibility correspondence. Actual evaluated point and shaft bounds, hide state and source data must distinguish causes. Readback itself repairs and qualifies no art.",
+    "checks": {
+      "independent_outcome": {
+        "status": "PASS",
+        "observation": "Actual source-bound props530.json with per-frame geometry bounds, matrices, visibility, parent inverses, constraints and driver paths plus matching before/after raw hashes. No render or art claim; use existing634intended/crop evidence to interpret readback.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      },
+      "coupled_context": {
+        "status": "PASS",
+        "observation": "Actual source-bound props530.json with per-frame geometry bounds, matrices, visibility, parent inverses, constraints and driver paths plus matching before/after raw hashes. No render or art claim; use existing634intended/crop evidence to interpret readback.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      },
+      "positive_target": {
+        "status": "PASS",
+        "observation": "Actual source-bound props530.json with per-frame geometry bounds, matrices, visibility, parent inverses, constraints and driver paths plus matching before/after raw hashes. No render or art claim; use existing634intended/crop evidence to interpret readback.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      },
+      "causal_test": {
+        "status": "PASS",
+        "observation": "Actual source-bound props530.json with per-frame geometry bounds, matrices, visibility, parent inverses, constraints and driver paths plus matching before/after raw hashes. No render or art claim; use existing634intended/crop evidence to interpret readback.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      },
+      "interfaces": {
+        "status": "PASS",
+        "observation": "Point/shaft/ties/cloth/pole source data are read without authoring. All accepted actor and useful634motion remain frozen. Stale cloth cannot qualify as current simulation.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      }
+    }
+  },
+  "reference_challenge": {
+    "readiness_digest": "4b5f851f56ac7b810bceb955ef423297d22e09780a707146ada4685aa15cac44",
+    "checks": {
+      "ownership": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this hoist pose hypothesis, not automatic anatomy/AVqualification. Actually inspected original mirrored438..564reference. Plant468, gather474..486, rise492..504, high carry510..534, recovery540..552are observed windows, not exact3Dangles or likeness/style authority. Current624accepted local components are positive frozen controls.",
+        "counterexample": "A head that looks absent may merely be edge-on; a shared parent does not prove actual geometry/visibility correspondence. Actual evaluated point and shaft bounds, hide state and source data must distinguish causes. Readback itself repairs and qualifies no art.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      },
+      "command": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this hoist pose hypothesis, not automatic anatomy/AVqualification. Actually inspected original mirrored438..564reference. Plant468, gather474..486, rise492..504, high carry510..534, recovery540..552are observed windows, not exact3Dangles or likeness/style authority. Current624accepted local components are positive frozen controls.",
+        "counterexample": "A head that looks absent may merely be edge-on; a shared parent does not prove actual geometry/visibility correspondence. Actual evaluated point and shaft bounds, hide state and source data must distinguish causes. Readback itself repairs and qualifies no art.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      },
+      "look": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this hoist pose hypothesis, not automatic anatomy/AVqualification. Actually inspected original mirrored438..564reference. Plant468, gather474..486, rise492..504, high carry510..534, recovery540..552are observed windows, not exact3Dangles or likeness/style authority. Current624accepted local components are positive frozen controls.",
+        "counterexample": "A head that looks absent may merely be edge-on; a shared parent does not prove actual geometry/visibility correspondence. Actual evaluated point and shaft bounds, hide state and source data must distinguish causes. Readback itself repairs and qualifies no art.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      },
+      "grasp": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this hoist pose hypothesis, not automatic anatomy/AVqualification. Actually inspected original mirrored438..564reference. Plant468, gather474..486, rise492..504, high carry510..534, recovery540..552are observed windows, not exact3Dangles or likeness/style authority. Current624accepted local components are positive frozen controls.",
+        "counterexample": "A head that looks absent may merely be edge-on; a shared parent does not prove actual geometry/visibility correspondence. Actual evaluated point and shaft bounds, hide state and source data must distinguish causes. Readback itself repairs and qualifies no art.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      },
+      "arm_support455": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this hoist pose hypothesis, not automatic anatomy/AVqualification. Actually inspected original mirrored438..564reference. Plant468, gather474..486, rise492..504, high carry510..534, recovery540..552are observed windows, not exact3Dangles or likeness/style authority. Current624accepted local components are positive frozen controls.",
+        "counterexample": "A head that looks absent may merely be edge-on; a shared parent does not prove actual geometry/visibility correspondence. Actual evaluated point and shaft bounds, hide state and source data must distinguish causes. Readback itself repairs and qualifies no art.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      },
+      "drop_clock527": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this hoist pose hypothesis, not automatic anatomy/AVqualification. Actually inspected original mirrored438..564reference. Plant468, gather474..486, rise492..504, high carry510..534, recovery540..552are observed windows, not exact3Dangles or likeness/style authority. Current624accepted local components are positive frozen controls.",
+        "counterexample": "A head that looks absent may merely be edge-on; a shared parent does not prove actual geometry/visibility correspondence. Actual evaluated point and shaft bounds, hide state and source data must distinguish causes. Readback itself repairs and qualifies no art.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      },
+      "hoist_pose530": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this hoist pose hypothesis, not automatic anatomy/AVqualification. Actually inspected original mirrored438..564reference. Plant468, gather474..486, rise492..504, high carry510..534, recovery540..552are observed windows, not exact3Dangles or likeness/style authority. Current624accepted local components are positive frozen controls.",
+        "counterexample": "A head that looks absent may merely be edge-on; a shared parent does not prove actual geometry/visibility correspondence. Actual evaluated point and shaft bounds, hide state and source data must distinguish causes. Readback itself repairs and qualifies no art.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      },
+      "hoist_clock530": {
+        "status": "PASS",
+        "observation": "Retain exact original reference role and approved-component bounds; adequate for this hoist pose hypothesis, not automatic anatomy/AVqualification. Actually inspected original mirrored438..564reference. Plant468, gather474..486, rise492..504, high carry510..534, recovery540..552are observed windows, not exact3Dangles or likeness/style authority. Current624accepted local components are positive frozen controls.",
+        "counterexample": "A head that looks absent may merely be edge-on; a shared parent does not prove actual geometry/visibility correspondence. Actual evaluated point and shaft bounds, hide state and source data must distinguish causes. Readback itself repairs and qualifies no art.",
+        "evidence": [
+          {
+            "path": "results/hoist530/DIRECTOR530.md",
+            "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+          },
+          {
+            "path": "results/hoist530/ACCEPTANCE530.json",
+            "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+          },
+          {
+            "path": "results/hoist530/STRATEGY530.md",
+            "sha256": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955"
+          },
+          {
+            "path": "results/hoist530/PROPS_METHOD_REVIEW635.md",
+            "sha256": "4dc39271f96b902d60908da8a42e7f51d47eb3e83dbb0a674e16b03ca17b6c6a"
+          },
+          {
+            "path": ".runtime/factory-native/hoist530-c634-intended/frame.png",
+            "sha256": "dbc786736c43db2facdd8fe50ac30f703b7bf431deac2f56f9266c66352c931f"
+          },
+          {
+            "path": "results/wrist528/media617/reference/ref-0463.png",
+            "sha256": "27a61e95e82169ff95b1eb8e8ed6547fce1fa77471e342a13aa44280b37ba70d"
+          },
+          {
+            "path": "results/hoist530/c634/spearhead330.png",
+            "sha256": "a28eeb55c7aa1982312724877ce89343c061621535b82bb1567117f22e045a06"
+          },
+          {
+            "path": "results/hoist530/OBSERVATIONS634.md",
+            "sha256": "444d8b82e7a1e57612fe70eef64553f19ea063f2c2383599d907936b08696b62"
+          }
+        ]
+      }
+    }
+  },
+  "input_digest": "cb549441f686503139e7f815e48108c4646479f61daff2f20974d97d27d3dbe3"
+}

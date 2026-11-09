@@ -1,0 +1,11 @@
+# 634 actual continuous hoist diagnostic
+
+Actual source-bound101native frames276..376at24fps returned, along with paired phase/reference, opposing hand, reverse and intended controls. Every source frame has been inspected in chronological contact sheets (including separate entry296..307, rise308..323, hold324..339and recovery340..355sheets). Source aspect is preserved. A frame-numbered moving diagnostic and independent original30fpsreference copy are saved in c634/media; no retiming or final AV acceptance.
+
+Observed visible trajectory: hand rises beside torso to eye-level, elbow evolves through the lift, then lowers to a settled carry. No clear new entry snap, accepted fist separation or extreme wrist bend was found in these evidence views. These are fallible frame observations, not a qualified autonomous full-speed naturalness verdict. Original source motion semantics and coarse reference clocks were compared separately. Actual measured phase times0.542/0.583/0.625seconds meet the registered timing interval screen; this does not prove naturalness.
+
+Frozen-domain140frame guards and source633static regression controls passed. Actual accepted hand/horse/head/right-arm and raw geometry/material/UV remain protected. At the approved intended-camera apex the horse briefly overlaps his face; preserved framing, not a new pole-face swing. Accepted rough palm and old underside wrist crease are retained rather than silently resculpted.
+
+**Whole-action status: NOT_READY.** The old flag/ties remain hidden and stale, and the spearhead visibly disappears from the shaft end during the high signal. Whether this is visibility, attachment or an edge-on leaf is not established. Do not label it a hand-motion failure or fix it by changing accepted hand/horse pose. Native actual spear assembly/visibility readback is the next discriminator. Then restore a credible complete spear/pennant against the actual new pole clock. Final complete intended moving review remains required.
+
+No qualified complete hoist progress stamp or production acceptance. This is explicit unaccepted same-package diagnostic input for a prop-dependency investigation within530grant, preserving all history and masters. No model calls, spending or uploads.

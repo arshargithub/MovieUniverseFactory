@@ -1,0 +1,42 @@
+{
+  "id": "hoist530-c632-pose",
+  "task": "sikh335-supporting-appearance",
+  "step": "pose",
+  "cycle": 632,
+  "fingerprint": "0e06f34a2bed737f1a4f3f6aac49d4f22807e10cfceb765ceb0bcf09a726990f",
+  "parent": {
+    "path": ".runtime/factory-native/head529-c624-headAlign/scene.blend",
+    "sha256": "18d2736df0427fc54658125c531a198fe5476c103e29dc6b3ff1039157504eb0"
+  },
+  "job_digest": "0130a70d6c599b42964ca24dc4bce3d32270134ce5f064cc7348236e93b6625b",
+  "handler_digest": "2321e6d1bbadf27bb401b727c39f63df1ad8999940ce4ce9f599590db175ae19",
+  "status": "RETURNED",
+  "timeout_seconds": 600,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/hoist530-c632-pose/snapshot.json",
+      "sha256": "e7babad0bad77d0b4d34465d3c8a72d21d087535120b5c6911d282c2ab61a317"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/hoist530-c632-pose/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/hoist530-c632-pose/script-diagnostics.json",
+      "sha256": "9620ca21f43648e3456a27db4a88add039a9c0bdc02b9d45a3f89ef10d9fb071"
+    },
+    "native": {
+      "path": ".runtime/factory-native/hoist530-c632-pose/scene.blend",
+      "sha256": "9a0b02ae2c88635bb298fba7d01784f06811ef6acf5f20d87a56940b279749be"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/hoist530-c632-pose/patch-evidence.json",
+      "sha256": "433e11a800e8beeb3b0f2d47723b43b124138b01163211e1a14f9494cc061d70"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/hoist530/c631/pose-recipe.json",
+    "sha256": "49b70782ca5f69f630fc09d5bf4bb36ea7e367364d874f39ac74fc0d8b1a0eb4"
+  }
+}

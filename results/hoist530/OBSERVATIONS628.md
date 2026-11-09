@@ -1,0 +1,5 @@
+#628 pre-dispatch failure; no pose candidate
+
+The admitted first sourceReadwas rejected before any worker/reservation: UNBOUND_NATIVE_INPUT. Its explicit626inspection native parent was listed in the step but omitted from brief.source_bindings. No source/new pose/hand/chest change occurred. Preserve this failure and full628plan; it says nothing about the anatomical construction hypothesis. All actual628pose/motion evidence is NOT_RUN.
+
+Repair: bind the exact read-only626native alias in the same target's source/knowledge inputs, retaining its diagnostic-only status; do not promote it to an art proof or change the accepted624authoring parent. Replan on the same task/50grant, no free cycle or new model/spend. Before that new dispatch, also make existing-shape-key handling preserve observed neighboring source values, so a constant source corrective cannot be switched off outside the three diagnostic poses. This is an implementation preservation correction, not a pose-family variant or change to55degreehypothesis.

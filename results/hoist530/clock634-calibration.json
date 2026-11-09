@@ -1,0 +1,56 @@
+{
+  "reference": {
+    "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+    "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+  },
+  "reference_fps": 30,
+  "phase_endpoint_windows": {
+    "rise": [
+      [
+        492,
+        498
+      ],
+      [
+        510,
+        516
+      ]
+    ],
+    "crest": [
+      [
+        510,
+        516
+      ],
+      [
+        528,
+        534
+      ]
+    ],
+    "recovery": [
+      [
+        534,
+        540
+      ],
+      [
+        552,
+        558
+      ]
+    ]
+  },
+  "duration_intervals_seconds": {
+    "rise": [
+      0.4,
+      0.8
+    ],
+    "crest": [
+      0.4,
+      0.8
+    ],
+    "recovery": [
+      0.4,
+      0.8
+    ]
+  },
+  "sampling_error_allowance_seconds": 0.05,
+  "observation": "Coarse windows from actual original source phases inspected before pose/motion authoring; uncertainty is explicit. Per-phase duration screen only, not exact3D/mechanics, naturalness or a single global speed multiplier.",
+  "geometry_event_tolerance_m": 0.0005
+}

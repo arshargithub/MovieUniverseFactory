@@ -1,0 +1,33 @@
+{
+  "events": {
+    "onset": 310,
+    "crest": 323,
+    "release": 337,
+    "settle": 352
+  },
+  "durations_seconds": {
+    "rise": 0.5416666666666666,
+    "crest": 0.5833333333333334,
+    "recovery": 0.625
+  },
+  "interval_error_seconds": {
+    "rise": 0,
+    "crest": 0,
+    "recovery": 0
+  },
+  "source_fps": 24,
+  "reference_fps": 30,
+  "measurement": "Actual evaluated collar mesh centroid in moving shoulder-parent coordinates; not object origin or hand-bone translation.",
+  "event_tolerance_m": 0.0005,
+  "clock_pass": true,
+  "artistic_acceptance": false,
+  "static633_regression_error_m": {
+    "314": 0.0,
+    "330": 0.0,
+    "348": 0.0
+  },
+  "native_report": {
+    "path": ".runtime/factory-native/hoist530-c634-motion/hoist530.json",
+    "sha256": "9533231b345240d3f912d6066d0305c78d2489cd0064f61a9e5e79e324e462c3"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/hoist530/media638/portrait-clean.mp4",
+    "sha256": "a6554434800f4c341b7c940809b405f8956ad34e7d31f4bdaaed01b726ff2573"
+  },
+  "frame_map": {
+    "path": "results/hoist530/media638/portrait-frame-map.json",
+    "sha256": "5a5c932210463892f52a2c12d9af3ccd5a7df7f5a74a167a28fd87dc2560fc76"
+  },
+  "candidate": {
+    "path": "results/hoist530/media638/portrait-review.mp4",
+    "sha256": "c0ec6cf17f68e74e0c6b9ec0ae9f3e20468ccbc0af0265d84df963e82baa2f07"
+  },
+  "clip_id": "Hoist flag",
+  "revision": "530-638",
+  "status": "PENDING",
+  "fps": "24",
+  "frame_count": 101,
+  "picture_size": [
+    720,
+    1280
+  ],
+  "gutter_pixels": 88,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 100,
+      "offset": 276,
+      "source_id": ".runtime/factory-native/hoist530-c637-flag/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "label_observation": "Actual decoded review copy inspected: clip ID, revision, PENDING status, clip frame/time/FPS and native source frame are legible in the information gutter. Reference source frame and mirror label remain visible where paired. This verifies labels, not artistic/AVacceptance.",
+  "label_evidence": [
+    {
+      "path": "results/hoist530/media638/portrait-decoded-061.png",
+      "sha256": "ba7e3a92b03827a47623f6fd3c9c2c2526b2d7df2f1601f4c18144c18d18b2ef"
+    }
+  ],
+  "original_metadata": {
+    "path": "results/hoist530/media638/portrait-review.metadata.json",
+    "sha256": "dd8a376d9e19899cbbada63f6fbc55ce67a8ae797a27ad4009f9cd6537909aec"
+  }
+}

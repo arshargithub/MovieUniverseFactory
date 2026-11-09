@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "purpose": "negative_control",
+  "conditions": {
+    "metric_key": "reference_interval_error_seconds",
+    "comparator": "lte",
+    "threshold": 0.05,
+    "coordinate_space": "elapsed_seconds",
+    "profile": "Elapsed gesture phase duration from observed event frames and encoded FPS, compared to original reference intervals. Geometry event detection and biological naturalness are assessed separately.",
+    "cells": [
+      "rise",
+      "crest",
+      "recovery"
+    ]
+  },
+  "applicability": "Actual decoded original-video phase event frames at30fps and exactly the same pictures at12fps. Measures elapsed-clock interval/comparator only. Native geometry event extraction and motion naturalness are independent checks.",
+  "control": {
+    "candidate": {
+      "version": "actual-reference-clock634-slow",
+      "artifacts": {
+        "video": {
+          "path": "results/hoist530/clock634/slow.mp4",
+          "sha256": "e9af554634a734a0226e93da19e1f0b0661044bd8a3ee94f95b044bccafefc4f"
+        },
+        "event12": {
+          "path": "results/hoist530/clock634/slow-event12.png",
+          "sha256": "5a25431808388f96785ef95076cf08ee9cbde11f359404e1707ad8a860b4824c"
+        },
+        "event24": {
+          "path": "results/hoist530/clock634/slow-event24.png",
+          "sha256": "0dbe57c2bce8e7af40653f90908a2f75112a60c031fe0c79ffcc101f0791ff61"
+        }
+      }
+    },
+    "cell": "rise",
+    "measurement": {
+      "path": "results/hoist530/clock634/slow-measurement.json",
+      "sha256": "1ada00ff6bf522bff258c0b15163ff107625e1c9ab60d721be16c0ab3808c7dc"
+    }
+  }
+}

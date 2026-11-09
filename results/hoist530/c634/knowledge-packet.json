@@ -1,0 +1,1749 @@
+{
+  "schema_version": 1,
+  "task": {
+    "id": "hoist530-c634-continuous",
+    "operation": "render",
+    "entities": [
+      "nihang_leader",
+      "nihang_horse",
+      "sikh_camera",
+      "renderer",
+      "punjab_night"
+    ],
+    "query": "Reference-faithful continuous hoist, accepted source owners/wrist corrective, per-phase geometry clocks, bounded per-shot motion and interfaces, preserving approved grip/drop/head/rearing.",
+    "intent": "The accepted enclosing fist travels with the shaft and a credible supporting arm; first discriminate the actual moving owners without edits.",
+    "phase": "planning",
+    "inputs": {
+      ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b",
+      ".runtime/art-direction/series01-sikh256/references/reference-b.mov": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2",
+      ".runtime/art-direction/series01-sikh319/movie-19/frames/frame-0276.png": "9daaa5ea1c23e04cb66c394f61df173ff58396be115a49ed05840892eeed2081",
+      ".runtime/art-direction/sikh373-review-c80/full-rear-with-landing.mp4": "24f72986851884830ef4924ce8e3b11086d1707c6607223148b5eb4e18ee6446",
+      ".runtime/context-hygiene/runs/connection519-carry-tests/stdout.log": "9dd5978b45d010cbbf24594745cd0163441977a70b7c99660cdc8c3ce61371ad",
+      ".runtime/context-hygiene/runs/connection520-render-tests/stdout.log": "70f1b2ada8438ad3522d57e10ca86019de05db3f37056495b1dad4e522383db9",
+      ".runtime/factory-native/drop524-c574-inspectSource/drop524-source.json": "5bc3ad163c9875d17cf802e0ca400aeb77de5b125caddb51ab4ae6553768f4a4",
+      ".runtime/factory-native/drop524-c575-dropTrial/drop524-trial.json": "7d0978d28d9f264115e3c3d62f9db22ea5859ff0a72df22e19a019749c056234",
+      ".runtime/factory-native/drop524-c585-dropStitched/drop524-stitch.json": "dcb4d4c7ba51d53730f0a4680c0fb0df5b438f76afae2a220fb2365f2e14d352",
+      ".runtime/factory-native/drop524-c585-dropStitched/drop524-trial.json": "298db3cc5f4c2eb874e82e9d41345b6cfffbbaf21b1ca0a644b01fc6817fa67a",
+      ".runtime/factory-native/drop524-c587-dropCompact/drop524-trial.json": "03824b6c47bd87c093bf792a87b5d17a3791e0a45997a1cb36f60bc436219487",
+      ".runtime/factory-native/grip508-c553-gripTarget/alignment508.json": "6feffaf69bd74725a51a1bf422d11f881ab43f2fe99ca1fbcb299c095eb80ad2",
+      ".runtime/factory-native/grip520-c562-carryConnection/connection519-carry.json": "b22ebf8ff95bf21046ab456279131612632cf3cdce0cf0896884c3d869e26ac5",
+      ".runtime/factory-native/grip520-c566-carryConnection/connection519-carry.json": "722860f8b24e59257ab7c2b357836f47a39979c3c51b4586533d65f79e320970",
+      ".runtime/factory-native/grip521-c567-diagnoseConnection/connection521-diagnostic.json": "b790d889b5d92053584d54f51990747ac694bab8b4d1a1f58917c68ff76d8219",
+      ".runtime/factory-native/head529-c620-headAlign/head529.json": "79ef15ff2bb4144f78b4369e6cb1d88e9298b57d734c59998a26f0f58d8651db",
+      ".runtime/factory-native/head529-c621-headAlign/head529.json": "70bf96d9537ffe4b719a53852761dffa0e3015d160c09f77141f87e88b14b681",
+      ".runtime/factory-native/head529-c622-headAlign/head529.json": "99be6a0cbf9947031d54177a85ffb0dd9781c05ad11c893117f3da3970388528",
+      ".runtime/factory-native/head529-c623-headAlign/head529.json": "d3da9d7ad9491d920fcf787b81996a9b9ac82423ab05da27990b3af9312144d3",
+      ".runtime/factory-native/head529-c624-headAlign/head529.json": "88b23c341d7be49e1d1e56622b85b4ce6fc009a4dd1fb272d4a1da1dca9b144f",
+      ".runtime/factory-native/head529-c624-headAlign/scene.blend": "18d2736df0427fc54658125c531a198fe5476c103e29dc6b3ff1039157504eb0",
+      ".runtime/factory-native/leader429-c332-entry_inspect/scene.blend": "8a9bdb34b5a402ea70c7a15bdae879019bc5583d4acf922ddb32d91bbc5be227",
+      ".runtime/factory-native/shot424-c323-leader-proof/frame.png": "205f9d4568ed144823b5814eeb0186ff833d75d809470c36551bd5d757bbb662",
+      ".runtime/factory-native/sikh373-motion-c80-contact/scene.blend": "204eea24a877219a30c7405bba178ddcff9655c30036d0c5ab218b603fc0fb44",
+      ".runtime/factory-native/staging527-c589-inspectStage/staging527-inspection.json": "43928e2e044e9833734a62204b8b8b9b2a85110d60dbdfb97a73757732e29f4c",
+      ".runtime/factory-native/tail426-c329-tail-target/scene.blend": "ec00536b22b80a272a95e94231f68f270992dd11052d9b406915f27ce2d35eaa",
+      ".runtime/factory-native/wrist528-c616-boundaryOwner/ownership528.json": "91a7d115002fc38f233be492853cb3a37b24efaa54d10ed6083308c9822c4718",
+      ".runtime/factory-native/wrist528-c616-boundaryOwner/scene.blend": "cf44bbac55ec47cde966b8ab66c6154788ba77ef363401ea4d6c0946a911afe7",
+      "docs/engineering-intelligence/STAGE_MODEL_ROUTING.md": "7b0c977ec2d5b900847c032b13e67f7ba56e19bac20569d6509e564efd0374bc",
+      "docs/knowledge/CURRENT_PRODUCTION_STATE.md": "01fc24282dbe2f3ef78e0b8be3e4121677454bb544c38b25005edd695f5b0ad9",
+      "docs/knowledge/MICRO_APPEARANCE_WORKFLOW_386.md": "8020de82e2bd89eed6eec0c08cd2d3cfe4ef1026e15c6182b7e2cc01becf97ee",
+      "docs/knowledge/NATIVE_WORKFLOW_334.md": "73366bd536e11b5a572114e2a9e7b091024a98ac51063997e5f1909b843575cc",
+      "docs/knowledge/OUTCOME_REVIEW_463.md": "89f1208948bac9d19673ee8b2b85bd82fe5542e6b4bfa5c5e9a0068c646b27b5",
+      "docs/knowledge/OUTCOME_REVIEW_465_FAILURE.md": "4dceec33b922dd78a9dd529f954c0d3d06d8e001c9f7d6032227e5d5074ecc03",
+      "docs/knowledge/QUALIFICATION_517_v2.md": "ddfca686030aeda9b757241de0c4d9f7c2a08cba67bbe82c6987e79a5d72802e",
+      "docs/knowledge/REFERENCE_PAIRED_DELIVERY_467.md": "976096ec9c3d15c0b3b29a012749cd496a51369823b5ba47e86299f64014b70f",
+      "docs/knowledge/REFERENCE_READINESS_378.md": "9c286ec7d930e79197faacd464a478387eb1793e5d24a1b63319c986c4303208",
+      "docs/knowledge/REFERENCE_REGISTRATION_527.md": "ecc971ab0fb87d86283ee832e326956d359ccc463649a937a779f2382d65f86a",
+      "docs/knowledge/STANDING_OPERATIONAL_AUTHORITY_528.md": "de5bff1c857a21e55b8ba4c20f0f713ed7825831eab3ae05eb1a49a312ef1396",
+      "docs/knowledge/VISUAL_REVIEW_LIMITS_431.md": "c1cdca96b01985083d1809de93a2ed900bfb4d447e33db3bca0700ede8210dd8",
+      "docs/knowledge/WRIST_INTERFACE_LEARNINGS_528.md": "c30d462673ee24675a955233284a2a9ff400aa4e49aeee83761202b528391a3c",
+      "docs/planning/SHOT_BEAT_QUALITY_BRIEF.md": "f76a2f4b78597bd19605425a6fb4569e5ed3c68e17e16029e03a572880a34dda",
+      "results/arms466-rein-response/DIRECTOR.md": "bf66d085988e3a8e3979f0e45891bb8fca3cb07e1a481868aa0fa159e007eefb",
+      "results/arms466-rein-response/STRATEGY.md": "44bed420796490e3b6e0a7b165d61bb6d966c0a8e844d92ef251b9d29bd46f93",
+      "results/arms466-rein-response/STRATEGY_B.md": "cd769bf9bdb1d1d1834c02ab987e0c2f2824cd782946869e6d8fa0f9003aa420",
+      "results/arms466-rein-response/STRATEGY_C.md": "95cea3f98e0c2ea9053aed7b5a5b805721636f5a05e5b8c6b9b7f816a6fbe1ac",
+      "results/drop523-initial-side/585-dropStitched-transport.json": "3480ab3d30d908efcc99e12a56aff33fa9b95a766ab95459cb2ffd5a4b9b7003",
+      "results/drop523-initial-side/587-dropCompact-transport.json": "7dcb23842611375e0fbd5a73a79474f15894bf0f14e47746c99a9d2a5027aa3a",
+      "results/drop523-initial-side/ACCEPTANCE523.json": "d960e5b09e901aa3836f9788490bff1d4b09a6c21ea5cb067c9873d0b8eb5078",
+      "results/drop523-initial-side/COMPACT_STRATEGY587.md": "588f752d52547d2026b4fa4d576cd36e073fb6a9bb59337af03e609c396a1947",
+      "results/drop523-initial-side/DIAGNOSIS581.md": "e90c76f6ec8f2b784e508ca14bcd0f3b9ddd539e117c7575d739dce2432d967c",
+      "results/drop523-initial-side/DIRECTOR523_524.md": "80258ebd332d9b50f2af8b1ff92afc6fdd0b211ee11b8cda41846a9d363f0dd3",
+      "results/drop523-initial-side/GROUND_STRATEGY586.md": "01b90724337de5002faade4163ebf357b42c47d258f980dfc49463e62150c482",
+      "results/drop523-initial-side/HANDLER_REVIEW575.md": "258811c6dc5cc65534ba0221cb90631e08d58685d0163a9ea85e29cbf9d83f68",
+      "results/drop523-initial-side/HANDLER_REVIEW578.md": "809e6e5ba1df497f4018de62f94beedcb2e65581339a21b3b5b809a92a1b2a4b",
+      "results/drop523-initial-side/REFERENCE_PHASES.md": "7e3f71975a79a005f0337fc655abadfa0886aa7589010809592232c9e0481a7e",
+      "results/drop523-initial-side/STITCH_STRATEGY585.md": "2c4c5a2db916004a43eb791be9b283b81a59a45c56a46110211d61e89590902c",
+      "results/drop523-initial-side/STRATEGY.md": "6d21efe87582e15e494adcbc605af3c118f162d69f4465de934e96e76fa43764",
+      "results/drop523-initial-side/STRATEGY576.md": "a6936529d346d5ae33dc46aee096d84c9281e59241c948944035b4b48c83572e",
+      "results/drop523-initial-side/STRATEGY577.md": "92f99288645feff62525f3349a2e816dcd4fc0a42e4026101059b6915a262afb",
+      "results/drop523-initial-side/STRATEGY578.md": "e41ee7469232e259407e4406ac395d3787f482ed4ea6c3c4eb86ec267f63badc",
+      "results/drop523-initial-side/STRATEGY579.md": "c341304b0cef0b35d211b60977e4fc12c6fdb8249976ebaed72d898239615f24",
+      "results/drop523-initial-side/STRATEGY580.md": "65bb7fe432d03b0edf91fe2ab25883dd23a236c63b50edf564e75a9d1573ed72",
+      "results/drop523-initial-side/STRATEGY581.md": "71395a6255fe39828fcf13a4d3be395dc3b7a88fe25f50c6148a245345a0bf77",
+      "results/drop523-initial-side/STRATEGY582.md": "b2980933100149dd875ca065d8cf42ce478a948b9b6af7e894f8f40d58fe24f8",
+      "results/drop523-initial-side/STRATEGY583.md": "7709f000a48d9d9dbcb3a3152d3959060f4236b6cf5c64fc823c7dc6505e8b61",
+      "results/drop523-initial-side/STRATEGY584.md": "8279e8999668dc3e70afb2b162062e3dff86310706a5a483c03daa7fc8a4d91c",
+      "results/drop523-initial-side/STRATEGY585.md": "bc5ffc79a8a73efc0fa34dd98177647bcd243dc6e2bb2bcd116fc15794026e56",
+      "results/drop523-initial-side/STRATEGY586.md": "c76bf08308a8f5b591d49c5045eb3b04c8b9d51538f9838cf7bba0879cf1fae1",
+      "results/drop523-initial-side/STRATEGY587.md": "37ad1efa9238bfed7cda80fdd4331b4dd5c6cb73cdeaceefc59d2472831bc373",
+      "results/drop523-initial-side/STRATEGY588.md": "8d56b6edb4abc14b714ca4f334e3142de3bd675e7ae35987b360afde49ede797",
+      "results/drop523-initial-side/TRIAL_STRATEGY575.md": "89758fdbd03bd9b70b6a499c377a3a6ed07a1f466e8699d346305d36687de454",
+      "results/drop523-initial-side/axial-recipe588.json": "ca918dbdf9ffb810911154e3939f31451a155ee7c84c903a36314ae5603f99c3",
+      "results/drop523-initial-side/dropBranch-recipe581.json": "2c534a84fa043ea2f8278074ea69ffe1246322c7016b083921a4dc84bf0d6841",
+      "results/drop523-initial-side/dropCompact-recipe587.json": "359d588f2dadb346a988f9ae9820869ea644f4c07e5cd418190766b572774395",
+      "results/drop523-initial-side/dropComplete-recipe582.json": "a5536c0816bf241ca24cf9264ae6812ec2e29e9388c6e57ee61f058130d039e5",
+      "results/drop523-initial-side/dropDiagnostic-recipe576.json": "4d6aacd8de702be63666a9bc26bba82acb1543b45176ab51c2c1c647f369aa42",
+      "results/drop523-initial-side/dropGround-recipe586.json": "c71187efa0fb474fb891c7066dd40f61e6217ca48af4941da1b1108f9ff91c61",
+      "results/drop523-initial-side/dropMatched-recipe578.json": "77857d311a4c6c28d57ea5a3a901399dfbcf5d82f3c24cccfeff7765f589c15d",
+      "results/drop523-initial-side/dropPreciseRims-recipe584.json": "b8cee7583de004717c6dbc36f66ca1572c71bb9759c15e624c035371215ce5d3",
+      "results/drop523-initial-side/dropPrecision-recipe577.json": "238b74dd9dd6a8b5797e481382ab0b201d5d35f0fde2a611295fb94b3a4d2426",
+      "results/drop523-initial-side/dropRimOnly-recipe583.json": "00176c75ec4e182435a3722fc3b67ca6c3f54f1dfb2ca669f3fee709e5657389",
+      "results/drop523-initial-side/dropStitched-recipe585.json": "120bae15f2aa9d928c0883cfb8cb3067fc0f91920949669f41688934e3d430c1",
+      "results/drop523-initial-side/dropSync-recipe580.json": "c821a451688abfeaf5c5f92b3191ded0042e3efcb1f4900a56d808fa34c62e48",
+      "results/drop523-initial-side/dropTrace-recipe579.json": "7fe9fa01355d10772491fab2311f24e29faa7003165133241e9775e45480db6e",
+      "results/drop523-initial-side/dropTrial-recipe575.json": "2ef8d9c398707934266ad7f4849f37e3d98a06235fcc1973401fa9b0b857659b",
+      "results/drop523-initial-side/fullA-recipe575.json": "275ef24ce9fb47214bfe09c2499f426c6ca638c9b01c9630c9d26bfe31beadee",
+      "results/drop523-initial-side/fullA-recipe588.json": "ec830b7d41e8108978d8c036923dc8f478022b4e4756130ac2a80bf5018e54d7",
+      "results/drop523-initial-side/fullB-recipe575.json": "500b58e8db47ab361faf994f70a3cd05616976db852f96c118e924210f3fad02",
+      "results/drop523-initial-side/fullB-recipe588.json": "780234382b60769b647a6423c66e78048d4ffabf340e6e288fb6e976a751b921",
+      "results/drop523-initial-side/lowFull-recipe575.json": "ad0eb7015f730379019d8d4596825b03da78b4328ff8283f05837deaff642b17",
+      "results/drop523-initial-side/lowPalm-recipe575.json": "521db61f6b8c408ed9451fca8d27d05cbf22dc3eef0a072bca8f44978aacadc0",
+      "results/drop523-initial-side/lowReverse-recipe575.json": "f482c5c87fb02de8d0a409099468ebbc00dec8c4ebf30dc5a573b28626ae1696",
+      "results/drop523-initial-side/outcome575-amendment.json": "14d248fdac9c3eabe54a92ff2d20342a76ab33bb8f6ba138d61f2a2c77fa0ec4",
+      "results/drop523-initial-side/outcome575.json": "f52c549cb0d6b43c3eda697a1a83c33829f8d832117cdb444c99304c6bb92ac8",
+      "results/drop523-initial-side/outcome586-amendment.json": "59cdc71ba8e722a0f03fee5a7909248c95af8cce845844c18e0fc479b1b17279",
+      "results/drop523-initial-side/outcome586.json": "cd50ea39f5eefcbc9f9eb914c39dd196254cae8f2589151ea1189569ec3cb89d",
+      "results/drop523-initial-side/outcome587-amendment.json": "5420b1b11d66e7b6686f7a7ef988c1207c633acf951fdb4e4258f14afd7f2485",
+      "results/drop523-initial-side/outcome587.json": "cd50ea39f5eefcbc9f9eb914c39dd196254cae8f2589151ea1189569ec3cb89d",
+      "results/drop523-initial-side/palm-recipe588.json": "1dd642b66a0dda6d94c0c102210ed9dbe87bca0817192ef64a21507c7c75c46a",
+      "results/drop523-initial-side/reverseA-recipe575.json": "ffdfdb9071f8eef68ff18ac18a0d5e845a7c0e1558cd9a4569128424b80ed95f",
+      "results/drop523-initial-side/reverseA-recipe588.json": "3b808783275867e35ef8ab6bad93c9129b9ec937fae88d68468e6273ef5d30a3",
+      "results/drop523-initial-side/reverseB-recipe575.json": "6e5ac2551a2f75f943b50ad84cb027ed38be2c5575770749b33379f7385a7d27",
+      "results/drop523-initial-side/reverseB-recipe588.json": "d942145c11b39609c420897f539fdde97fece379d8eb20b5f1c21be7f372912d",
+      "results/drop523-initial-side/saveWindow-recipe588.json": "8d2601d781e9a22fbed93347e28aa13b0415ea0d8ddf08ad2aa957ecc7941ea0",
+      "results/drop525-review-analysis/REJECTION_AND_MEASUREMENTS.json": "ea4df732c703ca154e34a23f4486fa4e5859a48db09e90e1cfabdacae1713cc1",
+      "results/grip474-low-arm/DIRECTOR.md": "c952f61615257cc04c3a35356957e0e88586d99de905624e0bca03ce62c179ac",
+      "results/grip474-low-arm/REFERENCE_QUALIFICATION.json": "0d557c95a1687947741a3eab9560317d527cac851f5d8b398dedfbfc34e375e6",
+      "results/grip474-low-arm/REFINEMENT418.md": "99ecfd23aaf2b754f85113f90480e3e83f07d53837f159e36e0756924b4d01c8",
+      "results/grip474-low-arm/REFINEMENT419.md": "d72aee94ec15b4a55bb423eac4240e7a9b07f250f98d22632f79abf16b27e654",
+      "results/grip474-low-arm/STRATEGY.md": "52079154b6433f4233e6bdfa7dd392d4243d97df9bbdd09a5ad2cf12af08150f",
+      "results/grip474-low-arm/references/hojoundo-grip.png": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f",
+      "results/grip474-low-arm/references/staff-grips-full.jpg": "0790556b77daa4a14df3008cee68614c8ae16f6c3d4b606b3025763f08258bc1",
+      "results/grip475-enclosing/ANATOMICAL_FRAME.json": "06bf20377753e132dc3f5478a131d9f179a270831ad9a6055d56d2e770ea0083",
+      "results/grip475-enclosing/DIRECTOR.md": "f5239dabe624e2b7ca791c1fdbb0e7ec30b599ad6b18b04aedf4a85a6ac0cc0a",
+      "results/grip475-enclosing/FIELD_STRATEGY.md": "ec3c45b3887457e8cacc172495acfdfd7693b8f58f7900d1648a5ac50b9107f6",
+      "results/grip475-enclosing/REFINEMENT421.md": "ca1372dd778439627c3653752f1360a032abf97a6303e893776ecf4fbacf5ab2",
+      "results/grip475-enclosing/REFINEMENT422.md": "c05e212655f94892f70310c7c50ccc706a7a28d24def7e2f7c5899b6257f95ae",
+      "results/grip475-enclosing/STRATEGY.md": "dd491464e1a9e1a5ae405276be8fb6bfabf16e539d6189f338affcd841219036",
+      "results/grip475-enclosing/THUMB_STRATEGY.md": "09ff2a91f70b04490d63e5e4f7c9bab59803a1f61bb7c825d387063b9ba3e1b4",
+      "results/grip476-moving/CARRY479.md": "8908f33dcf9af68e26f5b58bc399eb26b1a1af98673035bb3573e6438cc712e8",
+      "results/grip476-moving/DIRECTOR.md": "cdeab86e93af0b12b9a1b6a0de42bf5873e80509571257e8060d156f4f8c781d",
+      "results/grip476-moving/FIELD427_STRATEGY.md": "bd6f7cd7481e50bb1ac4575210cb4606e83aaa54a5a711eb42b486c2a145d6ef",
+      "results/grip476-moving/FIELD478_REPAIR.md": "c189a85b731acf41d5f1145e22babd6052e6376a0115ea387eb48eb5aa2ada43",
+      "results/grip476-moving/RENDER_PLAN.md": "87e823de521fb491521ca5197831083fcfd5c0fdecc7951a3b782133843e9153",
+      "results/grip476-moving/STRATEGY.md": "401e07ab3e4923b8288626a09320b93539802c5f2a45363a32cc054f1a48e2f2",
+      "results/grip476-moving/THUMB477_STRATEGY.md": "9a970f6f6794a1074b51310d41c6806dc2befda6488ea7aec87b50db05a212b4",
+      "results/grip476-moving/THUMB_UP.md": "b7e83d9cefa85b09baa132a1f139d7042f1552544b2a035054040cbf3e086ea0",
+      "results/grip481-joint/DIRECTOR481.md": "07871356090ac9e5f0e6ab1d114060843e6ac989f074076129443c4d5723ce49",
+      "results/grip481-joint/STRATEGY-c451.md": "e5227fc8922cebbb578331f346155c563042f0075aea55d3ec23db8dccf31712",
+      "results/grip481-joint/c451-outcome-amendment.json": "d0f05bc0aad97666e1d4246c12b5230639a240b603b4163c34d91c0fb86cd3cd",
+      "results/grip481-joint/c451-outcome.json": "2504576337002f8ca233bb768e5abe92a024f03702753550fae4c99679014862",
+      "results/grip481-joint/references/ROLE.md": "1f7ad3ca2f23725424c1b6a437c1e20aea7d7030ba0094086f8e519150151d6b",
+      "results/grip481-joint/references/dorsal-grasp-guidance.png": "310598465e6770f7c197ceb8cae35da1af352043b7e744734b506863aa4a3849",
+      "results/grip481-joint/references/palmar-grasp-guidance.png": "47d1ef9b2adc7e1815b8ef708ec2c35f68e78521d4a13513572556e0eca5c961",
+      "results/grip482-views/DIRECTOR482.md": "0082e6a516ffb3d4ef8708023396020dcf447fe12a8a1d8f0cab4ca922e9bbf5",
+      "results/grip482-views/STRATEGY.md": "2f98a6a9ffc3b3a11e60660f72d4615abe9adc2afd4780e01bc4e1042adb28e3",
+      "results/grip490-reference-led/DIRECTOR490.md": "d4e1a52aaaf54b946cd93a1bb87ea4abf0bb65f9170e20aa89f1e226c3a18de0",
+      "results/grip494-native/STRATEGY.md": "d23ec64f9633b585a621ef3596384e26d73fa887b5fefa0315c049a408b3160c",
+      "results/grip494-native/c455/STRATEGY.md": "4f11a460f2cefad4edc812c3ccd98b24caefe6364d048d1ac9e0c66fecddebe4",
+      "results/grip494-native/c458/STRATEGY.md": "26ef59751e52cc9fd5c64ec4ab148b2be6943f93de5a9f8f383b4101650f4b69",
+      "results/grip494-native/c459/STRATEGY.md": "16f8eb6bc1f5c3d9c07f56a0e6305515ef7db174ecf6d3417c59dfd9c7c7b473",
+      "results/grip497-five-cycles/DIRECTOR497.md": "3377ac6f9231f7771b47e55123584e2cf66ac53f5e3d76fb98aadfce5c209dc0",
+      "results/grip498-thumb-index/DIRECTOR498.md": "6fbb4f92fe6f11d7cae3d26dcb7ae18bf71b19d56b5188e9039f95327deb238f",
+      "results/grip499-index-form/DIRECTOR499.md": "df134b4fbb739ff25ce231abdc8be14498cb4ea5e488d83e72e65f6e02c9cd4f",
+      "results/grip500-whole-grip/DIRECTOR500.md": "1e477a6245c288d7bcdb79543d7e0a5bbda748916f752ed2fa728066b339729b",
+      "results/grip501-form-diagnosis/DIRECTOR501_CYCLES.md": "5ea6b9cabf57b933f501026a85e83d80c73074ac048c5dea171c7c7bce223d45",
+      "results/grip502-fist/DIRECTOR502.md": "114eec8502e65757e8ee90bcb3c06d4035016b740678aea3bb5262f89287e515",
+      "results/grip503-axis/DIRECTOR503.md": "600a58f187106875de5dcd186ad7752289d71e77eb2fa444d2587d071b33edac",
+      "results/grip504-surface/DIRECTOR504.md": "16ca8a37001e28940cfcf3a69df37ee87d382d4544e7c5a0ad8e1083c35f61e5",
+      "results/grip505-surface/DIRECTOR505.md": "90cf3f2716b5c4e4c32ff4e457b846392c93f78e5d9d9f773572eb080e199e2f",
+      "results/grip506-wrist-form/references/PROVENANCE.json": "023d2c54ac6451d3dadb5ee983473e3ccd48df3b69b16b760258b3c305de5e1a",
+      "results/grip506-wrist-form/references/living-fist-leunix.jpg": "980fdb59437e3593d429fc6e06678a160511187449c41135d06a884965e6541f",
+      "results/grip519-moving-connection/DIRECTOR519.md": "777b491dae4cbecb5bb2fe4feb0d1d340797d2ba0a5a295423cd812335d2d16f",
+      "results/grip519-moving-connection/STRATEGY.md": "d6a3d22b772664b5494c4c7ecfe6d474f0cfc8cf3cfcf8c8d5a56b5df2ea51b4",
+      "results/grip519-moving-connection/c557/inspect-recipe.json": "eb0609f74e665cffa6aad8d973d3331e17fea75648705712377d4a044db33ff6",
+      "results/grip519-moving-connection/c560/transport-review.json": "809f802864b5f60c84712fdf026392c50c722bb1d146f67c92de3f4ee91cd8b2",
+      "results/grip519-moving-connection/c561/STRATEGY.md": "fb9770e2fc2a3b42adc8586f863836519b992d53621811b546713910ce75d199",
+      "results/grip519-moving-connection/c561/axial-recipe.json": "aec7d968cdcd4888154cdd79368a7967cfd6b627bacf9a583473b2ca202cdc6f",
+      "results/grip519-moving-connection/c561/carry-recipe.json": "d0f7126b6a0867cbefb54f4b6afc06382e5418003ce0846449058da40045c982",
+      "results/grip519-moving-connection/c561/clipA-recipe.json": "49fe12f449a55546906a059dacc2c1645d170005633546afc14037900fb2bd3a",
+      "results/grip519-moving-connection/c561/clipB-recipe.json": "ef701e01b84edf0631832df10316445aca0d0d5a67535e02f22195e70f606523",
+      "results/grip519-moving-connection/c561/dorsal-recipe.json": "45f2f5e12e596af29025232ad1a0a9e34c29f2aa14a473de916ba0ccb9131a52",
+      "results/grip519-moving-connection/c561/endpoint-recipe.json": "c9fab3deda297bf09e1a264242b77d5e93e56019fd092da55839c64f31da483d",
+      "results/grip519-moving-connection/c561/palmar-recipe.json": "e407ca320b8370cb0d51f06e76f73e84cefcec446dc8eb615bee1a30d8255aa1",
+      "results/grip519-moving-connection/c561/whole-recipe.json": "e5f007356dcf2e737a5e5ec0a221a42927aeef5b065ac5e68240d37b34157190",
+      "results/grip520-continuation/CHECKPOINT520.md": "097bfe93ed3a8a50b044e86d6c055cc91cfeaf174854d81c034543b8917bea52",
+      "results/grip520-continuation/DIRECTOR520.md": "9d6472fd48272b3c20705b195aadfd5d5404bc8d6ddb661aefb64b0ad72c69b9",
+      "results/grip520-continuation/INITIAL_IMAGE_OBSERVATIONS.md": "163c1db24ed6403cf64ca27e91f2a0b1001ce887e682f008cb17197d51b31520",
+      "results/grip520-continuation/PROFILE_APPROVAL.json": "a496c69c7a74f9c4cbe73fda7dd1731506bacd37af4c307c5b9e0e49331b4532",
+      "results/grip520-continuation/RENDER_HANDLER_REVIEW.md": "e0922ca61e0cb98b80f21ff0ad335f6fbd906100e6da192608732c0f6f55da49",
+      "results/grip520-continuation/VALID_WINDOW_REVIEW.md": "734168a523077103efc85ca09223c177f024892271b920435fa1d48e393e3c30",
+      "results/grip520-continuation/c562/axial-run.json": "1d8d334c86fd9bdfaf7a9dc8f821a8c582e88586473013184b3ece61564081cb",
+      "results/grip520-continuation/c562/dorsal-run.json": "1a4f55958b28e5e701deaffd0af7fa340df6efa17902a43754897aa1c54c9eba",
+      "results/grip520-continuation/c562/endpoint-run.json": "c42b45e5660d3b93506f89170ba9334a8e3c022c50a9b5e12c48133c1e1e71fc",
+      "results/grip520-continuation/c562/palmar-run.json": "a25bdcfcf4c559d5ab83c1a7630db5606c4ee80eba27c63560cbfb5f2e41d899",
+      "results/grip520-continuation/c562/whole-run.json": "ab11a803c6c8bf309d6cd31c36ccd52199670942106b8b0550e7eac9214f792b",
+      "results/grip520-continuation/c563/ADMISSION_FAILURE.json": "0e90385b767af4ebb1d8d507a05e7f61ece814334ea95a6b49216604b39d1b82",
+      "results/grip520-continuation/c563/STRATEGY.md": "cba562d1f82a42aec2628fe6bb863c42551fcb81dad85f737ee12b9b9757a8b9",
+      "results/grip520-continuation/c563/filmA-recipe.json": "49fe12f449a55546906a059dacc2c1645d170005633546afc14037900fb2bd3a",
+      "results/grip520-continuation/c563/filmB-recipe.json": "ef701e01b84edf0631832df10316445aca0d0d5a67535e02f22195e70f606523",
+      "results/grip520-continuation/c563/reverseA-recipe.json": "45253a2aba22444fdff8f49412d452e6791031bc44bb921d034b857f28e7b28e",
+      "results/grip520-continuation/c563/reverseB-recipe.json": "162db3fd393ef07a65c6ac24fdee327d59d7d8b250d0c57ddb9f8f88a60e9a54",
+      "results/grip520-continuation/c563/reverseEnd-recipe.json": "dd6d75159d3480ccebbb6b2eebb0440cc70ddb23bf11dac9a8d5adf8d20357ab",
+      "results/grip520-continuation/c564/ADMISSION_FAILURE.json": "98b4dd3cb0f29abe31b17f9e9fd1b9f8b85a6652172d17b1d98399e28de857f9",
+      "results/grip520-continuation/c564/save-recipe.json": "7b6d2cc74bf786fad527117d9e944697e68ce9ffdd196da3e7efe551b2f30613",
+      "results/grip520-continuation/c565/PREFLIGHT.json": "132f087e5ff66da5b0b509f69f44dc0ff60e83c392b8062405f0d68c923f312c",
+      "results/grip520-continuation/c566/STRATEGY.md": "5cbcf5a18aed94e6c031a4a36c0e500e0da56a718830f3bc1a15495f04464875",
+      "results/grip520-continuation/c566/axial-recipe.json": "ca918dbdf9ffb810911154e3939f31451a155ee7c84c903a36314ae5603f99c3",
+      "results/grip520-continuation/c566/carry-recipe.json": "f8d8f661d3a3ad8eead2608631fcb8afb2566cd8f4092434d6bfb6e3a221a77a",
+      "results/grip520-continuation/c566/dorsal-recipe.json": "e3dca86cd754bd5e2034eb3c7d649d608baf2622c7dab8f5ee6c61f44a686e5d",
+      "results/grip520-continuation/c566/endpoint-recipe.json": "16f386cb31fa97f4b390287b0f9ccd35d4456a6fa607f22e2b5a0f4a320dfe31",
+      "results/grip520-continuation/c566/filmA-recipe.json": "dd4b08d4971c90208985da4b9003e4f8c742279e70d7171ac7a138e5b0f8f6dc",
+      "results/grip520-continuation/c566/filmB-recipe.json": "ace6714395af63c631f9230d4fa597a42c56a2307d6b368d6449d198bc7af4cd",
+      "results/grip520-continuation/c566/palmar-recipe.json": "2c920d13add69410a9be45e08de6d781403ebcace36f1c8cf9414d04b27d4335",
+      "results/grip520-continuation/c566/reverseA-recipe.json": "3b808783275867e35ef8ab6bad93c9129b9ec937fae88d68468e6273ef5d30a3",
+      "results/grip520-continuation/c566/reverseB-recipe.json": "d942145c11b39609c420897f539fdde97fece379d8eb20b5f1c21be7f372912d",
+      "results/grip520-continuation/c566/reverseEnd-recipe.json": "86ee02062d0310be5b684fa07aef3c7a9e42fd600b745fd82be0b966eac0f4e5",
+      "results/grip520-continuation/c566/tests.log": "508643d207f48ea20d0a7409cc9abacc90e299091c05bc129769c9a3cae7c2fe",
+      "results/grip520-continuation/c566/whole-recipe.json": "a3e0ff00457a5b5a0fd9be6a608b2e35d1b5f3ae9860349f63bb08f40d9be335",
+      "results/grip521-connection-interface/DIRECTOR521.md": "46cd2e754f5de7ea73ef859a035a8d2debdf9d570534854d8a1b2a0a39f5c0c3",
+      "results/grip521-connection-interface/EVALUATED_RIM_REVIEW.md": "f78acbffd2910c2ebaf7328381883c02ff2a08ac28a61642cd18944d0243a758",
+      "results/grip521-connection-interface/HANDLER_REVIEW.md": "d951da918e1f7f4f47e5066d86cda1494d0704872588c722ba04c9c1a416ebd1",
+      "results/grip521-connection-interface/PREJOIN_HANDLER_REVIEW.md": "8bcb79b6c5ee806db619bfd742a9fe004180d6415d04bb570590a64b36fb58b8",
+      "results/grip521-connection-interface/RIM_HANDLER_REVIEW.md": "30e762a9516b4cb0f3faa1aca9300b52a49fc8e0a70827cb8d96ff8ac0ddaeca",
+      "results/grip521-connection-interface/SOURCE_RECONCILIATION.json": "4f7e6c8c661ea3ec236b8f5cd7e9610b0ee9e94edbb54139552e61610024f075",
+      "results/grip521-connection-interface/WELD_HANDLER_REVIEW.md": "4947350719ab2d4fa730a403b0e610271755206e2136346e33f8e14ed045e456",
+      "results/grip521-connection-interface/c567/DIAGNOSIS.md": "28a5ff6ab039607052f9664eeb7697f8f49628153200ea44fbfce10dce30f4f7",
+      "results/grip521-connection-interface/c567/STRATEGY.md": "57631be0a9a5f5d7b53c985f5d5dddca5152be845a63e4dc0e2c6b4530f20606",
+      "results/grip521-connection-interface/c568/STRATEGY.md": "0e80a21ae757b45a12a4f69e5ebc52488e2d148997093f58c6f63260840daa66",
+      "results/grip521-connection-interface/c568/TRIAL_RESULT.md": "0720377a4e15a1daf7bae6347a45d3dd7348b7a558b7ee21c6eb933c9732e771",
+      "results/grip521-connection-interface/c569/MAPPING_FAILURE.md": "c9aeab163488d4c2cfaa8a1258c11ef43e929bf9fa4376c499ac962b7939266a",
+      "results/grip521-connection-interface/c569/STRATEGY.md": "1fafd721c882aeb39fc6f6fb75716b889cab17684bfe9d01a63acda54905b571",
+      "results/grip521-connection-interface/c570/PREDISPATCH_REJECTION.json": "6447294a7630209eeee17dd5b737ef35e4dec9a8245e1c50261619fd92c0c4b5",
+      "results/grip521-connection-interface/c570/STRATEGY.md": "b860861adb84cdb0ed260a6b0248f879b850c9d111b6c20a0db452fe15c95785",
+      "results/grip521-connection-interface/c571/STRATEGY.md": "7541b605df83027e8b3fea92f248bb84c9225defb1d25543385339d4138992be",
+      "results/grip521-connection-interface/evaluated-rim-tests.log": "4aa232f017b504a859e283dd1f31793ebf3501c6a03d21e2b35e2e16fa1354e7",
+      "results/grip521-connection-interface/handler-tests.log": "85d9a99a2d1b587d5e67a42d3f9f2d4d8127d5325335d2bed233e483d2850903",
+      "results/grip521-connection-interface/prejoin-tests.log": "e06d0511afbaaae802ca7a2700e2fb8f39a83fc19c07ba18f52888e5af6fc88b",
+      "results/grip521-connection-interface/rim-tests.log": "d5ed3c015cc23c19346b39a2ca292826aaecd45d476d02407f6c4c45ea687618",
+      "results/grip521-connection-interface/weld-tests.log": "64bc28ff685b8ccca2b5bf32a55fee05b9efdb90a112b88fba000fb0596e540b",
+      "results/head529/ACCEPTANCE529.json": "7a3156131a7e2f4342e504602c20f1cfab6ea8918782528eb346116f45e37466",
+      "results/head529/DIRECTOR529.md": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba",
+      "results/head529/OBSERVATIONS620.md": "73e03633ecc16036c94f0f9f83404b9f32ed93667c63de8ed1747264c04938fa",
+      "results/head529/OBSERVATIONS621.md": "0157caa114831fa4492a3729446f6b50920d16da2a6d3e0f8cf6d7a8960a7d14",
+      "results/head529/OBSERVATIONS622.md": "cf33f650b75a30ceeaac304e36d21c1597e313a161cbf2500a4b55122db91c7a",
+      "results/head529/OBSERVATIONS623.md": "a1f945eb6330e7bcc9418ff1f1c9a5cc5a383ec6a0c57fa2c85c096079d70800",
+      "results/head529/OBSERVATIONS624-EARLY.md": "74088cef21a066018fea0546e16587fed6e65f00e2b34e2062e122dcf802ead7",
+      "results/head529/STRATEGY529.md": "b0258282b86bfa038bc64bd289754b6547ab02ce26b86d62bb4e77f583d1fb36",
+      "results/head529/c620/diagnostic-input.json": "e1d1c10d2096ad57d53f3fd1fb0accde712c291a6f4ac5930a569f068dc876a4",
+      "results/head529/c620/front-recipe.json": "d75f0f517b3c4f074476576fb3f351858cda2561517b5bd5dfee7bf67cd7bcba",
+      "results/head529/c620/head-align.json": "05689836fe4a03b8a129a0b7012c0670ace28597c34a4cce41ee38d72bf38359",
+      "results/head529/c620/matched-recipe.json": "f8ba0937ff2d4a9e109c50e44b9fba0fac121b5851154bc873f4f1c94224f0b4",
+      "results/head529/c620/nihang_head529.py.snapshot": "660852a394f846d4559b1bd83ee2cb2945650343850ff5f03919be4189a5f280",
+      "results/head529/c620/outcome-amendment.json": "a2e8e94fd74975e16dbb7d2307b16de71bca2e3a7f0bd8e60f21c2e28e25b6fc",
+      "results/head529/c620/outcome529.json": "f3a72d37518b7cb8036dbd74afd9fa4889bac3413dd0a2c7d0a72b5f14d4c426",
+      "results/head529/c620/reverse-recipe.json": "db85857b1f1488280640745845cd78566ffd592d20168c93b16a101252eba844",
+      "results/head529/c621/diagnostic-input.json": "2c501a7b14a7c623e6a597cbcb40665d3db5886ec6f27c9fcd2d6ce123068fb1",
+      "results/head529/c621/front-recipe.json": "9093e0f3efce2ba3bfc775e49e113339187316cc4d0aff52e1ba2e4e42cdfa65",
+      "results/head529/c621/head-align.json": "aa585285b0efaab12b592a7cdcb5c0a95c5c2eeb63ba24243b15be3e0459ca24",
+      "results/head529/c621/matched-recipe.json": "9148c78aa13834282abc5325cc343f53cd707c3c70481d291347e9259a1a0b40",
+      "results/head529/c621/nihang_head529.py.snapshot": "3468e798b12941e60d699c73954252d4221426b5488039bf18e88586a36828d2",
+      "results/head529/c621/reverse-recipe.json": "75d8ee5c3c348b896df12a0cfc44ecda4f542f0f3b3fc4aebda6ed4e95a9250d",
+      "results/head529/c622/diagnostic-input.json": "ebfd4b2e188102fb1bed1bc436cf33cc5ad13573c8b7aa441b5b350b36d3be79",
+      "results/head529/c622/front-recipe.json": "d75f0f517b3c4f074476576fb3f351858cda2561517b5bd5dfee7bf67cd7bcba",
+      "results/head529/c622/head-align.json": "05689836fe4a03b8a129a0b7012c0670ace28597c34a4cce41ee38d72bf38359",
+      "results/head529/c622/matched-recipe.json": "f8ba0937ff2d4a9e109c50e44b9fba0fac121b5851154bc873f4f1c94224f0b4",
+      "results/head529/c622/nihang_head529.py.snapshot": "bfa8e43b3009924711a284d3517a3cae04064236d7aaa33ebcae614f22c8b5d8",
+      "results/head529/c622/reverse-recipe.json": "db85857b1f1488280640745845cd78566ffd592d20168c93b16a101252eba844",
+      "results/head529/c623/OFFLINE_PROJECTION_BOUND529.json": "d0c0f9a99cd2ccfbe7ef8fbf183c6ae8b097869215a996785c0998a09b83e9f1",
+      "results/head529/c623/diagnostic-input.json": "21e763da4a62cc233f7fbf1f97a43358f905ebaa95155674f72aa074df840798",
+      "results/head529/c623/front-recipe.json": "d75f0f517b3c4f074476576fb3f351858cda2561517b5bd5dfee7bf67cd7bcba",
+      "results/head529/c623/head-align.json": "05689836fe4a03b8a129a0b7012c0670ace28597c34a4cce41ee38d72bf38359",
+      "results/head529/c623/matched-recipe.json": "f8ba0937ff2d4a9e109c50e44b9fba0fac121b5851154bc873f4f1c94224f0b4",
+      "results/head529/c623/nihang_head529.py.snapshot": "8bd863127cd0595ab6e0db8ee41fed4621a6556a31640c525fa53969c306ab97",
+      "results/head529/c623/reverse-recipe.json": "db85857b1f1488280640745845cd78566ffd592d20168c93b16a101252eba844",
+      "results/head529/c624/EARLY_VISUAL_REVIEW.json": "853220f834c3c1cc05624d1bb42121a5b7c548c42b698e8d28a99d08f40dbd16",
+      "results/head529/c624/dense0-recipe.json": "a647a4e0835885334503bd1361d598501d01415ab4cd2dabfbd3a180f90f0768",
+      "results/head529/c624/dense1-recipe.json": "85c5a1646209ec12e0cbeba522f125153ff217e6eec322301a9129d3da891899",
+      "results/head529/c624/diagnostic-input.json": "32ee415793b680078e1cf997972311c32966c52b0d5361e7feca67d8b1388c21",
+      "results/head529/c624/front-recipe.json": "d75f0f517b3c4f074476576fb3f351858cda2561517b5bd5dfee7bf67cd7bcba",
+      "results/head529/c624/head-align.json": "05689836fe4a03b8a129a0b7012c0670ace28597c34a4cce41ee38d72bf38359",
+      "results/head529/c624/matched-recipe.json": "f8ba0937ff2d4a9e109c50e44b9fba0fac121b5851154bc873f4f1c94224f0b4",
+      "results/head529/c624/portrait0-recipe.json": "6e1ebdc4fdd9284fd2ddab129312b68965de447acf3803f2ad485775c3a21c55",
+      "results/head529/c624/portrait1-recipe.json": "e8fc910f0a6ba34624db4a4a593b1c14e31cc1d4caec1b14082d5a764db7c6a7",
+      "results/head529/c624/portrait2-recipe.json": "5963873389d10ee291afe1230bf4499f56f804e554d7210efaa9abd0aeac1013",
+      "results/head529/c624/portrait3-recipe.json": "f96adbdefb5414ae8d613eeba54ad491ab5780bd29f16166e6aaa80bea21d188",
+      "results/head529/c624/portrait4-recipe.json": "e35218214c20677449e0f46b092a3a455f9da055f12c441393cbd8af1f347e02",
+      "results/head529/c624/revDense0-recipe.json": "ed2ee4137752be476e344106b13209681032a0acf6645fe1dd8af629b3aa5b31",
+      "results/head529/c624/revDense1-recipe.json": "3208dee29b703ec0ee9370c001340645c3784cfb150e390c305f467e4686ca8a",
+      "results/head529/c624/reverse-recipe.json": "db85857b1f1488280640745845cd78566ffd592d20168c93b16a101252eba844",
+      "results/head529/c625/dense0-recipe.json": "a647a4e0835885334503bd1361d598501d01415ab4cd2dabfbd3a180f90f0768",
+      "results/head529/c625/dense1-recipe.json": "85c5a1646209ec12e0cbeba522f125153ff217e6eec322301a9129d3da891899",
+      "results/head529/c625/diagnostic-input.json": "10ebe7dc56ca85af2934a47452501355385b89116b9b982998630412a787b854",
+      "results/head529/c625/front-recipe.json": "d75f0f517b3c4f074476576fb3f351858cda2561517b5bd5dfee7bf67cd7bcba",
+      "results/head529/c625/portrait0-recipe.json": "6e1ebdc4fdd9284fd2ddab129312b68965de447acf3803f2ad485775c3a21c55",
+      "results/head529/c625/portrait1-recipe.json": "e8fc910f0a6ba34624db4a4a593b1c14e31cc1d4caec1b14082d5a764db7c6a7",
+      "results/head529/c625/portrait2-recipe.json": "5963873389d10ee291afe1230bf4499f56f804e554d7210efaa9abd0aeac1013",
+      "results/head529/c625/portrait3-recipe.json": "f96adbdefb5414ae8d613eeba54ad491ab5780bd29f16166e6aaa80bea21d188",
+      "results/head529/c625/portrait4-recipe.json": "e35218214c20677449e0f46b092a3a455f9da055f12c441393cbd8af1f347e02",
+      "results/head529/c625/revDense0-recipe.json": "ed2ee4137752be476e344106b13209681032a0acf6645fe1dd8af629b3aa5b31",
+      "results/head529/c625/revDense1-recipe.json": "3208dee29b703ec0ee9370c001340645c3784cfb150e390c305f467e4686ca8a",
+      "results/head529/c625/source-read.json": "8d2601d781e9a22fbed93347e28aa13b0415ea0d8ddf08ad2aa957ecc7941ea0",
+      "results/horse402/ALLOCATION404_APPROVAL.md": "4a7a5877d562d13b1a2d59dddd23c352d023d89082cf172249274c6771b6d4ec",
+      "results/horse402/STRATEGY.md": "62a80bb62888e94d5e3536a4732d572abc09624153108ada26d781355826c62b",
+      "results/horse409/APPROVAL.md": "66a990ca0476f19d381e72242aedb82828830e41a2aba2c0b6728d04626bf564",
+      "results/horse411/FORWARD_CORRECTIVE_PLAN.md": "834623c65a971227c61a3af2056003858fdbde2579ec9f0a62771ec6aa272edf",
+      "results/horse412/APPROVAL.md": "15426affe030228ac373ba788f531622660a8e1e2ce6b918d0e10604e029524a",
+      "results/horse412/NANO_RECONCILIATION.md": "b7bc274d40d4b192b4b23780beb793f195ac05f973c17c40a8fad420171eddba",
+      "results/horse412/PROGRESS_REVIEW_RULE.md": "b333c9821d3fd54fa49c47d5b29f511bb0f84fe6cd52bfe6c0772d0453408b06",
+      "results/horse416/ADDITIONAL_25.md": "3e66c86510bfa39405d2d1b4d88deb079964725e07cd0c0a4797fbc1b5ad8749",
+      "results/horse416/DIRECTOR_QUOTE.md": "0277d2d1c903b570d8a72f6f28c3cdeda138831bbd907d61d23f1031e184bda3",
+      "results/horse422/final-encoded-review.jpg": "db2f0be8828c702a3bbfe68a9e1b9d4db244b8a339850a4c2956d525b17dd094",
+      "results/nihang-scope-review365/ANALYSIS.md": "34515295a8e2700aca5c0e1dc49bffd60d7f25244ae656d885574e2075eb91f8",
+      "results/nihang427-audit/AUDIT.md": "214acf0373de4c503c1200bb0123942cbb6592806612522dcd9c1506e5b83e10",
+      "results/nihang427-audit/leader-reference-current.jpg": "c85eeae5116e9676f1fcc8b2775da683040b3c713107e4a709a6df2f6bd21b84",
+      "results/nihang428-microplan/MICRO_TASKS.md": "b0b84519977fe343ddc5b0fd364db2aff5d4cee89a4b0d9952a28e09e63ce3f2",
+      "results/nihang429-leader/HANDLER_REVIEW.md": "cf01b772b2bbae3a30f10f3c573e8172667f0dbd15bde5b5798ee4035b1846d1",
+      "results/nihang429-leader/REQUEST.md": "1cfa4039a89ab148fc6893489e341afcd2bfdb12c9fc22975b41ce5211293cc1",
+      "results/nihang429-leader/m3-source-right340.jpg": "551b13540e1f8c795df973cb32605795b488d6bed24d5fcf9e648223f11ba029",
+      "results/nihang431-grip/CONTROL_STRATEGY.md": "56a0473f7e0a9e0e68a01f51a2520bd5253771649530b8e4e11256fb65ceb923",
+      "results/nihang431-grip/DIRECTOR432_BOTH_HANDS.md": "1515d6663600fe64f70a94929c996196779c971ea44a031f250f71a0cac00b7a",
+      "results/nihang431-grip/DIRECTOR433_SPEAR_WRIST.md": "5cce28e8b6d0aa6984ada6c003068c0980d4375e552c58080d853963d69817d3",
+      "results/nihang431-grip/REQUEST.md": "37b5be3bb948ecef244fe77ae91f794a4379ac875c115124d9d3b4f2df672952",
+      "results/nihang431-grip/reference/anatomy-preview.webp": "412f332f6835102775a0fcb6a8240333be113edee904843b8a7640293c8eee56",
+      "results/nihang431-grip/reference/hammer-grip.jpg": "e8134d9ca9d7069c7c5a1846937b749c4f66f207921869ca55d88bda3140c1ab",
+      "results/nihang439-grasp/DIRECTOR.md": "1621f13b96d194193c3d6ccd259b9872811ce7157d2e817068cf68674bc982a3",
+      "results/nihang439-grasp/STRATEGY.md": "ce641fa4b105267948866376143ff330db9fb114db8116d52926ea0788a80691",
+      "results/nihang440-grip/DIRECTOR.md": "7416c7512566d835f6c998743386ac7e1d8be5bf4265ef6c45bc0a77070bbf04",
+      "results/nihang441-rein/DIRECTOR.md": "2ab0c59b46f1e27aade320f0551ce4dd4e651e5810d522db12db148c4dfd09f0",
+      "results/nihang454-native-resume/DIRECTOR.md": "b2971f847b56a90110d395088a0424e2a9072e523f90334b74529bb6c0d65eb5",
+      "results/nihang455-spear-arm/DIRECTOR.md": "b757b11ef51778083e72cfce5151b69bbcb07a1d4b9bd28dd448a6a80eb9cda6",
+      "results/nihang455-spear-arm/references/reference-17.0.jpg": "53e98b4565dc14445c8d0158d100a5470a0579fcbd784a649c1d31c2592dd599",
+      "results/nihang455-spear-arm/references/reference-18.3.jpg": "45f260e70e98144289e1a4c560d493ddd6d48f860baa1c011d59835f92d56756",
+      "results/nihang457-articulation/DIRECTOR.md": "493213e9ecc53344f5f615b49b6f4a00b8afb5ccfd2e43b46cdcf1e4efa9e1e1",
+      "results/nihang460-arm-review-failure/AUDIT.md": "70582f05f7237dc5283d665af4d363ed3130f2f4d8ee0d4a19b29230b961b588",
+      "results/pose526-reference-staging/LAYOUT_READBACK.json": "b3353974b0b72aef74aaf6aacb79d6c04365be9cdc5e4f05c2f060ccef85296b",
+      "results/rein467-start-reach/DIRECTOR.md": "03bea4ea603d8e914fe9e334f4f3456e0f7ace84e5280ca7cdfae94a1f137a64",
+      "results/rein467-start-reach/STRATEGY.md": "1a25a838a6a995fb6a290d46b55853c9705b698bc7d70289a0941e6d1aa58e8e",
+      "results/review492-astra-screen/DIRECTOR494.md": "8fa72c861a2423ce6c446a0d9b08c52f8cd285e73c34c1cda6c212c3476c3b75",
+      "results/review492-astra-screen/REPORT.md": "45c639fd3b6ec880d243886879ffced89b177afff79de2834f390c4ecef8f516",
+      "results/review509-reference-audit/ACCEPTANCE.json": "638c3738075e053cffa75809b6c7fbec69a034e0ea605127ae85e7a185d1fcaa",
+      "results/shot423/CONTINUITY_PROPOSAL.md": "1f104bd3034860efc73c360d4ae46874ab868eb6bee7308d6953a4095e30c2d8",
+      "results/shot423/REARING_APPROVAL.json": "d58044dc54d2ffa986dbad361595df01727c406699a8588886e8dd41f2fb442b",
+      "results/shot423/approach-reverse.jpg": "744b6be5a7c13751c15754e94b6e1b4497cf63a0186751f593581aa0f34158fc",
+      "results/shot424/APPROVAL.md": "fde691d13e8da7b6a97439024e1ed06b5761936100cb22c7cd980a4405207eb9",
+      "results/shot424/HANDLER_REVIEW.md": "f859d34affea2f4798e89ee467f5186f5bedfe81d560917a152f99aa036aae47",
+      "results/shot425/HANDLER_REVIEW.md": "7e19ce17534b94168715ae6967e847d98614bb48a5c579ad043599683a7a76a3",
+      "results/shot425/REQUEST.md": "452c09a866a35de8a4359ae4eb06c78533d71af2206204c1cad946766108b371",
+      "results/sikh331/PROOF_AUDIT.md": "24ed70645393f90aeca5898ca917b88aa6ffa129b3d232d687cadbd06fccbc4f",
+      "results/sikh335/STRATEGY.md": "41500855f0ff4c10b905a6cb280e4b6e99a7248b2a9962761d9a8fc97fffae11",
+      "results/sikh335/cast-inspect/FINDINGS.md": "e1231175c431e42bce75208ebbd2efeb752bb79da87de8766877d9b1fddbb637",
+      "results/sikh348/NEXT_PROOF.md": "a5e97945f85c295ca013943298ff8d894f47aca4414fc53422f7fde81e510b09",
+      "results/sikh351/GROUNDING_RECONCILIATION.md": "1a627d2f65cc418599919ef84c46fca204211875c91588a0dea4b64d8dd11808",
+      "results/sikh352/LEARNINGS.md": "4e5f387b0c67eb586667c97117253caeff7ad939e5ebbd906d1b0f31930c8992",
+      "results/sikh352/STRATEGY.md": "4e1fc267f76700cf56afd3d880bd09ba8d67cdbbe8a8bc6507a2aa5cd4e0f6d6",
+      "results/sikh353/LEARNINGS.md": "68bfb72e32f682c8258fc920c726fb1f66afa9a9e48d33228b9ed25df771d981",
+      "results/sikh353/STRATEGY.md": "187c6b3fad90a80aab289a577ff6ad21449169925c5974bda04ff1ff2fa52389",
+      "results/sikh354/LEARNINGS.md": "e7aa493fdc4e008e780b8432784833937ae0203796281594969c22f1d81ccc14",
+      "results/sikh354/RETRO_AUDIT.md": "c8f36cf66031c06595e513f83a2f5334f562ad45dfbf3c950fc0eaff382f6048",
+      "results/sikh354/STRATEGY.md": "9bd5eba5733dc751e64e5e957aaae3172972573cb4c1a5169c4b80cf762f5ebe",
+      "results/sikh357/LEARNINGS.md": "9cc3c8a150783b40ed9c22871cd676edf9ba6aac8c4be7b61b2e1fff005d9b16",
+      "results/sikh357/STRATEGY.md": "e45b13dd1dff6b40aee2cd8bfaec9bc0dae544c8989df3ef09c1cfc9033ca95a",
+      "results/sikh358/LEARNINGS.md": "ca64171302fb0d5ffb7ef26d68d918e53482145266ff0a4ae7312961cf6ae337",
+      "results/sikh358/STRATEGY.md": "a013e8fe13b53d414cd288f5f9ea9f8a36b64fb459ae45402ff60fcc05146f42",
+      "results/sikh361/LEARNINGS.md": "b44c612c5413a8b45bb50dedbbb865ffd133e6ca5866d81810ce20b96e084a5e",
+      "results/sikh361/STRATEGY.md": "8f07bd01891e82b8f4d2ea0e8ac858b342e9df117f0764310333bb92dadb6bbd",
+      "results/sikh362/STRATEGY.md": "bce8b55cb00a1fc0870788699968d83e3d9297014a8c4c83844a2fd2f2fab7c4",
+      "results/sikh363/APPEARANCE111_REVIEW.md": "c5025263cc5a3abb5935e49835c320c1d9765f25d0d98739cf81ed3d0695a13d",
+      "results/sikh363/CAUSAL_AUDIT.md": "5d163f96fa6ba91fb2688bfd07123a6200b4e3d26fd20b84ec8195e0b2065137",
+      "results/sikh363/CLOTH117_RESULT.md": "32c275204f3c3fb4a27ff1459fb86323873dbc0be46a6b5287339bbbd3e1f2b9",
+      "results/sikh363/LEARNINGS.md": "23fb25c8f1155a66d0758f12a6d340b2731ae64d9af949df22f856894c6da29d",
+      "results/sikh363/REQUEST.md": "f33be4d8e362a6bec2976ce415152cefe1867769254031129d25220a0a3ebe44",
+      "results/sikh363/STRATEGY.md": "403b263174b2fa1ae58b2c737c76fd26278e35ac27c5ae9173925cf003bc1099",
+      "results/sikh373/LEARNINGS.md": "4d7d8b7b41a40df4be54606e27859606b070885a8ba8e5051e539eab81bb1024",
+      "results/sikh374/LEARNINGS.md": "6718913150021e89a67921f16ec13ef5d88a0a61be274e32804f63cb65a42d32",
+      "results/sikh374/REQUEST.md": "df815d77f02ae5160902ddd7d96c6af8a8a5b29420d9b11dbec5f6aaaf2dc29f",
+      "results/sikh374/STRATEGY.md": "27408c6d82a131337edf63c3a2421288f485e1c6f122cd45944226d4b2f94f20",
+      "results/sikh375/LEARNINGS.md": "635ae0d057e066fa1fe1eee3ec0a839929c07e7851e767011a004178bec90cc9",
+      "results/sikh375/REQUEST.md": "280e525c13c9fe5f967b7bde0357db8489de307fe4ffb6d18d4df1a29b6fecbe",
+      "results/sikh376/REQUEST.md": "36589e3284f3437bc8b60ef08c633d09932c810a7639877a66176d29613b901a",
+      "results/sikh379/REFERENCE_QUALIFICATION.md": "1d8c810772130d16219b41a374aa6b96563ae1da3b83bc524fc9c4d6eefa7c71",
+      "results/sikh379/REQUEST.md": "757c5a9be0df5b65f7db272f1cc1c319ce88fc722dd86a1c45e1d5cd86b1f34d",
+      "results/sikh380/SWITCH.md": "9d9c9a6eee1c0daa6c129e45d88d01b7fe7404b1d60ae31fea96e1c5cddcbcc5",
+      "results/sikh381/REFERENCE_SUPPLEMENT.md": "8c29f64b8c51d48cbe8e46c110f1d5aa5b306b970b795791eb767b90c05ddc6e",
+      "results/sikh381/REQUEST.md": "f35120a67696cb58de8b5d9744c8ef81ab54610ee97cdd53eb76bd681502c24f",
+      "results/sikh381/RETROSPECTIVE381.md": "4da9df31eb3b812af4fed15e6be9e922f4c339c063b4cdb866478e57ab48e5e1",
+      "results/sikh383/REQUEST.md": "e4826614b6c56157b8c29797666caa779b7bc116e6833c15ba3c12e4672c9648",
+      "results/sikh383/STRATEGY.md": "f9a38ceb222ae78af30d8ebd74b31169b227c6e3e0ba4cb962c35c25087b86c6",
+      "results/sikh384/REFERENCE_QUALIFICATION.md": "d4626265ba7f7e9e2db7ee51f07d08923167ce74acf30ca0da293709f5e216af",
+      "results/sikh384/REQUEST.md": "951a996161a98bebb5ca22a27aef7b7b4e8fac8583c01987ea4b46a710376e6c",
+      "results/sikh384/STRATEGY.md": "22fa4e72a493c13a8a237e95863440d2e50cedfcb4576ec1c9d6e51ff8e4b387",
+      "results/sikh385/AUDIT.md": "1e461c579377938c70d1e7084aee1de1e735629663e6fe8415222038be9cb31b",
+      "results/sikh386/CONTINUATION226.md": "33bb2114e905826f811957a0322b20b4824c12ff9f9f517e0dfcfe823073fe71",
+      "results/sikh386/REQUEST.md": "c32fce9c5fb2505bf960695550593094db40de370f7f0075d848ad70014a2f87",
+      "results/sikh386/STRATEGY.md": "3df0e2a6cb6074135f3cfe740a301cd015140cfbbcf83f3100c02abca40d3187",
+      "results/sikh387/REQUEST.md": "4b89d7c31e3835ae72c7b3e19ae4ab939a2f9c79f43cd3b4009b94d67422fbfc",
+      "results/sikh390/REQUEST.md": "860256aaf294039218a6a5268687bcb2dbfb7d271fddf0bfccf52b7e9c9e4424",
+      "results/sikh390/STRATEGY.md": "6147555c124ede19e689cce4a9dcb41b4e97a7221b3e286d0d74cfba8bdf0528",
+      "results/spear468-reference-opening/CURRENT.md": "c5e7eebc65184484b2755daf0ebe5c9d482c03f7f16a96fad6980fffee99d8f1",
+      "results/spear469-opening-fix/DIRECTOR.md": "2d4cf86219f2294c09bca328f7bc665d90ecf21476901ee64d73ee016b6c2588",
+      "results/spear469-opening-fix/STRATEGY.md": "f4561b8150df5458514362be82379e7bda2a31195bead376b5ab7d167b1efe51",
+      "results/spear469-opening-fix/STRATEGY_B.md": "0985fc8635f268c8de7a817fb358d674a3bcf5a49b1fcdbfd8c502c361ee3cb6",
+      "results/spear470-continuation/DIRECTOR.md": "e253a431b70970e17a3c4dba99bd68144f40d1e6e793d91f848f62ae8c264706",
+      "results/spear471-side-drop/DIRECTOR.md": "3487619c9d93a702b2959d25207dbae5ca24cf5f30c8e1f6d963e0dd2a3d364a",
+      "results/spear471-side-drop/STARTUP_APPROVAL473.md": "6c7fae2559277eb079a589f551058d6937f981ce25363d70068827f32d799461",
+      "results/spear471-side-drop/STRATEGY.md": "3697d7c0c8830a720fbb6a43f7e5a0e0fc83110a6fa7af659e004fa3e13c998c",
+      "results/spear471-side-drop/TIMING472.md": "e13272c6648fccd737d31030ab688591e9bad04632fe47e7e4f8f11f00f37141",
+      "results/spear478-micro/AUTHORITY.md": "12f957cd1924ab0b5e045831743162a977c0ef4ac5c91dab7b72cc1cb36bf210",
+      "results/spear478-micro/STRATEGY.md": "20fb4653e34519947e5495607be1f2e7ab397bb87e3f3347734b47101a03d30e",
+      "results/spear478-micro/STRATEGY480.md": "5d5b225c1f111061c31213cdde335a425bcf8a508e2dfa5c8cf66de500085dee",
+      "results/spear478-micro/STRATEGY481.md": "b4f7dd441041bd7c9af186de487b79473a50a8b5f5a8182eda0bf41dbc639727",
+      "results/spear478-micro/STRATEGY482.md": "3f9ab8b722ccb3783f409d77be159179f111759a40aa719e249307140ca183d2",
+      "results/spear478-micro/STRATEGY483.md": "6cc4eb3ddff6b08f1be9c05574e130061a65139e0fc83deb7a79e7bcbe3a9247",
+      "results/spear478-micro/STRATEGY484.md": "43d0967efce7ff4aeaa10c25a3e0bfa55e98123344bbb1032fa764aef8e14a98",
+      "results/spear478-micro/STRATEGY485.md": "27c384e2e44fa52740aafaa18a5e0a1d1a1a0b1a4e4e07e0908d69e86a6b4a13",
+      "results/spear478-micro/STRATEGY486.md": "ca2f5bfccdfa25642d7f6f0a9dd33a17e217790474a40a75cd55702701300782",
+      "results/spear478-micro/STRATEGY487.md": "6af85174212030e3ede989fc125e33e5b7f30b60f6d3004e64119dbddc60077d",
+      "results/staging527/597-INTERNAL-OBSERVATIONS.md": "a4bd3bd4f4f36c1d5917ab0ed47e0bb32623763a43cce722f5f50eb4e937fe69",
+      "results/staging527/598-INTERNAL-OBSERVATIONS.md": "2e1949a8617499803fe83255a78c69f5c5790f8dc0adf9b5b9e4b8476f4f48bb",
+      "results/staging527/599-INTERNAL-OBSERVATIONS.md": "cfb63608be625c6fa873f194a3ae6d9a6dbee9fb8ac31c885928da56512af8ce",
+      "results/staging527/600-INTERNAL-OBSERVATIONS.md": "aa3d8bae1f0f8863585cdf15f05b74742a0897edb6f62c697cd465e06fe2e67d",
+      "results/staging527/BODY_CHECKPOINT592.json": "65918f6afdd61d99ebedddd1f6f326f1e822bb8d7c986a7f37531ed4dbf42a84",
+      "results/staging527/BOUNDARIES597.jpg": "590d96edd2c17643c46dcb490cb388852fec701cde487ebf7d2bd526572f6ccc",
+      "results/staging527/CAP_PROFILE.json": "50ec57461f5910d0f02dddde308879e7449dd7bf32047f34142304c23ea52589",
+      "results/staging527/CORRECTION_REGISTRATION593.json": "8a2628d772a9d4d58dea186d7b65b3d15488ddb84e19c2eab46732d42edc19f8",
+      "results/staging527/DIRECTOR527.md": "6ea76768ae2314cdfc10e0e8945fe3194fb339d90bcba1d429f40f526ab2bd7d",
+      "results/staging527/PHASE599.json": "3e76a350e6d598cb2d5396606ac9f562c12a2e7812dc4d1ebe43b6ead888ff3b",
+      "results/staging527/STRATEGY.md": "ac04273671ce8e23b5cb23514d5ae5deeabcd510abcbd4092afc55c062b5c390",
+      "results/staging527/STRATEGY590.md": "dc63c5304a88080c223b53f558e6e8f7867293b7f64e7048296dd2378b85472d",
+      "results/staging527/STRATEGY591.md": "e3e2a643f897b156ac9b1a8f62e3e02973f4f731432c987bef233a18153d7634",
+      "results/staging527/STRATEGY592.md": "8c75d5b48dec9997b1196f54977dab77ecb55abd649657a7a8d2d6dc2f519771",
+      "results/staging527/STRATEGY593.md": "09b0c9ff6da42151f4ff3558445c6ae75d4fc62397b067dec33a60a6ca106618",
+      "results/staging527/STRATEGY594.md": "2aec4d70d87b6cba9fab347dad82ac9db7e19cdf2bd92664a71e7dadb1149394",
+      "results/staging527/STRATEGY595.md": "60e8389c0910aabdf898468847b8bfa61f37d5a314129dd1dea7be36470c44d5",
+      "results/staging527/STRATEGY598.md": "d9833e24082a0735550e442d407be3fb15d645068cb792e293a3a656387c9122",
+      "results/staging527/STRATEGY599.md": "d67a691911f9964b00e1c3cba5238ef31e1b38ec6627b9e621fa8bd76773c795",
+      "results/staging527/STRATEGY600.md": "01e2d53f4a82302647e192c89170364dddcdb704a622d8524784c6e14e1f734c",
+      "results/staging527/STRATEGY601.md": "838e29395f6cc5407f6cca32454d65f226f9d2c7f93580cfe4918f756169d92f",
+      "results/staging527/axial-recipe599.json": "ca918dbdf9ffb810911154e3939f31451a155ee7c84c903a36314ae5603f99c3",
+      "results/staging527/context-recipe590.json": "39cd7fd208795a9706bee43fea3fb63285c64c400b2238669b087e587c2620e2",
+      "results/staging527/context-recipe591.json": "39cd7fd208795a9706bee43fea3fb63285c64c400b2238669b087e587c2620e2",
+      "results/staging527/context-recipe592.json": "39cd7fd208795a9706bee43fea3fb63285c64c400b2238669b087e587c2620e2",
+      "results/staging527/context-recipe593.json": "39cd7fd208795a9706bee43fea3fb63285c64c400b2238669b087e587c2620e2",
+      "results/staging527/context-recipe594.json": "39cd7fd208795a9706bee43fea3fb63285c64c400b2238669b087e587c2620e2",
+      "results/staging527/context-recipe595.json": "39cd7fd208795a9706bee43fea3fb63285c64c400b2238669b087e587c2620e2",
+      "results/staging527/context-recipe598.json": "39cd7fd208795a9706bee43fea3fb63285c64c400b2238669b087e587c2620e2",
+      "results/staging527/denseA-recipe599.json": "a647a4e0835885334503bd1361d598501d01415ab4cd2dabfbd3a180f90f0768",
+      "results/staging527/denseA-recipe601.json": "a647a4e0835885334503bd1361d598501d01415ab4cd2dabfbd3a180f90f0768",
+      "results/staging527/denseB-recipe599.json": "85c5a1646209ec12e0cbeba522f125153ff217e6eec322301a9129d3da891899",
+      "results/staging527/denseB-recipe601.json": "85c5a1646209ec12e0cbeba522f125153ff217e6eec322301a9129d3da891899",
+      "results/staging527/dorsal-recipe595.json": "ccf60f17b8e0182e23fb66fab265a78493e94d34eed1249475e76d5f447cf51a",
+      "results/staging527/dorsal-recipe598.json": "9a1bae55e09330af68cd549e73f464f4fbcea69bafc0eb401fa2a23d76f36b27",
+      "results/staging527/dorsal-recipe599.json": "d2bf47a63be8ec68ee97477a37d3d71f8bd5690c22f182452a9d5fe0a074b6c2",
+      "results/staging527/dorsal-recipe600.json": "9a1bae55e09330af68cd549e73f464f4fbcea69bafc0eb401fa2a23d76f36b27",
+      "results/staging527/film-recipe590.json": "d905b4a8bf46f1d6c29dde445d41561d9a31788ca44af112dc0f6c393ddd4832",
+      "results/staging527/film-recipe591.json": "a1c621087a53324c71ee5bd87f537b981e78c1eb3f7f2f16dff0b40707f1b6d2",
+      "results/staging527/film-recipe592.json": "a1c621087a53324c71ee5bd87f537b981e78c1eb3f7f2f16dff0b40707f1b6d2",
+      "results/staging527/film-recipe593.json": "a1c621087a53324c71ee5bd87f537b981e78c1eb3f7f2f16dff0b40707f1b6d2",
+      "results/staging527/film-recipe594.json": "a1c621087a53324c71ee5bd87f537b981e78c1eb3f7f2f16dff0b40707f1b6d2",
+      "results/staging527/film-recipe595.json": "a1c621087a53324c71ee5bd87f537b981e78c1eb3f7f2f16dff0b40707f1b6d2",
+      "results/staging527/film-recipe598.json": "fb657f58d97a2852e23e61aec474ff3e763b61031d55d5aa6277bfee3cba6990",
+      "results/staging527/film-recipe600.json": "0a9c987b4ddd3e119dddc21f552fa127bd9bea28b4815a304bb73d5031b67fef",
+      "results/staging527/handles0-recipe599.json": "195904870dfb60b281b51334037906e4c2ca9e2647ca1e7ba9161d0cf3ccf949",
+      "results/staging527/handles0-recipe601.json": "195904870dfb60b281b51334037906e4c2ca9e2647ca1e7ba9161d0cf3ccf949",
+      "results/staging527/handles1-recipe599.json": "8ed5109134e4e92a8c581b36627fa54dfb182237b2cdf806de9a01da0b924daa",
+      "results/staging527/handles1-recipe601.json": "8ed5109134e4e92a8c581b36627fa54dfb182237b2cdf806de9a01da0b924daa",
+      "results/staging527/handles2-recipe599.json": "99d26b8db8916fb8a01b5c3eb51dcb2f11a503c2f98687abbe2e841e57c0250a",
+      "results/staging527/handles2-recipe601.json": "99d26b8db8916fb8a01b5c3eb51dcb2f11a503c2f98687abbe2e841e57c0250a",
+      "results/staging527/handles3-recipe599.json": "71bd70b56e57d3cc034a2d3dd0337eaa7e2ed6bb9d9084296383eaee94b35fc4",
+      "results/staging527/handles3-recipe601.json": "71bd70b56e57d3cc034a2d3dd0337eaa7e2ed6bb9d9084296383eaee94b35fc4",
+      "results/staging527/handles4-recipe599.json": "aa0722ad328a71b275edd096b9971da3e1b3b91606dddd27637f0fd7830d94af",
+      "results/staging527/handles4-recipe601.json": "aa0722ad328a71b275edd096b9971da3e1b3b91606dddd27637f0fd7830d94af",
+      "results/staging527/handlesReference-recipe599.json": "e12d083bc8a2e608e34c5978ce5bf2a8e821eac66d16965eb38c42968de00172",
+      "results/staging527/handlesReference-recipe601.json": "e12d083bc8a2e608e34c5978ce5bf2a8e821eac66d16965eb38c42968de00172",
+      "results/staging527/inspectStage-recipe589.json": "9b90b2c90bc202a99f737946934e94ac97b08726e9de0bff7aaed2e87c3a1896",
+      "results/staging527/knowledge-task589.json": "5933335e7b083b7a650a7245deca940dcc2f1cf2ebc8c576445646a3f0e68ca7",
+      "results/staging527/knowledge-task590.json": "71aad278a2d25963c6afae368e441fa1cc121ce160ca64b8af77994d269ca4d4",
+      "results/staging527/knowledge-task591.json": "21fb3aa7260f0d929d2dcf15a9dee71c6f8f371a4208eda994477ca80636ce84",
+      "results/staging527/knowledge-task592.json": "fe736e33a7cc6ae0c74cf1ccafd87aea83768707a46c019d1d8b7fbd91acca1c",
+      "results/staging527/knowledge-task593.json": "5fdd0974de99c4fa09ea89ebbe74018e5dc79305195ae0f1eb1a55e1991cf842",
+      "results/staging527/knowledge-task594.json": "63e00fa6febfa4fae659533082edea8349dabcb03712ffd1a56a7016f03bfa23",
+      "results/staging527/knowledge-task595.json": "1bb615b05b6e15330f3922ea5a29663b2e9e808f438f0dc1209cf4cebeae4e8b",
+      "results/staging527/knowledge-task598.json": "0e4f0295a2693fc0dc24c7600d8fa9ec0477949d436b485af931288cc75a58b4",
+      "results/staging527/knowledge-task599.json": "62f4dbc1e85c5973de0271ed0fd00af381fd8e6924a58486c07be22e6261ca15",
+      "results/staging527/knowledge-task600.json": "d64f603315e18930269912ce626d56847db76bb3926f5a691bbef42aaa36a618",
+      "results/staging527/knowledge-task601.json": "f4fb01a8d06fc5b0b02a73019a285476d6f71571f7485cc0868cb4d8cee176f6",
+      "results/staging527/matched-recipe590.json": "34168ef10d7ba46ab8dbf0ccdd6c2fbc441152a78317b54724f3829c24d47aa4",
+      "results/staging527/matched-recipe591.json": "f5c4550d2f50e6c56865ddc7d15b968c6dbafa337df93c798de36996f676db0c",
+      "results/staging527/matched-recipe592.json": "f5c4550d2f50e6c56865ddc7d15b968c6dbafa337df93c798de36996f676db0c",
+      "results/staging527/matched-recipe593.json": "f5c4550d2f50e6c56865ddc7d15b968c6dbafa337df93c798de36996f676db0c",
+      "results/staging527/matched-recipe594.json": "f5c4550d2f50e6c56865ddc7d15b968c6dbafa337df93c798de36996f676db0c",
+      "results/staging527/matched-recipe595.json": "f5c4550d2f50e6c56865ddc7d15b968c6dbafa337df93c798de36996f676db0c",
+      "results/staging527/matched-recipe598.json": "b772d746245b90ca8cb29fbccc6d271fbe50a13e414baa9ed6f1ad65568521c1",
+      "results/staging527/matched-recipe600.json": "4b860d7d9172bb3482220892e43cb7b9b5c80b8225f28f61be69c7d00692bb0e",
+      "results/staging527/medium-recipe599.json": "d16fdc6ab327a57c7a10b8c877396010f21bc430b43b1f17e0f98c94b21aeb39",
+      "results/staging527/outcome589-amendment.json": "cd056d1c5400e4ac25efa8f34932d68925ab43d9975769e8cd8d19a9895153db",
+      "results/staging527/outcome589.json": "61eb44f30fcb0fce4ba8e6b5750e485d2563a984d614e3014c0ee91c0aa42737",
+      "results/staging527/outcome599-amendment.json": "f7f35aadcd046a5a6be27eaf54697a3f4eafceaa5d5b9fc22799db482db46d92",
+      "results/staging527/outcome599.json": "4b688b56742097426e952387a0021a30a3afb68ff487048315a9a72e7f3353f5",
+      "results/staging527/outcome600-amendment.json": "f8ec5596f6f990a5dc19e88380c0ec72fba4e57c9e5715c725438d143e862378",
+      "results/staging527/outcome600.json": "2a2bf3f3e58343b58ab612fb5442c8a191e10d710ac9711885fbabd4615ab126",
+      "results/staging527/palm-recipe590.json": "a6fb9c255e2a9564f95c500199bd01623f7717a4e93bac9d2ca8e57e9b4af503",
+      "results/staging527/palm-recipe591.json": "a6fb9c255e2a9564f95c500199bd01623f7717a4e93bac9d2ca8e57e9b4af503",
+      "results/staging527/palm-recipe592.json": "a6fb9c255e2a9564f95c500199bd01623f7717a4e93bac9d2ca8e57e9b4af503",
+      "results/staging527/palm-recipe593.json": "a6fb9c255e2a9564f95c500199bd01623f7717a4e93bac9d2ca8e57e9b4af503",
+      "results/staging527/palm-recipe594.json": "a6fb9c255e2a9564f95c500199bd01623f7717a4e93bac9d2ca8e57e9b4af503",
+      "results/staging527/palm-recipe595.json": "6849ecac6371168b969096dafc058908ed40f99f4df4a07504c23a69c2d42fab",
+      "results/staging527/palm-recipe598.json": "7d304a08f290b1643a62932d27a4fb4a77fafe0f3cda91cad7b513880056e266",
+      "results/staging527/palm-recipe599.json": "e8eff3a24d071597c015a965909f5fcc8c7e155ffc936e88e4ae6d2cfafe303e",
+      "results/staging527/palm-recipe600.json": "7d304a08f290b1643a62932d27a4fb4a77fafe0f3cda91cad7b513880056e266",
+      "results/staging527/reverse-recipe590.json": "c02aee22af5b4bfafdd2f353328d9ae5911d68195348a888076d9228339716e1",
+      "results/staging527/reverse-recipe591.json": "076e2b7adcb94a09940a08ef8c5d10ad73c99e7fc218d9d004b9c3701d5f62f6",
+      "results/staging527/reverse-recipe592.json": "076e2b7adcb94a09940a08ef8c5d10ad73c99e7fc218d9d004b9c3701d5f62f6",
+      "results/staging527/reverse-recipe593.json": "076e2b7adcb94a09940a08ef8c5d10ad73c99e7fc218d9d004b9c3701d5f62f6",
+      "results/staging527/reverse-recipe594.json": "076e2b7adcb94a09940a08ef8c5d10ad73c99e7fc218d9d004b9c3701d5f62f6",
+      "results/staging527/reverse-recipe595.json": "076e2b7adcb94a09940a08ef8c5d10ad73c99e7fc218d9d004b9c3701d5f62f6",
+      "results/staging527/reverse-recipe598.json": "64adf3aa82dca5e761b0baaf5f4800c8c6637d9aeb8982ff027d2b8e843cdbb2",
+      "results/staging527/reverse-recipe600.json": "75d8ee5c3c348b896df12a0cfc44ecda4f542f0f3b3fc4aebda6ed4e95a9250d",
+      "results/staging527/reverseA-recipe599.json": "ed2ee4137752be476e344106b13209681032a0acf6645fe1dd8af629b3aa5b31",
+      "results/staging527/reverseA-recipe601.json": "ed2ee4137752be476e344106b13209681032a0acf6645fe1dd8af629b3aa5b31",
+      "results/staging527/reverseB-recipe599.json": "3208dee29b703ec0ee9370c001340645c3784cfb150e390c305f467e4686ca8a",
+      "results/staging527/reverseB-recipe601.json": "3208dee29b703ec0ee9370c001340645c3784cfb150e390c305f467e4686ca8a",
+      "results/staging527/source-recipe599.json": "8d2601d781e9a22fbed93347e28aa13b0415ea0d8ddf08ad2aa957ecc7941ea0",
+      "results/staging527/source-recipe601.json": "8d2601d781e9a22fbed93347e28aa13b0415ea0d8ddf08ad2aa957ecc7941ea0",
+      "results/staging527/stageBody-recipe590.json": "eeafda68743b27cb3afb2f77859f0cb98176afaa57606860d73109c0c50d742d",
+      "results/staging527/stageBody-recipe591.json": "eeafda68743b27cb3afb2f77859f0cb98176afaa57606860d73109c0c50d742d",
+      "results/staging527/stageBody-recipe592.json": "f242ebd010335b763dc3299b21aa5720902bec02b8a72dcb3f875dc895f0ebc9",
+      "results/staging527/stageBody-recipe593.json": "2057d66949f334d3a860ad5632c40cfd9a1d415d030f3bac335b17eb0cc4a423",
+      "results/staging527/stageBody-recipe594.json": "2057d66949f334d3a860ad5632c40cfd9a1d415d030f3bac335b17eb0cc4a423",
+      "results/staging527/stageBody-recipe595.json": "2057d66949f334d3a860ad5632c40cfd9a1d415d030f3bac335b17eb0cc4a423",
+      "results/staging527/stageBody-recipe598.json": "937f1d3496ee4318882d5c9bf684b6f898e048ac3d95e11a699d7a03bc6f118a",
+      "results/staging527/stageBody-recipe600.json": "30a7245ef3504ddcb5b9ce5f91456d2e59f71d44e9bd46e77d3b17d3648da44d",
+      "results/standing528/DIRECTOR528.md": "1c9b7085b35e825fc426c5c6c820eeac0923c0d1c64ed2aa3c4bcc9096b0eff4",
+      "results/standing528/IMPLEMENTATION_REVIEW.md": "3fb30acef7d8559679f19702059a3d748dd8503a07bc2eee288f590132bf2795",
+      "results/tail426/DIRECTOR_FOLLOWUP.md": "e806da09860192056aec5854b2800b0669bb0b9c1d016b73809cef35d181e64d",
+      "results/tail426/HANDLER_REVIEW.md": "d555469ac4954e90ba6a2f709bc3133f58014190033a21b77a2d77d6a0e0d8ec",
+      "results/tail426/REQUEST.md": "fc6f5cbcf2fe83955f7b9068d557c8bf81f1cb3a556a69ded012f04b323258b9",
+      "results/tail426/REUSE_DIAGNOSIS.md": "b7a7637437ba414b03a932b36172ec90cd364fffc12cfc10bd89db9f1a681f2e",
+      "results/tail430-approval/REQUEST.md": "3075f8a3c8e61c6b25a907a0d0e2772a25ac985c639967ecc2e7502d198eeb07",
+      "results/workflow330/NIHANG_PROSPECTIVE_BRIEF.md": "ec6570f24081644d996c6b12d602d10a229f28257c4d18e8c9b67f7cb28b0878",
+      "results/workflow438-recovery/DIRECTOR.md": "cc0a111aa0c40df736ccbeb9e753138254e8d54c1157216461768e798bdd0242",
+      "results/workflow438-recovery/FORWARD_LEARNINGS.md": "7e7d73a27d06fbb9497ad697cdd306ed5f0992f757e6a1fa08994e7738449934",
+      "results/workflow463-outcome-review/ANTICIPATION_GAP398.md": "83e823bd728fdf0c0fde4288724d07915845ef660a2869b292b4749892f4fc96",
+      "results/workflow463-outcome-review/DIRECTOR.md": "0e4e9f057fbf5fc0799d2e0eaa48967cd0a92fba1ae7674628aafc0101e22306",
+      "results/workflow463-outcome-review/DIRECTOR_CALIBRATION.md": "5fea3eab8e24da8ce4efb57d6587021350b478959fe3cb0a43e0661f5dfb839d",
+      "results/workflow517/REPORT.md": "a6c6ded3a404fffce10f2213681d1edd90899b13d753ccd13e45adb10d119584",
+      "results/workflow517/native/PRODUCER_CURRENT_RECEIPT.json": "fcb7921737ef21125549420570c42ba3157c38fea198a53af918fd3d47010f6c",
+      "results/wrist528/DIAGNOSTIC_INPUT604.json": "6ef32a6da92f5f4077d243a302f4382a29e4815d3901851dc6609a013ebd5e01",
+      "results/wrist528/DIAGNOSTIC_INPUT605.json": "6ef32a6da92f5f4077d243a302f4382a29e4815d3901851dc6609a013ebd5e01",
+      "results/wrist528/DIAGNOSTIC_INPUT606.json": "387771302201f9afd1e411c42c76665bdbf343d1d197c5ec7ddf3c0698f5d3b2",
+      "results/wrist528/DIAGNOSTIC_INPUT607.json": "387771302201f9afd1e411c42c76665bdbf343d1d197c5ec7ddf3c0698f5d3b2",
+      "results/wrist528/DIAGNOSTIC_INPUT608.json": "387771302201f9afd1e411c42c76665bdbf343d1d197c5ec7ddf3c0698f5d3b2",
+      "results/wrist528/DIAGNOSTIC_INPUT609.json": "f8d58c5660326d7aa3aafb811aa9a21c799b8fe406a7c6e5e534f4e56fc05c26",
+      "results/wrist528/DIAGNOSTIC_INPUT610.json": "932259ac69e6065bf4567b2a48d00d188307759b1958aedafccbf4e493aa7ee7",
+      "results/wrist528/DIAGNOSTIC_INPUT611.json": "3a0ad8ff25a696c59cab0d8be2ae52d5233c2571672911a4f1f665e25af3acf8",
+      "results/wrist528/DIAGNOSTIC_INPUT613.json": "7caadb7657ba2a4fdae39abe73da3a039f76d9d1ebf546b571ac3823ae13f9be",
+      "results/wrist528/DIAGNOSTIC_INPUT614.json": "f472ef4993eb6dad4495bc121144a1f89b26084c601278b29e278d4907f5f1f9",
+      "results/wrist528/DIAGNOSTIC_INPUT615.json": "b6b878901648eb9bad2b6b4b765e93dc38f641edd62e07752620b9af71a0459d",
+      "results/wrist528/DIAGNOSTIC_INPUT616.json": "a8c15d4f258522790f60093a0bfb7e91046fa4209a9941910d4013d8262c2819",
+      "results/wrist528/LEARNING_CORPUS_RECONCILIATION528.json": "9d0c69ded3ac3397fdfb904e02587fac829afb2da449402fbb97c3df512b7179",
+      "results/wrist528/MEDIA617.json": "c7509d63be43a4cded4155d77622c19161be0036e8603964d1518f3c6e6a3870",
+      "results/wrist528/OBSERVATIONS616.md": "4b4d04fb16398e56b4ed51762244bb6f93547ae2204dfbd73f51e9422fba1cd5",
+      "results/wrist528/OBSERVATIONS617.md": "caf163bfcdfd0c389b76135e1b0384465195a4aad7b5d76242ecbfa83d11772b",
+      "results/wrist528/OBSERVATIONS618.md": "396619bf66cb73fbd8feb7055bc6e6440c36e31ed61666edf15d1f0d19200f2e",
+      "results/wrist528/STRATEGY.md": "efac3cf06be4f1c9ef8207959711c1ac25251c62f165bd5ad7cb980918eedda4",
+      "results/wrist528/actual-recipe606.json": "1bea947f4b1e664637920bfc7d162f33397f7411dc67aaa744a122549220afa6",
+      "results/wrist528/actual-recipe607.json": "1bea947f4b1e664637920bfc7d162f33397f7411dc67aaa744a122549220afa6",
+      "results/wrist528/actual-recipe608.json": "1bea947f4b1e664637920bfc7d162f33397f7411dc67aaa744a122549220afa6",
+      "results/wrist528/actual-recipe609.json": "1bea947f4b1e664637920bfc7d162f33397f7411dc67aaa744a122549220afa6",
+      "results/wrist528/actual-recipe610.json": "1bea947f4b1e664637920bfc7d162f33397f7411dc67aaa744a122549220afa6",
+      "results/wrist528/actual-recipe611.json": "1bea947f4b1e664637920bfc7d162f33397f7411dc67aaa744a122549220afa6",
+      "results/wrist528/boundary-recipe612.json": "879598d67b3d90d7c64d87ddd4ed7b59c8cfde07bea33a72caa96219d7fa18a4",
+      "results/wrist528/boundaryFilm-recipe612.json": "0b8383ffd3200db449cd57712e164f3dabdaeeeb4a15a7e33a05c049716efd5c",
+      "results/wrist528/boundaryFilm-recipe613.json": "0b8383ffd3200db449cd57712e164f3dabdaeeeb4a15a7e33a05c049716efd5c",
+      "results/wrist528/boundaryFilm-recipe614.json": "c7c456e694323454453d0ac8658b63955d3d206e7eeb0f1710327936f965a3a6",
+      "results/wrist528/boundaryFilm-recipe615.json": "c0541dca24f96875d1ecaa573096654c378a67e2e9b0529f8c9da45d1deb218e",
+      "results/wrist528/boundaryFilm-recipe616.json": "c0541dca24f96875d1ecaa573096654c378a67e2e9b0529f8c9da45d1deb218e",
+      "results/wrist528/boundaryMatched-recipe612.json": "f3a4590052fc4f99c1a971a63ded3f4c807d0e5633d98f19eb99f94e1d092c77",
+      "results/wrist528/boundaryMatched-recipe613.json": "f3a4590052fc4f99c1a971a63ded3f4c807d0e5633d98f19eb99f94e1d092c77",
+      "results/wrist528/boundaryMatched-recipe614.json": "4161292ed1aa21a8f0bae31be24c39ffe3d6da43e9581cc0faeda49c80e2c0ee",
+      "results/wrist528/boundaryMatched-recipe615.json": "077d22faa23c9a44d6f2de48228218ae6b389993bc82a61868d6af7224b7416d",
+      "results/wrist528/boundaryMatched-recipe616.json": "077d22faa23c9a44d6f2de48228218ae6b389993bc82a61868d6af7224b7416d",
+      "results/wrist528/c617-media/axial-recipe617.json": "ffd34f69f652773507dc2338ef98e7584a1b0bf4c6832a38ea7863702666311c",
+      "results/wrist528/c617-media/dense0-recipe617.json": "abd2efbbb937ce37162eebe9ee5599dca323685cba4ab099f35715e56f96d005",
+      "results/wrist528/c617-media/dense1-recipe617.json": "2a3f939259108779d32b4e8aaa80606073b310c47183b218b6bc15a017ec2840",
+      "results/wrist528/c617-media/dense2-recipe617.json": "075f86bc4c2d6b87a71b7c6fb5609197f581157285dcd2dff93bc1b805aa298d",
+      "results/wrist528/c617-media/dense3-recipe617.json": "83f4ad04be8d3f0b1827c2b740ea890e3f83317a4befa4b9424f4ade17bcfb1e",
+      "results/wrist528/c617-media/dense4-recipe617.json": "1d57bdc9e48e4127c41829dbde660d09830c2d8909ff89fccc53cb523953e214",
+      "results/wrist528/c617-media/dorsal-recipe617.json": "c4dec86e4e30163450e7a2ca913d9d5fda71930d4423f6507c9187d3b4a0080d",
+      "results/wrist528/c617-media/film0-recipe617.json": "195904870dfb60b281b51334037906e4c2ca9e2647ca1e7ba9161d0cf3ccf949",
+      "results/wrist528/c617-media/film1-recipe617.json": "67bad4a05132dc18a396f0777c98c29021a20596464bbc6bfe99158495036539",
+      "results/wrist528/c617-media/film2-recipe617.json": "99d26b8db8916fb8a01b5c3eb51dcb2f11a503c2f98687abbe2e841e57c0250a",
+      "results/wrist528/c617-media/film3-recipe617.json": "71bd70b56e57d3cc034a2d3dd0337eaa7e2ed6bb9d9084296383eaee94b35fc4",
+      "results/wrist528/c617-media/film4-recipe617.json": "09e637022b2aeac133c64803a07467562845be42dd0bc8991f83a4bb822345bf",
+      "results/wrist528/c617-media/knowledge-task617.json": "284ab922ff4c43fcc292bdb277786b0c0c2522cb629303dfa5d0116a80181101",
+      "results/wrist528/c617-media/palmHigh-recipe617.json": "2ca2fee5bf9fa891b72ae14ed85a34d4e0fbc280e4163a4913c793d439c5193a",
+      "results/wrist528/c617-media/palmQuarter-recipe617.json": "98582bd353f280702e020ccd6d52829b680597f5c8ab88b925c7abf3da64931d",
+      "results/wrist528/c617-media/palmar-recipe617.json": "5cdbd6bba1cb78c7865348dc69ceb840e7e132dbc68841ff191746e30f19b2de",
+      "results/wrist528/c617-media/reverse0-recipe617.json": "ed2ee4137752be476e344106b13209681032a0acf6645fe1dd8af629b3aa5b31",
+      "results/wrist528/c617-media/reverse1-recipe617.json": "3208dee29b703ec0ee9370c001340645c3784cfb150e390c305f467e4686ca8a",
+      "results/wrist528/c617-media/shotMedium-recipe617.json": "ed015dd0323888d3352c7a14c74a5d96d88ddbc0ad7db3aa576651298c80cac5",
+      "results/wrist528/c617-media/source-recipe617.json": "8d2601d781e9a22fbed93347e28aa13b0415ea0d8ddf08ad2aa957ecc7941ea0",
+      "results/wrist528/c618-qualification/inspect-quality.json": "792e3e84a57bf06bae64d05fcc1e76516fd9430b0a593cb6bf5bd40c4c433e07",
+      "results/wrist528/c618-qualification/portrait0-recipe.json": "6e1ebdc4fdd9284fd2ddab129312b68965de447acf3803f2ad485775c3a21c55",
+      "results/wrist528/c618-qualification/portrait1-recipe.json": "e8fc910f0a6ba34624db4a4a593b1c14e31cc1d4caec1b14082d5a764db7c6a7",
+      "results/wrist528/c618-qualification/portrait2-recipe.json": "5963873389d10ee291afe1230bf4499f56f804e554d7210efaa9abd0aeac1013",
+      "results/wrist528/c618-qualification/portrait3-recipe.json": "f96adbdefb5414ae8d613eeba54ad491ab5780bd29f16166e6aaa80bea21d188",
+      "results/wrist528/c618-qualification/portrait4-recipe.json": "e35218214c20677449e0f46b092a3a455f9da055f12c441393cbd8af1f347e02",
+      "results/wrist528/c619-exact-view-v2/exact-reference-recipe.json": "48b5eeab470ebdc1eb0b7ce91a53c32504b50db0b382713dcde58c39d3b3d28f",
+      "results/wrist528/c619-exact-view-v2/source-read.json": "8d2601d781e9a22fbed93347e28aa13b0415ea0d8ddf08ad2aa957ecc7941ea0",
+      "results/wrist528/curve-recipe604.json": "c90b58900d43cf97ec192f387927d74c4e6825ca6d172557685e85ccd24e24a1",
+      "results/wrist528/curve-recipe605.json": "c90b58900d43cf97ec192f387927d74c4e6825ca6d172557685e85ccd24e24a1",
+      "results/wrist528/curve-recipe606.json": "63a35511c24a3a8415a571e6f0ff2e8554e4c163acf194036af78b5adea4598c",
+      "results/wrist528/curve-recipe607.json": "63a35511c24a3a8415a571e6f0ff2e8554e4c163acf194036af78b5adea4598c",
+      "results/wrist528/curve-recipe608.json": "63a35511c24a3a8415a571e6f0ff2e8554e4c163acf194036af78b5adea4598c",
+      "results/wrist528/curve-recipe609.json": "a679ec88f2c1a4326992b12c42db9fd4c70e4e47804a5608baa4156c77be14ba",
+      "results/wrist528/curve-recipe610.json": "63a35511c24a3a8415a571e6f0ff2e8554e4c163acf194036af78b5adea4598c",
+      "results/wrist528/curve-recipe611.json": "63a35511c24a3a8415a571e6f0ff2e8554e4c163acf194036af78b5adea4598c",
+      "results/wrist528/curve-recipe613.json": "ddeb6a71497e42aae7ceaf21b134a041094ce116999dbd8800e9c6aa257978cc",
+      "results/wrist528/curve-recipe614.json": "a3f1cc2d7a855f3573350ae8ed979b6555713e7406c508abd0a614077ff07c6f",
+      "results/wrist528/curve-recipe615.json": "c6368debd6d07b0a3581f6e0771a2a66e0b4d138428d382c9c909169a96c6b02",
+      "results/wrist528/curve-recipe616.json": "c6368debd6d07b0a3581f6e0771a2a66e0b4d138428d382c9c909169a96c6b02",
+      "results/wrist528/dorsal-recipe604.json": "d11aabd492a509ce0523a4e7deb2b91331cf9e8056b157d7990dd785b7070e21",
+      "results/wrist528/dorsal-recipe605.json": "d11aabd492a509ce0523a4e7deb2b91331cf9e8056b157d7990dd785b7070e21",
+      "results/wrist528/dorsal-recipe606.json": "d11aabd492a509ce0523a4e7deb2b91331cf9e8056b157d7990dd785b7070e21",
+      "results/wrist528/dorsal-recipe607.json": "d11aabd492a509ce0523a4e7deb2b91331cf9e8056b157d7990dd785b7070e21",
+      "results/wrist528/dorsal-recipe608.json": "d11aabd492a509ce0523a4e7deb2b91331cf9e8056b157d7990dd785b7070e21",
+      "results/wrist528/dorsal-recipe609.json": "d11aabd492a509ce0523a4e7deb2b91331cf9e8056b157d7990dd785b7070e21",
+      "results/wrist528/dorsal-recipe610.json": "d11aabd492a509ce0523a4e7deb2b91331cf9e8056b157d7990dd785b7070e21",
+      "results/wrist528/dorsal-recipe611.json": "d11aabd492a509ce0523a4e7deb2b91331cf9e8056b157d7990dd785b7070e21",
+      "results/wrist528/film-recipe604.json": "ebfbad57d9f00e8732589bf1d5ce04f38506cb6c607cd4701beb705261b08d03",
+      "results/wrist528/film-recipe605.json": "ebfbad57d9f00e8732589bf1d5ce04f38506cb6c607cd4701beb705261b08d03",
+      "results/wrist528/inspect-recipe602.json": "5d4ccd52fa9f4ab1df0b35a77220d898c7b9b1f7928a54b24628aa07c15e0ace",
+      "results/wrist528/inspect-recipe603.json": "5d4ccd52fa9f4ab1df0b35a77220d898c7b9b1f7928a54b24628aa07c15e0ace",
+      "results/wrist528/knowledge-task602.json": "34199d1964b767606f59cc1901f97f6242fb722be73f256b4780d366b695c2c2",
+      "results/wrist528/knowledge-task603.json": "8175fefc267726ffba8427bcf714afa4dc06ee3b25c2e38078cd125711682e36",
+      "results/wrist528/knowledge-task604.json": "fc08ce317566da1f6ba7024ccf444fbacf84d905afabbf45c891e3ac2d44387e",
+      "results/wrist528/knowledge-task605.json": "6a4214f09af5b8cd0d4cdef822c12b7b25921f3043e71c8056bbb00c6735b48b",
+      "results/wrist528/knowledge-task606.json": "a6607fe32f8dba2606aced57e824935b58fe1c7661f54723a711af4f932f3b95",
+      "results/wrist528/knowledge-task607.json": "b882b65d007e8fd444d65623845d6e64d7c7d03ecca0a1419f57d1e7698b0ce9",
+      "results/wrist528/knowledge-task608.json": "4fb2266e4e77682904f2eb97b261e8684c2d35e01ff971713225577bfe387193",
+      "results/wrist528/knowledge-task609.json": "5a9f181c35684a798f23e70191527147b64dfbe9adacdd013240823d21c5629e",
+      "results/wrist528/knowledge-task610.json": "3c83d72e6e64bd4bee2a17bd9069938f6663b9fd0c724daa10eaebd9e872ddfe",
+      "results/wrist528/knowledge-task611.json": "bd82a92ab3ecc9bd377ee9f2470e8455c5274626eccbb70186b8c9bd05ce2242",
+      "results/wrist528/knowledge-task612.json": "6c8eacbc51fe61478a93cc3b12d1cc7d233b8ca0f341fb3713912adf484e6287",
+      "results/wrist528/knowledge-task613.json": "0c99922d4091baef135146f1a50422a4620401631b97b62a7c8060f1494da57d",
+      "results/wrist528/knowledge-task614.json": "30226f1cd389dd85aeba7cd378c63cf7b1c377e808f3264189dca82150bb7ae3",
+      "results/wrist528/knowledge-task615.json": "9a5fe6f7496d00d8cb874b003caa1a927ffd3930e589572dcc2bb42bd65fec0f",
+      "results/wrist528/knowledge-task616.json": "2e52af1895443bbede2a69e805a2935acd5fcb4dac241f7e15103826d7a2e8d6",
+      "results/wrist528/matched-recipe604.json": "4c94cfd1f80d6819b436c95902d794d26219b5b06f2584ddbdf5d66c32dda6be",
+      "results/wrist528/matched-recipe605.json": "4c94cfd1f80d6819b436c95902d794d26219b5b06f2584ddbdf5d66c32dda6be",
+      "results/wrist528/matched-recipe606.json": "4c94cfd1f80d6819b436c95902d794d26219b5b06f2584ddbdf5d66c32dda6be",
+      "results/wrist528/matched-recipe607.json": "4c94cfd1f80d6819b436c95902d794d26219b5b06f2584ddbdf5d66c32dda6be",
+      "results/wrist528/matched-recipe608.json": "4c94cfd1f80d6819b436c95902d794d26219b5b06f2584ddbdf5d66c32dda6be",
+      "results/wrist528/matched-recipe609.json": "4c94cfd1f80d6819b436c95902d794d26219b5b06f2584ddbdf5d66c32dda6be",
+      "results/wrist528/matched-recipe610.json": "4c94cfd1f80d6819b436c95902d794d26219b5b06f2584ddbdf5d66c32dda6be",
+      "results/wrist528/matched-recipe611.json": "4c94cfd1f80d6819b436c95902d794d26219b5b06f2584ddbdf5d66c32dda6be",
+      "results/wrist528/palm-recipe604.json": "686f1e88ee49c854f6bac017aa2e55b1b090e05b0235f75ed4d0b03be4e2b164",
+      "results/wrist528/palm-recipe605.json": "686f1e88ee49c854f6bac017aa2e55b1b090e05b0235f75ed4d0b03be4e2b164",
+      "results/wrist528/palmHigh-recipe606.json": "ecd145628cc6f2b83dc93c13122b073ddd50cf6c942f51b2e8bdc9c28512e44e",
+      "results/wrist528/palmHigh-recipe607.json": "ecd145628cc6f2b83dc93c13122b073ddd50cf6c942f51b2e8bdc9c28512e44e",
+      "results/wrist528/palmHigh-recipe608.json": "ecd145628cc6f2b83dc93c13122b073ddd50cf6c942f51b2e8bdc9c28512e44e",
+      "results/wrist528/palmHigh-recipe609.json": "ecd145628cc6f2b83dc93c13122b073ddd50cf6c942f51b2e8bdc9c28512e44e",
+      "results/wrist528/palmHigh-recipe610.json": "ecd145628cc6f2b83dc93c13122b073ddd50cf6c942f51b2e8bdc9c28512e44e",
+      "results/wrist528/palmHigh-recipe611.json": "ecd145628cc6f2b83dc93c13122b073ddd50cf6c942f51b2e8bdc9c28512e44e",
+      "results/wrist528/palmQuarter-recipe606.json": "dd1fa7f77f9567fd1502b607c2adf5b46ba095fd64c11013f0efb7cc30645121",
+      "results/wrist528/palmQuarter-recipe607.json": "dd1fa7f77f9567fd1502b607c2adf5b46ba095fd64c11013f0efb7cc30645121",
+      "results/wrist528/palmQuarter-recipe608.json": "dd1fa7f77f9567fd1502b607c2adf5b46ba095fd64c11013f0efb7cc30645121",
+      "results/wrist528/palmQuarter-recipe609.json": "dd1fa7f77f9567fd1502b607c2adf5b46ba095fd64c11013f0efb7cc30645121",
+      "results/wrist528/palmQuarter-recipe610.json": "dd1fa7f77f9567fd1502b607c2adf5b46ba095fd64c11013f0efb7cc30645121",
+      "results/wrist528/palmQuarter-recipe611.json": "dd1fa7f77f9567fd1502b607c2adf5b46ba095fd64c11013f0efb7cc30645121",
+      "results/wrist528/reverse-recipe604.json": "c74e935a237f47d201254f98494f2a153fae31d69ebdba7eaa92f72dab73081f",
+      "results/wrist528/reverse-recipe605.json": "c74e935a237f47d201254f98494f2a153fae31d69ebdba7eaa92f72dab73081f",
+      "src/movie_factory/adapters/blender/nihang_connection519.py": "e507c074be70fc9add70b8f3a28a4608169dceb8fead5033f916cc66b58ae256",
+      "src/movie_factory/adapters/blender/nihang_control.py": "77594d3c43b73afcaf01703badb10cd82480825d8040b3491e7d48b195820849",
+      "src/movie_factory/adapters/blender/nihang_drop524.py": "cfcf350d7c805b5e0954a8236c807be3cf73f870e5640226ecc28bb90aaa5247",
+      "src/movie_factory/adapters/blender/nihang_drop524_stitch.py": "685fd4f46fa6089595fbc6c513091e216bee44aef59690ac0d384a28c59d69a1",
+      "src/movie_factory/adapters/blender/nihang_head529.py": "e7ce5f51bcede42bcd1fb7eb2f9e7423f75ba53d3c85815584dab70ed8045dc2",
+      "src/movie_factory/adapters/blender/nihang_ownership528.py": "6debe0d33672b6bd7182a86851238fa7f2be9317043d6489711bd7f3307bb265",
+      "src/movie_factory/adapters/blender/nihang_patch.py": "f888054449327a082681dfac6f9274f49dae9bec2f56838ed972f2fdcbed5145",
+      "src/movie_factory/adapters/blender/nihang_pose527.py": "1ac5fc60f02c60877fb908651488502e76f90637c3947df3080d8a553d339c7a",
+      "src/movie_factory/adapters/blender/nihang_staging527.py": "b07210f55ffa0bb25b2bfcfc4c900b9f417d9f4ac62e3973e6443e38a2c71841",
+      "src/movie_factory/adapters/blender/nihang_wrist528.py": "61bbe6e6a1a55fb9da7c65a298c23290ccf5ac606a5491cd3b85d6ddfab85dec",
+      "src/movie_factory/adapters/blender/wrist528_continuity.py": "efe5180165f711fb98fb75856c7616cad8431c3e5f6fb2843726eeee72f52473",
+      "src/movie_factory/adapters/blender/wrist528_math.py": "ced7a9b35b45617820b351ddcbcaa3566e1dab923267934e8a2423453ae1cad6",
+      "src/movie_factory/director_acceptance519.py": "d470809cdd6be5a746fee015cdeaa4d2c48b62a37823b2fd057a3a029cf72c5e",
+      "src/movie_factory/output_review485.py": "17934e0daf2e5969ecd7218377a1d5a97e4b7f2ce4142aaf9abedc12be1034b6",
+      "src/movie_factory/production_contracts.py": "b71f6acd9726a166a08b392c2dc060ad212c35c101625499ca913399150f31bd",
+      "src/movie_factory/production_governance.py": "177661a6e6b99589b9d98704846e3044dc9513147da04b39004f3fcadb79e36b",
+      "src/movie_factory/reference_staging527.py": "0243c9a065e8265bd3e4977e5dc8c260d1e88809402553f969e3c3f31100b8b2",
+      "src/movie_factory/standing_authority528.py": "6ecd0d6ee82518f87c3aeb9a4ea0ec22fd27097c3e1cbe16f4e28ecac8994ebe",
+      "tests/test_connection519.py": "6864d132e46f40128e4bf0c2edecdc75900d2758766d9d77872f9704303e001d",
+      "tests/test_drop524.py": "1a470a963784b13e2882baa7e99c3872897b86f21649e725ff20403c002691e0",
+      "tests/test_head529.py": "60f1ef1dfa02f6cd5d13176be2fb3a87f4abafc473769d601187d79033328210",
+      "tests/test_reference_staging527.py": "43445a43fa04ead5020c7b4e571a2095b8fee392e0d5256f53c33914231885b4",
+      "tests/test_staging527_controller.py": "a3f0dccbb46d0f52eb90f35315154323f28d1a374f13cc7a32a371c9d703e121",
+      "tests/test_staging527_native.py": "c04fe8411ab473f53865f308718e014d1375273238b0672d6be5a2853643e8c9",
+      "results/hoist530/DIRECTOR530.md": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6",
+      "results/hoist530/ACCEPTANCE530.json": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98",
+      "results/hoist530/STRATEGY530.md": "2e36296b68db7ea09467b3afabfff30ecf0288d620292062743679197f1ef955",
+      "results/hoist530/HANDLER_REVIEW530.md": "73560a256b62db45be7cce851f7c5614994863be66415002cf82fbf26e72743e",
+      "src/movie_factory/adapters/blender/nihang_hoist530.py": "860e6a9f003510b203a2b00ea5a493502854744b98019570044ff74751ceed50",
+      "tests/test_hoist530.py": "6c33b0b8cee775aac421996f94557621937f94fb79227d8c69f7208f09b3dfcd",
+      "results/hoist530/c626/inspect-recipe.json": "435a15726c1171ec91cc922606a37cea10b94ce9d303be554546b1c043dec978",
+      "results/hoist530/c626/matched-recipe.json": "7dc1d1657491c1d0ddf0d537556d4644ed9c06e28dbe1820933af02c60b18df7",
+      "results/hoist530/c626/reverse-recipe.json": "5d83757d59363ff01cb180d21491430c8cd05245da02671d4b017df58c5d4fd2",
+      "results/hoist530/c626/front-recipe.json": "39d285c3fac6b656a3a48c751bf51ea6d93642a0d820dbbf6065bac06c7f9a14",
+      "results/hoist530/references/phases-0.jpg": "fe37c798e4791e6dedcd9e2e56f1b04f538f32fc349f4b563aacd9401a59cb9a",
+      "results/hoist530/references/phases-1.jpg": "873f6ee2ccac86ce21def457b7a256125efb04df3a2c5508ae5d730397edb937",
+      "results/hoist530/c628/draft5/outcome530.json": "e48c6f9b6609a5acd50e16979dbb958cdbdfc42017ab31baa39b0f2d975227e6",
+      "results/hoist530/c628/draft5/outcome-amendment.json": "5a448d21b5f3f623bd2326a0cb38810d6fa7025e450ffa392bbe7de5d21f7094",
+      "results/hoist530/c628/draft5/diagnostic-input.json": "cd00f9d1e0bc72c7c2b1f62ce123da58f15180b45e3774ced32ac22f00f77986",
+      "results/hoist530/POSE_METHOD_REVIEW.md": "5007d7fc31fef9883ab7d25eed447acfff2a6e1cc7d2e8480272b0b356e9365a",
+      "results/hoist530/OBSERVATIONS626.md": "fd2fdad6d65cc1e4b75dc56587dec8ff428de15cd7911d8fb694f14d5c3e235f",
+      "results/hoist530/ALLOWANCE530.json": "566ac5677abd280ed865f14f245bc912fd4d81e244aad712ee6a833c7edbddfb",
+      "results/hoist530/references/ASPECT_NOTE.md": "e2daa41eb896e8fddc62d73307882a4a0d53b1825108657a9dedd1959c06dbcb",
+      "results/hoist530/references/phases-square-0.jpg": "f53a3760e8d2f1c5660e95eb6487b8d7ff744ba84eb8e04e2fdca1e72fd940df",
+      "results/hoist530/references/phases-square-1.jpg": "8723c252d12d972d4056e685a6f4e80b9706098f03f056b1174d049f0e4ae2bc",
+      "results/hoist530/c628/draft5/source-read.json": "5c2f4e1b45ec4cea657d92a016f8f22a50d8662b746fb660947408a5e991326e",
+      "results/hoist530/c628/draft5/source-context.json": "90250cae7ccdc493ad0d51acb6dce89af546aca93c54d4300a65462e15d23b7d",
+      "results/hoist530/c628/draft5/pose-recipe.json": "3222da44cd8093a827f1035082a7098c766b78c0222f12954614a084cf4ca653",
+      "results/hoist530/c628/draft5/highSide-recipe.json": "6d2db0dbae30ae5eedc82d825d5574687cda213f64144ac5fe32c9124b9ff27b",
+      "results/hoist530/c628/draft5/highPalmar-recipe.json": "503d79c3a39ff34a02db717c18e4a01131baa1cfb3def2a9c95f8d057fdd1ff7",
+      "results/hoist530/c628/draft5/highDorsal-recipe.json": "6d4906299434857ff01a87e6d617bc91e55702b8b39d6040193169d6d58ca09b",
+      "results/hoist530/c628/draft5/side-recipe.json": "9753700b2bceac416e818c45f8f1f8e9c18d1f69f3c777bf30815b8c4f116790",
+      "results/hoist530/c628/draft5/reverse-recipe.json": "5d83757d59363ff01cb180d21491430c8cd05245da02671d4b017df58c5d4fd2",
+      "results/hoist530/c628/draft5/context-recipe.json": "1a1c2a9bcc3aef00cb83551ab00ce1832fd44bfa12b9844b1352b7e372b40f61",
+      "results/hoist530/c628/draft5/palmar-recipe.json": "bcfac824631588cc212458616b14c73f77302f5b1ba903a806a6cf2dd30378b3",
+      "results/hoist530/c628/draft5/dorsal-recipe.json": "9e17ac4de2d03d667a271871066f43ab8fd1a8c3f28656e72c02c20e74fba04c",
+      "results/hoist530/OBSERVATIONS628.md": "9171262e760feeff0c38c807e5a99e0328ac06420b9b7b22be6f07f9ef0b7537",
+      "results/hoist530/OBSERVATIONS630.md": "3946fb1ff9c4b7a64ec34ae800635d0faef1d80023548df67d4aab5470424ce6",
+      "results/hoist530/ARC_METHOD_REVIEW.md": "b4234cc115e16610d9cf3c90ea75113be0535ef0cd8e616430cb214f33ee29e6",
+      "results/hoist530/c631/source-read.json": "5c2f4e1b45ec4cea657d92a016f8f22a50d8662b746fb660947408a5e991326e",
+      "results/hoist530/c631/pose-recipe.json": "49b70782ca5f69f630fc09d5bf4bb36ea7e367364d874f39ac74fc0d8b1a0eb4",
+      "results/hoist530/c631/middleSide.json": "09998d05210da021073d84fbbcea455d92e6d40111323ad738bed18bd6a98e33",
+      "results/hoist530/c631/middlePalmar.json": "f07f11a51bb6330a63411042bfa2066bff172223d2d21531b907ffc180af6133",
+      "results/hoist530/c631/middleDorsal.json": "cc2c4e29a7d580cc9d102aea1a42578c98626d1df19ba5c0773075407aede241",
+      "results/hoist530/OBSERVATIONS631.md": "6d895b1308f89f73eb1b5431dd4251dd6924e54da86d5541011102ecd37976b1",
+      "results/hoist530/OWNERSHIP_CORRECTION632.md": "e15701e5c43491051dcc7161300d67f25723fe3398fdb64d02db360b19d7bdf1",
+      "results/hoist530/c633/pose-recipe.json": "0bab30f9dc35c15e95768f38caa6fbc6f7b9c2460f88318fdfdb15307a1d488d",
+      "results/hoist530/OBSERVATIONS632.md": "143f9e666aa7f12728578b4f1809fc563b99feaf6212f0a3d19592fed81b6f3d",
+      "results/hoist530/WRIST_CORRECTION633.md": "57c736a42b687c5096fb5b1f6a63a81e30ae35c9553b5ab7b1c139791a197f56",
+      "results/hoist530/WRIST_CORRECTIVE_LOCALIZATION.png": "791ed89a3c03ca2004620556b1f25679536cff62c9c77412d9c398fecdb8a622",
+      "results/hoist530/c634/diagnostic-input.json": "44424166d976d787fac243e35b75b14d3cd7cb049472bd5d00d393eeb5537321",
+      "results/hoist530/c634/outcome-motion634.json": "b86fdd3ee2707b3069638fc909e7b247168eb0cb0269a2998e74af9a1d28b063",
+      "results/hoist530/c634/outcome-amendment.json": "31db8bedf78e47bd19b8c491ac330007631bba5fc0b143fe8a439d3dd05d3eb6",
+      "results/hoist530/clock634-calibration.json": "11a9a652e8cb5beb929276fc7f1d2601507cea3a191557cb1683977538e9d09c",
+      "results/hoist530/clock634-negative.json": "4d245eeae0c1e50fef3b3b4c15a8e8563f389eec9a166f898f9483ce0667bb83",
+      "results/hoist530/OBSERVATIONS633.md": "e1db4394f4f6503e111b8b660bddff32ee4a0d68f5204098e68c0dffa59ecb33",
+      "results/hoist530/BASELINE_WRIST_RECONCILIATION633.md": "3b4b028797895f228016ed2c0f857541f750882431c1067ff7addb5147ad26db",
+      "results/hoist530/MOTION_METHOD_REVIEW634.md": "793355f5fc51b0182eb1157a68dc060a181fd5866358e5988b54d95463e65b12",
+      "scripts/hoist530_clock.py": "6897edca08f38f233b6b7a32c4eaf8624ef80e5f308a587e2d76b6fa66f4016a",
+      ".runtime/factory-native/hoist530-c633-pose/hoist530.json": "05cf6f656dc08fa0fa00f4d6b8a6979f92d8ee85c94c9be20ef152ddffcb25ef",
+      "results/hoist530/c634/motion.json": "e5759a9b8bebdf592539fc2fcbed004fa500835593fed3b6bc94c911241a6e7d",
+      "results/hoist530/c634/keySide.json": "9ba1fcd1dce77a207709de2913120ea7852b4045fef837ea400ad7219f93c5e0",
+      "results/hoist530/c634/palmar.json": "df3d464445671e10e2babafa213c0e2167146d4f0081d22023c1a84dc4581c20",
+      "results/hoist530/c634/dorsal.json": "50056a0a4a39e1871dfd024f8cd5525c7c5763ecb67e607c381fec9bb1c663c1",
+      "results/hoist530/c634/reverse.json": "0a56d0e706488785fb371dcd6b6d8ad198e95cd2278a86d725bd3d45cad50bab",
+      "results/hoist530/c634/intended.json": "2701ffea77453c70032a94ac189e087a25046bd57b297fcb371afcd76f1814f4",
+      "results/hoist530/c634/dense0.json": "460f0d223b9f3014b647a5d94843153ed8c819126c31415f7a12dcc2eb201869",
+      "results/hoist530/c634/dense1.json": "027ddf150a1b99cf5eace425e38586b61ce21d8ff8dbcff1b72e033429dde57d",
+      "results/hoist530/c634/dense2.json": "729df08cbae79ec1ac50ccce75d584190bcc947bad9983da827e760cf59a5bf1",
+      "results/hoist530/c634/dense3.json": "5a62bfa61dce298d707493a1fb99b92c73d5350c854ad02647fb6f5791243dd3",
+      "results/hoist530/c634/dense4.json": "e4df00e9ccd560c697e0d9af38f4dd6a6cf68c21f60fbd44c75973a3b76d2403",
+      "results/hoist530/c634/dense5.json": "be9e9112246f7d475154741ccbdc8c16e3b11108bb99816d118a20e261464467",
+      "results/hoist530/c634/dense6.json": "d8b5f7b5a645e36f009b8d88d72190619405295cbcbc5586e35186f43534f676"
+    },
+    "open_decisions": [],
+    "execution_authority": {
+      "source": "results/hoist530/DIRECTOR530.md",
+      "scope": "530up50additional cycles, original task and627..676standing grant. First fixed3pose experiment only; no spending/model/provider/production acceptance."
+    },
+    "max_context_characters": 60000,
+    "preserve_accepted_artifact": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b",
+    "pending_review": null
+  },
+  "corpus_digest": "95f2a3a074df5c3a13a237a252e30467bc004a1372a035281487cd39ce144058",
+  "engine_sha256": "bc6c414e5865814097c9a10182da7ba79b1bfbeed61dae90a69b06d15472ae1d",
+  "entity_versions": {
+    "motorcycle": "257-unqualified-development-not-Pashtun",
+    "nihang_crowd": "320-shot-tier-quality-unqualified-development",
+    "nihang_horse": "320-shot-tier-quality-unqualified-development",
+    "nihang_leader": "320-shot-tier-quality-unqualified-development",
+    "punjab_night": "257-unqualified-development-not-Pashtun",
+    "renderer": "248-strict-replay-fail-separate-from253-creative",
+    "sikh": "257-unqualified-development-not-Pashtun",
+    "sikh_beard": "257-unqualified-development-not-Pashtun",
+    "sikh_camera": "257-unqualified-development-not-Pashtun",
+    "sikh_hand": "257-unqualified-development-not-Pashtun",
+    "sikh_turban_cover": "257-unqualified-development-not-Pashtun",
+    "sikh_weapon": "257-unqualified-development-not-Pashtun"
+  },
+  "entity_reasons": {
+    "nihang_leader": "explicit task entity",
+    "nihang_horse": "explicit task entity",
+    "sikh_camera": "explicit task entity",
+    "renderer": "explicit task entity",
+    "punjab_night": "explicit task entity",
+    "sikh": "sikh_camera shows sikh",
+    "motorcycle": "sikh depends_on motorcycle",
+    "sikh_turban_cover": "sikh depends_on sikh_turban_cover",
+    "nihang_crowd": "motorcycle adjacent_to nihang_crowd",
+    "sikh_hand": "sikh_turban_cover contacts sikh_hand",
+    "sikh_beard": "sikh_turban_cover contacts sikh_beard",
+    "sikh_weapon": "sikh_turban_cover adjacent_to sikh_weapon"
+  },
+  "traversed_edges": [
+    [
+      "nihang_leader",
+      "supported_by",
+      "nihang_horse"
+    ],
+    [
+      "sikh_camera",
+      "shows",
+      "sikh"
+    ],
+    [
+      "sikh_camera",
+      "shows",
+      "punjab_night"
+    ],
+    [
+      "sikh",
+      "depends_on",
+      "motorcycle"
+    ],
+    [
+      "sikh",
+      "depends_on",
+      "sikh_turban_cover"
+    ],
+    [
+      "motorcycle",
+      "adjacent_to",
+      "nihang_crowd"
+    ],
+    [
+      "sikh_turban_cover",
+      "contacts",
+      "sikh_hand"
+    ],
+    [
+      "sikh_turban_cover",
+      "contacts",
+      "sikh_beard"
+    ],
+    [
+      "sikh_turban_cover",
+      "adjacent_to",
+      "sikh_weapon"
+    ],
+    [
+      "nihang_crowd",
+      "depends_on",
+      "nihang_leader"
+    ],
+    [
+      "sikh_hand",
+      "contacts",
+      "motorcycle"
+    ]
+  ],
+  "facets": [
+    "anatomy",
+    "animal_coordination",
+    "camera",
+    "cloth",
+    "contact",
+    "crowd_support",
+    "drainage_use",
+    "look",
+    "modeling",
+    "motion",
+    "prop",
+    "render",
+    "secondary",
+    "sikh_cloth",
+    "sikh_geography",
+    "sikh_motion",
+    "sikh_scope",
+    "vehicle_response",
+    "visual"
+  ],
+  "obligations": [
+    {
+      "id": "construction_interfaces",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "modeling",
+        "anatomy",
+        "cloth",
+        "contact",
+        "crowd_support"
+      ],
+      "sources": [
+        "construction319",
+        "support320"
+      ],
+      "check_kind": "review",
+      "action": "319: bind semantic front/up, head-versus-torso ownership and visible prop/cuff frames before adaptation. Freeze coordinates/normals before surface mutation; prove one complete actor/pose before variants. Test the fastest dependent motion at every rendered frame where needed: four-frame sleeve sampling missed a109.5mm spear-plant cuff gap. Preserve working whole forms during local fixes; pointwise hair projection can jump between surfaces. Keep actual per-version recipes, reconcile file-level rights, and measure identical-frame render profiles. Numeric contact, source hashes and strand counts do not establish visible grip, same-film coherence or full-speed AV acceptance. 320: select the intended garment exterior, not an ambiguous nearest side. Calibrate limb lengths to rest anatomy, solve both feet against one pelvis, and respect nonuniform transforms. Inspect clothed partial poses before propagation.",
+      "reason": "matched facets: anatomy, cloth, contact, crowd_support, modeling",
+      "citations": [
+        "docs/knowledge/CONSTRUCTION_INTERFACES_319.md",
+        "docs/knowledge/SUPPORTING_SHOT_REVIEW_320.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "reuse_envelope",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "modeling",
+        "motion",
+        "look",
+        "knowledge"
+      ],
+      "sources": [
+        "reuse317"
+      ],
+      "check_kind": "process",
+      "action": "317: evaluate reuse before custom construction without forcing it; compare total adaptation/revalidation cost and quality. Extend existing provenance with source/version/rights/dependencies, tested conditions, failures/evidence and measured-or-unknown effort. Run resource_manifest for the requested use; missing/stale evidence, untested conditions, unresolved rights or open failures block qualification. Assessed resources stay useful but unqualified. Manually verify applicability, rights and perceptual truth; a valid record is not an artistic pass. No new database, installation, spend or upload.",
+      "reason": "matched facets: look, modeling, motion",
+      "citations": [
+        "docs/knowledge/CINEMATIC_REUSE_317.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "vehicle_response",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "vehicle_response"
+      ],
+      "sources": [
+        "reuse317"
+      ],
+      "check_kind": "review",
+      "action": "D316-01: separate chassis response from wheel/terrain contact; preserve rough road, rolling/slip and brake intent. Check fork/axle, lamp, hand/grip, boot/peg and planted-foot interfaces, not just reduced chassis jerk.317 filter is shot-authored, not general dynamics. Changed speed, road, wheelbase or framing requires revalidation.",
+      "reason": "matched facets: vehicle_response",
+      "citations": [
+        "docs/knowledge/CINEMATIC_REUSE_317.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "animal_coordination",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "animal_coordination"
+      ],
+      "sources": [
+        "reuse317",
+        "support320"
+      ],
+      "check_kind": "review",
+      "action": "D316-02-04: compare elapsed reference phases, joint/hoof axes, support/weight transfer, brief active apex, head/neck and rider/spear/reins through landing. More keyed joints are not naturalness. Distinguish coat from clay/metal under matched lighting; preserve eyes/muzzle/hooves and bind short nap to actual deformation. Keep direct motion judgment pending under313; source/timed frames do not certify continuous performance. Trace constraints through the actual visible hoof endpoint and test grounded/airborne ownership transfer; keyed evaluated quaternion controls, not temporary property edits, are valid diagnostics. 320: trace the complete saddle/pelvis/thigh/knee/ankle/stirrup chain; animated torso/root can conceal static legs. Keep descent momentum into contact before absorption, and judge actual full-speed fluidity separately.",
+      "reason": "matched facets: animal_coordination",
+      "citations": [
+        "docs/knowledge/CINEMATIC_REUSE_317.md",
+        "docs/knowledge/SUPPORTING_SHOT_REVIEW_320.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "crowd_support",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "crowd_support"
+      ],
+      "sources": [
+        "reuse317",
+        "support320"
+      ],
+      "check_kind": "review",
+      "action": "D316-06: purposeful anticipation, weight transfer, staggered non-crossing steps and world-planted support, with torso/gaze and connected costume/props. Rebuild visible clothing when joints change. Verify near/far actors and corridor clearance. Random sway or upright root translation is not life; donor motion requires actual skeleton/contact compatibility. Keep bake sources evaluated but render-hidden; bind full timeline explicitly and measure actual evaluated garment-to-boot/hand interfaces. Reachable targets can still create split-like strides; inspect clothed support and natural step width separately. 320: this crowd keeps watching the rider while making room. Couple gaze, torso opening, supported feet and final stance; a head-only correction can exceed neck range. Test all actors and visible attention, not just staggered timing or target angles.",
+      "reason": "matched facets: crowd_support",
+      "citations": [
+        "docs/knowledge/CINEMATIC_REUSE_317.md",
+        "docs/knowledge/SUPPORTING_SHOT_REVIEW_320.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "drainage_use",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "drainage_use"
+      ],
+      "sources": [
+        "reuse317"
+      ],
+      "check_kind": "review",
+      "action": "D316-05: cluster rooted growth, broken stubble, erosion and deposits by drainage/use; preserve lane and occupied crossings. Avoid uniform scatter or continuous green strips. Ground-support changes invalidate wheel, foot and FX checks.",
+      "reason": "matched facets: drainage_use",
+      "citations": [
+        "docs/knowledge/CINEMATIC_REUSE_317.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "authority",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "workflow",
+        "strategy",
+        "context",
+        "unit"
+      ],
+      "check_kind": "process",
+      "action": "Confirm scope and genuine Director decisions. No new spend, installs, specialists, publication or protected creative changes by inference. Routine in-scope technical fixes remain agent-owned. Astra is top tier; failed method needs reassessment, not a nonexistent higher model.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/decisions/0005-production-strategy-before-execution.md",
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/planning/SERIES_01_PASHTUN_FINISHED_UNIT_PLAN.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "strategy",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "strategy",
+        "workflow",
+        "governance397",
+        "governance401"
+      ],
+      "check_kind": "process",
+      "action": "Read current strategy; name outcome, quality floor, interfaces, assumptions, earliest integrated proof, resources, reuse and replan/exit. Repeated compensating patches trigger method reassessment, not renamed passes. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.401requires canonical executable child/proof/source links, bound numerical controls and charged-investment guards; use the read-only scoped scorecard and retain unknown coverage. No new production authority.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/decisions/0005-production-strategy-before-execution.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md",
+        "docs/knowledge/GOVERNANCE_CONFORMANCE_401.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "visual_gate",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context",
+        "workflow",
+        "index",
+        "governance397"
+      ],
+      "check_kind": "review",
+      "action": "Compare the complete claimed result to accepted references and required use, seeking known and new failures plus adjacent regressions. Use explicit failing-shape controls before expensive integration; contact targets and material cannot substitute for the required silhouette. An occluded region is NOT_RUN until visibly inspected. Actual motion/audio where applicable; distinguish frame inspection from playback. Tests, better-than-before and source hashes do not establish perceptual PASS. Known FAIL/NOT_RUN blocks handoff. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "anticipation",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context"
+      ],
+      "check_kind": "review",
+      "action": "Write audience intent and distraction hypotheses before a defect list. Test them against actual evidence, seek counterevidence and unlisted problems, record observations and corrections. Director feedback calibrates fallible judgment; it is not the primary defect detector.224: test opening hook, pacing and causal geography, not merely fit duration.248 adopts larger-than-life impact for The Martials and records it as a Director preference: name the extraordinary character-specific beat and its preparation/payoff; use contrast and believability, not constant maximum speed/loudness or unapproved powers. 249 requires a shot/beat performance and believability brief before execution: apply relevant expertise lenses, predict audience-visible anatomy/contact/physical-response failures, and bind each critical behavior to strategy, interfaces, early proof and observable failure conditions. Cover each beat or explicit inheritance; consult docs/planning/SHOT_BEAT_QUALITY_BRIEF.md. Roles are perspectives, not an org chart. Automatic brief completeness and perceptual judgment are not implemented.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "stopping",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context",
+        "workflow",
+        "strategy",
+        "governance397"
+      ],
+      "check_kind": "review",
+      "action": "Quality first248: improve reliability/cost, not lowering quality. Weigh visible/dramatic value, reuse, regression/opportunity cost; re-rank residuals. Prior tolerance is not acceptance. Record deferrals/reopening triggers; timers cannot waive quality/create handoffs.397: typed contracts, stable feature/cycle accounting, scoped proof/reassessment/retirement; structure is not art.438: failure evidence, versioned receipts, original-grant recovery, focused active graphs and handoff checks.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/decisions/0005-production-strategy-before-execution.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "versioning",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "context",
+        "index",
+        "accepted"
+      ],
+      "check_kind": "technical",
+      "action": "Bind actual inputs, accepted scope, source hashes and dependencies. Revalidate affected checks after camera/motion/version changes. Preserve originals and failed evidence. A local commit is not native-media backup; a reopened scene is not proof of portable or general reuse.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/planning/CONTEXT_AND_DIRECTOR_REVIEW_CONTRACT.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "economics",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "index",
+        "workflow",
+        "accepted",
+        "render",
+        "governance397"
+      ],
+      "check_kind": "process",
+      "action": "Track active effort, waits, jobs, actual provider spend and usable output separately; leave unavailable tokens/cost null. Do not add overlapping process/activity time. Diagnostic investment is not repeatable unit cost. Advance the trailer and two episodes, not tooling or polish for its own sake. Apply397 typed contracts, stable feature/cycle accounting, evidence-dependent progress, scope reassessment and retirement; never infer art acceptance from structural checks.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md",
+        "docs/planning/LOCAL_RENDER_ACCELERATION_210.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "representation",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "modeling"
+      ],
+      "sources": [
+        "index",
+        "accepted",
+        "workflow"
+      ],
+      "check_kind": "review",
+      "action": "Inspect actual geometry, scale, roots, controls, rights and integrated silhouette before polish. Donor/tool feasibility informs design but does not erase identity. Painted-plus-native hair conflict and knight-body mismatch require representation reassessment, not more noise or local offsets.",
+      "reason": "matched facets: modeling",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md",
+        "docs/knowledge/EFFICIENT_QUALITY_ASSET_WORKFLOW.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "anatomy",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "anatomy"
+      ],
+      "sources": [
+        "accepted",
+        "index",
+        "motion"
+      ],
+      "check_kind": "review",
+      "action": "Compare accepted anatomical transitions with matched camera/scale/light. Separate clay, colour and lighting when diagnostic; preserve throat/clavicles, shoulder and hip volume across full/partial poses. Clothes cannot waive anatomy. Extend approved cheek character outward rather than flatten it.",
+      "reason": "matched facets: anatomy",
+      "citations": [
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/planning/MOTION_DESIGN_TEMPLATE.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "motion",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "motion"
+      ],
+      "sources": [
+        "motion",
+        "index"
+      ],
+      "check_kind": "review",
+      "action": "Complete motion brief; establish transform spaces, evaluated parent state and one contact/travel owner. Test coordinated joints, transition interiors, neutral return and complete motion. Nonzero keys do not prove neck absorption, emotion or natural movement.",
+      "reason": "matched facets: motion",
+      "citations": [
+        "docs/planning/MOTION_DESIGN_TEMPLATE.md",
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "secondary",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "secondary"
+      ],
+      "sources": [
+        "index",
+        "accepted"
+      ],
+      "check_kind": "review",
+      "action": "Check hair/mane/tail/cloth/dust response coherently in actual motion; protect roots/supports and scale forcing by length. Dust needs world-space continuity through turns and contrast without obscuring action. New motion/camera/palette invalidates relevant checks; authored lag is not general physics.",
+      "reason": "matched facets: secondary",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "look",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "visual",
+        "look"
+      ],
+      "sources": [
+        "index",
+        "render",
+        "support320"
+      ],
+      "check_kind": "review",
+      "action": "Preserve illustrated-C richness through form, designed marks, palette/selective darks and physical interaction, not simply flattened shading. Judge moving foreground against painted distance and phone-size hierarchy. Render acceleration cannot trade away selected style or dust/hair readability. 320: supporting status saves unseen-detail work, not visible quality. Compare leader and near crowd cloth/accessories/anatomy with accepted co-star footage, not distant guards or an unfinished principal proxy.",
+      "reason": "matched facets: look, visual",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/planning/LOCAL_RENDER_ACCELERATION_210.md",
+        "docs/knowledge/SUPPORTING_SHOT_REVIEW_320.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "render_profile",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "render"
+      ],
+      "sources": [
+        "render",
+        "current255"
+      ],
+      "check_kind": "technical",
+      "action": "245 demonstrated full540-frame1080x1920/16-sample Metal finishing on this M4, fresh processes, MetalRT ON and persistent data OFF. Ten independent reopen controls meet maximum1/255; this does not erase210 strict-repeat failure or qualify future sources/hardware.248 finger derivative needs new source bindings, chronological review and reopen. Preserve CPU fallback. Measured27-28s/frame is not a guaranteed deadline or authority to lower quality. Current248 strict repeat exception remains FAIL despite253 creative approval: two red-channel values2/255 in one control; no general profile promotion.",
+      "reason": "matched facets: render",
+      "citations": [
+        "docs/planning/LOCAL_RENDER_ACCELERATION_210.md",
+        "docs/knowledge/CURRENT_PRODUCTION_STATE.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "cache_safety",
+      "status": "supported",
+      "kind": "lesson",
+      "tags": [
+        "render"
+      ],
+      "sources": [
+        "render"
+      ],
+      "check_kind": "technical",
+      "action": "Keep protected natives/caches unchanged, no embedded scripts/credentials/global preference changes. One worker, memory headroom. Persistent data previously caused black groom; require chronological/reopen proof before enabling. Do not equate swap footprint with measured throttling or claim MetalRT isolated the old artifact cause.",
+      "reason": "matched facets: render",
+      "citations": [
+        "docs/planning/LOCAL_RENDER_ACCELERATION_210.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "rights",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "audio",
+        "delivery",
+        "modeling"
+      ],
+      "sources": [
+        "index",
+        "audio",
+        "accepted",
+        "unit"
+      ],
+      "check_kind": "process",
+      "action": "Check source/scan/font/recording/donor rights separately; free is not cleared. Provider feature, balance, terms and retry allowance require fresh eligible-route preflight and budget reservation before external calls. Old workspace/API credits are not interchangeable. Release/publication is separately authorized.",
+      "reason": "matched facets: modeling",
+      "citations": [
+        "docs/knowledge/PRODUCTION_LEARNING_APPLICATION_INDEX.md",
+        "docs/planning/SERIES_01_PASHTUN_NARRATIVE_AUDIO_PROPOSAL.md",
+        "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md",
+        "docs/planning/SERIES_01_PASHTUN_FINISHED_UNIT_PLAN.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "current_state",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "current255",
+        "governance397",
+        "governance401"
+      ],
+      "check_kind": "process",
+      "action": "Use current_authority511 and its bound original sources for current scope/limits. The original catalog action is historical context, not present authority. Reconcile conflicts before execution.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/CURRENT_PRODUCTION_STATE.md",
+        "docs/knowledge/GOVERNANCE_WORKFLOW_397.md",
+        "docs/knowledge/GOVERNANCE_CONFORMANCE_401.md"
+      ],
+      "authority": "adopted",
+      "historical_action_digest": "cd65a3eaaa16c6213ad5906b988d1dbb7104df8eb62d54d797d9bf992cc13281"
+    },
+    {
+      "id": "au_reference",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "modeling",
+        "identity"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU01-AU05/AU08: preserve approved identity/native differences; images are art-direction references, not literal reconstruction mandates. Inspect candidate license, editable topology and whole-character fit before commitment. Test genuinely different visual languages, not filters; interpret unseen views explicitly.",
+      "reason": "matched facets: modeling",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_deformation",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "anatomy",
+        "cloth"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU06/AU09-AU10: separate geometry/texture/light and pivot/weight/corrective hypotheses using matched controls. Test full and partial bends, landmark volumes and neighboring regions. Trace both shawl edges over shoulders/rear above harness with supports in actual motion; do not hide anatomy with clothes or polish a failing representation.",
+      "reason": "matched facets: anatomy, cloth",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_performance",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "motion",
+        "secondary"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU07/AU11-AU12: stable gaze is not a rigid torso/neck. Brief coordinated absorption, intent phases, support/forcing/lag/recovery and actual screen visibility. Inspect real motion where available; still samples cannot certify speed, acting or temporal naturalness. New camera/action invalidates affected checks.",
+      "reason": "matched facets: motion, secondary",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_contact",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "contact",
+        "prop",
+        "anatomy"
+      ],
+      "sources": [
+        "audit250",
+        "visual431"
+      ],
+      "check_kind": "review",
+      "action": "AU13: touching reins does not prove a fist. First inspect bare joint origins and closed silhouette, then thumb/rein/sleeve/mane integration and partial motion. Include known-bad controls and preserve tolerated-defect reopening triggers; no false pass from constraint distance or relative improvement. 431: rendered anatomical judgment can confidently invert finger direction. For hands, verify palm/dorsum, thumb side, MCP/hinge frame against independent rest/reference, then inward flexion using actual geometry plus palm/dorsal/side and rein/cuff phase views. Use431known-bad negative. Closure/contact/skin silhouettes or signed angles without verified anatomy cannot pass. Ambiguity/missing controls are FAIL/NOT_RUN; check both hands. Separate staging/persistence from anatomy and Director AV; quarantine hand-dependent qualifications after a known false pass. 433: check shoulder-to-hand/prop support, thumb/index contact and skin/shaft penetration separately. Capsules or wrist-only fixes cannot pass a grasp; recheck support after grasp edits.",
+      "reason": "matched facets: anatomy, contact, prop",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md",
+        "docs/knowledge/VISUAL_REVIEW_LIMITS_431.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_surface",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "visual",
+        "look"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU06/AU11: preserve approved surface texture at multiple scales and matched lighting. Terrain, dust contrast, skin, costume and background form one look; light/palette changes reopen dependent visibility. Rich illustrated detail is not flat simplification or photorealistic noise.",
+      "reason": "matched facets: look, visual",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_staging",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "camera"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU04/AU12: establish danger and escape route before decisive action; screen-side coordinates, occlusion and camera proximity must support thought process and signature beat. Protect opening hook and final determined continuation; camera work is narrative, not only beautiful framing.",
+      "reason": "matched facets: camera",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "au_reuse",
+      "status": "adopted",
+      "kind": "workflow",
+      "tags": [
+        "knowledge",
+        "render",
+        "delivery"
+      ],
+      "sources": [
+        "audit250"
+      ],
+      "check_kind": "review",
+      "action": "AU16: package exact accepted versions, dependencies, rights, editable recipe and tested-use limits; verify remote restore and portable dependency closure. Separate foundation from adaptation, native jobs from work/waits and unknown cost; capture issue/review IDs before next sequence. No prediction from145h divided by20s.",
+      "reason": "matched facets: render",
+      "citations": [
+        "docs/knowledge/PASHTUN_PRODUCTION_AUDIT250.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "sikh_scope",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "sikh_scope"
+      ],
+      "sources": [
+        "sikh257"
+      ],
+      "check_kind": "process",
+      "action": "Director256-257 authorizes Sikh only, complete rough action before music mapping. New motorcycle entrance overrides older mounted protagonist. Preserve Sikh character brief, warmth and agency/influence tension; reference art is ingredients not literal likeness/name. Leader recognizes him personally, not expected recurring; no mentor/father role. Protected Pashtun is not donor identity or automatic action qualification. No paid calls, tools, installs, purchases, publication.",
+      "reason": "matched facets: sikh_scope",
+      "citations": [
+        "docs/planning/SERIES_01_SIKH_SEQUENCE.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "sikh_cloth",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "sikh_cloth"
+      ],
+      "sources": [
+        "sikh257"
+      ],
+      "check_kind": "review",
+      "action": "257: turban and face covering are one cloth. Prove secured crown plus slack free end, declared exit/support and visible continuous edge route. Complete covered/uncover/release/bow/relaunch passage before detailed folds. Test hand/beard/ear/bandolier/weapon contacts, rest length, clean initial layers, crown stability, resting drape and acceleration response. Connectivity or finite simulation alone is not a visual pass; no separate mask substitution.",
+      "reason": "matched facets: sikh_cloth",
+      "citations": [
+        "docs/planning/SERIES_01_SIKH_SEQUENCE.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "sikh_motion",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "sikh_motion"
+      ],
+      "sources": [
+        "sikh257"
+      ],
+      "check_kind": "review",
+      "action": "Use the seven-beat motion strategy: wheel rolling versus declared slip, supported stationary bike before both hands leave controls, actual knuckle pivots and palms together, coordinated torso/neck, cloth ownership, new horse rear/support proof, stepped crowd clearance before respectful launch. Old gallop/rein qualification does not transfer. Full causal rough sequence before finish; no arbitrary technical handover.",
+      "reason": "matched facets: sikh_motion",
+      "citations": [
+        "docs/planning/SERIES_01_SIKH_SEQUENCE.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "sikh_geography",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "sikh_geography"
+      ],
+      "sources": [
+        "sikh257"
+      ],
+      "check_kind": "review",
+      "action": "Moonlit cultivated Punjab with divided fields, trees interrupting horizon and low leader mound, not Pashtun desert/mountain reuse. Opening rider anatomical right/viewer left; widening then OTS must establish crowd and leader. Illustrated richness and readable night values at phone size. Exact crop/season/style realization remains proposed; do not manufacture documentary authenticity.",
+      "reason": "matched facets: sikh_geography",
+      "citations": [
+        "docs/planning/SERIES_01_SIKH_SEQUENCE.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "standing_ops528",
+      "status": "adopted",
+      "kind": "constraint",
+      "tags": [
+        "*"
+      ],
+      "sources": [
+        "standing528"
+      ],
+      "check_kind": "process",
+      "action": "Apply528standing operational authority when needed: reviewed task-only128KiBpacket/64KiBsource headroom; enrolled-grant-wide3startup/3admission technical recoveries without new artistic cycles; explicit same-package unaccepted hypotheses may chain but never qualify art; evidence-complete pending Director queue keeps unknown human AVpending and known defects blocked. Preserve accepted masters, original outcome, source freshness, finite allocations, retirements and spend/model boundaries. Agent owns in-scope decomposition; no routine algorithm approvals.",
+      "reason": "global binding rule",
+      "citations": [
+        "docs/knowledge/STANDING_OPERATIONAL_AUTHORITY_528.md"
+      ],
+      "authority": "adopted"
+    },
+    {
+      "id": "posed_interface528",
+      "status": "supported",
+      "kind": "learning",
+      "tags": [
+        "contact",
+        "motion"
+      ],
+      "sources": [
+        "wrist_observed528"
+      ],
+      "check_kind": "review",
+      "action": "Separate accepted local form from its posed assembly. Bind controllers/skin weights, tested windows and real entry/exit; inspect roll as well as joint positions. Use appropriate motion video and compare body/view separately. Match delivery aspect/sensor, not camera matrix alone. Read528source-specific cases; they confer no universal joint limits or asset acceptance.",
+      "reason": "matched facets: contact, motion",
+      "citations": [
+        "docs/knowledge/WRIST_INTERFACE_LEARNINGS_528.md"
+      ],
+      "authority": "supported"
+    },
+    {
+      "id": "native_precision528",
+      "status": "supported",
+      "kind": "learning",
+      "tags": [
+        "contact",
+        "motion"
+      ],
+      "sources": [
+        "wrist_observed528"
+      ],
+      "check_kind": "technical",
+      "action": "Check evaluated blast radius, including cross-region skin weights. Distinguish representation error from anatomical/visual tolerance using scale, original failed metrics and negative controls.528four-f32-increment bound is transport only. Do not widen anatomy or hide real changes; preserve frozen domains and inspect images independently.",
+      "reason": "matched facets: contact, motion",
+      "citations": [
+        "docs/knowledge/WRIST_INTERFACE_LEARNINGS_528.md"
+      ],
+      "authority": "supported"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "identity",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "contact",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "garment",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "geography",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sword",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "narrative",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "quotation",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "sound",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "captions",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "retrieval",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "narration_a",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "single_wrap",
+      "reason": "not current authority/workflow"
+    },
+    {
+      "id": "gpu_ban",
+      "reason": "not current authority/workflow"
+    },
+    {
+      "id": "music_reference",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_audio",
+      "reason": "outside declared impact facets"
+    },
+    {
+      "id": "au_review",
+      "reason": "outside declared impact facets"
+    }
+  ],
+  "supporting_search": [
+    {
+      "id": "render_profile",
+      "status": "supported",
+      "role": "supporting_only"
+    },
+    {
+      "id": "current_state",
+      "status": "adopted",
+      "role": "supporting_only"
+    },
+    {
+      "id": "standing_ops528",
+      "status": "adopted",
+      "role": "supporting_only"
+    },
+    {
+      "id": "narrative",
+      "status": "adopted",
+      "role": "supporting_only"
+    },
+    {
+      "id": "geography",
+      "status": "supported",
+      "role": "supporting_only"
+    }
+  ],
+  "resource_checks": [],
+  "blockers": [],
+  "dispatch_ready": true,
+  "gaps": [
+    "Detailed linked asset/experiment histories are not exhaustively re-audited in this nine-document pilot.",
+    "Legacy742-turn capture has one truncated response;588 candidates are not all reconciled or approved.",
+    "Task/entity descriptors and dependency relationships are manually curated, not extracted from Blender automatically.",
+    "No new visual/audio review, paid generation, production renderer promotion or release authorization is supplied by a context packet."
+  ],
+  "open_decisions": [],
+  "limits": "Planning readiness is not execution authorization. Manually curated scope and authority records require agent verification. CLI enforces evidence structure/freshness, not honesty or perceptual quality.",
+  "current_authority511": {
+    "policy": {
+      "path": "results/quality511/DIRECTOR511.md",
+      "sha256": "5a78bfbe942c6d3acaf265b5d520362646ee2928ba353bd4073f532d50547407"
+    },
+    "engine_sha256": "510e6a6a73ae3a5b02e89a89a899a920c685ed859ee41fd776ba9ee54835a5e9",
+    "status": {
+      "path": "docs/planning/RELEASE_01_STATUS.json",
+      "sha256": "b3580dc5279ae652f53bf62b86525a5627d172cf51fb0c610089bc208ad69a60"
+    },
+    "exchange": 529,
+    "next": "529head/neck-facing correction only, preserving accepted616grip/drop/horse. See results/head529for current plan, evidence and scope; same task and602..626authority. Later hoist/flag remains unfinished.",
+    "execution_authority": {
+      "source": "results/hoist530/DIRECTOR530.md",
+      "scope": "530up50additional cycles, original task and627..676standing grant. First fixed3pose experiment only; no spending/model/provider/production acceptance."
+    },
+    "canonical_task": null,
+    "scope": "Current records supersede historical capsules; no source grants authority by implication."
+  },
+  "packet_digest": "52a98ff4981efad840abab77365640e9acf555f16cef4c5c31b95cc6adb983be"
+}

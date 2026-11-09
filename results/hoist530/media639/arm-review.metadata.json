@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/hoist530/media639/arm-clean.mp4",
+    "sha256": "b048f3b05b00368e2f9479e13c6b949afd4852995bdccefe13550b5504790d58"
+  },
+  "frame_map": {
+    "path": "results/hoist530/media639/arm-frame-map.json",
+    "sha256": "b9512d5c4686694af0d217aeae8197d11ac0139d2a3d12cce16cec0cfe7df183"
+  },
+  "candidate": {
+    "path": "results/hoist530/media639/arm-review.mp4",
+    "sha256": "aba14e440e28891e43df0ad2a5bcce9c9abfe9b7e86f05954117ab31467eb078"
+  },
+  "clip_id": "Clear arm view",
+  "revision": "530-639",
+  "status": "PENDING",
+  "fps": "24",
+  "frame_count": 76,
+  "picture_size": [
+    960,
+    530
+  ],
+  "gutter_pixels": 108,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 75,
+      "offset": 301,
+      "source_id": ".runtime/factory-native/hoist530-c639-sourceRead/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PENDING",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged."
+}

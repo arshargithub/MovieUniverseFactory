@@ -1,0 +1,307 @@
+[
+  {
+    "id": "sourceRead",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c631/source-read.json",
+      "sha256": "5c2f4e1b45ec4cea657d92a016f8f22a50d8662b746fb660947408a5e991326e"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/head529-c624-headAlign/scene.blend",
+      "sha256": "18d2736df0427fc54658125c531a198fe5476c103e29dc6b3ff1039157504eb0"
+    },
+    "acceptance": "Read-only accepted624source; no target promotion."
+  },
+  {
+    "id": "pose",
+    "kind": "proof",
+    "depends_on": [
+      "sourceRead"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c631/pose-recipe.json",
+      "sha256": "49b70782ca5f69f630fc09d5bf4bb36ea7e367364d874f39ac74fc0d8b1a0eb4"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/head529-c624-headAlign/scene.blend",
+      "sha256": "18d2736df0427fc54658125c531a198fe5476c103e29dc6b3ff1039157504eb0"
+    },
+    "acceptance": "Worst314side and elevated palm-quarter/dorsal first: wrist must rise instead of dip, arm bends without a locked corner or inverted wrist, fist encloses shaft and cuff stays connected. Then330/348in revealing same-hand-side rear and actual intended framing. All140source preservation/rigid301hand/posed enclosure/raw surface guards remain; later complete motion/flag integration separate."
+  },
+  {
+    "id": "middleSide",
+    "kind": "proof",
+    "depends_on": [
+      "pose"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c631/middleSide.json",
+      "sha256": "09998d05210da021073d84fbbcea455d92e6d40111323ad738bed18bd6a98e33"
+    },
+    "acceptance": "Actual failed phase first, not merely final high pose."
+  },
+  {
+    "id": "middlePalmar",
+    "kind": "proof",
+    "depends_on": [
+      "pose"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c631/middlePalmar.json",
+      "sha256": "f07f11a51bb6330a63411042bfa2066bff172223d2d21531b907ffc180af6133"
+    },
+    "acceptance": "Actual failed phase first, not merely final high pose."
+  },
+  {
+    "id": "middleDorsal",
+    "kind": "proof",
+    "depends_on": [
+      "pose"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c631/middleDorsal.json",
+      "sha256": "cc2c4e29a7d580cc9d102aea1a42578c98626d1df19ba5c0773075407aede241"
+    },
+    "acceptance": "Actual failed phase first, not merely final high pose."
+  },
+  {
+    "id": "highSide",
+    "kind": "proof",
+    "depends_on": [
+      "pose"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c628/draft5/highSide-recipe.json",
+      "sha256": "6d2db0dbae30ae5eedc82d825d5574687cda213f64144ac5fe32c9124b9ff27b"
+    },
+    "acceptance": "Actual posed reference/skin/interface evidence only; no continuous motion or automatic art pass."
+  },
+  {
+    "id": "highPalmar",
+    "kind": "proof",
+    "depends_on": [
+      "pose"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c628/draft5/highPalmar-recipe.json",
+      "sha256": "503d79c3a39ff34a02db717c18e4a01131baa1cfb3def2a9c95f8d057fdd1ff7"
+    },
+    "acceptance": "Actual posed reference/skin/interface evidence only; no continuous motion or automatic art pass."
+  },
+  {
+    "id": "highDorsal",
+    "kind": "proof",
+    "depends_on": [
+      "pose"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c628/draft5/highDorsal-recipe.json",
+      "sha256": "6d4906299434857ff01a87e6d617bc91e55702b8b39d6040193169d6d58ca09b"
+    },
+    "acceptance": "Actual posed reference/skin/interface evidence only; no continuous motion or automatic art pass."
+  },
+  {
+    "id": "side",
+    "kind": "proof",
+    "depends_on": [
+      "pose"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c628/draft5/side-recipe.json",
+      "sha256": "9753700b2bceac416e818c45f8f1f8e9c18d1f69f3c777bf30815b8c4f116790"
+    },
+    "acceptance": "Actual posed reference/skin/interface evidence only; no continuous motion or automatic art pass."
+  },
+  {
+    "id": "reverse",
+    "kind": "proof",
+    "depends_on": [
+      "pose"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c628/draft5/reverse-recipe.json",
+      "sha256": "5d83757d59363ff01cb180d21491430c8cd05245da02671d4b017df58c5d4fd2"
+    },
+    "acceptance": "Actual posed reference/skin/interface evidence only; no continuous motion or automatic art pass."
+  },
+  {
+    "id": "context",
+    "kind": "proof",
+    "depends_on": [
+      "pose"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c628/draft5/context-recipe.json",
+      "sha256": "1a1c2a9bcc3aef00cb83551ab00ce1832fd44bfa12b9844b1352b7e372b40f61"
+    },
+    "acceptance": "Actual posed reference/skin/interface evidence only; no continuous motion or automatic art pass."
+  },
+  {
+    "id": "palmar",
+    "kind": "proof",
+    "depends_on": [
+      "pose"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c628/draft5/palmar-recipe.json",
+      "sha256": "bcfac824631588cc212458616b14c73f77302f5b1ba903a806a6cf2dd30378b3"
+    },
+    "acceptance": "Actual posed reference/skin/interface evidence only; no continuous motion or automatic art pass."
+  },
+  {
+    "id": "dorsal",
+    "kind": "proof",
+    "depends_on": [
+      "pose"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c628/draft5/dorsal-recipe.json",
+      "sha256": "9e17ac4de2d03d667a271871066f43ab8fd1a8c3f28656e72c02c20e74fba04c"
+    },
+    "acceptance": "Actual posed reference/skin/interface evidence only; no continuous motion or automatic art pass."
+  }
+]

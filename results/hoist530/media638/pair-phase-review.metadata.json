@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "source": {
+    "path": "results/hoist530/media638/pair-phase-clean.mp4",
+    "sha256": "91a5396667ce8775c66322b1eb6658ef3f10d284d345a3dbb613e3e009d1ae9d"
+  },
+  "frame_map": {
+    "path": "results/hoist530/media638/pair-phase-frame-map.json",
+    "sha256": "a28c8b09f83b7823d5481781d716fa761b3cb8204b6518dfbf4179337aeef8ad"
+  },
+  "candidate": {
+    "path": "results/hoist530/media638/pair-phase-review.mp4",
+    "sha256": "f024b79c62136440afcd90c386efca8e2e8e19c21ea9fac509776628491eb8c5"
+  },
+  "clip_id": "Phase reference",
+  "revision": "530-638",
+  "status": "PENDING",
+  "fps": "24",
+  "frame_count": 101,
+  "picture_size": [
+    960,
+    690
+  ],
+  "gutter_pixels": 108,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 100,
+      "offset": 276,
+      "source_id": ".runtime/factory-native/hoist530-c637-flag/scene.blend"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PENDING",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged."
+}

@@ -1,0 +1,316 @@
+[
+  {
+    "id": "motion",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/motion.json",
+      "sha256": "e5759a9b8bebdf592539fc2fcbed004fa500835593fed3b6bc94c911241a6e7d"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/head529-c624-headAlign/scene.blend",
+      "sha256": "18d2736df0427fc54658125c531a198fe5476c103e29dc6b3ff1039157504eb0"
+    },
+    "acceptance": "Actual complete native motion/140frame frozen domains, visible-carrier affine bound and mask/source values outside authored interval, expected posed hand/shaft/enclosure. Compare314/330/348joint controls with633, measure actual collar-geometry phase clocks, inspect317minimum-elbow/wrist and real entry/exit. Then actual dense native24fps side sequence and intended/revealing phase controls; stills/numeric clocks cannot qualify fluidity or Director AV."
+  },
+  {
+    "id": "keySide",
+    "kind": "proof",
+    "depends_on": [
+      "motion"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/keySide.json",
+      "sha256": "9ba1fcd1dce77a207709de2913120ea7852b4045fef837ea400ad7219f93c5e0"
+    },
+    "acceptance": "Actual new full-motion phase/interface evidence; no Director or automatic art pass."
+  },
+  {
+    "id": "palmar",
+    "kind": "proof",
+    "depends_on": [
+      "motion"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/palmar.json",
+      "sha256": "df3d464445671e10e2babafa213c0e2167146d4f0081d22023c1a84dc4581c20"
+    },
+    "acceptance": "Actual new full-motion phase/interface evidence; no Director or automatic art pass."
+  },
+  {
+    "id": "dorsal",
+    "kind": "proof",
+    "depends_on": [
+      "motion"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/dorsal.json",
+      "sha256": "50056a0a4a39e1871dfd024f8cd5525c7c5763ecb67e607c381fec9bb1c663c1"
+    },
+    "acceptance": "Actual new full-motion phase/interface evidence; no Director or automatic art pass."
+  },
+  {
+    "id": "reverse",
+    "kind": "proof",
+    "depends_on": [
+      "motion"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/reverse.json",
+      "sha256": "0a56d0e706488785fb371dcd6b6d8ad198e95cd2278a86d725bd3d45cad50bab"
+    },
+    "acceptance": "Actual new full-motion phase/interface evidence; no Director or automatic art pass."
+  },
+  {
+    "id": "intended",
+    "kind": "proof",
+    "depends_on": [
+      "motion"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/intended.json",
+      "sha256": "2701ffea77453c70032a94ac189e087a25046bd57b297fcb371afcd76f1814f4"
+    },
+    "acceptance": "Actual new full-motion phase/interface evidence; no Director or automatic art pass."
+  },
+  {
+    "id": "dense0",
+    "kind": "proof",
+    "depends_on": [
+      "motion"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/dense0.json",
+      "sha256": "460f0d223b9f3014b647a5d94843153ed8c819126c31415f7a12dcc2eb201869"
+    },
+    "acceptance": "Actual every-frame native24fpsmoving evidence; no sparse frame retiming or static motion claim."
+  },
+  {
+    "id": "dense1",
+    "kind": "proof",
+    "depends_on": [
+      "motion"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/dense1.json",
+      "sha256": "027ddf150a1b99cf5eace425e38586b61ce21d8ff8dbcff1b72e033429dde57d"
+    },
+    "acceptance": "Actual every-frame native24fpsmoving evidence; no sparse frame retiming or static motion claim."
+  },
+  {
+    "id": "dense2",
+    "kind": "proof",
+    "depends_on": [
+      "motion"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/dense2.json",
+      "sha256": "729df08cbae79ec1ac50ccce75d584190bcc947bad9983da827e760cf59a5bf1"
+    },
+    "acceptance": "Actual every-frame native24fpsmoving evidence; no sparse frame retiming or static motion claim."
+  },
+  {
+    "id": "dense3",
+    "kind": "proof",
+    "depends_on": [
+      "motion"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/dense3.json",
+      "sha256": "5a62bfa61dce298d707493a1fb99b92c73d5350c854ad02647fb6f5791243dd3"
+    },
+    "acceptance": "Actual every-frame native24fpsmoving evidence; no sparse frame retiming or static motion claim."
+  },
+  {
+    "id": "dense4",
+    "kind": "proof",
+    "depends_on": [
+      "motion"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/dense4.json",
+      "sha256": "e4df00e9ccd560c697e0d9af38f4dd6a6cf68c21f60fbd44c75973a3b76d2403"
+    },
+    "acceptance": "Actual every-frame native24fpsmoving evidence; no sparse frame retiming or static motion claim."
+  },
+  {
+    "id": "dense5",
+    "kind": "proof",
+    "depends_on": [
+      "motion"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/dense5.json",
+      "sha256": "be9e9112246f7d475154741ccbdc8c16e3b11108bb99816d118a20e261464467"
+    },
+    "acceptance": "Actual every-frame native24fpsmoving evidence; no sparse frame retiming or static motion claim."
+  },
+  {
+    "id": "dense6",
+    "kind": "proof",
+    "depends_on": [
+      "motion"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529",
+      "hoist530",
+      "hoist_clock530"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c634/draft4/dense6.json",
+      "sha256": "d8b5f7b5a645e36f009b8d88d72190619405295cbcbc5586e35186f43534f676"
+    },
+    "acceptance": "Actual every-frame native24fpsmoving evidence; no sparse frame retiming or static motion claim."
+  }
+]

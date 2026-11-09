@@ -1,0 +1,7 @@
+#530 temporal challenge before any continuous hoist
+
+Static pose checks cannot qualify temporal coordination. Actual accepted-family elbow interior changes from109.16at301to43.68at276; a55degreeupper-arm contribution can nearly cancel that change if synchronized with the forearm. The first sparse pose experiment therefore cannot establish that a continuous rise avoids the old rigid-corner failure, even if all three poses are individually plausible. Do not promote its provisional timing curve unchanged into a motion PASS.
+
+Before continuous authoring, explicitly test forearm-leading/shoulder-following timing against original492..516: the elbow should visibly articulate while the hand stays beside the torso, with shoulder joining to reach high carry. Candidate hypothesis is a short shoulder lag (about0.35of the rising phase rather than0.12), retaining the same high pose, accepted grip/drop/head/horse and source24fps. These fractions are method parameters, not anatomical standards. A fixed-elbow whole-arm rotation is the negative control. Compare actual per-frame local joint/hand path and original phase images, not merely nonzero bone movement. Recheck the altered middle pose/wrist/shoulder and real boundaries; no accepted high or lower-body source is silently changed.
+
+This is advance method review inside the same530grant, not a new Director decision or an automatic exemption from historical stops. Record actual outcome; if the full movement still reads as a locked corner, fail and apply the causal retro before another variant.

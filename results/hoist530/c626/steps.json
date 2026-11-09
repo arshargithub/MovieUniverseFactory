@@ -1,0 +1,92 @@
+[
+  {
+    "id": "inspect",
+    "kind": "proof",
+    "depends_on": [],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c626/inspect-recipe.json",
+      "sha256": "435a15726c1171ec91cc922606a37cea10b94ce9d303be554546b1c043dec978"
+    },
+    "native_parent": {
+      "path": ".runtime/factory-native/head529-c624-headAlign/scene.blend",
+      "sha256": "18d2736df0427fc54658125c531a198fe5476c103e29dc6b3ff1039157504eb0"
+    },
+    "acceptance": "Closed source-preserving readback only, not target/pose/continuous-performance qualification."
+  },
+  {
+    "id": "matched",
+    "kind": "proof",
+    "depends_on": [
+      "inspect"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c626/matched-recipe.json",
+      "sha256": "7dc1d1657491c1d0ddf0d537556d4644ed9c06e28dbe1820933af02c60b18df7"
+    },
+    "acceptance": "Actual same-source unaccepted hoist diagnostic evidence only; no scene/shot promotion."
+  },
+  {
+    "id": "reverse",
+    "kind": "proof",
+    "depends_on": [
+      "inspect"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c626/reverse-recipe.json",
+      "sha256": "5d83757d59363ff01cb180d21491430c8cd05245da02671d4b017df58c5d4fd2"
+    },
+    "acceptance": "Actual same-source unaccepted hoist diagnostic evidence only; no scene/shot promotion."
+  },
+  {
+    "id": "front",
+    "kind": "proof",
+    "depends_on": [
+      "inspect"
+    ],
+    "requirements": [
+      "preservation",
+      "leader",
+      "director_av",
+      "ownership455",
+      "flag455",
+      "grasp_form475",
+      "drop_clock527",
+      "head529"
+    ],
+    "native_recipe": {
+      "path": "results/hoist530/c626/front-recipe.json",
+      "sha256": "39d285c3fac6b656a3a48c751bf51ea6d93642a0d820dbbf6065bac06c7f9a14"
+    },
+    "acceptance": "Actual same-source unaccepted hoist diagnostic evidence only; no scene/shot promotion."
+  }
+]

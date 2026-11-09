@@ -1,0 +1,38 @@
+{
+  "package": "hoist530",
+  "task": "sikh335-supporting-appearance",
+  "start": 627,
+  "end": 676,
+  "artifact": {
+    "path": ".runtime/factory-native/head529-c624-headAlign/scene.blend",
+    "sha256": "18d2736df0427fc54658125c531a198fe5476c103e29dc6b3ff1039157504eb0"
+  },
+  "kind": "target_form",
+  "consumer_steps": [
+    "pose"
+  ],
+  "accepted": false,
+  "production_use": false,
+  "hypothesis": "Use accepted301to276pose/heel/grasp family in the actual torso frame. Lift upper arm independently to relocate elbow while forearm/wrist retain the sampled family direction; rebuild actual wrist/carrier body rim, carry pole with hand. Fixed55degreeupper-lift hypothesis and310..323rise/323..337hold/337..352recovery. Three poses first, no sparse-to-motion promotion.",
+  "known_failures": [
+    "Source624has accepted local grip/drop/head, but its later forward/shelf hoist is unaccepted. Current construction remains a diagnostic target."
+  ],
+  "frozen_domains": [
+    "Accepted624drop252..301and head/torso/right arm/horse/rearing/tail, all non-Larm bone poses, raw meshes/materials/UV, production camera/geography/audio and source masters."
+  ],
+  "next_discriminator": "Actual314/330/348posed body/hand/pole with140frame non-arm/head/right-hand/horse and unchanged outside-pose hand checks; raw geometry/surfaces preserved. Inspect330side/palmar/dorsal worst-first against original reference516and accepted clasp, then middle/recovery and actual portrait. Pose marker forbids continuous playback. Numeric closure cannot pass anatomy or natural motion.",
+  "observations": [
+    {
+      "path": "results/hoist530/DIRECTOR530.md",
+      "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+    },
+    {
+      "path": "results/hoist530/ACCEPTANCE530.json",
+      "sha256": "7109048e8e645a22eb9ebe342524a696cce4b5017acb8b1b6863ed246df28a98"
+    },
+    {
+      "path": "results/hoist530/OBSERVATIONS626.md",
+      "sha256": "fd2fdad6d65cc1e4b75dc56587dec8ff428de15cd7911d8fb694f14d5c3e235f"
+    }
+  ]
+}

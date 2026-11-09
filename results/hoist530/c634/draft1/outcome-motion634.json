@@ -1,0 +1,876 @@
+{
+  "version": 1,
+  "authority": {
+    "path": "results/hoist530/DIRECTOR530.md",
+    "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+  },
+  "anchors": [
+    {
+      "id": "director460",
+      "source": {
+        "path": "results/nihang460-arm-review-failure/DIRECTOR.md",
+        "sha256": "bcd66a24701be41a589729c9486770d7293e4bb38a1a2b134342fddc4ee08e39"
+      },
+      "source_excerpt": "Reference spear arm nearly straight at ground tap; rein elbow straighter.",
+      "assertion": "Reference-led both-arm performance: a low, near-extended spear arm at ground tap; an open responsive rein reach; coordinated shoulder/elbow/forearm in the hoist and landing, without a persistent shelf-like forearm or fixed right-angle arm."
+    },
+    {
+      "id": "grasp475",
+      "assertion": "A natural enclosing spear grip with a curled thumb above the finger stack, supported by the retained wrist; no erect thumb, backwards finger curl or crushed contact.",
+      "source": {
+        "path": "results/spear478-micro/AUTHORITY.md",
+        "sha256": "12f957cd1924ab0b5e045831743162a977c0ef4ac5c91dab7b72cc1cb36bf210"
+      },
+      "source_excerpt": "thumb should be above the fingers, not below"
+    },
+    {
+      "id": "drop523",
+      "source": {
+        "path": "results/drop523-initial-side/DIRECTOR523_524.md",
+        "sha256": "80258ebd332d9b50f2af8b1ff92afc6fdd0b211ee11b8cda41846a9d363f0dd3"
+      },
+      "source_excerpt": "Preserve the accepted grip and follow the reference.",
+      "assertion": "Reference-led initial side-drop: upper arm nearly still, forearm lowers the spear beside the rider into a low ground tap, without forward reaching, a locked elbow, an extreme wrist bend or a snapped transition."
+    },
+    {
+      "id": "staging527",
+      "source": {
+        "path": "results/staging527/DIRECTOR527.md",
+        "sha256": "6ea76768ae2314cdfc10e0e8945fe3194fb339d90bcba1d429f40f526ab2bd7d"
+      },
+      "source_excerpt": "do the staging/body-pose proof before continuing the drop correction",
+      "assertion": "527staging: correct support, torso/shoulder gesture frame, motorcycle-directed attention and comparable viewing geometry before drop. No117degreeplant/forward shelf protected by accepted hand."
+    },
+    {
+      "id": "head529",
+      "source": {
+        "path": "results/head529/DIRECTOR529.md",
+        "sha256": "d5940f555723c295865fcab7a93976f3beb94550f668c50e3f888601180d19ba"
+      },
+      "source_excerpt": "the head is not facing the same direction as the torso",
+      "assertion": "Head and torso face the same horizontal direction through the approved initial side drop, with credible source head inclination and coherent face/eyes/beard/turban. Preserve approved grip, both arms/drop and horse/rearing; no camera-dependent head aim or neck/attachment break."
+    },
+    {
+      "id": "hoist530",
+      "source": {
+        "path": "results/hoist530/DIRECTOR530.md",
+        "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+      },
+      "source_excerpt": "approved go ahead",
+      "assertion": "Reference-faithful hoist: hand rises beside the torso to near eye level with changing shoulder/elbow/forearm articulation, natural retained grasp/wrist, upright legible spear and supported mounted posture; no forward reach, locked shelf or face-crossing trick."
+    }
+  ],
+  "claims": [
+    {
+      "id": "spear_plant",
+      "anchor": "director460",
+      "criterion": "leader",
+      "cell": "spear_plant",
+      "phase": "ground tap/loading",
+      "subject": "spear arm",
+      "positive_feature": "Slower deliberate hand lowering BESIDE hip into grounded strike, nearly extended elbow, then faster rear/hoist entry; no forward reach, sideways shelf or path discontinuity.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        450,
+        460,
+        471,
+        480,
+        489,
+        498,
+        505
+      ],
+      "candidate_frames": [
+        276,
+        289,
+        296,
+        300,
+        303,
+        307,
+        314,
+        318
+      ],
+      "views": [
+        "leader_left_chain434",
+        "leader_left_chain434_reverse",
+        "leader_fullrear455"
+      ]
+    },
+    {
+      "id": "rein_support",
+      "anchor": "director460",
+      "criterion": "leader",
+      "cell": "rein_support",
+      "phase": "load/crest/landing",
+      "subject": "rein arm",
+      "positive_feature": "Open forward/downward reach with responsive elbow and neutral wrist, no fixed90degree bracket.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        471,
+        480,
+        510,
+        549
+      ],
+      "candidate_frames": [
+        276,
+        294,
+        303,
+        310,
+        314,
+        318,
+        324,
+        333,
+        343,
+        350,
+        367
+      ],
+      "views": [
+        "rein441_R_chain",
+        "rein441_R_reverse_chain",
+        "leader_fullrear455"
+      ]
+    },
+    {
+      "id": "spear_hoist",
+      "anchor": "director460",
+      "criterion": "leader",
+      "cell": "spear_hoist",
+      "phase": "rise/command",
+      "subject": "spear arm",
+      "positive_feature": "Purposeful coordinated shoulder/elbow/forearm/shaft hoist; changes task pose rather than preserving horizontal forearm.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        498,
+        510
+      ],
+      "candidate_frames": [
+        314,
+        318,
+        324,
+        333,
+        343
+      ],
+      "views": [
+        "leader_left_chain434",
+        "leader_left_chain434_reverse",
+        "leader_fullrear455"
+      ]
+    },
+    {
+      "id": "arm_settle",
+      "anchor": "director460",
+      "criterion": "leader",
+      "cell": "arm_settle",
+      "phase": "landing/settle",
+      "subject": "both arms",
+      "positive_feature": "Both arms absorb/support landing and settle into commanding support without contact/wrist or boundary failure.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        549
+      ],
+      "candidate_frames": [
+        343,
+        350,
+        358,
+        367
+      ],
+      "views": [
+        "leader_fullrear455",
+        "leader_left_chain434",
+        "rein441_R_chain"
+      ]
+    },
+    {
+      "id": "grasp475_enclosure",
+      "criterion": "grasp_form475",
+      "cell": "enclosure",
+      "anchor": "grasp475",
+      "positive_feature": "Four fingers enclose cylinder against palm",
+      "phase": "Grip form under frozen source wrist/arm/shaft",
+      "subject": "Left spear grasp",
+      "reference": "grip_detail474",
+      "reference_binding": {
+        "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+        "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+      },
+      "reference_role": "directional_design",
+      "reference_frames": [
+        0
+      ],
+      "candidate_frames": [
+        276,
+        303,
+        333
+      ],
+      "views": [
+        "grip479_front",
+        "grip479_reverse",
+        "grip479_top",
+        "grip481_palmar",
+        "grip481_dorsal",
+        "grip481_axial"
+      ]
+    },
+    {
+      "id": "grasp475_thumb",
+      "criterion": "grasp_form475",
+      "cell": "thumb",
+      "anchor": "grasp475",
+      "positive_feature": "Curled/opposed thumb caps finger stack; thumb side above pinky, not an erect gesture or inverted hand.",
+      "phase": "Grip form under frozen source wrist/arm/shaft",
+      "subject": "Left spear grasp",
+      "reference": "grip_detail474",
+      "reference_binding": {
+        "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+        "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+      },
+      "reference_role": "directional_design",
+      "reference_frames": [
+        0
+      ],
+      "candidate_frames": [
+        276,
+        303,
+        333
+      ],
+      "views": [
+        "grip479_front",
+        "grip479_reverse",
+        "grip479_top",
+        "grip481_palmar",
+        "grip481_dorsal",
+        "grip481_axial"
+      ]
+    },
+    {
+      "id": "grasp475_wrist",
+      "criterion": "grasp_form475",
+      "cell": "wrist",
+      "anchor": "grasp475",
+      "positive_feature": "Supported nonbackward wrist/hand hinge",
+      "phase": "Grip form under frozen source wrist/arm/shaft",
+      "subject": "Left spear grasp",
+      "reference": "grip_detail474",
+      "reference_binding": {
+        "path": "results/grip474-low-arm/references/hojoundo-grip.png",
+        "sha256": "67859d186dc8ac15f506ff58c5f06eb5323577dae601ab5c33694cf9e4cb7b9f"
+      },
+      "reference_role": "directional_design",
+      "reference_frames": [
+        0
+      ],
+      "candidate_frames": [
+        276,
+        303,
+        333
+      ],
+      "views": [
+        "grip479_front",
+        "grip479_reverse",
+        "grip479_top",
+        "grip481_palmar",
+        "grip481_dorsal",
+        "grip481_axial"
+      ]
+    },
+    {
+      "id": "drop_hold",
+      "criterion": "leader",
+      "cell": "drop_hold",
+      "anchor": "drop523",
+      "positive_feature": "Reference-led initial side-drop: upper arm nearly still, forearm lowers the spear beside the rider into a low ground tap, without forward reaching, a locked elbow, an extreme wrist bend or a snapped transition.",
+      "phase": "drop_hold",
+      "subject": "Whole spear arm, wrist and pole ground interface",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        438,
+        444
+      ],
+      "candidate_frames": [
+        276,
+        281
+      ],
+      "views": [
+        "connection519_drop_full",
+        "connection519_chain_reverse"
+      ]
+    },
+    {
+      "id": "drop_descent",
+      "criterion": "leader",
+      "cell": "drop_descent",
+      "anchor": "drop523",
+      "positive_feature": "Reference-led initial side-drop: upper arm nearly still, forearm lowers the spear beside the rider into a low ground tap, without forward reaching, a locked elbow, an extreme wrist bend or a snapped transition.",
+      "phase": "drop_descent",
+      "subject": "Whole spear arm, wrist and pole ground interface",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        450,
+        456
+      ],
+      "candidate_frames": [
+        288,
+        294
+      ],
+      "views": [
+        "connection519_drop_full",
+        "connection519_chain_reverse"
+      ]
+    },
+    {
+      "id": "drop_tap",
+      "criterion": "leader",
+      "cell": "drop_tap",
+      "anchor": "drop523",
+      "positive_feature": "Reference-led initial side-drop: upper arm nearly still, forearm lowers the spear beside the rider into a low ground tap, without forward reaching, a locked elbow, an extreme wrist bend or a snapped transition.",
+      "phase": "drop_tap",
+      "subject": "Whole spear arm, wrist and pole ground interface",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        462
+      ],
+      "candidate_frames": [
+        298,
+        299,
+        300
+      ],
+      "views": [
+        "connection519_drop_full",
+        "connection519_chain_reverse"
+      ]
+    },
+    {
+      "id": "staging527_frame_alignment",
+      "criterion": "leader",
+      "cell": "staging_projection",
+      "anchor": "staging527",
+      "positive_feature": "Reference-compatible torso/shoulder presentation and labelled facing/body-scale/camera relationship, not camera eye-contact.",
+      "phase": "mounted_frame527",
+      "subject": "Mounted body/gesture/attention frame",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        438,
+        444,
+        462
+      ],
+      "candidate_frames": [
+        276,
+        294,
+        300
+      ],
+      "views": [
+        "connection519_drop_full",
+        "connection519_chain_reverse",
+        "connection519_chain"
+      ]
+    },
+    {
+      "id": "staging527_mounted_support",
+      "criterion": "leader",
+      "cell": "staging_support",
+      "anchor": "staging527",
+      "positive_feature": "Pelvis remains seated with credible torso/shoulder support and unchanged horse local performance.",
+      "phase": "mounted_frame527",
+      "subject": "Mounted body/gesture/attention frame",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        438,
+        444,
+        462
+      ],
+      "candidate_frames": [
+        276,
+        294,
+        300
+      ],
+      "views": [
+        "connection519_drop_full",
+        "connection519_chain_reverse",
+        "connection519_chain"
+      ]
+    },
+    {
+      "id": "staging527_directed_attention",
+      "criterion": "leader",
+      "cell": "staging_attention",
+      "anchor": "staging527",
+      "positive_feature": "Head/neck attention is directed toward the actual lower motorcycle, independently of the filming camera.",
+      "phase": "mounted_frame527",
+      "subject": "Mounted body/gesture/attention frame",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        438,
+        444,
+        462
+      ],
+      "candidate_frames": [
+        276,
+        294,
+        300
+      ],
+      "views": [
+        "connection519_drop_full",
+        "connection519_chain_reverse",
+        "connection519_chain"
+      ]
+    },
+    {
+      "id": "staging527_gesture_envelope",
+      "criterion": "leader",
+      "cell": "staging_envelope",
+      "anchor": "staging527",
+      "positive_feature": "Body/shoulder frame permits a steep raised carry and a low near-extended plant beside hip, without protecting the rejected117degreeend pose.",
+      "phase": "mounted_frame527",
+      "subject": "Mounted body/gesture/attention frame",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        438,
+        444,
+        462
+      ],
+      "candidate_frames": [
+        276,
+        294,
+        300
+      ],
+      "views": [
+        "connection519_drop_full",
+        "connection519_chain_reverse",
+        "connection519_chain"
+      ]
+    },
+    {
+      "id": "drop527_carry",
+      "criterion": "leader",
+      "cell": "drop527_carry",
+      "anchor": "drop523",
+      "positive_feature": "A raised hand beside the shoulder and a steep projected forearm carry the upright spear; no forward shelf and no face obstruction.",
+      "phase": "carry",
+      "subject": "Whole spear arm, wrist and pole ground interface",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        438,
+        441,
+        444
+      ],
+      "candidate_frames": [
+        276,
+        279,
+        281
+      ],
+      "views": [
+        "connection519_stage_reference",
+        "connection519_stage_reverse",
+        "connection519_drop_full",
+        "connection519_palmar",
+        "connection519_dorsal"
+      ]
+    },
+    {
+      "id": "drop527_descent",
+      "criterion": "leader",
+      "cell": "drop527_descent",
+      "anchor": "drop523",
+      "positive_feature": "The forearm supplies most of the lowering beside the torso; the elbow opens with a comparatively quiet upper arm, without a forward reach, fixed elbow or extreme wrist fold.",
+      "phase": "descent",
+      "subject": "Whole spear arm, wrist and pole ground interface",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        447,
+        450,
+        453,
+        456
+      ],
+      "candidate_frames": [
+        282,
+        286,
+        290,
+        294
+      ],
+      "views": [
+        "connection519_stage_reference",
+        "connection519_stage_reverse",
+        "connection519_drop_full",
+        "connection519_palmar",
+        "connection519_dorsal"
+      ]
+    },
+    {
+      "id": "drop527_plant",
+      "criterion": "leader",
+      "cell": "drop527_plant",
+      "anchor": "drop523",
+      "positive_feature": "The deliberately lowered spear meets the actual hill at about0.8s and remains planted while the body settles; the enclosing fist and upright shaft contact stay intact.",
+      "phase": "plant",
+      "subject": "Whole spear arm, wrist and pole ground interface",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        462,
+        465
+      ],
+      "candidate_frames": [
+        296,
+        297,
+        300
+      ],
+      "views": [
+        "connection519_stage_reference",
+        "connection519_stage_reverse",
+        "connection519_drop_full",
+        "connection519_palmar",
+        "connection519_dorsal"
+      ]
+    },
+    {
+      "id": "drop527_exit",
+      "criterion": "leader",
+      "cell": "drop527_exit",
+      "anchor": "drop523",
+      "positive_feature": "The actual300to301handoff retains the staged body/rein support and a connected source-exact fist, with the planted hand/prop world pose held; no disappearance or snap before the separate hoist.",
+      "phase": "exit",
+      "subject": "Whole spear arm, wrist and pole ground interface",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        465
+      ],
+      "candidate_frames": [
+        300,
+        301
+      ],
+      "views": [
+        "connection519_stage_reference",
+        "connection519_stage_reverse",
+        "connection519_drop_full",
+        "connection519_palmar",
+        "connection519_dorsal"
+      ]
+    },
+    {
+      "id": "drop600_carry",
+      "criterion": "leader",
+      "cell": "drop600_carry",
+      "anchor": "director460",
+      "positive_feature": "A raised hand beside the shoulder and a steep projected forearm carry the upright spear; no forward shelf and no face obstruction.",
+      "phase": "carry",
+      "subject": "Whole spear arm, wrist and pole ground interface",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        438,
+        441,
+        444
+      ],
+      "candidate_frames": [
+        276,
+        279,
+        281
+      ],
+      "views": [
+        "connection519_stage_reference",
+        "connection519_stage_reverse",
+        "connection519_drop_full",
+        "connection519_palmar",
+        "connection519_dorsal"
+      ]
+    },
+    {
+      "id": "drop600_descent",
+      "criterion": "leader",
+      "cell": "drop600_descent",
+      "anchor": "director460",
+      "positive_feature": "The forearm supplies most of the lowering beside the torso; the elbow opens with a comparatively quiet upper arm, without a forward reach, fixed elbow or extreme wrist fold.",
+      "phase": "descent",
+      "subject": "Whole spear arm, wrist and pole ground interface",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        447,
+        450,
+        453,
+        456
+      ],
+      "candidate_frames": [
+        282,
+        286,
+        290,
+        294
+      ],
+      "views": [
+        "connection519_stage_reference",
+        "connection519_stage_reverse",
+        "connection519_drop_full",
+        "connection519_palmar",
+        "connection519_dorsal"
+      ]
+    },
+    {
+      "id": "drop600_plant",
+      "criterion": "leader",
+      "cell": "drop600_plant",
+      "anchor": "director460",
+      "positive_feature": "A low, nearly extended spear arm places the fist beside/below the hip at the ground tap, with a natural wrist; ground clearance, an upright shaft or sealed fingers cannot substitute for the opened arm.",
+      "phase": "plant",
+      "subject": "Whole spear arm, wrist and pole ground interface",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        462,
+        465
+      ],
+      "candidate_frames": [
+        296,
+        297,
+        300
+      ],
+      "views": [
+        "connection519_stage_reference",
+        "connection519_stage_reverse",
+        "connection519_drop_full",
+        "connection519_palmar",
+        "connection519_dorsal"
+      ]
+    },
+    {
+      "id": "drop600_exit",
+      "criterion": "leader",
+      "cell": "drop600_exit",
+      "anchor": "director460",
+      "positive_feature": "The actual300to301handoff retains the staged body/rein support and a connected source-exact fist, with the planted hand/prop world pose held; no disappearance or snap before the separate hoist.",
+      "phase": "exit",
+      "subject": "Whole spear arm, wrist and pole ground interface",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        465
+      ],
+      "candidate_frames": [
+        300,
+        301
+      ],
+      "views": [
+        "connection519_stage_reference",
+        "connection519_stage_reverse",
+        "connection519_drop_full",
+        "connection519_palmar",
+        "connection519_dorsal"
+      ]
+    },
+    {
+      "id": "head_facing529",
+      "anchor": "head529",
+      "criterion": "head529",
+      "cell": "facing",
+      "phase": "head_facing529",
+      "subject": "head/neck/torso and carried face",
+      "positive_feature": "Head and torso face the same horizontal direction through the approved initial side drop, with credible source head inclination and coherent face/eyes/beard/turban. Preserve approved grip, both arms/drop and horse/rearing; no camera-dependent head aim or neck/attachment break.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        438,
+        450,
+        463,
+        469
+      ],
+      "candidate_frames": [
+        276,
+        286,
+        296,
+        301
+      ],
+      "views": [
+        "connection519_stage_reference",
+        "connection519_stage_reverse",
+        "connection519_headTorso529"
+      ]
+    },
+    {
+      "id": "hoist530_rise",
+      "anchor": "hoist530",
+      "criterion": "hoist530",
+      "cell": "rise",
+      "phase": "rise",
+      "subject": "Mounted leader spear arm/hand/pole/support",
+      "positive_feature": "Hand rises BESIDE torso through changing forearm/elbow and shoulder contribution; no forward push or locked shelf.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        492,
+        498,
+        504
+      ],
+      "candidate_frames": [
+        310,
+        314,
+        317,
+        323
+      ],
+      "views": [
+        "connection519_hoist_side530",
+        "connection519_hoist_reverse530",
+        "connection519_hoist_context530"
+      ]
+    },
+    {
+      "id": "hoist530_crest",
+      "anchor": "hoist530",
+      "criterion": "hoist530",
+      "cell": "crest",
+      "phase": "crest",
+      "subject": "Mounted leader spear arm/hand/pole/support",
+      "positive_feature": "Near-eye-level side carry, credible wrist/enclosing grip and upright spear clear of face; supported seat and head.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        510,
+        516,
+        522,
+        528,
+        534
+      ],
+      "candidate_frames": [
+        323,
+        330,
+        337
+      ],
+      "views": [
+        "connection519_hoist_side530",
+        "connection519_hoist_reverse530",
+        "connection519_hoist_context530"
+      ]
+    },
+    {
+      "id": "hoist530_recovery",
+      "anchor": "hoist530",
+      "criterion": "hoist530",
+      "cell": "recovery",
+      "phase": "recovery",
+      "subject": "Mounted leader spear arm/hand/pole/support",
+      "positive_feature": "Hand settles with the descending horse into a controlled carry, without wrist flip, disconnected sleeve or frozen horizontal forearm.",
+      "reference": "leader_reference429",
+      "reference_binding": {
+        "path": ".runtime/art-direction/series01-sikh256/references/reference-b.mov",
+        "sha256": "78d0d691e8712c02931876cf0bc405e4869de357f337f531708be7a7da4898e2"
+      },
+      "reference_role": "faithful_motion",
+      "reference_frames": [
+        540,
+        546,
+        552
+      ],
+      "candidate_frames": [
+        338,
+        348,
+        352,
+        376
+      ],
+      "views": [
+        "connection519_hoist_side530",
+        "connection519_hoist_reverse530",
+        "connection519_hoist_context530"
+      ]
+    }
+  ],
+  "scope527": "Current target-level carry/descent/plant/exit. All original anchors/claims retained for audit; no whole integration or automatic artistic acceptance. Full integration requires explicit canonical reconciliation of historical criterion-anchor versions."
+}

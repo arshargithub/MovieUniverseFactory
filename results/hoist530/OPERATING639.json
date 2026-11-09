@@ -1,0 +1,108 @@
+{
+  "events": [
+    {
+      "episode_id": "grip519",
+      "event_id": "hoist530-prior-wait-ended",
+      "event_type": "wait_ended",
+      "evidence_ref": {
+        "path": "results/hoist530/DIRECTOR530.md",
+        "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "phase": "head_facing529",
+      "reason": null,
+      "run_id": null,
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T16:58:09.955589Z",
+      "wait_id": "head529-review625"
+    },
+    {
+      "disposition": "Exact head529package accepted; hoist next; up50cycles, governance retained.",
+      "episode_id": "grip519",
+      "event_id": "hoist530-approval",
+      "event_type": "human_review",
+      "evidence_ref": {
+        "path": "results/hoist530/DIRECTOR530.md",
+        "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "phase": "head_facing529",
+      "reason": null,
+      "run_id": null,
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T16:58:09.955589Z"
+    },
+    {
+      "activity_id": "hoist530-work",
+      "capture_gap": "Bootstrap/reference source review before this observation is not precisely captured; no invented total.",
+      "episode_id": "grip519",
+      "event_id": "hoist530-work",
+      "event_type": "work_started",
+      "evidence_ref": {
+        "path": "results/hoist530/DIRECTOR530.md",
+        "sha256": "0536a17be7bf3e0a2d922d8e3bb62803c4332e69b2d3a4c5468dc2998f385bb6"
+      },
+      "experiment_id": "SERIES01-NIHANG",
+      "phase": "hoist530",
+      "reason": null,
+      "run_id": null,
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-08T16:58:09.955589Z"
+    },
+    {
+      "activity_id": "hoist530-work",
+      "capture_limits": "Inherited work envelope includes renders and administrative work across continuations; exact net effort and any uncaptured prompt-idle gaps remain unknown. No savings/time claim.",
+      "episode_id": "grip519",
+      "event_id": "hoist530-work-ended",
+      "event_type": "work_ended",
+      "evidence_ref": "results/hoist530/review639/handoff-receipt.json",
+      "experiment_id": "SERIES01-NIHANG",
+      "phase": "hoist530-review",
+      "reason": null,
+      "run_id": null,
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-09T02:54:07.627852+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "hoist530-review639-pending",
+      "event_type": "phase_changed",
+      "evidence_ref": "results/hoist530/review639/handoff-receipt.json",
+      "experiment_id": "SERIES01-NIHANG",
+      "observation": "Complete scoped hoist/physical flag package queued; no artistic/production acceptance; no paid calls or upload in this work package.",
+      "phase": "hoist530-review",
+      "reason": null,
+      "run_id": null,
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-09T02:54:07.627852+00:00"
+    },
+    {
+      "episode_id": "grip519",
+      "event_id": "hoist530-director-wait",
+      "event_type": "wait_started",
+      "evidence_ref": "results/hoist530/review639/handoff-receipt.json",
+      "experiment_id": "SERIES01-NIHANG",
+      "phase": "hoist530-review",
+      "reason": "director_response",
+      "run_id": null,
+      "schema_version": "1.0",
+      "task_id": "sikh335-supporting-appearance",
+      "turn_id": null,
+      "utc": "2026-11-09T02:54:07.627852+00:00",
+      "wait_id": "hoist530-director-review"
+    }
+  ],
+  "usage": "UNKNOWN",
+  "net_effort_seconds": null,
+  "limitation": "No historical interval reconstruction or invented zero-spend total. Current work package made no provider calls; project cumulative billing remains separate."
+}
