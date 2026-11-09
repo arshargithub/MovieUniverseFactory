@@ -1,4 +1,4 @@
-import copy,inspect
+import ast,copy,inspect
 import pytest
 from movie_factory.adapters.blender import nihang_flag455 as h,nihang_patch,nihang_control
 from movie_factory.production_contracts import native_operation
@@ -24,6 +24,12 @@ def test_full_rear_view_is_fixed425camera_only_and_has_bounded_handles():
 
 def test_fullrear_alias_reuses425engine_and_landmarks_not_cycles():
  source=inspect.getsource(nihang_control.run)
- assert "coverage_view='shot425_leader' if recipe.get('view')=='leader_fullrear455'" in source
+ # Exercise the actual pure routing expression, rather than an obsolete
+ # source-string spelling that predates the accepted drop-view alias.
+ assignment=next(n for n in ast.walk(ast.parse(source)) if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='coverage_view' for t in n.targets))
+ expression=compile(ast.Expression(assignment.value),'trusted camera route','eval')
+ route=lambda view:eval(expression,{'__builtins__':{}},{'recipe':{'view':view}})
+ assert route('leader_fullrear455')==route('connection519_drop_full')=='shot425_leader'
+ assert route('connection519_hoist_flag530')=='connection519_hoist_flag530'
  assert "coverage424=coverage_view.startswith(('shot424_','shot425_'))" in source
  assert 'coverage424_module(coverage_view).landmarks' in source

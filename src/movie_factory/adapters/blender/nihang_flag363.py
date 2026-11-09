@@ -27,7 +27,7 @@ def pole_topology(segments=20,rings=32):
  return cp,cf
 
 def clock_frames(final_frame=418):
- if type(final_frame) is not int or final_frame not in {391,418}:raise ValueError('FLAG363_CLOCK_SCOPE')
+ if type(final_frame) is not int or final_frame not in {376,391,418}:raise ValueError('FLAG363_CLOCK_SCOPE')
  return list(range(230,final_frame+1))
 
 def _solve(bpy,out,*,wind_strength,collisions,self_collision,diagnostic=False,reinforced=False,mesh_collider=False,wind_direction=(1,.35,.1),impulse_clamp=0.,final_frame=418):

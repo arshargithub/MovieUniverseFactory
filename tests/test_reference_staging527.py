@@ -66,9 +66,10 @@ def test_late_diagnostic_cannot_change_live_plan_or_record_pass(tmp_path,monkeyp
  with pytest.raises(ValueError,match='HISTORICAL_PLAN'):s.historical_outcome_state(tmp_path,None,live,data)
 
 
-def test_gesture_needs_distinct_active_phase_claims_not_body_targets(tmp_path):
+@pytest.mark.parametrize('phase_name',['pose_drop527','pose_hoist530','arc_pose_hoist530','corrective_pose_hoist530','motion_hoist530'])
+def test_gesture_needs_distinct_active_phase_claims_not_body_targets(tmp_path,phase_name):
  b=brief();b['work_unit']={'phase':'drop'}
- recipe=tmp_path/'recipe.json';recipe.write_text(json.dumps(dict(edits=[dict(kind='mounted_connection519',phase='pose_drop527')])))
+ recipe=tmp_path/'recipe.json';recipe.write_text(json.dumps(dict(edits=[dict(kind='mounted_connection519',phase=phase_name)])))
  b['production_contract397']['operations']=[dict(recipe=dict(path='recipe.json',sha256=p.file_hash(recipe)))]
  with pytest.raises(ValueError,match='GESTURE_PHASE_TARGETS_REQUIRED'):s.motion_phases(tmp_path,b,b['reference_staging527'])
  claims=[dict(id=k,phase=phase,criterion='pose',cell=phase,reference='R',reference_frames=frames,candidate_frames=[276,300],views=['synthetic'],positive_feature=positive) for k,phase,frames,positive in [('c','carry',[438,444],'Raised forearm beside torso.'),('p','plant',[462],'Lowered arm with grounded prop.')]]

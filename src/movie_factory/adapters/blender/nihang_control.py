@@ -21,7 +21,9 @@ GRIP482_VIEWS={'grip482_thumb_oblique','grip482_thumb_over','grip482_finger_obli
 GRIP495_VIEWS={'grip495_shot_medium','grip495_shot_close'}
 WRIST508_VIEWS={'grip508_'+n for n in ['palmar','dorsal','axial','thumb','shotClose','shotMedium']}
 CONNECTION521_VIEWS={'connection521_'+n for n in ['palmar','dorsal','axial','chain_reverse']}
-CONNECTION519_VIEWS={'connection519_'+n for n in ['palmar','dorsal','axial','shotMedium','chain','chain_reverse','drop_full','stage_reference','stage_reverse','stage_context','audit_handles527','audit_reference527','palm_high528','palm_quarter528','headTorso529']}
+CONNECTION519_VIEWS={'connection519_'+n for n in ['palmar','dorsal','axial','shotMedium','chain','chain_reverse','drop_full','stage_reference','stage_reverse','stage_context','audit_handles527','audit_reference527','palm_high528','palm_quarter528','headTorso529','hoist_reference530','hoist_reverse530','hoist_front530','hoist_context530','hoist_side530','hoist_palmar530','hoist_dorsal530']}
+HOIST_FLAG530_VIEWS={'connection519_hoist_flag530','connection519_hoist_flagReverse530'}
+CONNECTION519_VIEWS|=HOIST_FLAG530_VIEWS
 GRIP481_VIEWS={f'grip481_native_{p}_{v}' for p in ('open','compact','full') for v in ('front','reverse','top')}
 ANATOMY386_VIEWS = {'anatomy_chest_front386','anatomy_chest_side386','anatomy_chest_oblique386'}
 
@@ -88,7 +90,13 @@ def validate(recipe):
     return recipe
 
 
-def source_form_use(marker,recipe,connection=None,diagnostic=None):
+def source_form_use(marker,recipe,connection=None,diagnostic=None,hoist=None,pose_only=None,flag_current=None):
+    if recipe.get('view') in HOIST_FLAG530_VIEWS and (pose_only or not isinstance(flag_current,str) or len(flag_current)!=64 or any(c not in '0123456789abcdef' for c in flag_current)):raise ValueError('HOIST530_CURRENT_FLAG_REQUIRED')
+    if recipe.get('view') in {'connection519_hoist_reference530','connection519_hoist_reverse530','connection519_hoist_front530','connection519_hoist_context530','connection519_hoist_side530','connection519_hoist_palmar530','connection519_hoist_dorsal530'}|HOIST_FLAG530_VIEWS:
+        if hoist!='18d2736df0427fc54658125c531a198fe5476c103e29dc6b3ff1039157504eb0' or recipe['operation']!='nihang_frames' or not all(276<=f<=391 for f in recipe['frames']):raise ValueError('HOIST530_DIAGNOSTIC_SCOPE')
+        if pose_only and not all(f in {301,314,330,348} for f in recipe['frames']):raise ValueError('HOIST530_POSE_ONLY_NOT_MOTION')
+        return  # Source624diagnosis only; no artistic/production qualifier.
+
     if (connection in {'staging527-diagnostic-276:300','staging527-diagnostic-276:301'} and recipe.get('view') in {'connection519_audit_handles527','connection519_audit_reference527'}
             and recipe['operation']=='nihang_frames' and all(252<=f<=325 for f in recipe['frames'])):
         return  # Read-only boundary-failure audit; not expanded pose/production qualification.
@@ -132,9 +140,51 @@ def staging527_camera_route(frame):
     return 'source_scene'
 
 
+def motion_clip_use530(window,recipe):
+    # A qualified per-shot motion clip is not a universal replacement for the
+    # source scene. Native views cannot silently consume its unvalidated tail.
+    if window is None or recipe.get('operation') not in {'nihang_render','nihang_frames','nihang_evidence517'}:return
+    if list(window)!=[276,376]:raise ValueError('HOIST530_UNREVIEWED_CLIP_WINDOW')
+    if any(type(f) is not int or not 276<=f<=376 for f in [recipe['frame'],*recipe.get('frames',[])]):raise ValueError('HOIST530_OUTSIDE_DECLARED_MOTION_CLIP')
+
+
 def diagnostic_camera(bpy,view):
+    if view in HOIST_FLAG530_VIEWS:
+        import json
+        rig=bpy.data.objects['MF coherent Nihang rig'];text=bpy.data.texts.get('MF363 cloth provenance DATA.json')
+        provenance=json.loads(text.as_string()) if text else {}
+        if provenance.get('pole_matrix_sha256')!=rig.get('flag530_current_pole') or provenance.get('frames')!=[230,376]:raise ValueError('HOIST530_FLAG_CACHE_PROVENANCE')
+        return diagnostic_camera(bpy,'flag363_reverse' if view.endswith('Reverse530') else 'flag363')
     """Named evidence/coverage camera; never edits actor or source camera keys."""
     from mathutils import Vector
+    if view in {'connection519_hoist_palmar530','connection519_hoist_dorsal530'}:
+        # Use the accepted276inspection camera in the actual donor-hand frame.
+        # Legacy527delta metadata ends at301and cannot govern a later hoist.
+        scene=bpy.context.scene;frame=scene.frame_current;sub=scene.frame_subframe
+        hand=bpy.data.objects['502 UNBOUND static fist target'];target=hand.matrix_world.copy()
+        def center():
+            ev=hand.evaluated_get(bpy.context.evaluated_depsgraph_get());mesh=ev.to_mesh()
+            try:return sum((ev.matrix_world@v.co for v in mesh.vertices),Vector())/len(mesh.vertices)
+            finally:ev.to_mesh_clear()
+        target_center=center();scene.frame_set(276);bpy.context.view_layer.update();base=hand.matrix_world.copy();base_center=center()
+        camera=diagnostic_camera(bpy,'connection519_palmar' if 'palmar' in view else 'connection519_dorsal');pose=camera.matrix_world.copy()
+        scene.frame_set(frame,subframe=sub);bpy.context.view_layer.update();delta=target@base.inverted();pose=delta@pose
+        pose.translation+=target_center-delta@base_center
+        offset=pose.translation-target_center
+        if 'palmar' in view:offset+=Vector((0,0,.13))
+        pose.translation=target_center+offset.normalized()*.16
+        camera.matrix_world=pose;camera.rotation_euler=(target_center-camera.location).to_track_quat('-Z','Y').to_euler();camera.data.ortho_scale=.30;camera.data.clip_start=.002
+        return camera
+    if view in {'connection519_hoist_side530','connection519_hoist_reverse530'}:
+        camera=diagnostic_camera(bpy,'connection519_stage_reference');rig=bpy.data.objects['MF coherent Nihang rig'];pos=lambda n:rig.matrix_world@rig.pose.bones[n].head
+        side=(pos('upperarm01.L')-pos('upperarm01.R')).normalized();up=(pos('spine01')-pos('spine05')).normalized();front=side.cross(up).normalized()
+        # Sign from actual eye geometry, not bone labels or camera eye contact.
+        def centre(name):
+            ob=bpy.data.objects[name];return sum((ob.matrix_world@v.co for v in ob.data.vertices),Vector())/len(ob.data.vertices)
+        if front.dot(centre('pupil.L')-centre('eyeball.L'))<0:front=-front
+        centre=(pos('head')+pos('spine05'))/2+Vector((0,0,.06));camera.location=centre+((front*.6+side*.8) if view.endswith('side530') else (-front*.4+side*.9)).normalized()*2.5+Vector((0,0,.12));camera.rotation_euler=(centre-camera.location).to_track_quat('-Z','Y').to_euler();camera.data.ortho_scale=1.35;camera.data.clip_start=.01;return camera
+    hoist_views={'connection519_hoist_reference530':'connection519_stage_reference','connection519_hoist_reverse530':'connection519_stage_reverse','connection519_hoist_front530':'connection519_headTorso529','connection519_hoist_context530':'connection519_audit_handles527','connection519_hoist_palmar530':'connection519_palmar','connection519_hoist_dorsal530':'connection519_dorsal'}
+    if view in hoist_views:return diagnostic_camera(bpy,hoist_views[view])
     if view=='connection519_headTorso529':
         camera=diagnostic_camera(bpy,'connection519_stage_reference')
         rig=bpy.data.objects['MF coherent Nihang rig']
@@ -754,7 +804,7 @@ def run(out, job):
         raise ValueError('NIHANG_PARENT_BOUNDARY')
     bpy.ops.wm.open_mainfile(filepath=str(parent), load_ui=False, use_scripts=False)
     source_scene=bpy.context.scene
-    rr=bpy.data.objects.get('MF coherent Nihang rig');source_form_use(rr.get('grip481_source_form_only') if rr else None,recipe,rr.get('connection519_verified_window') if rr else None,rr.get('connection521_diagnostic_only') if rr else None)
+    rr=bpy.data.objects.get('MF coherent Nihang rig');source_form_use(rr.get('grip481_source_form_only') if rr else None,recipe,rr.get('connection519_verified_window') if rr else None,rr.get('connection521_diagnostic_only') if rr else None,rr.get('hoist530_diagnostic') if rr else None,rr.get('hoist530_pose_only') if rr else None,rr.get('flag530_current_pole') if rr else None)
     prepared=source_scene.get('flag463_valid_end') if source_scene.get('flag463_refreshed')==1 else None
     state = selected_state(bpy, snapshot_frame463(recipe,source_scene.frame_current,prepared))
     diagnostics = script_diagnostics(bpy)
@@ -779,6 +829,8 @@ def run(out, job):
         artifacts.append('scene.blend')
     else:
         scene = bpy.context.scene
+        clip_rig=bpy.data.objects.get('MF coherent Nihang rig')
+        motion_clip_use530(clip_rig.get('hoist530_motion_window') if clip_rig else None,recipe)
         coverage_view='shot425_leader' if recipe.get('view') in {'leader_fullrear455','connection519_drop_full'} else recipe.get('view','')
         coverage424=coverage_view.startswith(('shot424_','shot425_'))
         scene.render.engine = render_engine_for_view(recipe.get('view',''))
