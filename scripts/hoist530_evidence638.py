@@ -1,0 +1,45 @@
+"""Read-only exact-owner capture and bounded view repair; retain637cloth."""
+import copy,json
+from pathlib import Path
+from movie_factory import production_workflow as w,production_knowledge as p,planning_pipeline as pp,expert_planning as ep
+from movie_factory.hash_validation479 import scope
+from grip520_preflight import validate
+R=Path.cwd();T='sikh335-supporting-appearance';C=w.Controller(R,'.runtime/factory-entry.sqlite3');E=R/'results/hoist530/c638';E.mkdir(exist_ok=True)
+with scope():
+ s=C.state(T);assert s['cycle']==637;b=p.read_json(R,'results/hoist530/c637/brief.json');sources=copy.deepcopy(s['direction']['context_sources']);bind=lambda q:dict(path=q,sha256=p.file_hash(R/q));auth=bind('results/hoist530/DIRECTOR530.md');before=b['quality511']['source'];parent=bind('.runtime/factory-native/hoist530-c637-flag/scene.blend')
+ def save(n,v):
+  q=E/n;t=json.dumps(v,indent=2)+'\n'
+  if q.exists():assert q.read_text()==t,('IMMUTABLE',n)
+  else:q.write_text(t)
+  return bind(str(q.relative_to(R)))
+ aliases={'flag363':'connection519_hoist_flag530','flag363_reverse':'connection519_hoist_flagReverse530'}
+ def replace(x):
+  if isinstance(x,str):return aliases.get(x,x)
+  if isinstance(x,list):return [replace(v) for v in x]
+  if isinstance(x,dict):return {k:replace(v) for k,v in x.items()}
+  return x
+ b.update(scope='638read-only evidence completion for retained637physical flag/634hoist; actual330before/current owner capture plus bounded source/cache-qualified flag cameras. No actor/prop geometry, pose, material, physical cache or production-camera-track changes.',strategy='Keep637native and its actual physical solution. Register new530flag diagnostic aliases preserving481static-source restrictions; inspect exact source624/current637owners at330including cloth/point, then current-source intended/revealing/hand and complete276..376film. No cloth rebake or artist variant.',early_proof='Actual seven-owner source/current330records with read-only preservation, current marker/cache provenance and new530flag views at301/317/330/348/376. Known missing/occluded/failed evidence cannot pass; actual all-frame intended/reference review follows only after revealing controls.')
+ u=b['work_unit'];u.update(id='hoist530-flag-evidence',operations=['nihang_patch','nihang_frames'],allowed_domains=['Read-only native owner/geometry/pose export and temporary diagnostic cameras/output.'],frozen_domains=['Entire637physical cache, flag/ties/point/materials and all actor/hand/horse/pole/camera-track/source masters.']);u['appearance_proof']['motion_source']=parent;u['scope_decision'].update(current_child=u['id'],rationale=b['strategy'],worst_proof='Actual330opposite cloth view/cache and current owner inventory before full film.',integration_proof=b['early_proof']);u['causal_experiment'].update(unknown='Do current source-qualified cloth views and actual affected-frame owner records support complete, regression-free review of the retained637signal?',hypothesis=b['strategy'],discriminator=b['early_proof'],success_prediction='Actual exact-source current cloth/arm/interface evidence, complete owner-change inventory and source-clock full intended sequence.',failure_prediction='Missing/incorrect owner/source, stale cache, generic static-route use or actual visible cloth/arm failure.',failure_response='Retain actual637native and failed evidence; repair only missing evidence or causally identified scoped defect, no generic source-marker waiver.')
+ for row in b['expert_plan']['realizations'].values():row.update(method=b['strategy'],early_proof=b['early_proof'])
+ oldmanifest=b['outcome_review463']['manifest'];manifest=replace(p.read_json(R,oldmanifest['path']));mb=save('outcome-evidence.json',manifest);am=save('outcome-amendment.json',dict(decision='approve_outcome_amendment463',old=oldmanifest,new=mb,human_source=auth,reason='Only source-bound diagnostic view names change; all positive assertions, anchors, reference frames, phases and accepted masters retained. No changed motion or quality floor.'));b['outcome_review463'].update(manifest=mb,amendment=am)
+ reg=b['reference_staging527'];reg['motion_phases']['targets']=replace(reg['motion_phases']['targets']);route=p.read_json(R,reg['motion_phases']['camera_routes']['path']);route['bindings']['prior_route']=reg['motion_phases']['camera_routes'];route['bindings']['producer']=bind('src/movie_factory/adapters/blender/nihang_control.py');route['scope']='Actual unchanged425/context camera routes; reviewed638change adds only source/cache-qualified flag diagnostic aliases and no production route change.';reg['motion_phases']['camera_routes']=save('CAMERA_ROUTE638.json',route)
+ q=b['quality511'];q['evidence_conditions']=replace(q['evidence_conditions'])
+ for name,entity in [('flag','MF363 physically solved tied pennant'),('point','leader spear point')]:q['regions'].append(dict(id=name,mode='mutable',entities=[entity],selectors={entity:[entity]},criteria=['flag455','hoist530','ownership455','preservation']))
+ req=[x['id'] for x in b['requirements']];steps=[]
+ for name,source in [('ownersBefore',before),('ownersAfter',parent)]:
+  rb=save(name+'.json',dict(operation='nihang_patch',frame=330,width=640,height=640,samples=4,edits=[dict(kind='mounted_connection519',target='mounted leader',phase='inspect_owners530')]));steps.append(dict(id=name,kind='proof',depends_on=[],requirements=req,native_recipe=rb,native_parent=source,acceptance='Exact source/frame owner capture, unchanged source; no art or new candidate construction.'))
+ for old in p.read_json(R,'results/hoist530/c637/steps.json'):
+  if old['id']=='flag':continue
+  recipe=replace(p.read_json(R,old['native_recipe']['path']));rb=save(old['id']+'.json',recipe);step=copy.deepcopy(old);step.update(native_recipe=rb,depends_on=['ownersAfter']);steps.append(step)
+ d=b['production_contract397'];d['input_proofs']=[];d['operations']=[dict(id=x['id'],recipe=x['native_recipe'],requires=[] if x['id'].startswith('owners') else ['transport'],produces=['transport'],prerequisite_steps=x['depends_on'],**{'class':'control'}) for x in steps];d['scope'].update(first_operation='ownersBefore',decision='change_method',question=u['causal_experiment']['unknown'],discriminator=b['early_proof'],changes=[dict(domain='Read-only source/evidence route',control='Retain exact637physical solution; compare real624/637owners at330and use new scoped flag diagnostic cameras.')],smaller_proof='Actual owner/source/cache and opposing current flag views before dense film.',success_next='Evidence-complete pending Director work-package review of full signal.',failure_next=u['causal_experiment']['failure_response'],evidence=dict(authority=auth,actual=bind('results/hoist530/OBSERVATIONS637.md'),method=bind('results/hoist530/EVIDENCE_METHOD_REVIEW638.md'),flag_guard=bind('.runtime/factory-native/hoist530-c637-flag/flag530.json')))
+ b['output_review485']['evidence_steps']={x['id']:dict(criteria=['hoist530','flag455','grasp_form475'],role='revealing' if x['id'] in ['flagFront','flagReverse','armSide','palmar','dorsal'] else 'intended') for x in steps if not x['id'].startswith('owners')}
+ changed={'src/movie_factory/adapters/blender/nihang_control.py','src/movie_factory/adapters/blender/nihang_connection519.py','src/movie_factory/production_contracts.py','tests/test_hoist530.py'}
+ for key,old in list(b['source_bindings'].items()):
+  now=bind(old['path'])
+  if old!=now:assert old['path'] in changed,('UNREVIEWED_DRIFT',old['path'])
+  b['source_bindings'][key]=now
+ for x in [before,parent,mb,am,reg['motion_phases']['camera_routes'],bind('src/movie_factory/adapters/blender/nihang_owners530.py')]+list(d['scope']['evidence'].values())+[x['native_recipe'] for x in steps]:b['source_bindings'][x['path']]=x
+ kt=p.read_json(R,b['knowledge_task']);kt.update(id='hoist530-c638-retained-flag-evidence',query='Actual affected-frame owner/change inventory including physical flag and point, source-qualified diagnostics, preserve accepted grip/actor/horse and current cache; full current motion/reference review.');kt['inputs']={v['path']:v['sha256'] for v in b['source_bindings'].values() if not v['path'].endswith('knowledge-task.json')};kb=save('knowledge-task.json',kt);pkt=p.task_packet(R,kt);assert pkt['dispatch_ready'],pkt['blockers'];save('knowledge-packet.json',pkt);b.update(knowledge_task=kb['path'],knowledge_digest=pkt['packet_digest']);b['source_bindings'][kb['path']]=kb;next(x for x in sources if x['id']=='controls')['binding']=kb
+ cap=p.read_json(R,s['direction']['context_expansion528']['path']);cap['sources_digest']=p.digest(sources);cb=save('CONTEXT.json',cap)
+ pp.source_context(R,dict(context_sources=sources,context_expansion528=cb));validate(R,b,steps);b=ep.seal_planner_response(b);w.validate_brief(R,b,'production','local_native');save('brief.json',b);save('steps.json',steps)
+ C.revise(T,b,auth,b['scope'],'hoist530-revise638',grounding=dict(context_sources=sources,context_expansion528=cb,reason=b['scope'],evidence=d['scope']['evidence']));print('Prepared638read-only current-cloth evidence; all artist work preserved.')
