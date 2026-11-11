@@ -189,7 +189,8 @@ def validate_queue(root, con, state, queue):
              and item.get('native') in result['candidate']['artifacts'].values(), 'QUEUE_GUARD_NATIVE')
         need(item.get('binding', {}).get('path') ==
              str(Path(item['native']['path']).parent / filename), 'QUEUE_GUARD_OWNER')
-        guard = read(root, item['binding'])
+        from .native_guard537 import read as read_guard
+        guard = read_guard(root, con, state, item['binding'], item['native'])
         need(guard.get('guard_status') == 'PASS' and not guard.get('known_failures'), 'QUEUE_TECHNICAL_VETO')
     criteria = rc.unique(state['brief']['production_contract397']['criteria'])
     selected = result.get('criteria', [])
