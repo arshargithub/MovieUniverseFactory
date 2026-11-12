@@ -53,8 +53,15 @@ def grant(controller, task, event_id):
         if h:
             a = {k: h[-1][k] for k in ('decision', 'prior_cycle', 'prior_max_corrections', 'additional_corrections')}
             start, end = a['prior_max_corrections'] + 1, s['max_corrections']
+            # extend() also supports an untouched correction from the old
+            # grant. Enroll the future range without activating its reserves
+            # early; active() continues to select solely by current cycle.
+            untouched_old = (s.get('stage') == 'BRIEFING'
+                and s.get('planning_step') == 'GROUNDING'
+                and not s.get('planning_artifacts') and not s.get('candidate')
+                and s['cycle'] == a['prior_cycle'] <= a['prior_max_corrections'])
             need(end == a['prior_max_corrections'] + a['additional_corrections']
-                 and start <= s['cycle'] <= end, 'GRANT_RANGE')
+                 and (start <= s['cycle'] <= end or untouched_old), 'GRANT_RANGE')
         else:
             need(s.get('cycle') == 0 and s.get('route') == 'production', 'EXPLICIT_CORRECTION_GRANT_REQUIRED')
             a = dict(initial_authority=s['authority'], max_corrections=s['max_corrections'])
