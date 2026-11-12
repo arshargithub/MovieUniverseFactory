@@ -1,0 +1,644 @@
+{
+  "input_digest": "dc2ff9a4712e89d7761826fb00d40e7e9b9a464d35871dba0c589561603e3fe6",
+  "outcome": "complete",
+  "artifact": {
+    "requirements": [
+      {
+        "id": "picture",
+        "criterion": "Preserve all existing1..275and368..707; insert accepted native252..367at output276..391,731frames24fps, uncropped portrait, no speed/interpolation. Inspect both joins and no old rear survives.",
+        "modes": [
+          "timed_images",
+          "technical"
+        ],
+        "director_av": false
+      },
+      {
+        "id": "sound",
+        "criterion": "Preserve selected continuous music/gain and motorcycle/brake/takeoff sources; shift downstream24frames, rebuild only horse events on explicit native-to-output/sample clock with no duplicates/clipping. Protect Pashtun PCM.",
+        "modes": [
+          "technical"
+        ],
+        "director_av": false
+      },
+      {
+        "id": "scope",
+        "criterion": "Use only accepted rendered input/existing stems; preserve old native/editorial tasks, masters and failures; no Blender/new authoring/provider/calls/spending/uploads or whole-scene readiness.",
+        "modes": [
+          "technical",
+          "authority"
+        ],
+        "director_av": false
+      },
+      {
+        "id": "playback",
+        "criterion": "Director judges full-speed continuity, pacing, audible impact sync, balance and overall audiovisual integration in complete Sikh and combined cuts.",
+        "modes": [
+          "direct_motion",
+          "direct_audio"
+        ],
+        "director_av": true
+      }
+    ],
+    "beats": [
+      {
+        "id": "integration",
+        "audience_read": "Respectful greeting leads to commanding rear/permission and crowd response, with physical contacts audible and selected theme continuous.",
+        "framing": "Existing portrait full cut plus exact accepted portrait leader window; no new scene framing.",
+        "lenses": {
+          "story_performance": {
+            "applies": true,
+            "why": "Preserve causal exchange and dramatic pace through actual consuming cut.",
+            "requirements": [
+              "picture",
+              "playback"
+            ]
+          },
+          "camera_editorial": {
+            "applies": true,
+            "why": "Register source and edit clocks; preserve complete greeting and departure rather than splice by identical frame labels.",
+            "requirements": [
+              "picture",
+              "playback"
+            ]
+          },
+          "animation_physics": {
+            "applies": true,
+            "why": "No new movement; preserve full accepted action at24fps.",
+            "requirements": [
+              "picture"
+            ]
+          },
+          "anatomy_contact": {
+            "applies": true,
+            "why": "Preserve accepted source picture, inspect new cut interfaces; no anatomy approval from metadata.",
+            "requirements": [
+              "picture"
+            ]
+          },
+          "effects_environment": {
+            "applies": true,
+            "why": "Retain the accepted contact-synchronous dirt and unchanged surrounding scene.",
+            "requirements": [
+              "picture",
+              "sound"
+            ]
+          },
+          "sound_music": {
+            "applies": true,
+            "why": "Associate attack samples to visible contacts, preserve score identity and avoid duplicate old horse effects.",
+            "requirements": [
+              "sound",
+              "playback"
+            ]
+          },
+          "production_reuse": {
+            "applies": true,
+            "why": "Use frozen current media, preserve all native history/limits and avoid unnecessary renders.",
+            "requirements": [
+              "scope",
+              "picture",
+              "sound"
+            ]
+          }
+        }
+      }
+    ],
+    "derivations": {
+      "picture": {
+        "beats": [
+          "integration"
+        ],
+        "lenses": [
+          "story_performance",
+          "camera_editorial",
+          "animation_physics",
+          "anatomy_contact",
+          "effects_environment",
+          "production_reuse"
+        ],
+        "derivation": "Preserve all existing1..275and368..707; insert accepted native252..367at output276..391,731frames24fps, uncropped portrait, no speed/interpolation. Inspect both joins and no old rear survives.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_mounted",
+          "existing_sikh",
+          "pashtun",
+          "music",
+          "sound_sources"
+        ]
+      },
+      "sound": {
+        "beats": [
+          "integration"
+        ],
+        "lenses": [
+          "effects_environment",
+          "sound_music",
+          "production_reuse"
+        ],
+        "derivation": "Preserve selected continuous music/gain and motorcycle/brake/takeoff sources; shift downstream24frames, rebuild only horse events on explicit native-to-output/sample clock with no duplicates/clipping. Protect Pashtun PCM.",
+        "origin": "craft_inference",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_mounted",
+          "existing_sikh",
+          "pashtun",
+          "music",
+          "sound_sources"
+        ]
+      },
+      "scope": {
+        "beats": [
+          "integration"
+        ],
+        "lenses": [
+          "production_reuse"
+        ],
+        "derivation": "Use only accepted rendered input/existing stems; preserve old native/editorial tasks, masters and failures; no Blender/new authoring/provider/calls/spending/uploads or whole-scene readiness.",
+        "origin": "director",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_mounted",
+          "existing_sikh",
+          "pashtun",
+          "music",
+          "sound_sources"
+        ]
+      },
+      "playback": {
+        "beats": [
+          "integration"
+        ],
+        "lenses": [
+          "story_performance",
+          "camera_editorial",
+          "sound_music"
+        ],
+        "derivation": "Director judges full-speed continuity, pacing, audible impact sync, balance and overall audiovisual integration in complete Sikh and combined cuts.",
+        "origin": "craft_inference",
+        "priority": "quality_floor",
+        "reference_ids": [
+          "accepted_mounted",
+          "existing_sikh",
+          "pashtun",
+          "music",
+          "sound_sources"
+        ]
+      }
+    },
+    "context_mapping": {
+      "direction": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Director539accepts exact displayed beat and authorizes the proposed full-cut/music/impact integration."
+      },
+      "learnings": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply source-clock registration, interface-first reuse and actual cut-boundary proof; naive same-number splice rejected before construction."
+      },
+      "film_language": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Preserve larger-than-life accepted action and chosen score, with no action speed change."
+      },
+      "director_preferences": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Continue through complete scoped integration; no routine technical handover."
+      },
+      "references": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Exact human-accepted media scope; no universal horse/hand or whole-film acceptance."
+      },
+      "controls": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Fresh applicable production-learning obligations and exact source bindings."
+      },
+      "constraints": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Frozen-media composition only. Original native775/max776and prior422records remain unchanged; no new native capability or grant."
+      }
+    },
+    "knowledge_mapping": {
+      "construction_interfaces": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "reuse_envelope": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "vehicle_response": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "animal_coordination": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "crowd_support": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "drainage_use": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "authority": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "strategy": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "visual_gate": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "anticipation": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "stopping": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "versioning": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "economics": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "representation": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "anatomy": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "motion": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "secondary": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "look": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "render_profile": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "cache_safety": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "narrative": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "quotation": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "sound": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "captions": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "rights": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "narration_a": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "music_reference": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "current_state": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "au_reference": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "au_deformation": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "au_performance": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "au_contact": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "au_surface": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "au_staging": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "au_audio": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "au_reuse": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "sikh_scope": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "sikh_cloth": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "sikh_motion": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "sikh_geography": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "standing_ops528": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "posed_interface528": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      },
+      "native_precision528": {
+        "requirements": [
+          "picture",
+          "sound",
+          "scope",
+          "playback"
+        ],
+        "reason": "Apply this obligation as frozen-source reuse, scope preservation, cut/contact-clock checks or explicit Director AV boundary; no new character/terrain construction or artistic acceptance."
+      }
+    }
+  }
+}

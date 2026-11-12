@@ -1,0 +1,24 @@
+{
+  "decoded_picture_identity": {
+    "pashtun": 480,
+    "sikh": 731,
+    "combined": 1211,
+    "all_decoded_frame_hashes_match_original_segments": true
+  },
+  "packet_check": "Raw keyframe packet hashes differ by 44 bytes due to concat H264 parameter sets; packet identity was not claimed. Every decoded frame compared instead.",
+  "pcm": {
+    "sikh-mix-v2": {
+      "sample_rate": 48000,
+      "samples": 1462000,
+      "peak": 0.43659350275993347,
+      "clipped_samples": 0
+    },
+    "combined-mix-v2": {
+      "sample_rate": 48000,
+      "samples": 2422000,
+      "peak": 0.8700000047683716,
+      "clipped_samples": 0
+    }
+  },
+  "note": "Exact decoded clean-picture preservation; review-gutter derivative is lossy. Audio signal checks do not constitute listening or Director approval."
+}

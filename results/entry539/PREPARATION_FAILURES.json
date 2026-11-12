@@ -1,0 +1,20 @@
+[
+  {
+    "stage": "offline_preflight_before_create",
+    "error": "DIRECTOR_DECISION:approve_new_narration_or_bind_accepted_unit",
+    "cause": "Omitted existing current-state authority binding required to prove exact accepted Pashtun reuse.",
+    "response": "Read and bind original accepted-unit authority; retain failed packet task. No new narration, policy relaxation, controller cycle or dispatch."
+  },
+  {
+    "stage": "offline_preflight_before_create",
+    "error": "REFERENCE_ASPECT_MIXED_OWNERS_SPLIT",
+    "cause": "One reference aspect combined numeric/source-use and human audiovisual requirements.",
+    "response": "Split reference aspects by assessment owner; retain both requirements and pending human AV. No controller cycle or dispatch occurred."
+  },
+  {
+    "stage": "source_registration_before_encode",
+    "error": "FRAME_BASENAME_NOT_ANIMATION_FRAME",
+    "actual": ".runtime/factory-native/shot424-c323-approach-finish-84/frame.png",
+    "response": "Use actual registered frames.json file/hash->native-frame match; no guessing from job folder or file label. Empty incomplete staging only; no media outputs or native dispatch existed."
+  }
+]

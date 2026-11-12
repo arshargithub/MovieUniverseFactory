@@ -1,0 +1,7 @@
+# Actual early integration review539
+
+Actually inspected existing-cut-controls.jpg and planned-cut-controls.jpg: full greeting200..275retained;276..287establishes leader/crowd with rider foreground,288cuts to the approved close frame before the decisive strike313. Source action is unsped and uncropped. Forefeet airborne365/source341, contact366/342and367/343; settled leader390..391cuts to actual retained crowd-response footage392..393. Motorcycle departure430andrideaway550/680/731retain existing content. No old rear duplicated.
+
+Framewise observation supports causal exchange and preservation; full-speed pacing/listening remains Director313pending. Current principal stand-in/crowd/environment/remaining leader surface limitations remain parent context, not newly approved. Actual native foot source299/300and full-frame landmarks identify300as preparatory plant. The initial292foley placement was internally rejected as lift-onset confusion and repaired before final encoding; original planning table and v1audio are retained, and OBSERVED_CONTACT_CLOCKS539.json governs the derived event parameter. Original contact requirement/method/scope and picture are unchanged.
+
+Actual mutation controls reject lost greeting, incorrect native metadata, stale leader pixels and old output294sound clock. These are source/clock tests, not perceptual qualification. Preserve accepted775shape/performance and all native task limits; no native job is admitted or run by this frozen-media package.

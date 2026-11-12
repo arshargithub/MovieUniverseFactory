@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "source": {
+    "path": ".runtime/art-direction/sikh539-integration/pashtun-sikh-with-music.mp4",
+    "sha256": "8027d68a0c5b03823989eb79523a22f316dff9b168b07752d123d955b8f39a1d"
+  },
+  "frame_map": {
+    "path": ".runtime/art-direction/sikh539-integration/combined-map.json",
+    "sha256": "54d608234c0092dcc5b435e9627c1e0d05315b7d7c1b6b497f47ba379dc35c79"
+  },
+  "candidate": {
+    "path": ".runtime/art-direction/sikh539-integration/combined-review.mp4",
+    "sha256": "880e151ae06c1902c21c05a39c3ab51ce42d6abac29b736b719cf85b97fcff5a"
+  },
+  "clip_id": "Pashtun and Sikh",
+  "revision": "539",
+  "status": "PENDING DIRECTOR",
+  "fps": "24",
+  "frame_count": 1211,
+  "picture_size": [
+    1080,
+    1920
+  ],
+  "gutter_pixels": 118,
+  "clip_index_origin": 0,
+  "source_segments": [
+    {
+      "first": 0,
+      "last": 479,
+      "offset": null,
+      "source_id": ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4"
+    },
+    {
+      "first": 480,
+      "last": 562,
+      "offset": -479,
+      "source_id": ".runtime/art-direction/series01-sikh319/movie-19/frames"
+    },
+    {
+      "first": 563,
+      "last": 577,
+      "offset": -479,
+      "source_id": ".runtime/factory-native/shot424-c323-approach-finish-84"
+    },
+    {
+      "first": 578,
+      "last": 587,
+      "offset": -479,
+      "source_id": ".runtime/factory-native/shot424-c323-approach-finish-99"
+    },
+    {
+      "first": 588,
+      "last": 754,
+      "offset": -479,
+      "source_id": ".runtime/art-direction/series01-sikh319/movie-19/frames"
+    },
+    {
+      "first": 755,
+      "last": 870,
+      "offset": -503,
+      "source_id": ".runtime/factory-native/entry536-c775-host-afterDiag/scene.blend"
+    },
+    {
+      "first": 871,
+      "last": 1210,
+      "offset": -514,
+      "source_id": ".runtime/art-direction/series01-sikh319/movie-19/frames"
+    }
+  ],
+  "printed": [
+    "clip_id",
+    "revision",
+    "status",
+    "clip_frame",
+    "clip_time",
+    "fps",
+    "source_frame",
+    "picture_resolution"
+  ],
+  "full_decode": "PASS",
+  "visual_label_check": "PASS",
+  "limitations": "Gutter export verification is not motion, anatomy or audio approval. No native render; clean source unchanged.",
+  "label_observation": {
+    "path": "results/entry539/ROOT_ENCODED_OBSERVATIONS.md",
+    "sha256": "9a81a3db69788031ae668c36dae6b4ace9cb7220ff7c0cc3831ef054c310ac92"
+  },
+  "decoded_label_detail": {
+    "path": "results/entry539/label-detail.jpg",
+    "sha256": "9b07d57aebbd132eb34549046615ee792a18d8a50571a48e0cc3ea240a823caf"
+  },
+  "original_unverified_record": {
+    "path": ".runtime/art-direction/sikh539-integration/combined-review.metadata.json",
+    "sha256": "433afd62e629e3980bd2dcca7da0f5ecda467e0e0ef045dba61f7455c0b8bcce"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "fingerprint": "59a856273b9108ce1e992151df5572512b586b386558af1a9af392fb100b5318",
+  "candidate_digest": "c8ee24857602a500fd146107748199de806309e9455cdc29d9910808f9064211",
+  "evidence": {
+    "frames": {
+      "binding": {
+        "path": "results/entry539/ROOT_ENCODED_OBSERVATIONS.md",
+        "sha256": "9a81a3db69788031ae668c36dae6b4ace9cb7220ff7c0cc3831ef054c310ac92"
+      },
+      "mode": "timed_images",
+      "candidate_digest": "c8ee24857602a500fd146107748199de806309e9455cdc29d9910808f9064211",
+      "scope": "Actual encoded cut/label/phase review, source-bound; not playback."
+    },
+    "technical": {
+      "binding": {
+        "path": "results/entry539/POSTENCODE_TECHNICAL.json",
+        "sha256": "b44ec8bdf56aa833f02a2e4a13173606d4e18fabf151b5043bf94bb416c514d5"
+      },
+      "mode": "technical",
+      "candidate_digest": "c8ee24857602a500fd146107748199de806309e9455cdc29d9910808f9064211",
+      "scope": "All1211clean decoded frame identity and v2PCM levels."
+    },
+    "timeline": {
+      "binding": {
+        "path": "results/entry539/timeline.json",
+        "sha256": "2484f1fa539cbf6dd7ade4ad2e5c3e7ba238fde80f34dcb4a3ef5b8db8c9e16f"
+      },
+      "mode": "technical",
+      "candidate_digest": "c8ee24857602a500fd146107748199de806309e9455cdc29d9910808f9064211",
+      "scope": "Complete source registration, greeting/response preservation and615old+116accepted frames."
+    },
+    "sound": {
+      "binding": {
+        "path": "results/entry539/audio-timing-v2.json",
+        "sha256": "8229e61c214331307883a6f8bffcf22bb569d38ee174cc859fe2e829a34a554a"
+      },
+      "mode": "technical",
+      "candidate_digest": "c8ee24857602a500fd146107748199de806309e9455cdc29d9910808f9064211",
+      "scope": "Actual contact clocks/native-output-sample mapping; no listening claim."
+    },
+    "authority": {
+      "binding": {
+        "path": "results/entry539/DIRECTOR539.md",
+        "sha256": "49be10550c13f48eb5f492511af2c8edcd8e71864ef2b12f2d6613a33c72ac69"
+      },
+      "mode": "authority",
+      "candidate_digest": "c8ee24857602a500fd146107748199de806309e9455cdc29d9910808f9064211",
+      "scope": "Downstream consuming integration and exact prior approval; no native/model/spend authority."
+    }
+  },
+  "checks": [
+    {
+      "id": "picture",
+      "status": "PASS",
+      "observation": "Registered old1..275 + approved252..367 + old368..707; source-hash and actual join/frame-label checks,731frames24fps.",
+      "comparison": "Preserve all existing1..275and368..707; insert accepted native252..367at output276..391,731frames24fps, uncropped portrait, no speed/interpolation. Inspect both joins and no old rear survives.",
+      "evidence": [
+        "frames",
+        "technical",
+        "timeline",
+        "sound",
+        "authority"
+      ]
+    },
+    {
+      "id": "sound",
+      "status": "PASS",
+      "observation": "Retained song/engine/friction; explicit sample clock; observed plant300replaces provisional292; no duplicates/clips.",
+      "comparison": "Preserve selected continuous music/gain and motorcycle/brake/takeoff sources; shift downstream24frames, rebuild only horse events on explicit native-to-output/sample clock with no duplicates/clipping. Protect Pashtun PCM.",
+      "evidence": [
+        "frames",
+        "technical",
+        "timeline",
+        "sound",
+        "authority"
+      ]
+    },
+    {
+      "id": "scope",
+      "status": "PASS",
+      "observation": "Read-only frozen source consumption; no native work, grants, providers, spend, uploads or broad art promotion.",
+      "comparison": "Use only accepted rendered input/existing stems; preserve old native/editorial tasks, masters and failures; no Blender/new authoring/provider/calls/spending/uploads or whole-scene readiness.",
+      "evidence": [
+        "frames",
+        "technical",
+        "timeline",
+        "sound",
+        "authority"
+      ]
+    },
+    {
+      "id": "playback",
+      "status": "NOT_RUN",
+      "observation": "Prepare full clips and exact pending manual Director AV scope; no agent direct-motion/audio pass.",
+      "comparison": "Director313owns actual full-speed audiovisual judgment.",
+      "evidence": []
+    }
+  ],
+  "reference_checks": {
+    "accepted_mounted": {
+      "reference_digest": "40a362d4e59194d21e587438d2f1a3aa00894a6f6fb929d813893e5f4d665b04",
+      "observation": "Exact775native252..367source retained at24fps; extra ending review handle trimmed. Actual strike/land source frames unchanged; no new pose/crop.",
+      "comparison": "Exact accepted picture/action speed and source identity; original continuous theme and existing effects. Within exact consuming scope; Director AV pending.",
+      "evidence": [
+        "frames",
+        "technical",
+        "timeline",
+        "sound",
+        "authority"
+      ],
+      "aspects": [
+        {
+          "id": "source_use",
+          "status": "PASS",
+          "observation": "Exact775native252..367source retained at24fps; extra ending review handle trimmed. Actual strike/land source frames unchanged; no new pose/crop."
+        },
+        {
+          "id": "director_playback",
+          "status": "NOT_RUN",
+          "observation": "Prepare full clips and exact pending manual Director AV scope; no agent direct-motion/audio pass."
+        }
+      ]
+    },
+    "existing_sikh": {
+      "reference_digest": "b4d60afeaeccc6cef3525fa152c77a6b8860edd178e10e9b027f9882beaf593e",
+      "observation": "Old1..275and368..707all retained, in order. Original92frame leader slot replaced with116accepted frames; downstream picture/effects shifted24frames.",
+      "comparison": "Exact accepted picture/action speed and source identity; original continuous theme and existing effects. Within exact consuming scope; Director AV pending.",
+      "evidence": [
+        "frames",
+        "technical",
+        "timeline",
+        "sound",
+        "authority"
+      ],
+      "aspects": [
+        {
+          "id": "source_use",
+          "status": "PASS",
+          "observation": "Old1..275and368..707all retained, in order. Original92frame leader slot replaced with116accepted frames; downstream picture/effects shifted24frames."
+        }
+      ]
+    },
+    "pashtun": {
+      "reference_digest": "0bf29f082b7423b283f9976dfcdccb435170a9856259a3688d9d9dcfb79c55af",
+      "observation": "All480decoded clean frames match protected20s source. Original unfaded20sPCM retained; no new render, narration or grade.",
+      "comparison": "Exact accepted picture/action speed and source identity; original continuous theme and existing effects. Within exact consuming scope; Director AV pending.",
+      "evidence": [
+        "frames",
+        "technical",
+        "timeline",
+        "sound",
+        "authority"
+      ],
+      "aspects": [
+        {
+          "id": "source_use",
+          "status": "PASS",
+          "observation": "All480decoded clean frames match protected20s source. Original unfaded20sPCM retained; no new render, narration or grade."
+        }
+      ]
+    },
+    "music": {
+      "reference_digest": "357f64788216e96c97376db988a6942685ac1d1cfca14a4f29f6cb562fa0a725",
+      "observation": "Exact selected source/gain retained, contiguous60.18..90.638333interval; no tempo warping or generation. Human perceived mix remains pending.",
+      "comparison": "Exact accepted picture/action speed and source identity; original continuous theme and existing effects. Within exact consuming scope; Director AV pending.",
+      "evidence": [
+        "frames",
+        "technical",
+        "timeline",
+        "sound",
+        "authority"
+      ],
+      "aspects": [
+        {
+          "id": "source_use",
+          "status": "PASS",
+          "observation": "Exact selected source/gain retained, contiguous60.18..90.638333interval; no tempo warping or generation. Human perceived mix remains pending."
+        }
+      ]
+    },
+    "sound_sources": {
+      "reference_digest": "8b308b38d4204880171502a2813168cc182a5228b3a4853fb737e3269d688584",
+      "observation": "Local admittedCC0files hash-verified; same hoof/body/neigh sources, retimed contacts. No old horse stem under replacement.",
+      "comparison": "Exact accepted picture/action speed and source identity; original continuous theme and existing effects. Within exact consuming scope; Director AV pending.",
+      "evidence": [
+        "frames",
+        "technical",
+        "timeline",
+        "sound",
+        "authority"
+      ],
+      "aspects": [
+        {
+          "id": "source_use",
+          "status": "PASS",
+          "observation": "Local admittedCC0files hash-verified; same hoof/body/neigh sources, retimed contacts. No old horse stem under replacement."
+        }
+      ]
+    }
+  },
+  "audience_read": "Complete current Sikh sequence with accepted mounted command; Pashtun combined context included. Cast/environment completion not asserted.",
+  "strongest_counterexample": "Metadata, exact reuse and technically aligned attacks do not establish emotionally effective full-speed continuity or perceived mix. Unfinished principal/crowd remains visible.",
+  "adjacent_review": "Source-exact615old/116accepted frames, protected480Pashtun clean decoded frames; actual joins/gutters inspected. No native body/cloth/hand/camera changes.",
+  "open_visible_defects": [],
+  "out_of_scope_known_limitations": [
+    "Sikh principal is proxy",
+    "Crowd/environment and whole-leader finishing remain separate",
+    "Director full-speed continuity, sound and balance judgment pending"
+  ],
+  "intent_checks": {
+    "integration": {
+      "status": "PASS",
+      "scope": "supported_evidence_only",
+      "observation": "Both complete contexts contain source-exact accepted action and retained greeting/response/departure with continuous theme and contact-clock effects.",
+      "comparison": "Original539consuming editorial scope; not whole-scene or release approval.",
+      "evidence": [
+        "frames",
+        "technical",
+        "timeline",
+        "sound",
+        "authority"
+      ]
+    }
+  },
+  "planning_gaps": []
+}

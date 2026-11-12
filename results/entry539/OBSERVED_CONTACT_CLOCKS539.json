@@ -1,0 +1,50 @@
+{
+  "source": {
+    "path": ".runtime/factory-native/entry536-c775-host-afterDiag/inventory536.json",
+    "sha256": "458ac6f158f7622497e8e772c4d5cdc828320ce33624a1e841fd758c6d4a0123"
+  },
+  "left_hoof_landmark_z": {
+    "290": 3.2975852489471436,
+    "291": 3.2975852489471436,
+    "292": 3.3358516693115234,
+    "293": 3.4116697311401367,
+    "294": 3.472764730453491,
+    "295": 3.5147013664245605,
+    "296": 3.54746675491333,
+    "297": 3.553814172744751,
+    "298": 3.477529287338257,
+    "299": 3.356903076171875,
+    "300": 3.2975895404815674,
+    "301": 3.297588586807251,
+    "302": 3.2975897789001465,
+    "303": 3.297591209411621,
+    "304": 3.29758620262146,
+    "305": 3.2975873947143555,
+    "306": 3.2975871562957764,
+    "307": 3.297592878341675,
+    "308": 3.297586441040039,
+    "309": 3.2975831031799316,
+    "310": 3.3069772720336914,
+    "311": 3.3344693183898926,
+    "312": 3.426210403442383,
+    "313": 3.6114275455474854
+  },
+  "first_loaded_motion": 292,
+  "plant_after_lift": 300,
+  "visual_evidence": [
+    {
+      "path": ".runtime/factory-native/entry536-c775-host-view00_02/frame-0299.png",
+      "sha256": "b9a651ac19d3395d90f9ec6feddc1fe88e5b83702dccccc92acf73724480e7c3"
+    },
+    {
+      "path": ".runtime/factory-native/entry536-c775-host-view00_03/frame.png",
+      "sha256": "58222ea846a6c96c6722834d0a2d837452d8245b64023cc37efdec12aa899e0f"
+    }
+  ],
+  "observation": "Actual299and300intendedimageswereinspected: raised hoof returns down at300and remains planted during loading. Native full-frame landmarks corroborate contact;292is lift initiation, not a footfall. Correct the provisional planning event value, keeping the actual-contact requirement, method, scope, timing map and picture unchanged.",
+  "superseded_audio": {
+    "path": "results/entry539/audio-timing.json",
+    "sha256": "fc9857c77a9b1aa159889c8ceff865ffd24dbf189ede1e3054b2304b2f286adc"
+  },
+  "artistic_acceptance": false
+}

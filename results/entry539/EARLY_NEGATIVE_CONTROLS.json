@@ -1,0 +1,22 @@
+{
+  "positive": "731actualframe map and six current event clocks pass",
+  "controls": [
+    {
+      "control": "naive_same_number_greeting",
+      "rejected_by": "greeting_preservation"
+    },
+    {
+      "control": "incorrect_native_clock",
+      "rejected_by": "native_clock"
+    },
+    {
+      "control": "stale_leader_picture",
+      "rejected_by": "accepted_picture"
+    },
+    {
+      "control": "old_audio_frame294",
+      "rejected_by": "explicit source+24event clock"
+    }
+  ],
+  "scope": "Deterministic source/counter/clock controls, not audiovisual or anatomical qualification."
+}

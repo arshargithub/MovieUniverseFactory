@@ -1,0 +1,97 @@
+{
+  "events": [
+    {
+      "event": "spear ground strike",
+      "native_frame": 289,
+      "output_frame": 313,
+      "sample": 624000,
+      "seconds": 13.0,
+      "gain": 0.15
+    },
+    {
+      "event": "single preparatory brace",
+      "native_frame": 292,
+      "output_frame": 316,
+      "sample": 630000,
+      "seconds": 13.125,
+      "gain": 0.1
+    },
+    {
+      "event": "hind drive support",
+      "native_frame": 309,
+      "output_frame": 333,
+      "sample": 664000,
+      "seconds": 13.833333333333334,
+      "gain": 0.13
+    },
+    {
+      "event": "left forehoof landing",
+      "native_frame": 342,
+      "output_frame": 366,
+      "sample": 730000,
+      "seconds": 15.208333333333334,
+      "gain": 0.34
+    },
+    {
+      "event": "right forehoof landing",
+      "native_frame": 343,
+      "output_frame": 367,
+      "sample": 732000,
+      "seconds": 15.25,
+      "gain": 0.289
+    },
+    {
+      "event": "neigh on drive",
+      "native_frame": 310,
+      "output_frame": 334,
+      "sample": 666000,
+      "seconds": 13.875,
+      "gain": 0.31
+    }
+  ],
+  "music_source_interval": [
+    60.18,
+    90.63833333333334
+  ],
+  "music_gain": 0.48207483857341066,
+  "unchanged_opening275frames_max_error": 0.0,
+  "downstream_bike_picture_and_effect_shift_frames": 24,
+  "pashtun_pcm_exact": true,
+  "peak": 0.8700000047683716,
+  "clipped_samples": 0,
+  "old_event_negative_control": {
+    "old_strike_frame": 294,
+    "required_output_frame": 313,
+    "error_seconds": 0.7916666666666666,
+    "rejected": true
+  },
+  "no_old_horse_stem_under_new_events": true,
+  "direct_listening": "AWAITING_DIRECTOR_AV",
+  "new_paid_calls": 0,
+  "stems": {
+    "music": {
+      "path": ".runtime/art-direction/sikh539-integration/music.wav",
+      "sha256": "eafdc13fe9f4c0585e398c666e4cd5fe3aa275097ebbb8197328c7a652e4dae4"
+    },
+    "engine": {
+      "path": ".runtime/art-direction/sikh539-integration/engine.wav",
+      "sha256": "74fd022b011bc925c7864ed9e76fda53ae38159b2c51bf0b1b41f471ecce14d0"
+    },
+    "friction": {
+      "path": ".runtime/art-direction/sikh539-integration/friction.wav",
+      "sha256": "741e1b154ffc3bc261f54e1623e5da822e2542834a51c2172c77af1c329bf4e6"
+    },
+    "horse": {
+      "path": ".runtime/art-direction/sikh539-integration/horse.wav",
+      "sha256": "7516daa6aa741832e04433c2e60b6e83b29d412869163838126fe671f1ddcef4"
+    },
+    "sikh-mix": {
+      "path": ".runtime/art-direction/sikh539-integration/sikh-mix.wav",
+      "sha256": "d1ede1e17c400238acfd96b56c4c4186c4f6943eabe655971aab689f62730b39"
+    },
+    "combined-mix": {
+      "path": ".runtime/art-direction/sikh539-integration/combined-mix.wav",
+      "sha256": "d9eb1cc06383d336510143ad2bd491e8c62f753a35259f23570d4e00a2afeb23"
+    }
+  }
+}

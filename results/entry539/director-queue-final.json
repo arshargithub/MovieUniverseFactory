@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "status": "AWAITING_DIRECTOR_AV",
+  "task": "sikh539-approved-shot-integration",
+  "candidate": {
+    "version": "539-approved775-context",
+    "artifacts": {
+      "sikh-review": {
+        "path": ".runtime/art-direction/sikh539-integration/sikh-review.mp4",
+        "sha256": "0b501ffba343b6e05bf63109076c16d10a37cbd8b01b5f778a3779c4da5674f4"
+      },
+      "combined-review": {
+        "path": ".runtime/art-direction/sikh539-integration/combined-review.mp4",
+        "sha256": "880e151ae06c1902c21c05a39c3ab51ce42d6abac29b736b719cf85b97fcff5a"
+      }
+    }
+  },
+  "review_metadata": [
+    {
+      "path": "results/entry539/sikh-metadata-verified.json",
+      "sha256": "8c884c9dbb28f8da3811f86efc4822104f6dc30e7ec88d4a70180aec2e4b26f6"
+    },
+    {
+      "path": "results/entry539/combined-metadata-verified.json",
+      "sha256": "ed46d30437142d5dde2a9dc46e86ceb4e587cbf9e1ddb05a7ef53c292999cb47"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Preserve all existing1..275and368..707; insert accepted native252..367at output276..391,731frames24fps, uncropped portrait, no speed/interpolation. Inspect both joins and no old rear survives.",
+      "director_av": false,
+      "id": "picture",
+      "modes": [
+        "timed_images",
+        "technical"
+      ]
+    },
+    {
+      "criterion": "Preserve selected continuous music/gain and motorcycle/brake/takeoff sources; shift downstream24frames, rebuild only horse events on explicit native-to-output/sample clock with no duplicates/clipping. Protect Pashtun PCM.",
+      "director_av": false,
+      "id": "sound",
+      "modes": [
+        "technical"
+      ]
+    },
+    {
+      "criterion": "Use only accepted rendered input/existing stems; preserve old native/editorial tasks, masters and failures; no Blender/new authoring/provider/calls/spending/uploads or whole-scene readiness.",
+      "director_av": false,
+      "id": "scope",
+      "modes": [
+        "technical",
+        "authority"
+      ]
+    },
+    {
+      "criterion": "Director judges full-speed continuity, pacing, audible impact sync, balance and overall audiovisual integration in complete Sikh and combined cuts.",
+      "director_av": true,
+      "id": "playback",
+      "modes": [
+        "direct_motion",
+        "direct_audio"
+      ]
+    }
+  ],
+  "protected_masters": {
+    "native": {
+      "path": ".runtime/factory-native/entry536-c774-afterDiag/scene.blend",
+      "sha256": "a5b74f679bcea351743ffb7b05c663b0b24e6f290ca0077e748cb7608dddf6dd"
+    },
+    "pashtun": {
+      "path": ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4",
+      "sha256": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b"
+    }
+  },
+  "agent_review": {
+    "path": "results/entry539/editorial-review.json",
+    "sha256": "a4181dae9bd28bcd555b6152ce8219cc250a73b0d5eba4d196efd5def98f745e"
+  },
+  "knowledge_gate": {
+    "path": "results/entry539/knowledge-gate-handoff.json",
+    "sha256": "9bc9cbbed81abf80b26b66e696750d89c341579c77d38ee18dcc5a15e460cfd9"
+  },
+  "pending_judgments": [
+    "Full-speed integrated continuity and pace",
+    "Perceived strike/hoof/engine sync and balance",
+    "Overall audiovisual integration"
+  ],
+  "source_acceptance": {
+    "path": "results/entry539/ACCEPTANCE539.json",
+    "sha256": "e82248f5cb0f12b28b4f440bb68cc968f596904694283ea6d38a6b9a581eb976"
+  },
+  "artistic_acceptance": false,
+  "production_acceptance": false,
+  "manual_policy": "docs/knowledge/review_control/README.md Director313; no strict deliver receipt or automated art qualification is claimed.",
+  "status_reconciliation": {
+    "path": "results/entry539/STATUS_AUTHORITY_RECONCILIATION.json",
+    "sha256": "b0862bf25bbee748a53d012c7dc3a3724cbbe1a19abb352445dbd5d9d64fd84f"
+  },
+  "technical_limitations": {
+    "path": "results/entry539/DELIVERY_LIMITATION.json",
+    "sha256": "b284caab886f32ada7815c01736ecc570e314bdd8a75f4ed06ab3df4f7717c6b"
+  },
+  "controller_state": "Reached READY_FOR_DIRECTOR_AV before closure status update; strict deliver failed, not an automated production delivery."
+}
