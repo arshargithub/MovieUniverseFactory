@@ -11,7 +11,46 @@ from pathlib import Path
 import shutil
 import signal
 import subprocess
+import sys
 import time
+
+
+def internal_free_bytes():
+    """macOS swap shares the internal data volume, even for SSD output jobs."""
+    return shutil.disk_usage('/private/tmp').free if sys.platform == 'darwin' else None
+
+
+def stop_owned_process(process):
+    if process.poll() is not None:
+        return
+    os.killpg(process.pid, signal.SIGTERM)
+    try:
+        process.wait(timeout=2)
+    except subprocess.TimeoutExpired:
+        os.killpg(process.pid, signal.SIGKILL)
+        process.wait()
+
+
+def wait_with_resources(process, timeout, *, free=internal_free_bytes,
+                        clock=time.monotonic, stop=stop_owned_process):
+    """Keep the original deadline; terminate only this runner's process group."""
+    deadline = clock() + timeout
+    while process.poll() is None:
+        remaining = deadline - clock()
+        if remaining <= 0:
+            stop(process)
+            return True, None
+        available = free()
+        if available is not None and available < 512 * 1024 * 1024:
+            observation = dict(kind='mac_internal_disk_low', volume='/private/tmp',
+                               free_bytes=available, minimum_bytes=512 * 1024 * 1024)
+            stop(process)
+            return False, observation
+        try:
+            process.wait(timeout=min(1, remaining))
+        except subprocess.TimeoutExpired:
+            continue
+    return False, None
 
 
 def run_blender(job: dict, *, blender_bin: str, timeout: float = 300, _admission=None) -> dict:
@@ -27,6 +66,9 @@ def run_blender(job: dict, *, blender_bin: str, timeout: float = 300, _admission
     output = output.resolve(strict=True)
     if shutil.disk_usage(output).free < 5_000_000_000:
         raise RuntimeError("Refusing Blender worker: less than 5 GB free on output volume")
+    internal_free = internal_free_bytes()
+    if internal_free is not None and internal_free < 1024 * 1024 * 1024:
+        raise RuntimeError('Refusing Blender worker: less than 1 GiB free on macOS internal volume')
     binary = Path(blender_bin).expanduser().resolve(strict=True)
     if not binary.is_file() or not os.access(binary, os.X_OK):
         raise ValueError("Blender executable is not an executable file")
@@ -58,19 +100,11 @@ def run_blender(job: dict, *, blender_bin: str, timeout: float = 300, _admission
         raise ValueError("Worker output already has a status; use a fresh attempt directory")
     started = time.monotonic()
     timed_out = False
+    resource_stop = None
     with (output / "stdout.log").open("wb") as stdout, (output / "stderr.log").open("wb") as stderr:
         process = subprocess.Popen(command, env=env, cwd=runtime, stdout=stdout, stderr=stderr,
                                    start_new_session=True)
-        try:
-            process.wait(timeout=timeout)
-        except subprocess.TimeoutExpired:
-            timed_out = True
-            os.killpg(process.pid, signal.SIGTERM)
-            try:
-                process.wait(timeout=2)
-            except subprocess.TimeoutExpired:
-                os.killpg(process.pid, signal.SIGKILL)
-                process.wait()
+        timed_out, resource_stop = wait_with_resources(process, timeout)
     elapsed = time.monotonic() - started
     if status_path.is_file():
         try:
@@ -81,6 +115,9 @@ def run_blender(job: dict, *, blender_bin: str, timeout: float = 300, _admission
         result = {"ok": False, "error": "Worker did not produce status"}
     if timed_out:
         result.update(ok=False, error="Worker exceeded timeout", timed_out=True)
+    elif resource_stop is not None:
+        result.update(ok=False, error='Worker stopped before macOS internal disk exhaustion',
+                      resource_stop=resource_stop)
     elif process.returncode:
         result.update(ok=False, error=result.get("error") or "Blender process failed")
     # Caller must still reopen the native file and independently validate artifacts.
