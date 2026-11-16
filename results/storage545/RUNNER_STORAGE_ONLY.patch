@@ -1,0 +1,13 @@
+--- a/src/movie_factory/adapters/blender/runner.py
++++ b/src/movie_factory/adapters/blender/runner.py
+@@ -71,6 +71,10 @@
+     if not entry or entry[0]is not _permit or entry[1]!=pk.digest(job):
+         raise ValueError('RUNNER_CANONICAL_ADMISSION_REQUIRED')
+     output = Path(job["output_dir"])
++    #545: never create a production fallback on internal storage after unmount.
++    from movie_factory.storage545 import ROOT as production_root, guard as storage_guard
++    if output.is_relative_to(production_root):
++        storage_guard(production_root)
+     if not output.is_absolute():
+         raise ValueError("output_dir must be an absolute path")
+     if output.exists() and output.is_symlink():

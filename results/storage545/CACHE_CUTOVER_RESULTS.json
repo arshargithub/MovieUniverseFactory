@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "name": "pip",
+      "cutover": true,
+      "source": "/Users/adisharma/Library/Caches/pip",
+      "destination": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/pip",
+      "rollback": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/relocation-rollback545/pip"
+    },
+    {
+      "name": "cycles",
+      "cutover": true,
+      "source": "/Users/adisharma/.cache/cycles",
+      "destination": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/cycles",
+      "rollback": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/relocation-rollback545/cycles"
+    },
+    {
+      "name": "whisper",
+      "cutover": true,
+      "source": "/Users/adisharma/.cache/whisper",
+      "destination": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/whisper",
+      "rollback": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/relocation-rollback545/whisper"
+    },
+    {
+      "name": "hf-hub",
+      "cutover": true,
+      "source": "/Users/adisharma/.cache/huggingface/hub",
+      "destination": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/hf-hub",
+      "rollback": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/relocation-rollback545/hf-hub"
+    }
+  ],
+  "internal_free_before": 5102247936,
+  "internal_free_after": 8470568960,
+  "measurement": "Shared-volume net observations; not exclusive reclaim attribution.",
+  "cloud": false,
+  "permanent_data_deletion": false
+}

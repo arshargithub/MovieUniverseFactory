@@ -1,0 +1,43 @@
+{
+  "authority": "results/storage545/DIRECTOR545.md",
+  "items": [
+    {
+      "name": "pip",
+      "source": "/Users/adisharma/Library/Caches/pip",
+      "destination": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/pip",
+      "rollback": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/relocation-rollback545/pip",
+      "receipt": "/Volumes/MovieFactorySSD/MovieUniverseFactory/results/storage545/pip-migration.json",
+      "receipt_sha256": "8993ecee8e32b7452a16dda84f6f05cd30186b290bc95682c39a0b36ea5949c5",
+      "file_bytes": 1223854327
+    },
+    {
+      "name": "cycles",
+      "source": "/Users/adisharma/.cache/cycles",
+      "destination": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/cycles",
+      "rollback": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/relocation-rollback545/cycles",
+      "receipt": "/Volumes/MovieFactorySSD/MovieUniverseFactory/results/storage545/cycles-migration.json",
+      "receipt_sha256": "13294c4cd933dfa6ba2b23151b57ba3ad62c5193b7a07a01d1f2ee983542f0ad",
+      "file_bytes": 177586816
+    },
+    {
+      "name": "whisper",
+      "source": "/Users/adisharma/.cache/whisper",
+      "destination": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/whisper",
+      "rollback": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/relocation-rollback545/whisper",
+      "receipt": "/Volumes/MovieFactorySSD/MovieUniverseFactory/results/storage545/whisper-migration.json",
+      "receipt_sha256": "ab8518c423108e4b8c263d9d86c7f39f21e7ed6a2195aea22f347769a34b88d2",
+      "file_bytes": 628877466
+    },
+    {
+      "name": "hf-hub",
+      "source": "/Users/adisharma/.cache/huggingface/hub",
+      "destination": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/hf-hub",
+      "rollback": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.cache/relocation-rollback545/hf-hub",
+      "receipt": "/Volumes/MovieFactorySSD/MovieUniverseFactory/results/storage545/hf-hub-migration.json",
+      "receipt_sha256": "25e5a7ac2f19f1ca175adf04cd54338a70260a2c511676a0c7a34e04908e79e7",
+      "file_bytes": 1341656424
+    }
+  ],
+  "action": "Verified reversible relocation; each original preserved in external rollback, existing paths become aliases.",
+  "exclusions": "No app history, auth/token, codex-runtimes, native scene, workflow database, unrelated cache or cloud operation."
+}

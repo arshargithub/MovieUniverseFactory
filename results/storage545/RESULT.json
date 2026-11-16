@@ -1,0 +1,36 @@
+{
+  "status": "LOCAL_IMPLEMENTED_PENDING_HISTORY_DECISION_AND_AWS",
+  "five_cache_groups_relocated": true,
+  "original_cache_paths_preserved": true,
+  "rollback_copies_retained": true,
+  "internal_free_at_layout_bytes": 5136318464,
+  "internal_free_now_bytes": 9216000000,
+  "observed_net_change_bytes": 4079681536,
+  "free_space_caveat": "Shared-volume observation, not exclusive attribution; hardlinked/shared data means moved file sizes are not reclaimed-byte counts.",
+  "uv_index_links_verified": 299,
+  "tests": {
+    "passed": 69,
+    "receipt": ".runtime/context-hygiene/runs/storage545-release-tests/receipt.json",
+    "scope": "Current working tree; includes existing uncommitted native infrastructure. No standalone clean-commit or artistic qualification claim."
+  },
+  "snapshot": {
+    "logical_bytes": 90658549760,
+    "seconds": 0.02947800001129508,
+    "canonical_data_rows_changed": false,
+    "offdevice_verified": false
+  },
+  "backup_timer_installed": true,
+  "backup_tick_seconds": 900,
+  "backup_due_seconds": 14400,
+  "backup_status": "AUTHENTICATION_REQUIRED",
+  "initial_transfer_authority": null,
+  "new_cloud_backup_verified": false,
+  "new_cloud_uploads": 0,
+  "cloud_cleanup": false,
+  "history_raw_moved": false,
+  "history_security_decision": "Pending encrypted local image; raw cloud transfer not authorized.",
+  "source_assets_changed": false,
+  "canonical_cycle_grant_changed": false,
+  "implementation_commit": "65cba9772a25ebd516d6b2b4aed830af246e27f0",
+  "remote_push": false
+}

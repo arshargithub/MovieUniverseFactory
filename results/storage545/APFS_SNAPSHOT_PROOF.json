@@ -1,0 +1,47 @@
+{
+  "external_fixture": {
+    "method": "APFS clonefile under SQLite BEGIN IMMEDIATE, DELETE journal only",
+    "source": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.scratch/snapshot545-proof/fixture.sqlite3",
+    "destination": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.scratch/snapshot545-proof/fixture-copy.sqlite3",
+    "logical_bytes": 8192,
+    "seconds": 0.0016554170288145542,
+    "source_identity_unchanged": true,
+    "database_fingerprint": {
+      "journal_mode": "delete",
+      "page_count": 2,
+      "page_size": 4096,
+      "schema_version": 1,
+      "user_version": 0,
+      "freelist_count": 0,
+      "schema_sha256": "27664a28c50035d137313df5d18c91ba852f5f7c70a58a3f3645d4e8ef676aa1"
+    },
+    "canonical_data_writes": false,
+    "qualification": "Snapshot consistency controls, not a full integrity check or off-device restore."
+  },
+  "fixture_full_hash_equal": true,
+  "fixture_integrity": "ok",
+  "actual_canonical": {
+    "method": "APFS clonefile under SQLite BEGIN IMMEDIATE, DELETE journal only",
+    "source": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.runtime/factory-entry.sqlite3",
+    "destination": "/Volumes/MovieFactorySSD/MovieUniverseFactory/.backup-staging/canonical545-proof/factory-entry.sqlite3",
+    "logical_bytes": 90658549760,
+    "seconds": 0.02947800001129508,
+    "source_identity_unchanged": true,
+    "database_fingerprint": {
+      "journal_mode": "delete",
+      "page_count": 22133435,
+      "page_size": 4096,
+      "schema_version": 33,
+      "user_version": 0,
+      "freelist_count": 1453,
+      "schema_sha256": "3ff88058125f65e612c6da82ea1b84761d8491d1cd90ba0569f4c7966a1b1cf9"
+    },
+    "canonical_data_writes": false,
+    "qualification": "Snapshot consistency controls, not a full integrity check or off-device restore."
+  },
+  "source_stamp_preserved": true,
+  "canonical_rows_written": false,
+  "cloud": false,
+  "whole_canonical_integrity_check": "NOT_RUN",
+  "offdevice_restore": "NOT_RUN"
+}

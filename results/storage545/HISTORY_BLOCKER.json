@@ -1,0 +1,16 @@
+{
+  "status": "MATERIAL_SECURITY_DECISION_REQUIRED",
+  "scan": "results/storage545/INACTIVE_HISTORY_SCAN.json",
+  "finding": "1322 credential-like matches in the inactive18.3GBsession; not asserted all actual credentials. Do not expose match values or transfer plaintext.",
+  "inactive_history_moved": false,
+  "active_history_moved": false,
+  "recommended_path": "Encrypted external history storage, verified app reopening and alias writes; raw history excluded from S3. Separately sanitized and scanned exports could be eligible for backup.",
+  "recovery_decision": "Director must choose encryption/passphrase recovery and whether any encrypted raw-history backup is authorized; existing policy excludes credential transfer. Active file also requires clean app shutdown before cutover.",
+  "rejected_paths": [
+    "Blind plaintext relocation",
+    "Assuming known-pattern hits are all false positives",
+    "Changing live session contents",
+    "Deleting or truncating history",
+    "Moving all CODEX_HOME/auth to external drive"
+  ]
+}
