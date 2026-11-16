@@ -1,0 +1,83 @@
+{
+  "label": "malloc",
+  "python_allocator": "malloc",
+  "python": "3.12.11",
+  "pid": 1170,
+  "cache_sizes": {
+    "governance_json_bytes": 12216533,
+    "retrospective_json_bytes": 25181794
+  },
+  "observations": [
+    {
+      "phase": "imports",
+      "rss_kib": 23440,
+      "peak_rss_platform_units": 24018944,
+      "internal_free_bytes": 3545399296,
+      "elapsed": 0.0026487919967621565
+    },
+    {
+      "phase": "state_live",
+      "rss_kib": 75360,
+      "peak_rss_platform_units": 77168640,
+      "internal_free_bytes": 3545399296,
+      "elapsed": 0.048453374998643994
+    },
+    {
+      "phase": "state_released",
+      "rss_kib": 75392,
+      "peak_rss_platform_units": 77201408,
+      "internal_free_bytes": 3545399296,
+      "elapsed": 0.05480774980969727
+    },
+    {
+      "phase": "governance_live",
+      "rss_kib": 188576,
+      "peak_rss_platform_units": 193101824,
+      "internal_free_bytes": 3545395200,
+      "elapsed": 0.22260966687463224
+    },
+    {
+      "phase": "governance_digested",
+      "rss_kib": 211744,
+      "peak_rss_platform_units": 216825856,
+      "internal_free_bytes": 3545395200,
+      "elapsed": 0.2764522498473525
+    },
+    {
+      "phase": "governance_released",
+      "rss_kib": 82608,
+      "peak_rss_platform_units": 216825856,
+      "internal_free_bytes": 3545395200,
+      "elapsed": 0.2865147078409791
+    },
+    {
+      "phase": "retrospective_live",
+      "rss_kib": 240496,
+      "peak_rss_platform_units": 246267904,
+      "internal_free_bytes": 3545395200,
+      "elapsed": 0.5357809578999877
+    },
+    {
+      "phase": "retrospective_digested",
+      "rss_kib": 312880,
+      "peak_rss_platform_units": 320389120,
+      "internal_free_bytes": 3545391104,
+      "elapsed": 0.6307854168117046
+    },
+    {
+      "phase": "retrospective_released",
+      "rss_kib": 111712,
+      "peak_rss_platform_units": 320389120,
+      "internal_free_bytes": 3545391104,
+      "elapsed": 0.6461542919278145
+    },
+    {
+      "phase": "done",
+      "rss_kib": 111712,
+      "peak_rss_platform_units": 320389120,
+      "internal_free_bytes": 3545391104,
+      "elapsed": 0.6487827079836279
+    }
+  ],
+  "scope": "One actual sequential outer-process read/digest/release experiment per allocator. Native/Blender NOT_RUN; no data/task/history/counter mutation or private record contents emitted. RSSmeasuredbyownps, sharedfreespaceisnotexclusivecausality. No rendering/quality/costimprovement claim."
+}

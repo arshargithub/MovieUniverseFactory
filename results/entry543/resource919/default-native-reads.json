@@ -1,0 +1,49 @@
+{
+  "label": "default",
+  "python_allocator": "default",
+  "observations": [
+    {
+      "phase": "imports",
+      "rss_kib": 22992,
+      "peak_rss_platform_units": 23560192,
+      "internal_free_bytes": 2911031296,
+      "elapsed": 0.00252379197627306
+    },
+    {
+      "phase": "state_live",
+      "rss_kib": 74624,
+      "peak_rss_platform_units": 76414976,
+      "internal_free_bytes": 2911031296,
+      "elapsed": 0.04464441700838506
+    },
+    {
+      "phase": "freshness_checked",
+      "rss_kib": 105584,
+      "peak_rss_platform_units": 346046464,
+      "internal_free_bytes": 2917584896,
+      "elapsed": 99.72952737496234
+    },
+    {
+      "phase": "source_transport_checked",
+      "rss_kib": 105584,
+      "peak_rss_platform_units": 346046464,
+      "internal_free_bytes": 2917552128,
+      "elapsed": 121.29362291703
+    },
+    {
+      "phase": "released_source_objects",
+      "rss_kib": 105584,
+      "peak_rss_platform_units": 346046464,
+      "internal_free_bytes": 2917552128,
+      "elapsed": 121.2995981250424
+    },
+    {
+      "phase": "all_local_released",
+      "rss_kib": 95344,
+      "peak_rss_platform_units": 346046464,
+      "internal_free_bytes": 2917552128,
+      "elapsed": 121.30604199995287
+    }
+  ],
+  "scope": "Actual currentController freshness and alreadyRETURNEDsource transport checks only. No dispatch, task/counter/review/call/asset mutation, no worker/Blender, no art qualification. Bridge schema initialization idempotent; no new events. OwnprocessRSS only, sharedfree notexclusivecausality."
+}

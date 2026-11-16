@@ -1,0 +1,49 @@
+{
+  "label": "malloc",
+  "python_allocator": "malloc",
+  "observations": [
+    {
+      "phase": "imports",
+      "rss_kib": 23504,
+      "peak_rss_platform_units": 24084480,
+      "internal_free_bytes": 2916618240,
+      "elapsed": 0.0024904580786824226
+    },
+    {
+      "phase": "state_live",
+      "rss_kib": 75504,
+      "peak_rss_platform_units": 77316096,
+      "internal_free_bytes": 2916618240,
+      "elapsed": 0.05587495816871524
+    },
+    {
+      "phase": "freshness_checked",
+      "rss_kib": 135616,
+      "peak_rss_platform_units": 279379968,
+      "internal_free_bytes": 2915770368,
+      "elapsed": 99.40587658318691
+    },
+    {
+      "phase": "source_transport_checked",
+      "rss_kib": 136144,
+      "peak_rss_platform_units": 279379968,
+      "internal_free_bytes": 2915827712,
+      "elapsed": 120.9575966661796
+    },
+    {
+      "phase": "released_source_objects",
+      "rss_kib": 136144,
+      "peak_rss_platform_units": 279379968,
+      "internal_free_bytes": 2915827712,
+      "elapsed": 120.96414687507786
+    },
+    {
+      "phase": "all_local_released",
+      "rss_kib": 136144,
+      "peak_rss_platform_units": 279379968,
+      "internal_free_bytes": 2915827712,
+      "elapsed": 120.97275504120626
+    }
+  ],
+  "scope": "Actual currentController freshness and alreadyRETURNEDsource transport checks only. No dispatch, task/counter/review/call/asset mutation, no worker/Blender, no art qualification. Bridge schema initialization idempotent; no new events. OwnprocessRSS only, sharedfree notexclusivecausality."
+}
