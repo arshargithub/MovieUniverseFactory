@@ -1,0 +1,92 @@
+{
+  "recorded_utc": "2026-11-15T23:57:17.735625+00:00",
+  "task": "sikh335-supporting-appearance",
+  "cycle": 917,
+  "canonical_stage": "EXECUTING",
+  "brief_digest": "b03242908871e97878b1b0b99e0b6acbcea92e1bc0a380eee9619d884a7a410c",
+  "grant": {
+    "director": 543,
+    "first": 877,
+    "ceiling": 926,
+    "slots_used": 41,
+    "future_slots_remaining": 9,
+    "remaining_current_cycle_steps": [
+      "Film343",
+      "Film252"
+    ],
+    "no_additional_grant_required": true
+  },
+  "native_workers_active": false,
+  "heavy_lease_active": false,
+  "source": {
+    "path": ".runtime/factory-native/entry543-c915-trial/scene.blend",
+    "sha256": "dc14921164cc29daa577391add72214474fae1f2b2b99954a35c37d07d075498"
+  },
+  "source_alias": {
+    "path": ".runtime/factory-native/entry543-c917-source/scene.blend",
+    "sha256": "5d99263cf12336f0688deceed6421853c0898e01e9d3731a0f68c5f7a77d1640"
+  },
+  "actual_current_runs": {
+    "Film333": {
+      "id": "entry543-c917-Film333",
+      "status": "RETURNED",
+      "native": null
+    },
+    "source": {
+      "id": "entry543-c917-source",
+      "status": "RETURNED",
+      "native": {
+        "path": ".runtime/factory-native/entry543-c917-source/scene.blend",
+        "sha256": "5d99263cf12336f0688deceed6421853c0898e01e9d3731a0f68c5f7a77d1640"
+      }
+    }
+  },
+  "blocker": {
+    "type": "MAC_INTERNAL_DISK_HEADROOM",
+    "free_internal_bytes": 2383872000,
+    "conservative_prelaunch_bytes": 3500000000,
+    "native_runtime_floor_bytes": 536870912,
+    "failed_previous_film": {
+      "path": ".runtime/factory-native/entry543-c916-Film343/runner-status.json",
+      "sha256": "2eb5318595d8064012974f8a98b4001f5252414b93ba2e5cd33f90caa4431881"
+    },
+    "current_no_reservation_precheck": {
+      "path": "results/entry543/girth-film917/plan-v2/execution/Film343-prelaunch-1.json",
+      "sha256": "052ae2a27383a6e07aec51ec010f804d475a123d3d87840a4fe4ed9e0aaf212b"
+    },
+    "safe_project_tmp_inventory": {
+      "path": "results/entry543/headroom916/TEMP_INVENTORY.json",
+      "sha256": "6eb9183793331ee9ad58dccf578cc0b4e50ef92746d20a996e8b48a47040b7f3"
+    },
+    "legacy_internal_checkout_check": {
+      "path": "results/entry543/headroom916/LEGACY_EXISTENCE.json",
+      "sha256": "10b75e5b01b6509de49c3afc573aff2731219131fa4222079f344828c920e34d"
+    },
+    "files_deleted_or_moved": false
+  },
+  "actual_visible_progress": {
+    "six_sides": {
+      "path": "results/entry543/girth916/ROOT_SIX_SIDES.json",
+      "sha256": "53eb15a53ced216bebc1a6751b064174972873d9674f4fd44937a7b03b3970f2"
+    },
+    "intended_apex": {
+      "path": "results/entry543/girth-film917/ROOT_FILM333.json",
+      "sha256": "3d75b2f402d19242c28487ffcc2e1fde649269b95b4ee945098047927720e599"
+    },
+    "comparison": {
+      "path": "results/entry543/girth916/PROGRESS_GIRTH343_v2.jpg",
+      "sha256": "50a6bb4e2bbde174fde73a972674ac0342212fae70a2e166e2acecb1762b6143"
+    },
+    "comparison_provenance": {
+      "path": "results/entry543/girth916/PROGRESS_GIRTH343_v2.json",
+      "sha256": "9d471ed3ba1fa1776648a7b0f10a50e9c7728affbd915b5e6f8fb94298d51158"
+    },
+    "artistic_acceptance": false,
+    "motion_status": "NOT_RUN",
+    "whole_leader_ready": false
+  },
+  "preserved": "Accepted LEFTspear hand/horse/rear/tail and original885rider/legs/boots/coat/pad/seat/materials/actions/poses remain exact under915sourceguards. OriginalRIGHThand and broader outfit/511/contact/wholeleader claims remain unqualified.",
+  "pending": "Await internal storage headroom. User asked to free about10GB on internalMac drive, leaving externalproject untouched. No renderer or backgroundwork represented as running.",
+  "resume": "Check actual current headroom and source freshness, then exact existing scripts/entry543_execute917.py Film343 through context_hygiene/canonicalBridge outside restricted launcher. No source/Film333replay. Actualrootcompare343, then existing252. Only after actual fullstaticfit/adjacency review prepare next finite read-only full-numbered moving proof using a reviewed/tested closed batchscope; no rawBlender/automatic918draftuse. SameSolHigh/currentgrant, no spend/calls/install/upload/modelchange.",
+  "backup": "S3parked, no push/offdeviceprotection claimed"
+}
