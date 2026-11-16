@@ -227,3 +227,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Drive-first545 bulk data: recover through S3 manifests, never Git blobs
+/production-inbox/
+/asset-library/
+/production-history/
+/.scratch/
+/.backup-staging/
+# Bulky per-file migration inventories stay recoverable on the drive/S3, outside Git.
+/results/storage545/*-migration*.json

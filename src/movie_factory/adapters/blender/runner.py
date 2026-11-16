@@ -58,6 +58,10 @@ def run_blender(job: dict, *, blender_bin: str, timeout: float = 300, _admission
     from movie_factory.native_admission import check_capability
     check_capability(_admission, job)
     output = Path(job["output_dir"])
+    #545: never create a production fallback on internal storage after unmount.
+    from movie_factory.storage545 import ROOT as production_root, guard as storage_guard
+    if output.is_relative_to(production_root):
+        storage_guard(production_root)
     if not output.is_absolute():
         raise ValueError("output_dir must be an absolute path")
     if output.exists() and output.is_symlink():

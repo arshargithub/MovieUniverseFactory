@@ -15,6 +15,7 @@ import re
 import sqlite3
 import subprocess
 import shutil
+import sys
 
 BUCKET='movie-factory-archive'
 OWNER='281482331395'
@@ -24,6 +25,7 @@ SNAPSHOTS=BASE+'active/movie-universe-factory/snapshots/'
 SKIP_DIRS={'.git','.venv','node_modules','__pycache__','.pytest_cache','.mypy_cache','.ruff_cache',
            '.aws','.Trash','.Spotlight-V100','.fseventsd'}
 SKIP_PREFIXES=('.runtime/workflow397/', '.runtime/backup/', '.runtime/backup397/',
+               '.scratch/', '.cache/', '.backup-staging/', 'production-history/raw-private/',
                '.runtime/python/', '.runtime/protection255-frozen/', '.runtime/protection255-restore/',
                '.runtime/knowledge-pilot213/backup-', 'results/backup/protect255/restored',
                'results/backup/protect255/staging', 'results/backup/protect255/snapshot')
@@ -117,7 +119,7 @@ def prepare(root,work,*,snapshot_id,prior=None):
     cache_path=work/'hash-cache.json'
     cache=json.loads(cache_path.read_text()) if cache_path.exists() else {}
     allow={x['sha256'] for x in (prior or {}).get('reviewed_scanner_findings',[])}
-    files=[];objects={};flags=[];symlinks=[];scanned=0
+    files=[];objects={};flags=[];symlinks=[];scanned=0;database_captures=[]
     for folder,dirs,names in os.walk(root,followlinks=False):
         rel_folder=Path(folder).relative_to(root)
         dirs[:]=[n for n in dirs if not excluded(str(rel_folder/n)+'/',True) and not (Path(folder)/n).is_symlink()]
@@ -139,8 +141,13 @@ def prepare(root,work,*,snapshot_id,prior=None):
             with source.open('rb') as f: header=f.read(16)
             if header==b'SQLite format 3\x00':
                 snap=work/'databases'/rel;snap.parent.mkdir(parents=True,exist_ok=True)
-                with sqlite3.connect('file:'+str(source)+'?mode=ro',uri=True) as src,sqlite3.connect(snap) as dst:
-                    src.backup(dst,pages=4096)
+                if st.st_size>=1024**3 and sys.platform=='darwin':
+                    from .sqlite_snapshot545 import capture
+                    database_captures.append(capture(source,snap))
+                else:
+                    with sqlite3.connect('file:'+str(source)+'?mode=ro',uri=True) as src,sqlite3.connect(snap) as dst:
+                        src.backup(dst,pages=4096)
+                    database_captures.append(dict(source=str(source),method='SQLite online backup'))
                 read_path=snap;st=read_path.stat()
             identity=[st.st_size,st.st_mtime_ns,st.st_ctime_ns]
             old=cache.get(rel)
@@ -177,7 +184,8 @@ def prepare(root,work,*,snapshot_id,prior=None):
         created_at=datetime.now(timezone.utc).isoformat(),source_root=str(root),git_head=git,
         paths=files,objects=list(objects.values()),symlinks=symlinks,path_count=len(files),
         unique_object_count=len(objects),unique_bytes=sum(o['bytes'] for o in objects.values()),
-        database_method='SQLite online backup; original target paths retained',
+        database_method='SQLite online backup, or qualified same-volume APFS locked clone for large DELETE-journal databases; original target paths retained',
+        database_captures=database_captures,
         credential_like_paths=[],reviewed_scanner_findings=(prior or {}).get('reviewed_scanner_findings',[]),
         exclusions='Exact active_backup397.excluded policy; all native masters/evidence included')
     save(work/'manifest-local.json',result)
