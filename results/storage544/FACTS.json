@@ -1,0 +1,13 @@
+{
+  "scope": "Read-only metadata inventory; no production/native task mutation, migration, deletion, S3 action or configuration changes.",
+  "chat_files_allocated_bytes": 23899439104,
+  "chat_files_gib": 22.26,
+  "user_cache_gib": 7.07,
+  "known_large_production_download_bytes": 974135770,
+  "drive": "USB external APFS, UUID B9B76D54-D06F-4EA3-8BD0-470945BE8EF1",
+  "drive_free_at_inspection_bytes": 315754012672,
+  "internal_free_df_at_start": "5.3GiB; varies with workload",
+  "important_limit": "Application records are not disposable caches. Their recoverable-byte count is an opportunity, not authorization or proof of safe relocation. Cache ownership/consumers not yet established; permission-denied Library/Caches paths incomplete. du per-file allocations can count shared APFS extents more than once; df is capacity authority.",
+  "existing_worker_routing": "TMPDIR, XDG_CACHE_HOME, HOME and Blender user paths already reside below external job .worker_runtime; observed internal-space drops not attributed exclusively to files or to swap.",
+  "backup_remote_current_status": "NOT_CHECKED; S3 parked, no live credentials tested."
+}
