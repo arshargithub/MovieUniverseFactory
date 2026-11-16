@@ -126,3 +126,14 @@ still requires its own authority; it is not implied by project closure.
 
 Required bucket controls are S3 Block Public Access, bucket-owner-enforced
 ownership, enabled versioning, and default server-side encryption.
+
+## Drive-first545 implementation
+
+See [storage545](DRIVE_FIRST_STORAGE_545.md) for the adopted local layout,
+periodic timer, checkpoint command, private-history exclusions and current
+activation limits. It preserves this policy's privacy/verification/retention
+requirements. Timer installation is not remote backup verification.
+Large same-volume macOS DELETE-journal SQLite capture may use the qualified
+writer-reserved APFS clone; other supported captures retain the online backup
+API. A local clone is staging, not independent recovery. The exact capture
+method is recorded in the snapshot manifest. No canonical rows are modified.
