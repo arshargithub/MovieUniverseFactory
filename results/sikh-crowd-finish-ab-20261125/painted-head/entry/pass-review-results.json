@@ -1,0 +1,113 @@
+{
+  "task": "sikh-crowd-continuous",
+  "cycle": 103,
+  "candidate": {
+    "version": "C103 registered portrait in the original moving shot",
+    "artifacts": {
+      "road-entrance": {
+        "path": "results/sikh-crowd-finish-ab-20261125/painted-head/entry/entrance-and-cut.jpg",
+        "sha256": "b8ced9356603e16a25a5437a6e760cfe9cc12e98032904fead5c0b6045f32081"
+      },
+      "occupied-head": {
+        "path": "results/sikh-crowd-finish-ab-20261125/painted-head/entry/occupied-body.jpg",
+        "sha256": "e08f4f2e7854947b4d2c863c4c4808b3806c68d995f975e01f765da5474b61ea"
+      },
+      "return-in-camera": {
+        "path": "results/sikh-crowd-finish-ab-20261125/painted-head/entry/return-body.jpg",
+        "sha256": "c02ca1e03e41e33e758e9fac48a2d85f5430d8f8ac430201eb3bd0f6d5119635"
+      },
+      "matched-sampling": {
+        "path": "results/sikh-crowd-finish-ab-20261125/painted-head/entry/film-scale-comparison.jpg",
+        "sha256": "201a0c66861b8947d2497248fd072ae8ac8f9cb13f4aafaa9794d02654b0b610"
+      },
+      "diagnostic-portrait": {
+        "path": "results/sikh-crowd-finish-ab-20261125/painted-head/entry/matched-portrait.jpg",
+        "sha256": "dbe062b12030eac2b0a331aee10724f7bbd44e702371bbda529bf83d5e9b0b50"
+      },
+      "foreground-occlusion": {
+        "path": "results/sikh-crowd-finish-ab-20261125/painted-head/entry/uncovered-turn.jpg",
+        "sha256": "e204f97fbac203c318b0c2712f651a8f3677c1accf1839527c49987d881521da"
+      },
+      "exposed-stance": {
+        "path": "results/sikh-crowd-finish-ab-20261125/painted-head/entry/exposed-stance.jpg",
+        "sha256": "78072153bcad98390fc17a02ca218592855a1d5e077015a377859bb0a7fdeeca"
+      },
+      "native": {
+        "path": ".runtime/factory-native/painted-head-c103-step/scene.blend",
+        "sha256": "dab02b0e147dfdfd322946b6029fdfa32e6fedbe1f72d2681e3d942cb0ee5490"
+      },
+      "film": {
+        "path": "results/sikh-crowd-finish-ab-20261125/painted-head/entry/complete-reveal-review.mp4",
+        "sha256": "0f8d04310895d29568440f47e32f44d031b474274963eccd4ca62101f78168c9"
+      }
+    }
+  },
+  "internal": [
+    {
+      "cell": "front_faces",
+      "status": "PASS",
+      "observation": "At Sikh 451 the front face reads as the heavier-lidded man in the painting, with lighter cheeks above the descending moustache and an identifiable lower lip. The earlier compacted square chin is now deeper below the cheek. At the filmed size the eye highlights and fine beard strands soften. A matched-sampling target and the full painting accompany the camera frames."
+    },
+    {
+      "cell": "passing_body",
+      "status": "PASS",
+      "observation": "The rider covers the eyes and mouth during the angle change. The turban remains partly visible. The dark beard and ear lead into an occupied neck on reappearance at 460\u2013462. The turned face looks screen-right along the departing motorcycle. No loose facial edge or visible collar gap in the original framing."
+    },
+    {
+      "cell": "continuity",
+      "status": "PASS",
+      "observation": "The retained edit cuts to the motorcycle at Sikh 404. The registered current crowd enters this assembly at 420. The men and staffs stay together through 432\u2013434, where using the older cut previously shifted the group. The far-left man leaves frame at 463."
+    },
+    {
+      "cell": "controls",
+      "status": "PASS",
+      "observation": "Compared all 33 shared film exposures. Camera and ten actor orientation traces match. Largest outside-head fraction above 16 levels is 1.9e-05. Technical checks accompany separate visual judgment."
+    }
+  ],
+  "director_acceptance": "pending",
+  "independent": {
+    "group_read:front_faces": {
+      "id": "group_read:front_faces",
+      "status": "FAIL",
+      "observation": "The revised face retains the broad cast identity, but the required facial forms remain different. Against the painted individual, the lids read as tighter dark slots, the visible mouth opening is reduced, and the moustache merges into a compact dark mass instead of retaining the distinct downward ends. The frontal lower beard and jaw silhouette is shorter and squarer than the painted rounded contour. These differences remain apparent in the matched-sampling comparison and are supported by the diagnostic portrait where exposed.",
+      "reference_comparable": true,
+      "projection_limits": "The frontal painting supports frontal likeness comparison. Lighting and rendering differ; the turned view cannot independently establish the painted frontal jaw or prescribe a performance.",
+      "mismatches": [
+        {
+          "observation": "Compressed lid openings change the painted eye expression.",
+          "severity": "blocking",
+          "required_form": true
+        },
+        {
+          "observation": "The mouth and downward moustache ends lose their distinct painted forms.",
+          "severity": "blocking",
+          "required_form": true
+        },
+        {
+          "observation": "The exposed frontal beard and jaw outline reads boxier than the approved rounded silhouette.",
+          "severity": "blocking",
+          "required_form": true
+        }
+      ],
+      "closed_defects": []
+    },
+    "group_read:passing_body": {
+      "id": "group_read:passing_body",
+      "status": "PASS",
+      "observation": "At the exposed frontal and turned endpoints, the head has a visible neck connection into the collar. The turned orientation agrees between the original-camera view and its enlargement. Foreground rider geometry accounts for the shown head occlusion, and the revealed turban, beard and garment remain visually consistent with the target individual.",
+      "reference_comparable": true,
+      "projection_limits": "This finding covers exposed neck attachment, depicted orientation and visible overlap. Hidden anatomy and behavior between supplied images remain unverified; the frontal painting does not prescribe the turn.",
+      "mismatches": [],
+      "closed_defects": []
+    }
+  },
+  "independent_critic_request": "r485-e98df4fb7004f60b18bf6d1f",
+  "technical": {
+    "path": "results/sikh-crowd-finish-ab-20261125/painted-head/entry/integration-check.json",
+    "sha256": "fcdb3e99e51fdd75ca79ce053395016cc4190714ed00dd7a0951bf489212dccb"
+  },
+  "receipt": {
+    "path": "results/sikh-crowd-finish-ab-20261125/painted-head/entry/scoped-review-receipt.json",
+    "sha256": "c3be9f5e11f0dbc2b6008482dfa6f58e14501379f905114c9da7b6b8b5c689f3"
+  }
+}

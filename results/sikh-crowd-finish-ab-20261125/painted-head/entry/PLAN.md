@@ -1,0 +1,7 @@
+# Enter with the same crowd
+
+The retained cut first looks across the motorcycle at the bank of men on Sikh 420. The first painted-head test ran from Sikh 434, after the far-left man became visible. An actual comparison with the older edit showed that splicing those two sources would also change the spacing of his neighbors. Complete the tracking proof across the shot.
+
+Move the two entrance visibility keys of exactly the twelve affected objects forty-four source frames earlier. Preserve the two source paintings, eye registration, timing and camera. Rerender the visible head throughout the reveal, then reuse the previously rendered departure after he leaves the frame. Check the cut on 419–420, the editorial time jump on 432–433, the handoff on 433–434 and all of the crossing. A changed pose or an out-of-place neighbor at an assembly boundary fails. Compare shared film exposures numerically outside the changed head and visually inside it.
+
+The independent critic rejected the filmed likeness. Registration against the actual source pixels at Sikh 451 measured 0.507 horizontal pixels per painted column and 0.430 vertical pixels per row. Restore the vertical extent about the eyes by their ratio. Original dark beard and indigo samples of 20–37 display levels fell to 5–18 in the native portrait. Bake a bounded inverse display response derived from a registered native render into the shot textures. Judge the lip, brow and chin against a target at the same eye spacing and resolution, and show the original larger reference alongside it.

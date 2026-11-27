@@ -1,0 +1,7 @@
+# Guard eight in the frontal motorcycle reveal
+
+The Director established that the soldiers are unlikely to recur. Use the actual approved head for his entrance, a second painted angle for his return from behind the rider, and the existing physical skull as their moving support. Make their physical extent, eye height and lower beard agree with the actor. Register each to the camera at its own exposure and place the angle change inside the rider's occlusion. Preserve the existing feet, body, camera, timing, rider and the other guards.
+
+First inspect the target against the original full painting, then the occupied head before, during and after the pass. Use every exposure at film framing, plus equal-scale detail at first reveal and departure. Fail a pasted-on head, backwards glance, unseated beard, stray duplicate geometry, flashing silhouette, mismatched complexion or jump in head angle. Confirm that the motorcycle actually occludes the switch and that the replacement disappears before the next shot. An unobstructed portrait cannot establish that. Ask the independent critic to inspect registered film frames and original painted identity. A correction to one man cannot qualify the ensemble.
+
+Reuse only the technique when a future background performer has similarly bounded camera coverage. An uncovered view transition or a long reverse calls for additional views, real depth or another method. The Director owns character reuse requirements.
