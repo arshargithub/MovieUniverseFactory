@@ -170,6 +170,18 @@ def other_handoff(root, con, state, reason, evidence):
     if critic.get('status') == 'NOT_RUN':
         if not critic.get('reason'):
             raise ValueError('PASS_REVIEW_STOPPED_CRITIC_REASON')
+        requests = {event['data']['request'] for event in events
+                    if event['kind'] == 'request'
+                    and event['data']['packet'].get('purpose') == 'production'
+                    and event['data']['packet'].get('task') == state['task']
+                    and event['data']['packet'].get('cycle') == state['cycle']
+                    and (not report.get('candidate')
+                         or event['data']['packet']['candidate'] == report['candidate'])}
+        calls = {event['id'] for event in events if event['kind'] == 'call_reserved'
+                 and event['data'].get('request') in requests}
+        if any(event['kind'] == 'call_closed' and event['data'].get('call') in calls
+               and event['data'].get('status') == 'RETURNED' for event in events):
+            raise ValueError('PASS_REVIEW_RETURNED_CRITIC_MUST_BE_REPORTED')
     else:
         response, result, _ = current_critic(root, events, state, report,
                 withheld=critic.get('registration') == 'REVIEW485_UNSEEN_CANNOT_PASS')

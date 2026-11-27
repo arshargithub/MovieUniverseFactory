@@ -166,6 +166,13 @@ def test_unready_required_view_cannot_pass(case, state):
         with pytest.raises(ValueError, match='WITHHELD_PROVENANCE'):
             pass_review.current_critic(case['root'], [e for e in events if e['kind'] != 'call_reserved'],
                                        case['state'], queue, withheld=True)
+    pass_review.adopt(case['c'], case['authority'])
+    summary = dict(task='t', cycle=7, candidate=case['packet']['candidate'],
+                   internal=dict(status='FAIL', observation='The intended view is obscured.'),
+                   independent=dict(status='NOT_RUN', reason='No registered observation.'))
+    with closing(case['c'].connect()) as con, pytest.raises(ValueError, match='RETURNED_CRITIC_MUST_BE_REPORTED'):
+        pass_review.other_handoff(case['root'], con, case['state'], 'method_stop',
+                                  dict(pass_review_summary=write(case['root'], 'summary.json', summary)))
 
 
 @pytest.mark.parametrize('variant', ['optional_form', 'blocking', 'unclosed', 'deferred', 'reference'])
