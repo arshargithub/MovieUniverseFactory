@@ -1,0 +1,5 @@
+# Guard at the far left of the frontal reveal
+
+Use the approved painted man above the motorcycle handlebar. With the eyes at equal spacing, inspect the brow shadow, eyelid aperture, open lip between descending moustache wings, rooted cheek growth and rounded, irregular underjaw. Judge him under his existing turban. The portrait tests the occupied head. At the actual reveal, ask whether his moustache and beard still describe a person when only a sliver of cheek is visible beside the rider. A successful landmark fit alone cannot answer that question.
+
+Sculpt the underside of the physical beard in the retained portrait projection, carry the existing hairs with the volume and root new whiskers on the front surface. Pin the face above the lower cheeks except for the eyelid margins. Keep the crown, the other men, their acting, occupied road, rider, camera, and edit. First proof uses the same 52 mm portrait lens, then every frame of the early reveal and samples through the pass. Check the mouth and the cheek at both scales. Keep the result on this man until internally reviewed and independently challenged.
