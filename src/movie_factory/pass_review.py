@@ -99,7 +99,7 @@ def validate(root, con, state, queue):
         raise ValueError('PASS_REVIEW_INTERNAL_WRONG_CUT')
     rows = report.get('pass_observations') or report.get('checks')
     if (not rows or any(not row.get('observation') or blocking(row)
-            or row.get('status') in {'FAIL','NOT_RUN'} for row in rows)):
+            or row.get('status') != 'PASS' for row in rows)):
         raise ValueError('PASS_REVIEW_INTERNAL_OPEN')
     expected = {c['id'] + ':' + cell for c in contract['criteria']
                 if c['kind'] == 'judgment' and not c['human_av'] for cell in c['cells']}

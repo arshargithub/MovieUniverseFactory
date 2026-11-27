@@ -43,7 +43,7 @@ def test_current_independent_observation_and_same_cut(tmp_path):
     runtime=dict(new_context=True,thread_id='separate-critic')
     answer=save('critic.json',dict(runtime=runtime,result=result))
     builder=save('builder.json',dict(task='crowd',cycle=3,candidate=original,
-                 pass_observations=[dict(criterion='clear',cell='foot',observation='Heel contact at 391.')]))
+                 pass_observations=[dict(criterion='clear',cell='foot',status='PASS',observation='Heel contact at 391.')]))
     packet=dict(purpose='production',task='crowd',cycle=3,contract=pk.digest(ctr),builder='builder',candidate=original)
     for kind,data in [('pass_review_policy',{'version':1}),('request',dict(request='r',packet=packet)),
                       ('call_closed',dict(call='c',status='RETURNED',response=answer)),
@@ -53,6 +53,11 @@ def test_current_independent_observation_and_same_cut(tmp_path):
     proof=review.validate(tmp_path,con,state,queue)
     assert proof['internal']==['Heel contact at 391.']
     assert proof['independent'][0]['criterion']=='clear:foot'
+    for verdict in (None, 'HOLD', 'UNKNOWN', 'FAIL', 'NOT_RUN'):
+        missing=save('unresolved.json',dict(task='crowd',cycle=3,candidate=original,
+                     pass_observations=[dict(criterion='clear',cell='foot',status=verdict,observation='Contact uncertain.')]))
+        with pytest.raises(ValueError,match='INTERNAL_OPEN'):
+            review.validate(tmp_path,con,state,dict(queue,pass_internal_review=missing))
     with pytest.raises(ValueError,match='WRONG_CUT'):
         review.validate(tmp_path,con,state,dict(queue,candidate=dict(artifacts=dict(intended=other))))
     with pytest.raises(ValueError,match='STALE_CRITIC'):
