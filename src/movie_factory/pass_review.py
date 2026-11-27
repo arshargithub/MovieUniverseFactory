@@ -48,10 +48,8 @@ def media(value):
             yield from media(child)
 
 
-def validate(root, con, state, queue):
-    events = frozen.events(con)
-    if not any(event['kind'] == 'pass_review_policy' for event in events):
-        return None
+def current_critic(root, events, state, queue):
+    """Verify who reviewed which cut, independently of the verdict."""
     request = queue.get('independent_critic_request')
     if not request:
         raise ValueError('PASS_REVIEW_INDEPENDENT_CRITIC_REQUIRED')
@@ -86,6 +84,15 @@ def validate(root, con, state, queue):
             or raw['result'] != observation['result'] or raw['runtime'] != observation['runtime']):
         raise ValueError('PASS_REVIEW_REVIEWER_PROVENANCE')
 
+    return call['response'], raw['result'], published
+
+
+def validate(root, con, state, queue):
+    events = frozen.events(con)
+    if not any(event['kind'] == 'pass_review_policy' for event in events):
+        return None
+    response, result, published = current_critic(root, events, state, queue)
+    contract = state['brief']['production_contract397']
     internal = (queue.get('pass_internal_review') or queue.get('internal_review528')
                 or queue.get('outcome_review463'))
     if not internal:
@@ -108,12 +115,12 @@ def validate(root, con, state, queue):
         claims = state['brief']['outcome_review463']['claims']
         expected = {c['criterion'] + ':' + c['cell'] for c in outcome.contract(root, state['brief'])['claims']
                     if c['id'] in claims}
-    if set(frozen.cell_rows(raw['result'])) != expected:
+    if set(frozen.cell_rows(result)) != expected:
         raise ValueError('PASS_REVIEW_CRITIC_SCOPE')
     if {row.get('criterion','') + ':' + row.get('cell','') for row in rows} != expected:
         raise ValueError('PASS_REVIEW_INTERNAL_SCOPE')
-    return {'internal': [row['observation'] for row in rows], 'independent': findings(raw['result']),
-            'response': call['response'],
+    return {'internal': [row['observation'] for row in rows], 'independent': findings(result),
+            'response': response,
             'modality': 'Independent image and ordered-frame review. Report continuous playback and audio judgments separately.'}
 
 
@@ -136,18 +143,41 @@ def other_handoff(root, con, state, reason, evidence):
     if reason == 'completed':
         return validate(root, con, state, report)
     internal = report.get('internal', {})
-    if internal.get('status') not in {'FAIL', 'PARTIAL', 'NOT_RUN'} or not internal.get('observation'):
+    if internal.get('status') not in {'PASS', 'FAIL', 'PARTIAL', 'NOT_RUN'} or not internal.get('observation'):
         raise ValueError('PASS_REVIEW_STOPPED_INTERNAL_RESULT')
+    if internal.get('status') == 'PASS':
+        artifact = internal.get('report')
+        if not artifact:
+            raise ValueError('PASS_REVIEW_INTERNAL_REQUIRED')
+        rc.binding(root, artifact)
+        builder = pk.read_json(root, artifact['path'])
+        rows = builder.get('checks') or builder.get('pass_observations') or []
+        if (builder.get('task') != state['task'] or builder.get('cycle') != state['cycle']
+                or not report.get('candidate') or builder.get('candidate') != report['candidate']
+                or not rows or any(r.get('status') != 'PASS' or not r.get('observation')
+                                   or blocking(r) for r in rows)):
+            raise ValueError('PASS_REVIEW_STOPPED_BUILDER_PROVENANCE')
     critic = report.get('independent', {})
     if critic.get('status') == 'NOT_RUN':
         if not critic.get('reason'):
             raise ValueError('PASS_REVIEW_STOPPED_CRITIC_REASON')
     else:
-        response = critic.get('response')
-        if not response or not any(e['kind'] == 'call_closed' and e['data'].get('status') == 'RETURNED'
-               and e['data'].get('response') == response for e in events):
+        response, result, _ = current_critic(root, events, state, report)
+        if response != critic.get('response'):
             raise ValueError('PASS_REVIEW_STOPPED_CRITIC_PROVENANCE')
-        rc.binding(root, response)
+        # Report what the reviewer actually observed, even when it disagrees
+        # with the builder. A stopped handoff never promotes the candidate.
+        cells = frozen.cell_rows(result)
+        observed = {k: v['status'] for k, v in cells.items()}
+        if not cells or critic.get('verdicts') != observed:
+            raise ValueError('PASS_REVIEW_STOPPED_CRITIC_VERDICTS')
+        wider = result.get('outcome_review517', {})
+        statuses = set(observed.values()) | ({wider['status']} if 'status' in wider else set())
+        failed = 'FAIL' in statuses or any(blocking(row) for row in cells.values())
+        failed |= any(row.get('severity') != 'optional' for row in wider.get('unlisted_findings', []))
+        expected = 'FAIL' if failed else 'PASS' if statuses == {'PASS'} else 'PARTIAL'
+        if critic.get('status') != expected:
+            raise ValueError('PASS_REVIEW_STOPPED_CRITIC_STATUS')
         if not critic.get('observation') or not critic.get('scope'):
             raise ValueError('PASS_REVIEW_STOPPED_CRITIC_FINDING')
     return {'internal': internal, 'independent': critic, 'production_ready': False}

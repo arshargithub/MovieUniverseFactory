@@ -75,3 +75,51 @@ def test_stopped_artistic_pass_requires_both_results(tmp_path):
         review.other_handoff(tmp_path,con,state,'method_stop',{})
     operational=review.other_handoff(tmp_path,con,{},'completed',{})
     assert 'applicable' in operational['independent']
+
+
+def test_stopped_handoff_keeps_real_builder_and_current_critic_disagreement(tmp_path):
+    import json
+    from movie_factory import production_knowledge as pk
+    con = sqlite3.connect(':memory:')
+    frozen.install(con)
+
+    def bind(name, value):
+        path = tmp_path / name
+        path.write_text(json.dumps(value))
+        return {'path': name, 'sha256': pk.file_hash(path)}
+
+    contract = {'criteria': [{'kind': 'judgment', 'id': 'step', 'cells': ['body']}]}
+    state = {'task': 'crowd', 'cycle': 89, 'brief': {'production_contract397': contract}}
+    candidate = {'artifacts': {'clip': bind('clip', 'numbered frames')}}
+    result = {'cells': [{'id': 'step:body', 'status': 'FAIL', 'observation': 'Only the foot reaches.'}]}
+    runtime = {'new_context': True, 'thread_id': 'critic-thread'}
+    response = bind('critic', {'runtime': runtime, 'result': result})
+    packet = dict(task='crowd', cycle=89, purpose='production', builder='build-thread',
+                  contract=pk.digest(contract), candidate=candidate)
+    for kind, value in [
+        ('pass_review_policy', {'version': 1}), ('request', {'request': 'review', 'packet': packet}),
+        ('call_closed', dict(call='independent', response=response, status='RETURNED')),
+        ('observations', dict(request='review', call='independent', result=result, runtime=runtime))]:
+        frozen.append(con, kind, kind, value)
+    builder = bind('builder', dict(task='crowd', cycle=89, candidate=candidate,
+                   checks=[dict(criterion='step:body', status='PASS', observation='The receiving leg plants.')]))
+    report = dict(task='crowd', cycle=89, independent_critic_request='review', candidate=candidate,
+                  internal=dict(status='PASS', observation='The receiving leg plants.', report=builder),
+                  independent=dict(status='FAIL', observation='Only the foot reaches.', scope='Opening',
+                                   response=response, verdicts={'step:body': 'FAIL'}))
+
+    def submit(entry, task_state=state):
+        return review.other_handoff(tmp_path, con, task_state, 'method_stop',
+                                    {'pass_review_summary': bind('summary', entry)})
+
+    assert submit(report)['production_ready'] is False
+    with pytest.raises(ValueError, match='STALE_CRITIC'):
+        submit(dict(report, cycle=90, internal=dict(status='PARTIAL', observation='Still unresolved.')),
+               dict(state, cycle=90))
+    with pytest.raises(ValueError, match='STOPPED_CRITIC_STATUS'):
+        submit(dict(report, independent=dict(report['independent'], status='PASS')))
+    with pytest.raises(ValueError, match='STOPPED_CRITIC_VERDICTS'):
+        submit(dict(report, independent=dict(report['independent'], verdicts={'step:body': 'PASS'})))
+    with pytest.raises(ValueError, match='WRONG_CUT'):
+        submit(dict(report, candidate={'artifacts': {'clip': bind('new', 'another cut')}},
+                    internal=dict(status='PARTIAL', observation='Open differences.')))
