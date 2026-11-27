@@ -1,0 +1,29 @@
+{
+  "task": "sikh-crowd-continuous",
+  "cycle": 98,
+  "verdict": "FAIL",
+  "scope": "Man eight below his existing turban",
+  "observations": [
+    "The exposed whites are smaller and the jaw rounds out on both sides.",
+    "The light strip of moustache still sits across the base of a darker moustache. Its tips stop too high and the hair underneath is a nearly continuous dark mass.",
+    "At Sikh 451 and 455 the contour changes slightly. The reference mouth and beard separation are still hard to read on the road."
+  ],
+  "evidence": [
+    {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/first-portrait.jpg",
+      "sha256": "7ea9dd3931610c88391012922d6779f25271f1511e9e4dd49a20d137cf8fe51d"
+    },
+    {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/mouth-control.jpg",
+      "sha256": "ebe5575b39c32e6b5337febec9a949701ffdae0a970e177aaae5c74351139e25"
+    },
+    {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/early-film-check.jpg",
+      "sha256": "fd10c110ef8a8cf4420b507475e37f7c10299755f3dfa579b71862bc620619f0"
+    }
+  ],
+  "action": "Keep the rounded silhouette as a diagnostic input. Seat individual darker, tapered whiskers from the visible nose through the mouth corners, with painted cheek and jaw values on the actual surfaces.",
+  "ready": false,
+  "native_portrait": "RETURNED",
+  "film_qualification": "The worker produced the samples while the adapter source set changed. The controller withheld the film receipt. The raw film crop is diagnostic only."
+}

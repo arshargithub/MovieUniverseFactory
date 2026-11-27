@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "reason": "method_stop",
+  "evidence": {
+    "pass_review_summary": {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/pass-review-results.json",
+      "sha256": "1ca6de2fe96ae38cf3fd1bb0e3dcaec5cf77a4af1b520f70e1e6d5745243e3e9"
+    },
+    "scoped_proof": {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/FACE_PROOF.json",
+      "sha256": "094d732316d19ee3596701243c9b7eb10380aed2ee645dc55559692b1b598b5b"
+    },
+    "full_gate": {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/knowledge-gate.json",
+      "sha256": "e5eb8218a1ff42b1dc4433330c1f0179332bcdfad0b906160f287498c13a4398"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh-crowd-continuous",
+  "cycle": 100,
+  "progress": {
+    "task": "sikh-crowd-continuous",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 97,
+    "historical_slots": 0,
+    "remaining": 51,
+    "feature_age": {
+      "lead_step": 97,
+      "crowd_stagger": 97,
+      "crowd_clearance": 97,
+      "crowd_continuity": 97
+    },
+    "completed_result_age": {
+      "lead_step": 96,
+      "crowd_stagger": 96,
+      "crowd_clearance": 96,
+      "crowd_continuity": 96
+    },
+    "unresolved_cycles": [
+      "sikh-crowd-continuous:100"
+    ],
+    "ineffective_interventions": {
+      "lead_step": 0,
+      "crowd_stagger": 0,
+      "crowd_clearance": 0,
+      "crowd_continuity": 0
+    },
+    "lineage": [
+      "sikh-crowd-grounded-clearance",
+      "sikh-crowd-clearance",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-crowd-grounded-clearance": 97,
+      "sikh-crowd-clearance": 97,
+      "trailer01": 781,
+      "release01": 781
+    },
+    "retirement": [],
+    "warnings": [
+      "lead_step",
+      "crowd_stagger",
+      "crowd_clearance",
+      "crowd_continuity"
+    ],
+    "blocked_features": [
+      "lead_step",
+      "crowd_stagger",
+      "crowd_clearance",
+      "crowd_continuity"
+    ],
+    "proof_stamps": {
+      "lead_step": "historical-baseline",
+      "crowd_stagger": "historical-baseline",
+      "crowd_clearance": "historical-baseline",
+      "crowd_continuity": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "review_results": [
+    {
+      "internal": {
+        "status": "PARTIAL",
+        "scope": "Man at the far left of the front-facing group. No acceptance of the other men or the full crowd.",
+        "observation": "The new jaw is less pointed and the moustache separates from the lip. The reference has a stronger nose-to-cheek transition and a restrained horizontal mouth under heavier lids. The independent critic still sees round exposed eyes, a rounded mouth and straighter-sided lower growth. Some differences survive reduction to the filmed head size. Preserve the derivative and exclude it from the production master.",
+        "report": {
+          "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/BUILDER_REVIEW.json",
+          "sha256": "5b48152a870e770cbc47ded3c1de131e3fa55baa2f0d56623e3252a602e1de20"
+        }
+      },
+      "independent": {
+        "status": "FAIL",
+        "verdicts": {
+          "group_read:front_faces": "FAIL",
+          "group_read:passing_body": "NOT_RUN"
+        },
+        "scope": "Reference-to-render comparison in the portrait and actual film frames; passing-body support outside the changed head is unresolved.",
+        "observation": "The revealed man retains a recognizable human head, but required portrait features differ. The enlarged candidate has more rounded, exposed eyes, a conspicuous dark rounded mouth opening and a shorter central moustache shape. The approved man has heavier lids, a restrained horizontal mouth and a moustache descending beside it into the beard. The candidate's lower facial-hair outline also reads longer and straighter-sided. At shot scale, fine eyelid detail becomes uncertain, but the different mouth/moustache mass and lower-face silhouette remain apparent. The visible collar and shoulders show no separate clear anatomical break.",
+        "response": {
+          "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/independent/raw.json",
+          "sha256": "2be4662f657d60c42739111af8051f1542d57fc7a02ade1f1a7b92a11690bf1a"
+        }
+      },
+      "production_ready": false
+    }
+  ]
+}

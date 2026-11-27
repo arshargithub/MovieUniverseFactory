@@ -1,0 +1,80 @@
+{
+  "task": "sikh-crowd-continuous",
+  "cycle": 100,
+  "candidate": {
+    "version": "C100 leftmost revealed head",
+    "artifacts": {
+      "road": {
+        "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/original-framing.jpg",
+        "sha256": "20abb9dcb5c60473c03716272622eba1e28452598e4bdae3f3fc211b57f2cae0"
+      },
+      "reveal": {
+        "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/reveal-detail.jpg",
+        "sha256": "90f38531b390ff265c867df1d805b5d57218ff101d74e678251e055fe7839744"
+      },
+      "portrait": {
+        "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/current-head.png",
+        "sha256": "9196cb55b461fe1438e3a5d04259389fd0d240950555ceeff26f5f616533fef7"
+      },
+      "pass": {
+        "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/passing.jpg",
+        "sha256": "dd6af9f2a9d05bb43cb629faaf944f88034b4c627c892c56a68bdb197e6bb744"
+      },
+      "passing-neighbour": {
+        "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/passing-neighbour.jpg",
+        "sha256": "9d436248c22f1613339dcfc5439108ad3ac2f4336e30cd308ab4635d5d54709d"
+      },
+      "native": {
+        "path": ".runtime/factory-native/reveal-face-c100-step/scene.blend",
+        "sha256": "95a2c800a38da4c7355fb82f2cefff6faceb17091db3e39dfedc2b077617a235"
+      },
+      "film": {
+        "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/frontal-reveal-review.mp4",
+        "sha256": "30e97608b2db404ac42adac9d52dd29c50ffa203be8ef48fc244f9ff412f9f77"
+      }
+    }
+  },
+  "independent_critic_request": "r485-c99d584298fa3b880bfd1916",
+  "internal": {
+    "status": "PARTIAL",
+    "scope": "Man at the far left of the front-facing group. No acceptance of the other men or the full crowd.",
+    "observation": "The new jaw is less pointed and the moustache separates from the lip. The reference has a stronger nose-to-cheek transition and a restrained horizontal mouth under heavier lids. The independent critic still sees round exposed eyes, a rounded mouth and straighter-sided lower growth. Some differences survive reduction to the filmed head size. Preserve the derivative and exclude it from the production master.",
+    "report": {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/BUILDER_REVIEW.json",
+      "sha256": "5b48152a870e770cbc47ded3c1de131e3fa55baa2f0d56623e3252a602e1de20"
+    }
+  },
+  "independent": {
+    "status": "FAIL",
+    "verdicts": {
+      "group_read:front_faces": "FAIL",
+      "group_read:passing_body": "NOT_RUN"
+    },
+    "scope": "Reference-to-render comparison in the portrait and actual film frames; passing-body support outside the changed head is unresolved.",
+    "observation": "The revealed man retains a recognizable human head, but required portrait features differ. The enlarged candidate has more rounded, exposed eyes, a conspicuous dark rounded mouth opening and a shorter central moustache shape. The approved man has heavier lids, a restrained horizontal mouth and a moustache descending beside it into the beard. The candidate's lower facial-hair outline also reads longer and straighter-sided. At shot scale, fine eyelid detail becomes uncertain, but the different mouth/moustache mass and lower-face silhouette remain apparent. The visible collar and shoulders show no separate clear anatomical break.",
+    "response": {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/independent/raw.json",
+      "sha256": "2be4662f657d60c42739111af8051f1542d57fc7a02ade1f1a7b92a11690bf1a"
+    }
+  },
+  "review_reconciliation": {
+    "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/reconciliation.json",
+    "sha256": "bba4c9566fdc59c1abe8179cfb7d8ebbc9eea05e492a2cbe12602b412d8683cb"
+  },
+  "reviewed_outputs": [
+    {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/frontal-reveal-review.mp4",
+      "sha256": "30e97608b2db404ac42adac9d52dd29c50ffa203be8ef48fc244f9ff412f9f77"
+    },
+    {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/portrait-comparison.jpg",
+      "sha256": "00f050c96edf0a5e3f98348ce3ce668cd3c22ec9eb16635634a9b27922d9ecdb"
+    }
+  ],
+  "certification": {
+    "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/scoped-review-receipt.json",
+    "sha256": "f54373cb7c69e2cdc9ff5516c250ddced915cf5a2fac4cdb436e48f1f4dd98cf"
+  },
+  "scope_limit": "One man at the far left of the front-facing group during Sikh frames 447\u2013462. The camera, motorcycle, group motion and the earlier accepted edge step are frozen. The distant ensemble has no new acceptance.",
+  "next": "Recommend one shot-specific two-view painted-head test for guard eight using his approved painting on the way in and a matching three-quarter view on reappearance. Use the native head track and motorcycle depth mask. Verify a grounded neck, intact turban, eyeline, natural turning and no sliding or brightness jump through the original-camera occlusion before extending to a second man. Changing the head realization for these extras is the Director decision."
+}

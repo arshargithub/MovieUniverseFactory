@@ -1,0 +1,85 @@
+{
+  "task": "sikh-crowd-continuous",
+  "cycle": 100,
+  "candidate": {
+    "version": "C100 leftmost revealed head",
+    "artifacts": {
+      "road": {
+        "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/original-framing.jpg",
+        "sha256": "20abb9dcb5c60473c03716272622eba1e28452598e4bdae3f3fc211b57f2cae0"
+      },
+      "reveal": {
+        "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/reveal-detail.jpg",
+        "sha256": "90f38531b390ff265c867df1d805b5d57218ff101d74e678251e055fe7839744"
+      },
+      "portrait": {
+        "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/current-head.png",
+        "sha256": "9196cb55b461fe1438e3a5d04259389fd0d240950555ceeff26f5f616533fef7"
+      },
+      "pass": {
+        "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/passing.jpg",
+        "sha256": "dd6af9f2a9d05bb43cb629faaf944f88034b4c627c892c56a68bdb197e6bb744"
+      },
+      "passing-neighbour": {
+        "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/passing-neighbour.jpg",
+        "sha256": "9d436248c22f1613339dcfc5439108ad3ac2f4336e30cd308ab4635d5d54709d"
+      },
+      "native": {
+        "path": ".runtime/factory-native/reveal-face-c100-step/scene.blend",
+        "sha256": "95a2c800a38da4c7355fb82f2cefff6faceb17091db3e39dfedc2b077617a235"
+      },
+      "film": {
+        "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/frontal-reveal-review.mp4",
+        "sha256": "30e97608b2db404ac42adac9d52dd29c50ffa203be8ef48fc244f9ff412f9f77"
+      }
+    }
+  },
+  "request_independent_read": true,
+  "status": "RETAIN_PARTIAL",
+  "scope": "Man at the far left of the front-facing group. No acceptance of the other men or the full crowd.",
+  "pass_observations": [
+    {
+      "cell": "underjaw",
+      "status": "PASS",
+      "observation": "The outer jaw now descends to a rounded base rather than converging at a single point. It remains attached when his head turns."
+    },
+    {
+      "cell": "mouth",
+      "status": "PASS_WITH_LIMITS",
+      "observation": "The short beard and the two descending moustache wings separate around a visible lip. The roots blend better than C98. The lip reads more clearly in the portrait than the film."
+    },
+    {
+      "cell": "torches",
+      "status": "PARTIAL",
+      "observation": "The pale C99 facial mask is gone. The cheeks still read as a broad, rather even orange plane where the painting shows a stronger nose and more broken cheek light."
+    },
+    {
+      "cell": "original-likeness",
+      "status": "WITHHOLD",
+      "observation": "At matched portrait spacing the reference has a narrower lower face and a more modelled nose-to-cheek transition. The physical crown also differs in profile. The current proof establishes a usable jaw and moustache; it does not close the whole individual likeness."
+    },
+    {
+      "cell": "interfaces",
+      "status": "PASS",
+      "observation": "Each of sixteen consecutive film exposures was inspected. Rider occlusion is natural at Sikh 455\u2013459. No facial piece separates on reappearance. The matched control shows the same turban and costume."
+    }
+  ],
+  "evidence": [
+    {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/portrait-comparison.jpg",
+      "sha256": "00f050c96edf0a5e3f98348ce3ce668cd3c22ec9eb16635634a9b27922d9ecdb"
+    },
+    {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/equal-film-scale.jpg",
+      "sha256": "4a24f5e6b9f1244d517321e4c7126dbde2da8d75dcecfaef8421ffeac45991e9"
+    },
+    {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/all-face-exposures.jpg",
+      "sha256": "0713fc3d5c64be2488f19870200b93d2d3456f07ba67d4a0ad9e87e76849b1fd"
+    },
+    {
+      "path": "results/sikh-crowd-finish-ab-20261125/reveal-portrait/rooted-wings/torch-grade/guard-in-frame.jpg",
+      "sha256": "2dd6a4538bfd7b7d809b8b6e083c7785ccd5a51de1fd695cf9ad02e6d36513af"
+    }
+  ]
+}

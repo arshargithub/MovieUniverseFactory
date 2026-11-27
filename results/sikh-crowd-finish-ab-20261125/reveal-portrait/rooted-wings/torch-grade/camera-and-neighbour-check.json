@@ -1,0 +1,60 @@
+{
+  "exact_motion_and_camera_traces": 14,
+  "compared": [
+    {
+      "scene": 454,
+      "head_high_contrast_pixels": 294,
+      "outside_pixels_over_12": 3,
+      "outside_over_12_fraction": 5.839575190370151e-06,
+      "outside_mean": 0.0007318934238597256
+    },
+    {
+      "scene": 458,
+      "head_high_contrast_pixels": 300,
+      "outside_pixels_over_12": 0,
+      "outside_over_12_fraction": 0.0,
+      "outside_mean": 0.00010927682160558873
+    },
+    {
+      "scene": 461,
+      "head_high_contrast_pixels": 21,
+      "outside_pixels_over_12": 0,
+      "outside_over_12_fraction": 0.0,
+      "outside_mean": 0.00022118004447089037
+    },
+    {
+      "scene": 465,
+      "head_high_contrast_pixels": 562,
+      "outside_pixels_over_12": 0,
+      "outside_over_12_fraction": 0.0,
+      "outside_mean": 0.0006918927370807599
+    },
+    {
+      "scene": 475,
+      "head_high_contrast_pixels": 0,
+      "outside_pixels_over_12": 0,
+      "outside_over_12_fraction": 0.0,
+      "outside_mean": 0.00013503086419753085
+    },
+    {
+      "scene": 480,
+      "head_high_contrast_pixels": 0,
+      "outside_pixels_over_12": 0,
+      "outside_over_12_fraction": 0.0,
+      "outside_mean": 3.858024691358025e-06
+    }
+  ],
+  "source": {
+    "path": ".runtime/factory-native/reveal-face-c100-source/scene.blend",
+    "sha256": "2463101471d320ee0248cd4b2c5166d9f91389e21507e3f38c7d2bd808c8ecb1"
+  },
+  "patch": {
+    "actor": 8,
+    "scope": "Only named crowd owners and their costume, attached facial parts and planted legs.",
+    "soft_roots": 1460,
+    "surfaces": {
+      "Guard 8 registered dimensional portrait": 2355,
+      "Lit guard face 8": 7710
+    }
+  }
+}

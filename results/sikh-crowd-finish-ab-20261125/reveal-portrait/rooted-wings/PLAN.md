@@ -1,0 +1,5 @@
+# Root the moustache at the nose and carry the light through the beard
+
+In the first filmed head the dark pointed underside became fuller and rounded, and the eyelids sat more naturally over the eyes. The mouth control still shows two strips laid on top of the prior facial hair. The high ends stop beside the lips. The painted man has a single continuous moustache beginning under the nose, widening on either side of an open lip and tapering down into the beard.
+
+Keep the new underjaw and the covered crown. Replace the added wing fibres with individually raycast paths registered to the visible nose and lips in the approved portrait. Vary the ends and keep the front depth slight. Use this guard's own painted cheek and beard colours to soften the boundary under the cheek and let some of the dark hair texture read through the shadow. Verify jaw shape, eyes and mouth in the same lens against his approved image. Then compare the moving reveal at movie size. The last camera sees the man through and around a moving motorcycle, so the unobstructed portrait cannot be the sole evidence.
