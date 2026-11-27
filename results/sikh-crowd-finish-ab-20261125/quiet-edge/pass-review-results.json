@@ -1,0 +1,93 @@
+{
+  "task": "sikh-crowd-continuous",
+  "cycle": 96,
+  "candidate": {
+    "version": "edge guard in B, all twenty opening exposures",
+    "artifacts": {
+      "road-at-film-scale": {
+        "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/shot-scale.jpg",
+        "sha256": "4856bbac8e65dd2e733d571d5211049d47f2beba86b58b0889b8f5f499695caa"
+      },
+      "ordered-opening": {
+        "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/opening.jpg",
+        "sha256": "14bb0275685da890e0ebe0b74ee1861c477afe7cc5beb6d637d597f786d57164"
+      },
+      "fixed-body-control": {
+        "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/whole-person.jpg",
+        "sha256": "7eb339618a3237dab1a135e40020190a25fa144879688f96cdf3a3307d9c0ca4"
+      },
+      "native": {
+        "path": ".runtime/factory-native/quiet-edge-c96-step/scene.blend",
+        "sha256": "db906346342c81e622106d8c63b2ec0f356f5e19c3e6532306c5ca4396b81b4a"
+      },
+      "edit": {
+        "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/edge-guard-in-cut-review.mp4",
+        "sha256": "b5658701e77095b17dacc9541bdde9e191ad407b4a43b8c7488af7c0916df1fb"
+      },
+      "comparison": {
+        "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/edge-guard-comparison-review.mp4",
+        "sha256": "1ed723077d27533e6d4af1dc26f2446c532fe3afaa270244f761104731af39f9"
+      },
+      "timing": {
+        "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/edit-receipt.json",
+        "sha256": "df4c781e306bbb6ce15055fc2cc3abfe143ffa793223c2fa1c54310271b19c25"
+      },
+      "registered-soles-and-torso": {
+        "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/support-review/sole-and-waist-projection.jpg",
+        "sha256": "1f36e177f40a96082040b1091b9c52d4e71fe60e47a59bdd866132ef12bc34ca"
+      },
+      "establish-and-pass": {
+        "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/support-review/rider-corridor.jpg",
+        "sha256": "8b170d03437ebd48584ca762155023a17635da68475a725b3d560d8f165bd783"
+      }
+    }
+  },
+  "independent_critic_request": "r485-9596a47e2df22356a13c3f40",
+  "internal": {
+    "status": "PASS",
+    "scope": "The verge guard under the earlier cut.",
+    "report": {
+      "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/support-review/BUILDER_REVIEW.json",
+      "sha256": "1f1e637b04c626bc9f99f8a471c82b48869830540b3770479cf425424969faa8"
+    },
+    "observation": "His lead foot takes a short placement, the belt comes across and his other foot follows. He no longer sprawls into a long diagonal or springs back before the cut."
+  },
+  "independent": {
+    "status": "PASS",
+    "scope": "Two authenticated independent readings of this same footage. The second included evaluated support geometry and the passage frames. Both used the human references; the critic judged ordered images.",
+    "observation": "Across the sampled poses, the receiving shoe plants before the gathering shoe returns. The registered waist and shoulder projections reach the receiving footprint while the gathering sole remains clear, followed by renewed contact. The original-camera and side-view images corroborate shoe lift and changing leg configuration. At film scale the yielding remains quiet; neither a wide lunge nor a dominant sideways lean is apparent.",
+    "response": {
+      "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/support-review/independent/raw.json",
+      "sha256": "1969758a57d7c60549f6215c91827c328789fea485c95de7ea7f7ccd387620c8"
+    },
+    "verdicts": {
+      "supported_read:body": "PASS"
+    }
+  },
+  "initial_read": {
+    "request": "r485-ed41be6063ccd83d95d38851",
+    "response": {
+      "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/independent/raw.json",
+      "sha256": "5478f07fcf1c3c51477be4f3f9bdc74fbd928d59097f4cb385001c2db1a18062"
+    },
+    "status": "NOT_RUN",
+    "limitation": "The first critic saw the restrained yield but could not verify load transfer or the later passage from the first three views."
+  },
+  "review_reconciliation": "The second raw response also described the registered reference. Intake initially rejected that extra row. A tested reader now preserves such observations without counting them toward candidate coverage; the identical signed response was registered without another model call.",
+  "reviewed_outputs": [
+    {
+      "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/edge-guard-in-cut-review.mp4",
+      "sha256": "b5658701e77095b17dacc9541bdde9e191ad407b4a43b8c7488af7c0916df1fb"
+    },
+    {
+      "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/edge-guard-comparison-review.mp4",
+      "sha256": "1ed723077d27533e6d4af1dc26f2446c532fe3afaa270244f761104731af39f9"
+    }
+  ],
+  "certification": {
+    "path": "results/sikh-crowd-finish-ab-20261125/quiet-edge/scoped-review-receipt.json",
+    "sha256": "2c3ab41d9a660988a360b873480a0711a60229df12ad2102bb1f42c5344c609f"
+  },
+  "scope_limit": "One guard in Sikh 384 through 403. No ensemble promotion, change to the full master, or human motion approval.",
+  "next": "Fit the frontal guard face, beard and intact turban to the approved portrait. Verify his face at the moment the motorcycle reveals it and in a matched diagnostic before copying the treatment to another man."
+}

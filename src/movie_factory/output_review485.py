@@ -266,12 +266,17 @@ def _record_observation(controller, request, result, call, event_id):
         need(runtime.get('new_context') is True and runtime.get('thread_id')
              and runtime['thread_id'] != p['builder'], 'FRESH_CONTEXT_REQUIRED')
         readiness = rc.unique(result.get('readiness', []))
-        need(set(readiness) == {v['id'] for v in p['views']}, 'READINESS_COVERAGE')
-        for r in readiness.values():
+        views = {v['id']: v for v in p['views']}
+        references = {r['id'] for r in p['references']}
+        # Some reviewers also describe a reference they inspected. Preserve that
+        # signed observation. Only candidate views may establish visibility.
+        need(views.keys() <= readiness.keys() <= (views.keys() | references), 'READINESS_COVERAGE')
+        candidate_cells = {cell for v in views.values() for cell in v['cells']}
+        for ident, r in readiness.items():
             need(r.get('status') in {'clear', 'partial', 'occluded', 'unknown'}
                  and r.get('observation') and isinstance(r.get('visible_cells'), list), 'READINESS')
-            view = next(v for v in p['views'] if v['id'] == r['id'])
-            need(set(r['visible_cells']) <= set(view['cells']), 'READINESS_SCOPE')
+            allowed_cells = set(views[ident]['cells']) if ident in views else candidate_cells
+            need(set(r['visible_cells']) <= allowed_cells, 'READINESS_SCOPE')
         cells = cell_rows(result)
         expected = {c['id'] + ':' + k: c for c in p['criteria'] for k in c['cells']}
         need(set(cells) == set(expected), 'CELL_COVERAGE')

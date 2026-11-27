@@ -136,6 +136,30 @@ def test_actual_map_shaped_cells_are_losslessly_accepted_not_rejudged(case):
         o.cell_rows({'cells': {'one': {'id':'different','status':'PASS'}}})
 
 
+@pytest.mark.parametrize('variant, expected', [
+    ('extra_reference', None), ('missing_candidate', 'READINESS_COVERAGE'),
+    ('unknown_view', 'READINESS_COVERAGE'), ('partial_candidate', 'UNSEEN_CANNOT_PASS'),
+    ('unknown_cell', 'READINESS_SCOPE'),
+])
+def test_reference_observation_never_counts_as_candidate_evidence(case, variant, expected):
+    rows = case['result']['readiness']
+    row = dict(rows[0], id=case['packet']['references'][0]['id'])
+    rows.append(row)
+    if variant == 'missing_candidate':
+        rows.pop(0)
+    if variant == 'unknown_view':
+        row['id'] = 'unregistered-reference'
+    if variant == 'partial_candidate':
+        rows[0]['status'] = 'partial'
+    if variant == 'unknown_cell':
+        row['visible_cells'] = ['unscoped:body']
+    if expected:
+        with pytest.raises(ValueError, match=expected):
+            observed(case)
+    else:
+        observed(case)
+
+
 def test_same_agent_inline_pass_and_pre_execution_call_cannot_promote(case):
     with closing(case['c'].connect()) as con:
         with pytest.raises(ValueError, match='POST_EXECUTION_RECEIPT_REQUIRED'):
