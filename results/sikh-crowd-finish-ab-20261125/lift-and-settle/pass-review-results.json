@@ -1,0 +1,179 @@
+{
+  "task": "sikh-crowd-continuous",
+  "cycle": 93,
+  "candidate": {
+    "version": "lift-and-settle, registered samples; editorial comparison uses the preceding complete opening",
+    "artifacts": {
+      "opening-film": {
+        "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/opening-film.jpg",
+        "sha256": "b8a0a8a2497a95ae43971eea133c3974a5f83264bede6d244ea6871faedcd700"
+      },
+      "whole-person": {
+        "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/step-evidence.jpg",
+        "sha256": "4e330db8a0c8882a3965dca29053d9fb48e1ee73acd81447dda489d975301f8b"
+      },
+      "passing-film": {
+        "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/departure-film.jpg",
+        "sha256": "4cfabb83fabd778f63c03130c70a5fd5295214d9905e40e468338fcfcf2e8890"
+      },
+      "guard-eight-film": {
+        "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/frontal-reveal.jpg",
+        "sha256": "ef55a5fd6fc396d5163912357c949800e5fd7bba29f4a1210a0aba1ffffca074"
+      },
+      "guard-eight-portrait": {
+        "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/clear-head.png",
+        "sha256": "2f76c66d0314acffdd196433f1c48682ddb13c94b74db16dfe76e06b11212d8d"
+      },
+      "near-guard-departure": {
+        "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/departure-detail.jpg",
+        "sha256": "cba36d65f8579455717ba5c865194d445e6db87754f9b82a9b50b545e4d84dad"
+      },
+      "native": {
+        "path": ".runtime/factory-native/crowd-fit-c93-step/scene.blend",
+        "sha256": "9364c738816947f5f453296c2dad37a8061eae72fc3a6b027ca7112e9ff7dcfb"
+      },
+      "A-hold-on-the-guards.mp4": {
+        "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/A-hold-on-the-guards.mp4",
+        "sha256": "36250a90535cef1b046bf2334d48456cb0f8754e3e83e216f162f425320075c6"
+      },
+      "B-earlier-cut-to-the-rider.mp4": {
+        "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/B-earlier-cut-to-the-rider.mp4",
+        "sha256": "1e58c7f174ed7307d3fcb7ef4cc1582831a821a5f4deacc301948b131a09e265"
+      },
+      "editorial-sources.json": {
+        "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/editorial-sources.json",
+        "sha256": "c6c3fc173587d4c7bd0f0f6b27755aadbab66f75947a3bd986345f9f5ee0dbce"
+      }
+    }
+  },
+  "independent_critic_request": "r485-1f891484851c2adc5da5dfff",
+  "internal": {
+    "status": "FAIL",
+    "report": {
+      "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/BUILDER_REVIEW.json",
+      "sha256": "143701ae5e827b7909bca12e43468e301e70c90d7b6015e60b07b860f290c87f"
+    },
+    "observation": "Both boots now clear correctly in the physical diagnostic. The receiving leg and next guard overlap in the filmed step. The latest head exposes the scalp above broken wrap fragments. The four uncorrected guards are outstanding."
+  },
+  "independent": {
+    "status": "FAIL",
+    "scope": "Six current stills or ordered frame plates plus two reference plates; no continuous AV playback or editorial preference tested.",
+    "observation": "The visible crown failure prevents the named frontal guard from matching the approved human cast. Opening support in the intended camera and grounded departure also remain unresolved. Inspection of the other exposed affected surfaces supplies no additional definite defect. The later ensemble assessment remains outside this individual proof.",
+    "response": {
+      "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/independent/raw.json",
+      "sha256": "b15f147585a3d98cf51992525184caed73935ec8d0964667e816ba9d7111250e"
+    },
+    "verdicts": {
+      "supported_read:body": "NOT_RUN",
+      "group_read:front_faces": "FAIL",
+      "group_read:passing_body": "NOT_RUN"
+    }
+  },
+  "comparison": {
+    "previous_complete_opening": "compact-weight / C92 in both editorial cuts",
+    "current_motion": {
+      "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/before-and-after-step.jpg",
+      "sha256": "94ba0b2d2bb3d66a03933c4de966447ce55abed9b18e21a264b4a54aec3a664e"
+    },
+    "current_front": {
+      "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/crown-before-and-trial.jpg",
+      "sha256": "424a59e749cd5815fcf22f9567851d36aa8e12b618a62a4dcd92ba0cf9b0df39"
+    },
+    "A": {
+      "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/A-hold-on-the-guards.mp4",
+      "sha256": "36250a90535cef1b046bf2334d48456cb0f8754e3e83e216f162f425320075c6"
+    },
+    "B": {
+      "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/B-earlier-cut-to-the-rider.mp4",
+      "sha256": "1e58c7f174ed7307d3fcb7ef4cc1582831a821a5f4deacc301948b131a09e265"
+    },
+    "audio_and_length": {
+      "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/edit-verification.json",
+      "sha256": "2224da789ddd5576c00d05ece9c3209b30de872e32b8f6fb7feadd19019ab243"
+    },
+    "frame_map": {
+      "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/editorial-sources.json",
+      "sha256": "c6c3fc173587d4c7bd0f0f6b27755aadbab66f75947a3bd986345f9f5ee0dbce"
+    }
+  },
+  "acquisition": {
+    "missing": {
+      "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/whole_turn-run.json",
+      "sha256": "f5755a5ad12c22e866d89bc1e697045f4ca09322899ab47c3612e0d62cd63155"
+    },
+    "cause": "The shared output review module was edited during a checked render. Its return was invalidated. The failed return and missing exposures contributed no artistic evidence.",
+    "subsequent": "The admitted handler was restored. The closed charged trial prevented the remaining sequential captures. Only previously returned C93 exposures and the prior complete edit are used."
+  },
+  "progress": {
+    "task": "sikh-crowd-continuous",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 92,
+    "historical_slots": 0,
+    "remaining": 56,
+    "feature_age": {
+      "lead_step": 92,
+      "crowd_stagger": 92,
+      "crowd_clearance": 92,
+      "crowd_continuity": 92
+    },
+    "completed_result_age": {
+      "lead_step": 92,
+      "crowd_stagger": 92,
+      "crowd_clearance": 92,
+      "crowd_continuity": 92
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "lead_step": 0,
+      "crowd_stagger": 0,
+      "crowd_clearance": 0,
+      "crowd_continuity": 0
+    },
+    "lineage": [
+      "sikh-crowd-grounded-clearance",
+      "sikh-crowd-clearance",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-crowd-grounded-clearance": 92,
+      "sikh-crowd-clearance": 92,
+      "trailer01": 776,
+      "release01": 776
+    },
+    "retirement": [],
+    "warnings": [
+      "lead_step",
+      "crowd_stagger",
+      "crowd_clearance",
+      "crowd_continuity"
+    ],
+    "blocked_features": [
+      "lead_step",
+      "crowd_stagger",
+      "crowd_clearance",
+      "crowd_continuity"
+    ],
+    "proof_stamps": {
+      "lead_step": "historical-baseline",
+      "crowd_stagger": "historical-baseline",
+      "crowd_clearance": "historical-baseline",
+      "crowd_continuity": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "grant": {
+    "additional": 50,
+    "artistic_cycles_this_method": [
+      90,
+      91,
+      92,
+      93
+    ]
+  },
+  "decision": {
+    "path": "results/sikh-crowd-finish-ab-20261125/lift-and-settle/EDITORIAL_DECISION.md",
+    "sha256": "3a9fd449b143a6128b8dd9451699821ac9e058cf61e4ccaf9f2f2d282d18aad1"
+  }
+}
