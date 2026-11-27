@@ -6,7 +6,7 @@
   },
   "core": {
     "path": "AGENTS.md",
-    "sha256": "b1d8e533f84d46595ca17680d9af41a16269f53bf8f5c812a83772fce56612bf"
+    "sha256": "8d517eeaec94239c942f1f39821fd5309a9a5a1c1def20cec1bcd0d3c27510f5"
   },
   "topics": {
     "workflow": {
@@ -800,5 +800,12 @@
     "new_core_sha256": "b1d8e533f84d46595ca17680d9af41a16269f53bf8f5c812a83772fce56612bf",
     "coverage": "Reviewed nine-line standing operational authority addition;42original rules and topic mappings unchanged. Quality, counters, retirement, spend/model and acceptance remain.",
     "review": "results/standing528/IMPLEMENTATION_REVIEW.md"
+  },
+  "amendment_pass_critic": {
+    "prior_core_sha256": "b1d8e533f84d46595ca17680d9af41a16269f53bf8f5c812a83772fce56612bf",
+    "new_core_sha256": "8d517eeaec94239c942f1f39821fd5309a9a5a1c1def20cec1bcd0d3c27510f5",
+    "preserved_core": "git:b4f5ff38^:AGENTS.md",
+    "source": "docs/knowledge/PASS_CRITIC.md",
+    "coverage": "Scope and authority, every Director handoff. Review and knowledge routes retain the candidate-specific independent visual review, separate findings and fail-closed evidence rule."
   }
 }
