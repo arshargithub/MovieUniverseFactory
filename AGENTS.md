@@ -47,6 +47,8 @@ audience-visible outcome, included/excluded scope, evidence, remaining blocker
 and one concrete next work package with its exit criteria. Check the actual
 response against this contract; recording a rule is not applying it.
 
+Every end-of-pass response to the Director reports the builder's internal findings and the independent critic's findings separately, with the actual artifact, evidence modality, unresolved issues and any disagreement. For an ordinary status, technical result, blocked pass or progress-only handoff, report a missing or inapplicable review explicitly and explain why. For production-media review, obtain a fresh critic on the exact candidate and governing positive references before presenting it. A planning challenge, self-review or technical gate cannot fill this role. A critical FAIL, missing critic or unobservable required criterion keeps the candidate internal. State any full-speed or listening judgment that remains for the Director. See docs/knowledge/PASS_CRITIC.md.
+
 At the end of every correction grant, show an actual render of the best retained visible progress when progress exists, with scope, comparison and remaining failures explicit (Director412). Static-only progress cannot qualify motion; a requested progress render is not production acceptance. If no visible progress was retained, say so plainly.
 
 No inferred authority for new spend, tools/installations, specialists, cloud,
