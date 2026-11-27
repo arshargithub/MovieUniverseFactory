@@ -152,6 +152,20 @@ def test_same_agent_inline_pass_and_pre_execution_call_cannot_promote(case):
 def test_unready_required_view_cannot_pass(case, state):
     case['result']['readiness'][0]['status'] = state
     with pytest.raises(ValueError, match='UNSEEN_CANNOT_PASS'): observed(case)
+    from movie_factory import pass_review
+    with closing(case['c'].connect()) as con:
+        events = o.events(con)
+        withheld = [row['data'] for row in events if row['kind'] == 'observation_withheld']
+        assert len(withheld) == 1
+        request = withheld[0]['request']
+        queue = dict(independent_critic_request=request, candidate=case['packet']['candidate'])
+        _, result, _ = pass_review.current_critic(case['root'], events, case['state'], queue, withheld=True)
+        assert result == case['result']
+        with pytest.raises(ValueError, match='UNVERIFIED_OBSERVATIONS'):
+            pass_review.current_critic(case['root'], events, case['state'], queue)
+        with pytest.raises(ValueError, match='WITHHELD_PROVENANCE'):
+            pass_review.current_critic(case['root'], [e for e in events if e['kind'] != 'call_reserved'],
+                                       case['state'], queue, withheld=True)
 
 
 @pytest.mark.parametrize('variant', ['optional_form', 'blocking', 'unclosed', 'deferred', 'reference'])

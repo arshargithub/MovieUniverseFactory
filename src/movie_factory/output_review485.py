@@ -228,6 +228,21 @@ def cell_rows(result):
 
 def observe(controller, request, result, call, event_id):
     """Persist image-first judgment before technical reconciliation or proof writing."""
+    try:
+        return _record_observation(controller, request, result, call, event_id)
+    except ValueError as error:
+        if str(error) != 'REVIEW485_UNSEEN_CANNOT_PASS':
+            raise
+        # At this point the real call, payload and reviewer have been verified.
+        # A stopped-pass report can describe the rejection. Promotion still
+        # requires a registered observation and cannot consume this event.
+        with controller.transaction() as con:
+            append(con, event_id + ':withheld', 'observation_withheld',
+                   dict(request=request, call=call, reason=str(error)))
+        raise
+
+
+def _record_observation(controller, request, result, call, event_id):
     with controller.transaction() as con:
         p = _one(con, 'request', request)['data']['packet']
         _fresh_packet(controller.root, p)

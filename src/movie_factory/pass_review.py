@@ -48,7 +48,7 @@ def media(value):
             yield from media(child)
 
 
-def current_critic(root, events, state, queue):
+def current_critic(root, events, state, queue, *, withheld=False):
     """Verify who reviewed which cut, independently of the verdict."""
     request = queue.get('independent_critic_request')
     if not request:
@@ -73,15 +73,24 @@ def current_critic(root, events, state, queue):
     for binding in published:
         rc.binding(root, binding)
 
-    observation = record('observations', 'request', request)
+    observation = record('observation_withheld' if withheld else 'observations', 'request', request)
     call = record('call_closed', 'call', observation['call'])
     if call['status'] != 'RETURNED':
         raise ValueError('PASS_REVIEW_CRITIC_NOT_RETURNED')
     rc.binding(root, call['response'])
     raw = pk.read_json(root, call['response']['path'])
+    if withheld:
+        reservations = [event['data'] for event in events if event['kind'] == 'call_reserved'
+                        and event['id'] == observation['call']]
+        if (len(reservations) != 1 or reservations[0].get('request') != request
+                or reservations[0].get('packet_digest') != pk.digest(packet)
+                or raw['runtime'] != call.get('runtime')
+                or observation.get('reason') != 'REVIEW485_UNSEEN_CANNOT_PASS'):
+            raise ValueError('PASS_REVIEW_WITHHELD_PROVENANCE')
+    elif raw['result'] != observation['result'] or raw['runtime'] != observation['runtime']:
+        raise ValueError('PASS_REVIEW_REVIEWER_PROVENANCE')
     if (not raw['runtime'].get('new_context') or not raw['runtime'].get('thread_id')
-            or raw['runtime']['thread_id'] == packet['builder']
-            or raw['result'] != observation['result'] or raw['runtime'] != observation['runtime']):
+            or raw['runtime']['thread_id'] == packet['builder']):
         raise ValueError('PASS_REVIEW_REVIEWER_PROVENANCE')
 
     return call['response'], raw['result'], published
@@ -162,7 +171,8 @@ def other_handoff(root, con, state, reason, evidence):
         if not critic.get('reason'):
             raise ValueError('PASS_REVIEW_STOPPED_CRITIC_REASON')
     else:
-        response, result, _ = current_critic(root, events, state, report)
+        response, result, _ = current_critic(root, events, state, report,
+                withheld=critic.get('registration') == 'REVIEW485_UNSEEN_CANNOT_PASS')
         if response != critic.get('response'):
             raise ValueError('PASS_REVIEW_STOPPED_CRITIC_PROVENANCE')
         # Report what the reviewer actually observed, even when it disagrees
