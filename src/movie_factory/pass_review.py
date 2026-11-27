@@ -1,0 +1,153 @@
+"""Bind both independent and builder observations to the footage shown to the director."""
+from . import output_review485 as frozen
+from . import production_knowledge as pk
+from . import review_control as rc
+
+
+def adopt(controller, authority):
+    rc.binding(controller.root, authority)
+    with controller.transaction() as con:
+        frozen.install(con)
+        frozen.append(con, 'production-pass-reviews:adopt', 'pass_review_policy',
+                      {'authority': authority, 'version': 1})
+
+
+def blocking(row):
+    return any(not isinstance(item, dict) or item.get('severity') != 'optional'
+               or item.get('required_form', False) for item in row.get('mismatches', []))
+
+
+def findings(result):
+    cells = frozen.cell_rows(result)
+    if not cells:
+        raise ValueError('PASS_REVIEW_EMPTY_CRITIC')
+    observations = []
+    for key, cell in cells.items():
+        if cell.get('status') != 'PASS' or blocking(cell) or not cell.get('observation'):
+            raise ValueError('PASS_REVIEW_CRITIC_OPEN: ' + key)
+        observations.append({'criterion': key, 'finding': cell['observation'],
+                             'limits': cell.get('projection_limits', ''),
+                             'optional': cell.get('mismatches', [])})
+    wider = result.get('outcome_review517')
+    if wider and (wider.get('status') != 'PASS' or any(row.get('severity') != 'optional'
+                 for row in wider.get('unlisted_findings', []))):
+        raise ValueError('PASS_REVIEW_CRITIC_WIDER_FINDING')
+    return observations
+
+
+def media(value):
+    """Some legacy scoped queues bind a clip directly, others group named artifacts."""
+    if isinstance(value, dict):
+        if isinstance(value.get('path'), str) and isinstance(value.get('sha256'), str):
+            yield value
+        else:
+            for child in value.values():
+                yield from media(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from media(child)
+
+
+def validate(root, con, state, queue):
+    events = frozen.events(con)
+    if not any(event['kind'] == 'pass_review_policy' for event in events):
+        return None
+    request = queue.get('independent_critic_request')
+    if not request:
+        raise ValueError('PASS_REVIEW_INDEPENDENT_CRITIC_REQUIRED')
+
+    def record(kind, field, value):
+        matches = [event['data'] for event in events
+                   if event['kind'] == kind and event['data'].get(field) == value]
+        if len(matches) != 1:
+            raise ValueError('PASS_REVIEW_UNVERIFIED_' + kind.upper())
+        return matches[0]
+
+    packet = record('request', 'request', request)['packet']
+    contract = state['brief']['production_contract397']
+    if (packet['purpose'] != 'production' or packet['task'] != state['task']
+            or packet['cycle'] != state['cycle'] or packet['contract'] != pk.digest(contract)):
+        raise ValueError('PASS_REVIEW_STALE_CRITIC')
+    published = list(media(queue['candidate']))
+    reviewed = list(media(packet['candidate']))
+    if not published or any(binding not in reviewed for binding in published):
+        raise ValueError('PASS_REVIEW_WRONG_CUT')
+    for binding in published:
+        rc.binding(root, binding)
+
+    observation = record('observations', 'request', request)
+    call = record('call_closed', 'call', observation['call'])
+    if call['status'] != 'RETURNED':
+        raise ValueError('PASS_REVIEW_CRITIC_NOT_RETURNED')
+    rc.binding(root, call['response'])
+    raw = pk.read_json(root, call['response']['path'])
+    if (not raw['runtime'].get('new_context') or not raw['runtime'].get('thread_id')
+            or raw['runtime']['thread_id'] == packet['builder']
+            or raw['result'] != observation['result'] or raw['runtime'] != observation['runtime']):
+        raise ValueError('PASS_REVIEW_REVIEWER_PROVENANCE')
+
+    internal = (queue.get('pass_internal_review') or queue.get('internal_review528')
+                or queue.get('outcome_review463'))
+    if not internal:
+        raise ValueError('PASS_REVIEW_INTERNAL_REQUIRED')
+    rc.binding(root, internal)
+    report = pk.read_json(root, internal['path'])
+    if report.get('task') != state['task'] or report.get('cycle') != state['cycle']:
+        raise ValueError('PASS_REVIEW_STALE_INTERNAL')
+    internal_media = list(media(report.get('candidate', {})))
+    if any(binding not in internal_media for binding in published):
+        raise ValueError('PASS_REVIEW_INTERNAL_WRONG_CUT')
+    rows = report.get('pass_observations') or report.get('checks')
+    if (not rows or any(not row.get('observation') or blocking(row)
+            or row.get('status') in {'FAIL','NOT_RUN'} for row in rows)):
+        raise ValueError('PASS_REVIEW_INTERNAL_OPEN')
+    expected = {c['id'] + ':' + cell for c in contract['criteria']
+                if c['kind'] == 'judgment' and not c['human_av'] for cell in c['cells']}
+    if queue.get('status') == 'AWAITING_DIRECTOR_PHASE_AV':
+        from . import outcome_review463 as outcome
+        claims = state['brief']['outcome_review463']['claims']
+        expected = {c['criterion'] + ':' + c['cell'] for c in outcome.contract(root, state['brief'])['claims']
+                    if c['id'] in claims}
+    if set(frozen.cell_rows(raw['result'])) != expected:
+        raise ValueError('PASS_REVIEW_CRITIC_SCOPE')
+    if {row.get('criterion','') + ':' + row.get('cell','') for row in rows} != expected:
+        raise ValueError('PASS_REVIEW_INTERNAL_SCOPE')
+    return {'internal': [row['observation'] for row in rows], 'independent': findings(raw['result']),
+            'response': call['response'],
+            'modality': 'Independent image and ordered-frame review. Report continuous playback and audio judgments separately.'}
+
+
+def other_handoff(root, con, state, reason, evidence):
+    """Report the two outcomes for a stopped pass without treating a failure as readiness."""
+    events = frozen.events(con)
+    if not any(event['kind'] == 'pass_review_policy' for event in events):
+        return None
+    if not any(c.get('kind') == 'judgment' for c in
+               state.get('brief', {}).get('production_contract397', {}).get('criteria', [])):
+        return {'internal': 'No artistic deliverable in this task.',
+                'independent': 'Not applicable to this operational handoff.'}
+    binding = evidence.get('pass_review_summary')
+    if not binding:
+        raise ValueError('PASS_REVIEW_TWO_RESULTS_REQUIRED')
+    rc.binding(root, binding)
+    report = pk.read_json(root, binding['path'])
+    if report.get('task') != state['task'] or report.get('cycle') != state['cycle']:
+        raise ValueError('PASS_REVIEW_STALE_SUMMARY')
+    if reason == 'completed':
+        return validate(root, con, state, report)
+    internal = report.get('internal', {})
+    if internal.get('status') not in {'FAIL', 'PARTIAL', 'NOT_RUN'} or not internal.get('observation'):
+        raise ValueError('PASS_REVIEW_STOPPED_INTERNAL_RESULT')
+    critic = report.get('independent', {})
+    if critic.get('status') == 'NOT_RUN':
+        if not critic.get('reason'):
+            raise ValueError('PASS_REVIEW_STOPPED_CRITIC_REASON')
+    else:
+        response = critic.get('response')
+        if not response or not any(e['kind'] == 'call_closed' and e['data'].get('status') == 'RETURNED'
+               and e['data'].get('response') == response for e in events):
+            raise ValueError('PASS_REVIEW_STOPPED_CRITIC_PROVENANCE')
+        rc.binding(root, response)
+        if not critic.get('observation') or not critic.get('scope'):
+            raise ValueError('PASS_REVIEW_STOPPED_CRITIC_FINDING')
+    return {'internal': internal, 'independent': critic, 'production_ready': False}

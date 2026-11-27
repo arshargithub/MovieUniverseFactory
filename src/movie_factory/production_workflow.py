@@ -1259,6 +1259,7 @@ class Controller:
                        for d in step['depends_on']):pending.append(step['id'])
         complete=state['stage']=='COMPLETE'
         director_av=state['stage'] in {'READY_FOR_DIRECTOR','READY_FOR_DIRECTOR_AV'}
+        pass_reviews=[]
         if reason in {'director_review','material_decision'}:
             proposals=[pk.read_json(self.root,b['path']) for b in evidence.values() if b['path'].endswith('.json')]
             from . import reference_staging527 as staging
@@ -1275,6 +1276,13 @@ class Controller:
                 # review metadata. Historical receipts/files remain unchanged.
                 from .review_metadata456 import validate_queue
                 for proposal in proposals:
+                    if proposal.get('status') in {'AWAITING_DIRECTOR_AV','AWAITING_DIRECTOR_PHASE_AV',
+                                                    'AWAITING_DIRECTOR_STATIC_REVIEW','AWAITING_DIRECTOR_WORK_PACKAGE'}:
+                        from . import pass_review
+                        with closing(self.connect()) as con:
+                            summary=pass_review.validate(self.root,con,state,proposal)
+                        if summary is not None:
+                            pass_reviews.append(summary)
                     if proposal.get('status') == 'AWAITING_DIRECTOR_WORK_PACKAGE':
                         from .standing_authority528 import validate_queue as standing_queue
                         with closing(self.connect()) as con:
@@ -1305,9 +1313,16 @@ class Controller:
                 require(any(x.get('owner')=='director' and x.get('consequence') and
                     len(x.get('alternatives',[]))>=2 and x.get('recommendation') for x in proposals),
                     'HANDOFF438_MATERIAL_DECISION_EVIDENCE')
+        if reason != 'director_review':
+            from . import pass_review
+            with closing(self.connect()) as con:
+                summary=pass_review.other_handoff(self.root,con,state,reason,evidence)
+            if summary is not None:
+                pass_reviews.append(summary)
         result=handoff(reason,progress,evidence=evidence,internal_actions=pending,
                        complete=complete,director_av=director_av)
         result.update(task=task,cycle=state['cycle'],progress=progress)
+        if pass_reviews:result['review_results']=pass_reviews
         with self.transaction() as con:
             con.execute('CREATE TABLE IF NOT EXISTS handoff_receipts438 (id TEXT PRIMARY KEY,payload TEXT NOT NULL)')
             encoded=json.dumps(result,sort_keys=True)
