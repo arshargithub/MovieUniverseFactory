@@ -1,0 +1,11 @@
+# A bystander quietly makes room
+
+The Director rejected C112 at playback. Ground contact was credible, but the head marker travelled about 38 pixels across a 540-pixel frame and the gold sash made the banking gesture conspicuous. The earlier review tested direction better than amplitude. The viewer should follow the permission signal and then the motorcycle. The man beside the lane gives way while watching.
+
+Anchor the three-dimensional orientation of the *visible cloth* close to its initial pose during the filmed step. Allow a small independent turn and a little vertical motion. Shorten both placements to match the resulting smaller transfer; keep the receiving foot stationary while the other foot gathers. Preserve the cut and both native marks. Restore the outgoing native track smoothly. Treat the earlier captured sidestep as evidence for phase order; use the filmed bystander as the expressive reference. Apply this only to the guard at the inside of the right bank.
+
+First inspect the actual camera during unload, contact, gather and settle. Compare the projected head excursion with C112 (target less than half), the range of the visible shoulder line (target less than half), and the physical soles and facing. Use the full-size identical baseline camera, a locked magnified crop, and an oblique view. Reject a quietly gliding statue, a conspicuous body lurch, a rebound, a lifting support foot, a planted staff dragged sideways, a leg kink or a jump into the next shot. Where the small step reads naturally, stop. If the silhouette still behaves excessively, isolate the offending attached control rather than repeating whole-body damping. Only replace the twenty film pictures; retain the original audio.
+
+## Revised method after the first internal rejection
+
+C113 reduced shoulder roll but the head still swept 20.7 pixels in the five sampled poses. The visible sash rocked 7.2 degrees and the body-plane rotation also turned the gaze away. Return to C112. Keep the chest, head, clothing, hands and props coordinated by damping their keyed local performances toward the same starting pose. Carry the whole upper silhouette modestly with the hips. Let the planted feet and flexing knees provide the weight shift. Require the direct sash edge, projected head excursion, and rider facing to pass on the actual pictures before finishing the edit.
