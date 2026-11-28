@@ -1,0 +1,94 @@
+{
+  "asset_cycle": 21,
+  "builder": {
+    "path": "results/sikh553-rider-beard/retained-cheek/builder-review.json",
+    "sha256": "7d14c796948da9efc5900a5a3a0b942561c68c1d39f7a1c85936f2e5625113a6"
+  },
+  "candidate": {
+    "artifacts": {
+      "cheek_roots": {
+        "path": "results/sikh553-rider-beard/retained-cheek/roots.jpg",
+        "sha256": "847182e91f6ac1835412f142d1fe676f74fcbe7d60ec43b65b784496f3562157"
+      },
+      "cloth": {
+        "path": "results/sikh553-rider-beard/retained-cheek/one-cloth.jpg",
+        "sha256": "ded9b6f14e0da92126b245d557b63b426d3959ff1706568631ff4bb13f391d47"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c21-cheek-dress/scene.blend",
+        "sha256": "447a5175f08148379295378e8f2d23dfca4cd41746884a123954493aaa1c15eb"
+      },
+      "reveal": {
+        "path": "results/sikh553-rider-beard/retained-cheek/reveal.jpg",
+        "sha256": "be79f3b70199977dad8e946a17c166ffc2ac896c7104b2c4e5d8cece01eb37b2"
+      },
+      "uncovered": {
+        "path": "results/sikh553-rider-beard/retained-cheek/uncovered.jpg",
+        "sha256": "ea8704043bcb311eeeff66a219ce3f7a513a18268519b905d085eef85261b22f"
+      }
+    },
+    "version": "Retained C21 rooted cheeks; C23 lower-lock experiment withheld"
+  },
+  "cycle": 23,
+  "independent": {
+    "observation": "The visible cheek-root defects compromise natural facial construction. Brows and the exposed nose retain plausible anatomical form, without a definite additional defect established by these projections. Ear anatomy and its relationship to the wrap remain unverified because they are concealed.",
+    "response": {
+      "path": "results/sikh553-rider-beard/retained-cheek/independent/raw.json",
+      "sha256": "f1c2fb4735a5d313ef388b5c6d4595bab21c70554c6eb5c9b344ee7141dc1c5d"
+    },
+    "scope": "Static fitting of the recurring Sikh rider. Evaluate the actual beard skin transition, jaw and ends against the approved portrait. Inspect whether an indigo cloth end can be seen emerging behind the ear when released, and how it reads across the face when covered. Report separately what the stills can establish. This is a floating head study.",
+    "status": "FAIL",
+    "verdicts": {
+      "two_view_fit:source": "FAIL"
+    },
+    "wider": {
+      "observation": "The visible cheek-root defects compromise natural facial construction. Brows and the exposed nose retain plausible anatomical form, without a definite additional defect established by these projections. Ear anatomy and its relationship to the wrap remain unverified because they are concealed.",
+      "status": "FAIL",
+      "unlisted_findings": [
+        {
+          "observation": "Abrupt horizontal hair ribbons and dark projecting ends interrupt the beard's attachment to both cheeks; this is a form problem requiring correction.",
+          "region": "cheeks",
+          "severity": "blocking",
+          "views": [
+            "uncovered",
+            "cheek_roots",
+            "reveal"
+          ]
+        },
+        {
+          "observation": "Cloth and dense side hair conceal the ear contours and attachment. Coherence between ear, beard root and wrap cannot be established from the supplied views.",
+          "region": "ears",
+          "severity": "uncertain",
+          "views": [
+            "uncovered",
+            "cheek_roots",
+            "cloth",
+            "reveal"
+          ]
+        }
+      ],
+      "views": [
+        "uncovered",
+        "cheek_roots",
+        "cloth",
+        "reveal"
+      ]
+    }
+  },
+  "independent_critic_request": "r485-b4a980c7adb319ac6ab1e13a",
+  "independent_receipt": "observations",
+  "independent_response": {
+    "path": "results/sikh553-rider-beard/retained-cheek/independent/raw.json",
+    "sha256": "f1c2fb4735a5d313ef388b5c6d4595bab21c70554c6eb5c9b344ee7141dc1c5d"
+  },
+  "internal": {
+    "observation": "The C21 cheek blends more gradually on the matched oblique. The overall beard hem remains a solid shelf. C23 has a conspicuous band of curls and was rejected. The rear strip is physically joined but has insufficient released length for an ordinary cloth unwrap.",
+    "report": {
+      "path": "results/sikh553-rider-beard/retained-cheek/builder-review.json",
+      "sha256": "7d14c796948da9efc5900a5a3a0b942561c68c1d39f7a1c85936f2e5625113a6"
+    },
+    "status": "PARTIAL"
+  },
+  "production_approved": false,
+  "task": "sikh552-rider-face-turban"
+}

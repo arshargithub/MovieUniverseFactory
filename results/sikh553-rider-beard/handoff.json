@@ -1,0 +1,135 @@
+{
+  "cycle": 23,
+  "evidence": {
+    "full_gate": {
+      "path": "results/sikh553-rider-beard/learning-gate.json",
+      "sha256": "7154a16a1df7ec441341b338a9f54e6ebeba257776ab8071f86d08c3fd66dcdc"
+    },
+    "pass_review_summary": {
+      "path": "results/sikh553-rider-beard/reviews.json",
+      "sha256": "29d179994645931c1a84560cea5992ce58f90b50fcd6f0efb9541210f19eb728"
+    },
+    "scoped_proof": {
+      "path": "results/sikh553-rider-beard/outcome.json",
+      "sha256": "e079c3d9177ab9403f84289b8740310533cbe7220e3d879221eeaff15cf40ba9"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "progress": {
+    "ancestor_spent": {
+      "release01": 818,
+      "sikh-rider-facebuilder-fit": 23,
+      "sikh-rider-identity": 23,
+      "trailer01": 818
+    },
+    "blocked_features": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "completed_result_age": {
+      "crown_construction": 22,
+      "face_identity": 22,
+      "groom_and_reveal": 22
+    },
+    "decision": "STOP_AND_REALLOCATE",
+    "feature_age": {
+      "crown_construction": 23,
+      "face_identity": 23,
+      "groom_and_reveal": 23
+    },
+    "historical_slots": 0,
+    "ineffective_interventions": {
+      "crown_construction": 0,
+      "face_identity": 0,
+      "groom_and_reveal": 0
+    },
+    "investment_review_required": [],
+    "lineage": [
+      "sikh-rider-facebuilder-fit",
+      "sikh-rider-identity",
+      "trailer01",
+      "release01"
+    ],
+    "proof_stamps": {
+      "crown_construction": "historical-baseline",
+      "face_identity": "historical-baseline",
+      "groom_and_reveal": "historical-baseline"
+    },
+    "remaining": 127,
+    "retirement": [],
+    "scope_review_required": false,
+    "spent": 23,
+    "task": "sikh552-rider-face-turban",
+    "unresolved_cycles": [
+      "sikh552-rider-face-turban:23"
+    ],
+    "warnings": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ]
+  },
+  "raw_chat_intercepted": false,
+  "reason": "method_stop",
+  "review_results": [
+    {
+      "independent": {
+        "observation": "The visible cheek-root defects compromise natural facial construction. Brows and the exposed nose retain plausible anatomical form, without a definite additional defect established by these projections. Ear anatomy and its relationship to the wrap remain unverified because they are concealed.",
+        "response": {
+          "path": "results/sikh553-rider-beard/retained-cheek/independent/raw.json",
+          "sha256": "f1c2fb4735a5d313ef388b5c6d4595bab21c70554c6eb5c9b344ee7141dc1c5d"
+        },
+        "scope": "Static fitting of the recurring Sikh rider. Evaluate the actual beard skin transition, jaw and ends against the approved portrait. Inspect whether an indigo cloth end can be seen emerging behind the ear when released, and how it reads across the face when covered. Report separately what the stills can establish. This is a floating head study.",
+        "status": "FAIL",
+        "verdicts": {
+          "two_view_fit:source": "FAIL"
+        },
+        "wider": {
+          "observation": "The visible cheek-root defects compromise natural facial construction. Brows and the exposed nose retain plausible anatomical form, without a definite additional defect established by these projections. Ear anatomy and its relationship to the wrap remain unverified because they are concealed.",
+          "status": "FAIL",
+          "unlisted_findings": [
+            {
+              "observation": "Abrupt horizontal hair ribbons and dark projecting ends interrupt the beard's attachment to both cheeks; this is a form problem requiring correction.",
+              "region": "cheeks",
+              "severity": "blocking",
+              "views": [
+                "uncovered",
+                "cheek_roots",
+                "reveal"
+              ]
+            },
+            {
+              "observation": "Cloth and dense side hair conceal the ear contours and attachment. Coherence between ear, beard root and wrap cannot be established from the supplied views.",
+              "region": "ears",
+              "severity": "uncertain",
+              "views": [
+                "uncovered",
+                "cheek_roots",
+                "cloth",
+                "reveal"
+              ]
+            }
+          ],
+          "views": [
+            "uncovered",
+            "cheek_roots",
+            "cloth",
+            "reveal"
+          ]
+        }
+      },
+      "internal": {
+        "observation": "The C21 cheek blends more gradually on the matched oblique. The overall beard hem remains a solid shelf. C23 has a conspicuous band of curls and was rejected. The rear strip is physically joined but has insufficient released length for an ordinary cloth unwrap.",
+        "report": {
+          "path": "results/sikh553-rider-beard/retained-cheek/builder-review.json",
+          "sha256": "7d14c796948da9efc5900a5a3a0b942561c68c1d39f7a1c85936f2e5625113a6"
+        },
+        "status": "PARTIAL"
+      },
+      "production_ready": false
+    }
+  ],
+  "task": "sikh552-rider-face-turban",
+  "version": 1
+}

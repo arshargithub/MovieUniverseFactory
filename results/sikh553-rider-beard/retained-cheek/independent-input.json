@@ -1,0 +1,115 @@
+{
+  "candidate": {
+    "artifacts": {
+      "cheek_roots": {
+        "path": "results/sikh553-rider-beard/retained-cheek/roots.jpg",
+        "sha256": "847182e91f6ac1835412f142d1fe676f74fcbe7d60ec43b65b784496f3562157"
+      },
+      "cloth": {
+        "path": "results/sikh553-rider-beard/retained-cheek/one-cloth.jpg",
+        "sha256": "ded9b6f14e0da92126b245d557b63b426d3959ff1706568631ff4bb13f391d47"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c21-cheek-dress/scene.blend",
+        "sha256": "447a5175f08148379295378e8f2d23dfca4cd41746884a123954493aaa1c15eb"
+      },
+      "reveal": {
+        "path": "results/sikh553-rider-beard/retained-cheek/reveal.jpg",
+        "sha256": "be79f3b70199977dad8e946a17c166ffc2ac896c7104b2c4e5d8cece01eb37b2"
+      },
+      "uncovered": {
+        "path": "results/sikh553-rider-beard/retained-cheek/uncovered.jpg",
+        "sha256": "ea8704043bcb311eeeff66a219ce3f7a513a18268519b905d085eef85261b22f"
+      }
+    },
+    "version": "Retained C21 rooted cheeks; C23 lower-lock experiment withheld"
+  },
+  "criteria": [
+    "two_view_fit"
+  ],
+  "domain": "Static fitting of the recurring Sikh rider. Evaluate the actual beard skin transition, jaw and ends against the approved portrait. Inspect whether an indigo cloth end can be seen emerging behind the ear when released, and how it reads across the face when covered. Report separately what the stills can establish. This is a floating head study.",
+  "references": [
+    {
+      "id": "approved-identity",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "limits": "Painted angle provides identity and direction. It does not depict every side or prescribe identical lighting.",
+      "role": "Director-approved likeness and costume. Judge facial character, mature angular features, broad natural beard and asymmetrically crossed indigo turban."
+    },
+    {
+      "id": "turnaround",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/actor-turnaround.png",
+        "sha256": "25a701433545747bbdd94ba4a11baba99ce936eef9b60a6a404984ac0561db6a"
+      },
+      "limits": "Derived guide. Original approved character portrait has highest identity authority.",
+      "role": "Four-view construction reference for wrap volume, diagonal folds and wavy facial hair through both sides and the nape."
+    },
+    {
+      "id": "tied-wrap",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/falcon-paired-wrap-p129.png",
+        "sha256": "7632a1bfed10b2297809fce34f2b45f8bfe449520d794cfb6934bbf230e0553a"
+      },
+      "limits": "Historical example cannot establish the shape of this rider\u2019s individual free end.",
+      "role": "Historical wrapped rear construction; portrait controls the loose-tail design."
+    },
+    {
+      "id": "film-reference",
+      "image": {
+        "path": ".runtime/art-direction/series01-facebuilder-trial-01/natural152-preview-16/front.png",
+        "sha256": "dbb5874780754d14e0639739aab6be64fd0c9c9858fa0648f1c354437ba1c529"
+      },
+      "limits": "Different individual. She does not supply facial anatomy, hair or costume design for this rider.",
+      "role": "Previous recurring principal sets the film's illustrated surface detail and anatomical believability."
+    }
+  ],
+  "views": [
+    {
+      "cells": [
+        "two_view_fit:source"
+      ],
+      "id": "uncovered",
+      "image": {
+        "path": "results/sikh553-rider-beard/retained-cheek/uncovered.jpg",
+        "sha256": "ea8704043bcb311eeeff66a219ce3f7a513a18268519b905d085eef85261b22f"
+      },
+      "role": "intended"
+    },
+    {
+      "cells": [
+        "two_view_fit:source"
+      ],
+      "id": "cheek_roots",
+      "image": {
+        "path": "results/sikh553-rider-beard/retained-cheek/roots.jpg",
+        "sha256": "847182e91f6ac1835412f142d1fe676f74fcbe7d60ec43b65b784496f3562157"
+      },
+      "role": "revealing"
+    },
+    {
+      "cells": [
+        "two_view_fit:source"
+      ],
+      "id": "cloth",
+      "image": {
+        "path": "results/sikh553-rider-beard/retained-cheek/one-cloth.jpg",
+        "sha256": "ded9b6f14e0da92126b245d557b63b426d3959ff1706568631ff4bb13f391d47"
+      },
+      "role": "revealing"
+    },
+    {
+      "cells": [
+        "two_view_fit:source"
+      ],
+      "id": "reveal",
+      "image": {
+        "path": "results/sikh553-rider-beard/retained-cheek/reveal.jpg",
+        "sha256": "be79f3b70199977dad8e946a17c166ffc2ac896c7104b2c4e5d8cece01eb37b2"
+      },
+      "role": "intended"
+    }
+  ]
+}
