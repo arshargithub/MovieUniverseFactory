@@ -1,0 +1,118 @@
+"""Serial parent-package gates, independent of a pass-ending Director handoff."""
+from . import output_review485 as eyes, pass_review, production_knowledge as pk, review_control as rc
+
+
+def require(value, code):
+    if not value:
+        raise ValueError('ORDERED555_'+code)
+
+
+def register(controller, task, definition, event_id):
+    rc.binding(controller.root,definition)
+    data=pk.read_json(controller.root,definition['path'])
+    rc.binding(controller.root,data['authority'])
+    units=data['units']
+    require(data['task']==task and units and len({u['name'] for u in units})==len(units),'BAD_PACKAGE')
+    recipes=[r for u in units for r in u['edit_recipes']]
+    require(len(set(recipes))==len(recipes) and all(u['target'] and u['edit_recipes'] and u['references'] for u in units),'AMBIGUOUS_RECIPES')
+    for u in units:
+        for ref in u['references']:rc.binding(controller.root,ref)
+    with controller.transaction() as con:
+        existing=[e for e in eyes.events(con) if e['kind']=='ordered555_plan' and e['data']['task']==task]
+        require(not existing or existing[-1]['data']['definition']==definition,'PACKAGE_ALREADY_REGISTERED')
+        eyes.append(con,event_id,'ordered555_plan',dict(task=task,definition=definition))
+
+
+def chain(root,con,state):
+    events=eyes.events(con)
+    plans=[e for e in events if e['kind']=='ordered555_plan' and e['data']['task']==state['task']]
+    if not plans:return None
+    bound=plans[-1]['data']['definition'];rc.binding(root,bound)
+    plan=pk.read_json(root,bound['path'])
+    clears=[]
+    for event in events:
+        row=event['data']
+        if row.get('definition')!=bound:continue
+        if event['kind']=='ordered555_reopen':
+            pos=next((i for i,x in enumerate(clears) if x['unit']==row['unit']),None)
+            require(pos is not None,'INVALID_REOPEN')
+            clears=clears[:pos]
+        elif event['kind']=='ordered555_clear':
+            clears.append(row)
+    require([x['unit'] for x in clears]==[u['name'] for u in plan['units'][:len(clears)]],'INVALID_ORDER')
+    return bound,plan,clears
+
+
+def reopen(controller,task,unit,finding,event_id):
+    rc.binding(controller.root,finding)
+    with controller.transaction() as con:
+        state=controller._state(con,task)
+        bound,plan,clears=chain(controller.root,con,state)
+        require(any(row['unit']==unit for row in clears),'UNIT_IS_NOT_CLEARED')
+        eyes.append(con,event_id,'ordered555_reopen',dict(task=task,definition=bound,unit=unit,evidence=finding))
+
+
+def registered_package(root,con,state):
+    active=chain(root,con,state)
+    package=state.get('brief',{}).get('parent_package554',{})
+    if len(package.get('outcomes',[]))>1:
+        require(active is not None,'REGISTER_DEPENDENCIES_FIRST')
+        require(package['outcomes']==[u['name'] for u in active[1]['units']],'CONFLICTING_ORDER')
+    return active
+
+
+def before_handoff(root,con,state,reason):
+    if reason not in {'director_review','completed'}:return
+    active=registered_package(root,con,state)
+    if active:
+        _,plan,clears=active
+        require(len(plan['units'])==len(clears),'PARENT_HAS_OPEN_UNIT')
+        for row in clears:
+            eyes._receipt(root,con,row['receipt'],acceptance_required=False)
+
+
+def before_edit(root,con,state,recipe,parent):
+    if not recipe or recipe.get('operation') in {'nihang_render','nihang_frames','nihang_evidence517','nihang_save'}:return
+    active=registered_package(root,con,state)
+    if not active:return
+    bound,plan,clears=active
+    require(len(clears)<len(plan['units']),'CLOSED_PACKAGE')
+    unit=plan['units'][len(clears)]
+    require(pk.digest(recipe) in unit['edit_recipes'],'UPSTREAM_REVIEW_REQUIRED')
+    require(state['brief'].get('micro_unit555')==dict(definition=bound,unit=unit['name']),'WRONG_OR_MISSING_UNIT')
+    if clears:
+        require(parent==clears[-1]['native'],'DEPENDENCY_NATIVE_MISMATCH')
+        for previous in clears:
+            eyes._receipt(root,con,previous['receipt'],acceptance_required=False)
+
+
+def builder(controller,task,report,event_id):
+    rc.binding(controller.root,report);r=pk.read_json(controller.root,report['path'])
+    with controller.transaction() as con:
+        st=controller._state(con,task);bound,plan,clears=chain(controller.root,con,st)
+        unit=plan['units'][len(clears)]
+        require(st['brief']['micro_unit555']==dict(definition=bound,unit=unit['name']) and r['unit']==unit['name'] and (r['task'],r['cycle'])==(task,st['cycle']),'BUILDER_SCOPE')
+        require(r['candidate']['artifacts']['native'] and all(c['status']=='PASS' and c['observation'] and not pass_review.blocking(c) for c in r['checks']) and r['checks'],'BUILDER_OPEN')
+        for b in r['candidate']['artifacts'].values():rc.binding(controller.root,b)
+        eyes.append(con,event_id,'ordered555_builder',dict(task=task,cycle=st['cycle'],definition=bound,report=report))
+
+
+def clear(controller,task,report,receipt,event_id):
+    rc.binding(controller.root,report)
+    r=pk.read_json(controller.root,report['path'])
+    with controller.transaction() as con:
+        st=controller._state(con,task);bound,plan,clears=chain(controller.root,con,st)
+        unit=plan['units'][len(clears)];events=eyes.events(con)
+        require(st['brief']['micro_unit555']==dict(definition=bound,unit=unit['name']),'CURRENT_SCOPE')
+        real=eyes._receipt(controller.root,con,receipt,acceptance_required=False)
+        req=next(e for e in events if e['kind']=='request' and e['data']['request']==real['request'])
+        pkt=req['data']['packet']
+        require(real['visual_verdict']=='PASS' and not real['stale_by_new_evidence'] and pkt['purpose']=='production'
+            and real['candidate_digest']==pk.digest(r['candidate']) and real['domain']==unit['target'],'CRITIC_NOT_CLEAR')
+        require(all(ref in [a['image'] for a in pkt['references']] for ref in unit['references']),'REFERENCES_MISSING')
+        require(any(e['kind']=='ordered555_builder' and e['seq']<req['seq'] and e['data']==dict(task=task,cycle=st['cycle'],definition=bound,report=report) for e in events),'BUILDER_NOT_FIRST')
+        queue=dict(candidate=r['candidate'],independent_critic_request=real['request'],pass_internal_review=report)
+        checked=pass_review.validate(controller.root,con,st,queue)
+        require(checked and checked['independent'],'FRESH_CRITIC_REQUIRED')
+        eyes.append(con,event_id,'ordered555_clear',dict(task=task,cycle=st['cycle'],definition=bound,unit=unit['name'],
+            report=report,receipt=receipt,native=r['candidate']['artifacts']['native'],director_approved=False))

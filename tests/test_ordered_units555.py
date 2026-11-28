@@ -1,0 +1,32 @@
+import sqlite3
+import json
+from pathlib import Path
+import pytest
+from movie_factory import ordered_units555 as ordered, output_review485 as ledger, production_knowledge as pk
+
+def test_successor_requires_exact_cleared_parent_and_cannot_skip_a_unit(tmp_path,monkeypatch):
+    con=sqlite3.connect(':memory:');ledger.install(con)
+    a={'operation':'nihang_patch','edits':['shape']};b={'operation':'nihang_patch','edits':['dress']}
+    f=tmp_path/'package.json';f.write_text(json.dumps({'units':[{'name':'beard','edit_recipes':[pk.digest(a)]},{'name':'cloth','edit_recipes':[pk.digest(b)]}]}))
+    ref={'path':'package.json','sha256':pk.file_hash(f)};task={'task':'actor','brief':{'micro_unit555':{'definition':ref,'unit':'beard'}}}
+    ledger.append(con,'p','ordered555_plan',{'task':'actor','definition':ref})
+    ordered.before_edit(tmp_path,con,task,a,{'source':1})
+    with pytest.raises(ValueError,match='UPSTREAM'):ordered.before_edit(tmp_path,con,task,b,{'source':1})
+    native={'path':'accepted','sha256':'one'}
+    ledger.append(con,'c','ordered555_clear',{'definition':ref,'unit':'beard','native':native,'receipt':{'id':'abc'}})
+    with pytest.raises(ValueError,match='PARENT_HAS_OPEN'):ordered.before_handoff(tmp_path,con,task,'director_review')
+    with pytest.raises(ValueError,match='WRONG_OR_MISSING'):ordered.before_edit(tmp_path,con,task,b,native)
+    task['brief']['micro_unit555']['unit']='cloth'
+    with pytest.raises(ValueError,match='DEPENDENCY_NATIVE'):ordered.before_edit(tmp_path,con,task,b,{'path':'bad'})
+    with pytest.raises(ValueError,match='POST_EXECUTION_RECEIPT_REQUIRED'):ordered.before_edit(tmp_path,con,task,b,native)
+    monkeypatch.setattr(ledger,'_receipt',lambda root,con,r,acceptance_required: {'visual_verdict':'PASS'})
+    ordered.before_edit(tmp_path,con,task,b,native)
+    ledger.append(con,'d','ordered555_reopen',{'definition':ref,'unit':'beard'})
+    with pytest.raises(ValueError,match='UPSTREAM'):ordered.before_edit(tmp_path,con,task,b,native)
+
+def test_multiple_declared_outcomes_require_registered_order_even_for_new_edit_types(tmp_path):
+    con=sqlite3.connect(':memory:');ledger.install(con)
+    state={'task':'actor','brief':{'parent_package554':{'outcomes':['beard','cloth']}}}
+    with pytest.raises(ValueError,match='REGISTER_DEPENDENCIES_FIRST'):
+        ordered.before_edit(tmp_path,con,state,{'operation':'new_asset_edit'},None)
+    ordered.before_edit(tmp_path,con,state,{'operation':'nihang_render'},None)

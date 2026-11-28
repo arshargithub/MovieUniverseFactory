@@ -1251,6 +1251,10 @@ class Controller:
         for item in evidence.values(): rc.binding(self.root,item)
         state=self.state(task);bridge=Bridge(self);runs=bridge.runs(state)
         progress=self.governance_status(task)
+        from . import ordered_units555, parent_handoff554
+        parent_handoff554.validate(self.root, state, reason, progress, evidence)
+        with closing(self.connect()) as con:
+            ordered_units555.before_handoff(self.root,con,state,reason)
         pending=list(independent_actions)
         if progress['remaining'] and not progress['blocked_features'] and not progress['retirement']:
             for step in state.get('planning_artifacts',{}).get('STRATEGIZING',{}).get('steps',[]):

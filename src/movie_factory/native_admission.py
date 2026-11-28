@@ -197,6 +197,8 @@ class Bridge:
             gov.guard(con,state,allow_existing=True,recipe_digest=pk.digest(recipe_data) if recipe_data else None,root=self.c.root,recipe_binding=recipe)
             gov.validate_plan(con,state,state['brief'],self.c.root)
             from . import output_review485
+            from . import ordered_units555
+            ordered_units555.before_edit(self.c.root, con, state, recipe_data, parent)
             output_review485.require_art_inputs(self.c.root, con, state['brief'], step)
             evidence485 = output_review485.preflight_render(self.c.root, con, state, step, recipe_data or {})
         from . import production_contracts as pc
