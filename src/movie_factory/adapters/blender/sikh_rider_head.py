@@ -210,7 +210,7 @@ def study(out,job,control):
     if q["frame"] in CHECK_VIEWS:
         crown=bpy.data.objects["Pagg | continuous wrapped cloth and tucked end"]
         beard=bpy.data.objects["Beard | cheek, jaw and moustache growth"]
-        if q["frame"]==353:azimuth=radians(float(crown['pinna_worst_az']))
+        if q["frame"]==353:azimuth=radians(float(crown.get('pinna_worst_az',12.0)))
         if 360<=q['frame']<=363:
             azimuth=radians(float(crown['pinna_worst_az']))
             for ob in bpy.context.scene.objects:
@@ -337,7 +337,7 @@ def study(out,job,control):
     camera.location=center+height*Vector((3*sin(azimuth),-3*cos(azimuth),0.89 if q["frame"]==324 else .05))
     if q["frame"] in (349,350,353,360,361,362,363):
         from math import tan
-        camera.location.z=center.z+height*3*tan(radians(float(crown['pinna_worst_el'])))
+        camera.location.z=center.z+height*3*tan(radians(float(crown.get('pinna_worst_el',-10.0))))
     aim(camera)
     cam.type="ORTHO"
     cam.ortho_scale=height*1.15

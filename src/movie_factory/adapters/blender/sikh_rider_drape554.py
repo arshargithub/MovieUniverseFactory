@@ -15,7 +15,13 @@ def build(out,root,parent,control,h,phase):
     if control.script_diagnostics(bpy)['blocked_drivers']:raise ValueError('RIDER_DRIVER')
     head=bpy.data.objects['Sikh rider head'];beard=bpy.data.objects[hair.BASE];crown=bpy.data.objects[hair.CROWN]
     c27=root/'.runtime/factory-native/sikh552-rider-face-turban-c27-cascade-dress/scene.blend'
-    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c76-lobuleoutline-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c103-alarpigment-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'6df90cb48f2d82311c5c0ba06c40df2704764708d88c0a2f35ed34d1369c149e')
+        info=sibling('sikh_rider_lateral555').register(bpy,head,root,sibling('sikh_rider_beard555'),h)
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c100-roundedlocks-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'4475ef6d7aa07be70c04da23d8bb154d4184d8ee1a19b99acfd90c9f720849d8')
+        info={'exposed_face_pigment':sibling('sikh_rider_nasal_pigment555').correct(bpy,head,root,h)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c76-lobuleoutline-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
         h.checked(parent,'9d2027ed2a7467bd42ffe571fcacb4a08d78b3d94d7cc01e6096d7f9173260ea')
         info=sibling('sikh_rider_underchin555').broaden(bpy,head,sibling('sikh_rider_beard555'))
     elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c45-chincoat-dress/scene.blend').resolve() and phase=='continuous_follicles':

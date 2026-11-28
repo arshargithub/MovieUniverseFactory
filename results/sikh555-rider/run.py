@@ -13,6 +13,9 @@ extras=[int(v) for v in ns.extra.split(',') if v]
 orig=articulate.stages_for
 def stages(*args):
     plan=orig(*args);b=plan['STRATEGIZING']['brief']
+    # Carry the live Director allocation into each unit when a parent grant
+    # has already been extended. Artistic and governance caps still apply.
+    b['work_unit']['cycle_window'][1]=c.state(TASK)['max_corrections']
     b['parent_package554']=dict(outcomes=[u['name'] for u in spec['units']],authority=bind(D5/'director.txt'))
     b['micro_unit555']=dict(definition=bind(definition),unit=unit['name'])
     b['work_unit']['primary_outcome']=reason
@@ -28,6 +31,9 @@ def stages(*args):
     if unit['name']=='beard' and ns.essential_views:
         b['intent']=('Fit the exposed beard and moustache of the recurring Sikh rider. Use the original portrait and the true side construction view. The beard must have a broad, naturally waved fall beneath the jaw in profile and from the front. The lower edge has body toward the throat, instead of ending in a thin point. Preserve a readable chin, lip-rooted moustache, ear boundary and the Director’s restraint on forward projection and busy outer hair. Review the exposed face in the intended and revealing cameras.')
         names={'dress','profile','front','left','right','reveal','sideburn-under-wrap','sideburn-worn'}
+        if 353 in extras:
+            names.add('low-frontal-worn')
+            b['intent']+=' Inspect the nasal sill and columella in the previous low camera and in normal reveal light. Retain the exact facial geometry, beard and lip attachments.'
         strat=plan['STRATEGIZING'];strat['steps']=[step for step in strat['steps'] if step['id'] in names]
         contract=b['production_contract397'];contract['operations']=[op for op in contract['operations'] if op['id'] in names]
         views=b['output_review485']['evidence_steps'];b['output_review485']['evidence_steps']={k:v for k,v in views.items() if k in names}

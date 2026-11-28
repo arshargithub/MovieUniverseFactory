@@ -31,6 +31,15 @@ def prepare(slug,cycle,unit):
             views['profile']=bind(compare(folder,image_for,G/'actor-turnaround.png'))
         if (OUT/f'{slug}-c{cycle}-sideburn-under-wrap-run.json').exists():
             views['attachment']=sheet('sideburn', [('sideburn-under-wrap','Wrap removed | pinna and sideburn'),('sideburn-worn','Same side | turban worn')],2,430,(261,141,544,424))
+        if (OUT/f'{slug}-c{cycle}-low-frontal-worn-run.json').exists():
+            path=folder/'nose-and-lip.jpg'
+            from covered_proof import photo, BG
+            canvas=Image.new('RGB',(870,850),BG)
+            photo(canvas,image_for,'low-frontal-worn',(0,0),430,'Low wearing view')
+            photo(canvas,image_for,'low-frontal-worn',(435,0),430,'Nose and upper lip',(245,255,495,505))
+            pair=Image.open(folder/'junction.jpg').convert('RGB')
+            pair.thumbnail((870,357),Image.Resampling.LANCZOS);canvas.paste(pair,(0,486))
+            canvas.save(path,quality=95);views['junction']=bind(path)
     elif unit['name']=='shoulder':
         compact=not (OUT/f'{slug}-c{cycle}-shoulder-profile-run.json').is_file()
         if compact:

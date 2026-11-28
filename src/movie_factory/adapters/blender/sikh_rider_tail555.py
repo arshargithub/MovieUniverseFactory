@@ -4,7 +4,7 @@ from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
 COUNT=56175
-BEARD='4475ef6d7aa07be70c04da23d8bb154d4184d8ee1a19b99acfd90c9f720849d8'
+BEARD='611ebf74732c6059426519a800c0f76a2b2de1cd7e8ded475e7a99d18298270e'
 PATTERN='6a2b07d4a9725fe18d0cab33235f1b28a7d2bd3603b3b528d7ae646014a6ae0b'
 
 def coordinates(key):
