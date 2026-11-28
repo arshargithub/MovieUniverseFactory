@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "reason": "method_stop",
+  "evidence": {
+    "pass_review_summary": {
+      "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/review-result.json",
+      "sha256": "c05a759806b3487316369759daa98235d3b6c9bc22dbeaa30a028f3678c7eb44"
+    },
+    "scoped_proof": {
+      "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/disposition.json",
+      "sha256": "78e685d0e13bc8a3bb10ef8c4f4136b69b7086bbe76a246a8508c9cbb34003e0"
+    },
+    "full_gate": {
+      "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/knowledge-gate.json",
+      "sha256": "eb16ba29748de8144e0f922b1890928911edc6bfffd068d8f1cfb73e56f83074"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh-crowd-continuous",
+  "cycle": 112,
+  "progress": {
+    "task": "sikh-crowd-continuous",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 109,
+    "historical_slots": 0,
+    "remaining": 137,
+    "feature_age": {
+      "lead_step": 109,
+      "crowd_stagger": 109,
+      "crowd_clearance": 109,
+      "crowd_continuity": 109
+    },
+    "completed_result_age": {
+      "lead_step": 108,
+      "crowd_stagger": 108,
+      "crowd_clearance": 108,
+      "crowd_continuity": 108
+    },
+    "unresolved_cycles": [
+      "sikh-crowd-continuous:112"
+    ],
+    "ineffective_interventions": {
+      "lead_step": 0,
+      "crowd_stagger": 0,
+      "crowd_clearance": 0,
+      "crowd_continuity": 0
+    },
+    "lineage": [
+      "sikh-crowd-grounded-clearance",
+      "sikh-crowd-clearance",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-crowd-grounded-clearance": 109,
+      "sikh-crowd-clearance": 109,
+      "trailer01": 793,
+      "release01": 793
+    },
+    "retirement": [],
+    "warnings": [
+      "lead_step",
+      "crowd_stagger",
+      "crowd_clearance",
+      "crowd_continuity"
+    ],
+    "blocked_features": [
+      "lead_step",
+      "crowd_stagger",
+      "crowd_clearance",
+      "crowd_continuity"
+    ],
+    "proof_stamps": {
+      "lead_step": "historical-baseline",
+      "crowd_stagger": "historical-baseline",
+      "crowd_clearance": "historical-baseline",
+      "crowd_continuity": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "review_results": [
+    {
+      "internal": {
+        "status": "PASS",
+        "observation": "Sikh 384\u2013389 shows a brief unload. By 391 the shoulder seam and belt are following the right boot. The boot lands at 394 while the body is still travelling onto it. The other boot gathers before 403. The film camera overlaps the inner boots of two men for several frames, so the isolated angle and road-contact measurements were also inspected.",
+        "report": {
+          "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/BUILDER_REVIEW.json",
+          "sha256": "119a5fd37e247d0c448a2daafab1371a1553bf6d0a33c5dbfa1e7de2aa25d9cd"
+        }
+      },
+      "independent": {
+        "status": "PASS",
+        "verdicts": {
+          "supported_read:body": "PASS"
+        },
+        "scope": "Rightward step by the foreground guard at the inside edge of the right bank, beside the open lane. He is near image centre with his back to the film camera and an ochre sash. Judge his receiving step as the lane opens in Sikh 384 to 403. Check a short unload and coherent reception by the dressed body, ground and limb contact, and the return at 404. Calibrate to visible human movement and scale. Sampled pictures only.",
+        "observation": "Across the supplied views, the guard-bank placement leaves the visible central road available to the rider. Inspection of the visible soles, pelvis, garment, head, crowd, carried props and camera-facing depth reveals no additional blocking affected-region defect. This assessment covers the supplied stills and their depicted ordering; it does not establish wheelspin timing or approval.",
+        "wider": {
+          "status": "PASS",
+          "observation": "Across the supplied views, the guard-bank placement leaves the visible central road available to the rider. Inspection of the visible soles, pelvis, garment, head, crowd, carried props and camera-facing depth reveals no additional blocking affected-region defect. This assessment covers the supplied stills and their depicted ordering; it does not establish wheelspin timing or approval.",
+          "views": [
+            "native-film-placement",
+            "native-film-recovery",
+            "continuous-belt-to-boots",
+            "whole-person-three-quarter",
+            "sole-and-clothed-waist-from-above",
+            "in-the-rider-edit"
+          ],
+          "unlisted_findings": []
+        },
+        "response": {
+          "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/native-size-critic/raw.json",
+          "sha256": "36e5ab2673d157ce27498cc2ad87c20b87f75214cb9b23ad0557413d60427387"
+        }
+      },
+      "production_ready": false
+    }
+  ]
+}

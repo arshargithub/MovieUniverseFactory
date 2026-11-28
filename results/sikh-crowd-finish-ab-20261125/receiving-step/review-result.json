@@ -1,0 +1,98 @@
+{
+  "task": "sikh-crowd-continuous",
+  "cycle": 112,
+  "candidate": {
+    "artifacts": {
+      "continuous-belt-to-boots": {
+        "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/boot-and-hip.jpg",
+        "sha256": "2e315bf81b8b20413fd8978015286dc772f894bc1d4138f566ec6ba7b1e3fc3e"
+      },
+      "film": {
+        "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/crowd-clearance-numbered.mp4",
+        "sha256": "90037e13e8aad9b2a096fe226b1a21950ce7355ca5ce165b180ec728132de9fc"
+      },
+      "in-the-rider-edit": {
+        "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/integrated-cut.jpg",
+        "sha256": "d4e1cd9801bcba217b52095be1dc2710f0134e87b2f854534b3a05569f58d586"
+      },
+      "native-film-placement": {
+        "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/native-cut-1.png",
+        "sha256": "c7c6855e255f73339f39b65572721f749e659666d02356885d0c3110271532c7"
+      },
+      "native-film-recovery": {
+        "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/native-cut-2.png",
+        "sha256": "ae593a05daab460eec8088979b251e97083f87de6105cd98526523efce53c53f"
+      },
+      "sole-and-clothed-waist-from-above": {
+        "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/support-phases.jpg",
+        "sha256": "398bf253f0b1a888ba1a107fe57f5afd992dd904332a7afca09b52d611de4457"
+      },
+      "whole-person-three-quarter": {
+        "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/isolated-transfer.jpg",
+        "sha256": "a2d6a849c61b8a5a41a4097e448cb754c33d78138633e8b436f7a94254810863"
+      }
+    },
+    "version": "C112 dressed receiving step in the Sikh edit"
+  },
+  "dressed_step": {
+    "scope": "One guard in Sikh 384\u2013403; C112 in the complete existing edit.",
+    "internal": "PASS",
+    "projected_support": "PASS",
+    "support_observation": "Sikh 384\u2013389 shows a brief unload. By 391 the shoulder seam and belt are following the right boot. The boot lands at 394 while the body is still travelling onto it. The other boot gathers before 403. The film camera overlaps the inner boots of two men for several frames, so the isolated angle and road-contact measurements were also inspected.",
+    "next": "Judge the full-speed leader signal, quiet clearance and launch in one viewing. The editorial criterion is that the viewer follows the rider through the opening without noticing the guard mechanics.",
+    "reason": "The reported opposing movement is corrected in the shot. Both intended and revealing evidence have clear sampled views in the registered independent review. Timing and overall audiovisual acceptance remain with the Director."
+  },
+  "independent": {
+    "status": "PASS",
+    "verdicts": {
+      "supported_read:body": "PASS"
+    },
+    "scope": "Rightward step by the foreground guard at the inside edge of the right bank, beside the open lane. He is near image centre with his back to the film camera and an ochre sash. Judge his receiving step as the lane opens in Sikh 384 to 403. Check a short unload and coherent reception by the dressed body, ground and limb contact, and the return at 404. Calibrate to visible human movement and scale. Sampled pictures only.",
+    "observation": "Across the supplied views, the guard-bank placement leaves the visible central road available to the rider. Inspection of the visible soles, pelvis, garment, head, crowd, carried props and camera-facing depth reveals no additional blocking affected-region defect. This assessment covers the supplied stills and their depicted ordering; it does not establish wheelspin timing or approval.",
+    "wider": {
+      "status": "PASS",
+      "observation": "Across the supplied views, the guard-bank placement leaves the visible central road available to the rider. Inspection of the visible soles, pelvis, garment, head, crowd, carried props and camera-facing depth reveals no additional blocking affected-region defect. This assessment covers the supplied stills and their depicted ordering; it does not establish wheelspin timing or approval.",
+      "views": [
+        "native-film-placement",
+        "native-film-recovery",
+        "continuous-belt-to-boots",
+        "whole-person-three-quarter",
+        "sole-and-clothed-waist-from-above",
+        "in-the-rider-edit"
+      ],
+      "unlisted_findings": []
+    },
+    "response": {
+      "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/native-size-critic/raw.json",
+      "sha256": "36e5ab2673d157ce27498cc2ad87c20b87f75214cb9b23ad0557413d60427387"
+    }
+  },
+  "internal": {
+    "status": "PASS",
+    "observation": "Sikh 384\u2013389 shows a brief unload. By 391 the shoulder seam and belt are following the right boot. The boot lands at 394 while the body is still travelling onto it. The other boot gathers before 403. The film camera overlaps the inner boots of two men for several frames, so the isolated angle and road-contact measurements were also inspected.",
+    "report": {
+      "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/BUILDER_REVIEW.json",
+      "sha256": "119a5fd37e247d0c448a2daafab1371a1553bf6d0a33c5dbfa1e7de2aa25d9cd"
+    }
+  },
+  "independent_critic_request": "r485-3c164419b9cd4e19f50a0068",
+  "independent_receipt": "observations",
+  "independent_response": {
+    "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/native-size-critic/raw.json",
+    "sha256": "36e5ab2673d157ce27498cc2ad87c20b87f75214cb9b23ad0557413d60427387"
+  },
+  "builder": {
+    "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/REVIEW.md",
+    "sha256": "ae1ba9bcdf0d4796ad28232691e0195838fd00973704dffc40b7bd22858007ff"
+  },
+  "edit": {
+    "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/edit-check.json",
+    "sha256": "2d5c202ac23d73ce7db443c5f8fe5e6de83a589693495ec5e0a92fd503f80cc4"
+  },
+  "checks": {
+    "path": "results/sikh-crowd-finish-ab-20261125/receiving-step/all-checks.json",
+    "sha256": "a3b58a4d813f568e37f7a9b901b90b81d3f0a9fc6d494a53e5d0fa63a20724be"
+  },
+  "human_playback": "PENDING",
+  "production_approved": false
+}
