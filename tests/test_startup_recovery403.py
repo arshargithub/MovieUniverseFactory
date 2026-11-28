@@ -31,3 +31,30 @@ def test_rejects_ambiguous_or_executed_work(tmp_path,fault):
  if fault=='exit':(out/'runner-status.json').write_text('{"exit_code":7}')
  if fault=='missing':(out/'stdout.log').unlink()
  with pytest.raises((ValueError,OSError)):s.verify(tmp_path,r,step,'exact')
+
+
+@pytest.mark.parametrize("fault", ["none","different_job","existing_output","different_step"])
+def test_disk_preflight_recovery_requires_exact_unstarted_job(tmp_path,monkeypatch,fault):
+    from movie_factory import storage545
+    monkeypatch.setattr(storage545,"ROOT",tmp_path)
+    monkeypatch.setattr(storage545,"guard",lambda _:{"volume_uuid":"mounted-test-uuid"})
+    (tmp_path/"base.blend").write_bytes(b"native")
+    recipe={"operation":"nihang_patch"}
+    (tmp_path/"recipe.json").write_text(json.dumps(recipe))
+    bind=lambda name:{"path":name,"sha256":pk.file_hash(tmp_path/name)}
+    dest=tmp_path/".runtime/factory-native/preflight"
+    job=dict(mode="nihang_patch",parent_native=str(tmp_path/"base.blend"),output_dir=str(dest),seed=332,
+             profile=dict(name="inspect332",width=64,height=64,samples=1,device="CPU",shots=[]),recipe=recipe,repository_root=str(tmp_path))
+    run=dict(id="preflight",status="FAILED",step="build",handler_digest="current",parent=bind("base.blend"),job_digest=pk.digest(job),
+             error="CalledProcessError: Command '['/usr/sbin/diskutil', 'info', '-plist', '/Volumes/MovieFactorySSD']' returned non-zero exit status 1.")
+    step={"native_recipe":bind("recipe.json"),"id":"build"}
+    if fault=="different_job":run["job_digest"]="stale"
+    if fault=="existing_output":dest.mkdir(parents=True)
+    if fault=="different_step":step["id"]="render"
+    if fault=="none":
+        result=s.verify(tmp_path,run,step,"current")
+        assert result["volume_uuid"]=="mounted-test-uuid"
+        assert result["job_digest"]==pk.digest(job)
+    else:
+        with pytest.raises(ValueError,match="NOT_VERIFIED"):
+            s.verify(tmp_path,run,step,"current")

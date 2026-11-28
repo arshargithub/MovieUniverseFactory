@@ -327,6 +327,13 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
         need(op['class']=='target' and set(op['requires']) <= {'transport'} and op['produces']==['transport'], 'TAIL426_TARGET_NOT_ART_PROOF')
     elif 'mounted_horse_cache376' in kinds:
         need(op['class'] == 'cache' and 'pose_form' in op['requires'], 'ACTUAL_CACHE_REQUIRES_POSE_PROOF')
+    elif kinds in ({'sikh_rider_dressed_head'},{'sikh_rider_surface_loft'}):
+        need(state['task'] == 'sikh552-rider-face-turban' and op['class']=='target'
+             and not op['requires'] and op['produces']==['transport'] and state['brief']['work_unit']['id']=='rider_dressed_proof',
+             'SIKH_RIDER_DRESS_DIAGNOSTIC_ONLY')
+    elif kinds == {'sikh_rider_facebuilder_fit'}:
+        need(state['task'] == 'sikh552-rider-face-turban' and op['class'] == 'target'
+             and not op['requires'] and op['produces'] == ['transport'], 'SIKH_RIDER_FIT_IS_SOURCE_ONLY')
     elif kinds - {'bone_pose', 'bone_location', 'bone_scale', 'mesh'}:
         need(op['class'] in {'fit', 'binding', 'integration'} and 'target_form' in op['requires'],
              'CUSTOM_AUTHORING_REQUIRES_TARGET_PROOF')

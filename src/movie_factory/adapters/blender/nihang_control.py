@@ -55,7 +55,17 @@ def coverage424_module(view='shot424_leader'):
     module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module
 
 
+def rider_module():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("mf_sikh_rider_head",Path(__file__).with_name("sikh_rider_head.py"))
+    module=importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
 def validate(recipe):
+    if isinstance(recipe,dict) and recipe.get("view") == "sikh_rider_head_study":
+        return rider_module().validate_view(recipe)
     if not isinstance(recipe,dict) or not isinstance(recipe.get('view',''),str):raise ValueError('NIHANG_VIEW_TYPE')
     module424=coverage424_module();module425=coverage424_module('shot425_leader');COVERAGE424=module424.VIEWS|module425.VIEWS
     def frame_allowed(v,f):return coverage424_module(v).frame_allowed(v,f)
@@ -796,6 +806,9 @@ def snapshot_frame463(recipe, loaded_frame, prepared_end=None):
 
 
 def run(out, job):
+    if job.get("recipe",{}).get("view") == "sikh_rider_head_study":
+        from types import SimpleNamespace
+        return rider_module().study(out,job,SimpleNamespace(script_diagnostics=script_diagnostics,dependencies=dependencies))
     import bpy
     recipe = validate(job['recipe'])
     parent = Path(job['parent_native']).resolve(strict=True)

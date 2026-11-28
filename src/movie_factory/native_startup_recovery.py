@@ -57,6 +57,28 @@ def verify(root, run, step, handler_digest):
         if not v:raise ValueError('NOT_VERIFIED_NATIVE_STARTUP_FAILURE')
     need(run.get('status')=='FAILED' and run.get('handler_digest')==handler_digest)
     out='.runtime/factory-native/'+run['id']
+    # Disk Arbitration may be denied to a sandboxed caller before the runner
+    # even creates its output directory. Verify the exact preflight, original
+    # canonical job, unchanged recipe and the live volume before retrying.
+    from . import storage545
+    disk_error = "CalledProcessError: Command '['/usr/sbin/diskutil', 'info', '-plist', '/Volumes/MovieFactorySSD']' returned non-zero exit status 1."
+    if run.get('error') == disk_error:
+        from pathlib import Path
+        from re import fullmatch
+        need(root == storage545.ROOT and fullmatch(r'[a-zA-Z0-9_-]{1,96}',run['id']))
+        dest = root / out
+        need(not dest.exists() and not dest.is_symlink() and run['step'] == step['id'])
+        rc.binding(root,run['parent'])
+        rc.binding(root,step['native_recipe'])
+        recipe=pk.read_json(root,step['native_recipe']['path'])
+        job=dict(mode='nihang_patch' if recipe['operation']=='nihang_patch' else 'nihang_control',
+                 parent_native=str(rc.path(root,run['parent']['path'])), output_dir=str(dest),seed=332,
+                 profile=dict(name='inspect332',width=64,height=64,samples=1,device='CPU',shots=[]),
+                 recipe=recipe,repository_root=str(root))
+        need(pk.digest(job)==run['job_digest'])
+        live=storage545.guard(root)
+        return dict(prelaunch='diskutil_info_failed_before_output_creation',volume_uuid=live['volume_uuid'],
+                    job_digest=run['job_digest'],parent=run['parent'],recipe=step['native_recipe'])
     names={'runner':out+'/runner-status.json','job':out+'/job.json','stdout':out+'/stdout.log',
            'crash':out+'/.worker_runtime/temp/blender.crash.txt'}
     paths={k:rc.path(root,v) for k,v in names.items()}

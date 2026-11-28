@@ -13,6 +13,14 @@ def vector(value, size, bound):
             all(type(x) in (int, float) and math.isfinite(x) and abs(x) <= bound for x in value))
 
 
+def rider_module(dressed=False,loft=False):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('mf_sikh_rider_head', Path(__file__).with_name('sikh_rider_loft.py' if loft else ('sikh_rider_dress.py' if dressed else 'sikh_rider_head.py')))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
 def validate(recipe):
     if not isinstance(recipe, dict) or set(recipe) != {'operation', 'frame', 'width', 'height', 'samples', 'edits'}:
         raise ValueError('PATCH_FIELDS')
@@ -27,7 +35,13 @@ def validate(recipe):
         name = edit.get('target')
         if not isinstance(name, str) or not name or len(name) > 128 or any(c in name for c in '/\\\n'):
             raise ValueError('PATCH_TARGET')
-        if kind == 'mounted_connection519':
+        if kind == 'sikh_rider_surface_loft':
+            rider_module(loft=True).validate(recipe)
+        elif kind == 'sikh_rider_dressed_head':
+            rider_module(dressed=True).validate(recipe)
+        elif kind == 'sikh_rider_facebuilder_fit':
+            rider_module().validate_fit(recipe)
+        elif kind == 'mounted_connection519':
             import importlib.util
             spec=importlib.util.spec_from_file_location('mf_connection519',Path(__file__).with_name('nihang_connection519.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);m.validate(edit)
         elif kind == 'mounted_grip_fk482':
@@ -601,6 +615,12 @@ def apply(bpy, recipe,diagnostic_dir=None):
 def run(out, job, control):
     import bpy
     recipe = validate(job['recipe'])
+    if recipe['edits'][0]['kind'] == 'sikh_rider_surface_loft':
+        return rider_module(loft=True).build(out,job,control,rider_module())
+    if recipe['edits'][0]['kind'] == 'sikh_rider_dressed_head':
+        return rider_module(dressed=True).build(out,job,control,rider_module())
+    if recipe['edits'][0]['kind'] == 'sikh_rider_facebuilder_fit':
+        return rider_module().fit(out, job, control)
     parent = Path(job['parent_native']).resolve(strict=True)
     root = Path(job['repository_root']).resolve(strict=True)
     if not parent.is_relative_to(root) or parent == (out / 'scene.blend').resolve():
