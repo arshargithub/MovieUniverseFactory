@@ -9,7 +9,7 @@ def extent(path):
     y,x=np.where(mask)
     return dict(pixels=int(len(x)),bounds=[int(x.min()),int(y.min()),int(x.max()),int(y.max())] if len(x) else None)
 
-def review_plate(folder,image_for):
+def review_plate(folder,image_for,registered=False):
     from PIL import ImageDraw,ImageFont
     low=Image.open(image_for('low-frontal-worn')).convert('RGB')
     marked=Image.open(image_for('pinna-worn-worst')).convert('RGB');assert low.size==marked.size==(768,768)
@@ -30,5 +30,14 @@ def review_plate(folder,image_for):
             cx=min(704,max(64,x));cy=(y0+y1)//2
             small=low.crop((cx-42,cy-34,cx+42,cy+34))
             large.paste(small,(i*150+5,729))
-        d.text((310,751),'Crops from the ordinary low-front render at native pixel scale',font=font,fill='white')
+        label='Crops from the ordinary oblique render at native pixel scale' if registered else 'Crops from the ordinary low-front render at native pixel scale'
+        d.text((310,751),label,font=font,fill='white')
+    if registered:
+        # Annotate the figures at pixel scale. The annotation must hold for
+        # positive and negative exposure results, with no inferred verdict.
+        d.text((8,714),'Pink marks the same ear-region skin in all four controls.',font=font,fill='white')
+        if region:
+            d.text((310,776),'Registered ear ID and ordinary render share the camera at upper left.',font=font,fill='white')
+        else:
+            d.text((8,753),'The ordinary render at upper left shares the camera of the first two controls.',font=font,fill='white')
     dest=folder/'worn-and-ear-controls.jpg';large.save(dest,quality=94);return dest

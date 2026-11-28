@@ -83,6 +83,15 @@ def cutaway(bpy,crown,head):
     values=np.empty(len(xyz),'i');mesh.polygons.foreach_get('material_index',values)
     values[(positions<cut)&aperture]=hidden;values[marked]=traced
     mesh.polygons.foreach_set('material_index',values);mesh.update()
+    facing=bpy.data.objects.get('Crown lining | fitted lower selvage')
+    if facing:
+        lining=facing.data
+        lining.materials.append(ghost)
+        xyz=np.array([poly.center[:] for poly in lining.polygons]);u,v=framecoords(xyz)
+        visible=(((u-384)/79)**2+((v-288)/119)**2<1)&(xyz[:,0]<-.42)
+        lining.polygons.foreach_set('material_index',visible.astype('i'))
+        facing.visible_shadow=False;lining.update()
+
 
 def pinna_id(bpy,head):
     mesh=head.data;xyz=np.array([p.center[:] for p in mesh.polygons]);u,v=framecoords(xyz)

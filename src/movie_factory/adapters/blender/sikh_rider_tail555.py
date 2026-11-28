@@ -154,10 +154,12 @@ def fit(bpy,head,crown,root,parent,h,phase,sibling):
     gaps=[float(form.find_nearest(Vector(p))[3]) for p in loose[25:68].reshape(-1,3)]
     fixed=sum((a<COUNT)!=(b<COUNT) for a,b in [tuple(e.vertices) for e in mesh.edges])
     if fixed!=11 or not np.array_equal(coordinates(key)[:COUNT],base[:COUNT]):raise ValueError('RIDER_COTTON_CROWN_CHANGED')
+    hem=sibling('sikh_rider_rim555').turned_hem(bpy,crown,head)
+    bpy.context.view_layer.update()
     visibility=sibling('sikh_rider_seam555').visibility(bpy,head,crown)
     worst=max(visibility['worn_exposed'],key=lambda k:(visibility['worn_exposed'][k],visibility['crown_only'][k]))
     az,el=map(int,worst.split('/'));crown['pinna_worst_az']=az;crown['pinna_worst_el']=el
-    return dict(unchanged_actor_pinna=True,wear_visibility=visibility,root_port=port,root_positions=loose[0].tolist(),fitting_form=dict(vertices=[v.co[:] for v in stand.data.vertices],faces=[list(p.vertices) for p in stand.data.polygons]),facial_surface=hair.round(5).tolist(),released_tip=loose[-1].mean(0).tolist(),shared_attachment_edges=fixed,
+    return dict(temple_hem=hem,unchanged_actor_pinna=True,wear_visibility=visibility,root_port=port,root_positions=loose[0].tolist(),fitting_form=dict(vertices=[v.co[:] for v in stand.data.vertices],faces=[list(p.vertices) for p in stand.data.polygons]),facial_surface=hair.round(5).tolist(),released_tip=loose[-1].mean(0).tolist(),shared_attachment_edges=fixed,
         central_length=float(np.linalg.norm(np.diff(loose[:,5,:],axis=0),axis=1).sum()),
         mid_breadth=float(np.linalg.norm(np.diff(loose[39],axis=0),axis=1).sum()),released_collisions=intersect,shoulder_gap_min=float(min(gaps)),
         shoulder_gap_p10=float(np.quantile(gaps,.10)),cleared_beard=BEARD)
