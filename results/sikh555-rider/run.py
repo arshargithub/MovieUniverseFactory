@@ -44,7 +44,10 @@ def stages(*args):
             'Check the face and the full headwrap at the wearing angles. The local cutaway identifies the real connection and the ear as a landmark. '
             'The standalone bareheaded portrait is outside this wardrobe unit. A change to the face or an anatomical defect observable in the worn costume remains in scope.')
         names={'dress','shoulder-released','root-cutaway','shoulder-rear','reveal','rear','full-ear-drape','full-ear-inspection'}
-        names.update(rh.CHECK_VIEWS[f][0] for f in (349,350,351,352,353) if f in extras)
+        names.update(rh.CHECK_VIEWS[f][0] for f in (349,350,351,352,353,360,361,362,363) if f in extras)
+        if 366 in extras:
+            names.add('released-weave')
+            b['intent']+=' Inspect the woven surface both over the shoulder and through a close camera. The indigo material must still belong to the same headwrap.'
         strat=plan['STRATEGIZING'];strat['steps']=[s for s in strat['steps'] if s['id'] in names]
         contract=b['production_contract397']
         contract['operations']=[r for r in contract['operations'] if r['id'] in names]
@@ -53,6 +56,39 @@ def stages(*args):
         fids=[load(s['native_recipe']['path'])['frame'] for s in strat['steps'] if s['id']!='dress']
         b['work_unit']['appearance_proof']['poses']=fids
         b['quality511']['evidence_conditions'][CRIT]['source']=[dict(subject='Released cotton and its right ear attachment',frame=f,view=rh.VIEW,engine='CYCLES',width=768,height=768,samples=16) for f in fids]
+        b['expert_plan']['challenge']['plan_digest']=ep.plan_digest(b)
+        if ns.slug=='innercourse':
+            priority=['dress','pinna-worn-worst','pinna-bare-control','low-frontal-worn','root-cutaway']
+            strat['steps'].sort(key=lambda step:priority.index(step['id']) if step['id'] in priority else 99)
+        if 366 in extras:
+            priority=['dress','released-weave','shoulder-released']
+            strat['steps'].sort(key=lambda step:priority.index(step['id']) if step['id'] in priority else 99)
+    if unit['name']=='cover':
+        names=['dress','face-frontal','ear-covered','ear-cutaway','shoulder-covered','shoulder-released','covered','reveal','released-tail','covered-tail','rear']
+        if {330,364,365}<=set(extras):
+            names[1:1]=['ear-terminal','ear-bare','cotton-macro','profile']
+        strat=plan['STRATEGIZING'];strat['steps']=sorted([s for s in strat['steps'] if s['id'] in names],key=lambda s:names.index(s['id']))
+        assert {s['id'] for s in strat['steps']}==set(names)
+        b['production_contract397']['operations']=[op for op in b['production_contract397']['operations'] if op['id'] in names]
+        table=b['output_review485']['evidence_steps'];b['output_review485']['evidence_steps']={k:v for k,v in table.items() if k in names}
+        fs=[load(s['native_recipe']['path'])['frame'] for s in strat['steps'] if s['id']!='dress']
+        b['work_unit']['appearance_proof']['poses']=fs
+        entities=['Sikh rider head','facial groom','released turban end','crown skin','covered turban end']
+        b['quality511']['regions']=[dict(id=k,mode='mutable' if k==entities[-1] else 'frozen',entities=[k],criteria=[CRIT],selectors={k:[k]}) for k in entities]
+        b['quality511']['dependencies']=[[entities[-1],k] for k in entities[:-1]]
+        b['quality511']['evidence_conditions'][CRIT]['source']=[dict(subject='Rider in both static cotton fits, including the opposite ear',frame=f,view=rh.VIEW,engine='CYCLES',width=768,height=768,samples=16) for f in fs]
+        b['intent']=('Dress the same rider using the material in the cleared shoulder drape. Carry the free end over his lower face and tuck its corner above his left ear. '
+                     'Check both wearing states, eye clearance, any hair breaking through, the actual tuck and the cotton grain. Evaluate static wearing only.')
+        b['work_unit']['allowed_domains']=['covered configuration of the existing cotton panel']
+        b['learning_transfer517']['derivations'][0].update(influence_regions=['nose bridge and eyes','both cheek edges','lower beard','far ear','crown wraps','shoulder drape'],
+            observable_target=unit['target'],mechanism='Compare both native endpoints. Measure matched warp and weft, inspect the full face and reveal the tucked corner behind the far crown.',
+            failure_probe='A narrow mask leaves the jaw uncovered, a hovering end fails the tuck, or a stretched independent strip impersonates the same free end.')
+        model_ref=bind('.runtime/art-direction/series01-sikh256/references/IMG_0260.jpeg')
+        b['source_bindings'][model_ref['path']]=model_ref
+        if 364 in extras:
+            groom_ref=bind(D5/'lobuleoutline-76-review'/'profile.jpg')
+            b['source_bindings'][groom_ref['path']]=groom_ref
+            b['intent']+=' Compare the exposed groom in true profile with the face study and the original art. Look for a broad dark fall under the chin, natural waves and restrained projection. Establish the tuck location relative to the actual ear and compare the same yarn lengths in both fits.'
         b['expert_plan']['challenge']['plan_digest']=ep.plan_digest(b)
     return plan
 articulate.stages_for=stages;articulate.A=D5/'director.txt'
@@ -69,7 +105,7 @@ def save_observation(name,value):
         hits=crossings(p)[0]
         if any(proof['released_collisions'].values()) or len(hits):
             raise SystemExit('Visible trial retained. Cloth intersections require correction.')
-    if ns.inspect_after and name.endswith('-'+ns.inspect_after+'-run.json') and value['status']=='RETURNED':
+    if ns.inspect_after and value.get('step')==ns.inspect_after and name.endswith('-run.json') and value['status']=='RETURNED':
         print('Registered inspection frame is ready.',flush=True)
         raise SystemExit(0)
     return result

@@ -46,3 +46,24 @@ def matched_profiles(folder,frame,bind):
     detail=panels('profile-pair',[(ordinary,'Unaltered right profile',xy),(aperture,'Inspection opening at identical pixels',xy),(frame('root-cutaway'),'Close inspection of interior construction',(165,88,636,559))],430)
     rear=panels('back-and-shared-edge',[(frame('shoulder-rear'),'Wearing | rear shoulder',None),(frame('rear'),'Wearing | rear crown',None),(aperture,'Inspection | rear exit and full fall',None)],465)
     return wide,detail,rear
+
+
+def layer_comparison(folder,frame):
+    """Inspect both temple margins with one native camera, pose, scale and light."""
+    cols=3;size=474;crop=(180,240,595,528)
+    cards=[('low-frontal-worn','As worn'),('temple-without-cotton','Same pose | cotton removed'),
+           ('temple-without-groom','Same pose | hair removed'),('pinna-worn-worst','As worn | ear-region tracer'),
+           ('pinna-bare-control','Bare | same ear-region tracer'),('reveal','As worn | ordinary reveal angle')]
+    image=Image.new('RGB',(cols*size,2*(size+35)+38),'#20252d');draw=ImageDraw.Draw(image)
+    font=ImageFont.truetype('/System/Library/Fonts/Helvetica.ttc',17)
+    for i,(name,caption) in enumerate(cards):
+        elem=Image.open(frame(name)).convert('RGB')
+        if name!='reveal':
+            elem=elem.crop(crop)
+            elem=elem.resize((size,round(elem.height*size/elem.width)),Image.Resampling.LANCZOS)
+        else:elem.thumbnail((size,size),Image.Resampling.LANCZOS)
+        ox=(i%cols)*size;oy=(i//cols)*(size+35)
+        image.paste(elem,(ox,oy+(size-elem.height)//2))
+        draw.text((ox+7,oy+size+5),caption,font=font,fill='white')
+    draw.text((8,2*(size+35)+7),'Pink marks the sampled ear skin. The clothed and bare cameras use the same marker and projection.',font=font,fill='white')
+    f=folder/'temple-and-cheek-layers.jpg';image.save(f,quality=96);return f

@@ -53,15 +53,36 @@ def prepare(slug,cycle,unit):
                 shoulder(folder,image_for,board,mesh_window='wear_visibility' in load(Path(native['path']).parent/'patch-evidence.json'))
                 views['portrait']=bind(folder/'worn-and-origin.jpg')
                 views['ear']=bind(folder/'revealing-origin.jpg')
-    else:raise ValueError('Production of this unit requires a separate template for its actual views.')
+    elif unit['name']=='cover':
+        views={
+            'portrait':sheet('fits-and-tuck',[('shoulder-released','Released on the shoulder'),('shoulder-covered','Raised over the lower face'),('ear-cutaway','Inspection opening at the far ear'),('rear','Released | rear crown')],2,470),
+            'close':sheet('covered-and-revealed',[('reveal','Released | reveal light'),('covered','Covered | left three-quarter'),('face-frontal','Covered | front'),('ear-covered','Worn | left ear')],2,440),
+            'material':sheet('same-cotton',[('released-tail','Released | marked material'),('covered-tail','Covered | same marked material'),('ear-covered','Far ear | as worn'),('ear-cutaway','Same camera | outer fold opened for inspection')],2,460)}
+    else:raise ValueError('Missing review views for the requested unit.')
     if unit['name']=='shoulder' and (OUT/f'{slug}-c{cycle}-low-frontal-worn-run.json').is_file():
         from pinna_probe import review_plate
-        views['exposed']=bind(review_plate(folder,image_for))
+        views['exposed']=bind(review_plate(folder,image_for,registered=cycle>=79))
+        if (OUT/f'{slug}-c{cycle}-temple-bare-ids-run.json').exists():
+            from inspection_plate import layer_comparison
+            views['exposed']=bind(layer_comparison(folder,image_for))
     if unit['name']=='shoulder' and (OUT/f'{slug}-c{cycle}-full-ear-inspection-run.json').exists() and cycle>67:
         from inspection_plate import matched_profiles
         views['portrait'],views['ear'],views['rear']=matched_profiles(folder,image_for,bind)
+        if (OUT/f'{slug}-c{cycle}-released-weave-run.json').is_file():
+            views['rear']=sheet('rear-and-weave',[('shoulder-rear','Released | rear shoulder'),('rear','Rear crown'),('shoulder-released','Released | full fall'),('released-weave','Released cloth | yarn-scale detail')],2,425)
     native_proof=load(Path(native['path']).parent/'patch-evidence.json')
     references=load(Path('results/sikh553-rider-beard/retained-cheek/independent-input.json'))['references']
+    if unit['name']=='cover':
+        references=[references[0],references[1],dict(id='face-cover',image=bind('.runtime/art-direction/series01-sikh256/references/IMG_0260.jpeg'),role='Director-supplied visual direction for the lower-face wrapping and eye opening on the exposed-to-covered rider.',limits='Not the facial likeness, fabric colour or an engineering diagram of the tucked corner.')]
+        if (OUT/f'{slug}-c{cycle}-ear-terminal-run.json').is_file():
+            from covered_proof import tuck_plate, fabric_plate
+            views['ear']=bind(tuck_plate(folder,image_for,native_proof))
+            views['material']=bind(fabric_plate(folder,image_for,native_proof))
+            if (OUT/f'{slug}-c{cycle}-profile-run.json').is_file():
+                views['close']=sheet('groom-and-face-cover',[('reveal','Released | reveal light'),('profile','Released | true profile'),('face-frontal','Covered | front'),('covered','Covered | three-quarter')],2,460)
+            references.append(dict(id='native-groom-baseline',image=bind(D5/'lobuleoutline-76-review/profile.jpg'),
+                role='Exposed groom in profile and front before wardrobe fitting. Judge the original painted likeness together with the Director’s later request to reduce busy, outward-projecting facial hair. Check the moustache roots, beard breadth, waves and chin in the filmed views.',
+                limits='A control for comparing the exposed groom. It cannot verify the wardrobe fit or excuse any visible defect.'))
     if unit['name']=='shoulder' and 'pinna_fit' in native_proof:
         references[2]=dict(id='pinna-form',image=bind(D5/'actor-ear-reference.png'),role='Crop of the actor’s original approved oblique face-fit input. Use its ear anatomy, concha and folds when inspecting the deliberately exposed ear.',limits='Does not define identity, dye, turban silhouette or the facial groom.')
     if unit['name']=='shoulder' and 'wear_visibility' in native_proof:
@@ -76,6 +97,37 @@ def prepare(slug,cycle,unit):
         domain=unit['target'],references=references,criteria=[CRIT],views=[dict(id=k,role='intended' if k=='portrait' else 'revealing',cells=[CRIT+':source'],image=b) for k,b in views.items()])
     write_once(folder/'independent-input.json',q)
     controls={k:native_proof[k] for k in ('beard_profiles','shared_attachment_edges','central_length','mid_breadth','released_collisions','shoulder_gap_min','shoulder_gap_p10','cleared_beard','material_edge_ratio','covered_collisions','covered_clearance') if k in native_proof}
+    if unit['name']=='cover':
+        import numpy as np
+        from material_fit import cloth_metric
+        from panel_checks import crossings
+        before=load(load(OUT/f'{slug}-c{cycle}-dress-run.json')['parent']['path'].replace('scene.blend','patch-evidence.json'))
+        poses=native_proof['cloth_controls']
+        assert poses['Uncovered']==before['cloth_controls']['Uncovered']
+        p,q=[np.asarray(poses[k]).reshape(78,11,3) for k in ('Uncovered','Cover tucked above left ear')]
+        metric=cloth_metric(p,q);controls['material_metric']=metric
+        assert metric['yarn_ratio'][0]>.992 and metric['yarn_ratio'][1]<1.005
+        assert .95<metric['area_ratio']<1.05 and not len(crossings(q)[0])
+        assert not any(native_proof['covered_collisions'].values()) and native_proof['central_hair_clearance']>.012
+        assert len(native_proof['terminal'])>=4 and native_proof['tuck_depth_min']>.008
+        if 'outer_wrap_crossing_rows' in native_proof:
+            controls['outer_wrap_crossing_rows']=native_proof['outer_wrap_crossing_rows']
+            assert not controls['outer_wrap_crossing_rows']
+        if 'groom_readback' in native_proof:
+            controls['groom_readback']=native_proof['groom_readback']
+            assert controls['groom_readback']['parent']==controls['groom_readback']['covered']
+        if (OUT/f'{slug}-c{cycle}-ear-terminal-run.json').exists() and (OUT/f'{slug}-c{cycle}-profile-run.json').exists():
+            from covered_proof import terminal_landmark
+            old_ear=load(OUT/'earwitness-c92-ear-bare-run.json')['artifacts']['frame']
+            patch=(342,274,445,336)
+            def pixels(path):
+                with Image.open(path) as source_image:return np.asarray(source_image.convert('RGB').crop(patch),float)
+            ear_delta=float(np.abs(pixels(old_ear['path'])-pixels(image_for('ear-bare'))).mean())
+            assert ear_delta<1.5,'Bare-ear reference camera or anatomical landmark changed'
+            landmark=terminal_landmark(image_for,native_proof)
+            controls['above_left_helix']=dict(**landmark,reference=old_ear,landmark_mean_difference=ear_delta)
+            assert landmark['minimum_gap_px']>=10,'The marked terminal patch must clear the top of the actual ear'
+        controls['terminal']=native_proof['terminal'];controls['covered_clearance']=native_proof['central_hair_clearance']
     if unit['name']=='shoulder':
         from panel_checks import crossings
         import numpy as np

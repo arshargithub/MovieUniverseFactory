@@ -105,3 +105,26 @@ def pinna_id(bpy,head):
     tree.links.new(diffuse.outputs[0],mix.inputs[1]);tree.links.new(em.outputs[0],mix.inputs[2]);tree.links.new(mix.outputs[0],out.inputs[0])
     mesh.materials.append(mat);vals=np.empty(len(mesh.polygons),'i');mesh.polygons.foreach_get('material_index',vals)
     vals[sel]=len(mesh.materials)-1;mesh.polygons.foreach_set('material_index',vals);mesh.update()
+
+
+def face_regions(bpy, head, crown):
+    """Render unshaded material ownership in the worn camera, including the entire ear neighbourhood."""
+    def label(name, rgb):
+        mat=bpy.data.materials.new('Inspection | '+name);mat.use_nodes=True
+        tree=mat.node_tree;tree.nodes.clear()
+        out=tree.nodes.new('ShaderNodeOutputMaterial');colour=tree.nodes.new('ShaderNodeEmission')
+        colour.inputs['Color'].default_value=(*rgb, 1);tree.links.new(colour.outputs[0],out.inputs[0])
+        return mat
+    skin=label('facial skin',(.02,.80,.66));ears=label('whole ear and surrounding skin',(.94,.012,.59))
+    hair=label('visible hair',(.42,.15,.015));cloth=label('cloth',(.035,.12,.47))
+    mesh=head.data;mesh.materials.clear();mesh.materials.append(skin);mesh.materials.append(ears)
+    x,y,z=np.asarray([p.center[:] for p in mesh.polygons]).T
+    # Conservative region encloses the whole pinna and adjacent scalp. The
+    # bare positive view documents its actual boundary on this character.
+    zone=(abs(x)>.45)&(y>-.39)&(y<.52)&(z>-.77)&(z<.74)
+    mesh.polygons.foreach_set('material_index',zone.astype('i'));mesh.update()
+    for ob in bpy.context.scene.objects:
+        if ob==crown or ob.name.startswith(('Forehead undercloth','Crown lining')):material=cloth
+        elif ob.name.startswith(('Beard |','Moustache |')):material=hair
+        else:continue
+        for slot in ob.material_slots:slot.material=material

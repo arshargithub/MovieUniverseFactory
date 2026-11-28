@@ -25,6 +25,9 @@ CHECK_VIEWS={316:("skin-only",28),317:("crown-only",0),318:("hair-only",0),319:(
 CHECK_VIEWS.update({336:("shoulder-released",-34),337:("shoulder-covered",-34),338:("shoulder-rear",-141),339:("raised-quarter",-34),340:("raised-half",-34),341:("raised-three-quarter",-34),342:("shoulder-profile",-77),343:("face-frontal",0),344:("root-detail",-107),345:("root-cutaway",-107),346:("root-anatomy",-107),347:("full-ear-drape",-107),348:("full-ear-inspection",-107),349:("pinna-worn-worst",0),350:("pinna-bare-control",0),351:("pinna-worn-side",-107),352:("pinna-worn-reveal",32),353:("low-frontal-worn",0)})
 
 CHECK_VIEWS.update({354:('sideburn-under-wrap',-107),355:('sideburn-exposed',-107),356:('sideburn-worn',-107),357:('auricle-clay',-107),358:('auricle-albedo',-107),359:('auricle-original-clay',-107)})
+CHECK_VIEWS.update({364:('ear-terminal',87),365:('cotton-macro',-18)})
+CHECK_VIEWS[366]=('released-weave',-22)
+CHECK_VIEWS.update({360:('temple-without-cotton',0),361:('temple-without-groom',0),362:('temple-material-ids',0),363:('temple-bare-ids',0)})
 
 def validate_fit(recipe):
     if recipe != dict(operation="nihang_patch",frame=310,edits=[EDIT],**PROFILE):
@@ -208,6 +211,19 @@ def study(out,job,control):
         crown=bpy.data.objects["Pagg | continuous wrapped cloth and tucked end"]
         beard=bpy.data.objects["Beard | cheek, jaw and moustache growth"]
         if q["frame"]==353:azimuth=radians(float(crown['pinna_worst_az']))
+        if 360<=q['frame']<=363:
+            azimuth=radians(float(crown['pinna_worst_az']))
+            for ob in bpy.context.scene.objects:
+                if q['frame'] in (360,363) and (ob==crown or ob.name.startswith(('Forehead undercloth','Crown lining'))):
+                    ob.hide_render=True
+                if q['frame'] in (361,363) and ob.name.startswith(('Beard |','Moustache |')):
+                    ob.hide_render=True
+            if q['frame'] in (362,363):
+                import importlib.util
+                file=Path(__file__).with_name('sikh_rider_seam555.py')
+                spec=importlib.util.spec_from_file_location('face_regions',file)
+                mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
+                mod.face_regions(bpy,head,crown)
         if q["frame"] in (349,350,351,352):
             import importlib.util
             file=Path(__file__).with_name('sikh_rider_seam555.py')
@@ -246,17 +262,17 @@ def study(out,job,control):
         if q["frame"] in (316,317,318):
             beard.hide_render=q["frame"]!=318
             crown.hide_render=q["frame"]!=317
-        if q["frame"] in (328,329,330):
+        if q["frame"] in (328,329,330,364):
             center=Vector((.83,.00,.10))
             height=2.1
-            if q["frame"]==329:
+            if q["frame"]==329 and not crown.get('fit_face555'):
                 ghost=bpy.data.materials.new("Inspection - expose crown interior");ghost.use_nodes=True
                 nt=ghost.node_tree;nt.nodes.clear();bs=nt.nodes.new("ShaderNodeBsdfTransparent");dst=nt.nodes.new("ShaderNodeOutputMaterial");nt.links.new(bs.outputs[0],dst.inputs[0])
                 crown.data.materials[0]=ghost
             if q["frame"]==330:
                 crown.hide_render=True;beard.hide_render=True
                 for o in bpy.context.scene.objects:
-                    if o.name.startswith(("Beard |","Moustache |")):o.hide_render=True
+                    if o.name.startswith(("Beard |","Moustache |","Crown lining","Forehead undercloth")):o.hide_render=True
         if q["frame"] in (344,345,346,347,348):
             center=Vector((-.83,.055,-.19));height=2.15
             if q["frame"] in (347,348):center=Vector((-.10,0,-1.26));height=6.98
@@ -275,8 +291,19 @@ def study(out,job,control):
             cloth.eval_time=crown["cover_time"]*travel.get(f,0)
             if 336<=f<=342:
                 center=Vector((-.10,0,-.52));height=5.26
-        elif q["frame"] in (319,328,329,335):
+        elif q["frame"] in (319,328,329,335) or (crown.get('fit_face555') and q['frame'] in (337,343,364,365)):
             crown.data.shape_keys.key_blocks["Cover tucked above left ear"].value=1.
+        if crown.get('fit_face555') and q['frame'] in (329,334,335,364):
+            import importlib.util
+            file=Path(__file__).with_name('sikh_rider_cover555.py')
+            spec=importlib.util.spec_from_file_location('covered_inspection',file)
+            mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod);mod.inspection(bpy,crown,q['frame'])
+            if q['frame'] in (334,335):
+                center=Vector((-.1,0,-1.26));height=6.98;azimuth=radians(-34)
+        if q['frame']==365:
+            center=Vector((-.41,-1.12,-.35));height=.19
+        if q['frame']==366:
+            center=Vector((-.72,-.57,-2.10));height=.22
         if q["frame"] in (320,321,322,325,326,327):
             keys=head.data.shape_keys.key_blocks
             lookup={k.name.lower():k for k in keys}
@@ -308,7 +335,7 @@ def study(out,job,control):
     camera=bpy.data.objects.new("Head study camera",cam)
     s.collection.objects.link(camera)
     camera.location=center+height*Vector((3*sin(azimuth),-3*cos(azimuth),0.89 if q["frame"]==324 else .05))
-    if q["frame"] in (349,350,353):
+    if q["frame"] in (349,350,353,360,361,362,363):
         from math import tan
         camera.location.z=center.z+height*3*tan(radians(float(crown['pinna_worst_el'])))
     aim(camera)

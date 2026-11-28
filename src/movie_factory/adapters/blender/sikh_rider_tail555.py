@@ -31,6 +31,22 @@ def weave(bpy,mesh,cotton,root,h):
     tree.links.new(dye.outputs['Color'],shader.inputs['Base Color'])
     yarn=tree.nodes.new('ShaderNodeBump');yarn.inputs['Distance'].default_value=.014;yarn.inputs['Strength'].default_value=.24
     tree.links.new(dye.outputs['Color'],yarn.inputs['Height']);tree.links.new(yarn.outputs[0],shader.inputs['Normal'])
+    interlace=root/'results/sikh555-rider/fine-cotton-yarn.png'
+    h.checked(interlace,'96f61682ef563db258cf564e8590e259c5ab166b271968b77ea832e19fcf7f9a')
+    uv=tree.nodes.new('ShaderNodeTexCoord')
+    repeat=tree.nodes.new('ShaderNodeVectorMath');repeat.operation='MULTIPLY'
+    repeat.inputs[1].default_value=(22,56,1);tree.links.new(uv.outputs['UV'],repeat.inputs[0])
+    thread=tree.nodes.new('ShaderNodeTexImage');thread.image=bpy.data.images.load(str(interlace))
+    thread.image.colorspace_settings.name='Non-Color';thread.image.pack()
+    tree.links.new(repeat.outputs[0],thread.inputs['Vector'])
+    variation=tree.nodes.new('ShaderNodeMath');variation.operation='MULTIPLY_ADD'
+    variation.inputs[1].default_value=.47;variation.inputs[2].default_value=.70
+    tree.links.new(thread.outputs['Color'],variation.inputs[0])
+    tint=tree.nodes.new('ShaderNodeMixRGB');tint.blend_type='MULTIPLY';tint.inputs[0].default_value=1.
+    tree.links.new(dye.outputs['Color'],tint.inputs[1]);tree.links.new(variation.outputs[0],tint.inputs[2])
+    tree.links.new(tint.outputs[0],shader.inputs['Base Color'])
+    yarn.inputs['Distance'].default_value=.0010;yarn.inputs['Strength'].default_value=.44
+    tree.links.new(thread.outputs['Color'],yarn.inputs['Height'])
     for i,poly in enumerate(list(mesh.polygons)[174*320:]):
         j,k=divmod(i,10);poly.material_index=len(mesh.materials)-1;poly.use_smooth=True
         uv=mesh.uv_layers.active.data
@@ -116,6 +132,8 @@ def rear_seam(bpy,crown,loose):
     return behind.astype('f'),port.tolist()
 
 def fit(bpy,head,crown,root,parent,h,phase,sibling):
+    if phase=='garment_drape_finish':
+        return sibling('sikh_rider_cover555').fit(bpy,head,crown,root,parent,h,sibling)
     cotton=sibling('sikh_rider_cotton554')
     if phase not in ('cotton_material_path','dressed_endpoint_review'):raise ValueError('RIDER_COTTON_PHASE')
     h.checked(parent,BEARD)

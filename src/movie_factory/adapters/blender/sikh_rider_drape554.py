@@ -34,7 +34,8 @@ def build(out,root,parent,control,h,phase):
     objects=[o for o in bpy.context.scene.objects if (o==head or o.name.startswith(('Beard |','Moustache |'))) and not o.hide_render]
     safe=hair.clearance(bpy,crown,objects,Vector,BVHTree,np)
     old=json.loads((parent.parent/'patch-evidence.json').read_text())
-    info.update({k:old[k] for k in ('terminal','section','probe','plane_y')})
+    for k in ('terminal','section','probe','plane_y'):
+        info.setdefault(k,old[k])
     slices={}
     for key in crown.data.shape_keys.key_blocks:
         if key.name in ('Uncovered','Cover tucked above left ear'):
