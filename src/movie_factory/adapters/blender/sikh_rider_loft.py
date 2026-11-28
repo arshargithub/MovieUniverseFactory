@@ -23,10 +23,12 @@ FILES={
     "beard-loft.npy":"de6aed7b337255522ba217e2c31c1bb54644a138150847a85671163bcb7d5ef8",
 }
 GROOM_PHASES = ("rooted_cheek_and_jaw_guides", "irregular_wavy_lower_locks")
+RIDER554_PHASES=("continuous_follicles","tapered_wave_groups","cotton_material_path","dressed_endpoint_review","groom_surface_flow","garment_drape_finish")
+RIDER554_EDITS=tuple(dict(EDIT,phase=phase) for phase in RIDER554_PHASES)
 GROOM_EDITS = tuple(dict(EDIT, phase=phase) for phase in GROOM_PHASES)
 
 def validate(recipe):
-    if recipe not in [dict(operation="nihang_patch",frame=310,width=768,height=768,samples=16,edits=[edit]) for edit in (EDIT,FIT_EDIT,SMOOTH_EDIT,PORTRAIT_EDIT,REVEAL_EDIT,TUCK_EDIT,CLEAR_EDIT,LID_EDIT,SKIN_EDIT,BEARD_EDIT,JAW_EDIT,LOCKS_EDIT,*GROOM_EDITS)]:
+    if recipe not in [dict(operation="nihang_patch",frame=310,width=768,height=768,samples=16,edits=[edit]) for edit in (EDIT,FIT_EDIT,SMOOTH_EDIT,PORTRAIT_EDIT,REVEAL_EDIT,TUCK_EDIT,CLEAR_EDIT,LID_EDIT,SKIN_EDIT,BEARD_EDIT,JAW_EDIT,LOCKS_EDIT,*GROOM_EDITS,*RIDER554_EDITS)]:
         raise ValueError("RIDER_LOFT_RECIPE")
 
 def material(bpy,part,path):
@@ -55,9 +57,9 @@ def build(out,job,control,h):
     validate(job["recipe"]);root=Path(job["repository_root"]).resolve(strict=True);parent=Path(job["parent_native"]).resolve(strict=True)
     handlers={e["phase"]:f for e,f in [(FIT_EDIT,"sikh_rider_articulation.py"),(SMOOTH_EDIT,"sikh_rider_finish.py"),(PORTRAIT_EDIT,"sikh_rider_portrait.py"),(REVEAL_EDIT,"sikh_rider_reveal.py"),(TUCK_EDIT,"sikh_rider_tuck.py"),(CLEAR_EDIT,"sikh_rider_clearance.py"),(LID_EDIT,"sikh_rider_lids.py"),(SKIN_EDIT,"sikh_rider_skinfill.py"),(BEARD_EDIT,"sikh_rider_beard.py"),(JAW_EDIT,"sikh_rider_jaw.py"),(LOCKS_EDIT,"sikh_rider_locks.py")]}
     phase=job["recipe"]["edits"][0]["phase"]
-    if phase in GROOM_PHASES:
+    if phase in (*GROOM_PHASES,*RIDER554_PHASES):
         import importlib.util
-        spec = importlib.util.spec_from_file_location("rider_rooted_groom", Path(__file__).with_name("sikh_rider_rootgroom.py"))
+        spec = importlib.util.spec_from_file_location("rider_rooted_groom", Path(__file__).with_name("sikh_rider_drape554.py" if phase in RIDER554_PHASES else "sikh_rider_rootgroom.py"))
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
         return mod.build(out, root, parent, control, h, phase)

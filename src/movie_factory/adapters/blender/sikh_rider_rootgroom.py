@@ -137,8 +137,9 @@ def clearance(bpy, crown, objects, vector, bvh, np):
                 origin=vector((0,0,z))+d*3
                 for surface in surfaces:
                     hit=surface.ray_cast(origin,-d,5)[0]
-                    if hit is not None:low=min(low,r-hit.dot(d))
-    if low<.012:raise ValueError('GROOM_INSIDE_COVER:'+str(low))
+                    if hit is not None and r-hit.dot(d)<low:
+                        low=r-hit.dot(d);worst=(objects[surfaces.index(surface)].name,j,k,tuple(p),tuple(hit))
+    if low<.012:raise ValueError('GROOM_INSIDE_COVER:'+str((low,worst)))
     return low
 
 

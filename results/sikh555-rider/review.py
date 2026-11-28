@@ -1,0 +1,161 @@
+"""Frozen, independent appearance review for the current unit; no Director handoff."""
+import argparse,sys,tempfile
+from pathlib import Path
+from order import *
+sys.path.insert(0,str(Path('results/sikh553-rider-beard').resolve()))
+from contact import board
+from adjudicate import write_once
+from movie_factory import output_review485 as eyes
+from PIL import Image
+
+def prepare(slug,cycle,unit):
+    folder=D5/f'{slug}-{cycle}-review';folder.mkdir(exist_ok=True)
+    native=load(OUT/f'{slug}-c{cycle}-dress-run.json')['artifacts']['native']
+    def image_for(name):
+        r=load(OUT/f'{slug}-c{cycle}-{name}-run.json')
+        assert r['status']=='RETURNED' and r['parent']==native
+        return Path(r['artifacts']['frame']['path'])
+    def sheet(key,rows,cols,width,crop=None):
+        path=folder/(key+'.jpg');board(path,[(image_for(n),s) for n,s in rows],cols,width,crop)
+        return bind(path)
+    if unit['name']=='beard':
+        portrait=sheet('portrait',[('front','Front'),('reveal','Reveal light'),('left','Right cheek'),('right','Left cheek')],2,370)
+        form=sheet('profile',[('profile','True side silhouette'),('front','Front silhouette')],2,440)
+        roots=sheet('junction',[('left','Right cheek and upper lip'),('right','Left cheek and upper lip')],2,435,(164,286,613,650))
+        views={'portrait':portrait,'profile':form,'junction':roots}
+        if (OUT/f'{slug}-c{cycle}-sideburn-under-wrap-run.json').exists():
+            views['attachment']=sheet('sideburn', [('sideburn-under-wrap','Wrap removed | pinna and sideburn'),('sideburn-worn','Same side | turban worn')],2,430,(261,141,544,424))
+    elif unit['name']=='shoulder':
+        compact=not (OUT/f'{slug}-c{cycle}-shoulder-profile-run.json').is_file()
+        if compact:
+            from inspection_plate import shoulder
+            shoulder(folder,image_for,board,mesh_window='wear_visibility' in load(Path(native['path']).parent/'patch-evidence.json'))
+            views={'portrait':bind(folder/'worn-and-origin.jpg'),'ear':bind(folder/'revealing-origin.jpg'),
+                'rear':sheet('rear',[('shoulder-rear','Full cloth from the rear'),('rear','Turban from behind')],2,470),
+                'exposed':sheet('exposed',[('reveal','Revealed face and facial groom')],1,480)}
+        else:
+            portrait=sheet('drape',[('shoulder-released','Released, right shoulder'),('shoulder-profile','Right side of shoulder')],2,510)
+            back=sheet('rear',[('shoulder-rear','Over the right shoulder'),('rear','True rear, turban exit')],2,480)
+            face=sheet('exposed',[('reveal','Exposed in warm light'),('left','Side of the revealed face')],2,380)
+            views={'portrait':portrait,'rear':back,'exposed':face}
+            if (OUT/f'{slug}-c{cycle}-root-cutaway-run.json').exists():
+                views['ear']=sheet('ear',[('root-detail','Worn | right rear exit'),('root-cutaway','Inspection | crown and sideburn hidden'),('root-anatomy','Inspection | underlying right ear')],3,315)
+                if (Path(native['path']).parent/'patch-evidence.json').is_file() and 'pinna_fit' in load(Path(native['path']).parent/'patch-evidence.json'):
+                    from PIL import ImageDraw
+                    # One registered inspection plate includes the actual dressed view
+                    # and its cutaway detail, alongside the whole released drape.
+                    full=Image.open(folder/'drape.jpg').convert('RGB');detail=Image.open(folder/'ear.jpg').convert('RGB')
+                    combo=Image.new('RGB',(max(full.width,detail.width),full.height+detail.height),(31,37,45))
+                    combo.paste(full,(0,0));combo.paste(detail,(0,full.height))
+                    path=folder/'worn-and-exit.jpg';combo.save(path,quality=94);views['portrait']=bind(path)
+            if (OUT/f'{slug}-c{cycle}-full-ear-inspection-run.json').is_file():
+                from inspection_plate import shoulder
+                shoulder(folder,image_for,board,mesh_window='wear_visibility' in load(Path(native['path']).parent/'patch-evidence.json'))
+                views['portrait']=bind(folder/'worn-and-origin.jpg')
+                views['ear']=bind(folder/'revealing-origin.jpg')
+    else:raise ValueError('Production of this unit requires a separate template for its actual views.')
+    if unit['name']=='shoulder' and (OUT/f'{slug}-c{cycle}-low-frontal-worn-run.json').is_file():
+        from pinna_probe import review_plate
+        views['exposed']=bind(review_plate(folder,image_for))
+    if unit['name']=='shoulder' and (OUT/f'{slug}-c{cycle}-full-ear-inspection-run.json').exists() and cycle>67:
+        from inspection_plate import matched_profiles
+        views['portrait'],views['ear'],views['rear']=matched_profiles(folder,image_for,bind)
+    native_proof=load(Path(native['path']).parent/'patch-evidence.json')
+    references=load(Path('results/sikh553-rider-beard/retained-cheek/independent-input.json'))['references']
+    if unit['name']=='shoulder' and 'pinna_fit' in native_proof:
+        references[2]=dict(id='pinna-form',image=bind(D5/'actor-ear-reference.png'),role='Crop of the actor’s original approved oblique face-fit input. Use its ear anatomy, concha and folds when inspecting the deliberately exposed ear.',limits='Does not define identity, dye, turban silhouette or the facial groom.')
+    if unit['name']=='shoulder' and 'wear_visibility' in native_proof:
+        references[3]=dict(id='original-face',image=bind(G/'fit-oblique.png'),
+            role='The actor’s original oblique facial study includes the ear and supplies facial anatomy. Inspect the visible actor with the turban worn; use the ear as a landmark in the inspection view.',
+            limits='The isolated inspection opening and the warm seam material are diagnostics. Inspect any defect that appears in the actual dressed head.')
+    if unit['name']=='beard':
+        references=[references[0],references[1],references[3]]
+        if 'attachment' in views:
+            references.append(dict(id='actor-ear',image=bind(D5/'actor-ear-reference.png'),role='Direct crop of the approved facial-fit reference showing the helix, inner folds and lobe.',limits='Establishes local ear anatomy. Does not prescribe beard density.'))
+    q=dict(candidate=dict(version=f'{unit["name"]} unit, native {cycle}',artifacts={'native':native,**views}),
+        domain=unit['target'],references=references,criteria=[CRIT],views=[dict(id=k,role='intended' if k=='portrait' else 'revealing',cells=[CRIT+':source'],image=b) for k,b in views.items()])
+    write_once(folder/'independent-input.json',q)
+    controls={k:native_proof[k] for k in ('beard_profiles','shared_attachment_edges','central_length','mid_breadth','released_collisions','shoulder_gap_min','shoulder_gap_p10','cleared_beard','material_edge_ratio','covered_collisions','covered_clearance') if k in native_proof}
+    if unit['name']=='shoulder':
+        from panel_checks import crossings
+        import numpy as np
+        p=np.asarray(native_proof['cloth_controls']['Uncovered']).reshape(78,11,3)
+        a,b=crossings(p)
+        if 'wear_visibility' in native_proof:
+            vis=native_proof['wear_visibility']
+            controls['wear_visibility']=vis
+            assert native_proof['unchanged_actor_pinna'] and max(vis['bare_visible'].values())>12
+            if (OUT/f'{slug}-c{cycle}-pinna-bare-control-run.json').exists():
+                from pinna_probe import extent
+                samples={k:extent(image_for(k)) for k in ('pinna-bare-control','pinna-worn-worst','pinna-worn-side','pinna-worn-reveal')}
+                controls['pinna_camera_ray_test']=samples
+                assert samples['pinna-bare-control']['pixels']>=100, 'Native positive control did not expose the intended ear'
+                if any(row['pixels'] for key,row in samples.items() if key!='pinna-bare-control'):
+                    # There is genuine exposed skin at the low-front angle.
+                    # It must be inspected by both reviewers in the ordinary
+                    # native camera, with the ID result retained beside it.
+                    name='low-frontal-worn';controls['actually_exposed_wearing_view']=bind(image_for(name))
+                    assert (folder/'worn-and-ear-controls.jpg').is_file(), 'Direct worn evidence missing'
+            else:
+                assert max(vis['worn_exposed'].values())==0, 'A camera-ray exposure test is required'
+        controls['released_self_crossings']=len(a)
+        yarn=np.linalg.norm(np.diff(p,axis=0),axis=2).sum(0)
+        controls['released_warp_lengths_native_units']=yarn.tolist()
+        controls['width_at_half_length_native_units']=float(np.linalg.norm(np.diff(p[39],axis=0),axis=1).sum())
+        if cycle>=60:
+            from fabric import lookup
+            face=np.asarray(native_proof['facial_surface'])
+            angle=np.linspace(np.arctan2(p[0,5,0],-p[0,5,1]),1.55,256)
+            lengths=[]
+            for z in (-.5,-.3,-.1,.05):
+                radius=lookup(face,np.full_like(angle,z),angle)
+                path=np.column_stack((radius*np.sin(angle),-radius*np.cos(angle)))
+                lengths.append(float(np.linalg.norm(np.diff(path,axis=0),axis=1).sum()))
+            controls['face_arc_at_four_heights_native_units']=lengths
+            lowest=-3.34+.026*int(np.flatnonzero(face[:,0]>.58)[0])
+            bridge=.18
+            controls['nose_bridge_to_lowest_beard_height']=bridge-lowest
+            assert controls['width_at_half_length_native_units']>np.hypot(bridge-lowest,.42)+.12, 'The panel must unfold beyond the visible beard'
+            assert yarn.min()>max(lengths)+.25, 'Insufficient material before the opposite-ear tuck'
+        assert controls['shared_attachment_edges']==11 and not any(controls['released_collisions'].values())
+        assert not len(a) and controls['mid_breadth']>1.0 and controls['shoulder_gap_min']<.06
+    write_once(folder/'technical.json',dict(native=native,checks=controls,same_head_snapshot=load(load(OUT/f'{slug}-c{cycle}-dress-run.json')['artifacts']['snapshot']['path'])['Sikh rider head']['positions'],
+                                                  evidence='Verified the file owner on all camera images; shape readback is independent of visual review.'))
+    return folder
+
+def execute(folder,state,unit,observation):
+    q=load(folder/'independent-input.json');prefix='sikh555-'+folder.name;cycle=state['cycle']
+    builder=dict(task=TASK,unit=unit['name'],cycle=cycle,candidate=q['candidate'],
+                 checks=[dict(criterion=CRIT,cell='source',status='PASS',observation=observation,mismatches=[])])
+    report=folder/'builder-review.json';write_once(report,builder)
+    ordered_units555.builder(c,TASK,bind(report),prefix+'-builder')
+    base=folder/'independent';base.mkdir(exist_ok=True);grant=base/'assignment.json'
+    write_once(grant,dict(task=TASK,cycle=cycle,director_request=bind(D5/'director.txt'),authority=bind(D5/'director.txt'),
+        native=q['candidate']['artifacts']['native'],scope=q['domain'],calls=1,purpose='production',provider='Existing tool-free ChatGPT-authenticated Sol 6.1 High runtime.'))
+    with closing(c.connect()) as con:events=eyes.events(con)
+    if not any(e['id']==prefix for e in events):eyes.authorize_calls(c,bind(grant),1,'production',prefix)
+    packet=eyes.packet_from_state(state,q['candidate'],q['domain'],'01a0878c-e7a2-75e0-873c-c31d97f879a1',q['views'],q['references'],set(q['criteria']))
+    dest=base/'request.json'
+    if not dest.exists():write_once(dest,dict(request=eyes.prepare(c,packet,prefix+'-packet')))
+    req=load(dest)['request'];prompt,images=eyes.model_input(packet);write_once(base/'input.json',dict(prompt=prompt,images=images))
+    raw=base/'raw.json'
+    if not raw.exists():eyes.run_frozen(c,prefix,prompt,images,Path(tempfile.mkdtemp(dir='/private/tmp',prefix='rider555-')),ROOT/raw,prefix+'-call',request=req)
+    result=load(raw)['result']
+    with closing(c.connect()) as con:events=eyes.events(con)
+    if not any(e['kind']=='observations' and e['data'].get('request')==req for e in events):
+        eyes.observe(c,req,result,prefix+'-call',prefix+'-observation')
+    if not any(e['kind']=='technical' and e['data'].get('request')==req for e in events):
+        eyes.technical(c,req,[dict(status='PASS',evidence=bind(folder/'technical.json'),observation='Each frozen camera view reopens the same native character. Geometry checks are recorded separately.')],prefix+'-technical')
+    receipt=base/'receipt.json'
+    if not receipt.exists():write_once(receipt,eyes.seal(c,req,prefix+'-seal'))
+    r=load(receipt)
+    print(r['visual_verdict'],result.get('outcome_review517'),flush=True)
+    if r['visual_verdict']=='PASS':
+        ordered_units555.clear(c,TASK,bind(report),dict(id=r['id'],digest=pk.digest(r)),prefix+'-clear')
+if __name__=='__main__':
+    a=argparse.ArgumentParser();a.add_argument('slug');a.add_argument('cycle',type=int);a.add_argument('--builder-observation');ns=a.parse_args()
+    with scope():
+        state=c.state(TASK);unit=next(u for u in load(definition)['units'] if u['name']==state['brief']['micro_unit555']['unit'])
+        assert state['cycle']==ns.cycle
+        d=prepare(ns.slug,ns.cycle,unit)
+        if ns.builder_observation:execute(d,state,unit,ns.builder_observation)

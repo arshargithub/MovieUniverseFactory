@@ -1,0 +1,47 @@
+"""Trusted native entry for the joined rider head, facial groom and cotton panel."""
+import importlib.util,json
+from pathlib import Path
+def sibling(name):
+    p=Path(__file__).with_name(name+'.py')
+    spec=importlib.util.spec_from_file_location(name,p);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+    return module
+
+def build(out,root,parent,control,h,phase):
+    import bpy,numpy as np
+    from mathutils import Vector
+    from mathutils.bvhtree import BVHTree
+    hair=sibling('sikh_rider_rootgroom')
+    bpy.ops.wm.open_mainfile(filepath=str(parent),load_ui=False,use_scripts=False)
+    if control.script_diagnostics(bpy)['blocked_drivers']:raise ValueError('RIDER_DRIVER')
+    head=bpy.data.objects['Sikh rider head'];beard=bpy.data.objects[hair.BASE];crown=bpy.data.objects[hair.CROWN]
+    c27=root/'.runtime/factory-native/sikh552-rider-face-turban-c27-cascade-dress/scene.blend'
+    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c45-chincoat-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        info=sibling('sikh_rider_sideburn555').groom(bpy,head,root,parent,h)
+        info['auricle']=sibling('sikh_rider_auricle555').graft(bpy,head,root,h)
+    elif parent==c27.resolve() and phase in ('groom_surface_flow','tapered_wave_groups','continuous_follicles'):
+        h.checked(parent,'10a03b1f209feb59d493e5e956fbb916bf0ce21e9c0429d8b18d18c463830d50')
+        beard_unit=sibling('sikh_rider_beard555')
+        info=beard_unit.registered(bpy,head,root,h) if phase=='tapered_wave_groups' else beard_unit.transform(bpy,head,phase)
+    elif phase in ('continuous_follicles','tapered_wave_groups','groom_surface_flow'):
+        if parent!=(root/'.runtime/factory-native/sikh552-rider-face-turban-c21-cheek-dress/scene.blend').resolve():raise ValueError('SOURCE_IS_NOT_RETAINED_C21')
+        h.checked(parent,'447a5175f08148379295378e8f2d23dfca4cd41746884a123954493aaa1c15eb')
+        info=sibling('sikh_rider_fibre554').grow(bpy,head,beard,variant=('continuous_follicles','tapered_wave_groups','groom_surface_flow').index(phase))
+    elif parent!=c27.resolve() and phase in ('cotton_material_path','garment_drape_finish','dressed_endpoint_review'):
+        info=sibling('sikh_rider_tail555').fit(bpy,head,crown,root,parent,h,phase,sibling)
+    else:
+        info=sibling('sikh_rider_cotton554').apply(bpy,head,crown,root,parent,h,phase)
+    bpy.context.view_layer.update()
+    objects=[o for o in bpy.context.scene.objects if (o==head or o.name.startswith(('Beard |','Moustache |'))) and not o.hide_render]
+    safe=hair.clearance(bpy,crown,objects,Vector,BVHTree,np)
+    old=json.loads((parent.parent/'patch-evidence.json').read_text())
+    info.update({k:old[k] for k in ('terminal','section','probe','plane_y')})
+    slices={}
+    for key in crown.data.shape_keys.key_blocks:
+        if key.name in ('Uncovered','Cover tucked above left ear'):
+            port=int(crown.get('seam_start555',82));anchor=[key.data[port+j].co[:] for j in range(11)]
+            slices[key.name]=anchor+[p.co[:] for p in list(key.data)[56175:]]
+    info.update(phase=phase,cloth_controls=slices,central_hair_clearance=safe,registered_samples=2650)
+    h.report(out,'patch-evidence.json',info);h.report(out,'snapshot.json',h.snapshot(bpy));h.report(out,'dependencies.json',control.dependencies(bpy,root));h.report(out,'script-diagnostics.json',control.script_diagnostics(bpy))
+    bpy.context.preferences.filepaths.save_version=0
+    bpy.ops.wm.save_as_mainfile(filepath=str(out/'scene.blend'),check_existing=False,compress=True)
+    return ['scene.blend','snapshot.json','dependencies.json','script-diagnostics.json','patch-evidence.json']

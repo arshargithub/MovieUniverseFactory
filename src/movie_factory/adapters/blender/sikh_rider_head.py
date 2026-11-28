@@ -22,6 +22,10 @@ VIEWS = {310:"front",311:"left",312:"right",313:"profile",314:"rear-oblique",315
 
 CHECK_VIEWS={316:("skin-only",28),317:("crown-only",0),318:("hair-only",0),319:("covered",28),320:("blink",28),321:("gaze",28),322:("returned",28),323:("reveal",32),324:("high-rear",151),325:("blink-front",0),326:("gaze-front",0),327:("return-front",0),328:("ear-covered",87),329:("ear-cutaway",87),330:("ear-bare",87),331:("half-blink",28),332:("eye-mask-open",0),333:("eye-mask-closed",0),334:("released-tail",-137),335:("covered-tail",-137)}
 
+CHECK_VIEWS.update({336:("shoulder-released",-34),337:("shoulder-covered",-34),338:("shoulder-rear",-141),339:("raised-quarter",-34),340:("raised-half",-34),341:("raised-three-quarter",-34),342:("shoulder-profile",-77),343:("face-frontal",0),344:("root-detail",-107),345:("root-cutaway",-107),346:("root-anatomy",-107),347:("full-ear-drape",-107),348:("full-ear-inspection",-107),349:("pinna-worn-worst",0),350:("pinna-bare-control",0),351:("pinna-worn-side",-107),352:("pinna-worn-reveal",32),353:("low-frontal-worn",0)})
+
+CHECK_VIEWS.update({354:('sideburn-under-wrap',-107),355:('sideburn-exposed',-107),356:('sideburn-worn',-107),357:('auricle-clay',-107),358:('auricle-albedo',-107),359:('auricle-original-clay',-107)})
+
 def validate_fit(recipe):
     if recipe != dict(operation="nihang_patch",frame=310,edits=[EDIT],**PROFILE):
         raise ValueError("SIKH_FACE_RECIPE")
@@ -203,6 +207,42 @@ def study(out,job,control):
     if q["frame"] in CHECK_VIEWS:
         crown=bpy.data.objects["Pagg | continuous wrapped cloth and tucked end"]
         beard=bpy.data.objects["Beard | cheek, jaw and moustache growth"]
+        if q["frame"]==353:azimuth=radians(float(crown['pinna_worst_az']))
+        if q["frame"] in (349,350,351,352):
+            import importlib.util
+            file=Path(__file__).with_name('sikh_rider_seam555.py')
+            spec=importlib.util.spec_from_file_location('pinna_inspection',file)
+            module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+            module.pinna_id(bpy,head)
+            if q["frame"] in (349,350):azimuth=radians(float(crown['pinna_worst_az']))
+            if q["frame"]==350:
+                crown.hide_render=True
+                for ob in bpy.context.scene.objects:
+                    if ob.name.startswith(('Beard |','Moustache |','Forehead undercloth','Crown lining')):ob.hide_render=True
+        if q["frame"] in (354,355,356,357,358,359):
+            if q["frame"]!=355:
+                center=Vector((-.83,.055,-.19));height=2.15
+            if q["frame"]!=356:
+                crown.hide_render=True
+                for ob in bpy.context.scene.objects:
+                    if ob.name.startswith(('Forehead undercloth','Crown lining')):ob.hide_render=True
+        if q["frame"] in (357,358,359):
+            for ob in bpy.context.scene.objects:
+                if ob != head and ob.type in ('MESH','CURVE'):ob.hide_render=True
+            if q["frame"] in (357,359):
+                for slot in head.material_slots:slot.material=clay
+                if q["frame"]==359:
+                    for key in head.data.shape_keys.key_blocks:
+                        if key.name.startswith('Pinna |'):key.value=0
+            else:
+                for slot in head.material_slots:
+                    mat=slot.material
+                    if not mat or not mat.use_nodes:continue
+                    nt=mat.node_tree;sh=next((n for n in nt.nodes if n.type=='BSDF_PRINCIPLED'),None)
+                    if sh and sh.inputs['Base Color'].links:
+                        src=sh.inputs['Base Color'].links[0].from_socket
+                        destination=next(n for n in nt.nodes if n.type=='OUTPUT_MATERIAL')
+                        em=nt.nodes.new('ShaderNodeEmission');nt.links.new(src,em.inputs[0]);nt.links.new(em.outputs[0],destination.inputs['Surface'])
         if q["frame"] in (316,317,318):
             beard.hide_render=q["frame"]!=318
             crown.hide_render=q["frame"]!=317
@@ -217,7 +257,25 @@ def study(out,job,control):
                 crown.hide_render=True;beard.hide_render=True
                 for o in bpy.context.scene.objects:
                     if o.name.startswith(("Beard |","Moustache |")):o.hide_render=True
-        if q["frame"] in (319,328,329,335):
+        if q["frame"] in (344,345,346,347,348):
+            center=Vector((-.83,.055,-.19));height=2.15
+            if q["frame"] in (347,348):center=Vector((-.10,0,-1.26));height=6.98
+            if q["frame"] in (345,346,348):
+                import importlib.util
+                file=Path(__file__).with_name('sikh_rider_seam555.py')
+                spec=importlib.util.spec_from_file_location('seam_inspection',file)
+                module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+                module.cutaway(bpy,crown,head)
+                if q["frame"]==346:crown.hide_render=True
+        if crown.get("released_shoulder555") and 336<=q["frame"]<=342:
+            center=Vector((-.10,0,-1.26));height=6.98
+        if crown.get("fixed_material554"):
+            f=q["frame"];cloth=crown.data.shape_keys
+            travel={319:1,328:1,329:1,335:1,337:1,339:.25,340:.50,341:.75}
+            cloth.eval_time=crown["cover_time"]*travel.get(f,0)
+            if 336<=f<=342:
+                center=Vector((-.10,0,-.52));height=5.26
+        elif q["frame"] in (319,328,329,335):
             crown.data.shape_keys.key_blocks["Cover tucked above left ear"].value=1.
         if q["frame"] in (320,321,322,325,326,327):
             keys=head.data.shape_keys.key_blocks
@@ -250,6 +308,9 @@ def study(out,job,control):
     camera=bpy.data.objects.new("Head study camera",cam)
     s.collection.objects.link(camera)
     camera.location=center+height*Vector((3*sin(azimuth),-3*cos(azimuth),0.89 if q["frame"]==324 else .05))
+    if q["frame"] in (349,350,353):
+        from math import tan
+        camera.location.z=center.z+height*3*tan(radians(float(crown['pinna_worst_el'])))
     aim(camera)
     cam.type="ORTHO"
     cam.ortho_scale=height*1.15
@@ -275,7 +336,10 @@ def study(out,job,control):
     diag=control.script_diagnostics(bpy)
     if diag["blocked_drivers"]: raise ValueError("SIKH_FACE_STUDY_DRIVER")
     bpy.ops.render.render(write_still=True)
+    report(out,"frames.json",{"frames":[dict(frame=q["frame"],view=q["view"],engine=s.render.engine,
+            samples=int(s.cycles.samples),camera_matrix=[list(v) for v in camera.matrix_world],
+            sha256=hashlib.sha256((out/"frame.png").read_bytes()).hexdigest())]})
     report(out,"snapshot.json",snap)
     report(out,"dependencies.json",control.dependencies(bpy,root))
     report(out,"script-diagnostics.json",diag)
-    return ["frame.png","snapshot.json","dependencies.json","script-diagnostics.json"]
+    return ["frame.png","snapshot.json","dependencies.json","script-diagnostics.json","frames.json"]
