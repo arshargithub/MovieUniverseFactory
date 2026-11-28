@@ -101,3 +101,29 @@ def fabric_plate(folder, frame, native):
     text(d,(20,781),'Both drawings use the same scale. The photographs above show how the panel folds on the rider.',18)
     path=folder/'same-material-and-yarns.jpg';im.save(path,quality=95)
     return path
+
+
+def complete_fit_plates(folder,frame):
+    """Show the compared wearing states, concealed endpoint and yarns together."""
+    results=[]
+    for name,keys in [('worn-fit',('shoulder-released','face-frontal','ear-covered')),
+                      ('inside-fit',('released-tail','covered-tail','ear-cutaway'))]:
+        canvas=Image.new('RGB',(1260,1160),BG)
+        captions=dict(zip(('shoulder-released','face-frontal','ear-covered','released-tail','covered-tail','ear-cutaway'),
+                          ('Released over right shoulder','Drawn across the face','Left temple as worn','Released cloth marked','Covered cloth marked','Outer fold opened')))
+        for i,key in enumerate(keys):
+            photo(canvas,frame,key,(i*420,0),409,captions[key])
+        for i,(key,caption) in enumerate([('ear-bare','Bare left ear'),('ear-terminal','Same camera with corner isolated')]):
+            photo(canvas,frame,key,(i*318,467),300,caption,(232,155,552,475))
+        section=Image.open(folder/'registered-ear-section.jpg').crop((746,0,1140,810))
+        section.thumbnail((315,655),Image.Resampling.LANCZOS)
+        canvas.paste(section,(916,466))
+        weave=Image.open(frame('cotton-macro')).convert('RGB')
+        weave.thumbnail((253,253),Image.Resampling.LANCZOS)
+        canvas.paste(weave,(649,483))
+        text(ImageDraw.Draw(canvas),(647,768),'Weave on covered cheek',18)
+        traces=Image.open(folder/'same-material-and-yarns.jpg').crop((0,438,1200,790))
+        traces.thumbnail((895,302),Image.Resampling.LANCZOS)
+        canvas.paste(traces,(0,844))
+        path=folder/(name+'.jpg');canvas.save(path,quality=95);results.append(path)
+    return results

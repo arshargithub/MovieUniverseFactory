@@ -19,10 +19,16 @@ def prepare(slug,cycle,unit):
         path=folder/(key+'.jpg');board(path,[(image_for(n),s) for n,s in rows],cols,width,crop)
         return bind(path)
     if unit['name']=='beard':
-        portrait=sheet('portrait',[('front','Front'),('reveal','Reveal light'),('left','Right cheek'),('right','Left cheek')],2,370)
+        portrait_rows=[('front','Front'),('reveal','Reveal light'),('left','Right cheek'),('right','Left cheek')]
+        if cycle>=96:
+            portrait_rows[2]=('profile','True profile | lower jaw and hem')
+        portrait=sheet('portrait',portrait_rows,2,370)
         form=sheet('profile',[('profile','True side silhouette'),('front','Front silhouette')],2,440)
         roots=sheet('junction',[('left','Right cheek and upper lip'),('right','Left cheek and upper lip')],2,435,(164,286,613,650))
         views={'portrait':portrait,'profile':form,'junction':roots}
+        if cycle>=96:
+            from groom_comparison import compare
+            views['profile']=bind(compare(folder,image_for,G/'actor-turnaround.png'))
         if (OUT/f'{slug}-c{cycle}-sideburn-under-wrap-run.json').exists():
             views['attachment']=sheet('sideburn', [('sideburn-under-wrap','Wrap removed | pinna and sideburn'),('sideburn-worn','Same side | turban worn')],2,430,(261,141,544,424))
     elif unit['name']=='shoulder':
@@ -78,10 +84,18 @@ def prepare(slug,cycle,unit):
             from covered_proof import tuck_plate, fabric_plate
             views['ear']=bind(tuck_plate(folder,image_for,native_proof))
             views['material']=bind(fabric_plate(folder,image_for,native_proof))
+            if cycle>=96:
+                from covered_proof import complete_fit_plates
+                worn,inside=complete_fit_plates(folder,image_for)
+                views['portrait']=bind(worn)
+                views['ear']=bind(inside)
             if (OUT/f'{slug}-c{cycle}-profile-run.json').is_file():
                 views['close']=sheet('groom-and-face-cover',[('reveal','Released | reveal light'),('profile','Released | true profile'),('face-frontal','Covered | front'),('covered','Covered | three-quarter')],2,460)
-            references.append(dict(id='native-groom-baseline',image=bind(D5/'lobuleoutline-76-review/profile.jpg'),
-                role='Exposed groom in profile and front before wardrobe fitting. Judge the original painted likeness together with the Director’s later request to reduce busy, outward-projecting facial hair. Check the moustache roots, beard breadth, waves and chin in the filmed views.',
+                if cycle>=96:
+                    from groom_comparison import compare
+                    views['close']=bind(compare(folder,image_for,G/'actor-turnaround.png',covered=True))
+            references.append(dict(id='native-groom-baseline',image=upstream_groom_profile(),
+                role='The exposed profile before wardrobe fitting. Judge the original painted likeness together with the Director’s later request to reduce busy, outward-projecting facial hair. Check the moustache roots, beard breadth, waves and chin in the filmed views.',
                 limits='A control for comparing the exposed groom. It cannot verify the wardrobe fit or excuse any visible defect.'))
     if unit['name']=='shoulder' and 'pinna_fit' in native_proof:
         references[2]=dict(id='pinna-form',image=bind(D5/'actor-ear-reference.png'),role='Crop of the actor’s original approved oblique face-fit input. Use its ear anatomy, concha and folds when inspecting the deliberately exposed ear.',limits='Does not define identity, dye, turban silhouette or the facial groom.')

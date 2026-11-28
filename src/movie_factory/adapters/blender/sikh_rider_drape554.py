@@ -15,7 +15,10 @@ def build(out,root,parent,control,h,phase):
     if control.script_diagnostics(bpy)['blocked_drivers']:raise ValueError('RIDER_DRIVER')
     head=bpy.data.objects['Sikh rider head'];beard=bpy.data.objects[hair.BASE];crown=bpy.data.objects[hair.CROWN]
     c27=root/'.runtime/factory-native/sikh552-rider-face-turban-c27-cascade-dress/scene.blend'
-    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c45-chincoat-dress/scene.blend').resolve() and phase=='continuous_follicles':
+    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c76-lobuleoutline-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'9d2027ed2a7467bd42ffe571fcacb4a08d78b3d94d7cc01e6096d7f9173260ea')
+        info=sibling('sikh_rider_underchin555').broaden(bpy,head,sibling('sikh_rider_beard555'))
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c45-chincoat-dress/scene.blend').resolve() and phase=='continuous_follicles':
         info=sibling('sikh_rider_sideburn555').groom(bpy,head,root,parent,h)
         info['auricle']=sibling('sikh_rider_auricle555').graft(bpy,head,root,h)
     elif parent==c27.resolve() and phase in ('groom_surface_flow','tapered_wave_groups','continuous_follicles'):
@@ -32,7 +35,9 @@ def build(out,root,parent,control,h,phase):
         info=sibling('sikh_rider_cotton554').apply(bpy,head,crown,root,parent,h,phase)
     bpy.context.view_layer.update()
     objects=[o for o in bpy.context.scene.objects if (o==head or o.name.startswith(('Beard |','Moustache |'))) and not o.hide_render]
-    safe=hair.clearance(bpy,crown,objects,Vector,BVHTree,np)
+    # An unqualified covered pose must not dictate the exposed actor's anatomy.
+    # Keep its signed clearance for diagnosis. Enforce it on the actual cover.
+    safe=hair.clearance(bpy,crown,objects,Vector,BVHTree,np,require_clear=phase=='garment_drape_finish')
     old=json.loads((parent.parent/'patch-evidence.json').read_text())
     for k in ('terminal','section','probe','plane_y'):
         info.setdefault(k,old[k])

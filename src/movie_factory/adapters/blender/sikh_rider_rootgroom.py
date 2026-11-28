@@ -122,7 +122,7 @@ def inspect_tail(crown, np):
     return dict(shared_root=anchors,rows=77,columns=11,states=frames)
 
 
-def clearance(bpy, crown, objects, vector, bvh, np):
+def clearance(bpy, crown, objects, vector, bvh, np,require_clear=True):
     surfaces=[bvh.FromObject(o,bpy.context.evaluated_depsgraph_get()) for o in objects]
     cover=crown.data.shape_keys.key_blocks['Cover tucked above left ear']
     panel=np.array([p.co[:] for p in list(cover.data)[321*175:]]).reshape(77,11,3)
@@ -139,7 +139,7 @@ def clearance(bpy, crown, objects, vector, bvh, np):
                     hit=surface.ray_cast(origin,-d,5)[0]
                     if hit is not None and r-hit.dot(d)<low:
                         low=r-hit.dot(d);worst=(objects[surfaces.index(surface)].name,j,k,tuple(p),tuple(hit))
-    if low<.012:raise ValueError('GROOM_INSIDE_COVER:'+str((low,worst)))
+    if require_clear and low<.012:raise ValueError('GROOM_INSIDE_COVER:'+str((low,worst)))
     return low
 
 

@@ -26,6 +26,7 @@ def stages(*args):
         rank={k:i for i,k in enumerate(('dress','root-cutaway','shoulder-released','root-detail','root-anatomy','shoulder-rear','shoulder-profile','front','reveal','left','right','profile','rear','rear-oblique'))}
         plan['STRATEGIZING']['steps'].sort(key=lambda step:rank.get(step['id'],99))
     if unit['name']=='beard' and ns.essential_views:
+        b['intent']=('Fit the exposed beard and moustache of the recurring Sikh rider. Use the original portrait and the true side construction view. The beard must have a broad, naturally waved fall beneath the jaw in profile and from the front. The lower edge has body toward the throat, instead of ending in a thin point. Preserve a readable chin, lip-rooted moustache, ear boundary and the Director’s restraint on forward projection and busy outer hair. Review the exposed face in the intended and revealing cameras.')
         names={'dress','profile','front','left','right','reveal','sideburn-under-wrap','sideburn-worn'}
         strat=plan['STRATEGIZING'];strat['steps']=[step for step in strat['steps'] if step['id'] in names]
         contract=b['production_contract397'];contract['operations']=[op for op in contract['operations'] if op['id'] in names]
@@ -86,7 +87,7 @@ def stages(*args):
         model_ref=bind('.runtime/art-direction/series01-sikh256/references/IMG_0260.jpeg')
         b['source_bindings'][model_ref['path']]=model_ref
         if 364 in extras:
-            groom_ref=bind(D5/'lobuleoutline-76-review'/'profile.jpg')
+            groom_ref=upstream_groom_profile()
             b['source_bindings'][groom_ref['path']]=groom_ref
             b['intent']+=' Compare the exposed groom in true profile with the face study and the original art. Look for a broad dark fall under the chin, natural waves and restrained projection. Establish the tuck location relative to the actual ear and compare the same yarn lengths in both fits.'
         b['expert_plan']['challenge']['plan_digest']=ep.plan_digest(b)
