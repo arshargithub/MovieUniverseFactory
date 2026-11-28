@@ -20,7 +20,7 @@ EDIT = dict(kind="sikh_rider_facebuilder_fit",target="Sikh rider head",phase="tw
 VIEW = "sikh_rider_head_study"
 VIEWS = {310:"front",311:"left",312:"right",313:"profile",314:"rear-oblique",315:"rear"}
 
-CHECK_VIEWS={316:("skin-only",28),317:("crown-only",0),318:("hair-only",0),319:("covered",28),320:("blink",28),321:("gaze",28),322:("returned",28),323:("reveal",32),324:("high-rear",151),325:("blink-front",0),326:("gaze-front",0),327:("return-front",0),328:("ear-covered",87),329:("ear-cutaway",87),330:("ear-bare",87),331:("half-blink",28),332:("eye-mask-open",0),333:("eye-mask-closed",0)}
+CHECK_VIEWS={316:("skin-only",28),317:("crown-only",0),318:("hair-only",0),319:("covered",28),320:("blink",28),321:("gaze",28),322:("returned",28),323:("reveal",32),324:("high-rear",151),325:("blink-front",0),326:("gaze-front",0),327:("return-front",0),328:("ear-covered",87),329:("ear-cutaway",87),330:("ear-bare",87),331:("half-blink",28),332:("eye-mask-open",0),333:("eye-mask-closed",0),334:("released-tail",-137),335:("covered-tail",-137)}
 
 def validate_fit(recipe):
     if recipe != dict(operation="nihang_patch",frame=310,edits=[EDIT],**PROFILE):
@@ -217,7 +217,7 @@ def study(out,job,control):
                 crown.hide_render=True;beard.hide_render=True
                 for o in bpy.context.scene.objects:
                     if o.name.startswith(("Beard |","Moustache |")):o.hide_render=True
-        if q["frame"] in (319,328,329):
+        if q["frame"] in (319,328,329,335):
             crown.data.shape_keys.key_blocks["Cover tucked above left ear"].value=1.
         if q["frame"] in (320,321,322,325,326,327):
             keys=head.data.shape_keys.key_blocks

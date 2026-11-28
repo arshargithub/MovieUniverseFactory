@@ -22,8 +22,11 @@ FILES={
     "beard-atlas.png":"997a1cf2ac8cb21c50da63546c520af7f9e0a7fa870de52d4c978309d8bb4f9c",
     "beard-loft.npy":"de6aed7b337255522ba217e2c31c1bb54644a138150847a85671163bcb7d5ef8",
 }
+GROOM_PHASES = ("rooted_cheek_and_jaw_guides", "irregular_wavy_lower_locks")
+GROOM_EDITS = tuple(dict(EDIT, phase=phase) for phase in GROOM_PHASES)
+
 def validate(recipe):
-    if recipe not in [dict(operation="nihang_patch",frame=310,width=768,height=768,samples=16,edits=[edit]) for edit in (EDIT,FIT_EDIT,SMOOTH_EDIT,PORTRAIT_EDIT,REVEAL_EDIT,TUCK_EDIT,CLEAR_EDIT,LID_EDIT,SKIN_EDIT,BEARD_EDIT,JAW_EDIT,LOCKS_EDIT)]:
+    if recipe not in [dict(operation="nihang_patch",frame=310,width=768,height=768,samples=16,edits=[edit]) for edit in (EDIT,FIT_EDIT,SMOOTH_EDIT,PORTRAIT_EDIT,REVEAL_EDIT,TUCK_EDIT,CLEAR_EDIT,LID_EDIT,SKIN_EDIT,BEARD_EDIT,JAW_EDIT,LOCKS_EDIT,*GROOM_EDITS)]:
         raise ValueError("RIDER_LOFT_RECIPE")
 
 def material(bpy,part,path):
@@ -52,6 +55,12 @@ def build(out,job,control,h):
     validate(job["recipe"]);root=Path(job["repository_root"]).resolve(strict=True);parent=Path(job["parent_native"]).resolve(strict=True)
     handlers={e["phase"]:f for e,f in [(FIT_EDIT,"sikh_rider_articulation.py"),(SMOOTH_EDIT,"sikh_rider_finish.py"),(PORTRAIT_EDIT,"sikh_rider_portrait.py"),(REVEAL_EDIT,"sikh_rider_reveal.py"),(TUCK_EDIT,"sikh_rider_tuck.py"),(CLEAR_EDIT,"sikh_rider_clearance.py"),(LID_EDIT,"sikh_rider_lids.py"),(SKIN_EDIT,"sikh_rider_skinfill.py"),(BEARD_EDIT,"sikh_rider_beard.py"),(JAW_EDIT,"sikh_rider_jaw.py"),(LOCKS_EDIT,"sikh_rider_locks.py")]}
     phase=job["recipe"]["edits"][0]["phase"]
+    if phase in GROOM_PHASES:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("rider_rooted_groom", Path(__file__).with_name("sikh_rider_rootgroom.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod.build(out, root, parent, control, h, phase)
     if phase in handlers:
         import importlib.util
         spec=importlib.util.spec_from_file_location("rider_dressed_phase",Path(__file__).with_name(handlers[phase]))

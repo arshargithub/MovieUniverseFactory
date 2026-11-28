@@ -41,7 +41,7 @@ def test_dress_cannot_accept_an_external_donor_or_arbitrary_phase():
 
 def test_bound_rider_surface_phases_accept_no_paths_or_unplanned_views():
     from movie_factory.adapters.blender import sikh_rider_loft as loft
-    for edit in (loft.EDIT,loft.FIT_EDIT,loft.SMOOTH_EDIT,loft.PORTRAIT_EDIT,loft.REVEAL_EDIT,loft.TUCK_EDIT,loft.CLEAR_EDIT,loft.LID_EDIT,loft.SKIN_EDIT,loft.BEARD_EDIT,loft.JAW_EDIT,loft.LOCKS_EDIT):
+    for edit in (loft.EDIT,loft.FIT_EDIT,loft.SMOOTH_EDIT,loft.PORTRAIT_EDIT,loft.REVEAL_EDIT,loft.TUCK_EDIT,loft.CLEAR_EDIT,loft.LID_EDIT,loft.SKIN_EDIT,loft.BEARD_EDIT,loft.JAW_EDIT,loft.LOCKS_EDIT,*loft.GROOM_EDITS):
         recipe=dict(operation="nihang_patch",frame=310,edits=[edit],**head.PROFILE)
         assert nihang_patch.validate(recipe)==recipe
         for changes in (dict(phase="arbitrary"),dict(source="/tmp/other.blend")):
