@@ -1,0 +1,72 @@
+--- a/src/movie_factory/adapters/blender/sikh_crowd.py
++++ b/src/movie_factory/adapters/blender/sikh_crowd.py
+@@ -3,6 +3,7 @@
+ 
+ VIEW = "sikh_crowd_film"
+ RECEIVE_VIEW = "sikh_crowd_receive_hold"
++CLEARANCE_VIEW = "sikh_crowd_two_banks"
+ EYELINE_VIEW = "sikh_crowd_one_guard_eyeline"
+ BODY_CONTROLS = {'sikh_crowd_step_control','sikh_crowd_turn_control','sikh_crowd_last_turn_control','sikh_crowd_frontal_step'}
+ PORTRAIT_VIEWS = {f'sikh_crowd_portrait_{i}':i for i in (0,2,4,6,8)}
+@@ -22,7 +23,7 @@
+     fields = {"operation", "frame", "width", "height", "samples", "view"}
+     if operation == "nihang_frames":
+         fields.add("frames")
+-    if set(recipe) != fields or recipe.get("view") not in {VIEW, RECEIVE_VIEW, EYELINE_VIEW, KEYFRAME_VIEW, "sikh_crowd_lane_control", "sikh_crowd_portrait_set", *PORTRAIT_VIEWS, *CLOTH_CONTROLS, *BODY_CONTROLS}:
++    if set(recipe) != fields or recipe.get("view") not in {VIEW, RECEIVE_VIEW, CLEARANCE_VIEW, EYELINE_VIEW, KEYFRAME_VIEW, "sikh_crowd_lane_control", "sikh_crowd_portrait_set", *PORTRAIT_VIEWS, *CLOTH_CONTROLS, *BODY_CONTROLS}:
+         raise ValueError("CROWD_RECIPE_FIELDS")
+     if operation not in {"nihang_save", "nihang_frames"}:
+         raise ValueError("CROWD_FRAME_OPERATION")
+@@ -36,6 +37,10 @@
+         raise ValueError("CROWD_FRAME_SIZE")
+     if type(recipe["samples"]) is not int or not 1 <= recipe["samples"] <= 8:
+         raise ValueError("CROWD_SAMPLES")
++    if recipe["view"] == CLEARANCE_VIEW and (
++            operation != "nihang_frames" or any(not 357 <= f <= 376 for f in frames)
++            or (recipe["width"], recipe["height"], recipe["samples"]) != (540, 960, 8)):
++        raise ValueError("CROWD_OPENING_CAMERA_SCOPE")
+     if recipe["view"]==RECEIVE_VIEW and (operation!="nihang_frames"
+             or any(not 377<=frame<=390 for frame in frames)):
+         raise ValueError("CROWD_RECEIVE_CUT_WINDOW")
+@@ -368,13 +373,20 @@
+             if marker.camera:scene.timeline_markers.remove(marker)
+         scene.camera=retained_camera;bpy.context.view_layer.update()
+         held_transform=retained_camera.matrix_world.copy()
+-    if recipe["view"] == RECEIVE_VIEW:
++    if recipe["view"] in {RECEIVE_VIEW, CLEARANCE_VIEW}:
+         scene.frame_set(376)
+         bpy.context.view_layer.update()
+         evaluated=scene.camera.evaluated_get(bpy.context.evaluated_depsgraph_get())
+         held_transform=evaluated.matrix_world.copy()
+         held_optics=evaluated.data.copy()
+         held_optics.animation_data_clear()
++        if recipe["view"] == CLEARANCE_VIEW:
++            # Blender measures lens shift in the fitted sensor dimension. This
++            # portrait edit has square pixels, so AUTO fits the height.
++            if scene.render.pixel_aspect_x != scene.render.pixel_aspect_y:
++                raise ValueError("CROWD_OPENING_PIXEL_ASPECT")
++            fitted_pixels = 540 if held_optics.sensor_fit == "HORIZONTAL" else 960
++            held_optics.shift_x -= 128 / fitted_pixels
+         retained_camera=bpy.data.objects.new("MF retained crowd reverse",held_optics)
+         scene.collection.objects.link(retained_camera)
+         retained_camera.matrix_world=held_transform
+--- a/src/movie_factory/adapters/blender/nihang_control.py
++++ b/src/movie_factory/adapters/blender/nihang_control.py
+@@ -84,7 +84,7 @@
+ 
+ 
+ def validate(recipe):
+-    if isinstance(recipe, dict) and recipe.get('view') in {'sikh_crowd_film', 'sikh_crowd_receive_hold', 'sikh_crowd_one_guard_eyeline', 'sikh_crowd_rider_attention_still','sikh_crowd_cloth_clay','sikh_crowd_cloth_owner','sikh_crowd_step_control','sikh_crowd_turn_control','sikh_crowd_last_turn_control','sikh_crowd_lane_control','sikh_crowd_frontal_step','sikh_crowd_portrait_set',*[f'sikh_crowd_portrait_{i}' for i in (0,2,4,6,8)]}:
++    if isinstance(recipe, dict) and recipe.get('view') in {'sikh_crowd_film', 'sikh_crowd_receive_hold', 'sikh_crowd_two_banks', 'sikh_crowd_one_guard_eyeline', 'sikh_crowd_rider_attention_still','sikh_crowd_cloth_clay','sikh_crowd_cloth_owner','sikh_crowd_step_control','sikh_crowd_turn_control','sikh_crowd_last_turn_control','sikh_crowd_lane_control','sikh_crowd_frontal_step','sikh_crowd_portrait_set',*[f'sikh_crowd_portrait_{i}' for i in (0,2,4,6,8)]}:
+         return crowd_module().validate_view(recipe)
+     if isinstance(recipe, dict) and recipe.get('view') == 'sikh_takeoff_film':
+         return takeoff_module().validate_view(recipe)
+@@ -1138,7 +1138,7 @@
+ 
+ def run(out, job):
+     recipe=validate(job['recipe'])
+-    if recipe.get('view') in {'sikh_crowd_film', 'sikh_crowd_receive_hold', 'sikh_crowd_one_guard_eyeline', 'sikh_crowd_rider_attention_still','sikh_crowd_cloth_clay','sikh_crowd_cloth_owner','sikh_crowd_step_control','sikh_crowd_turn_control','sikh_crowd_last_turn_control','sikh_crowd_lane_control','sikh_crowd_frontal_step','sikh_crowd_portrait_set',*[f'sikh_crowd_portrait_{i}' for i in (0,2,4,6,8)]}:
++    if recipe.get('view') in {'sikh_crowd_film', 'sikh_crowd_receive_hold', 'sikh_crowd_two_banks', 'sikh_crowd_one_guard_eyeline', 'sikh_crowd_rider_attention_still','sikh_crowd_cloth_clay','sikh_crowd_cloth_owner','sikh_crowd_step_control','sikh_crowd_turn_control','sikh_crowd_last_turn_control','sikh_crowd_lane_control','sikh_crowd_frontal_step','sikh_crowd_portrait_set',*[f'sikh_crowd_portrait_{i}' for i in (0,2,4,6,8)]}:
+         import bpy
+         from types import SimpleNamespace
+ 

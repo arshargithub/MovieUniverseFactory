@@ -1,0 +1,111 @@
+{
+  "task": "sikh-crowd-continuous",
+  "cycle": 111,
+  "candidate": {
+    "artifacts": {
+      "before-opening-through-next-shot": {
+        "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/integrated-cut.jpg",
+        "sha256": "451e150bd3efedbeebf994e2f70d9fcdfe3f1f45cd1742f1a74fa356d72431f5"
+      },
+      "departure-stance": {
+        "path": "results/sikh-crowd-finish-ab-20261125/clean-departure/support-review/support-and-stance.jpg",
+        "sha256": "983d78901c41fb13be0d550c9cbf0e096a74825e354bebdd7e835ca4261d7fbd"
+      },
+      "film": {
+        "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/crowd-clearance-numbered.mp4",
+        "sha256": "2a6be3a34b0392d84e4088a030e33c1f89bfb52d194f71cd2ff101c25af42b76"
+      },
+      "opening-at-closer-scale": {
+        "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/performance-strip.jpg",
+        "sha256": "844d4852e56fb0709ddc45be209db8944bc02811ab2cbbea19f5c082416a22a5"
+      },
+      "opening-in-film-camera": {
+        "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/opening-film.jpg",
+        "sha256": "8852be382798610e34afa2534d37c0eea219f7b6766abc5fabc37b3550b03a0e"
+      },
+      "reverse-and-departure": {
+        "path": "results/sikh-crowd-finish-ab-20261125/clearance-through-departure/departure.jpg",
+        "sha256": "12fe31b0ed27f934fa76db87b8a12c2289045d7713131af04f2e96eceb02be4d"
+      },
+      "support-in-motion": {
+        "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/boot-and-hip.jpg",
+        "sha256": "b2f953afbe53daa3c75d6c503553daf227ef18e56ae0aecfb041a89aaf5a3d88"
+      }
+    },
+    "version": "C111 optical reframe in the Sikh clearance cut"
+  },
+  "camera": {
+    "scope": "Twenty-frame camera proof only.",
+    "framing": "Both banks and the opening between them visible in the retained proof.",
+    "projected_support": "NOT_RUN",
+    "support_observation": "The cool-down of the short step is cut off. The lead shoe plants by Sikh 396; clothing overlaps and the following shoe only settles at 406, outside the shot. Still views do not qualify weight transfer or natural motion at speed.",
+    "next": "Judge signal, clearance and launch together. If the individual step distracts, test an oblique camera at 396, 400 and 403 separating the neighbouring boots. Keep the accepted step and the 404 cut.",
+    "reason": "The scoped camera trial and integrated edit are complete. The independent critic saw the widening corridor and could not settle the support sequence in this coverage."
+  },
+  "independent": {
+    "status": "FAIL",
+    "verdicts": {
+      "supported_read:body": "NOT_RUN",
+      "group_read:front_faces": "NOT_RUN",
+      "group_read:passing_body": "NOT_RUN"
+    },
+    "scope": "Actual change in audience coverage during Sikh frames 384 through 403 and cut to 404. Evaluate both sides making room and whether the short step shows its support. Existing departure images provide context. Film stills only.",
+    "observation": "The visible compositions support the intended lane-opening arrangement, and the later samples place the rider along the corridor. Supported weight transfer and temporal readability remain unresolved. Inspection also covered the road, camera-facing depth, crowd, garment, guard bank and head; the approved rear-head details cannot be conclusively compared at the supplied candidate scale.",
+    "wider": {
+      "status": "NOT_RUN",
+      "observation": "The visible compositions support the intended lane-opening arrangement, and the later samples place the rider along the corridor. Supported weight transfer and temporal readability remain unresolved. Inspection also covered the road, camera-facing depth, crowd, garment, guard bank and head; the approved rear-head details cannot be conclusively compared at the supplied candidate scale.",
+      "views": [
+        "opening-in-film-camera",
+        "opening-at-closer-scale",
+        "support-in-motion",
+        "before-opening-through-next-shot",
+        "reverse-and-departure",
+        "departure-stance"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "head",
+          "observation": "The rear turban silhouette is visible, but the approved donor's wrapping, hairline and ear relationship are insufficiently resolved for an exact comparison. This is an unresolved comparison, not a demonstrated mismatch.",
+          "views": [
+            "opening-in-film-camera",
+            "opening-at-closer-scale",
+            "reverse-and-departure"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    },
+    "response": {
+      "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/independent/raw.json",
+      "sha256": "f67d3f6b1cd57c49d9f47cebf3a7a1711f9f55b5847c2f0722596ff72f82ebb4"
+    }
+  },
+  "internal": {
+    "status": "PARTIAL",
+    "observation": "The cool-down of the short step is cut off. The lead shoe plants by Sikh 396; clothing overlaps and the following shoe only settles at 406, outside the shot. Still views do not qualify weight transfer or natural motion at speed.",
+    "report": {
+      "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/REVIEW.md",
+      "sha256": "af7d00a2003ce5ca023e5733d7b87cd5223bb0f0b96ae3dc5885b42a29fed051"
+    }
+  },
+  "independent_critic_request": "r485-8e15638c5db204e67f175e86",
+  "independent_receipt": "observations",
+  "independent_response": {
+    "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/independent/raw.json",
+    "sha256": "f67d3f6b1cd57c49d9f47cebf3a7a1711f9f55b5847c2f0722596ff72f82ebb4"
+  },
+  "builder": {
+    "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/REVIEW.md",
+    "sha256": "af7d00a2003ce5ca023e5733d7b87cd5223bb0f0b96ae3dc5885b42a29fed051"
+  },
+  "edit": {
+    "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/edit-check.json",
+    "sha256": "a01f8d920b2979b1f049aac97b4aceac6736df2c84a44db466d89c2789d1ed25"
+  },
+  "checks": {
+    "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/all-camera-checks.json",
+    "sha256": "b3182d9001e648a0039386475e2e4b349f4602620ca9bea2efccae6e5b337725"
+  },
+  "human_playback": "PENDING",
+  "production_approved": false
+}

@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "reason": "method_stop",
+  "evidence": {
+    "pass_review_summary": {
+      "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/review-result.json",
+      "sha256": "a4c7c8a14e54108019d248ce75897fee50a8bf670f98f92e7e2b366dcf117df6"
+    },
+    "scoped_proof": {
+      "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/disposition.json",
+      "sha256": "f64882417277904123e3067d2cb6b5dfa06415bc7da63f8df70d749352c0d69d"
+    },
+    "full_gate": {
+      "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/knowledge-gate.json",
+      "sha256": "e5eb8218a1ff42b1dc4433330c1f0179332bcdfad0b906160f287498c13a4398"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh-crowd-continuous",
+  "cycle": 111,
+  "progress": {
+    "task": "sikh-crowd-continuous",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 108,
+    "historical_slots": 0,
+    "remaining": 138,
+    "feature_age": {
+      "lead_step": 108,
+      "crowd_stagger": 108,
+      "crowd_clearance": 108,
+      "crowd_continuity": 108
+    },
+    "completed_result_age": {
+      "lead_step": 107,
+      "crowd_stagger": 107,
+      "crowd_clearance": 107,
+      "crowd_continuity": 107
+    },
+    "unresolved_cycles": [
+      "sikh-crowd-continuous:111"
+    ],
+    "ineffective_interventions": {
+      "lead_step": 0,
+      "crowd_stagger": 0,
+      "crowd_clearance": 0,
+      "crowd_continuity": 0
+    },
+    "lineage": [
+      "sikh-crowd-grounded-clearance",
+      "sikh-crowd-clearance",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-crowd-grounded-clearance": 108,
+      "sikh-crowd-clearance": 108,
+      "trailer01": 792,
+      "release01": 792
+    },
+    "retirement": [],
+    "warnings": [
+      "lead_step",
+      "crowd_stagger",
+      "crowd_clearance",
+      "crowd_continuity"
+    ],
+    "blocked_features": [
+      "lead_step",
+      "crowd_stagger",
+      "crowd_clearance",
+      "crowd_continuity"
+    ],
+    "proof_stamps": {
+      "lead_step": "historical-baseline",
+      "crowd_stagger": "historical-baseline",
+      "crowd_clearance": "historical-baseline",
+      "crowd_continuity": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "review_results": [
+    {
+      "internal": {
+        "status": "PARTIAL",
+        "observation": "The cool-down of the short step is cut off. The lead shoe plants by Sikh 396; clothing overlaps and the following shoe only settles at 406, outside the shot. Still views do not qualify weight transfer or natural motion at speed.",
+        "report": {
+          "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/REVIEW.md",
+          "sha256": "af7d00a2003ce5ca023e5733d7b87cd5223bb0f0b96ae3dc5885b42a29fed051"
+        }
+      },
+      "independent": {
+        "status": "FAIL",
+        "verdicts": {
+          "supported_read:body": "NOT_RUN",
+          "group_read:front_faces": "NOT_RUN",
+          "group_read:passing_body": "NOT_RUN"
+        },
+        "scope": "Actual change in audience coverage during Sikh frames 384 through 403 and cut to 404. Evaluate both sides making room and whether the short step shows its support. Existing departure images provide context. Film stills only.",
+        "observation": "The visible compositions support the intended lane-opening arrangement, and the later samples place the rider along the corridor. Supported weight transfer and temporal readability remain unresolved. Inspection also covered the road, camera-facing depth, crowd, garment, guard bank and head; the approved rear-head details cannot be conclusively compared at the supplied candidate scale.",
+        "wider": {
+          "status": "NOT_RUN",
+          "observation": "The visible compositions support the intended lane-opening arrangement, and the later samples place the rider along the corridor. Supported weight transfer and temporal readability remain unresolved. Inspection also covered the road, camera-facing depth, crowd, garment, guard bank and head; the approved rear-head details cannot be conclusively compared at the supplied candidate scale.",
+          "views": [
+            "opening-in-film-camera",
+            "opening-at-closer-scale",
+            "support-in-motion",
+            "before-opening-through-next-shot",
+            "reverse-and-departure",
+            "departure-stance"
+          ],
+          "unlisted_findings": [
+            {
+              "region": "head",
+              "observation": "The rear turban silhouette is visible, but the approved donor's wrapping, hairline and ear relationship are insufficiently resolved for an exact comparison. This is an unresolved comparison, not a demonstrated mismatch.",
+              "views": [
+                "opening-in-film-camera",
+                "opening-at-closer-scale",
+                "reverse-and-departure"
+              ],
+              "severity": "uncertain"
+            }
+          ]
+        },
+        "response": {
+          "path": "results/sikh-crowd-finish-ab-20261125/two-bank-opening/independent/raw.json",
+          "sha256": "f67d3f6b1cd57c49d9f47cebf3a7a1711f9f55b5847c2f0722596ff72f82ebb4"
+        }
+      },
+      "production_ready": false
+    }
+  ]
+}
