@@ -1,0 +1,175 @@
+{
+  "candidate": {
+    "version": "Retained native cycle 19. Cycle 20 produced no replacement.",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c19-jaw-dress/scene.blend",
+        "sha256": "001865229f18ea796a869d866eb4ad4f3a2a057db4c71e3e51d7dcf1c481f586"
+      },
+      "neutral": {
+        "path": "results/sikh552-head/jaw-19/neutral-face.jpg",
+        "sha256": "5c83c02e512d7ba3f3cbaa197f97f93d969539149299ff21b077e462531a710e"
+      },
+      "reverse": {
+        "path": "results/sikh552-head/jaw-19/reverse.jpg",
+        "sha256": "78b7ea8134d3469f36cc8fdc54cd2b71ac3a953f0e581772d9d8546688d96efb"
+      },
+      "covered_reveal": {
+        "path": "results/sikh552-head/jaw-19/cloth-and-reveal.jpg",
+        "sha256": "4bf570a0680f4d8fa54392b0fa11e3cdeb564dbd333017db41a977edd3c8091c"
+      },
+      "eyes": {
+        "path": "results/sikh552-head/jaw-19/eye-controls.jpg",
+        "sha256": "ea0c7993491739b18be0ce67319b7b84d42e3612122a7d52611c5946df8e3f6a"
+      },
+      "native_reveal": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c19-jaw-reveal/frame.png",
+        "sha256": "092d9dabc9099b7558b8100cddeba659d62d8fce997aabc7db7de4c4e20d8e98"
+      },
+      "native_rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c19-jaw-rear/frame.png",
+        "sha256": "bbd26b1f60689edd3f5a009575f5ed83f80a88ebfdd26cafb8d58d3a13756fb1"
+      },
+      "native_high-rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c19-jaw-high-rear/frame.png",
+        "sha256": "e77ec2c7e6c60c714cdaebbf8d49a0b09d0383dd19e9afee3a2fe650166b2b2c"
+      },
+      "native_covered": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c19-jaw-covered/frame.png",
+        "sha256": "a2c9c975c348d99a4303e75235288bba835d6e22a98e602e4b13be9009830624"
+      },
+      "native_front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c19-jaw-front/frame.png",
+        "sha256": "65d57cae161e46047b2fd5257d0ac22c29e71eb5dfdb026535095fce90b02d4c"
+      },
+      "ear_and_cover": {
+        "path": "results/sikh552-head/jaw-19/ear-and-cover.jpg",
+        "sha256": "39367e6835e982d3d5a7d1972279b7572b93ccb70b818e70756e32f23a2ab6ed"
+      },
+      "orbital_poses": {
+        "path": "results/sikh552-head/jaw-19/blink-and-gaze.jpg",
+        "sha256": "b4a8ec78192713b1178864501bb72583639a8a17b98f8dfe259460c99c9c26ef"
+      },
+      "construction_and_section": {
+        "path": "results/sikh552-head/jaw-19/construction-and-section.jpg",
+        "sha256": "42ee0f3fe25ea86df8eb7f577e506583b31730653c6325e5d2820a868c6924c9"
+      },
+      "dressed_junction": {
+        "path": "results/sikh552-head/jaw-19/dressed-junction.jpg",
+        "sha256": "e8bcb1a546d22cc7c763285d3fb0b0bc4a2bf073a4291d08b4170a7a54af5212"
+      },
+      "reverse_junction": {
+        "path": "results/sikh552-head/jaw-19/reverse-junction.jpg",
+        "sha256": "909c0477b2a1aba92700e2e8ccf21d781b4d445af842b8564c91404e0b655b37"
+      },
+      "section_data": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c19-jaw-dress/patch-evidence.json",
+        "sha256": "d17ababac5dc84c6ee0989e90cd7bd40be786c2544815f88fab0273c02dc5b5a"
+      },
+      "assembled_section": {
+        "path": "results/sikh552-head/jaw-19-junction/assembled-ear-section.jpg",
+        "sha256": "c3cdb123ad0a1045710e844cfff34d133f6ffe863265c7c39878d0f2f1cddd38"
+      },
+      "terminal_patches": {
+        "path": "results/sikh552-head/jaw-19-junction/terminal-native-patches.jpg",
+        "sha256": "fb7cd5aebc69682846e447255cac3f2850f80a660bb9b1b80d5622e79bf34a85"
+      },
+      "reverse_and_patches": {
+        "path": "results/sikh552-head/jaw-19-junction/reverse-and-measured-patches.jpg",
+        "sha256": "86b9f6ebe0a1d825238c06da0817638baf11d93198cf41698cffb2d2a424c815"
+      },
+      "face_with_orbits": {
+        "path": "results/sikh552-head/jaw-19-junction/face-with-orbits.jpg",
+        "sha256": "bed289c1f4f798546806be56118ec17a4465f2e101c816b37ed40d406fc4aaa2"
+      }
+    }
+  },
+  "domain": "Recurring Sikh motorcycle rider. Uncovered face, rooted wavy beard, an authentic indigo Punjabi crown around the nape and above-ear face-cover tuck. Separate facial expression controls are diagnostic; full-body acting is downstream.",
+  "criteria": [
+    "two_view_fit"
+  ],
+  "views": [
+    {
+      "id": "neutral",
+      "role": "intended",
+      "cells": [
+        "two_view_fit:source"
+      ],
+      "image": {
+        "path": "results/sikh552-head/jaw-19-junction/face-with-orbits.jpg",
+        "sha256": "bed289c1f4f798546806be56118ec17a4465f2e101c816b37ed40d406fc4aaa2"
+      }
+    },
+    {
+      "id": "reverse",
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source"
+      ],
+      "image": {
+        "path": "results/sikh552-head/jaw-19-junction/reverse-and-measured-patches.jpg",
+        "sha256": "86b9f6ebe0a1d825238c06da0817638baf11d93198cf41698cffb2d2a424c815"
+      }
+    },
+    {
+      "id": "covered_reveal",
+      "role": "intended",
+      "cells": [
+        "two_view_fit:source"
+      ],
+      "image": {
+        "path": "results/sikh552-head/jaw-19/dressed-junction.jpg",
+        "sha256": "e8bcb1a546d22cc7c763285d3fb0b0bc4a2bf073a4291d08b4170a7a54af5212"
+      }
+    },
+    {
+      "id": "assembled_section",
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source"
+      ],
+      "image": {
+        "path": "results/sikh552-head/jaw-19-junction/assembled-ear-section.jpg",
+        "sha256": "c3cdb123ad0a1045710e844cfff34d133f6ffe863265c7c39878d0f2f1cddd38"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "approved-identity",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "role": "Director-approved likeness and costume. Judge facial character, mature angular features, broad natural beard and asymmetrically crossed indigo turban.",
+      "limits": "Painted angle provides identity and direction. It does not depict every side or prescribe identical lighting."
+    },
+    {
+      "id": "turnaround",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/actor-turnaround.png",
+        "sha256": "25a701433545747bbdd94ba4a11baba99ce936eef9b60a6a404984ac0561db6a"
+      },
+      "role": "Four-view construction reference for wrap volume, diagonal folds and wavy facial hair through both sides and the nape.",
+      "limits": "Derived guide. Original approved character portrait has highest identity authority."
+    },
+    {
+      "id": "construction-and-blink",
+      "image": {
+        "path": "results/sikh552-head/jaw-19/lid-and-cloth-references.jpg",
+        "sha256": "68229fca30783cffb441cfbdf7fe63932a17d96e87db40d8dd965991383d0a80"
+      },
+      "role": "Historical plate informs wrapped volume. Companion closeup of this actor with both eyes gently shut sets the lash seam, upper-lid crease and surrounding anatomical form.",
+      "limits": "Different reference subjects and purposes; neither is a candidate frame or a full-speed blink."
+    },
+    {
+      "id": "film-reference",
+      "image": {
+        "path": ".runtime/art-direction/series01-facebuilder-trial-01/natural152-preview-16/front.png",
+        "sha256": "dbb5874780754d14e0639739aab6be64fd0c9c9858fa0648f1c354437ba1c529"
+      },
+      "role": "Previous recurring principal sets the film's illustrated surface detail and anatomical believability.",
+      "limits": "Different individual. She does not supply facial anatomy, hair or costume design for this rider."
+    }
+  ]
+}

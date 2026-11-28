@@ -1,0 +1,178 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "neutral",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Front and opposing oblique views clearly show facial character, beard silhouette and crossed turban folds. The ears and nape are largely concealed."
+      },
+      {
+        "id": "reverse",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Rear and profile panels expose wrap volume and the nape. Separate bare-ear and cloth-terminal panels show local construction, but do not fully establish the assembled junction beneath the turban."
+      },
+      {
+        "id": "covered_reveal",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Covered and released appearances are available for comparison. The cover hides the lower facial anatomy, and its upper attachment remains partly concealed in the dressed view."
+      },
+      {
+        "id": "eyes",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The supplied crops clearly show brows, open eyes and closed-lid forms. They do not establish the remainder of the head."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The indigo crossing pattern, strong brows and moustache preserve recognizable character cues. However, the beard reads as a compact, rounded mass with grouped downward strands and a narrow central finish. The approved portrait has a broader, more irregular, naturally wavy beard integrated into weathered cheek and sideburn transitions. This materially weakens the intended likeness across the approach and released views. Closed-eye crops show discernible lash seams and upper-lid folds; no missing closed-lid form is established by these images.",
+        "reference_comparable": true,
+        "projection_limits": "Lighting and rendering differ from the painted portrait, so color and highlight differences alone are not defects. The separate construction panels cannot establish concealed contact beneath the dressed turban; that hidden ear/cloth relationship remains NOT_RUN. Still images establish appearances only.",
+        "mismatches": [
+          {
+            "observation": "The beard silhouette and internal flow are overly consolidated into a rounded, centrally tapered mass, losing the approved broad, uneven, wavy facial-hair construction.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The visible cloth tail beside the neck reads as a thin, relatively featureless strip, with substantially less folded volume than the approved draped end.",
+            "severity": "optional",
+            "required_form": false
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The visible beard mismatch prevents the intended likeness from reading consistently. Inspection of the additional facial regions also finds reduced mature facial character and an unresolved concealed ear attachment. The exposed ear does not by itself prove a collision or malformed attachment.",
+      "views": [
+        "neutral",
+        "reverse",
+        "covered_reveal",
+        "eyes"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "brow",
+          "observation": "The brows retain their expressive furrow, but the dense, sharply bounded brow masses and deep surrounding shadows simplify the more varied brow-to-forehead transitions in the approved portrait.",
+          "views": [
+            "neutral",
+            "covered_reveal",
+            "eyes"
+          ],
+          "severity": "optional"
+        },
+        {
+          "region": "cheeks",
+          "observation": "The exposed cheeks have smoother, more uniform planes and less developed weathering than the approved mature face. This contributes to a younger, less rugged appearance; identical painted lighting is not required.",
+          "views": [
+            "neutral",
+            "reverse",
+            "covered_reveal"
+          ],
+          "severity": "optional"
+        },
+        {
+          "region": "ears",
+          "observation": "The bare-ear panels show an outer rim, inner depression and lobe. At the covered terminal, cloth obscures part of the upper ear, while the dressed turban conceals the surrounding junction. Clearance and attachment beneath those coverings cannot be established from the supplied views.",
+          "views": [
+            "reverse",
+            "covered_reveal"
+          ],
+          "severity": "uncertain"
+        },
+        {
+          "region": "nose",
+          "observation": "The front views read as narrower and more sharply pinched around the nose tip and alar transition than the approved portrait. Oblique projection and lighting limit the certainty of this shape comparison.",
+          "views": [
+            "neutral",
+            "reverse",
+            "covered_reveal"
+          ],
+          "severity": "optional"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a22272-b9c6-7682-b0ab-2dacf57eb1a7",
+    "turn_id": "01a22272-ba24-72e1-8be3-66cffb8dbc59",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21889,
+        "inputTokens": 18925,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2964,
+        "reasoningOutputTokens": 2070
+      },
+      "last": {
+        "totalTokens": 21889,
+        "inputTokens": 18925,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2964,
+        "reasoningOutputTokens": 2070
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

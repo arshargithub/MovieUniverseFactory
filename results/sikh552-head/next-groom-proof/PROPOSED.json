@@ -1,0 +1,23 @@
+{
+  "status": "PROPOSED ONLY. No exception registered and no new native trial authorized.",
+  "source": "asset-library/characters/sikh-rider/head/rider-head-and-pagg-c19.blend",
+  "task": "sikh552-rider-face-turban",
+  "existing_slots": 80,
+  "requested_limit": 3,
+  "scope": "Replace the opaque beard mass as the visible jaw edge. Keep the fitted face, eyes, turban and tuck. First prove the cheek growth; then prove the broad uneven ends; integrate only with a positive previous proof. No additional spending.",
+  "authoring_recipes": [
+    {
+      "path": "results/sikh552-head/next-groom-proof/rooted_cheek_and_jaw_guides.json",
+      "sha256": "4639030b6e21594337489afe4bb50c76c99f7de2c87119bdaec7a0d8a2799c12"
+    },
+    {
+      "path": "results/sikh552-head/next-groom-proof/irregular_wavy_lower_locks.json",
+      "sha256": "899111e8616d85bacabe15ea8d0cb3d9316c671ff22abdaa0955e741485d9652"
+    },
+    {
+      "path": "results/sikh552-head/next-groom-proof/verify_covered_and_released_groom.json",
+      "sha256": "787d740995155e136a462c7869cef0d052eeb32f849e408787364cdf4ebaea16"
+    }
+  ],
+  "acceptance": "Layered cheek roots, distinct irregular wavy borders in both obliques and profile, preserved face and nape; keep beard-clearance checks in the covered pose. Require fresh independent exact-asset review. Stop without automatic variants."
+}

@@ -1,0 +1,143 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "neutral",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Front and opposing oblique views show facial character, beard silhouette and crossed turban folds."
+      },
+      {
+        "id": "reverse",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Rear and profile views expose the nape and beard silhouette. The bare-ear and crown-hidden panels expose separate components, but the assembled ear interface remains concealed."
+      },
+      {
+        "id": "covered_reveal",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Released and covered appearances are supplied. The dressed closeup conceals the ear beneath the wrap; the cutaway removes the outer crown."
+      },
+      {
+        "id": "eyes",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Open and closed stills show expressive brows, closed lash seams and upper-lid creases."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "NOT_RUN",
+        "observation": "The angular face, strong brows, broad beard and asymmetric indigo wrap retain recognizable identity. Rear wrap volume covers the nape coherently. The critical relationship between the ear, covering strip and outer wrap cannot be established from the assembled views; removing the crown does not show that complete relationship.",
+        "reference_comparable": true,
+        "projection_limits": "The approved portrait establishes likeness rather than every hidden surface. The supplied section traces do not show the surrounding anatomy and complete cloth assembly together. Ear seating remains unverified.",
+        "mismatches": [
+          {
+            "observation": "The beard has a comparatively blunt, uniform lower contour and predominantly straight strands, reducing the irregular wavy masses visible in the approved portrait and turnaround.",
+            "severity": "optional",
+            "required_form": false
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "NOT_RUN",
+      "observation": "The visible brow, cheeks and nose support the intended mature character; the closed-eye stills retain recognizable lid anatomy. The dressed ear relationship remains concealed, preventing a complete assessment of the affected regions.",
+      "views": [
+        "neutral",
+        "reverse",
+        "covered_reveal",
+        "eyes"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "ears",
+          "observation": "The bare ear is visible separately, but the assembled wrap hides its relationship to the covering strip and outer crown. Anatomical clearance and seating cannot be confirmed from these images.",
+          "views": [
+            "reverse",
+            "covered_reveal"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a2227b-6139-7342-9ca6-27c6905e5841",
+    "turn_id": "01a2227b-617c-7843-88c2-0f9fda613c29",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21375,
+        "inputTokens": 19139,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2236,
+        "reasoningOutputTokens": 1692
+      },
+      "last": {
+        "totalTokens": 21375,
+        "inputTokens": 19139,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2236,
+        "reasoningOutputTokens": 1692
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

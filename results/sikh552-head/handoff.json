@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "reason": "method_stop",
+  "evidence": {
+    "pass_review_summary": {
+      "path": "results/sikh552-head/review-result.json",
+      "sha256": "a4edbcb017298a7874fb9e221898599d31046af06f1fd9bac1440d43ba495d99"
+    },
+    "scoped_proof": {
+      "path": "results/sikh552-head/retained-outcome.json",
+      "sha256": "dc7a542a7e8d4f49d775ad33af5c5a77d450e4f3d7218c3ad8dd1fcc252e314c"
+    },
+    "full_gate": {
+      "path": "results/sikh552-head/jaw-19-junction/learning-gate.json",
+      "sha256": "4a7d96c2202f01b8326bbe2202271f09fc258b3f2124c02b4eec5393526a941a"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh552-rider-face-turban",
+  "cycle": 20,
+  "progress": {
+    "task": "sikh552-rider-face-turban",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 20,
+    "historical_slots": 0,
+    "remaining": 80,
+    "feature_age": {
+      "face_identity": 20,
+      "crown_construction": 20,
+      "groom_and_reveal": 20
+    },
+    "completed_result_age": {
+      "face_identity": 20,
+      "crown_construction": 20,
+      "groom_and_reveal": 20
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "face_identity": 0,
+      "crown_construction": 0,
+      "groom_and_reveal": 0
+    },
+    "lineage": [
+      "sikh-rider-facebuilder-fit",
+      "sikh-rider-identity",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-rider-facebuilder-fit": 20,
+      "sikh-rider-identity": 20,
+      "trailer01": 815,
+      "release01": 815
+    },
+    "retirement": [],
+    "warnings": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "blocked_features": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "proof_stamps": {
+      "face_identity": "historical-baseline",
+      "crown_construction": "historical-baseline",
+      "groom_and_reveal": "historical-baseline"
+    },
+    "investment_review_required": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "scope_review_required": false
+  },
+  "review_results": [
+    {
+      "internal": {
+        "status": "PARTIAL",
+        "observation": "The construction views establish the same crown at the nape and a physical tuck in a local section. The native face keeps the heavy brow and long bridge. In the obliques, the lower beard still has a blunt edge and the transition from cheek skin to growth is too abrupt. Withhold protagonist acceptance.",
+        "report": {
+          "path": "results/sikh552-head/jaw-19-junction/builder-review.json",
+          "sha256": "7164da97c2fde821237165ba54907886e3e46a5ed29291716ea14d41deb6b9d7"
+        }
+      },
+      "independent": {
+        "status": "FAIL",
+        "verdicts": {
+          "two_view_fit:source": "FAIL"
+        },
+        "scope": "Recurring Sikh motorcycle rider. Uncovered face, rooted wavy beard, an authentic indigo Punjabi crown around the nape and above-ear face-cover tuck. Separate facial expression controls are diagnostic; full-body acting is downstream.",
+        "observation": "The brows and nose retain the intended rugged facial character. The visible cheek-hair transitions undermine anatomical believability. The concealed ear junction also remains incompletely established by the supplied local views.",
+        "wider": {
+          "status": "FAIL",
+          "observation": "The brows and nose retain the intended rugged facial character. The visible cheek-hair transitions undermine anatomical believability. The concealed ear junction also remains incompletely established by the supplied local views.",
+          "views": [
+            "neutral",
+            "reverse",
+            "covered_reveal",
+            "assembled_section"
+          ],
+          "unlisted_findings": [
+            {
+              "region": "cheeks",
+              "observation": "The released oblique views show sharply bounded dark hair patches along the upper beard edge, producing an applied-patch appearance rather than a natural cheek-to-beard transition.",
+              "views": [
+                "neutral",
+                "covered_reveal"
+              ],
+              "severity": "blocking"
+            },
+            {
+              "region": "ears",
+              "observation": "The inspection window reveals part of the ear beside the face-cover end. The section depicts separated layer traces, but neither view establishes the complete concealed tuck and its continuity around the ear; coherence of that critical junction remains uncertain.",
+              "views": [
+                "reverse",
+                "covered_reveal",
+                "assembled_section"
+              ],
+              "severity": "uncertain"
+            }
+          ]
+        },
+        "response": {
+          "path": "results/sikh552-head/jaw-19-junction/independent/raw.json",
+          "sha256": "f2d9fd3d6801acb6b367026d6b6ca5d9dfecf255671726fc1813780e0bd921d7"
+        }
+      },
+      "production_ready": false
+    }
+  ]
+}

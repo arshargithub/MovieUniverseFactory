@@ -1,0 +1,158 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "neutral",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Front and oblique views expose the brows, nose, cheeks and beard. The wrap conceals the ears; the nape is not exposed."
+      },
+      {
+        "id": "reverse",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Profile and rear views expose the wrap silhouette, nape and beard profile. The ear-to-wrap relationship remains concealed."
+      },
+      {
+        "id": "covered_reveal",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Released and covered stills show facial identity and cloth placement. The crown-hidden inset exposes part of the ear relationship, with surrounding wrap removed from that inset."
+      },
+      {
+        "id": "assembled_section",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The inspection window exposes the ear and face-cover end locally. The adjacent section supplies a limited cut through the layers, rather than the complete concealed junction."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The strong brows, angular nose and asymmetrically crossed indigo wrap retain recognizable elements of the protagonist. The beard, however, reads as a blunt, downward-combed curtain with consolidated lobes rather than the approved broad, irregular, wavy beard. Abrupt cheek-hair patches further weaken its natural attachment to the face.",
+        "reference_comparable": true,
+        "projection_limits": "Lighting and rendering differences do not require identical surface treatment. The supplied stills support silhouette and facial-form comparisons, but the local inspection window and section do not establish the complete concealed ear-and-cloth relationship.",
+        "mismatches": [
+          {
+            "observation": "Across the front, oblique and profile views, the beard has a comparatively uniform downward flow and blunt lower contour, losing the approved beard's irregular waves, spreading side volume and natural taper.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The oblique cheek-to-beard boundaries contain abrupt angular dark patches with little visible transition into surrounding facial hair, weakening the intended naturally growing, weathered beard.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The brows and nose retain the intended rugged facial character. The visible cheek-hair transitions undermine anatomical believability. The concealed ear junction also remains incompletely established by the supplied local views.",
+      "views": [
+        "neutral",
+        "reverse",
+        "covered_reveal",
+        "assembled_section"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "cheeks",
+          "observation": "The released oblique views show sharply bounded dark hair patches along the upper beard edge, producing an applied-patch appearance rather than a natural cheek-to-beard transition.",
+          "views": [
+            "neutral",
+            "covered_reveal"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "ears",
+          "observation": "The inspection window reveals part of the ear beside the face-cover end. The section depicts separated layer traces, but neither view establishes the complete concealed tuck and its continuity around the ear; coherence of that critical junction remains uncertain.",
+          "views": [
+            "reverse",
+            "covered_reveal",
+            "assembled_section"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a2227d-a1c3-7d20-8b9b-0f8d76e9bb6e",
+    "turn_id": "01a2227d-a20e-7a60-ad23-155d7484081d",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22688,
+        "inputTokens": 20201,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2487,
+        "reasoningOutputTokens": 1780
+      },
+      "last": {
+        "totalTokens": 22688,
+        "inputTokens": 20201,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2487,
+        "reasoningOutputTokens": 1780
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

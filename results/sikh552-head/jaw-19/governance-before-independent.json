@@ -1,0 +1,57 @@
+{
+  "task": "sikh552-rider-face-turban",
+  "decision": "STOP_AND_REALLOCATE",
+  "spent": 20,
+  "historical_slots": 0,
+  "remaining": 80,
+  "feature_age": {
+    "face_identity": 20,
+    "crown_construction": 20,
+    "groom_and_reveal": 20
+  },
+  "completed_result_age": {
+    "face_identity": 20,
+    "crown_construction": 20,
+    "groom_and_reveal": 20
+  },
+  "unresolved_cycles": [],
+  "ineffective_interventions": {
+    "face_identity": 0,
+    "crown_construction": 0,
+    "groom_and_reveal": 0
+  },
+  "lineage": [
+    "sikh-rider-facebuilder-fit",
+    "sikh-rider-identity",
+    "trailer01",
+    "release01"
+  ],
+  "ancestor_spent": {
+    "sikh-rider-facebuilder-fit": 20,
+    "sikh-rider-identity": 20,
+    "trailer01": 815,
+    "release01": 815
+  },
+  "retirement": [],
+  "warnings": [
+    "face_identity",
+    "crown_construction",
+    "groom_and_reveal"
+  ],
+  "blocked_features": [
+    "face_identity",
+    "crown_construction",
+    "groom_and_reveal"
+  ],
+  "proof_stamps": {
+    "face_identity": "historical-baseline",
+    "crown_construction": "historical-baseline",
+    "groom_and_reveal": "historical-baseline"
+  },
+  "investment_review_required": [
+    "face_identity",
+    "crown_construction",
+    "groom_and_reveal"
+  ],
+  "scope_review_required": false
+}

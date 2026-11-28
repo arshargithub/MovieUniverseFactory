@@ -1,0 +1,46 @@
+{
+  "native": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c19-jaw-dress/scene.blend",
+    "sha256": "001865229f18ea796a869d866eb4ad4f3a2a057db4c71e3e51d7dcf1c481f586"
+  },
+  "source_geometry_identical": true,
+  "reopens_with_addon_disabled": 21,
+  "source_vertices": 18024,
+  "neutral_frame_pixel_identical_after_blink": true,
+  "bilateral_eye_region_pixel_changes_over_14": {
+    "gaze-front": [
+      132,
+      190
+    ],
+    "blink-front": [
+      1424,
+      1377
+    ],
+    "gaze": [
+      99,
+      208
+    ],
+    "blink": [
+      1103,
+      1305
+    ]
+  },
+  "geometry_clearance": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c14-clearance-dress/patch-evidence.json",
+    "sha256": "8adf84bb069ba7abcbc1af95d5cb0ebc10267e00d90e7ddf339118307ccefe1d"
+  },
+  "latest_native_check": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c19-jaw-dress/patch-evidence.json",
+    "sha256": "d17ababac5dc84c6ee0989e90cd7bd40be786c2544815f88fab0273c02dc5b5a"
+  },
+  "eyeball_mask_areas": {
+    "eye-mask-open": 569,
+    "eye-mask-closed": 0
+  },
+  "ocular_source": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c11-eye-fit-dress/patch-evidence.json",
+    "sha256": "2b89adf20659c1ab1a6ba2dc003259672634c931f9a63977f99e7ab32437d924"
+  },
+  "dimensions": "768 square proof frames",
+  "limitations": "The two end states and still eye poses do not establish unwrap timing, cloth dynamics, an attached neck, or dialogue."
+}
