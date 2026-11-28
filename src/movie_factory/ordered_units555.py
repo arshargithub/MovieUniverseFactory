@@ -116,3 +116,29 @@ def clear(controller,task,report,receipt,event_id):
         require(checked and checked['independent'],'FRESH_CRITIC_REQUIRED')
         eyes.append(con,event_id,'ordered555_clear',dict(task=task,cycle=st['cycle'],definition=bound,unit=unit['name'],
             report=report,receipt=receipt,native=r['candidate']['artifacts']['native'],director_approved=False))
+
+def validate_static_queue(root,con,state,queue):
+    """Offer a complete reviewed static package to its Director for first acceptance."""
+    from . import quality_readiness511 as quality
+    require(queue.get('status')=='AWAITING_DIRECTOR_STATIC_REVIEW' and queue.get('ordered_static555') is True,
+            'STATIC_QUEUE_SCOPE')
+    require(queue.get('director_approved') is False and queue.get('production_approved') is False
+            and queue.get('open_visible_defects')==[], 'STATIC_PENDING_ONLY')
+    require(not state['brief'].get('quality511',{}).get('motion_timing')
+            and not any(c.get('human_av') for c in state['brief']['production_contract397']['criteria']), 'STATIC_ONLY')
+    active=registered_package(root,con,state)
+    require(active and len(active[1]['units'])==len(active[2]) and active[2],'PARENT_HAS_OPEN_UNIT')
+    last=active[2][-1]
+    require(queue.get('task')==state['task'] and queue.get('cycle')==state['cycle']==last['cycle']
+            and last['native']==queue['candidate']['artifacts'].get('native')
+            and queue.get('pass_internal_review')==last['report'], 'STATIC_FINAL_NATIVE')
+    for row in active[2]:
+        r=eyes._receipt(root,con,row['receipt'],acceptance_required=False)
+        require(r['visual_verdict']=='PASS' and not r['stale_by_new_evidence'],'STATIC_REVIEW_OPEN')
+    require(r['candidate_digest']==pk.digest(queue['candidate']) and queue.get('independent_critic_request')==r['request'],
+            'STATIC_FINAL_CANDIDATE')
+    if quality.policy(root,con):
+        actual=quality.read(root,queue.get('quality511_review'))
+        require(actual.get('candidate')==queue['candidate'],'STATIC_QUALITY_CANDIDATE')
+        quality.guard(root,con,state,actual['candidate'],actual)
+    require(pass_review.validate(root,con,state,queue),'STATIC_CRITIC_REQUIRED')

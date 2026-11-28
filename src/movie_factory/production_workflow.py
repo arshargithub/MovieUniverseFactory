@@ -1296,7 +1296,10 @@ class Controller:
                     if proposal.get('status') == 'AWAITING_DIRECTOR_STATIC_REVIEW':
                         from . import output_review485
                         with closing(self.connect()) as con:
-                            output_review485.validate_static_queue494(self.root, con, state, proposal)
+                            if proposal.get('ordered_static555') is True:
+                                ordered_units555.validate_static_queue(self.root, con, state, proposal)
+                            else:
+                                output_review485.validate_static_queue494(self.root, con, state, proposal)
                         director_av=True  # Pending human static judgment, never art promotion.
                     elif proposal.get('status') == 'AWAITING_DIRECTOR_AV':
                         validate_queue(self.root, proposal)

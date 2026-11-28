@@ -30,3 +30,16 @@ def test_multiple_declared_outcomes_require_registered_order_even_for_new_edit_t
     with pytest.raises(ValueError,match='REGISTER_DEPENDENCIES_FIRST'):
         ordered.before_edit(tmp_path,con,state,{'operation':'new_asset_edit'},None)
     ordered.before_edit(tmp_path,con,state,{'operation':'nihang_render'},None)
+
+def test_static_review_cannot_replace_motion_or_bypass_outstanding_units(tmp_path):
+    con=sqlite3.connect(':memory:');ledger.install(con)
+    queue=dict(status='AWAITING_DIRECTOR_STATIC_REVIEW',ordered_static555=True,
+               director_approved=False,production_approved=False,open_visible_defects=[])
+    state={'task':'actor','brief':{'production_contract397':{'criteria':[{'human_av':True}]}}}
+    with pytest.raises(ValueError,match='STATIC_ONLY'):
+        ordered.validate_static_queue(tmp_path,con,state,queue)
+    state['brief']['production_contract397']['criteria'][0]['human_av']=False
+    with pytest.raises(ValueError,match='PARENT_HAS_OPEN_UNIT'):
+        ordered.validate_static_queue(tmp_path,con,state,queue)
+    with pytest.raises(ValueError,match='STATIC_PENDING_ONLY'):
+        ordered.validate_static_queue(tmp_path,con,state,dict(queue,director_approved=True))
