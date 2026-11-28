@@ -1,0 +1,34 @@
+{
+  "id": "sikh_crowd_departure_editorial_110",
+  "phase": "execution",
+  "operation": "delivery",
+  "entities": [
+    "nihang_crowd"
+  ],
+  "query": "Audience continuity across clearance, eye direction in reverse, whole-body weight shift and foot contact at original timing. Reuse footage and original mix.",
+  "intent": "Conform the retained opening clearance, crossing and revised departure into a single review extract; test motion and attention across the edit.",
+  "inputs": {
+    ".runtime/requests/crowd-clearance-departure-c110-in-context.txt": "83a079cebbc41371aedc66628cdbe0f484394abf8e68b0f87a8df971e5444cbc",
+    "results/sikh-crowd-finish-ab-20261125/quiet-edge/edit-receipt.json": "df4c781e306bbb6ce15055fc2cc3abfe143ffa793223c2fa1c54310271b19c25",
+    "results/sikh-crowd-finish-ab-20261125/nearer-guard/collar/media-verification.json": "6e13cd044ff644e28498cf71599525ff8fd1d0620c621212803b1eda71f181c9",
+    "results/sikh-crowd-finish-ab-20261125/nearer-guard/collar/near-guard-numbered.metadata.json": "ea4c2e52bd17a5cfffbc226284aaa8e3b0d323848100c6325671b65fe1d600b5",
+    "results/sikh-crowd-finish-ab-20261125/clean-departure/departure-numbered.metadata.json": "454e500a123903b8efb8c5f2cfbeefbf2892bf46ac94ba9aaef5d874f147a70a",
+    "results/sikh-crowd-finish-ab-20261125/clean-departure/handoff-record.json": "0ce40cf9c69e2dabbc512da9e988a6f33ba66f1d28541a7b2b0eee79462a5caf",
+    "results/sikh-crowd-finish-ab-20261125/cast-pigment/edit-integrity.json": "b3d0160c55b5f30d52c31d02008cd8106b2327b73cfe00bfcef89e6bb78c966a",
+    "results/sikh-crowd-finish-ab-20261125/cast-pigment/cast-in-cut-map.json": "37f531a915405d58b0c2648d29c10c8afa6ca285ebdc9f26b76ab99ef826e8d5",
+    "results/sikh-crowd-finish-ab-20261125/body-yield/live-spectator.jpg": "2cbcfec4dac99195dadf99b444d2799d4ea71a2544e479f9119d86b29f1b0baa",
+    "results/sikh-crowd-finish-ab-20261125/quiet-edge/PLAN.md": "01042a4f408e3d86a13998a7802a08697de202f972f1b941e92a85e220f72f1d",
+    "results/sikh-crowd-finish-ab-20261125/clean-departure/SHOT_LEARNING.md": "132179fae7a082ddab26c935e28e4798d4c965fc39e1160dd3348846a24e4b98",
+    ".runtime/art-direction/series01-finish248/delivery01/pashtun-20s.mp4": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b",
+    "docs/knowledge/CURRENT_PRODUCTION_STATE.md": "01fc24282dbe2f3ef78e0b8be3e4121677454bb544c38b25005edd695f5b0ad9",
+    "results/sikh-crowd-finish-ab-20261125/cast-pigment/cast-in-cut.mp4": "cd966933f56e01d27c4d2cb1a31d3ba2e63ddd4d738ec46791f6a4e99dd82ff5"
+  },
+  "execution_authority": {
+    "source": ".runtime/requests/crowd-clearance-departure-c110-in-context.txt",
+    "scope": "Local conform and review only"
+  },
+  "max_context_characters": 42000,
+  "open_decisions": [],
+  "execution_prerequisites": [],
+  "preserve_accepted_artifact": "1004ed9f2e06d2eafb008c925eb9d266e8a13b8603086020e28d19e3b606722b"
+}

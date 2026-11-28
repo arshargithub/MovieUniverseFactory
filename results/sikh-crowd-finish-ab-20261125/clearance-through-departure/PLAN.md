@@ -1,0 +1,5 @@
+# Crowd clearance through departure
+
+The rider should pass through an opening made by people who keep their attention on him. Watch the outside guard's first step at Sikh 384–403, the lane at the cut to the rider at 404, and the far guard as the motorcycle passes him. Compare the first step against the documented compact placement and the coordinated trunk and feet of a real spectator following a vehicle. Rear views reveal the head bearing and the body; they do not show pupil direction.
+
+Use the existing native C96 clearance, C105 crossing, C110 departure and the retained ride-away. Preserve the source clock, picture framing and single continuous 162-frame audio bed. A source boundary at 445 is not a camera cut. Check both sides for a repeated frame, a dropped exposure, costume/lighting changes or a position jump. Make explicit which characters can actually be seen from each angle. Do not certify motion or sound from stills. The permitted result of this edit-only assessment is a numbered playback or a documented failure with the corresponding frames.
