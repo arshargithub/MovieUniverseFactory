@@ -1,0 +1,174 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "captured-step-and-live-bystander",
+        "status": "partial",
+        "visible_cells": [
+          "supported_read:body"
+        ],
+        "observation": "Reference poses establish stepping mechanics and restrained upper-body carriage; differing projections and clothing limit direct matching."
+      },
+      {
+        "id": "native-film-placement",
+        "status": "partial",
+        "visible_cells": [
+          "supported_read:body"
+        ],
+        "observation": "Head, shoulders, sash and boots are visible. Garment and neighboring legs obscure knee articulation and support attribution."
+      },
+      {
+        "id": "native-film-recovery",
+        "status": "partial",
+        "visible_cells": [
+          "supported_read:body"
+        ],
+        "observation": "Upper-body silhouettes remain composed across the sampled poses. Overlapping boots and concealed knees limit assessment of receiving-leg support."
+      },
+      {
+        "id": "continuous-belt-to-boots",
+        "status": "partial",
+        "visible_cells": [
+          "supported_read:body"
+        ],
+        "observation": "The crop connects sash, garment and boots, but the hem conceals the knees and boot overlap obscures contact details."
+      },
+      {
+        "id": "whole-person-three-quarter",
+        "status": "partial",
+        "visible_cells": [
+          "supported_read:body"
+        ],
+        "observation": "The isolated figure clarifies overall stance and prop placement. Knee articulation and actual sole loading remain indeterminate beneath the garment and boots."
+      },
+      {
+        "id": "prior-and-current-matched-poses",
+        "status": "partial",
+        "visible_cells": [
+          "supported_read:body"
+        ],
+        "observation": "Current head, shoulder and sash alignments are more restrained than the supplied previous poses. The comparison does not resolve the concealed support mechanics."
+      },
+      {
+        "id": "in-the-rider-edit",
+        "status": "partial",
+        "visible_cells": [
+          "supported_read:body"
+        ],
+        "observation": "The bank and open ground are visible in the edit samples; the guard is too small to establish sole contact or knee loading, and cuts limit spatial comparison with the motorcycle."
+      }
+    ],
+    "cells": [
+      {
+        "id": "supported_read:body",
+        "status": "NOT_RUN",
+        "observation": "The current sampled poses show restrained head and shoulder displacement and a composed sash relative to the previous comparison. Boot placement differs slightly, but the evidence does not clearly establish perceptible knee work or pelvis support over the receiving leg. Restrained upper-body poses alone cannot establish the required supported yield.",
+        "reference_comparable": true,
+        "projection_limits": "The physical reference supports qualitative mechanics comparison, with different people, approaches and projections. In the candidate views, the garment conceals the knees, overlapping boots complicate support attribution, and actual sole loading cannot be established from the supplied stills. Continuous gliding, rebound or bob cannot be judged.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "NOT_RUN",
+      "observation": "The visible garment, head, guard bank and props show no definite additional blocking defect. Critical ground support and the guard's clearance relative to the bike path remain unresolved, preventing a complete assessment of the intended lane opening.",
+      "views": [
+        "native-film-placement",
+        "native-film-recovery",
+        "continuous-belt-to-boots",
+        "whole-person-three-quarter",
+        "prior-and-current-matched-poses",
+        "in-the-rider-edit"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "actual loaded sole",
+          "observation": "Visible boot outlines do not establish which sole bears weight or whether its contact supports the pelvis in the receiving pose.",
+          "views": [
+            "continuous-belt-to-boots",
+            "whole-person-three-quarter",
+            "native-film-recovery"
+          ],
+          "severity": "uncertain"
+        },
+        {
+          "region": "approved bike path / rider corridor / camera-facing depth",
+          "observation": "Open ground is visible beside the bank, but the separate camera views do not establish the guard's depth and clearance relative to the bike's path through the corridor.",
+          "views": [
+            "native-film-placement",
+            "native-film-recovery",
+            "in-the-rider-edit"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.0; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a220c7-c867-72b3-a4b2-79c5e62fd244",
+    "turn_id": "01a220c7-c8a8-7fd2-98f9-84cb8252db3b",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21663,
+        "inputTokens": 19602,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2061,
+        "reasoningOutputTokens": 1250
+      },
+      "last": {
+        "totalTokens": 21663,
+        "inputTokens": 19602,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2061,
+        "reasoningOutputTokens": 1250
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

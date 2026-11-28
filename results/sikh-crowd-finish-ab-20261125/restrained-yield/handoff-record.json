@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "reason": "method_stop",
+  "evidence": {
+    "pass_review_summary": {
+      "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/review-result.json",
+      "sha256": "d55d3036e56d34646783cd92e2b0c8a2d0bfc6918e72f7eb2df51305e43b80c8"
+    },
+    "scoped_proof": {
+      "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/disposition.json",
+      "sha256": "08c8b8115bace66a2f54e9123fb5d944927b3ecee4c4d2005cfab25530ad6bce"
+    },
+    "full_gate": {
+      "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/knowledge-gate.json",
+      "sha256": "e5eb8218a1ff42b1dc4433330c1f0179332bcdfad0b906160f287498c13a4398"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh-crowd-continuous",
+  "cycle": 114,
+  "progress": {
+    "task": "sikh-crowd-continuous",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 111,
+    "historical_slots": 0,
+    "remaining": 135,
+    "feature_age": {
+      "lead_step": 111,
+      "crowd_stagger": 111,
+      "crowd_clearance": 111,
+      "crowd_continuity": 111
+    },
+    "completed_result_age": {
+      "lead_step": 110,
+      "crowd_stagger": 110,
+      "crowd_clearance": 110,
+      "crowd_continuity": 110
+    },
+    "unresolved_cycles": [
+      "sikh-crowd-continuous:114"
+    ],
+    "ineffective_interventions": {
+      "lead_step": 0,
+      "crowd_stagger": 0,
+      "crowd_clearance": 0,
+      "crowd_continuity": 0
+    },
+    "lineage": [
+      "sikh-crowd-grounded-clearance",
+      "sikh-crowd-clearance",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-crowd-grounded-clearance": 111,
+      "sikh-crowd-clearance": 111,
+      "trailer01": 795,
+      "release01": 795
+    },
+    "retirement": [],
+    "warnings": [
+      "lead_step",
+      "crowd_stagger",
+      "crowd_clearance",
+      "crowd_continuity"
+    ],
+    "blocked_features": [
+      "lead_step",
+      "crowd_stagger",
+      "crowd_clearance",
+      "crowd_continuity"
+    ],
+    "proof_stamps": {
+      "lead_step": "historical-baseline",
+      "crowd_stagger": "historical-baseline",
+      "crowd_clearance": "historical-baseline",
+      "crowd_continuity": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "review_results": [
+    {
+      "internal": {
+        "status": "PASS",
+        "observation": "In the matched full-camera exposures the trousers and boots change stance beneath a nearly level gold sash. The right boot plants and stays put while the trailing boot gathers. The visibly smaller head travel and sash roll are supported by the measured native projections. Both independent reviews observed this reduction. The cloth hides the working knee and neither the critic nor the source geometry establishes physical loading. The sampled subsequent rider views show an open lane but do not qualify continuous corridor clearance.",
+        "report": {
+          "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/BUILDER_REVIEW.json",
+          "sha256": "d56bd34da64baabd15748b5d4141e6c7c2448013b0b42206a38a2b406cf1d67a"
+        }
+      },
+      "independent": {
+        "status": "FAIL",
+        "verdicts": {
+          "supported_read:body": "NOT_RUN"
+        },
+        "scope": "Rightward step by the foreground guard at the inside edge of the right bank, beside the open lane. He is near image centre with his back to the film camera and an ochre sash. Judge his receiving step as the lane opens in Sikh 384 to 403. Check whether the head, shoulders and gold sash make a small, unobtrusive adjustment while the knees and feet still transfer the body. Check the changed amount against the rejected C112 film in the two-row matched sheet, posture under the clothes, gaze, props, and the return at 404. Flag freezing, skating or arm/upper-body rocking. Calibrate to visible human movement and scale. Sampled pictures only.",
+        "observation": "The visible head, garment and guard-bank arrangement show no clear additional blocking defect. The critical support relationship remains unresolved, and the supplied rider samples do not establish the intervening clearance relative to the approved bike path.",
+        "wider": {
+          "status": "NOT_RUN",
+          "observation": "The visible head, garment and guard-bank arrangement show no clear additional blocking defect. The critical support relationship remains unresolved, and the supplied rider samples do not establish the intervening clearance relative to the approved bike path.",
+          "views": [
+            "native-film-placement",
+            "native-film-recovery",
+            "evaluated-stance-and-pelvis",
+            "whole-person-three-quarter",
+            "prior-and-current-matched-poses",
+            "actual-rider-and-guards"
+          ],
+          "unlisted_findings": [
+            {
+              "region": "approved bike path and rider corridor",
+              "observation": "The rider occupies an apparently open corridor in the supplied views, but the intervening approach and its relationship to the yielding guard are not shown sufficiently to resolve clearance throughout the affected passage.",
+              "views": [
+                "native-film-recovery",
+                "actual-rider-and-guards"
+              ],
+              "severity": "uncertain"
+            }
+          ]
+        },
+        "response": {
+          "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/contact-critic/raw.json",
+          "sha256": "b7e83914f695098736e6c0f5a557d3b8425a8dbf9fc1b8ad32dad8e7c53a7e12"
+        }
+      },
+      "production_ready": false
+    }
+  ]
+}

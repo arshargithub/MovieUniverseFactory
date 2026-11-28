@@ -1,0 +1,71 @@
+{
+  "task": "sikh-crowd-continuous",
+  "cycle": 114,
+  "candidate": {
+    "artifacts": {
+      "actual-rider-and-guards": {
+        "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/passage-control.jpg",
+        "sha256": "a2135fa74f5e406c492febe6693f199245627b5113bd188eab9ed1208db52d3b"
+      },
+      "evaluated-stance-and-pelvis": {
+        "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/contact-control.jpg",
+        "sha256": "c8b18cd640357cac9a8f56ee06b561864ee12312a252fee1a00af98872b6cf06"
+      },
+      "film": {
+        "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/crowd-clearance-numbered.mp4",
+        "sha256": "cbc1083ebfbcf50c7ed54718a70fb4ba0aa137552b67de0ea0873f35454faff1"
+      },
+      "native-film-placement": {
+        "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/native-cut-1.png",
+        "sha256": "c31136e3a0ff9e72e307187f660a092e8004af859e11eff639a8152f05f424f4"
+      },
+      "native-film-recovery": {
+        "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/native-cut-2.png",
+        "sha256": "704a4f7084020f11c815104ec0557f358018ee7590b0110959d3715d516442ac"
+      },
+      "prior-and-current-matched-poses": {
+        "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/head-and-sash.jpg",
+        "sha256": "9a87ef7166e6f115f24cf1aeff7368e7cecc109799a86bbddd519aa77f9f18e4"
+      },
+      "whole-person-three-quarter": {
+        "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/isolated-transfer.jpg",
+        "sha256": "4a9f6e9c2fd67c513e8ffb1644b6a758c59bd6d3f390216acafc360bb5c6c855"
+      }
+    },
+    "version": "C114 quiet upper carriage in the Sikh edit"
+  },
+  "checks": [
+    {
+      "criterion": "supported_read:body",
+      "status": "PASS",
+      "observation": "In the matched full-camera exposures the trousers and boots change stance beneath a nearly level gold sash. The right boot plants and stays put while the trailing boot gathers. The visibly smaller head travel and sash roll are supported by the measured native projections. Both independent reviews observed this reduction. The cloth hides the working knee and neither the critic nor the source geometry establishes physical loading. The sampled subsequent rider views show an open lane but do not qualify continuous corridor clearance.",
+      "evidence": [
+        {
+          "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/all-twenty-poses.jpg",
+          "sha256": "379c20813541748aec217ddd15a428674f37bae2130beedc1e1a2bd4d9ac00d0"
+        },
+        {
+          "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/weight-comparison.jpg",
+          "sha256": "d482d784bc0e87482609352afc758c9dce2893497c724321fd8e18e6fa1e667e"
+        },
+        {
+          "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/isolated-transfer.jpg",
+          "sha256": "4a9f6e9c2fd67c513e8ffb1644b6a758c59bd6d3f390216acafc360bb5c6c855"
+        },
+        {
+          "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/all-checks.json",
+          "sha256": "0d21141653c2fc6029c18592876edea54c31d1562ab69a84b9ca452f185434f0"
+        }
+      ]
+    }
+  ],
+  "scope": "Sampled and consecutive visual poses, ground contact, cast, props and the cut. Director full-speed audiovisual judgment is pending.",
+  "report": {
+    "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/REVIEW.md",
+    "sha256": "cf5c08ad97e97aed5f25dfe3eeeed77149541b5ec7be942c75561b6c9dcc2fbf"
+  },
+  "edit": {
+    "path": "results/sikh-crowd-finish-ab-20261125/restrained-yield/edit-check.json",
+    "sha256": "4d367880f2421b8944e773107c11aa3a7a2b12f6d03f228c6bcceeda75079c69"
+  }
+}
