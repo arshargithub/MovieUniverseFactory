@@ -6,9 +6,9 @@ import numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
-PARENT = 'f9f3bd5ded22c1db946a8b11a56a32447222610ee78cf511e98ccbfc22b81a97'
-PATTERN_FILE = 'superior-tuck.npz'
-PATTERN_HASH = '98c653a606bb99142825ab2193fb4f80fb8f6ceb72cb4baa6d82a18175c971d4'
+PARENT = 'cd3857ab81af00de03229d263ef9f9b12655e29d10dcd1f4f63c07c97a502289'
+PATTERN_FILE = 'clear-cheek-cotton.npz'
+PATTERN_HASH = 'da453c0bb8e5b0d591e8349784cb17dc8a9873a8dd7a1efeabedd02cd1a0b099'
 COVERED_KEY = 'Cover tucked above left ear'
 
 
@@ -56,6 +56,65 @@ def seated_corner(panel, skin, outer):
     return seats
 
 
+def measure_fold(bpy, panel, skin, outer):
+    """Read the actual sewn lining and interposed free end from the wearing file."""
+    lining=bpy.data.objects['Crown lining | fitted lower selvage']
+    own=lining.data
+    sides=('Inner','Outer')
+    def read_mesh(mesh):
+        verts=[v.co[:] for v in mesh.vertices]
+        regions={}
+        for side in sides:
+            slots={i for i,m in enumerate(mesh.materials) if m and m.name.startswith('Temple fold | '+side)}
+            faces=[tuple(p.vertices) for p in mesh.polygons if p.material_index in slots]
+            if not faces:raise ValueError('MISSING_TEMPLE_FOLD: '+side)
+            regions[side]=BVHTree.FromPolygons(verts,faces)
+        return regions
+    # The base mesh contains both returns sewn into the inner cap. Use a
+    # second BVH with the thickness modifier evaluated as an independent check.
+    base=read_mesh(own)
+    evaluated=lining.evaluated_get(bpy.context.evaluated_depsgraph_get())
+    thick=read_mesh(evaluated.data)
+    def trace(ray_surfaces,y,z):
+        ray=Vector((1.8,float(y),float(z)))
+        answer={}
+        for k,s in ray_surfaces.items():
+            hit=s.ray_cast(ray,Vector((-1,0,0)),1.25)[0]
+            answer[k]=None if hit is None else float(hit.x)
+        return answer
+    rows=[]
+    for i in range(72,78):
+        for j in (8,9,10):
+            x,y,z=panel[i,j]
+            leaf=trace(base,y,z);actual=trace(thick,y,z)
+            if None in leaf.values():continue
+            rows.append(dict(row=i,col=j,point=[float(x),float(y),float(z)],
+                             inner=leaf['Inner'],outer=leaf['Outer'],
+                             inner_with_thickness=actual['Inner'],outer_with_thickness=actual['Outer']))
+    tip=next((r for r in rows if r['row']==77 and r['col']==10),None)
+    if tip is None or not tip['inner']<tip['point'][0]<tip['outer']:
+        raise ValueError('TIP_IS_OUTSIDE_RECEIVING_FOLDS: '+str(tip))
+    n=sum(r['inner']<r['point'][0]<r['outer'] for r in rows)
+    if n<8 or lining.get('retainer_seam_count',0)<14:
+        raise ValueError('INSUFFICIENT_TUCK_OVERLAP: '+str(rows))
+    # Only the bounded temple patch should receive the garment. Check
+    # actual intersections against the fabric triangles, including thickness.
+    pids=np.arange(78*11).reshape(78,11)
+    faces=np.stack((pids[:-1,:-1],pids[1:,:-1],pids[1:,1:],pids[:-1,1:]),axis=-1)
+    cloth=BVHTree.FromPolygons(panel.reshape(-1,3).tolist(),faces.reshape(-1,4).tolist())
+    penetration={name: sorted({idx//10 for idx,_ in cloth.overlap(surface)}) for name,surface in thick.items()}
+    if any(penetration.values()):
+        raise ValueError('TUCK_PENETRATES_RETURN: '+str(penetration))
+    outline=[]
+    surfaces={'head':skin,'crown':outer,**base}
+    for z in np.linspace(.50,.85,147):
+        row=trace(surfaces,tip['point'][1],z)
+        row['z']=float(z)
+        outline.append(row)
+    return dict(tip=tip,samples=rows,section=outline,seam_vertices=int(lining['retainer_seam_count']),
+                penetration=penetration)
+
+
 def fit(bpy, head, crown, root, parent, h, sibling):
     h.checked(parent, PARENT)
     old = json.loads((parent.parent / 'patch-evidence.json').read_text())
@@ -99,6 +158,7 @@ def fit(bpy, head, crown, root, parent, h, sibling):
     skin = BVHTree.FromObject(head, graph)
     shoulders = BVHTree.FromObject(bpy.data.objects[cotton.FORM], graph)
     seats = seated_corner(panel, skin, outer)
+    retaining=measure_fold(bpy,panel,skin,outer)
     collisions = cotton.collisions(panel, skin, shoulders)
     if any(collisions.values()):
         raise ValueError('COVER_INTERSECTS_FIT: ' + str(collisions))
@@ -117,7 +177,22 @@ def fit(bpy, head, crown, root, parent, h, sibling):
         section.append(row)
     keep = ('facial_surface', 'central_length', 'mid_breadth', 'cleared_beard',
             'released_collisions', 'shared_attachment_edges', 'root_positions', 'root_port')
+    # Follow the physical edge itself. A single planar slice through its tip
+    # can intersect the folded cloth in two disconnected pieces on paper.
+    trace=[];distance=0.;last_pt=None
+    for t in np.linspace(45,77,129):
+        i=min(76,int(t));u=t-i
+        v=(1-u)*panel[i,10]+u*panel[i+1,10]
+        if last_pt is not None:distance+=float(np.linalg.norm(v-last_pt))
+        last_pt=v
+        radius=float(np.hypot(v[0],v[1]));d=Vector((v[0]/radius,v[1]/radius,0))
+        origin=Vector((0.,0.,float(v[2])))+4*d
+        def boundary(tree):
+            hit=tree.ray_cast(origin,-d,5)[0]
+            return float(hit.dot(d)) if hit is not None else None
+        trace.append(dict(row=float(t),distance=distance,radius=radius,skin=boundary(skin),crown=boundary(outer)))
     return dict(**{key: old[key] for key in keep}, covered_collisions=collisions,
+                tucked_edge_trace=trace, retaining_fold=retaining,
                 groom_readback=dict(parent=groom_before, covered=groom_after),
                 material_edge_ratio=[float(ratio.min()), float(ratio.max())],
                 outer_wrap_crossing_rows=crossings, terminal=seats,
@@ -141,6 +216,22 @@ def inspection(bpy,crown,frame):
     ghost=bpy.data.materials.new('Inspection | left-ear window');ghost.use_nodes=True
     nt=ghost.node_tree;nt.nodes.clear();a=nt.nodes.new('ShaderNodeBsdfTransparent');b=nt.nodes.new('ShaderNodeOutputMaterial');nt.links.new(a.outputs[0],b.inputs[0])
     lining=bpy.data.objects['Crown lining | fitted lower selvage']
+    if frame==369:
+        # Leave every face of the actual wrapped panel in place. Removing
+        # only the outer crown exposes the traced selvage all the way into
+        # its tucked corner, alongside the rider's undisturbed left ear.
+        lining.hide_render=True
+        for obj in bpy.context.scene.objects:
+            if obj.name.startswith('Forehead undercloth'):obj.hide_render=True
+        mesh.materials.append(ghost);hide=len(mesh.materials)-1
+        mesh.materials.append(material('Inspection | continuous edge',(.17,.69,.50)));tracer=len(mesh.materials)-1
+        mesh.materials.append(material('Inspection | same terminal',(.85,.48,.07)));tip=len(mesh.materials)-1
+        values=np.empty(len(mesh.polygons),'i');mesh.polygons.foreach_get('material_index',values)
+        values[:start]=hide
+        for row in range(39,77):
+            values[start+row*10+9]=tracer if row<74 else tip
+        mesh.polygons.foreach_set('material_index',values);crown.visible_shadow=False;mesh.update()
+        return
     if frame == 364:
         # Only the end of the cotton is visible at its actual position. The
         # surface below can be matched directly to the bare left-ear camera.
@@ -160,7 +251,16 @@ def inspection(bpy,crown,frame):
         m=ob.data;m.materials.append(ghost);idx=len(m.materials)-1
         pos=np.array([f.center[:] for f in m.polygons]);x,y,z=pos.T
         area=(x>.54)&(((y-.05)/.44)**2+((z-.30)/.47)**2<1)&(np.arange(len(x))<count)
-        vals=np.empty(len(x),'i');m.polygons.foreach_get('material_index',vals);vals[area]=idx;m.polygons.foreach_set('material_index',vals)
+        vals=np.empty(len(x),'i');m.polygons.foreach_get('material_index',vals);fold_slots={i for i,mat in enumerate(m.materials) if mat and mat.name.startswith('Temple fold |')}
+        if fold_slots:
+            area &= ~np.isin(vals,list(fold_slots))
+            # Cut through half of the exterior return only, exposing the
+            # free terminal inside the other half of that same sewn fold.
+            for slot in sorted(fold_slots):
+                outside=m.materials[slot].name.startswith('Temple fold | Outer')
+                m.materials[slot]=material('Inspection | cotton fold',(.20,.32,.51) if outside else (.29,.18,.30))
+                if outside:area |= (vals==slot)&(y<-.134)
+        vals[area]=idx;m.polygons.foreach_set('material_index',vals)
         ob.visible_shadow=False
     mesh.materials.append(material('Inspection | folded cotton corner',(.70,.40,.07)))
     for row in range(72,77):

@@ -89,7 +89,10 @@ def cutaway(bpy,crown,head):
         lining.materials.append(ghost)
         xyz=np.array([poly.center[:] for poly in lining.polygons]);u,v=framecoords(xyz)
         visible=(((u-384)/79)**2+((v-288)/119)**2<1)&(xyz[:,0]<-.42)
-        lining.polygons.foreach_set('material_index',visible.astype('i'))
+        materials=np.empty(len(xyz),'i')
+        lining.polygons.foreach_get('material_index',materials)
+        materials[visible]=len(lining.materials)-1
+        lining.polygons.foreach_set('material_index',materials)
         facing.visible_shadow=False;lining.update()
 
 

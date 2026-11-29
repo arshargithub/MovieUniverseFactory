@@ -5,6 +5,9 @@ from measure_dress import close
 import argparse
 a=argparse.ArgumentParser();a.add_argument('phase');a.add_argument('slug');a.add_argument('parent');a.add_argument('--extra',default='323');a.add_argument('--inspect-after');a.add_argument('--essential-views',action='store_true');a.add_argument('--close',nargs=3)
 ns=a.parse_args();ps,pc=ns.parent.split(':')
+previous_recipe=OUT/f'{ns.slug}-author.json'
+if previous_recipe.exists() and load(previous_recipe)!=dict(operation='nihang_patch',edits=[edit(ns.phase)],frame=310,**rh.PROFILE):
+    raise ValueError('This attempt name already belongs to another native edit')
 parent=load(OUT/f'{ps}-c{pc}-dress-run.json')['artifacts']['native']
 spec=load(definition)
 unit=next(u for u in spec['units'] if pk.digest(dict(operation='nihang_patch',frame=310,**rh.PROFILE,edits=[edit(ns.phase)])) in u['edit_recipes'])
@@ -37,6 +40,11 @@ def stages(*args):
         if 373 in extras:
             names.add('source-oblique-sideburn')
             b['intent']+=' The worn image establishes the visible lobe and cloth edge. A co-registered local cutaway establishes the underlying helix, ear height and hair clearance through that same camera.'
+        if {374,375}<=set(extras):
+            names.update(('nasal-clay','nasal-pigment'))
+            b['intent']+=' Isolate the true nasal surface and its diffuse colour in the original camera before correcting the far wall.'
+            order=['dress','nasal-clay','nasal-pigment']
+            plan['STRATEGIZING']['steps'].sort(key=lambda step:order.index(step['id']) if step['id'] in order else 99)
         if 353 in extras:
             names.add('low-frontal-worn')
             b['intent']+=' Inspect the nasal sill and columella in the previous low camera and in normal reveal light. Retain the exact facial geometry, beard and lip attachments.'
@@ -67,6 +75,9 @@ def stages(*args):
             names.add('source-oblique-sideburn')
             b['intent']+=' Use the registered cotton cutaway and opaque wearing image together for the concealed ear-to-sideburn interface and the visible dressed silhouette.'
         names.update(rh.CHECK_VIEWS[f][0] for f in (349,350,351,352,353,360,361,362,363) if f in extras)
+        if 354 in extras:
+            names.add('sideburn-under-wrap')
+            b['intent']+=' Register the actual right pinna and the traced selvage in the same inspection camera; compare the worn and exposed nose with the solved facial study.'
         if 366 in extras:
             names.add('released-weave')
             b['intent']+=' Inspect the woven surface both over the shoulder and through a close camera. The indigo material must still belong to the same headwrap.'

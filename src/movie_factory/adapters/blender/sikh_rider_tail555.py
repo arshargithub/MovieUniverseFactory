@@ -4,7 +4,7 @@ from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
 COUNT=56175
-BEARD='0e01f02a24a1ada3cf7923d50bc517dcca871ee39947fd3514725c9c761f9be4'
+BEARD='5d858ab614491c18776eed7614d0afa0aec24f7aee3838a1ec6d5e087de98d4d'
 PATTERN='6a2b07d4a9725fe18d0cab33235f1b28a7d2bd3603b3b528d7ae646014a6ae0b'
 
 def coordinates(key):
@@ -183,7 +183,13 @@ def fit(bpy,head,crown,root,parent,h,phase,sibling):
     fixed=sum((a<COUNT)!=(b<COUNT) for a,b in [tuple(e.vertices) for e in mesh.edges])
     if fixed!=11 or not np.array_equal(coordinates(key)[:COUNT],base[:COUNT]):raise ValueError('RIDER_COTTON_CROWN_CHANGED')
     hem=sibling('sikh_rider_rim555').turned_hem(bpy,crown,head)
+    hem['left_temple_course']=sibling('sikh_rider_rim555').retaining_course(bpy,head,crown,root,h)
     bpy.context.view_layer.update()
+    fit_surface=sibling('sikh_rider_cover555')
+    with np.load(root/'results/sikh555-rider'/fit_surface.PATTERN_FILE,allow_pickle=False) as data:
+        last_fit=data['q']
+    outer=BVHTree.FromPolygons(base[:COUNT].tolist(),[tuple(p.vertices) for p in mesh.polygons[:174*320]])
+    hem['guide_check']=fit_surface.measure_fold(bpy,last_fit,skin,outer)
     visibility=sibling('sikh_rider_seam555').visibility(bpy,head,crown)
     worst=max(visibility['worn_exposed'],key=lambda k:(visibility['worn_exposed'][k],visibility['crown_only'][k]))
     az,el=map(int,worst.split('/'));crown['pinna_worst_az']=az;crown['pinna_worst_el']=el

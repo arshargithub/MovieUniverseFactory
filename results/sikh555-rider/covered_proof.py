@@ -93,19 +93,44 @@ def fabric_plate(folder, frame, native):
         photo(im,frame,key,(400*i,0),394,caption)
     d=ImageDraw.Draw(im)
     a,b=[np.array(native['cloth_controls'][k]).reshape(78,11,3) for k in ('Uncovered','Cover tucked above left ear')]
-    for panel,base,legend in ((a,20,'Released material | threads laid flat'),(b,615,'Covered material | threads laid flat')):
-        text(d,(base,451),legend,21)
-        longitudinal = np.linalg.norm(np.diff(panel,axis=0),axis=2)
-        transverse = np.linalg.norm(np.diff(panel,axis=1),axis=2)
-        x=np.vstack((np.zeros((1,11)),np.cumsum(longitudinal,axis=0)))
-        y=np.column_stack((np.zeros(78),np.cumsum(transverse,axis=1)))
-        def point(i,j):return base+16+94*x[i,j],505+94*y[i,j]
-        for j in range(11):
-            d.line([point(i,j) for i in range(78)],fill='#a6bfdf',width=2)
-        for i in range(0,78,3):
-            d.line([point(i,j) for j in range(11)],fill='#7591b1',width=2)
-    text(d,(20,752),'Each drawing places the same sewn threads along two flat axes, following the actual cloth surface.',18)
-    text(d,(20,781),'Both drawings use the same scale. The photographs above show how the panel folds on the rider.',18)
+    # Each dot is one actual edge read back from the two native shape keys.
+    # The left plot shows absolute dimensions; the right expands discrepancies
+    # that would be subpixel on a one-to-one plot.
+    sets=[]
+    for axis,col,label in ((0,'#8bd5e6','Warp'),(1,'#e1ad71','Weft')):
+        before=np.linalg.norm(np.diff(a,axis=axis),axis=2).ravel()
+        after=np.linalg.norm(np.diff(b,axis=axis),axis=2).ravel()
+        sets.append((before,after,col,label))
+    extent=np.ceil(10*max(max(x.max(),y.max()) for x,y,*_ in sets))/10
+    limit=max(.001,np.ceil(1000*max(abs(y/x-1).max()*100 for x,y,*_ in sets))/1000)
+    text(d,(20,443),'Paired yarn lengths in the saved mesh',22)
+    text(d,(605,443),'Length change on a magnified scale',22)
+    ax0,ax1=86,545
+    bx0,bx1=667,1148
+    top,bottom=513,701
+    for x0,x1 in ((ax0,ax1),(bx0,bx1)):
+        d.rectangle((x0,top,x1,bottom),outline='#6e8894',width=1)
+        for j in range(5):
+            x=x0+(x1-x0)*j/4
+            d.line((x,top,x,bottom),fill='#344455')
+            text(d,(int(x)-13,bottom+5),f'{extent*j/4:.2f}',15)
+        text(d,(x0+72,bottom+32),'Released edge length (native units)',16)
+    d.line((ax0,bottom,ax1,top),fill='#c5ccce',width=3)
+    text(d,(ax0,482),'Tucked edge length (native units)',17)
+    text(d,(bx0,482),'Tucked minus released, % of released length',17)
+    for j in (0,1,2):
+        y=bottom-(bottom-top)*j/2
+        d.line((bx0,y,bx1,y),fill='#46586c')
+        text(d,(3,int(y)-8),f'{extent*j/2:.2f}',15)
+        text(d,(594,int(y)-8),f'{(j-1)*limit:+.3f}%',15)
+    for before,after,col,label in sets:
+        for r,t in zip(before,after):
+            x=ax0+(ax1-ax0)*r/extent;y=bottom-(bottom-top)*t/extent
+            d.ellipse((x-1,y-1,x+1,y+1),fill=col)
+            x=bx0+(bx1-bx0)*r/extent;y=(top+bottom)/2-(bottom-top)/2*(t/r-1)*100/limit
+            d.ellipse((x-1,y-1,x+1,y+1),fill=col)
+    for i,(x,y,col,label) in enumerate(sets):
+        text(d,(20+595*i,772),f'{label}  •  same edge in the two native poses',19,col)
     path=folder/'same-material-and-yarns.jpg';im.save(path,quality=95)
     return path
 
@@ -163,3 +188,79 @@ def complete_fit_plates(folder,frame,native):
         canvas.paste(traces,(0,844))
         path=folder/(name+'.jpg');canvas.save(path,quality=95);results.append(path)
     return results
+
+def seated_fit_plate(folder, frame, native):
+    """Registered render and section through the two actual lining returns."""
+    canvas=Image.new('RGB',(1280,860),BG)
+    d=ImageDraw.Draw(canvas)
+    for i,(key,title,crop) in enumerate([
+        ('ear-covered','Left temple | worn',(210,130,625,545)),
+        ('ear-cutaway','Open window | outer return cut back',(210,130,625,545)),
+        ('continuous-tuck','Lining removed | cloth path exposed',None)]):
+        photo(canvas,frame,key,(8+426*i,4),402,title,crop)
+    fold=native['retaining_fold']
+    records=fold['section'];point=np.array(fold['tip']['point'])
+    panel=np.array(native['cloth_controls']['Cover tucked above left ear']).reshape(78,11,3)
+    qs=np.stack((panel[:-1,:-1],panel[1:,:-1],panel[1:,1:],panel[:-1,1:]),axis=2).reshape(-1,4,3)
+    x0=68;x1=770;y0=801;y1=506
+    lower=.508;upper=.802
+    active=[r for r in records if lower<=r['z']<=upper]
+    lo=min(r['head'] for r in active if r['head'] is not None)-.012
+    hi=max(r['crown'] for r in active if r['crown'] is not None)+.012
+    def xy(x,z):return x0+(x1-x0)*(x-lo)/(hi-lo),y0-(z-lower)/(upper-lower)*(y0-y1)
+    def trace_line(p,q,c,width):
+        # Trim to the anatomical cross-section; distant geometry is irrelevant.
+        if all(lo<=v[0]<=hi and lower<=v[1]<=upper for v in (p,q)):
+            d.line([xy(*p),xy(*q)],fill=c,width=width)
+    text(d,(28,457),'Cross-section at the terminal corner',24)
+    d.rectangle((x0,y1,x1,y0),outline='#607582')
+    for j in range(4):
+        zz=.53+.08*j
+        _,yy=xy(lo,zz)
+        text(d,(11,int(yy)-10),f'{zz:.2f}',15)
+        d.line((x0,yy,x1,yy),fill='#293944')
+    palette={'head':'#d09176','Inner':'#c6a1d4','Outer':'#76abf2','crown':'#92969f'}
+    for key,colour in palette.items():
+        previous=None
+        for rec in active:
+            pos=None if rec[key] is None else (rec[key],rec['z'])
+            if pos is not None and previous is not None:trace_line(previous,pos,colour,4)
+            previous=pos
+    for triangle in np.concatenate((qs[:,[0,1,2]],qs[:,[0,2,3]])):
+        hits=[]
+        for u,v in zip(triangle,np.roll(triangle,-1,axis=0)):
+            if abs(u[1]-point[1])<1e-8:hits.append(u)
+            if (u[1]-point[1])*(v[1]-point[1])<0:
+                hits.append(u+(point[1]-u[1])/(v[1]-u[1])*(v-u))
+        if len(hits)==2:trace_line(*[(v[0],v[2]) for v in hits],'#52d2b3',3)
+    xx,yy=xy(point[0],point[2])
+    d.ellipse((xx-6,yy-6,xx+6,yy+6),fill='#ffcc69',outline='black',width=2)
+    text(d,(114,818),'Transverse section in native units   •   skin to exterior',17)
+    text(d,(814,479),'Layers along this section',23)
+    for j,(title,col) in enumerate([('Head surface',palette['head']),('Inner lining return',palette['Inner']),
+                                  ('Wrapped face cloth','#52d2b3'),('Outer lining return',palette['Outer']),
+                                  ('Outside of turban',palette['crown']),('Actual end corner','#ffcc69')]):
+        yy=535+43*j
+        d.line((826,yy+9,871,yy+9),fill=col,width=5)
+        text(d,(886,yy-4),title,19,col)
+    path=folder/'receiving-fold-section.jpg';canvas.save(path,quality=96)
+    return path
+
+def wearing_and_construction(folder,frame,native):
+    """Keep the intended portrait readable beside a registered strip of interfaces."""
+    from actor_interfaces import card,read
+    sheet=Image.new('RGB',(1370,1376),BG)
+    for i,(key,title) in enumerate((('shoulder-released','Released at the right shoulder'),
+                                    ('shoulder-covered','Same length drawn over the face'),
+                                    ('face-frontal','Covered from the front'))):
+        card(sheet,read(frame(key)),i*455,0,439,title)
+    for i,(key,title,crop) in enumerate((('ear-covered','Left temple | worn',(210,115,622,527)),
+                                         ('ear-cutaway','Return fold opened | tip in gold',(210,115,622,527)),
+                                         ('continuous-tuck','Inside | traced edge and corner',None))):
+        card(sheet,read(frame(key)),i*455,484,439,title,crop)
+    fabric=Image.open(folder/'same-material-and-yarns.jpg').crop((0,438,1200,815))
+    fabric.thumbnail((1020,348),Image.Resampling.LANCZOS)
+    sheet.paste(fabric,(0,1016))
+    card(sheet,read(frame('reveal')),1030,1020,318,'Released face and beard')
+    path=folder/'wearing-and-construction.jpg';sheet.save(path,quality=96)
+    return path

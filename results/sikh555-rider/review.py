@@ -103,13 +103,17 @@ def prepare(slug,cycle,unit):
                 worn,inside=complete_fit_plates(folder,image_for,native_proof)
                 views['portrait']=bind(worn)
                 views['ear']=bind(inside)
+                if 'retaining_fold' in native_proof:
+                    from covered_proof import seated_fit_plate,wearing_and_construction
+                    views['portrait']=bind(wearing_and_construction(folder,image_for,native_proof))
+                    views['ear']=bind(seated_fit_plate(folder,image_for,native_proof))
             if (OUT/f'{slug}-c{cycle}-profile-run.json').is_file():
                 views['close']=sheet('groom-and-face-cover',[('reveal','Released | reveal light'),('profile','Released | true profile'),('face-frontal','Covered | front'),('covered','Covered | three-quarter')],2,460)
                 if cycle>=96:
                     from groom_comparison import compare
                     views['close']=bind(compare(folder,image_for,G/'actor-turnaround.png',covered=True))
                 if (OUT/f'{slug}-c{cycle}-profile-components-run.json').is_file():
-                    views['close']=sheet('cheeks-and-profile',[('covered','Covered | left cheek'),('covered-opposite','Covered | right cheek'),('profile','Released | left crown, jaw and collar'),('profile-components','Same profile | green hair, tan skin, blue cloth, grey form')],2,520)
+                    views['close']=sheet('cheeks-and-profile',[('reveal','Released | full portrait'),('face-frontal','Covered | front and eye opening'),('covered','Covered | left cheek'),('covered-opposite','Covered | right cheek'),('profile','Released | left crown, jaw and collar'),('profile-components','Same profile | green hair, tan skin, blue cloth, grey form')],2,470)
             references.append(dict(id='native-groom-baseline',image=upstream_groom_profile(),
                 role='The exposed profile before wardrobe fitting. Judge the original painted likeness together with the Director’s later request to reduce busy, outward-projecting facial hair. Check the moustache roots, beard breadth, waves and chin in the filmed views.',
                 limits='A control for comparing the exposed groom. It cannot verify the wardrobe fit or excuse any visible defect.'))
@@ -126,6 +130,24 @@ def prepare(slug,cycle,unit):
         if (OUT/f'{slug}-c{cycle}-source-oblique-worn-run.json').is_file():
             from inspection_plate import ear_camera_comparison
             views['attachment']=bind(ear_camera_comparison(folder,image_for,G/'fit-oblique.png',groom=True))
+    if unit['name']=='beard' and 'registered_nasal_tissue' in native_proof:
+        from actor_interfaces import lip_and_tip
+        views['junction']=bind(lip_and_tip(folder,image_for,G/'fit-oblique.png'))
+        if (OUT/f'{slug}-c{cycle}-nasal-clay-run.json').is_file():
+            from actor_interfaces import exposed_actor
+            views['portrait']=bind(exposed_actor(folder,image_for,G/'fit-oblique.png'))
+    if unit['name']=='shoulder' and (OUT/f'{slug}-c{cycle}-sideburn-under-wrap-run.json').is_file() and 'left_temple_course' in native_proof.get('temple_hem',{}):
+        from actor_interfaces import shoulder
+        with closing(c.connect()) as con:
+            _,_,chain=ordered_units555.chain(ROOT,con,c.state(TASK))
+        groom=next(row for row in chain if row['unit']=='beard')
+        assert groom['native']['sha256']==native_proof['cleared_beard']
+        runs=[load(path) for path in OUT.glob(f'*-c{groom["cycle"]}-source-oblique-worn-run.json')]
+        baseline,=[row for row in runs if row['parent']==groom['native'] and row['status']=='RETURNED']
+        face_original=G/'fit-oblique.png'
+        one,two,three=shoulder(folder,image_for,face_original,baseline['artifacts']['frame']['path'])
+        views['portrait'],views['rear']=bind(one),bind(two)
+        views['exposed']=bind(three)
     q=dict(candidate=dict(version=f'{unit["name"]} unit, native {cycle}',artifacts={'native':native,**views}),
         domain=unit['target'],references=references,criteria=[CRIT],views=[dict(id=k,role='intended' if k=='portrait' else 'revealing',cells=[CRIT+':source'],image=b) for k,b in views.items()])
     write_once(folder/'independent-input.json',q)
@@ -150,6 +172,20 @@ def prepare(slug,cycle,unit):
         assert .95<metric['area_ratio']<1.05 and not len(crossings(q)[0])
         assert not any(native_proof['covered_collisions'].values()) and native_proof['central_hair_clearance']>.012
         assert len(native_proof['terminal'])>=4 and native_proof['tuck_depth_min']>.008
+        if 'retaining_fold' in native_proof:
+            fold=native_proof['retaining_fold']
+            guide=before['temple_hem']['guide_check']
+            assert [(r['row'],r['col']) for r in fold['samples']]==[(r['row'],r['col']) for r in guide['samples']]
+            for measured,fitted in zip(fold['samples'],guide['samples']):
+                assert measured['point']==fitted['point']
+                for wall in ('inner','outer','inner_with_thickness','outer_with_thickness'):
+                    assert abs(measured[wall]-fitted[wall])<1e-5, 'Receiving fold moved between the two native fits'
+            assert guide['seam_vertices']==fold['seam_vertices']
+            tip=fold['tip'];x,y,z=tip['point']
+            assert np.array_equal(q[-1,-1],tip['point'])
+            assert tip['inner_with_thickness']<x<tip['outer_with_thickness']
+            assert fold['seam_vertices']>=14 and not any(fold['penetration'].values())
+            controls['temple_fold']={key:fold[key] for key in ('tip','seam_vertices','penetration')}
         if 'outer_wrap_crossing_rows' in native_proof:
             controls['outer_wrap_crossing_rows']=native_proof['outer_wrap_crossing_rows']
             assert not controls['outer_wrap_crossing_rows']

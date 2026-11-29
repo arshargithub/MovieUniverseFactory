@@ -75,3 +75,109 @@ def turned_hem(bpy,crown,head):
     coords=np.c_[(idx%count)/count*3.2,(idx//count)/n*.19+.47];layer.data.foreach_set('uv',coords.astype('f').ravel())
     wall=ob.modifiers.new('Cotton return thickness','SOLIDIFY');wall.thickness=.010;wall.offset=-1.
     return dict(temple_hem_vertices=len(xyz),temple_hem_faces=len(faces),temple_gap_min=float(min(gaps)),temple_gap_median=float(np.median(gaps)))
+
+def retaining_course(bpy, head, crown, root, h):
+    """Turn two faces of the existing inner wrap around the receiving temple.
+
+    The top edge reuses actual lining vertices. The two free lower selvages
+    admit the tip of the main cloth, much like the opening between two wraps.
+    """
+    import bmesh
+    from pathlib import Path
+
+    dye = root/'results/sikh555-rider/indigo-crown-repaired.png'
+    h.checked(dye, 'd199ddd94e10f09ce9b8242eca60823dd87a0e29042fb872a6d39e9523ea9f79')
+    atlas = next(n for n in crown.data.materials[0].node_tree.nodes
+                 if n.type == 'TEX_IMAGE' and Path(n.image.filepath).name == 'cloth-final.png')
+    atlas.image = bpy.data.images.load(str(dye)); atlas.image.pack()
+    pattern = root/'results/sikh555-rider/clear-cheek-cotton.npz'
+    h.checked(pattern, 'da453c0bb8e5b0d591e8349784cb17dc8a9873a8dd7a1efeabedd02cd1a0b099')
+    with np.load(pattern, allow_pickle=False) as data:
+        panel = data['q']
+    indices = np.arange(78*11).reshape(78,11)
+    quads = np.stack((indices[:-1,:-1], indices[1:,:-1], indices[1:,1:], indices[:-1,1:]), axis=-1)
+    fabric = BVHTree.FromPolygons(panel.reshape(-1,3).tolist(),quads.reshape(-1,4).tolist())
+    def hit(surface, x, y, z, direction, distance):
+        p=surface.ray_cast(Vector((x,float(y),float(z))),Vector((direction,0,0)),distance)[0]
+        return p.x if p is not None else np.nan
+    lining=bpy.data.objects['Crown lining | fitted lower selvage']
+    mesh=lining.data
+    bm=bmesh.new(); bm.from_mesh(mesh); bm.verts.ensure_lookup_table()
+    # The last course of turned_hem is the fitted inner cap. Choose its
+    # native vertices in spatial order along the left temple above the ear.
+    start=(41+17)*320
+    anchors=sorted((v for v in list(bm.verts)[start:start+320]
+                    if v.co.x>.65 and -.285 < v.co.y < .205),key=lambda v:v.co.y)
+    if len(anchors)<14 or min(v.co.z for v in anchors)<.86:
+        raise ValueError('Unusable native temple seam')
+    y=np.array([v.co.y for v in anchors])
+    z=np.linspace(.548,.820,92)
+    ny,nz=len(y),len(z)
+    # Sample between the stitches as well. The fabric is markedly curved
+    # in this position; a coarse fitted backing can spear through a pleat.
+    ys=np.linspace(y[0],y[-1],4*(ny-1)+1);ncol=len(ys)
+    Y,Z=np.meshgrid(ys,z);shape=Y.shape
+    front=np.full(shape,np.nan);back=front.copy()
+    for idx in np.ndindex(shape):
+        yy,zz=Y[idx],Z[idx]
+        front[idx]=hit(fabric,1.75,yy,zz,-1,1.0)
+        back[idx]=hit(fabric,.75,yy,zz,1,1.0)
+    valid=np.isfinite(front)&np.isfinite(back)
+    if valid.sum()<90:raise ValueError('Insufficient cloth under the left temple')
+    def envelope(a,outer):
+        # Extend the measured edge a few millimetres beyond the terminal
+        # to make a rounded, open fabric pocket rather than a hard ridge.
+        a=np.where(valid,a,np.nan)
+        for _ in range(4):
+            p=np.pad(a,1,mode='edge')
+            local=np.stack([p[i:i+nz,j:j+ncol] for i in range(3) for j in range(3)])
+            a=(np.fmax.reduce(local) if outer else np.fmin.reduce(local))
+        for _ in range(max(shape)):
+            missing=~np.isfinite(a)
+            if not missing.any():break
+            p=np.pad(a,1,mode='edge')
+            neighbours=np.stack([p[i:i+nz,j:j+ncol] for i,j in ((0,1),(2,1),(1,0),(1,2))])
+            count=np.isfinite(neighbours).sum(0)
+            a=np.where(missing&(count>0),np.nansum(neighbours,axis=0)/np.maximum(count,1),a)
+        return a + (.020 if outer else -.020)
+    near,far=envelope(back,False),envelope(front,True)
+    crown_points=[p.co[:] for p in list(crown.data.shape_keys.key_blocks[0].data)[:56175]]
+    outer=BVHTree.FromPolygons(crown_points,[tuple(p.vertices) for p in crown.data.polygons[:174*320]])
+    skin=BVHTree.FromObject(head,bpy.context.evaluated_depsgraph_get())
+    # Both leaves lie inside the dark outer wrap; the inner leaf stays off
+    # the actor. They converge above the tip and end in an actual sewn seam.
+    for idx in np.ndindex(shape):
+        yy,zz=Y[idx],Z[idx]
+        sr=hit(skin,1.8,yy,zz,-1,1.35);cr=hit(outer,1.8,yy,zz,-1,1.35)
+        if not np.isfinite(sr+cr):raise ValueError('Left temple outside the cotton crown')
+        near[idx]=np.clip(near[idx],sr+.009,cr-.023)
+        far[idx]=np.clip(far[idx],near[idx]+.004,cr-.011)
+        taper=smooth((zz-.704)/.116)
+        far[idx]=(1-taper)*far[idx]+taper*(sr+.020)
+        near[idx]=(1-taper)*near[idx]+taper*(sr+.017)
+    uv=bm.loops.layers.uv.active
+    for depth,slot in ((near,'Inner'),(far,'Outer')):
+        mat=mesh.materials[0].copy();mat.name='Temple fold | '+slot
+        mesh.materials.append(mat);material=len(mesh.materials)-1
+        def face(vertices,row):
+            poly=bm.faces.new(vertices);poly.material_index=material;poly.smooth=True
+            if uv:
+                for loop in poly.loops:
+                    co=loop.vert.co;loop[uv].uv=(.68+co.y*.32,.62+co.z*.20)
+        previous=None
+        for row in range(nz):
+            strip=[bm.verts.new((d,yy,z[row])) for d,yy in zip(depth[row],ys)]
+            if previous:
+                for j in range(ncol-1):
+                    vs=[previous[j],previous[j+1],strip[j+1],strip[j]]
+                    face(vs if slot=='Outer' else list(reversed(vs)),row)
+            previous=strip
+        # Fine contact mesh fans into the unaltered vertices of the lining.
+        for j,(first,last) in enumerate(zip(anchors,anchors[1:])):
+            left=4*j
+            for k in range(left,left+4):
+                face([previous[k],previous[k+1],first],nz)
+            face([previous[left+4],last,first],nz)
+    bm.to_mesh(mesh);bm.free();mesh.update()
+    lining['retainer_seam_count']=len(anchors)
+    return {'sewn_vertices':len(anchors),'sampled_footprint':int(valid.sum()),'opening_z':float(z[0])}

@@ -30,6 +30,15 @@ def retain(slug,cycle):
         return Path(run['artifacts']['frame']['path'])
     board(folder/'director-portrait.jpg',[(frame('reveal'),'Released'),(frame('face-frontal'),'Covered')],2,600)
     board(folder/'director-drape.jpg',[(frame('shoulder-released'),'Released at the right shoulder'),(frame('shoulder-covered'),'Same cloth drawn across the face'),(frame('rear'),'Back of the turban'),(frame('ear-covered'),'Left temple and tuck')],2,440)
-    write(folder/'retained.json',dict(reviewed_native=native,asset=bind(dest),checked_dependencies=bind(dependency_manifest),portrait=bind(folder/'director-portrait.jpg'),wardrobe=bind(folder/'director-drape.jpg')))
+    comparisons=[]
+    for camera in ('reveal','profile'):
+        before=Path(load(OUT/f'cheek-c21-{camera}-run.json')['artifacts']['frame']['path'])
+        after=frame(camera)
+        old_view=load(before.parent/'frames.json')['frames'][0]['camera_matrix']
+        if old_view!=load(after.parent/'frames.json')['frames'][0]['camera_matrix']:
+            raise ValueError('Groom comparison requires identical camera placement')
+        comparisons.extend(((before,'Earlier groom | '+camera),(after,'Current groom | '+camera)))
+    board(folder/'director-beard.jpg',comparisons,2,450)
+    write(folder/'retained.json',dict(reviewed_native=native,asset=bind(dest),checked_dependencies=bind(dependency_manifest),portrait=bind(folder/'director-portrait.jpg'),wardrobe=bind(folder/'director-drape.jpg'),groom_comparison=bind(folder/'director-beard.jpg')))
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('slug');ap.add_argument('cycle',type=int);args=ap.parse_args();retain(args.slug,args.cycle)

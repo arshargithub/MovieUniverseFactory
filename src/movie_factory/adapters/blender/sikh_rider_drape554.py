@@ -15,7 +15,28 @@ def build(out,root,parent,control,h,phase):
     if control.script_diagnostics(bpy)['blocked_drivers']:raise ValueError('RIDER_DRIVER')
     head=bpy.data.objects['Sikh rider head'];beard=bpy.data.objects[hair.BASE];crown=bpy.data.objects[hair.CROWN]
     c27=root/'.runtime/factory-native/sikh552-rider-face-turban-c27-cascade-dress/scene.blend'
-    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c105-sidewaves-dress/scene.blend').resolve() and phase=='continuous_follicles':
+    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c130-tissue130-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'37a41d914aab6e7bc38fd9ceea71301a0a1d6a379f72644a0349a3b31ef2ef68')
+        info={'registered_nasal_tissue':sibling('sikh_rider_nasal_pigment555').restore_cavity(bpy,head,root,h)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c127-nosesection127-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'0a15d754b4154f7404b590b13ed3e254543213860feb02d746cbeeb1af5c68d3')
+        info={'registered_nasal_tissue':sibling('sikh_rider_nasal_pigment555').matte_wall(bpy,head,root,h,tissue_mask=True)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c126-alarwall126-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'bf7aebcb51a53b8e5d2dcd0c5798439794672b6caf6a55257ef30b27baef825d')
+        info={'registered_nasal_tissue':sibling('sikh_rider_nasal_pigment555').contour_wall(bpy,head,root,h)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c126-alarwall126-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'bf7aebcb51a53b8e5d2dcd0c5798439794672b6caf6a55257ef30b27baef825d')
+        info={'registered_nasal_tissue':sibling('sikh_rider_nasal_pigment555').matte_wall(bpy,head,root,h)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c126-alarwall126-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'bf7aebcb51a53b8e5d2dcd0c5798439794672b6caf6a55257ef30b27baef825d')
+        info={'nasal_section':sibling('sikh_rider_nasal_pigment555').sample_wall(bpy,head)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c124-registeredalar124-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'5d858ab614491c18776eed7614d0afa0aec24f7aee3838a1ec6d5e087de98d4d')
+        info={'registered_nasal_tissue':sibling('sikh_rider_nasal_pigment555').far_alar_wall(bpy,head,root,h)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c116-visibleboundary-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'0e01f02a24a1ada3cf7923d50bc517dcca871ee39947fd3514725c9c761f9be4')
+        info={'registered_nasal_tissue':sibling('sikh_rider_nasal_pigment555').registered_form(bpy,head,root,h)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c105-sidewaves-dress/scene.blend').resolve() and phase=='continuous_follicles':
         h.checked(parent,'611ebf74732c6059426519a800c0f76a2b2de1cd7e8ded475e7a99d18298270e')
         info={'pinna_registration':sibling('sikh_rider_pinna555').register_to_actor(bpy,head,root,h)}
     elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c103-alarpigment-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
