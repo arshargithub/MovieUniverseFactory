@@ -27,6 +27,8 @@ CHECK_VIEWS.update({336:("shoulder-released",-34),337:("shoulder-covered",-34),3
 CHECK_VIEWS.update({354:('sideburn-under-wrap',-107),355:('sideburn-exposed',-107),356:('sideburn-worn',-107),357:('auricle-clay',-107),358:('auricle-albedo',-107),359:('auricle-original-clay',-107)})
 CHECK_VIEWS.update({364:('ear-terminal',87),365:('cotton-macro',-18)})
 CHECK_VIEWS[366]=('released-weave',-22)
+CHECK_VIEWS.update({367:('profile-components',88),369:('continuous-tuck',87),370:('covered-opposite',-59)})
+CHECK_VIEWS.update({371:('source-oblique-bare',34),372:('source-oblique-worn',34),373:('source-oblique-sideburn',34)})
 CHECK_VIEWS.update({360:('temple-without-cotton',0),361:('temple-without-groom',0),362:('temple-material-ids',0),363:('temple-bare-ids',0)})
 
 def validate_fit(recipe):
@@ -210,6 +212,11 @@ def study(out,job,control):
     if q["frame"] in CHECK_VIEWS:
         crown=bpy.data.objects["Pagg | continuous wrapped cloth and tucked end"]
         beard=bpy.data.objects["Beard | cheek, jaw and moustache growth"]
+        if q['frame'] in (371,373):
+            for ob in bpy.context.scene.objects:
+                if (ob==crown or ob.name.startswith(('Forehead undercloth','Crown lining')) or
+                    (q['frame']==371 and ob.name.startswith(('Beard |','Moustache |')))):
+                    ob.hide_render=True
         if q["frame"]==353:azimuth=radians(float(crown.get('pinna_worst_az',12.0)))
         if 360<=q['frame']<=363:
             azimuth=radians(float(crown['pinna_worst_az']))
@@ -291,9 +298,9 @@ def study(out,job,control):
             cloth.eval_time=crown["cover_time"]*travel.get(f,0)
             if 336<=f<=342:
                 center=Vector((-.10,0,-.52));height=5.26
-        elif q["frame"] in (319,328,329,335) or (crown.get('fit_face555') and q['frame'] in (337,343,364,365)):
+        elif q["frame"] in (319,328,329,335) or (crown.get('fit_face555') and q['frame'] in (337,343,364,365,369,370)):
             crown.data.shape_keys.key_blocks["Cover tucked above left ear"].value=1.
-        if crown.get('fit_face555') and q['frame'] in (329,334,335,364):
+        if crown.get('fit_face555') and q['frame'] in (329,334,335,364,369):
             import importlib.util
             file=Path(__file__).with_name('sikh_rider_cover555.py')
             spec=importlib.util.spec_from_file_location('covered_inspection',file)
@@ -304,6 +311,19 @@ def study(out,job,control):
             center=Vector((-.41,-1.12,-.35));height=.19
         if q['frame']==366:
             center=Vector((-.72,-.57,-2.10));height=.22
+        if q['frame']==367:
+            colours={}
+            for ob in bpy.context.scene.objects:
+                if ob.type not in ('MESH','CURVE') or ob.hide_render:continue
+                if ob==head: key,rgb='Skin',(.68,.36,.20)
+                elif ob.name.startswith(('Beard |','Moustache |')):key,rgb='Hair',(.33,.55,.17)
+                elif ob==crown or ob.name.startswith(('Crown lining','Forehead undercloth')):key,rgb='Cotton',(.10,.21,.60)
+                else:key,rgb='Other',(.48,.48,.48)
+                if key not in colours:
+                    marker=bpy.data.materials.new('Inspection | '+key);marker.use_nodes=True
+                    nt=marker.node_tree;nt.nodes.clear();e=nt.nodes.new('ShaderNodeEmission');e.inputs['Color'].default_value=(*rgb,1)
+                    outnode=nt.nodes.new('ShaderNodeOutputMaterial');nt.links.new(e.outputs[0],outnode.inputs[0]);colours[key]=marker
+                for slot in ob.material_slots:slot.material=colours[key]
         if q["frame"] in (320,321,322,325,326,327):
             keys=head.data.shape_keys.key_blocks
             lookup={k.name.lower():k for k in keys}
@@ -342,6 +362,16 @@ def study(out,job,control):
     cam.type="ORTHO"
     cam.ortho_scale=height*1.15
     s.camera=camera
+    if q['frame'] in (371,372,373):
+        # Re-use the solved portrait camera. Relative heights of the nose,
+        # eyes and ear change in the low reverse-angle inspection camera.
+        from mathutils import Matrix
+        fitting=next(v for v in snap[head.name]['views'] if v['source']=='fit-oblique.png')
+        camera.matrix_world=Matrix(fitting['camera_world'])
+        cam.type='PERSP'
+        cam.sensor_fit='HORIZONTAL'
+        cam.sensor_width=36.
+        cam.lens=fitting['focal_mm']
     if head.get("mf_dressed") and q["frame"] in (323,324):cam.ortho_scale=4.84;camera.location.z-=.16
     for name,offset,intensity in [("Broad key",(-1.1,-1.4,1.3),75),("Fill",(1.1,-1.4,1.3),75),("Rim",(0.3,1.3,1.1),75)]:
         light=bpy.data.lights.new(name,"AREA")

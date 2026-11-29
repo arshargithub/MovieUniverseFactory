@@ -67,3 +67,51 @@ def layer_comparison(folder,frame):
         draw.text((ox+7,oy+size+5),caption,font=font,fill='white')
     draw.text((8,2*(size+35)+7),'Pink marks the sampled ear skin. The clothed and bare cameras use the same marker and projection.',font=font,fill='white')
     f=folder/'temple-and-cheek-layers.jpg';image.save(f,quality=96);return f
+
+
+def ear_camera_comparison(folder, frame, source, groom=False):
+    """Compare the original fit and the lower wearing angle without mixing projections."""
+    first=[(source,'Facial study | original camera'),(frame('source-oblique-bare'),'Fitted head | original camera'),(frame('source-oblique-worn'),'Turban worn | original camera')]
+    if groom:
+        second=[(frame('sideburn-under-wrap'),'Right ear and sideburn | wrap removed'),(frame('sideburn-worn'),'Same side with turban'),(frame('low-frontal-worn'),'Reveal from below')]
+    else:
+        second=[(frame('temple-without-cotton'),'Cotton removed | low camera'),(frame('low-frontal-worn'),'Turban worn | low camera'),(frame('pinna-worn-worst'),'Ear skin marked | same low camera')]
+    from pathlib import Path
+    import json
+    try: under_path=frame('source-oblique-sideburn')
+    except FileNotFoundError:
+        under_path=None
+    middle=[]
+    if under_path:
+        worn_path=frame('source-oblique-worn')
+        def matrix(p):
+            return json.loads((Path(p).parent/'frames.json').read_text())['frames'][0]['camera_matrix']
+        assert matrix(under_path)==matrix(worn_path)==matrix(frame('source-oblique-bare'))
+        worn=Image.open(worn_path).convert('RGB')
+        under=Image.open(under_path).convert('RGB')
+        # Only a local section of the opaque textile is opened. Sideburn,
+        # skin, camera, lights and head position come from the same native.
+        window=Image.new('L',worn.size)
+        ImageDraw.Draw(window).ellipse((483,227,646,450),fill=255)
+        opened=Image.composite(under,worn,window)
+        ImageDraw.Draw(opened).ellipse((483,227,646,450),outline='#c8b480',width=2)
+        zoom=(433,188,684,439)
+        middle=[(opened,'Local opening | groom stays in place'),(under.crop(zoom),'Under cotton | helix, lobe and roots'),(worn.crop(zoom),'Identical crop | cotton worn')]
+    rows=[first,middle,second] if middle else [first,second]
+    width=450; stride=width+44
+    canvas=Image.new('RGB',(3*width,len(rows)*stride),'#20252d')
+    draw=ImageDraw.Draw(canvas)
+    font=ImageFont.truetype('/System/Library/Fonts/Helvetica.ttc',17)
+    for y, row in enumerate(rows):
+        for x,(path,label) in enumerate(row):
+            if isinstance(path,Image.Image): image=path
+            else:
+                with Image.open(path) as src:image=src.convert('RGB')
+            if y==len(rows)-1 and not groom:
+                image=image.crop((151,150,644,643))
+            image=image.resize((width,width),Image.Resampling.LANCZOS)
+            canvas.paste(image,(x*width,y*stride))
+            draw.text((x*width+5,y*stride+width+8),label,font=font,fill='white')
+    path=folder/'registered-ear-cameras.jpg'
+    canvas.save(path,quality=95)
+    return path

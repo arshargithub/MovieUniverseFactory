@@ -10,6 +10,11 @@ def turned_hem(bpy,crown,head):
     graph=bpy.context.evaluated_depsgraph_get();skin=BVHTree.FromObject(head,graph)
     edge=np.array([p.co[:] for p in list(crown.data.shape_keys.key_blocks[0].data)[:321]])[:-1]
     az=np.arctan2(edge[:,0],-edge[:,1]);w=smooth((abs(az)-.70)/.49)*smooth((2.20-abs(az))/.30)
+    # The loose end leaves the right temple. On the opposite side the
+    # existing crossed crown already covers the temple. Return its lining
+    # inside that edge instead of extending a second flat flap beneath it.
+    left=smooth((az-.27)/.44)*smooth((2.92-az)/.40)
+    w*=1-left
     n=20;count=len(edge);xyz=[];gaps=[];uv=[];faces=[]
     for j in range(n+1):
         t=j/n;e=smooth(t)
@@ -54,6 +59,7 @@ def turned_hem(bpy,crown,head):
         for k in range(count):
             a=az[k];aa=abs(a)
             low=-.40+1.38*(1-smooth((aa-.34)/.83))+.60*smooth((aa-2.0)/.63)
+            low+=left[k]*max(0.,edge[k,2]+.14-low)
             z=low+(1.22-low)*t
             d=Vector((float(np.sin(a)),float(-np.cos(a)),0))
             hit=skin.ray_cast(Vector((0,0,float(z)))+4*d,-d,6)[0]

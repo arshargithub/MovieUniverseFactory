@@ -4,7 +4,7 @@ from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
 COUNT=56175
-BEARD='611ebf74732c6059426519a800c0f76a2b2de1cd7e8ded475e7a99d18298270e'
+BEARD='0e01f02a24a1ada3cf7923d50bc517dcca871ee39947fd3514725c9c761f9be4'
 PATTERN='6a2b07d4a9725fe18d0cab33235f1b28a7d2bd3603b3b528d7ae646014a6ae0b'
 
 def coordinates(key):
@@ -45,6 +45,16 @@ def weave(bpy,mesh,cotton,root,h):
     tint=tree.nodes.new('ShaderNodeMixRGB');tint.blend_type='MULTIPLY';tint.inputs[0].default_value=1.
     tree.links.new(dye.outputs['Color'],tint.inputs[1]);tree.links.new(variation.outputs[0],tint.inputs[2])
     tree.links.new(tint.outputs[0],shader.inputs['Base Color'])
+    # Thin dyed cotton scatters some of the illumination incident on its far
+    # face. The shaded reverse still needs to carry the indigo dye and grain.
+    transmit=tree.nodes.new('ShaderNodeBsdfTranslucent')
+    tint_light=tree.nodes.new('ShaderNodeMixRGB');tint_light.blend_type='ADD'
+    tint_light.inputs[0].default_value=.55;tint_light.inputs[2].default_value=(.025,.042,.088,1)
+    tree.links.new(tint.outputs[0],tint_light.inputs[1]);tree.links.new(tint_light.outputs[0],transmit.inputs['Color'])
+    fabric=tree.nodes.new('ShaderNodeMixShader');fabric.inputs[0].default_value=.26
+    tree.links.new(shader.outputs[0],fabric.inputs[1]);tree.links.new(transmit.outputs[0],fabric.inputs[2])
+    output=next(node for node in tree.nodes if node.type=='OUTPUT_MATERIAL')
+    tree.links.new(fabric.outputs[0],output.inputs['Surface'])
     yarn.inputs['Distance'].default_value=.0010;yarn.inputs['Strength'].default_value=.44
     tree.links.new(thread.outputs['Color'],yarn.inputs['Height'])
     for i,poly in enumerate(list(mesh.polygons)[174*320:]):

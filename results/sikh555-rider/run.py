@@ -31,6 +31,12 @@ def stages(*args):
     if unit['name']=='beard' and ns.essential_views:
         b['intent']=('Fit the exposed beard and moustache of the recurring Sikh rider. Use the original portrait and the true side construction view. The beard must have a broad, naturally waved fall beneath the jaw in profile and from the front. The lower edge has body toward the throat, instead of ending in a thin point. Preserve a readable chin, lip-rooted moustache, ear boundary and the Director’s restraint on forward projection and busy outer hair. Review the exposed face in the intended and revealing cameras.')
         names={'dress','profile','front','left','right','reveal','sideburn-under-wrap','sideburn-worn'}
+        if {330,371,372}<=set(extras):
+            names.update(('ear-bare','source-oblique-bare','source-oblique-worn'))
+            b['intent']+=' Inspect the ear in the actual fitted camera against its original portrait, including the rim height, lobe and adjacent sideburn. Preserve the broad beard and moustache.'
+        if 373 in extras:
+            names.add('source-oblique-sideburn')
+            b['intent']+=' The worn image establishes the visible lobe and cloth edge. A co-registered local cutaway establishes the underlying helix, ear height and hair clearance through that same camera.'
         if 353 in extras:
             names.add('low-frontal-worn')
             b['intent']+=' Inspect the nasal sill and columella in the previous low camera and in normal reveal light. Retain the exact facial geometry, beard and lip attachments.'
@@ -51,6 +57,15 @@ def stages(*args):
             'Check the face and the full headwrap at the wearing angles. The local cutaway identifies the real connection and the ear as a landmark. '
             'The standalone bareheaded portrait is outside this wardrobe unit. A change to the face or an anatomical defect observable in the worn costume remains in scope.')
         names={'dress','shoulder-released','root-cutaway','shoulder-rear','reveal','rear','full-ear-drape','full-ear-inspection'}
+        if 367 in extras:
+            names.update(('profile','profile-components'))
+            b['intent']+=' Inspect the full left profile, along the lower turban edge, ear, jaw and fitting collar. Compare an exact component view to identify the beard boundary.'
+        if {371,372}<=set(extras):
+            names.update(('source-oblique-bare','source-oblique-worn'))
+            b['intent']+=' Compare the actual ear, eye and nose heights to the oblique facial study from its original solved camera, then inspect the same ear in the low wearing camera.'
+        if 373 in extras:
+            names.add('source-oblique-sideburn')
+            b['intent']+=' Use the registered cotton cutaway and opaque wearing image together for the concealed ear-to-sideburn interface and the visible dressed silhouette.'
         names.update(rh.CHECK_VIEWS[f][0] for f in (349,350,351,352,353,360,361,362,363) if f in extras)
         if 366 in extras:
             names.add('released-weave')
@@ -74,6 +89,8 @@ def stages(*args):
         names=['dress','face-frontal','ear-covered','ear-cutaway','shoulder-covered','shoulder-released','covered','reveal','released-tail','covered-tail','rear']
         if {330,364,365}<=set(extras):
             names[1:1]=['ear-terminal','ear-bare','cotton-macro','profile']
+        if {367,369,370}<=set(extras):
+            names[1:1]=['continuous-tuck','covered-opposite','profile-components']
         strat=plan['STRATEGIZING'];strat['steps']=sorted([s for s in strat['steps'] if s['id'] in names],key=lambda s:names.index(s['id']))
         assert {s['id'] for s in strat['steps']}==set(names)
         b['production_contract397']['operations']=[op for op in b['production_contract397']['operations'] if op['id'] in names]

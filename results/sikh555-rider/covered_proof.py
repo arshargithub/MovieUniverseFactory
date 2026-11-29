@@ -8,7 +8,7 @@ BG = '#18212b'
 INK = '#e5e9ea'
 
 
-def terminal_landmark(frame, native):
+def terminal_landmark(frame, native,observed=None):
     """Screen-space control for the actual gold corner, registered to the bare ear."""
     # The upper helix first becomes visible around y=292 in the bare 768px
     # native control. Take the higher (more conservative) edge of that contour.
@@ -20,7 +20,14 @@ def terminal_landmark(frame, native):
     vertices=panel[74:78,8:11].reshape(-1,3)
     camera_space=(vertices-m[:3,3])@m[:3,:3]
     ys=384-768*camera_space[:,1]/(2.1*1.15)
-    return dict(bare_helix_top_px=290,corner_lowest_px=float(ys.max()),minimum_gap_px=290-float(ys.max()))
+    top=290
+    if observed:
+        import hashlib
+        raw=Path(observed['path']).read_bytes()
+        if hashlib.sha256(raw).hexdigest()!=observed['sha256']:
+            raise ValueError('Changed ear landmark')
+        top=json.loads(raw)['upper_rim_y']
+    return dict(bare_helix_top_px=top,corner_lowest_px=float(ys.max()),minimum_gap_px=top-float(ys.max()))
 
 
 def text(draw, xy, s, size=19, colour=INK):
@@ -103,7 +110,7 @@ def fabric_plate(folder, frame, native):
     return path
 
 
-def complete_fit_plates(folder,frame):
+def complete_fit_plates(folder,frame,native):
     """Show the compared wearing states, concealed endpoint and yarns together."""
     results=[]
     for name,keys in [('worn-fit',('shoulder-released','face-frontal','ear-covered')),
@@ -111,6 +118,12 @@ def complete_fit_plates(folder,frame):
         canvas=Image.new('RGB',(1260,1160),BG)
         captions=dict(zip(('shoulder-released','face-frontal','ear-covered','released-tail','covered-tail','ear-cutaway'),
                           ('Released over right shoulder','Drawn across the face','Left temple as worn','Released cloth marked','Covered cloth marked','Outer fold opened')))
+        if name=='inside-fit':
+            try:frame('continuous-tuck')
+            except FileNotFoundError:pass
+            else:
+                keys=('covered-tail','continuous-tuck','ear-cutaway')
+                captions['continuous-tuck']='Crown open | actual edge to gold corner'
         for i,key in enumerate(keys):
             photo(canvas,frame,key,(i*420,0),409,captions[key])
         for i,(key,caption) in enumerate([('ear-bare','Bare left ear'),('ear-terminal','Same camera with corner isolated')]):
@@ -118,11 +131,34 @@ def complete_fit_plates(folder,frame):
         section=Image.open(folder/'registered-ear-section.jpg').crop((746,0,1140,810))
         section.thumbnail((315,655),Image.Resampling.LANCZOS)
         canvas.paste(section,(916,466))
+        if 'tucked_edge_trace' in native:
+            trace=native['tucked_edge_trace']
+            sub=[r for r in trace if r['row']>=62]
+            values=[r[k] for r in sub for k in ('skin','radius','crown') if r[k] is not None]
+            lo=min(values)-.02;hi=max(values)+.02
+            left,right=934,1238;bottom,top=948,632
+            d=ImageDraw.Draw(canvas);d.rectangle((915,455,1259,1158),fill=BG)
+            text(d,(925,466),'Along the actual outer selvage',20)
+            text(d,(925,507),'Left to right: cheek to tucked tip',17)
+            text(d,(925,540),'Higher: farther from the skull',17)
+            for j,(key,label,col) in enumerate([('skin','Skin','#efa987'),('radius','Cloth','#55ccb8'),('crown','Crown','#91a6e2')]):
+                text(d,(925+100*j,579),label,18,col)
+                prev=None
+                for r in sub:
+                    x=left+(right-left)*(r['distance']-sub[0]['distance'])/(sub[-1]['distance']-sub[0]['distance'])
+                    val=r[key];pt=None if val is None else (x,bottom-(bottom-top)*(val-lo)/(hi-lo))
+                    if prev and pt:d.line([prev,pt],fill=col,width=4)
+                    prev=pt
+                if key=='radius':
+                    d.ellipse((pt[0]-5,pt[1]-5,pt[0]+5,pt[1]+5),fill='#ffc54d')
+            text(d,(924,976),'All three traces follow the same',17)
+            text(d,(924,1000),'path around the temple.',17)
+            text(d,(924,1040),'Gold marks the end of the cloth.',17,'#ffc54d')
         weave=Image.open(frame('cotton-macro')).convert('RGB')
         weave.thumbnail((253,253),Image.Resampling.LANCZOS)
         canvas.paste(weave,(649,483))
         text(ImageDraw.Draw(canvas),(647,768),'Weave on covered cheek',18)
-        traces=Image.open(folder/'same-material-and-yarns.jpg').crop((0,438,1200,790))
+        traces=Image.open(folder/'same-material-and-yarns.jpg').crop((0,438,1200,815))
         traces.thumbnail((895,302),Image.Resampling.LANCZOS)
         canvas.paste(traces,(0,844))
         path=folder/(name+'.jpg');canvas.save(path,quality=95);results.append(path)

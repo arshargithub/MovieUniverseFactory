@@ -80,11 +80,16 @@ def prepare(slug,cycle,unit):
         if (OUT/f'{slug}-c{cycle}-temple-bare-ids-run.json').exists():
             from inspection_plate import layer_comparison
             views['exposed']=bind(layer_comparison(folder,image_for))
+        if (OUT/f'{slug}-c{cycle}-source-oblique-worn-run.json').is_file():
+            from inspection_plate import ear_camera_comparison
+            views['exposed']=bind(ear_camera_comparison(folder,image_for,G/'fit-oblique.png'))
     if unit['name']=='shoulder' and (OUT/f'{slug}-c{cycle}-full-ear-inspection-run.json').exists() and cycle>67:
         from inspection_plate import matched_profiles
         views['portrait'],views['ear'],views['rear']=matched_profiles(folder,image_for,bind)
         if (OUT/f'{slug}-c{cycle}-released-weave-run.json').is_file():
             views['rear']=sheet('rear-and-weave',[('shoulder-rear','Released | rear shoulder'),('rear','Rear crown'),('shoulder-released','Released | full fall'),('released-weave','Released cloth | yarn-scale detail')],2,425)
+        if (OUT/f'{slug}-c{cycle}-profile-components-run.json').is_file():
+            views['ear']=sheet('ears-and-collar',[('full-ear-drape','Right temple as worn'),('full-ear-inspection','Same right view; rear exit opened'),('profile','Left ear, lower jaw and collar'),('profile-components','Same left view | green hair, tan skin, blue cloth, grey form')],2,505)
     native_proof=load(Path(native['path']).parent/'patch-evidence.json')
     references=load(Path('results/sikh553-rider-beard/retained-cheek/independent-input.json'))['references']
     if unit['name']=='cover':
@@ -95,7 +100,7 @@ def prepare(slug,cycle,unit):
             views['material']=bind(fabric_plate(folder,image_for,native_proof))
             if cycle>=96:
                 from covered_proof import complete_fit_plates
-                worn,inside=complete_fit_plates(folder,image_for)
+                worn,inside=complete_fit_plates(folder,image_for,native_proof)
                 views['portrait']=bind(worn)
                 views['ear']=bind(inside)
             if (OUT/f'{slug}-c{cycle}-profile-run.json').is_file():
@@ -103,6 +108,8 @@ def prepare(slug,cycle,unit):
                 if cycle>=96:
                     from groom_comparison import compare
                     views['close']=bind(compare(folder,image_for,G/'actor-turnaround.png',covered=True))
+                if (OUT/f'{slug}-c{cycle}-profile-components-run.json').is_file():
+                    views['close']=sheet('cheeks-and-profile',[('covered','Covered | left cheek'),('covered-opposite','Covered | right cheek'),('profile','Released | left crown, jaw and collar'),('profile-components','Same profile | green hair, tan skin, blue cloth, grey form')],2,520)
             references.append(dict(id='native-groom-baseline',image=upstream_groom_profile(),
                 role='The exposed profile before wardrobe fitting. Judge the original painted likeness together with the Director’s later request to reduce busy, outward-projecting facial hair. Check the moustache roots, beard breadth, waves and chin in the filmed views.',
                 limits='A control for comparing the exposed groom. It cannot verify the wardrobe fit or excuse any visible defect.'))
@@ -116,10 +123,20 @@ def prepare(slug,cycle,unit):
         references=[references[0],references[1],references[3]]
         if 'attachment' in views:
             references.append(dict(id='actor-ear',image=bind(D5/'actor-ear-reference.png'),role='Direct crop of the approved facial-fit reference showing the helix, inner folds and lobe.',limits='Establishes local ear anatomy. Does not prescribe beard density.'))
+        if (OUT/f'{slug}-c{cycle}-source-oblique-worn-run.json').is_file():
+            from inspection_plate import ear_camera_comparison
+            views['attachment']=bind(ear_camera_comparison(folder,image_for,G/'fit-oblique.png',groom=True))
     q=dict(candidate=dict(version=f'{unit["name"]} unit, native {cycle}',artifacts={'native':native,**views}),
         domain=unit['target'],references=references,criteria=[CRIT],views=[dict(id=k,role='intended' if k=='portrait' else 'revealing',cells=[CRIT+':source'],image=b) for k,b in views.items()])
     write_once(folder/'independent-input.json',q)
     controls={k:native_proof[k] for k in ('beard_profiles','shared_attachment_edges','central_length','mid_breadth','released_collisions','shoulder_gap_min','shoulder_gap_p10','cleared_beard','material_edge_ratio','covered_collisions','covered_clearance') if k in native_proof}
+    if unit['name']=='beard' and (OUT/f'{slug}-c{cycle}-ear-bare-run.json').is_file():
+        controls['bare_left_ear']=bind(image_for('ear-bare'))
+        landmark_file=D5/f'{slug}-c{cycle}-helix.json'
+        if landmark_file.is_file():
+            helix=load(landmark_file)
+            assert helix['native']==native and helix['frame']==controls['bare_left_ear']
+            controls['upper_helix_landmark']=bind(landmark_file)
     if unit['name']=='cover':
         import numpy as np
         from material_fit import cloth_metric
@@ -141,13 +158,19 @@ def prepare(slug,cycle,unit):
             assert controls['groom_readback']['parent']==controls['groom_readback']['covered']
         if (OUT/f'{slug}-c{cycle}-ear-terminal-run.json').exists() and (OUT/f'{slug}-c{cycle}-profile-run.json').exists():
             from covered_proof import terminal_landmark
-            old_ear=load(OUT/'earwitness-c92-ear-bare-run.json')['artifacts']['frame']
+            with closing(c.connect()) as con:
+                _,_,chain=ordered_units555.chain(ROOT,con,c.state(TASK))
+            cleared=next(row for row in chain if row['unit']=='beard')
+            groom_folder=Path(cleared['report']['path']).parent
+            cleared_tech=load(groom_folder/'technical.json')
+            assert cleared_tech['native']==cleared['native']
+            old_ear=cleared_tech['checks'].get('bare_left_ear') or load(OUT/'earwitness-c92-ear-bare-run.json')['artifacts']['frame']
             patch=(342,274,445,336)
             def pixels(path):
                 with Image.open(path) as source_image:return np.asarray(source_image.convert('RGB').crop(patch),float)
             ear_delta=float(np.abs(pixels(old_ear['path'])-pixels(image_for('ear-bare'))).mean())
             assert ear_delta<1.5,'Bare-ear reference camera or anatomical landmark changed'
-            landmark=terminal_landmark(image_for,native_proof)
+            landmark=terminal_landmark(image_for,native_proof,cleared_tech['checks'].get('upper_helix_landmark'))
             controls['above_left_helix']=dict(**landmark,reference=old_ear,landmark_mean_difference=ear_delta)
             assert landmark['minimum_gap_px']>=10,'The marked terminal patch must clear the top of the actual ear'
         controls['terminal']=native_proof['terminal'];controls['covered_clearance']=native_proof['central_hair_clearance']
