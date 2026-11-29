@@ -192,6 +192,17 @@ def prepare(slug,cycle,unit):
                   (source,'Painted oblique portrait'),(folder/'oblique-hair-native.png','Native oblique | jaw and cheek')],2,420)
             views['junction']=bind(folder/'frontal-growth.jpg')
             references[-1]={**references[-1],'limits':'Earlier independent review already flagged the exposed ear as a separate open whole-head issue. Preserve this finding. For the beard, evaluate the hair-to-skin junction in the actual worn and inspection images. Report any additional defect in its anatomical region.'}
+    if native_proof.get('reference_beard',{}).get('registered_beard_width'):
+        overlays=Path('results/sikh558-silhouette')
+        for key, extra in [('portrait','painting'), ('junction','overlay')]:
+            with Image.open(views[key]['path']) as original, Image.open(overlays/f'{extra}-{cycle}.jpg') as overlay:
+                plate=Image.new('RGB',(max(original.width,overlay.width),original.height+overlay.height),'#202832')
+                plate.paste(original,(0,0))
+                plate.paste(overlay,(0,original.height))
+            path=folder/f'{key}-with-{extra}.jpg'
+            plate.save(path,quality=95)
+            views[key]=bind(path)
+        references[0]={**references[0],'role':references[0]['role']+' Separately describe whether the revised width matches the frontal study at cheeks, lower sides and taper. Inspect the clean views as well as the contour overlay. Distinguish a width discrepancy from internal lock pattern or jaw profile.'}
     q=dict(candidate=dict(version=f'{unit["name"]} unit, native {cycle}',artifacts={'native':native,**views}),
         domain=unit['target'],references=references,criteria=[CRIT],views=[dict(id=k,role='intended' if k=='portrait' else 'revealing',cells=[CRIT+':source'],image=b) for k,b in views.items()])
     write_once(folder/'independent-input.json',q)

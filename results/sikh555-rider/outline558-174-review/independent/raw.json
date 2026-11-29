@@ -1,0 +1,167 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Clean frontal and opposing oblique views expose the beard silhouette, moustache and cheek boundaries; the blended comparison supplements these views."
+      },
+      {
+        "id": "profile",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The side view exposes the beard's forward envelope, chin transition and fall beneath the jaw."
+      },
+      {
+        "id": "junction",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Clean crops and frontal views expose cheek growth, internal waves and lower taper. The contour overlay supports comparison of overall width."
+      },
+      {
+        "id": "attachment",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The inspection crop exposes the ear and adjacent sideburn boundary. The worn crop conceals most of this junction beneath the turban, so concealed attachment relationships cannot be established."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The beard is dark and broad, and its profile remains behind the nose tip. Frontal cheek width and lower-side taper broadly approach the frontal study; residual differences at the lower corners are smaller than the differences in lock structure. In clean views, broad fused waves form rounded lateral lobes and a shelf-like upper mass. The lower edge combines blunt sections with isolated pointed tails instead of uneven, interlocking tapered locks. In profile, a convex hair mass obscures the chin break rather than clearly hanging beneath an identifiable chin. The moustache originates at the lip and connects to the beard, but its lateral transition and the abrupt cheek growth boundary lack the reference's natural descending continuity.",
+        "reference_comparable": true,
+        "projection_limits": "The painting supplies identity and hair character at an oblique angle; the derived frontal and side studies clarify width and profile. Different projection and lighting limit exact contour correspondence. The overlay does not establish internal hair structure or hidden attachment beneath the turban.",
+        "mismatches": [
+          {
+            "observation": "The profile lacks a sufficiently identifiable chin break above the hanging beard; forward hair volume blends the lower face into a rounded bulge, although it does not project beyond the nose.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Large fused, similarly rounded waves and shelf-like transitions replace the approved beard's irregular interlocking locks and restrained natural breaks.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Blunt lower-side lobes and isolated terminal spikes interrupt the uneven, tapered perimeter.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The cheek roots form an abrupt continuous boundary, with limited natural transition into the descending moustache and cheek hair.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "Visible beard form and cheek growth remain inconsistent with the intended natural anatomy and hair structure. The separate exposed-ear finding remains open. No additional definite brow defect is established by these views. The previously open low-angle nose issue remains reserved for the whole-head decision; these images do not establish its closure.",
+      "views": [
+        "portrait",
+        "profile",
+        "junction",
+        "attachment"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "cheeks",
+          "observation": "The clean oblique and profile views show an abrupt, nearly continuous cheek-to-hair rim rather than irregular rooted growth into the skin. This is a visible junction defect, independent of overall beard width.",
+          "views": [
+            "portrait",
+            "profile",
+            "junction"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "ears",
+          "observation": "Preserve the earlier open exposed-ear finding: the inspection crop shows an elongated pinna with simplified inner folds compared with the approved ear reference. The worn crop conceals the ear and cannot demonstrate resolution.",
+          "views": [
+            "attachment"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a2291b-cf1e-7dc0-bd83-f3c740f22852",
+    "turn_id": "01a2291b-d037-7831-a5e5-7e8b1973e8b5",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22631,
+        "inputTokens": 21128,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1503,
+        "reasoningOutputTokens": 663
+      },
+      "last": {
+        "totalTokens": 22631,
+        "inputTokens": 21128,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1503,
+        "reasoningOutputTokens": 663
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

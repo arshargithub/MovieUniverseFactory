@@ -1,0 +1,40 @@
+{
+  "retained": "C174 for beard width",
+  "baseline": "C166",
+  "native": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c174-outline558-dress/scene.blend",
+    "sha256": "150512d72da31a11536b107f5e3b58fd1fd31a0a3995e46020ef40bd53266074"
+  },
+  "builder": {
+    "path": "results/sikh555-rider/outline558-174-review/builder-review.json",
+    "sha256": "a977d215e057b805fae44fd338f29c406c3a8a42fe2956ee52374cf33756f052"
+  },
+  "independent": {
+    "path": "results/sikh555-rider/outline558-174-review/independent/receipt.json",
+    "sha256": "4758a9c571a4d6c7bc9d343ba2488d1caad3eac24dbfbd2a5bc5af5a918bd314"
+  },
+  "independent_findings": {
+    "path": "results/sikh555-rider/outline558-174-review/independent/raw.json",
+    "sha256": "67766c033d2e58b3a74d966d81f6758db9a53a2206bdcef3ad6caf2ac6f6e8b4"
+  },
+  "whole_beard": "FAIL",
+  "width": {
+    "before_mean_edge_error_px": 16.846666666666668,
+    "after_mean_edge_error_px": 3.066666666666667
+  },
+  "source_aligned_comparisons": [
+    {
+      "path": "results/sikh558-silhouette/frontal-174.jpg",
+      "sha256": "2c553b48fe765f109c41a343a4d8c4982aac43543d6f0f2dad37292173c162d9"
+    },
+    {
+      "path": "results/sikh558-silhouette/painting-174.jpg",
+      "sha256": "4f60a9b56886245e3077b539dc5b0d1fdada892d358405455d5cb390c2d32346"
+    }
+  ],
+  "preservation": {
+    "path": "results/sikh558-silhouette/preservation-174.json",
+    "sha256": "2bed1be5912ec0dc4cd703b021e477eff641ff2cdceca0e8d13687b3db4bcafd"
+  },
+  "next": "Keep the corrected width. The main remaining static target is the transition from chin to separately readable hanging locks in profile and oblique. Cropped ear and low-angle nose concerns stay separate. No release or dependent cloth clearance."
+}
