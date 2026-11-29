@@ -19,7 +19,10 @@ def test_only_the_two_fixed_sources_can_enter_facebuilder():
 def test_only_registered_portrait_angles_are_renderable():
     recipe=dict(operation="nihang_render", frame=313, view=head.VIEW, **head.PROFILE)
     assert nihang_control.validate(recipe)==recipe
-    for changes in ({"frame":380},{"width":1},{"execute":"arbitrary"},{"operation":"nihang_frames"}):
+    for frame in (376,379,*head.NASAL_TARGETS):
+        registered=dict(recipe,frame=frame)
+        assert nihang_control.validate(registered)==registered
+    for changes in ({"frame":368},{"frame":max(head.CHECK_VIEWS)+1},{"width":1},{"execute":"arbitrary"},{"operation":"nihang_frames"}):
         with pytest.raises(ValueError):
             nihang_control.validate(dict(recipe,**changes))
 

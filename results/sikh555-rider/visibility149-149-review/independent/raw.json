@@ -1,0 +1,135 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Front, profile and worn oblique views expose the beard and moustache; local crops also expose the nasal base."
+      },
+      {
+        "id": "profile",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Side comparison exposes the chin, beard projection and lower fall toward the throat."
+      },
+      {
+        "id": "junction",
+        "status": "partial",
+        "visible_cells": [],
+        "observation": "Nasal comparisons and material-isolation crops support nose inspection but exclude the exposed beard and moustache."
+      },
+      {
+        "id": "attachment",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Worn and uncovered views expose facial-hair attachment; the local opening reveals the ear beneath the cloth."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "PASS",
+        "observation": "The beard remains broad from the front and carries substantial lower volume toward the throat in profile. The chin is readable beneath the lip, the beard stays behind the nasal projection, and the lip-rooted moustache descends into the cheek hair. Large restrained waves preserve the intended dark fall.",
+        "reference_comparable": true,
+        "projection_limits": "The painted portrait supplies identity and hair character; the side construction guide supports profile comparison without prescribing identical lighting or strand detail.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The exposed beard meets the named criterion, but the nasal base retains a visible anatomical discontinuity in the worn low view. The brows and cheeks show no separate blocking finding. The ear cutaway reveals a continuous rim, inner folds and lobe with adjacent hair clearance; the worn crop preserves the visible lobe and cloth boundary.",
+      "views": [
+        "portrait",
+        "profile",
+        "junction",
+        "attachment"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "nose",
+          "observation": "The worn low crop shows a notched, pinched inner nostril opening and a blunt dark central underside that does not separate cleanly into nasal sill, columella and upper-lip transition. The nasal comparison crops also show a sharper inner-opening junction and more elongated central underside than the original fitting study. Dark central markings remain visible in the unlit colour evidence, so lighting alone does not explain the appearance; the precise contribution of surface form and pigment remains uncertain.",
+          "views": [
+            "portrait",
+            "junction"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a2254d-ac87-73c1-bf86-ee5b57491b04",
+    "turn_id": "01a2254d-acea-78f1-8563-f333ca84cd4c",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 26284,
+        "inputTokens": 24189,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2095,
+        "reasoningOutputTokens": 1552
+      },
+      "last": {
+        "totalTokens": 26284,
+        "inputTokens": 24189,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2095,
+        "reasoningOutputTokens": 1552
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "task": "sikh552-rider-face-turban",
+  "cycle": 150,
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/originalfit150-150-review/registered-ear-cameras.jpg",
+        "sha256": "055fd62e1d51add6c095db6bc8369ea2a637469a4bcb13563b52693bdb4b819a"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/originalfit150-150-review/two-solved-nasal-studies.jpg",
+        "sha256": "13b96e3e114e05580b34312a4f127f9c55bc088e7d80360ecef2ccb6c0016bb8"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c150-originalfit150-dress/scene.blend",
+        "sha256": "79c75612482dbd527329ae97e06931ac133a1e69645145ce2acccdc122764306"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/originalfit150-150-review/exposed-actor-and-interfaces.jpg",
+        "sha256": "f9e244bfa74476e69d44ae87d68372c43714d4d8f2ea4952ecb358d0a0083ee7"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/originalfit150-150-review/reference-and-native-profile.jpg",
+        "sha256": "f4b4a383de77f3d51b151cec7213d0b7e36e4406039a4b694245234fac888322"
+      }
+    },
+    "version": "beard unit, native 150"
+  },
+  "builder": {
+    "path": "results/sikh555-rider/originalfit150-150-review/builder-review.json",
+    "sha256": "a69b8719a28632d45894aac04cb7b3adf01563ddd44b553fcf215986ac2d63e3"
+  },
+  "internal": {
+    "status": "PARTIAL",
+    "observation": "The beard hangs under a recognizable chin and the moustache meets the cheeks. Ear clearance and the three-quarter reveal hold up. In the matched frontal and oblique cameras the restored original nose has a broad soft dark patch extending across its underside. It is visible on the low wearing angle. For the exposed rider I prefer the previous C149 reveal. I am retaining this restoration as a causal control and holding the whole head.",
+    "report": {
+      "path": "results/sikh555-rider/originalfit150-150-review/builder-review.json",
+      "sha256": "a69b8719a28632d45894aac04cb7b3adf01563ddd44b553fcf215986ac2d63e3"
+    }
+  },
+  "independent": {
+    "status": "FAIL",
+    "scope": "The recurring rider\u2019s beard falls from the chin and jaw, dark and broad with restrained natural waves. In true profile the lower face has an identifiable chin; the hair hangs under it and the outline does not balloon forward of the nose. The moustache grows from the lip and descends into the cheeks. Judge the exposed beard only.",
+    "verdicts": {
+      "two_view_fit:source": "PASS"
+    },
+    "observation": "The beard criterion passes, but the nasal base remains visibly inconsistent with the facial-fit reference. The supplied images do not isolate whether geometry, material or lighting produces the defect. No additional clear blocking discrepancy is evident in the visible brow, cheeks or exposed ear attachments.",
+    "response": {
+      "path": "results/sikh555-rider/originalfit150-150-review/independent/raw.json",
+      "sha256": "62ebe88efe090e9e9c47b0e419824684de27b305b00bf7f202963ef2ae109705"
+    }
+  },
+  "independent_critic_request": "r485-e10f2fc9887b16c955cf4d44",
+  "independent_receipt": "observations",
+  "independent_response": {
+    "path": "results/sikh555-rider/originalfit150-150-review/independent/raw.json",
+    "sha256": "62ebe88efe090e9e9c47b0e419824684de27b305b00bf7f202963ef2ae109705"
+  },
+  "retained_alternative": {
+    "native": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c149-visibility149-dress/scene.blend",
+      "sha256": "451daf626b85ae96286d12b07acd9bbefde5d2722c04b01a7c0eb8d079200dfe"
+    },
+    "copy": {
+      "path": "asset-library/characters/sikh-rider/head/development/rider-exposed-c149.blend",
+      "sha256": "451daf626b85ae96286d12b07acd9bbefde5d2722c04b01a7c0eb8d079200dfe"
+    },
+    "independent": {
+      "path": "results/sikh555-rider/visibility149-149-review/independent/raw.json",
+      "sha256": "bd4cc48d371c8aa0d3f6f3b517dd2980591e64e42be2732de255ab1397672fc4"
+    },
+    "image": {
+      "path": "results/sikh555-rider/visibility149-149-review/groom-before-after.jpg",
+      "sha256": "3aade8217a24975d487a5e153ab4501d10a1beb3a1cb0416eec6f40f7dc71587"
+    }
+  },
+  "production_approved": false
+}

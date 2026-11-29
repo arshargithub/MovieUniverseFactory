@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "reason": "material_decision",
+  "evidence": {
+    "pass_review_summary": {
+      "path": "results/sikh555-rider/c150-disposition/reviews.json",
+      "sha256": "25e28bbde530376c88f465aaf92e2a2712ae8a2a8329761f45de53584cf62c16"
+    },
+    "scoped_proof": {
+      "path": "results/sikh555-rider/originalfit150-150-review/technical.json",
+      "sha256": "e644922ecb992ecf51aa18cca6dc232fb3dedcdcfce8dc5b3b49cb63585dd35c"
+    },
+    "parent_disposition554": {
+      "path": "results/sikh555-rider/c150-disposition/parent-disposition.json",
+      "sha256": "ba47fd2288149262bd08bee87564bb152bdcc7af02e200d6916ef2f186395a8c"
+    },
+    "full_gate": {
+      "path": "results/sikh555-rider/c150-disposition/learning-gate.json",
+      "sha256": "4a7d96c2202f01b8326bbe2202271f09fc258b3f2124c02b4eec5393526a941a"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh552-rider-face-turban",
+  "cycle": 150,
+  "progress": {
+    "task": "sikh552-rider-face-turban",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 149,
+    "historical_slots": 0,
+    "remaining": 1,
+    "feature_age": {
+      "face_identity": 149,
+      "crown_construction": 149,
+      "groom_and_reveal": 149
+    },
+    "completed_result_age": {
+      "face_identity": 148,
+      "crown_construction": 148,
+      "groom_and_reveal": 148
+    },
+    "unresolved_cycles": [
+      "sikh552-rider-face-turban:150"
+    ],
+    "ineffective_interventions": {
+      "face_identity": 0,
+      "crown_construction": 0,
+      "groom_and_reveal": 0
+    },
+    "lineage": [
+      "sikh-rider-facebuilder-fit",
+      "sikh-rider-identity",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-rider-facebuilder-fit": 149,
+      "sikh-rider-identity": 149,
+      "trailer01": 944,
+      "release01": 944
+    },
+    "retirement": [],
+    "warnings": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "blocked_features": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "proof_stamps": {
+      "face_identity": "historical-baseline",
+      "crown_construction": "historical-baseline",
+      "groom_and_reveal": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "review_results": [
+    {
+      "internal": {
+        "status": "PARTIAL",
+        "observation": "The beard hangs under a recognizable chin and the moustache meets the cheeks. Ear clearance and the three-quarter reveal hold up. In the matched frontal and oblique cameras the restored original nose has a broad soft dark patch extending across its underside. It is visible on the low wearing angle. For the exposed rider I prefer the previous C149 reveal. I am retaining this restoration as a causal control and holding the whole head.",
+        "report": {
+          "path": "results/sikh555-rider/originalfit150-150-review/builder-review.json",
+          "sha256": "a69b8719a28632d45894aac04cb7b3adf01563ddd44b553fcf215986ac2d63e3"
+        }
+      },
+      "independent": {
+        "status": "FAIL",
+        "scope": "The recurring rider\u2019s beard falls from the chin and jaw, dark and broad with restrained natural waves. In true profile the lower face has an identifiable chin; the hair hangs under it and the outline does not balloon forward of the nose. The moustache grows from the lip and descends into the cheeks. Judge the exposed beard only.",
+        "verdicts": {
+          "two_view_fit:source": "PASS"
+        },
+        "observation": "The beard criterion passes, but the nasal base remains visibly inconsistent with the facial-fit reference. The supplied images do not isolate whether geometry, material or lighting produces the defect. No additional clear blocking discrepancy is evident in the visible brow, cheeks or exposed ear attachments.",
+        "response": {
+          "path": "results/sikh555-rider/originalfit150-150-review/independent/raw.json",
+          "sha256": "62ebe88efe090e9e9c47b0e419824684de27b305b00bf7f202963ef2ae109705"
+        }
+      },
+      "production_ready": false
+    }
+  ]
+}

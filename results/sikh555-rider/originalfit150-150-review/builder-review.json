@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/originalfit150-150-review/registered-ear-cameras.jpg",
+        "sha256": "055fd62e1d51add6c095db6bc8369ea2a637469a4bcb13563b52693bdb4b819a"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/originalfit150-150-review/two-solved-nasal-studies.jpg",
+        "sha256": "13b96e3e114e05580b34312a4f127f9c55bc088e7d80360ecef2ccb6c0016bb8"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c150-originalfit150-dress/scene.blend",
+        "sha256": "79c75612482dbd527329ae97e06931ac133a1e69645145ce2acccdc122764306"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/originalfit150-150-review/exposed-actor-and-interfaces.jpg",
+        "sha256": "f9e244bfa74476e69d44ae87d68372c43714d4d8f2ea4952ecb358d0a0083ee7"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/originalfit150-150-review/reference-and-native-profile.jpg",
+        "sha256": "f4b4a383de77f3d51b151cec7213d0b7e36e4406039a4b694245234fac888322"
+      }
+    },
+    "version": "beard unit, native 150"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The beard hangs under a recognizable chin and the moustache meets the cheeks. Ear clearance and the three-quarter reveal hold up. In the matched frontal and oblique cameras the restored original nose has a broad soft dark patch extending across its underside. It is visible on the low wearing angle. For the exposed rider I prefer the previous C149 reveal. I am retaining this restoration as a causal control and holding the whole head.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 150,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

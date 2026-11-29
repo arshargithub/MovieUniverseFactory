@@ -121,8 +121,8 @@ def prepare(slug,cycle,unit):
         references[2]=dict(id='pinna-form',image=bind(D5/'actor-ear-reference.png'),role='Crop of the actor’s original approved oblique face-fit input. Use its ear anatomy, concha and folds when inspecting the deliberately exposed ear.',limits='Does not define identity, dye, turban silhouette or the facial groom.')
     if unit['name']=='shoulder' and 'wear_visibility' in native_proof:
         references[3]=dict(id='original-face',image=bind(G/'fit-oblique.png'),
-            role='The actor’s original oblique facial study includes the ear and supplies facial anatomy. Inspect the visible actor with the turban worn; use the ear as a landmark in the inspection view.',
-            limits='The isolated inspection opening and the warm seam material are diagnostics. Inspect any defect that appears in the actual dressed head.')
+            role='This oblique study was the reference for fitting the face. Use it to check anatomical landmarks and believable form. The paired pre-fitting and wearing renders in the same camera show whether the costume changes the cleared actor.',
+            limits='The approved illustrated portrait governs identity. Differences in photographic lighting and skin grain are expected. A distorted feature, lost facial landmark or visible defect in the dressed head still blocks the fit.')
     if unit['name']=='beard':
         references=[references[0],references[1],references[3]]
         if 'attachment' in views:
@@ -130,12 +130,16 @@ def prepare(slug,cycle,unit):
         if (OUT/f'{slug}-c{cycle}-source-oblique-worn-run.json').is_file():
             from inspection_plate import ear_camera_comparison
             views['attachment']=bind(ear_camera_comparison(folder,image_for,G/'fit-oblique.png',groom=True))
-    if unit['name']=='beard' and 'registered_nasal_tissue' in native_proof:
+    if unit['name']=='beard' and ('registered_nasal_tissue' in native_proof or 'original_face_control' in native_proof):
         from actor_interfaces import lip_and_tip
         views['junction']=bind(lip_and_tip(folder,image_for,G/'fit-oblique.png'))
         if (OUT/f'{slug}-c{cycle}-nasal-clay-run.json').is_file():
             from actor_interfaces import exposed_actor
             views['portrait']=bind(exposed_actor(folder,image_for,G/'fit-oblique.png'))
+        if (OUT/f'{slug}-c{cycle}-source-front-worn-run.json').is_file():
+            from paired_nose_studies import paired
+            views['junction']=bind(paired(folder,image_for('source-front-bare'),image_for('source-oblique-bare'),image_for,
+                                         show_layers='original_face_control' not in native_proof))
     if unit['name']=='shoulder' and (OUT/f'{slug}-c{cycle}-sideburn-under-wrap-run.json').is_file() and 'left_temple_course' in native_proof.get('temple_hem',{}):
         from actor_interfaces import shoulder
         with closing(c.connect()) as con:
@@ -148,6 +152,19 @@ def prepare(slug,cycle,unit):
         one,two,three=shoulder(folder,image_for,face_original,baseline['artifacts']['frame']['path'])
         views['portrait'],views['rear']=bind(one),bind(two)
         views['exposed']=bind(three)
+        if (OUT/f'{slug}-c{cycle}-source-front-worn-run.json').is_file():
+            from paired_nose_studies import paired
+            from actor_interfaces import BG,card,read
+            comparisons=paired(folder,image_for('source-front-worn'),image_for('source-oblique-worn'),image_for,
+                               prior_oblique=baseline['artifacts']['frame']['path'])
+            proof=Image.new('RGB',(1380,2225),BG);proof.paste(read(comparisons),(0,0))
+            for j,(path,label,region) in enumerate((
+                (image_for('source-oblique-sideburn'),'Actual ear | crown removed',(445,198,677,430)),
+                (image_for('source-oblique-worn'),'Same camera | costume on',(445,198,677,430)),
+                (image_for('low-frontal-worn'),'Low wearing camera | nostrils and lip',(271,280,449,458)))):
+                card(proof,read(path),460*j,1785,398,label,region)
+            proof.save(folder/'face-and-ear-in-both-cameras.jpg',quality=96)
+            views['exposed']=bind(folder/'face-and-ear-in-both-cameras.jpg')
     q=dict(candidate=dict(version=f'{unit["name"]} unit, native {cycle}',artifacts={'native':native,**views}),
         domain=unit['target'],references=references,criteria=[CRIT],views=[dict(id=k,role='intended' if k=='portrait' else 'revealing',cells=[CRIT+':source'],image=b) for k,b in views.items()])
     write_once(folder/'independent-input.json',q)
@@ -257,12 +274,13 @@ def prepare(slug,cycle,unit):
                                                   evidence='Verified the file owner on all camera images; shape readback is independent of visual review.'))
     return folder
 
-def execute(folder,state,unit,observation):
+def execute(folder,state,unit,observation,*,held=False):
     q=load(folder/'independent-input.json');prefix='sikh555-'+folder.name;cycle=state['cycle']
     builder=dict(task=TASK,unit=unit['name'],cycle=cycle,candidate=q['candidate'],
-                 checks=[dict(criterion=CRIT,cell='source',status='PASS',observation=observation,mismatches=[])])
+                 checks=[dict(criterion=CRIT,cell='source',status='FAIL' if held else 'PASS',observation=observation,mismatches=[])])
     report=folder/'builder-review.json';write_once(report,builder)
-    ordered_units555.builder(c,TASK,bind(report),prefix+'-builder')
+    if not held:
+        ordered_units555.builder(c,TASK,bind(report),prefix+'-builder')
     base=folder/'independent';base.mkdir(exist_ok=True);grant=base/'assignment.json'
     write_once(grant,dict(task=TASK,cycle=cycle,director_request=bind(D5/'director.txt'),authority=bind(D5/'director.txt'),
         native=q['candidate']['artifacts']['native'],scope=q['domain'],calls=1,purpose='production',provider='Existing tool-free ChatGPT-authenticated Sol 6.1 High runtime.'))
@@ -284,12 +302,14 @@ def execute(folder,state,unit,observation):
     if not receipt.exists():write_once(receipt,eyes.seal(c,req,prefix+'-seal'))
     r=load(receipt)
     print(r['visual_verdict'],result.get('outcome_review517'),flush=True)
-    if r['visual_verdict']=='PASS':
+    if r['visual_verdict']=='PASS' and not held:
         ordered_units555.clear(c,TASK,bind(report),dict(id=r['id'],digest=pk.digest(r)),prefix+'-clear')
 if __name__=='__main__':
-    a=argparse.ArgumentParser();a.add_argument('slug');a.add_argument('cycle',type=int);a.add_argument('--builder-observation');ns=a.parse_args()
+    a=argparse.ArgumentParser();a.add_argument('slug');a.add_argument('cycle',type=int)
+    verdict=a.add_mutually_exclusive_group();verdict.add_argument('--builder-observation');verdict.add_argument('--builder-hold');ns=a.parse_args()
     with scope():
         state=c.state(TASK);unit=next(u for u in load(definition)['units'] if u['name']==state['brief']['micro_unit555']['unit'])
         assert state['cycle']==ns.cycle
         d=prepare(ns.slug,ns.cycle,unit)
         if ns.builder_observation:execute(d,state,unit,ns.builder_observation)
+        if ns.builder_hold:execute(d,state,unit,ns.builder_hold,held=True)

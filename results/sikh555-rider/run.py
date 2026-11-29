@@ -16,6 +16,9 @@ extras=[int(v) for v in ns.extra.split(',') if v]
 orig=articulate.stages_for
 def stages(*args):
     plan=orig(*args);b=plan['STRATEGIZING']['brief']
+    if ns.slug=='originalfit150':
+        original=load(OUT/'cheek-c21-dress-run.json')['artifacts']['native']
+        b['source_bindings'][original['path']]=original
     # Carry the live Director allocation into each unit when a parent grant
     # has already been extended. Artistic and governance caps still apply.
     b['work_unit']['cycle_window'][1]=c.state(TASK)['max_corrections']
@@ -45,9 +48,19 @@ def stages(*args):
             b['intent']+=' Isolate the true nasal surface and its diffuse colour in the original camera before correcting the far wall.'
             order=['dress','nasal-clay','nasal-pigment']
             plan['STRATEGIZING']['steps'].sort(key=lambda step:order.index(step['id']) if step['id'] in order else 99)
+        if {376,377,378,379}<=set(extras):
+            names.update(('source-front-bare','front-pigment','front-clay','source-front-worn'))
+            b['intent']+=' Compare the nose base in both original fitting cameras. Inspect the nostril openings, columella and lip transition in the worn portrait; use the material-isolation views to identify the cause of any defect.'
+            priority=('dress','source-front-bare','front-pigment','front-clay','source-front-worn','nasal-clay','nasal-pigment')
+            plan['STRATEGIZING']['steps'].sort(key=lambda step:priority.index(step['id']) if step['id'] in priority else 99)
+        if set(rh.NASAL_TARGETS)<=set(extras):
+            priority=['dress']+[rh.CHECK_VIEWS[f][0] for f in rh.NASAL_TARGETS]
+            names.update(priority)
+            plan['STRATEGIZING']['steps'].sort(key=lambda step:priority.index(step['id']) if step['id'] in priority else 99)
+            b['intent']+=' Measure the colour response of the fitted skin to the actual portrait lights in both solved reference cameras.'
         if 353 in extras:
             names.add('low-frontal-worn')
-            b['intent']+=' Inspect the nasal sill and columella in the previous low camera and in normal reveal light. Retain the exact facial geometry, beard and lip attachments.'
+            b['intent']+=' Inspect the nasal sill and columella in the low camera and in normal reveal light. Preserve the rider’s identity, beard, lip and ear attachments. A local nasal repair must give a credible result in both original fitting views.'
         strat=plan['STRATEGIZING'];strat['steps']=[step for step in strat['steps'] if step['id'] in names]
         contract=b['production_contract397'];contract['operations']=[op for op in contract['operations'] if op['id'] in names]
         views=b['output_review485']['evidence_steps'];b['output_review485']['evidence_steps']={k:v for k,v in views.items() if k in names}
@@ -81,6 +94,9 @@ def stages(*args):
         if 366 in extras:
             names.add('released-weave')
             b['intent']+=' Inspect the woven surface both over the shoulder and through a close camera. The indigo material must still belong to the same headwrap.'
+        if set(range(374,380))<=set(extras):
+            names.update(rh.CHECK_VIEWS[f][0] for f in range(374,380))
+            b['intent']+=' Inspect the exposed face in the two original fitting cameras; use the original front and oblique studies to check the nasal base and eye lines and the cleared native to check wardrobe continuity.'
         strat=plan['STRATEGIZING'];strat['steps']=[s for s in strat['steps'] if s['id'] in names]
         contract=b['production_contract397']
         contract['operations']=[r for r in contract['operations'] if r['id'] in names]

@@ -129,8 +129,9 @@ def fabric_plate(folder, frame, native):
             d.ellipse((x-1,y-1,x+1,y+1),fill=col)
             x=bx0+(bx1-bx0)*r/extent;y=(top+bottom)/2-(bottom-top)/2*(t/r-1)*100/limit
             d.ellipse((x-1,y-1,x+1,y+1),fill=col)
-    for i,(x,y,col,label) in enumerate(sets):
-        text(d,(20+595*i,772),f'{label}  •  same edge in the two native poses',19,col)
+    for i,(before,after,col,label) in enumerate(sets):
+        largest_change=100*np.max(np.abs(after/before-1))
+        text(d,(20+595*i,772),f'{label}  •  {len(before)} paired edges  •  max change {largest_change:.4f}%',18,col)
     path=folder/'same-material-and-yarns.jpg';im.save(path,quality=95)
     return path
 

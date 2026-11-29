@@ -28,6 +28,11 @@ CHECK_VIEWS.update({354:('sideburn-under-wrap',-107),355:('sideburn-exposed',-10
 CHECK_VIEWS.update({364:('ear-terminal',87),365:('cotton-macro',-18)})
 CHECK_VIEWS[366]=('released-weave',-22)
 CHECK_VIEWS.update({367:('profile-components',88),369:('continuous-tuck',87),370:('covered-opposite',-59)})
+NASAL_TARGETS={380:('front','shadow'),381:('front','mid'),382:('front','light'),
+              383:('oblique','shadow'),384:('oblique','mid'),385:('oblique','light')}
+NASAL_REFLECTANCE={'shadow':(.11,.042,.020),'mid':(.34,.155,.080),'light':(.67,.36,.205)}
+CHECK_VIEWS.update({f:('skin-target-'+angle+'-'+level,0) for f,(angle,level) in NASAL_TARGETS.items()})
+CHECK_VIEWS.update({376:('source-front-bare',0),377:('front-pigment',0),378:('front-clay',0),379:('source-front-worn',0)})
 CHECK_VIEWS.update({374:('nasal-clay',34),375:('nasal-pigment',34)})
 CHECK_VIEWS.update({371:('source-oblique-bare',34),372:('source-oblique-worn',34),373:('source-oblique-sideburn',34)})
 CHECK_VIEWS.update({360:('temple-without-cotton',0),361:('temple-without-groom',0),362:('temple-material-ids',0),363:('temple-bare-ids',0)})
@@ -213,10 +218,10 @@ def study(out,job,control):
     if q["frame"] in CHECK_VIEWS:
         crown=bpy.data.objects["Pagg | continuous wrapped cloth and tucked end"]
         beard=bpy.data.objects["Beard | cheek, jaw and moustache growth"]
-        if q['frame'] in (371,373,374,375):
+        if q['frame'] in (371,373,374,375,376,377,378) or q['frame'] in NASAL_TARGETS:
             for ob in bpy.context.scene.objects:
                 if (ob==crown or ob.name.startswith(('Forehead undercloth','Crown lining')) or
-                    (q['frame'] in (371,374,375) and ob.name.startswith(('Beard |','Moustache |')))):
+                    ((q['frame'] in (371,374,375,376,377,378) or q['frame'] in NASAL_TARGETS) and ob.name.startswith(('Beard |','Moustache |')))):
                     ob.hide_render=True
         if q["frame"]==353:azimuth=radians(float(crown.get('pinna_worst_az',12.0)))
         if 360<=q['frame']<=363:
@@ -312,9 +317,16 @@ def study(out,job,control):
             center=Vector((-.41,-1.12,-.35));height=.19
         if q['frame']==366:
             center=Vector((-.72,-.57,-2.10));height=.22
-        if q['frame']==374:
+        if q['frame'] in NASAL_TARGETS:
+            _,level=NASAL_TARGETS[q['frame']]
+            material=head.data.materials[0]
+            tree=material.node_tree
+            colour=tree.nodes['Principled BSDF'].inputs['Base Color']
+            for link in list(colour.links):tree.links.remove(link)
+            colour.default_value=(*NASAL_REFLECTANCE[level],1)
+        if q['frame'] in (374,378):
             for slot in head.material_slots:slot.material=clay
-        if q['frame']==375:
+        if q['frame'] in (375,377):
             for slot in head.material_slots:
                 mat=slot.material
                 if not mat or not mat.use_nodes:continue
@@ -376,11 +388,11 @@ def study(out,job,control):
     cam.type="ORTHO"
     cam.ortho_scale=height*1.15
     s.camera=camera
-    if q['frame'] in (371,372,373,374,375):
+    if q['frame'] in (371,372,373,374,375,376,377,378,379) or q['frame'] in NASAL_TARGETS:
         # Re-use the solved portrait camera. Relative heights of the nose,
         # eyes and ear change in the low reverse-angle inspection camera.
         from mathutils import Matrix
-        fitting=next(v for v in snap[head.name]['views'] if v['source']=='fit-oblique.png')
+        fitting=next(v for v in snap[head.name]['views'] if v['source']==('fit-front.png' if 376<=q['frame']<=382 else 'fit-oblique.png'))
         camera.matrix_world=Matrix(fitting['camera_world'])
         cam.type='PERSP'
         cam.sensor_fit='HORIZONTAL'

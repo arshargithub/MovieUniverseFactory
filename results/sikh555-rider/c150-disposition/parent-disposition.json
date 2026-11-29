@@ -1,0 +1,64 @@
+{
+  "task": "sikh552-rider-face-turban",
+  "cycle": 150,
+  "remaining": 1,
+  "authority": {
+    "path": "results/sikh555-rider/director.txt",
+    "sha256": "596c6d06f5e06feb4cd27d820700186372901f3cf236990f9ed4c9c1f9d4aaee"
+  },
+  "owner": "director",
+  "alternatives": [
+    "Accept a portrait-distance limit on C149 for the rider reveal.",
+    "Refit the underlying face for tighter low-angle close-ups."
+  ],
+  "consequence": "The first option preserves the current likeness and delays a closer facial proof until that framing is needed. The second reopens the facial fit before the turban panel can be qualified.",
+  "recommendation": "Keep the C149 groom and use that face at the existing reveal distance.",
+  "handoff527": {
+    "purpose": "creative_tradeoff",
+    "candidate_ready": false,
+    "specific_decision": "Use C149 at the existing rider-reveal framing and accept its nasal limitation at that framing, or prioritize a different underlying face fit for a closer reveal before wardrobe fitting. Recommend the shot-limited version, with a new review if the editor moves closer.",
+    "sacrificed_targets": [
+      "Anatomic match of the nasal underside in a magnified low close-up"
+    ],
+    "audience_consequence": "At tighter-than-current framing the inner nostril can look pinched. The existing 540 by 960 reveal composition gives the stand-in approximately 110 pixels of head height at frame 228. An inset at this scale is a size control, not final lighting or a production composite."
+  },
+  "outcomes": {
+    "beard": {
+      "action": "material_choice",
+      "reason": "A close nasal defect remains in both the locally corrected version and a control restored from the original native actor. The beard passes its named reference checks on both. Further local nose patches have no validated advantage.",
+      "evidence": {
+        "path": "results/sikh555-rider/c150-disposition/reviews.json",
+        "sha256": "25e28bbde530376c88f465aaf92e2a2712ae8a2a8329761f45de53584cf62c16"
+      },
+      "alternatives_examined": [
+        "Original FaceBuilder region restored from C21",
+        "C149 revised region",
+        "Reference-matched pigment, anatomy, and light studies"
+      ]
+    },
+    "shoulder": {
+      "action": "no_viable_route",
+      "reason": "The downstream fit needs an authorized current exposed head. Earlier review states belong to different source heads.",
+      "evidence": {
+        "path": "results/sikh555-rider/earfitdrape-117-review/unit-outcome.json",
+        "sha256": "bc297e09136f61f2fd71fa0a57def6793dbf70ce02d10ea1e11f59fbf8d66d5a"
+      },
+      "alternatives_examined": [
+        "Retain existing released proof pending the exposed head decision",
+        "Re-use failing or stale prerequisites rejected"
+      ]
+    },
+    "cover": {
+      "action": "no_viable_route",
+      "reason": "The covered state depends on the current groom and released drape. Previous cloth sizes and ear fits cannot establish clearance on a different input.",
+      "evidence": {
+        "path": "results/sikh555-rider/cheekset120-120-review/technical.json",
+        "sha256": "0d768c800019f9b1e89b3e8db8c4491798be590617d5d12e4d6e0e70294d93ef"
+      },
+      "alternatives_examined": [
+        "Same-panel metric and ear-height proof",
+        "Receiving pocket and sewn lining fold"
+      ]
+    }
+  }
+}
