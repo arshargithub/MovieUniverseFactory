@@ -1,0 +1,152 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal and opposing oblique candidate views expose beard width, lower locks, moustache continuity and cheek boundaries."
+      },
+      {
+        "id": "profile",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The side view exposes the relationship between nose, mouth, chin region and hanging beard."
+      },
+      {
+        "id": "junction",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Close frontal and oblique views expose the moustache, lower-lip patch, cheek roots and beard perimeter."
+      },
+      {
+        "id": "attachment",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The uncovered inspection exposes the ear and a cropped sideburn boundary. The worn turban conceals the corresponding upper attachment."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The beard is dark and broad, and the moustache connects into the sides. However, the profile does not establish an identifiable chin with hair falling beneath it. The upper beard forms a rounded forward mass beneath the mouth, although its outline remains behind the nose tip. Frontal and oblique views show broad, comparatively smooth wave bands, bulky lower corners and pointed terminal clumps instead of the approved irregular, interlocking waves and uneven taper. The cheek growth has a sharply bounded, dense edge.",
+        "reference_comparable": true,
+        "projection_limits": "The painted portrait governs identity and hair character; the turnaround supports side construction. Lighting and rendering differences do not require identical highlights or individual strands. The worn upper ear-sideburn attachment is concealed, so its underlying fit cannot be established.",
+        "mismatches": [
+          {
+            "observation": "The profile obscures the chin-to-beard transition with a rounded upper beard mass; the required identifiable chin and downward fall beneath it are not established.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Broad wave bands and bulky lower corners resolve into conspicuous pointed clumps, lacking the approved natural breaks, interlocking locks and uneven tapered perimeter.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The cheek boundary reads as a sharply cut dense edge rather than the approved irregular growth transitioning from skin into the beard.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The exposed beard fails the required form. Inspection of the visible brow, cheeks, ears and nose also preserves the separate open ear finding: the uncovered ear has simplified inner anatomy and a narrowed lower contour relative to the supplied ear reference. The worn view conceals this region and cannot resolve it. No additional brow defect is established. The previously open low-angle nose issue remains a separate whole-head matter; these views do not resolve it.",
+      "views": [
+        "portrait",
+        "profile",
+        "junction",
+        "attachment"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "ears",
+          "observation": "The uncovered ear retains simplified inner folds, a weakly articulated conchal region and an elongated, narrowed lower ear compared with the approved ear crop. This preserves the previously flagged exposed-ear anatomical issue; turban coverage in the worn view does not demonstrate a correction.",
+          "views": [
+            "attachment"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a22867-a2a2-7f73-8032-3482cc85735b",
+    "turn_id": "01a22867-a2fc-7720-bf78-1439f82b410b",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 20416,
+        "inputTokens": 18954,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1462,
+        "reasoningOutputTokens": 737
+      },
+      "last": {
+        "totalTokens": 20416,
+        "inputTokens": 18954,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1462,
+        "reasoningOutputTokens": 737
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

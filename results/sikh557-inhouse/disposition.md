@@ -1,0 +1,7 @@
+# Recurring Sikh rider beard · in-house direction
+
+The Director has ruled out an artist-authored groom. This supersedes the acquisition recommendation in exchange 556. Preserve C166 and the actor's face and turban. C172 and C173 are developmental trials only. The existing retirement of whole-shell projections and bulk strand placement remains in effect.
+
+C172 localized the recess beneath the lower lip but exposed a bright gap beneath the new tuft. C173 fit the short hairs to the actual skin along their lengths. This closed the gap; the frontal still reads as one dark patch and the native profile changed little. The builder and fresh independent critic both withheld C173. Eight native static views returned. The exact critic and evidence are under results/sikh555-rider/chinjoin557-173-review. Motion and final shot integration were not evaluated.
+
+At 9.50 seconds in the current 540 by 960 Sikh cut the stand-in is about 110 pixels from turban crown to the bottom of its beard. The framing-control image compares the C166 frontal and the construction study at that approximate scale. It is a scale test, not a composite or approval. Treat closer future views separately. An in-house shot-specific finish over the native actor would change the close-up deliverable and its reuse obligations. The decision is whether to allow that option, with a moving reveal and turn as the first acceptance test. Do not move on to the cloth or recommend buying or commissioning hair.

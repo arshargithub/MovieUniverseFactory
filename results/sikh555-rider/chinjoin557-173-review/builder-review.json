@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/chinjoin557-173-review/sideburn.jpg",
+        "sha256": "f671d3736b184bfea83279fe95f9ff7d369880c601e392ee8b595cc6c3a32057"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/chinjoin557-173-review/frontal-growth.jpg",
+        "sha256": "300ea236cb320d92234a39982e2812175638657b84ad2523de891074c0421730"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c173-chinjoin557-dress/scene.blend",
+        "sha256": "45778bda21ecc15f048072f81f478733d8d77bf3b5dd37d9f584d708ad96c998"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/chinjoin557-173-review/portrait-in-reference-angle.jpg",
+        "sha256": "e710abb858240a0b629156b59fd98bbe71aa8fd9c7e1c22719ebca5a6ed6ab44"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/chinjoin557-173-review/reference-and-native-profile.jpg",
+        "sha256": "6ab7597d73f83a88e9bf29d18c975896784e86ad447a4446aac3b05f048f95fb"
+      }
+    },
+    "version": "beard unit, native 173"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The new skin-following growth closes the bare semicircle in the earlier trial, but from the front the area directly below the lip reads as an unusually smooth, dark tuft. The approved front has short irregular hairs that open either side and flow down over the chin. In profile the improvement is slight. Retain C166 while this proof is withheld. Judge beard morphology from the actual approved multi-angle evidence.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 173,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

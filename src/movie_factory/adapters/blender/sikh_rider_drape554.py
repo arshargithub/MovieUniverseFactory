@@ -15,7 +15,16 @@ def build(out,root,parent,control,h,phase):
     if control.script_diagnostics(bpy)['blocked_drivers']:raise ValueError('RIDER_DRIVER')
     head=bpy.data.objects['Sikh rider head'];beard=bpy.data.objects[hair.BASE];crown=bpy.data.objects[hair.CROWN]
     c27=root/'.runtime/factory-native/sikh552-rider-face-turban-c27-cascade-dress/scene.blend'
-    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c170-uncut170-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c172-chin557-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'613a95e5f469cb63546dc82c718bedfde1c0758778aa0ce6eabf678ccb00fb98')
+        info={'reference_beard':sibling('sikh_rider_chin557').connect(bpy,head,root,h)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c165-traced165-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'4021245dfee5e5d69e6db3e8edd0e9e9cdc37e9fd1c4db31af7c8c72b9de3713')
+        geometry=sibling('sikh_rider_beard555')
+        rebuilt=sibling('sikh_rider_flow556').seat_growth(bpy,head,root,h,geometry)
+        bpy.context.view_layer.update()
+        info={'reference_beard':sibling('sikh_rider_chin557').build(bpy,head,root,h,geometry),'replayed_c166_roots':rebuilt}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c170-uncut170-dress/scene.blend').resolve() and phase=='groom_surface_flow':
         h.checked(parent,'c1e280ee569c4d833e5e0fbcd4b7ba1a0868c1ce9006b763482a41cc03e2aeb7')
         info={'reference_beard':sibling('sikh_rider_strands556').blend(bpy,head,root,h,sibling('sikh_rider_beard555'))}
     elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c166-skinroots166-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
