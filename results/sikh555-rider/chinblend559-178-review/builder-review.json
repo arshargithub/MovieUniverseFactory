@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/chinblend559-178-review/sideburn.jpg",
+        "sha256": "9586e8db6517ceae917e6b9bd1c3a06ddc4f0d88ce32ce99422e825352cd72b8"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/chinblend559-178-review/frontal-growth.jpg",
+        "sha256": "1dd4ef72787c6bbd040745aeae27e9423b88b5a8c51e552b39bca1812ee433d7"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c178-chinblend559-dress/scene.blend",
+        "sha256": "7272b407ea873bf6683a346341f059b8aeef8025b1cbdaf76ed5383f4fb11750"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/chinblend559-178-review/portrait-with-reveal-scale.jpg",
+        "sha256": "e66cc10713c208b27c0569d7c9fd6d0b3833b50beb9e56d78ac3eb3a3defda56"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/chinblend559-178-review/profile-with-skin-control.jpg",
+        "sha256": "278ac9a83ef97477b52a756ff8d54b680487a6c6d8c852b2670e70b4bddaa11d"
+      }
+    },
+    "version": "beard unit, native 178"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The face and narrowed frontal outline survive, and the abrupt ring of the direct skin fit is gone. A narrow tuft still stands away immediately below the lip in profile, and in the clean oblique the hair continues as a heavy surface. Better side distance does not demonstrate a natural chin-to-lock transition. I withhold the close-up and full beard.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 178,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

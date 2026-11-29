@@ -1,0 +1,167 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal and opposing oblique views expose the beard, moustache and cheek boundaries. The small reveal supports silhouette assessment; individual roots and wave breaks require the larger views."
+      },
+      {
+        "id": "profile",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The exposed side view supports assessment of the below-lip transition, forward outline and fall beneath the jaw. Hair concealing the chin is part of the observed fit problem."
+      },
+      {
+        "id": "junction",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal and oblique crops expose the moustache connections, cheek growth, interior waves and lower perimeter."
+      },
+      {
+        "id": "attachment",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The uncovered inspection exposes the ear and adjacent beard root. The worn view conceals the ear and upper attachment beneath the turban, so that hidden relationship cannot be verified."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The beard is dark and broad, with visible waves and some tapered ends, but its dense, swollen cheek masses and large lower lobes do not reproduce the approved portrait's interlocking waves and uneven taper. Chin finding independently fails: frontal and oblique views show a small exposed area below the lip, but the true profile does not establish a distinct chin turn with hair hanging beneath it. The beard expands forward below the mouth before descending. Its outline remains approximately behind the nose tip; forward overshoot is not the demonstrated defect. The moustache originates at the lip, but its lateral connections read as an abrupt band into the cheek mass rather than a convincing descending growth transition.",
+        "reference_comparable": true,
+        "projection_limits": "The painted portrait governs identity and hair character; the turnaround supports frontal width and side fall. Lighting and surface treatment differ, so brightness alone is not a mismatch. The small reveal supports broad silhouette findings but cannot establish fine root or strand quality. Hidden attachment beneath the worn turban remains unverified.",
+        "mismatches": [
+          {
+            "observation": "The profile lacks a readable chin projection and subsequent downward change of hair direction beneath it. The visible under-lip skin in the frontal crops does not establish that anatomical relationship.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The cheek coat forms inflated, relatively continuous masses. Broad surface waves have fewer legible interlocking breaks than the approved portrait; this volume difference remains apparent in the small reveal.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The lower perimeter divides into a few heavy lobes with pointed central separations and wispy tips. It needs a more varied, integrated taper; the closeups show this more clearly than the small reveal. Repeated ringlet curls are not the principal defect.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The upper cheek boundary is sharply edged and angular, especially in profile and the opposite oblique. Sparse cheek roots do not sufficiently bridge bare skin into the dense coat, and the moustache ends merge abruptly into that mass.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "Visible cheek growth and beard fit remain unresolved. The previously flagged exposed-ear issue also remains open: the uncovered inspection does not demonstrate restoration of the approved ear's anatomical folds. The brow reveals no additional clear blocking mismatch in these views. The previously open low-angle nose issue remains reserved for the whole-head decision; these images do not establish its resolution. The worn ear attachment is concealed and cannot be cleared.",
+      "views": [
+        "portrait",
+        "profile",
+        "junction",
+        "attachment"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "ears",
+          "observation": "Preserve the existing open exposed-ear finding. The uncovered ear has an elongated outer rim and simplified inner relief; its antihelix, conchal transitions and lobe integration are less anatomically resolved than the supplied actor-ear reference. The worn crop hides the region and provides no evidence of correction.",
+          "views": [
+            "attachment"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "cheeks",
+          "observation": "At the uncovered ear-adjacent junction, the beard begins as a sharply rising angular patch with an abrupt change from skin to dense hair. The worn crop conceals the upper connection, leaving continuity into the sideburn unverified.",
+          "views": [
+            "attachment",
+            "profile",
+            "junction"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a2293a-bf53-7cb0-910b-8aa33a50d340",
+    "turn_id": "01a2293a-c042-7420-944a-d21101db29e2",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21003,
+        "inputTokens": 19213,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1790,
+        "reasoningOutputTokens": 806
+      },
+      "last": {
+        "totalTokens": 21003,
+        "inputTokens": 19213,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1790,
+        "reasoningOutputTokens": 806
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

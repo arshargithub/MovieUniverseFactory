@@ -192,6 +192,29 @@ def prepare(slug,cycle,unit):
                   (source,'Painted oblique portrait'),(folder/'oblique-hair-native.png','Native oblique | jaw and cheek')],2,420)
             views['junction']=bind(folder/'frontal-growth.jpg')
             references[-1]={**references[-1],'limits':'Earlier independent review already flagged the exposed ear as a separate open whole-head issue. Preserve this finding. For the beard, evaluate the hair-to-skin junction in the actual worn and inspection images. Report any additional defect in its anatomical region.'}
+    if native_proof.get('reference_beard',{}).get('chin_depth559'):
+        from PIL import ImageDraw
+        with Image.open(views['portrait']['path']) as original, Image.open(image_for('reveal')) as reveal:
+            plate=Image.new('RGB',(original.width,original.height+158),'#202831')
+            plate.paste(original,(0,0))
+            plate.paste(reveal.resize((132,132),Image.Resampling.LANCZOS),(8,original.height+14))
+            ImageDraw.Draw(plate).text((152,original.height+67),'Warm reveal at approximate entrance scale',fill='white')
+        path=folder/'portrait-with-reveal-scale.jpg'
+        plate.save(path,quality=96)
+        views['portrait']=bind(path)
+        references[1]={**references[1],'role':references[1]['role']+
+            ' Give a separate visual finding on the visible chin, where the beard changes direction below the lip, and its fall in the true profile. Check the same form in oblique light, the straight frontal width and whether the lower coat splits into comb-like points. Distinguish defects visible in the small reveal from those visible only in closeup. Report the chin result independently of the whole beard verdict.'}
+    if native_proof.get('reference_beard',{}).get('skin_control559'):
+        evidence=Path('results/sikh559-chin')/f'underlying-chin-{cycle}.jpg'
+        with Image.open(views['profile']['path']) as original, Image.open(evidence) as cutaway:
+            plate=Image.new('RGB',(max(original.width,cutaway.width),original.height+cutaway.height),'#202831')
+            plate.paste(original,(0,0))
+            plate.paste(cutaway,(0,original.height))
+        path=folder/'profile-with-skin-control.jpg'
+        plate.save(path,quality=95)
+        views['profile']=bind(path)
+        references[1]={**references[1],'role':references[1]['role']+
+            ' The mint line is the registered underlying skin contour. Base the artistic verdict on the clean, unmarked groom.'}
     if native_proof.get('reference_beard',{}).get('registered_beard_width'):
         overlays=Path('results/sikh558-silhouette')
         for key, extra in [('portrait','painting'), ('junction','overlay')]:

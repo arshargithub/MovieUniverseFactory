@@ -1,0 +1,1 @@
+Registered bare-head and dressed profile show that the native chin is present and the coat projects in front of it. Bind hair depth to the actual editable skin surface. Preserve positive separation, moustache, cheek edges, frontal width and unrestricted hanging length. The failure control is C175 with overexposed skin. Retire side-outline-only fitting for this defect.

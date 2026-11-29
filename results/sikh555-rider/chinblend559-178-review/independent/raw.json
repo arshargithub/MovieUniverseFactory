@@ -1,0 +1,163 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal and opposing oblique views expose beard width, moustache continuity and lower silhouette. The small reveal supports silhouette assessment; individual roots and wave breaks require the larger panels."
+      },
+      {
+        "id": "profile",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The clean side views expose the lower-lip transition and beard fall. The mint overlay supplies underlying skin-contour evidence; the artistic assessment uses the unmarked groom."
+      },
+      {
+        "id": "junction",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal and oblique crops expose cheek roots, moustache connections, chin-area hair and lower locks."
+      },
+      {
+        "id": "attachment",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The inspection crop exposes the ear and adjacent sideburn boundary. The worn view conceals most of this junction beneath the turban; full beard form and the covered ear relationship cannot be assessed here."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "Chin finding: FAIL. A small skin interval beneath the lower lip remains visible, but the clean profile does not clearly articulate a chin followed by hair falling beneath it. The beard instead builds a rounded forward shoulder below the mouth, approaching the nose-tip line before descending. The registered skin contour indicates an underlying chin, but that contour does not establish that the exposed groom communicates it. Whole-beard finding: FAIL. The beard is dark and broad, and the moustache visibly originates at the lip and connects into the cheeks. However, broad, softly merged wave masses and rounded lower corners replace much of the approved portrait's interlocking, broken waves and uneven taper. The frontal lower coat separates into narrow pointed tongues. At reveal size, the heavy side volume and compact lower silhouette remain visible; root-edge abruptness, repeated wave channels and pointed subdivisions are principally closeup findings.",
+        "reference_comparable": true,
+        "projection_limits": "The painted portrait governs identity and hair character; the turnaround supports frontal width and side construction without overriding that portrait. Different lighting limits direct comparison of strand contrast. The small reveal cannot resolve individual roots or fine curl repetition. Covered ear attachment and low-angle nose anatomy are not established by these views.",
+        "mismatches": [
+          {
+            "observation": "In the clean profile, the projecting beard shoulder obscures the readable chin-to-downward-hair transition. The front mass approaches the nose-tip line rather than clearly settling beneath the chin and jaw.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The frontal and oblique beard has broad, similarly flowing wave masses, rounded lower side corners and several narrow terminal points. It lacks the approved portrait's varied interlocking breaks and irregular tapered perimeter.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The cheek growth meets bare skin along a conspicuously continuous, sharply bounded edge, with a tall angular termination near the sideburn. Sparse edge hairs do not sufficiently integrate the dense underlying mass into the cheek.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The visible cheek junction needs further integration, and the previously flagged exposed-ear issue remains open. The brow shows no additional clear defect in the supplied projections. The existing low-angle nose issue remains a separate whole-head matter and is not resolved by this review. The turban-covered ear relationship is NOT_RUN because it is concealed.",
+      "views": [
+        "portrait",
+        "profile",
+        "junction",
+        "attachment"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "cheeks",
+          "observation": "The dense sideburn ends in a high angular point beside the ear, and the upper cheek boundary reads as an abrupt continuous edge in the worn and inspection views. This is a growth-to-skin integration issue, beyond the lower beard silhouette.",
+          "views": [
+            "portrait",
+            "profile",
+            "junction",
+            "attachment"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "ears",
+          "observation": "Preserve the previously flagged exposed-ear issue as open. The uncovered inspection ear has an elongated narrow outline, simplified inner relief and a heavy lower lobe compared with the approved ear crop. The worn image conceals most of the ear and cannot demonstrate resolution.",
+          "views": [
+            "attachment"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a22943-8205-7501-aa1f-58fc2c122b26",
+    "turn_id": "01a22943-825e-7ec0-bef4-74abc429b71c",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21630,
+        "inputTokens": 19711,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1919,
+        "reasoningOutputTokens": 970
+      },
+      "last": {
+        "totalTokens": 21630,
+        "inputTokens": 19711,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1919,
+        "reasoningOutputTokens": 970
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

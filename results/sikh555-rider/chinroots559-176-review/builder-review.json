@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/chinroots559-176-review/sideburn.jpg",
+        "sha256": "e6b1581575f89612943eccd8472ed9b3eff6b677adf04a1ea9f3dfacf539d011"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/chinroots559-176-review/frontal-growth.jpg",
+        "sha256": "af902c3cd6a8850bb9697f0d27858766782ae6bf6870d5f33501e25aba106cfa"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c176-chinroots559-dress/scene.blend",
+        "sha256": "5de24f1ec830d565b85ec27a57dd669130019fff9ed7abf9631e9408fd5cf372"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/chinroots559-176-review/portrait-with-reveal-scale.jpg",
+        "sha256": "9d2d59397f97d1552ad94d064786ce2cdfac1605d03f62ca84bd2c074eb7db73"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/chinroots559-176-review/reference-and-native-profile.jpg",
+        "sha256": "383fb028ce9030ae67a72592af27dfe9d10eb0b9c6b833e137ec21d5dfb725c7"
+      }
+    },
+    "version": "beard unit, native 176"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Keep C176 as the best of these two profile trials. The lengths now fall farther forward below the jaw; the short growth below the lip and the narrowed frontal outline survive. In close oblique views the chin-to-length transition still blends into the heavy, low-contrast waves. At the 110 pixel entrance framing the difference from C174 is slight. The complete groom stays held.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 176,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}
