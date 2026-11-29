@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/rootblend171-171-review/sideburn.jpg",
+        "sha256": "6f95e6c1d83dae223ca782e278e5d860fbd9829f1f59796930e8cf78d0159c5e"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/rootblend171-171-review/frontal-growth.jpg",
+        "sha256": "8fdfa267a9651dde8869a951701dcf0828c489546c09fee54929eb13e66b05d4"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c171-rootblend171-dress/scene.blend",
+        "sha256": "ed9bf13713f1a9c7cfa2853468f1fc5a33a7b5225283ae7028285e1a85c34821"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/rootblend171-171-review/portrait-in-reference-angle.jpg",
+        "sha256": "c04ff49bdfd6445ca561ef38d0cc9fbd118aeb9f860f2afcbba97791b6aa0b0f"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/rootblend171-171-review/reference-and-native-profile.jpg",
+        "sha256": "640335e776cb8fc4bc817df7c0d937af62c2463be24ca1c14ffac319081b6c0d"
+      }
+    },
+    "version": "beard unit, native 171"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The profile shows a genuinely fibrous lower edge. At portrait scale the front and the approved three-quarter angle show gathered combed masses, a narrow gap below the lip and two lower points. They do not give the distinct, overlapping waves with irregular ends of the reference. Withhold the strand trial. The C166 developmental fallback retains a better mouth and overall silhouette.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 171,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

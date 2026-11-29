@@ -1,0 +1,152 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal and opposing oblique views expose the beard silhouette, moustache and cheek boundaries."
+      },
+      {
+        "id": "profile",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Side view exposes the nose-to-beard envelope, lower-face transition and hanging beard volume."
+      },
+      {
+        "id": "junction",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Close views expose cheek roots, moustache transitions, interior waves and lower locks."
+      },
+      {
+        "id": "attachment",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The uncovered inspection exposes the ear and adjacent hair boundary. The worn turban conceals most of that junction; the complete beard is outside these crops."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The beard is dark and broad, with visible waves, and its profile stays behind the nose tip. However, it reads as a continuous hanging curtain: the anatomical chin transition is indistinct, cheek growth ends in an abrupt boundary, and the lower mass resolves into a few long points rather than the approved interlocking, unevenly tapered locks.",
+        "reference_comparable": true,
+        "projection_limits": "The painted portrait governs identity and hair character; the derived side guide supports profile comparison. Lighting and viewing angles differ, so exact contour superposition is not justified. The worn ear junction is partly concealed.",
+        "mismatches": [
+          {
+            "observation": "In profile, hair continues down from the mouth region without a clearly identifiable chin carrying the beard beneath it.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The cheek boundary is sharply cut and comparatively uniform, with little graduated cheek growth. The moustache reads as a short horizontal band with a weak descending transition into the cheek hair.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Broad combed sheets dominate the interior, with limited breaks between interlocking waves. The lower perimeter gathers into a few elongated, separated points instead of the approved varied, naturally tapered locks.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The cheek-growth mismatch affects the intended facial fit. The separately flagged exposed-ear issue also remains open; turban coverage does not demonstrate its correction. No additional blocking brow defect is established by these images. The previously open low-angle nose issue remains reserved for the whole-head decision.",
+      "views": [
+        "portrait",
+        "profile",
+        "junction",
+        "attachment"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "ears",
+          "observation": "The uncovered ear has a narrow, elongated outline and simplified inner folds compared with the approved ear crop. Preserve the existing open whole-head ear finding; the worn view conceals most of the relevant anatomy.",
+          "views": [
+            "attachment"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a2284f-7c43-79b1-8fce-9d73e4a877b2",
+    "turn_id": "01a2284f-7cbe-7912-98b8-c9d296f6f372",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 20641,
+        "inputTokens": 18954,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1687,
+        "reasoningOutputTokens": 1034
+      },
+      "last": {
+        "totalTokens": 20641,
+        "inputTokens": 18954,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1687,
+        "reasoningOutputTokens": 1034
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

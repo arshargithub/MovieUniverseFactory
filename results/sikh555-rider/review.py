@@ -165,6 +165,33 @@ def prepare(slug,cycle,unit):
                 card(proof,read(path),460*j,1785,398,label,region)
             proof.save(folder/'face-and-ear-in-both-cameras.jpg',quality=96)
             views['exposed']=bind(folder/'face-and-ear-in-both-cameras.jpg')
+    if 'reference_beard' in native_proof:
+        # Couple the painted authority to the closest native sightline. Keep the
+        # previous version out of the critic's first read.
+        guide=Image.open(MASTER).convert('RGB')
+        w,h=guide.size
+        source=folder/'approved-portrait-crop.png'
+        guide.crop((round(.16*w),round(.064*h),round(.84*w),round(.55*h))).save(source)
+        plate=folder/'portrait-in-reference-angle.jpg'
+        board(plate,[(source,'Approved painted portrait'),(image_for('left'),'Native three-quarter view'),
+                     (image_for('front'),'Straight frontal'),(image_for('right'),'Opposite three-quarter')],2,480)
+        views['portrait']=bind(plate)
+        references[0]={**references[0],'role':'The painted actor governs the facial hair. Inspect whether the jaw carries natural, dark interlocking waves and an uneven, tapered perimeter. Check if lower corners feel blocky, interior curls repeat, the edge forms a shelf, or isolated spikes make the beard busy. Preserve cheek roots, moustache continuity and the visible chin.'}
+        if {'lofted_locks','reference_volume'} & native_proof['reference_beard'].keys():
+            # Retain the ear control and its open finding. Compare the hair at
+            # equivalent magnification in both original studies and this render.
+            study=Image.open(G/'actor-turnaround.png').convert('RGB')
+            w,h=study.size
+            study.crop((round(w*.048),round(h*.50),round(w*.213),round(h*.968))).save(folder/'frontal-hair-reference.png')
+            with Image.open(image_for('front')) as im:
+                im.crop((215,391,547,718)).save(folder/'frontal-hair-native.png')
+            with Image.open(image_for('left')) as im:
+                im.crop((266,346,622,705)).save(folder/'oblique-hair-native.png')
+            board(folder/'frontal-growth.jpg',[(folder/'frontal-hair-reference.png','Front study | lower face'),
+                  (folder/'frontal-hair-native.png','Native | same region'),
+                  (source,'Painted oblique portrait'),(folder/'oblique-hair-native.png','Native oblique | jaw and cheek')],2,420)
+            views['junction']=bind(folder/'frontal-growth.jpg')
+            references[-1]={**references[-1],'limits':'Earlier independent review already flagged the exposed ear as a separate open whole-head issue. Preserve this finding. For the beard, evaluate the hair-to-skin junction in the actual worn and inspection images. Report any additional defect in its anatomical region.'}
     q=dict(candidate=dict(version=f'{unit["name"]} unit, native {cycle}',artifacts={'native':native,**views}),
         domain=unit['target'],references=references,criteria=[CRIT],views=[dict(id=k,role='intended' if k=='portrait' else 'revealing',cells=[CRIT+':source'],image=b) for k,b in views.items()])
     write_once(folder/'independent-input.json',q)

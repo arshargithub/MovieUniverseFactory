@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/studycoat169-169-review/sideburn.jpg",
+        "sha256": "e71d40cedcf36035b8f9b81d77f175839cd675a4b7c40fa3fce5aa320549c06e"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/studycoat169-169-review/frontal-growth.jpg",
+        "sha256": "e79934be2173e2079e055f603d988906402820220ef386941635aefb194b8f5e"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c169-studycoat169-dress/scene.blend",
+        "sha256": "713ea8920b9eaf900df6fb45809aaa6ff50d71d2dd580dd8869dc6ad1b038bfd"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/studycoat169-169-review/portrait-in-reference-angle.jpg",
+        "sha256": "b070921ff4c096fdd28f3f1c6ba808876465a779f3d543c84e4da6abdbc245d6"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/studycoat169-169-review/reference-and-native-profile.jpg",
+        "sha256": "75692d71b2da6c1647f5732fda0607d0b70e3dd6b7bcd76414ae3ed894b93d24"
+      }
+    },
+    "version": "beard unit, native 169"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The surface makes individual waves clearer in profile. The frontal has a sharp-edged patch against the moustache, a split ledge under the central chin and a solid outer cheek. These remain visible at ordinary portrait scale. Withhold this coat. The mouth fit and turban should not be advanced on this result.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 169,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}
