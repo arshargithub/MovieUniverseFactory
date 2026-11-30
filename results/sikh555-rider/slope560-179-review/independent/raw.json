@@ -1,0 +1,147 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Front and opposing oblique candidate views expose the beard silhouette, lower locks, moustache and cheek boundaries."
+      },
+      {
+        "id": "profile",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The candidate side view exposes forward projection, beard fall and the visible cheek growth boundary."
+      },
+      {
+        "id": "junction",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Enlarged frontal and oblique views reveal moustache continuity, internal waves and the hair-to-skin transition."
+      },
+      {
+        "id": "attachment",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The inspection image exposes the ear and adjacent hair edge. The worn turban conceals the corresponding upper attachment, preventing assessment of that hidden relationship."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The beard is dark and broad, hangs beneath the lower face and stays behind the nose tip in profile. The moustache visibly originates at the lip and connects into the cheeks; no separate blocking moustache-continuity defect is established. However, the cheek growth becomes a dense, sharply bounded coat too abruptly. Separately, the beard's broad, similarly shaped wave masses and pointed lower divisions do not reproduce the approved portrait's interlocking waves, varied breaks and naturally tapered perimeter.",
+        "reference_comparable": true,
+        "projection_limits": "The painted portrait governs identity; the turnaround supports profile construction. Lighting and surface rendering differ, so darkness alone is not treated as a defect. The attachment beneath the worn turban is occluded and remains NOT_RUN; the visible failures are independently assessable.",
+        "mismatches": [
+          {
+            "observation": "In profile and oblique views, the upper cheek and sideburn boundary forms an abrupt dense edge with only a short fringe. It lacks the reference's visible skin between early hairs and gradual blending into the longer beard. This local growth transition is distinct from moustache shape and internal locks.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The exposed beard resolves into broad, comparatively repetitive flowing masses with limited breaks. The lower edge combines rounded side masses with narrow pointed divisions, rather than the approved portrait's varied, unevenly tapered locks and restrained interlocking waves.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "Visible beard-form and cheek-growth defects remain. The separate exposed-ear finding also remains open. The supplied brow and exposed nose views establish no additional clear defect; the previously open low-angle nose issue remains outside this scoped decision and is unresolved here.",
+      "views": [
+        "portrait",
+        "profile",
+        "junction",
+        "attachment"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "ears",
+          "observation": "The exposed inspection ear retains an elongated, narrow rim and simplified inner folds compared with the approved ear crop's fuller helix, articulated inner anatomy and lobe. Preserve the earlier open ear finding. Its appearance beneath the worn turban cannot be verified because that region is concealed.",
+          "views": [
+            "attachment"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a22cff-e9da-79b2-91d1-15702870fa80",
+    "turn_id": "01a22cff-ea3e-7051-a418-8c7f43fd83dd",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 20759,
+        "inputTokens": 19023,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1736,
+        "reasoningOutputTokens": 1034
+      },
+      "last": {
+        "totalTokens": 20759,
+        "inputTokens": 19023,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1736,
+        "reasoningOutputTokens": 1034
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

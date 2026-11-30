@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/slope560-179-review/sideburn.jpg",
+        "sha256": "ca4634da9a460851f5b4f71448b8579b8279651c11d9fb754365d15ec3167aeb"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/slope560-179-review/frontal-growth.jpg",
+        "sha256": "fdb60555791d37f6e5eb3de457f707d2862f2454925afba0d79dcd5aa34dfae7"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c179-slope560-dress/scene.blend",
+        "sha256": "04c3cc101f6ee03f582c51d3bc94d2681b356ee3a2cd123236c06bb1007fbf6a"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/slope560-179-review/portrait-in-reference-angle.jpg",
+        "sha256": "34ed9838be626d7a775643a25bf0dc7d316335b78cfc38a82d117ee4c27f63f4"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/slope560-179-review/reference-and-native-profile.jpg",
+        "sha256": "c787af1d64673de67f2b65e084a9ddd63cc41e841b933871afb2b78a7d6db4de"
+      }
+    },
+    "version": "beard unit, native 179"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The cheek now rises towards the temple and sustains that direction down towards the mouth. At true profile the patch is too uniformly dark beneath its new edge and meets the old coat in a visible break. The painting shows skin between short hairs across a wider transition. The central moustache and the lower groom still read as coherent masses. Retain as a diagnostic only.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 179,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

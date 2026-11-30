@@ -1,0 +1,42 @@
+{
+  "id": "sikh552-rider-face-turban-c180-graduated560-dress",
+  "task": "sikh552-rider-face-turban",
+  "step": "dress",
+  "cycle": 180,
+  "fingerprint": "941db78038b2c6327e1e8b536bfc887d160b695942efc4127503fe04015a3b8d",
+  "parent": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c179-slope560-dress/scene.blend",
+    "sha256": "04c3cc101f6ee03f582c51d3bc94d2681b356ee3a2cd123236c06bb1007fbf6a"
+  },
+  "job_digest": "6c3bca812d412f8f36366df611fe389f6c5dbef53abb2c07326160a0a0fd8fcc",
+  "handler_digest": "8f961149b0d3a37df6f7ea84ec2d45f952b9321104a49027056625a0e0a38fcf",
+  "status": "RETURNED",
+  "timeout_seconds": 300,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c180-graduated560-dress/snapshot.json",
+      "sha256": "c81257c613c0fd6bf400dfc4e44146d94fc511c5794a2e8298345b24454c5bbf"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c180-graduated560-dress/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c180-graduated560-dress/script-diagnostics.json",
+      "sha256": "ac90604e1cfa48eaa5ea3d4fe9a5c9b31ca90297f5ce97ba782d5f770c2bbb1c"
+    },
+    "native": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c180-graduated560-dress/scene.blend",
+      "sha256": "1c5896fd787f1606e40c58c19844209ea84a644dac9523ac8b566c6625527a31"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c180-graduated560-dress/patch-evidence.json",
+      "sha256": "37e0a20dd475fa4d8cb4d4a87bf87b0d62afff0bb5549dff6aa139447d57dd99"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/sikh552-head/graduated560-author.json",
+    "sha256": "8f4d1ddb123340ac6c1d77b3fe43b779add9f77f63f5b18c49a51d47066f5b28"
+  }
+}

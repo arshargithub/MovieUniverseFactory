@@ -8,7 +8,7 @@ from adjudicate import write_once
 from movie_factory import output_review485 as eyes
 from PIL import Image
 
-def prepare(slug,cycle,unit):
+def prepare(slug,cycle,unit,*,diagnostic_hold=False):
     folder=D5/f'{slug}-{cycle}-review';folder.mkdir(exist_ok=True)
     native=load(OUT/f'{slug}-c{cycle}-dress-run.json')['artifacts']['native']
     def image_for(name):
@@ -30,7 +30,11 @@ def prepare(slug,cycle,unit):
             from groom_comparison import compare
             views['profile']=bind(compare(folder,image_for,G/'actor-turnaround.png'))
         if (OUT/f'{slug}-c{cycle}-sideburn-under-wrap-run.json').exists():
-            views['attachment']=sheet('sideburn', [('sideburn-under-wrap','Wrap removed | pinna and sideburn'),('sideburn-worn','Same side | turban worn')],2,430,(261,141,544,424))
+            rows=[('sideburn-under-wrap','Wrap removed | pinna and sideburn'),('sideburn-worn','Same side | turban worn')]
+            record=OUT/f'{slug}-c{cycle}-sideburn-worn-run.json'
+            if diagnostic_hold and record.exists() and load(record)['status']=='FAILED':
+                rows=[('sideburn-under-wrap','Wrap removed | matching worn control unavailable')]
+            views['attachment']=sheet('sideburn',rows,len(rows),430,(261,141,544,424))
         if (OUT/f'{slug}-c{cycle}-low-frontal-worn-run.json').exists():
             path=folder/'nose-and-lip.jpg'
             from covered_proof import photo, BG
@@ -192,6 +196,9 @@ def prepare(slug,cycle,unit):
                   (source,'Painted oblique portrait'),(folder/'oblique-hair-native.png','Native oblique | jaw and cheek')],2,420)
             views['junction']=bind(folder/'frontal-growth.jpg')
             references[-1]={**references[-1],'limits':'Earlier independent review already flagged the exposed ear as a separate open whole-head issue. Preserve this finding. For the beard, evaluate the hair-to-skin junction in the actual worn and inspection images. Report any additional defect in its anatomical region.'}
+    if native_proof.get('reference_beard',{}).get('near_cheek560'):
+        references[1]={**references[1],'role':references[1]['role']+
+            ' Assess the sideburn-to-cheek slope in the true profile and oblique. Does skin show between the first short hairs? Do these blend into the longer coat? Look for a shelf, flat patch or collision under the turban. Report the local result separately from moustache shape and internal beard locks.'}
     if native_proof.get('reference_beard',{}).get('chin_depth559'):
         from PIL import ImageDraw
         with Image.open(views['portrait']['path']) as original, Image.open(image_for('reveal')) as reveal:
@@ -371,6 +378,6 @@ if __name__=='__main__':
     with scope():
         state=c.state(TASK);unit=next(u for u in load(definition)['units'] if u['name']==state['brief']['micro_unit555']['unit'])
         assert state['cycle']==ns.cycle
-        d=prepare(ns.slug,ns.cycle,unit)
+        d=prepare(ns.slug,ns.cycle,unit,diagnostic_hold=bool(ns.builder_hold))
         if ns.builder_observation:execute(d,state,unit,ns.builder_observation)
         if ns.builder_hold:execute(d,state,unit,ns.builder_hold,held=True)

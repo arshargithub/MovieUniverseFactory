@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/graduated560-180-review/sideburn.jpg",
+        "sha256": "3b58836f3757b17d07f09a1f03782643e81038580215c8d4ae4823cec8982d0a"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/graduated560-180-review/frontal-growth.jpg",
+        "sha256": "a6cd4924cf76295f60f087b73badfe9d67393b8c8251f4658de12b618fbd4055"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c180-graduated560-dress/scene.blend",
+        "sha256": "1c5896fd787f1606e40c58c19844209ea84a644dac9523ac8b566c6625527a31"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/graduated560-180-review/portrait-in-reference-angle.jpg",
+        "sha256": "59cb63ba32ec583934fc0af227e8eff47fd7cb1bf3deed50ae2979aa98c59222"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/graduated560-180-review/reference-and-native-profile.jpg",
+        "sha256": "b44c0fc5fe571641c8f4df1cdd6e001803d997ce97140c707f71d8520b65611c"
+      }
+    },
+    "version": "beard unit, native 180"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Skin is visible between the upper cheek hairs and the sideburn-to-mouth slope persists, but the exposed hairs read as long similarly slanted strokes and the underlying horizontal coat is apparent. The lip still carries a heavy continuous band and lower locks share broad fused forms. Worn close temple control failed after the release status was updated mid-render, so no clearance for the covered junction.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 180,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}
