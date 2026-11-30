@@ -1,0 +1,17 @@
+# Exchange 560 · recurring Sikh rider beard
+
+The director reopened the close-up groom. The positive appearance sources are the approved v03 painted portrait and the turnaround's front and true profile. C176 is the starting native file. This check addresses the upper growth boundary on the cheek visible in profile. The old and new native views use the same projection and illumination. The study has different lighting and a higher exposed temple; the skin colour and the section covered by the turban cannot be matched pixel for pixel.
+
+## Two tests of local reconstruction
+
+C179 traced the sparse and dense boundaries separately and grew hair on the underlying skin. The direction changed visibly. Both reviews rejected the sudden change from skin to a solid diagonal patch. C180 replaced just these added hairs, estimating the amount of native skin to leave visible from the registered study and the observed extra coverage in C179. The correction changes density, not the actor's complexion. C180 has more visible skin within the upper edge; too many slanting hairs follow long, similar paths, and the join to the old longer growth remains apparent. Keep both derivatives and camera evidence as diagnostics. Do not dress the actor from either proof.
+
+## Transfer from the manual motion work
+
+Use one connected area on the actual actor instead of one movie frame. Identify the first mismatch with two positive views. Correct only that region and check the same geometry in profile, straight frontal, both obliques, costume and the intended reveal. Correct outline, density, direction and length are separate observations. A steeper upper boundary alone cannot pass natural growth. The two attempts establish local control of placement and partial control of opacity; they do not establish that the current filament method can reproduce the whole beard.
+
+Next test one complete group of hairs growing from cheek skin into a lock over the jaw, including the undergrowth directly beneath it. Inspect whether very short irregular roots, curved intermediate hairs and a loose end form one continuous group. Stop the additive-patch method here. When a complete group clears both visual reviews from two views, vary it across the jaw. Judge the moustache separately at its lip roots and loose outer ends. Keep the moustache and the unedited side as controls until then. Preserve the earlier narrower frontal outline and check it again during integration.
+
+The independent critic held C180 on the same local and whole-beard grounds. It saw the short cheek hairs, then a dense ridge, compact moustache roll, poorly defined chin transition and blunt or pointed hanging sections. Attachment to the lip was visible. One close worn-temple control for C180 failed its freshness check before rendering because the release status was updated too early; seven camera views returned. Local density, slope and moustache judgments have same-candidate evidence. Worn-temple clearance remains unverified. The release status was reconciled after review. No native master or downstream actor changed.
+
+Exchange 560 checkpoint: the earned result across this recent head work is a fitted recurring rider, identifiable turban and narrower beard outline in several views. Neither skin exposure alone nor narrower volume qualified the beard. Use candidate-linked independent review and retain the failed material transitions as negative examples. The scarf release remains dependent on the exposed actor.
