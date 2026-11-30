@@ -1,0 +1,115 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/jawinset561-183-review/sideburn.jpg",
+        "sha256": "20f2561dc73bc8a3bb22b133930f4260b2958c4bb1c283ad942a638dde920650"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/jawinset561-183-review/frontal-growth.jpg",
+        "sha256": "2af4406fc79e7177edafd33e0af8e077f3fcd5b15c17a709701d1518d8b8b667"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c183-jawinset561-dress/scene.blend",
+        "sha256": "0ce38d0df44b73ac0e6aa771ceb873333b5968564cba42c94f1aa731cbe15a98"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/jawinset561-183-review/portrait-in-reference-angle.jpg",
+        "sha256": "1a2a7c681242779867f2dfac5efb21ddf2ed984b1c6944766225ff4970979400"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/jawinset561-183-review/profile-and-lock.jpg",
+        "sha256": "6ec65ff67aa3f8d33a79444e7f8b7128c282a6898d30f2c53ee39b5070681cb5"
+      }
+    },
+    "version": "beard unit, native 183"
+  },
+  "criteria": [
+    "two_view_fit"
+  ],
+  "domain": "The recurring rider\u2019s beard falls from the chin and jaw, dark and broad with restrained natural waves. In true profile the lower face has an identifiable chin; the hair hangs under it and the outline does not balloon forward of the nose. The moustache grows from the lip and descends into the cheeks. Judge the exposed beard only.",
+  "references": [
+    {
+      "id": "approved-identity",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "limits": "Painted angle provides identity and direction. It does not depict every side or prescribe identical lighting.",
+      "role": "The painted actor governs the facial hair. Inspect whether the jaw carries natural, dark interlocking waves and an uneven, tapered perimeter. Check if lower corners feel blocky, interior curls repeat, the edge forms a shelf, or isolated spikes make the beard busy. Preserve cheek roots, moustache continuity and the visible chin."
+    },
+    {
+      "id": "turnaround",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/actor-turnaround.png",
+        "sha256": "25a701433545747bbdd94ba4a11baba99ce936eef9b60a6a404984ac0561db6a"
+      },
+      "limits": "Derived guide. Original approved character portrait has highest identity authority.",
+      "role": "Four-view construction reference for wrap volume, diagonal folds and wavy facial hair through both sides and the nape. Assess the sideburn-to-cheek slope in the true profile and oblique. Does skin show between the first short hairs? Do these blend into the longer coat? Look for a shelf, flat patch or collision under the turban. Report the local result separately from moustache shape and internal beard locks. Specifically inspect the lower panel of profile-and-lock. Can you follow one group from cheek roots to a free overlapping end over the jaw in BOTH the profile and enlarged near oblique? Give an explicit localized verdict with visible evidence. Check for a stripe, isolated tuft, bare groove, or change that vanishes in the second view. Evaluate the whole beard separately."
+    },
+    {
+      "id": "film-reference",
+      "image": {
+        "path": ".runtime/art-direction/series01-facebuilder-trial-01/natural152-preview-16/front.png",
+        "sha256": "dbb5874780754d14e0639739aab6be64fd0c9c9858fa0648f1c354437ba1c529"
+      },
+      "limits": "Different individual. She does not supply facial anatomy, hair or costume design for this rider.",
+      "role": "Previous recurring principal sets the film's illustrated surface detail and anatomical believability."
+    },
+    {
+      "id": "actor-ear",
+      "image": {
+        "path": "results/sikh555-rider/actor-ear-reference.png",
+        "sha256": "6eaeaf6dd08897eb791f7e17988bc0e544677f082ff40d8db6f68dfeb734b4f0"
+      },
+      "limits": "Earlier independent review already flagged the exposed ear as a separate open whole-head issue. Preserve this finding. For the beard, evaluate the hair-to-skin junction in the actual worn and inspection images. Report any additional defect in its anatomical region.",
+      "role": "Direct crop of the approved facial-fit reference showing the helix, inner folds and lobe."
+    }
+  ],
+  "views": [
+    {
+      "cells": [
+        "two_view_fit:source"
+      ],
+      "id": "portrait",
+      "image": {
+        "path": "results/sikh555-rider/jawinset561-183-review/portrait-in-reference-angle.jpg",
+        "sha256": "1a2a7c681242779867f2dfac5efb21ddf2ed984b1c6944766225ff4970979400"
+      },
+      "role": "intended"
+    },
+    {
+      "cells": [
+        "two_view_fit:source"
+      ],
+      "id": "profile",
+      "image": {
+        "path": "results/sikh555-rider/jawinset561-183-review/profile-and-lock.jpg",
+        "sha256": "6ec65ff67aa3f8d33a79444e7f8b7128c282a6898d30f2c53ee39b5070681cb5"
+      },
+      "role": "revealing"
+    },
+    {
+      "cells": [
+        "two_view_fit:source"
+      ],
+      "id": "junction",
+      "image": {
+        "path": "results/sikh555-rider/jawinset561-183-review/frontal-growth.jpg",
+        "sha256": "2af4406fc79e7177edafd33e0af8e077f3fcd5b15c17a709701d1518d8b8b667"
+      },
+      "role": "revealing"
+    },
+    {
+      "cells": [
+        "two_view_fit:source"
+      ],
+      "id": "attachment",
+      "image": {
+        "path": "results/sikh555-rider/jawinset561-183-review/sideburn.jpg",
+        "sha256": "20f2561dc73bc8a3bb22b133930f4260b2958c4bb1c283ad942a638dde920650"
+      },
+      "role": "revealing"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/jawrelief561-185-review/sideburn.jpg",
+        "sha256": "11ca7369208f4efcc865e04aab67939a86f825708ef3467cfe7986f71d5e249e"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/jawrelief561-185-review/frontal-growth.jpg",
+        "sha256": "92239dd60651f73c68e7d4f2535296503a3f345bc4c8d8add7847913fd17a517"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c185-jawrelief561-dress/scene.blend",
+        "sha256": "ef7a894c855a85d1260aea6a81860fc2bcff548c412f789d949bd8fe5b276205"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/jawrelief561-185-review/portrait-in-reference-angle.jpg",
+        "sha256": "56a2ee83d3b868f0d9600c6723c64a2a94ff48d0a74b046dc0fbe9509fe45159"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/jawrelief561-185-review/profile-and-lock.jpg",
+        "sha256": "cda279c83a4ae7278e526dea94bd3f2b43e16950efd4723935a8bc68b4d183e5"
+      }
+    },
+    "version": "beard unit, native 185"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The new fall is easier to trace through the sideways ridge in profile, and the hollow from the destructive control is absent. The oblique exposes a brush of parallel hairs angled off the skin, then a dense area with no naturally overlapping free end. The local group and the whole beard remain held.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 185,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

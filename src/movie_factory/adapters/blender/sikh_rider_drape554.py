@@ -15,7 +15,16 @@ def build(out,root,parent,control,h,phase):
     if control.script_diagnostics(bpy)['blocked_drivers']:raise ValueError('RIDER_DRIVER')
     head=bpy.data.objects['Sikh rider head'];beard=bpy.data.objects[hair.BASE];crown=bpy.data.objects[hair.CROWN]
     c27=root/'.runtime/factory-native/sikh552-rider-face-turban-c27-cascade-dress/scene.blend'
-    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c179-slope560-dress/scene.blend').resolve() and phase=='continuous_follicles':
+    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c182-jawflow561-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'3b6ed370fda8ac6b47975b02a7fe3616303850c0b20e7b06eb9e013ecb757337')
+        info={'reference_beard':sibling('sikh_lock_relief561').reshape(bpy,root,h,sibling('sikh_rider_beard555'))}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c182-jawflow561-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'3b6ed370fda8ac6b47975b02a7fe3616303850c0b20e7b06eb9e013ecb757337')
+        info={'reference_beard':sibling('sikh_beard_owner561').mark(bpy)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c180-graduated560-dress/scene.blend').resolve() and phase in ('groom_surface_flow','tapered_wave_groups','continuous_follicles'):
+        h.checked(parent,'1c5896fd787f1606e40c58c19844209ea84a644dac9523ac8b566c6625527a31')
+        info={'reference_beard':sibling('sikh_jaw_lock561').build(bpy,head,root,h,sibling('sikh_rider_beard555'),study_flow=phase!='groom_surface_flow',inset=sibling('sikh_jaw_inset561') if phase=='continuous_follicles' else None)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c179-slope560-dress/scene.blend').resolve() and phase=='continuous_follicles':
         h.checked(parent,'04c3cc101f6ee03f582c51d3bc94d2681b356ee3a2cd123236c06bb1007fbf6a')
         info={'reference_beard':sibling('sikh_beard_cheek560').grow_patch(bpy,head,root,h,match_density=True)}
     elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c176-chinroots559-dress/scene.blend').resolve() and phase=='groom_surface_flow':

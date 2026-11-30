@@ -1,0 +1,152 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Native frontal and opposing oblique views expose the beard silhouette, moustache and cheek growth."
+      },
+      {
+        "id": "profile",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The profile exposes forward projection and the cheek transition; enlarged profile and oblique crops permit comparison of the same growth region."
+      },
+      {
+        "id": "junction",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal and oblique crops clearly expose moustache continuity, internal locks and the lower perimeter."
+      },
+      {
+        "id": "attachment",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The uncovered ear and adjacent hairline are visible. The worn turban conceals most of that attachment, preventing assessment of contact beneath the wrap."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The beard is dark and hangs below the lower face. Its profile remains behind the nose tip, but the chin-to-underjaw turn is weakly articulated. Across frontal and oblique views, broad, predominantly vertical lobes replace much of the approved interlocking wave structure; several lower ends converge into conspicuous pointed bundles. Locally, short hairs interrupt the cheek boundary, but skin exposure quickly gives way to a dense, sharply bounded wedge. In the lower profile-and-lock panel, a swept cheek band is visible in profile and curved strands remain visible in the enlarged oblique, yet neither establishes a clearly traceable group ending freely over the jaw. The oblique reads as strands pressed into the coat rather than an overlapping lock. No distinct bare groove is evident. The moustache grows from the lip, but its heavy, nearly level body merges abruptly into the cheek masses.",
+        "reference_comparable": true,
+        "projection_limits": "The painted portrait governs identity; the turnaround supports profile construction. Lighting differences limit comparison of darkness, but silhouette, growth boundaries and lock overlap remain assessable. The turban hides the upper attachment. The previously open low-angle nose issue remains outside this beard decision.",
+        "mismatches": [
+          {
+            "observation": "The cheek transition becomes a dense wedge with an abrupt increase in volume. A root-to-free-end overlapping lock cannot be followed in both supplied close views.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Broad vertical beard lobes and clustered pointed lower ends lack the approved restrained, interlocking waves and uneven taper.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The moustache's outer transition into the cheeks is abrupt, weakening the approved descending sweep and continuity.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The exposed beard requires further form refinement. The separate exposed-ear finding also remains open: the inspection ear has a narrow elongated outline and simplified internal folds compared with the approved ear. Its worn relationship is largely concealed. No additional definite brow or exposed nose defect is established by these views; the existing low-angle nose issue remains scoped to the whole-head decision.",
+      "views": [
+        "portrait",
+        "profile",
+        "junction",
+        "attachment"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "ears",
+          "observation": "Preserve the previously flagged whole-head ear issue. The uncovered inspection ear has an elongated rim, narrow inner cavity and simplified fold structure compared with the approved helix, branching inner folds and fuller lobe. The worn crop conceals most of the ear and cannot establish resolution.",
+          "views": [
+            "attachment"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a22d2f-cedd-7fd3-a556-dbf4656da040",
+    "turn_id": "01a22d2f-cf31-7321-8f9d-65ce2d462f01",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21281,
+        "inputTokens": 19459,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1822,
+        "reasoningOutputTokens": 1034
+      },
+      "last": {
+        "totalTokens": 21281,
+        "inputTokens": 19459,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 1822,
+        "reasoningOutputTokens": 1034
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

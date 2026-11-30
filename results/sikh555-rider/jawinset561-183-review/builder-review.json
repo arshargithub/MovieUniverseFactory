@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/jawinset561-183-review/sideburn.jpg",
+        "sha256": "20f2561dc73bc8a3bb22b133930f4260b2958c4bb1c283ad942a638dde920650"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/jawinset561-183-review/frontal-growth.jpg",
+        "sha256": "2af4406fc79e7177edafd33e0af8e077f3fcd5b15c17a709701d1518d8b8b667"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c183-jawinset561-dress/scene.blend",
+        "sha256": "0ce38d0df44b73ac0e6aa771ceb873333b5968564cba42c94f1aa731cbe15a98"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/jawinset561-183-review/portrait-in-reference-angle.jpg",
+        "sha256": "1a2a7c681242779867f2dfac5efb21ddf2ed984b1c6944766225ff4970979400"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/jawinset561-183-review/profile-and-lock.jpg",
+        "sha256": "6ec65ff67aa3f8d33a79444e7f8b7128c282a6898d30f2c53ee39b5070681cb5"
+      }
+    },
+    "version": "beard unit, native 183"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The replacement opens a dark pocket below the cheek wave, visible from profile and near oblique. In profile a few descending groups separate, but in three-quarter the end reads as a curled tuft around a hollow. Fail the localized form and the complete beard. Do not duplicate this construction.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 183,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

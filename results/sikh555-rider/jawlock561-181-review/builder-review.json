@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/jawlock561-181-review/sideburn.jpg",
+        "sha256": "288e4f9131dc1fa0793c332fc5877b7fcb8f88043677d6b61b936f48e2b95452"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/jawlock561-181-review/frontal-growth.jpg",
+        "sha256": "d0f04994a16f0d7a19f1179f81a48802de276ea4cd01044cae10360ff9383143"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c181-jawlock561-dress/scene.blend",
+        "sha256": "077b9ad96c6ec203a108bde85dd681ace0fbffecfd8fa3c94b59a81b0ead9795"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/jawlock561-181-review/portrait-in-reference-angle.jpg",
+        "sha256": "998f49523b7438a4fb87e7681a63ae8b99f43809727d5dad0f5e87f3cbc8cd54"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/jawlock561-181-review/profile-and-lock.jpg",
+        "sha256": "14076dd90ca6beed7d2049b8f183c6c07ffe0e9748e08643a937a60aebb42a44"
+      }
+    },
+    "version": "beard unit, native 181"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The visible cheek carries a curved root-to-jaw group, but its strands travel too uniformly along the same S curve. In oblique the root reads as a bounded combed patch. It does not yet interlock naturally enough with the untouched coat. Both the localized appearance and the broader beard remain held.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 181,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

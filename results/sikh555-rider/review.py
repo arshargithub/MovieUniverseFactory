@@ -199,6 +199,16 @@ def prepare(slug,cycle,unit,*,diagnostic_hold=False):
     if native_proof.get('reference_beard',{}).get('near_cheek560'):
         references[1]={**references[1],'role':references[1]['role']+
             ' Assess the sideburn-to-cheek slope in the true profile and oblique. Does skin show between the first short hairs? Do these blend into the longer coat? Look for a shelf, flat patch or collision under the turban. Report the local result separately from moustache shape and internal beard locks.'}
+    if native_proof.get('reference_beard',{}).get('jaw_lock561'):
+        detail=Path('results/sikh561-jaw-lock')/f'critic-detail-{cycle}.jpg'
+        with Image.open(views['profile']['path']) as whole, Image.open(detail) as close:
+            plate=Image.new('RGB',(max(whole.width,close.width),whole.height+close.height),'#202831')
+            plate.paste(whole,(0,0));plate.paste(close,(0,whole.height))
+            path=folder/'profile-and-lock.jpg'
+            plate.save(path,quality=96)
+        views['profile']=bind(path)
+        references[1]={**references[1],'role':references[1]['role']+
+            ' Specifically inspect the lower panel of profile-and-lock. Can you follow one group from cheek roots to a free overlapping end over the jaw in BOTH the profile and enlarged near oblique? Give an explicit localized verdict with visible evidence. Check for a stripe, isolated tuft, bare groove, or change that vanishes in the second view. Evaluate the whole beard separately.'}
     if native_proof.get('reference_beard',{}).get('chin_depth559'):
         from PIL import ImageDraw
         with Image.open(views['portrait']['path']) as original, Image.open(image_for('reveal')) as reveal:
