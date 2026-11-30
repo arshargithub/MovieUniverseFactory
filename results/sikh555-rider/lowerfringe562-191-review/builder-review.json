@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/lowerfringe562-191-review/sideburn.jpg",
+        "sha256": "e72bf77932c06112b2e0517432d17961fc83a3ba8c2a4edbb52758d86ff34d98"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/lowerfringe562-191-review/mouth-and-growth.jpg",
+        "sha256": "cc845484e353bbf3e55568da9f1426ee67b64399d4b1765dfc1b76912bd6184d"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c191-lowerfringe562-dress/scene.blend",
+        "sha256": "9532a3ddcd5c24221cb3fa09fa2181e341d038c03861546cc86588d955ae6b49"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/lowerfringe562-191-review/portrait-in-reference-angle.jpg",
+        "sha256": "98f7541cdf28d608a2fc4f4a583b99cc8d0d8bec0f7804a06076b3a297333c8d"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/lowerfringe562-191-review/profile-and-neighbors.jpg",
+        "sha256": "219357ab7a5feed5e7df431a6ef307c36554835a991537f5204b65f767959e1b"
+      }
+    },
+    "version": "beard unit, native 191"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The bare discontinuity under the chin is closed, the lips remain visible and the lower edge now breaks up from both sides. Reject the fringe density: its similar long tips make a visibly shaggy repeated pattern at the frontal and source-oblique angles. Keep these changes reversible and reduce the fringe in the same native asset.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 191,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/lowerportrait562-213-review/sideburn.jpg",
+        "sha256": "c7a7c2e015a05f5e787a62ec7e705c1a38fc5353dfc61006615b7c8595779f05"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/lowerportrait562-213-review/mouth-and-growth.jpg",
+        "sha256": "329ae82679dfdbbb09061cd7666514c2cf8eb642aded4a71d3e8574595127217"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c213-lowerportrait562-dress/scene.blend",
+        "sha256": "bb8870083084522aed9e942b2c1f61f1d7fa657f5f8e202006000032ac4c2907"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/lowerportrait562-213-review/matched-portrait-and-views.jpg",
+        "sha256": "cac56a45d8d2a166ad8c45e17b8e6bf9c82d5d994e66c943b02d42d420f2b19f"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/lowerportrait562-213-review/profile-and-neighbors.jpg",
+        "sha256": "c543ddd73791ce8f364cce425d19c2b827abff94932e3d4688ad9675c76de9d3"
+      }
+    },
+    "version": "beard unit, native 213"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Direct and oblique worn views keep both lips exposed. The profile retains the chin and rooted cheek. Lower hair has independent fine ends and surface variation but the upper lateral hair is heaped into distinct raised tiers, particularly on the far cheek. The oblique underjaw is broader and less diagonally tapered than the registered painted portrait. Holding the beard until those visible features clear.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 213,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

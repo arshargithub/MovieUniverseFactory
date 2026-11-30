@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/lowerterminalfit562-202-review/sideburn.jpg",
+        "sha256": "536b7bc80f81b81eb605963ee88d4972fd9ba28ec90bd3256e2cd3a98b40282b"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/lowerterminalfit562-202-review/mouth-and-growth.jpg",
+        "sha256": "0f774ca3cb15482122425966249506d6a0948c65aeace70270f48bf109973b13"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c202-lowerterminalfit562-dress/scene.blend",
+        "sha256": "90f1539af974cefbe64c96157698ae8e5b63429b79c237395491bb7f776e9a23"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/lowerterminalfit562-202-review/portrait-in-reference-angle.jpg",
+        "sha256": "fb731a708a175bf50e82d3eb5afaad48e85a577ded29492500c561efd8cbef04"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/lowerterminalfit562-202-review/profile-and-neighbors.jpg",
+        "sha256": "1d1e9e97741f6a2aba610b78575ef2e5686d406edc4e435c2d37b16d1e50e806"
+      }
+    },
+    "version": "beard unit, native 202"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The worn lips read in front and oblique and the native cheek joins the sideburn again. Descending waves and a narrower outline read frontally. At the near three-quarter and true side the new free ends trace an artificial diagonal boundary inside the beard, while broad cheek growth remains immediately beside the moustache. Withhold complete groom.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 202,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

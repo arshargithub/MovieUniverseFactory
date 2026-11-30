@@ -1,0 +1,157 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Native frontal and both obliques show the complete exposed beard. The registered painted/native pair supports comparison of cheek growth, jaw fall and lower ends."
+      },
+      {
+        "id": "profile",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The native profile exposes the lip-to-chin relationship, forward outline and under-jaw attachment. Bottom crops show the continuous near-cheek region in profile and near three-quarter."
+      },
+      {
+        "id": "junction",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal and oblique crops expose the moustache, lips, chin hair and lower beard. The worn middle column supports the mouth verdict; the moustache-hidden column supplies anatomical context only."
+      },
+      {
+        "id": "attachment",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The wrap-removed image exposes the ear and adjacent roots. The corresponding worn image conceals most of that attachment beneath the turban."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "Beard-only verdict: FAIL. The beard remains dark and broad, with continuous chin hair and some overlapping wave depth. The profile retains a readable lower-lip-to-chin step and hair falling beneath the jaw; a silhouette ballooning clearly beyond the nose is not established. However, the frontal and both obliques show a compact, blunt lower perimeter with blocky lateral corners and insufficient independently tapered ends. The registered painted/native oblique pair makes the difference especially clear: the source falls through staggered diagonal locks, while the candidate gathers into a broad lower mass. LOCAL near-cheek verdict: FAIL in both profile and near three-quarter. Skin is visible among the short upper roots, but the transition into longer hair forms stacked transverse ridges with repeated loop shapes and insufficient staggered strand endings. This reads as a band across the cheek rather than a continuous short-to-long fall. LOCAL worn-mouth verdict: PASS in the junction plate's middle column. Both lips, the central upper-lip cleft and mouth corners remain readable between the moustache wings. The wings connect from the upper-lip region into the cheek hair; the obliques support that continuity. This local pass does not resolve the cheek grouping or lower silhouette.",
+        "reference_comparable": true,
+        "projection_limits": "The painted portrait governs identity and hair character; the turnaround adds frontal and side construction evidence. Differences in illumination and density alone are not defects. These images support exposed-hair comparison but do not establish concealed attachment anatomy. The separate low-angle nose finding cannot be reassessed from the supplied angles.",
+        "mismatches": [
+          {
+            "observation": "In the native frontal and both obliques, the lower beard terminates in a broad, nearly level rounded shelf with heavy lateral corners, rather than the source's uneven taper and separated descending locks. Profile corroborates the blunt lower termination.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "At the near cheek below the short roots, native profile and near three-quarter show repeated transverse, rope-like ridges. Their abrupt direction and stacked overlap interrupt the natural progression into longer jaw hair. Visible root skin does not resolve this structural grouping defect.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The cheek-to-jaw hair transition remains a blocking affected-region defect. Preserve the independent exposed-ear finding: the attachment image does not establish its resolution, and the worn view conceals it. Preserve the separate low-angle nose issue as open and NOT_RUN here because the required angle is absent. Neither whole-head finding determines the localized mouth verdict. No additional distinct anatomical defect is established in the visible brow or upper-cheek skin.",
+      "views": [
+        "portrait",
+        "profile",
+        "junction",
+        "attachment"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "ears",
+          "observation": "The exposed ear in the wrap-removed attachment image retains simplified inner-fold and concha definition relative to the approved ear crop, with a broad, smooth lower rim/lobe transition. The previously open ear finding remains unresolved; the turban-worn image cannot verify its anatomical relationships.",
+          "views": [
+            "attachment"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "nose",
+          "observation": "The previously open low-angle nose finding remains unverified. The supplied frontal, oblique and profile images do not expose the required low-angle relationship; no new nose defect is asserted.",
+          "views": [
+            "portrait",
+            "profile",
+            "junction"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a22e43-3bab-7592-8539-6b5e8170d44c",
+    "turn_id": "01a22e43-3c20-7772-bea5-344eca5e11ed",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22973,
+        "inputTokens": 20678,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2295,
+        "reasoningOutputTokens": 1297
+      },
+      "last": {
+        "totalTokens": 22973,
+        "inputTokens": 20678,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2295,
+        "reasoningOutputTokens": 1297
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

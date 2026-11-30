@@ -1,0 +1,157 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The native frontal and opposing oblique views expose the moustache, cheek transitions, beard body and lower silhouette for comparison."
+      },
+      {
+        "id": "profile",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The side view exposes the nose\u2013chin\u2013beard relationship. The lower inspection crops show the near-cheek transition in profile and three-quarter view."
+      },
+      {
+        "id": "junction",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The registered mouth comparisons expose the lips and moustache junction; the larger frontal and oblique images expose beard grouping and outline. The moustache-hidden image supports inspection of the underlying mouth only."
+      },
+      {
+        "id": "attachment",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The inspection crop exposes the ear and part of the sideburn attachment. The worn crop conceals the ear beneath the turban and does not expose the complete beard."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "Beard-only verdict: FAIL. The beard remains dark and broad, with recognizable chin continuity. In the supplied profile, the visible lower-face contour leads into hair hanging beneath the chin, and the beard does not visibly project ahead of the nose tip. Moustache continuity into the cheeks is present. However, the native frontal and opposing obliques show broad transverse cheek bands merging into a comparatively fused beard body. The reference has deeper separations between irregular, interlocking waves and more independently tapered lower locks. The candidate's lower perimeter retains broad joined lobes and a comparatively level central termination; sparse projecting hairs do not supply the missing lock separation. These recurring forms are structural differences, rather than differences in illumination or density alone. Near-cheek LOCAL FAIL: skin remains visible between the short roots, but the transition into long growth develops a dense ribbon-like band, especially in the near three-quarter crop. Distinct overlapping groups with readable strand ends are not consistently maintained across the profile and three-quarter inspections. Mouth-readability LOCAL PASS: the current mouth in the junction plate retains readable upper and lower lips, the central bow/cleft and corner recesses beneath the moustache wings. This localized result does not resolve the surrounding cheek shelf or the whole-beard grouping.",
+        "reference_comparable": true,
+        "projection_limits": "The painted portrait governs identity and beard character; the turnaround supplies additional construction views. Lighting and expression differ, so surface brightness and exact lip exposure are not treated as defects. The attachment plate cannot establish the complete beard silhouette. No low-angle candidate is supplied to reassess the separately open nose finding.",
+        "mismatches": [
+          {
+            "observation": "At the lateral moustache-to-cheek junction, broad horizontal bands produce a shelf across the upper beard. This is visible in the portrait frontal and obliques, the profile plate's near three-quarter crop, and the junction frontal and oblique images. Short roots are present, but their transition into distinct overlapping long groups remains abrupt.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Across the jaw and lower beard, the candidate's waves merge into broad dense lobes with shallow group separation and a comparatively level lower termination. The frontal and opposing obliques lack the reference's depth between interlocking groups and uneven, individually tapered free outline; the profile also shows a largely joined lower mass.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The affected-region review retains the blocking cheek-growth transition described in the beard cell and preserves the separate open exposed-ear finding. The visible brow and bare cheek anatomy do not establish an additional blocking discrepancy beyond differences attributable to expression, lighting and presentation. The previously open low-angle nose issue remains unresolved: that projection is absent and its reassessment is NOT_RUN. The ear and nose findings remain separate from the beard-only verdict.",
+      "views": [
+        "portrait",
+        "profile",
+        "junction",
+        "attachment"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "ears",
+          "observation": "Preserve the earlier open exposed-ear finding. In the attachment inspection, the pinna has an elongated rim and comparatively simplified inner relief; the concha, antihelix and tragus relationships do not read with the anatomical definition of the approved ear crop. The worn image conceals this region and cannot demonstrate a correction.",
+          "views": [
+            "attachment"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "nose",
+          "observation": "Preserve the separately open low-angle nose finding without inferring its current shape. The supplied frontal, oblique and side images do not expose the required low-angle relationship; reassessment is NOT_RUN.",
+          "views": [
+            "portrait",
+            "profile",
+            "junction"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a22df2-7d97-70f2-8ef0-81d9fa3968f9",
+    "turn_id": "01a22df2-7df9-7821-9cd5-0bf53be83919",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22712,
+        "inputTokens": 20118,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2594,
+        "reasoningOutputTokens": 1552
+      },
+      "last": {
+        "totalTokens": 22712,
+        "inputTokens": 20118,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2594,
+        "reasoningOutputTokens": 1552
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

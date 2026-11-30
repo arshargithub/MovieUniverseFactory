@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/lowerenvelope562-198-review/sideburn.jpg",
+        "sha256": "e7d43e33ecbb9c05f4bc82428babf7b73b5e8a7ec5b175d41682e35aa0bb0ddb"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/lowerenvelope562-198-review/mouth-and-growth.jpg",
+        "sha256": "33d121f7052f7b5795119bcb5dccd7877959b56dd47dd1c16156c7b28e7f3cb6"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c198-lowerenvelope562-dress/scene.blend",
+        "sha256": "414919314fc174bcb43ac1cffab832c29cfd5d31f429fb40176b4db73670d666"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/lowerenvelope562-198-review/portrait-in-reference-angle.jpg",
+        "sha256": "1d37cf767a7ec11211c4c3e52283037814ec1ea4b2d2d25bb64238a7d9d21f78"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/lowerenvelope562-198-review/profile-and-neighbors.jpg",
+        "sha256": "7708244f094f2944c7615e65e058f15c4023fd062d03f06c03eb2f50f2cbf49c"
+      }
+    },
+    "version": "beard unit, native 198"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The frontal lower drape reads in descending groups, and the registered upper and lower lips are independently visible at portrait and detail scale. The profile leaves the chin and nose clear. Both lateral shelves beside the mouth and the compact lower edge diminish natural continuity, especially in the obliques. Hold the beard as a whole.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 198,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

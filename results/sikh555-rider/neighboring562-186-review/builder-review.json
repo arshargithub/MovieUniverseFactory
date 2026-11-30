@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/neighboring562-186-review/sideburn.jpg",
+        "sha256": "570819824dbbecc8975fac1aae0b64b10b64b0e0e0e4f62594d46161a36d43bb"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/neighboring562-186-review/frontal-growth.jpg",
+        "sha256": "f9eead6b18d23bdce761ac3e463ad300bc3eb699ea002fadc5445e0b83f652f4"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c186-neighboring562-dress/scene.blend",
+        "sha256": "cc8bdca3f03725b86c6431cd9e62408380b76c4434b2bb22323d294151992219"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/neighboring562-186-review/portrait-in-reference-angle.jpg",
+        "sha256": "017a7ea1fec04d16097ad3e882d7edbdc498ff287ab1a5f2a56a4ba6c4df3106"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/neighboring562-186-review/profile-and-neighbors.jpg",
+        "sha256": "45ede264302f095f02827e96f64871d2c6f30bf42aaa852166114521aa7ce323"
+      }
+    },
+    "version": "beard unit, native 186"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The new neighboring waves are recognizable in both the profile and three-quarter. The upper growth still starts in a sharply bounded triangular bank of hair, particularly in the near oblique. Hold the transition and whole beard. The exposed mouth must be assessed against the visible upper and lower lip of the registered frontal study.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 186,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

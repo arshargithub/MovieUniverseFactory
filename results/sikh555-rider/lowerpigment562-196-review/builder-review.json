@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/lowerpigment562-196-review/sideburn.jpg",
+        "sha256": "c94bf41b7ad9f20507cfe7260b02526accd1bac5a9438971f87886842abcbbb8"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/lowerpigment562-196-review/mouth-and-growth.jpg",
+        "sha256": "8c8973e3c91b166fd65442f1ff5a7eddbcbef713f1b6c3981f57baa34ce60564"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c196-lowerpigment562-dress/scene.blend",
+        "sha256": "b996350938e1ccd9ee6697ab06b26c11b97b52802f14b9ceb32e5c9e96f781ee"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/lowerpigment562-196-review/portrait-in-reference-angle.jpg",
+        "sha256": "95c5ad298de4c5cd7b583bde1bf1a2dea4d72803042510d5f503815807f11b26"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/lowerpigment562-196-review/profile-and-neighbors.jpg",
+        "sha256": "8ffd9ed2a24e68fd7fc67c5dd4e1e07edd75575c96638e88d1af0d2fe4942b54"
+      }
+    },
+    "version": "beard unit, native 196"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The middle exposure provides a visible central upper lip, seam, lower lip and corners with an overlap from the moustache wings. It avoids the bright bare strip in the wide control. The wavy lower fibres and tapered profile are better, but the side witness still shows clumps rising abruptly out of nearly clear skin, and the wing lacks individual strands in its highlight. Hold the full groom until the cheek and moustache surface read at the revealing angle.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 196,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

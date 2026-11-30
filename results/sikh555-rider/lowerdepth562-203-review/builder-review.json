@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/lowerdepth562-203-review/sideburn.jpg",
+        "sha256": "9b18444fefc459c39918e9f87f3c3fc494a1f825ad01a401b24607193ff7abd4"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/lowerdepth562-203-review/mouth-and-growth.jpg",
+        "sha256": "6cd7f423777441a193cd497c357fcc36f1a0147d64591afeadfb41609df6412c"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c203-lowerdepth562-dress/scene.blend",
+        "sha256": "fe7cb8043cf95402a6f045f80d4d6342fe4784ab6cf857ef82b5fd4996847229"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/lowerdepth562-203-review/portrait-in-reference-angle.jpg",
+        "sha256": "1ac00d8e54e9677463dc12b395d7e617db5f6dd75bb2b6ad62bde2eb73f95060"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/lowerdepth562-203-review/profile-and-neighbors.jpg",
+        "sha256": "72108acdcf6918253c27ce04e47da8291b46a803f8898c98f229f588430201c3"
+      }
+    },
+    "version": "beard unit, native 203"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The static beard reads as hair at portrait scale: a tapered sideburn, individually turning central and lateral waves, overlapping ends and a visible upper and lower lip under the moustache. The earlier diagonal curtain inside the profile is gone. The leading terminal lock in profile is darker and sharper than the study; at intended framing I read it as a distinct hanging lock. Submit the beard-only claim to independent review and retain the separate whole-head limitations.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 203,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

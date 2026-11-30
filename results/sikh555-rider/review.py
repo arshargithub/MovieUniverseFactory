@@ -199,6 +199,31 @@ def prepare(slug,cycle,unit,*,diagnostic_hold=False):
     if native_proof.get('reference_beard',{}).get('near_cheek560'):
         references[1]={**references[1],'role':references[1]['role']+
             ' Assess the sideburn-to-cheek slope in the true profile and oblique. Does skin show between the first short hairs? Do these blend into the longer coat? Look for a shelf, flat patch or collision under the turban. Report the local result separately from moustache shape and internal beard locks.'}
+    if native_proof.get('reference_beard',{}).get('neighbors562'):
+        crop=Path('results/sikh562-groom')/f'local-{cycle}.jpg'
+        with Image.open(views['profile']['path']) as whole, Image.open(crop) as detail:
+            plate=Image.new('RGB',(max(whole.width,detail.width),whole.height+detail.height),'#202831')
+            plate.paste(whole,(0,0));plate.paste(detail,(0,whole.height))
+            combined=folder/'profile-and-neighbors.jpg';plate.save(combined,quality=96)
+        views['profile']=bind(combined)
+        references[1]={**references[1],'role':references[1]['role']+
+            ' Evaluate the continuous near-cheek region in the bottom row of the profile plate. Give a specific LOCAL PASS or FAIL on natural short-to-long growth and overlapping distinct groups with visible strand ends at both the side and near three-quarter views. Does skin show between short roots, is there a stripe or a pasted area? Judge the whole beard separately in the other plates, including its moustache and lower outline. An unrelated open finding must not decide the local verdict.'}
+    if native_proof.get('reference_beard',{}).get('mouth_window562'):
+        detail=Path('results/sikh562-groom')/f'mouth-local-{cycle}.jpg'
+        if cycle>=190:detail=Path('results/sikh562-groom')/f'mouth-critic-{cycle}.jpg'
+        with Image.open(views['junction']['path']) as whole, Image.open(detail) as close:
+            plate=Image.new('RGB',(max(whole.width,close.width),whole.height+close.height),'#202831')
+            plate.paste(whole,(0,0));plate.paste(close,(0,whole.height))
+            path=folder/'mouth-and-growth.jpg'
+            plate.save(path,quality=96)
+        views['junction']=bind(path)
+        references[0]={**references[0],'role':references[0]['role']+
+            ' Give a separate localized verdict for the latest mouth at right against the registered frontal study at left in the junction plate. Can you read both upper and lower lip, the central cleft and corners between naturally seated moustache wings? Check the other angles and the entire beard separately.'}
+        if cycle>=199:
+            references[0]['role']=references[0]['role'].replace('latest mouth at right','worn candidate in the MIDDLE column of the bottom plate')+' The right-hand column labeled moustache hidden is only an anatomical control. Judge the worn native middle column, front and obliques.'
+    if native_proof.get('reference_beard',{}).get('fringe562'):
+        references[0]={**references[0],'role':references[0]['role']+
+            ' Give an explicit beard-only verdict including chin continuity, depth of interlocking groups and the free silhouette. Compare the native frontal, both obliques, and true profile against the source plates. Identify the view and anatomical landmark of any visibly blocking defect. Distinguish a structural defect from normal differences in hair density, lighting or expression. Preserve prior whole-head findings separately.'}
     if native_proof.get('reference_beard',{}).get('jaw_lock561'):
         detail=Path('results/sikh561-jaw-lock')/f'critic-detail-{cycle}.jpg'
         with Image.open(views['profile']['path']) as whole, Image.open(detail) as close:
@@ -221,6 +246,14 @@ def prepare(slug,cycle,unit,*,diagnostic_hold=False):
         views['portrait']=bind(path)
         references[1]={**references[1],'role':references[1]['role']+
             ' Give a separate visual finding on the visible chin, where the beard changes direction below the lip, and its fall in the true profile. Check the same form in oblique light, the straight frontal width and whether the lower coat splits into comb-like points. Distinguish defects visible in the small reveal from those visible only in closeup. Report the chin result independently of the whole beard verdict.'}
+    if native_proof.get('reference_beard',{}).get('portrait_growth_real_fibres'):
+        detail=Path('results/sikh562-groom')/f'oblique-{cycle}.jpg'
+        with Image.open(views['portrait']['path']) as original, Image.open(detail) as matched:
+            plate=Image.new('RGB',(max(original.width,matched.width),original.height+matched.height),'#202831')
+            plate.paste(original,(0,0));plate.paste(matched,(0,original.height))
+            path=folder/'matched-portrait-and-views.jpg';plate.save(path,quality=96)
+        views['portrait']=bind(path)
+        references[0]['role']+=' The last pair also registers the original painted portrait and the native near three-quarter using eyes, nose and mouth. Inspect the fall from sideburn to lower jaw, overlap and ends of the hair in this sightline alongside the independent frontal and profile studies.'
     if native_proof.get('reference_beard',{}).get('skin_control559'):
         evidence=Path('results/sikh559-chin')/f'underlying-chin-{cycle}.jpg'
         with Image.open(views['profile']['path']) as original, Image.open(evidence) as cutaway:

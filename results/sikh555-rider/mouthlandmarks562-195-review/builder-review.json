@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/mouthlandmarks562-195-review/sideburn.jpg",
+        "sha256": "8993979add6a24f2ed71f8c7ee2578c02e581aa72bbb812225f757aced7fb37a"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/mouthlandmarks562-195-review/mouth-and-growth.jpg",
+        "sha256": "0f547900146e027ad2df421a1e09b3fee668b09ad0afd6f2f1c8dfef7d10b2a5"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c195-mouthlandmarks562-dress/scene.blend",
+        "sha256": "86e54c80c709decc7277bc337dc0970e0e5a789b12c28987fa020a1bd147cdef"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/mouthlandmarks562-195-review/portrait-in-reference-angle.jpg",
+        "sha256": "6346841853e3f0a514533eac003854b20eb1c1e8cd9c06cca4cb7dbe0a459d6b"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/mouthlandmarks562-195-review/profile-and-neighbors.jpg",
+        "sha256": "a383815aefbece33d1059a4f532a2b65fbc618978ecb0856fa91ecda08348d79"
+      }
+    },
+    "version": "beard unit, native 195"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The same-camera control shows why C193 was obscured and C195 now overshoots. Both lip shapes, corners and seam are clear, but there is a continuous bright strip of skin above the upper lip; the moustache forms a raised arch rather than naturally overlapping it. Retain these two bounds; judge the middle exposure alongside the positive at portrait scale. Do not promote this calibration endpoint.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 195,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

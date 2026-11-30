@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/lowerfinish562-192-review/sideburn.jpg",
+        "sha256": "6dd7131f009d4de28b322e5024001ce50ddf1ec0605842ce2c599a88b7ce1fe6"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/lowerfinish562-192-review/mouth-and-growth.jpg",
+        "sha256": "dfe714b6067f1546d33f60a357c3ecebf45f91a46e32f9a699bdc11e01164ac0"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c192-lowerfinish562-dress/scene.blend",
+        "sha256": "2df2dd7b49a102e034c054db3db732ec16d67faf5d750037a41a0623686d4181"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/lowerfinish562-192-review/portrait-in-reference-angle.jpg",
+        "sha256": "3f1760910b5a36f1746bfe8809de9736ee112ecb7697d4614b236469afc4aca5"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/lowerfinish562-192-review/profile-and-neighbors.jpg",
+        "sha256": "25adc61117a0fd102841ec96dc32f63b46e2bee4d8fc49b5706e40f65bdc53b1"
+      }
+    },
+    "version": "beard unit, native 192"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The two reference-shaped wings frame the central upper lip, lower lip and both corners in the frontal. Individual loose hairs no longer dominate at reveal distance. Hold this trial: the moustache still appears heavy and smooth along its lower central margin, and the new volume relief makes an overly prominent curl in profile. Keep the briefer fringe, reduce bed density and compare real three-dimensional fibres against the source.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 192,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

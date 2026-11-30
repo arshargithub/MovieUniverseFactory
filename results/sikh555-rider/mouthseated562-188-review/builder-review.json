@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/mouthseated562-188-review/sideburn.jpg",
+        "sha256": "44474eeff441d04588c09d0c94a210f6670cec1762614e1ab2bc58342c051fb8"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/mouthseated562-188-review/mouth-and-growth.jpg",
+        "sha256": "17d2bd297ef6b5b6a6be9e85b05cac4c5ed9a9013963778fd96f28b997ff3954"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c188-mouthseated562-dress/scene.blend",
+        "sha256": "60c826aaa98b2080cf8a5e7eb27b7704d9888993de8578cc13d4b02df1a80a61"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/mouthseated562-188-review/portrait-in-reference-angle.jpg",
+        "sha256": "141ba8d71352d872452868d5d4306298a0f7205e92c077cc098297be5261311a"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/mouthseated562-188-review/profile-and-neighbors.jpg",
+        "sha256": "4bd78a689a0ecd95d7c79e45c482339d60e87f6d0c9ddce05842a5c6d2d8d848"
+      }
+    },
+    "version": "beard unit, native 188"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Local mouth pass. A narrow shadowed upper lip and its central ridge now separate the two moustache wings. The lower lip is visible from front and both obliques without the tall arch in C187. The opposite cheek grows too far toward the mouth corner, and the lower coat and isolated points still merge at portrait scale. Hold the full beard.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 188,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

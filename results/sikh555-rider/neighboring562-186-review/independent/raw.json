@@ -1,0 +1,142 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal and opposing oblique views expose the moustache, cheek growth, beard volume and lower perimeter."
+      },
+      {
+        "id": "profile",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The side view exposes forward projection and downward fall; bottom-row enlargements show the continuous near-cheek region in profile and three-quarter views."
+      },
+      {
+        "id": "junction",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal and oblique enlargements expose lip attachment, cheek transitions, interior groups and lower lock ends."
+      },
+      {
+        "id": "attachment",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The inspection crop exposes the ear and a limited sideburn boundary. The turban obscures most of that junction in the worn crop; neither crop exposes the complete beard."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "LOCAL PASS for the continuous near-cheek region in the profile plate: both native enlargements show fine short roots at the skin edge, lengthening into distinct overlapping wavy groups with visible strand ends. Skin remains visible between peripheral roots; no separate continuous stripe is evident. The moustache grows from the lip and connects into the cheeks. The side silhouette remains behind the nose tip and falls beneath the lower face. The whole beard still fails the intended lock structure and perimeter: frontal and oblique views read as a broad fused lower curtain, with subdued breaks between groups and isolated sharp tips rather than the approved uneven succession of interlocking, tapered locks.",
+        "reference_comparable": true,
+        "projection_limits": "The approved painting governs identity and hair character; the turnaround supplies additional construction evidence. Lighting and rendering differences alone are not defects. The worn attachment crop cannot establish the hidden ear-to-sideburn relationship. No low-angle nose assessment is supported.",
+        "mismatches": [
+          {
+            "observation": "Across the lower beard, broad merged masses suppress the overlapping wave breaks seen in the approved portrait. The compact lower side lobes and several narrow projecting tips do not produce its naturally uneven, tapered perimeter.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The beard requires further separation and tapering of its lower locks despite the local cheek-growth pass. The previously open exposed-ear finding also remains: the inspection view does not match the approved ear's anatomical fold and lobe structure. No definite additional brow or visible nose defect is established by these views. The separately open low-angle nose issue remains outside this beard decision and is not resolved here.",
+      "views": [
+        "portrait",
+        "profile",
+        "junction",
+        "attachment"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "ears",
+          "observation": "Preserve the previously open ear finding. In the wrap-removed inspection, the pinna has a narrow, elongated lower contour and simplified inner folds compared with the approved ear's broader lobule and distinct internal branching folds. The worn crop conceals the ear, so it cannot demonstrate a correction or establish the covered attachment relationship.",
+          "views": [
+            "attachment"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a22d7f-db03-7140-ba51-a7303c180cc0",
+    "turn_id": "01a22d7f-db51-75b1-b793-63510283cd03",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22109,
+        "inputTokens": 19365,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2744,
+        "reasoningOutputTokens": 2037
+      },
+      "last": {
+        "totalTokens": 22109,
+        "inputTokens": 19365,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2744,
+        "reasoningOutputTokens": 2037
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

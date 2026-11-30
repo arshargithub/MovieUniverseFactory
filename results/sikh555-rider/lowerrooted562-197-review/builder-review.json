@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/lowerrooted562-197-review/sideburn.jpg",
+        "sha256": "7c0e3aaa240f17729ae8d3a3552b18f16e03a9615f11afe5bb55dd758066c048"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/lowerrooted562-197-review/mouth-and-growth.jpg",
+        "sha256": "fcaf741c923db89c0d20d268ddd2d62eee83439ed2e83a54fd38c4e814643985"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c197-lowerrooted562-dress/scene.blend",
+        "sha256": "5296ce87af414af761566dff8b24a35c933739cfc17c41a00006d87e0d86b608"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/lowerrooted562-197-review/portrait-in-reference-angle.jpg",
+        "sha256": "cf63f07f3d48b1f52a1a42e3a82ae98e62f1bbdce3ca188cd72901e3cb6d0d89"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/lowerrooted562-197-review/profile-and-neighbors.jpg",
+        "sha256": "5270b91bc06b6fdfee88067d0128c809fb53f71bce7ee87c9be07b7eaf576436"
+      }
+    },
+    "version": "beard unit, native 197"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Both lips are visible at the centre including in the three-quarter portrait. The lower chin and profile taper are stronger. Two broad horizontal ridges at the sides of the lower beard and sculpted streaks on the moustache survive beneath the fine hairs. Hold full beard.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 197,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

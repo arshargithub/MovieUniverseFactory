@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/lowerlocks562-189-review/sideburn.jpg",
+        "sha256": "c5e3738f162266d31cb9e5e48b8321f8e6a178a9f970f695b89f857132a01a3d"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/lowerlocks562-189-review/mouth-and-growth.jpg",
+        "sha256": "653a0afd4bf7ab0c30a60fd91b0d3669b091cee4c717d6700db662cdeff43639"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c189-lowerlocks562-dress/scene.blend",
+        "sha256": "93993b47e7ec74caeb849e078b97a33fc4f027f5808d471d77aeab9481cfce6a"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/lowerlocks562-189-review/portrait-in-reference-angle.jpg",
+        "sha256": "28f4343e08b0ca6802249d871d3e9e24e825890c1deee4b245335624caa0c2a3"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/lowerlocks562-189-review/profile-and-neighbors.jpg",
+        "sha256": "2e8af80ef99e9a8c700e615f4f2a9a7860cc4f79afc33da294cb3bcefb40cc72"
+      }
+    },
+    "version": "beard unit, native 189"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Lower locks are individually readable in both obliques. Reject the whole revision. The shortened dense hem exposes the cut underside of the head and long isolated filaments below it. A small spot of skin cuts through the new central growth. These are regressions. The matched mouth remains clearer.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 189,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

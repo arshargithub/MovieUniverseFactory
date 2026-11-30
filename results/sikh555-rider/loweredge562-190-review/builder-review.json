@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/loweredge562-190-review/sideburn.jpg",
+        "sha256": "49e13e12165e3019944bf5b235076eec8b9b5d0e594ea65062c6dbed857171eb"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/loweredge562-190-review/mouth-and-growth.jpg",
+        "sha256": "d93b89769cfafb9226da3ce7961bee0b17761e303c03ba64c8d146944dd6a561"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c190-loweredge562-dress/scene.blend",
+        "sha256": "76f72fc33ee7d4576791d5a9dafd2ea9766719b20495dee7a77f769cc92ccffc"
+      },
+      "portrait": {
+        "path": "results/sikh555-rider/loweredge562-190-review/portrait-in-reference-angle.jpg",
+        "sha256": "eb3c667563ae175781e2759ffac5b6c04be561c998f4b2185f9cc9a62af489c6"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/loweredge562-190-review/profile-and-neighbors.jpg",
+        "sha256": "f2770fec22a5f41cb29205ccd059f8641fab87a2c09180fe47daa941aff2cb1e"
+      }
+    },
+    "version": "beard unit, native 190"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The mouth shows both lips. The lower beard carries traceable wavy groups through the obliques and most of the old silhouette returns. Reject the bare break immediately beneath the central chin patch, the dense edge on the upper cheek, and the few repeated straight clumps at the lower boundary. Test continuity of the sublabial undercoat and real loose perimeter growth on the same actor.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 190,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

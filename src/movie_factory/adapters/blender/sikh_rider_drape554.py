@@ -15,7 +15,174 @@ def build(out,root,parent,control,h,phase):
     if control.script_diagnostics(bpy)['blocked_drivers']:raise ValueError('RIDER_DRIVER')
     head=bpy.data.objects['Sikh rider head'];beard=bpy.data.objects[hair.BASE];crown=bpy.data.objects[hair.CROWN]
     c27=root/'.runtime/factory-native/sikh552-rider-face-turban-c27-cascade-dress/scene.blend'
-    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c182-jawflow561-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c217-lowertraced562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'04023d2dc3057cfadf59f3b17f587fa14345ac18432949915156c76b3d08003a')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        attachment=sibling('sikh_beard_attach_fibres562').fit(bpy,root,h,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**attachment}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c216-lowerattachment562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'a1e27b61e41fb884cadd95b1e30681d96a713ca939ffa3853351e654c7bc9737')
+        info={'reference_beard':sibling('sikh_beard_owner561').mark(bpy)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c216-lowerattachment562-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'a1e27b61e41fb884cadd95b1e30681d96a713ca939ffa3853351e654c7bc9737')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        wisp=sibling('sikh_beard_stroke_fibres562').grow(bpy,head,root,h,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**wisp}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c215-lowerfreelocks562-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'f05c3f92545c7ad3a0deb021415730198b243b30ddc3d91235fb1f55990d4b31')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        back=sibling('sikh_beard_jaw_seam562').fit(bpy,root,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**back}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c214-lowerobliqueform562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'bc74ba3df2edba8d9e8a852e1036e4820dd8025125874e1cc83e7154026ccdf6')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        locks=sibling('sikh_beard_free_tips562').fit(bpy,head,root,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**locks}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c213-lowerportrait562-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'bb8870083084522aed9e942b2c1f61f1d7fa657f5f8e202006000032ac4c2907')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        shape=sibling('sikh_beard_oblique_form562').correct(bpy,head,root,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**shape}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c212-lowercheeks562-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'14975ec98330b39ba1f5bc62c5f6853d5bc605b3b67c9e01a0797cd5009c2422')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        oblique=sibling('sikh_beard_oblique562').fit(bpy,head,root,h,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**oblique}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c211-lowerpigmentedge562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'238761123df44e9b43bcf3a0f339e8dd4efac3069b4a398bc1572cdb7905c358')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        adjust=sibling('sikh_cheek_shoulders562')
+        geo=sibling('sikh_rider_beard555')
+        shape=adjust.fit(bpy,root,geo)
+        tips=adjust.tips(bpy,head,root,h,geo)
+        info={'reference_beard':{**prior,**shape,**tips}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c210-lowercoat562-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'58a655c805dfae1f04b11bda870c5839ff0adc46b0ce0be7763698921891a969')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        pigment=sibling('sikh_beard_dark_fibre562').fit(bpy,head,root,h)
+        info={'reference_beard':{**prior,**pigment}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c209-lowerseated562-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'6a9912c096de1db61a44018a9a33890b607ea998881cae13ba31ed742bc0c923')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        look=sibling('sikh_beard_body_colour562').fit(bpy,head,root,h)
+        info={'reference_beard':{**prior,**look}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c208-lowerfibres562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'c3c1743dce54fbc955c8be029de485a573cf40365210075f6b692ff83ae2111a')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        flow=sibling('sikh_beard_free_flow562').fit(bpy,head,root,h,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**flow}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c206-lowerlight562-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'39d1033cc18d9e2bba76d3268bef5e2bb7a185ee7204e419c0212f7652b634cd')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        new=sibling('sikh_beard_hanging562').groom(bpy,head,root,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**new}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c206-lowerlight562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'39d1033cc18d9e2bba76d3268bef5e2bb7a185ee7204e419c0212f7652b634cd')
+        info={'reference_beard':sibling('sikh_beard_owner561').mark(bpy)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c203-lowerdepth562-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'fe7cb8043cf95402a6f045f80d4d6342fe4784ab6cf857ef82b5fd4996847229')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        surface=sibling('sikh_distal_light562').apply(bpy,head,root)
+        info={'reference_beard':{**prior,**surface}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c203-lowerdepth562-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'fe7cb8043cf95402a6f045f80d4d6342fe4784ab6cf857ef82b5fd4996847229')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        coverage=sibling('sikh_end_coverage562').apply(bpy,head,root,h)
+        groups=sibling('sikh_locks_volume562').fit(bpy,head,root,h,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**coverage,**groups}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c203-lowerdepth562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'fe7cb8043cf95402a6f045f80d4d6342fe4784ab6cf857ef82b5fd4996847229')
+        info={'reference_beard':sibling('sikh_beard_owner561').mark(bpy)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c202-lowerterminalfit562-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'90f1539af974cefbe64c96157698ae8e5b63429b79c237395491bb7f776e9a23')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        fit=sibling('sikh_face_growth562').correct(bpy,head,root,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**fit}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c200-lowersections562-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'c6a96cf09637ccb30ad6bb00fe9066485e01f5d4007fc31f4fdc087626ae89e4')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        geom=sibling('sikh_rider_beard555')
+        fit=sibling('sikh_jaw_boundary562').fit(bpy,head,root,h,geom)
+        ends=sibling('sikh_terminal_fibres562').apply(bpy,head,root,h,geom)
+        info={'reference_beard':{**prior,**fit,**ends}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c199-lowerouter562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'689bc3b8fac0f98f6431227c037a56b184f4da5bcb7e9362738810f2690d68fd')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        coat=sibling('sikh_cross_section562').fit(bpy,head,root,h,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**coat}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c198-lowerenvelope562-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'414919314fc174bcb43ac1cffab832c29cfd5d31f429fb40176b4db73670d666')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        coat=sibling('sikh_outer_locks562').apply(bpy,head,root,h,sibling('sikh_rider_beard555'),sibling('sikh_coat_relief562'))
+        info={'reference_beard':{**prior,**coat}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c197-lowerrooted562-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'5296ce87af414af761566dff8b24a35c933739cfc17c41a00006d87e0d86b608')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        coat=sibling('sikh_coat_relief562').apply(bpy,head,root,h,sibling('sikh_rider_beard555'))
+        lips=sibling('sikh_lip_landmarks562').fit(bpy,head,root,h,sibling('sikh_rider_beard555'),sibling('sikh_jaw_inset561'),strength=.22)
+        info={'reference_beard':{**prior,**coat,**lips}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c196-lowerpigment562-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'b996350938e1ccd9ee6697ab06b26c11b97b52802f14b9ceb32e5c9e96f781ee')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        edges=sibling('sikh_cheek_edge562').fit(bpy,head,root,h,sibling('sikh_rider_beard555'),regrow=True)
+        lips=sibling('sikh_lip_landmarks562').fit(bpy,head,root,h,sibling('sikh_rider_beard555'),sibling('sikh_jaw_inset561'),strength=.28)
+        wings=sibling('sikh_wing_groups562').grow(bpy,head,root,h)
+        hem=sibling('sikh_hem_landmarks562').fit(bpy,root,h,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**edges,**lips,**wings,**hem}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c193-lowerfeather562-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'77a63f3b0b98b44d6dbc2454b77e425d33159a6945e4839be721c00d3b4155fa')
+        visible=[o for o in bpy.context.scene.objects if o.name.startswith('Moustache |') and not o.hide_render]
+        if len(visible)!=2:raise ValueError('Expected the two reference-traced moustache layers')
+        for ob in visible:ob.hide_render=True;ob.hide_viewport=True
+        info={'reference_beard':{'mouth_control562':[o.name for o in visible],'diagnostic_only':True}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c193-lowerfeather562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'77a63f3b0b98b44d6dbc2454b77e425d33159a6945e4839be721c00d3b4155fa')
+        info={'reference_beard':sibling('sikh_lip_landmarks562').fit(bpy,head,root,h,sibling('sikh_rider_beard555'),sibling('sikh_jaw_inset561'))}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c193-lowerfeather562-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'77a63f3b0b98b44d6dbc2454b77e425d33159a6945e4839be721c00d3b4155fa')
+        lips=sibling('sikh_lip_landmarks562').fit(bpy,head,root,h,sibling('sikh_rider_beard555'),sibling('sikh_jaw_inset561'),strength=.46)
+        coat=sibling('sikh_beard_reflectance562').apply(bpy,head,root,h)
+        info={'reference_beard':{**lips,**coat}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c191-lowerfringe562-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'9532a3ddcd5c24221cb3fa09fa2181e341d038c03861546cc86588d955ae6b49')
+        geo=sibling('sikh_rider_beard555')
+        volume=sibling('sikh_beard_finish562').fit(bpy,root,h,geo)
+        wings=sibling('sikh_swept_moustache562').build(bpy,head,root,h,geo)
+        info={'reference_beard':{**volume,**wings}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c191-lowerfringe562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'9532a3ddcd5c24221cb3fa09fa2181e341d038c03861546cc86588d955ae6b49')
+        geo=sibling('sikh_rider_beard555')
+        volume=sibling('sikh_beard_finish562').fit(bpy,root,h,geo,soft_relief=True)
+        wings=sibling('sikh_swept_moustache562').build(bpy,head,root,h,geo,feather=True)
+        info={'reference_beard':{**volume,**wings}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c188-mouthseated562-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'60c826aaa98b2080cf8a5e7eb27b7704d9888993de8578cc13d4b02df1a80a61')
+        info={'reference_beard':sibling('sikh_lower_groom562').build(bpy,head,root,h,sibling('sikh_rider_beard555'))}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c188-mouthseated562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'60c826aaa98b2080cf8a5e7eb27b7704d9888993de8578cc13d4b02df1a80a61')
+        geo=sibling('sikh_rider_beard555')
+        coat=sibling('sikh_lower_groom562').build(bpy,head,root,h,geo,retain_hem=True)
+        transition=sibling('sikh_cheek_edge562').fit(bpy,head,root,h,geo)
+        lips=sibling('sikh_mouth_window562').fit(bpy,head,root,h,geo,depth_factor=.27,wings_only=True)
+        info={'reference_beard':{**coat,**transition,**lips}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c188-mouthseated562-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'60c826aaa98b2080cf8a5e7eb27b7704d9888993de8578cc13d4b02df1a80a61')
+        geo=sibling('sikh_rider_beard555')
+        coat=sibling('sikh_lower_groom562').build(bpy,head,root,h,geo,retain_hem=True,protect_chin=True)
+        transition=sibling('sikh_cheek_edge562').fit(bpy,head,root,h,geo)
+        lips=sibling('sikh_mouth_window562').fit(bpy,head,root,h,geo,depth_factor=.40,wings_only=True,sweep=True)
+        fringe=sibling('sikh_beard_fringe562').grow(bpy,head,geo)
+        info={'reference_beard':{**coat,**transition,**lips,**fringe}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c186-neighboring562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'cc8bdca3f03725b86c6431cd9e62408380b76c4434b2bb22323d294151992219')
+        info={'reference_beard':sibling('sikh_mouth_window562').fit(bpy,head,root,h,sibling('sikh_rider_beard555'))}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c186-neighboring562-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'cc8bdca3f03725b86c6431cd9e62408380b76c4434b2bb22323d294151992219')
+        info={'reference_beard':sibling('sikh_mouth_window562').fit(bpy,head,root,h,sibling('sikh_rider_beard555'),depth_factor=.30,opening=.65)}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c185-jawrelief561-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'ef7a894c855a85d1260aea6a81860fc2bcff548c412f789d949bd8fe5b276205')
+        info={'reference_beard':sibling('sikh_neighbor_groom562').build(bpy,head,root,h,sibling('sikh_rider_beard555'))}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c182-jawflow561-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
         h.checked(parent,'3b6ed370fda8ac6b47975b02a7fe3616303850c0b20e7b06eb9e013ecb757337')
         info={'reference_beard':sibling('sikh_lock_relief561').reshape(bpy,root,h,sibling('sikh_rider_beard555'))}
     elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c182-jawflow561-dress/scene.blend').resolve() and phase=='groom_surface_flow':
