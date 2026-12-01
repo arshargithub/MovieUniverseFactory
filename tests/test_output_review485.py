@@ -504,10 +504,13 @@ def test_escalation_local_copy_cannot_escape_neutral_directory(case):
 def test_design_reference_requires_whole_form_and_missing_cell_fails(case):
     packet = case['packet']
     packet['references'][0]['whole_form_authority'] = True
+    packet['references'][0]['whole_form_cells'] = ['grasp:overall']
+    case['state']['brief']['output_review485'] = {'whole_form_cells': ['grasp:overall']}
     case['state']['brief']['production_contract397']['criteria'][0]['cells'].append('overall')
     packet = o.packet_from_state(case['state'], packet['candidate'], packet['domain'], packet['builder'],
                                  packet['views'], packet['references'])
-    packet['views'][0]['cells'].append('grasp:overall')
+    for view in packet['views']:
+        view['cells'].append('grasp:overall')
     case['packet'] = packet
     prompt, images = o.model_input(packet)
     assert 'whole designed form first' in prompt['instructions']
@@ -515,3 +518,21 @@ def test_design_reference_requires_whole_form_and_missing_cell_fails(case):
     assert len(images) == 3
     with pytest.raises(ValueError, match='CELL_COVERAGE'):
         observed(case)
+
+
+@pytest.mark.parametrize('missing,reason', [('authority', 'WHOLE_FORM_REFERENCE_REQUIRED'),
+                                           ('cells', 'WHOLE_FORM_CRITICAL_CELLS'),
+                                           ('angle', 'WHOLE_FORM_VIEWS')])
+def test_design_critic_needs_planned_form_evidence_before_dispatch(case, missing, reason):
+    packet = case['packet']
+    case['state']['brief']['output_review485'] = {'whole_form_cells': ['grasp:plant']}
+    ref = packet['references'][0]
+    ref.update(whole_form_authority=True, whole_form_cells=['grasp:plant'])
+    if missing == 'authority':
+        del ref['whole_form_authority']
+    elif missing == 'cells':
+        del ref['whole_form_cells']
+    else:
+        packet['views'] = packet['views'][:1]
+    with pytest.raises(ValueError, match=reason):
+        o.prepare(case['c'], packet, 'missing-' + missing)

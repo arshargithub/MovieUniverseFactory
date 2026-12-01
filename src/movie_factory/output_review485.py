@@ -134,6 +134,25 @@ def _fresh_packet(root, packet):
         rc.binding(root, binding)
 
 
+def _check_form_evidence(packet, brief):
+    """Bind design-form judgments to planned critical cells and supplied views."""
+    criteria = {c['id'] for c in packet['criteria']}
+    critical = {c['id'] + ':' + cell for c in packet['criteria'] if c['critical'] for cell in c['cells']}
+    planned = {cell for cell in brief.get('output_review485', {}).get('whole_form_cells', [])
+               if cell.split(':', 1)[0] in criteria}
+    declared = set()
+    for ref in packet['references']:
+        if ref.get('whole_form_authority'):
+            ids = ref.get('whole_form_cells', [])
+            need(isinstance(ids, list) and ids and set(ids) <= critical, 'WHOLE_FORM_CRITICAL_CELLS')
+            declared.update(ids)
+    need(planned <= declared, 'WHOLE_FORM_REFERENCE_REQUIRED')
+    if declared:
+        observed = {cell for view in packet['views'] for cell in view['cells']}
+        roles = {v['role'] for v in packet['views'] if set(v['cells']) & declared}
+        need(declared <= observed and {'intended', 'revealing'} <= roles, 'WHOLE_FORM_VIEWS')
+
+
 def prepare(controller, packet, event_id):
     """Register a frozen reviewer packet. No builder application/success prose."""
     _fresh_packet(controller.root, packet)
@@ -142,6 +161,7 @@ def prepare(controller, packet, event_id):
         need(policy(controller.root, con), 'NOT_ADOPTED')
         if packet['purpose'] == 'production':
             state = controller._state(con, packet['task'])
+            _check_form_evidence(packet, state['brief'])
             from . import quality_readiness511 as quality
             quality.contract(controller.root, state['brief'], required=bool(quality.policy(controller.root, con)))
             from . import qualification517
@@ -215,6 +235,8 @@ def model_input(packet):
             'Then judge local defects separately. A resolved contact edge or texture detail cannot clear a different overall form. '
             'Distinguish an original view from mirrored or derived guides. When the supplied comparisons cannot show a required '
             'relationship, mark that cell NOT_RUN. Report each declared cell independently.')
+    if any(r.get('whole_form_cells') for r in packet['references']):
+        prompt['instructions'] += ' For each view report visible_cells using only IDs assigned to that specific view.'
     if 'outcome_scope517' in packet:
         prompt['outcome_scope517'] = packet['outcome_scope517']
         prompt['instructions'] += (' Also inspect the complete visible affected regions against the original intent, including defects absent from the named cells. '
