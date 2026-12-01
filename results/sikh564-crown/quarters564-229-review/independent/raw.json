@@ -1,0 +1,127 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The forehead contact and viewer-right indigo courses are visible."
+      },
+      {
+        "id": "angles",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal and oblique views expose the crown footprint and brow contact."
+      },
+      {
+        "id": "rear",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The reverse shows wrap continuity; the reveal panel exposes the face, while the covered panel obscures the nose and portions of the cheeks."
+      },
+      {
+        "id": "upper_right",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The close comparison exposes the upper-right courses but only a corner of the ochre band."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "PASS",
+        "observation": "The ochre undercloth meets the forehead with a narrow contact edge and no visible projecting dark shelf. Viewer-right indigo folds remain continuous across the frontal, oblique and detail views, without a vertical streak or isolated ochre patch. The reverse supports wrap continuity.",
+        "reference_comparable": true,
+        "projection_limits": "The original provides a three-quarter comparison; the turnaround supports frontal structure and reverse continuity. Lighting and surface treatment differ, and the detail crop alone cannot establish the complete brow contact.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "PASS",
+      "observation": "The exposed brow, cheeks, ears and nose retain coherent anatomy and their relationship to the close-fitting crown. No additional affected-region defect is evident. Facial regions obscured in the covered panel are assessable in the reveal and angle views.",
+      "views": [
+        "front",
+        "angles",
+        "rear",
+        "upper_right"
+      ],
+      "unlisted_findings": []
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a22ff1-d43b-7043-b524-f29f68bdb824",
+    "turn_id": "01a22ff1-d4b6-7110-9bc2-f750e9598572",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 17671,
+        "inputTokens": 16817,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 854,
+        "reasoningOutputTokens": 439
+      },
+      "last": {
+        "totalTokens": 17671,
+        "inputTokens": 16817,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 854,
+        "reasoningOutputTokens": 439
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

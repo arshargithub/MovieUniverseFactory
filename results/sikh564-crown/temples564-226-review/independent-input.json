@@ -1,0 +1,82 @@
+{
+  "domain": "A close-fitting crown on the existing rider: the ochre forehead undercloth meets the skin without a dark projecting shelf, and viewer-right indigo courses remain continuous with no vertical streak or stray ochre island.",
+  "candidate": {
+    "version": "Crown C226",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c226-temples564-dress/scene.blend",
+        "sha256": "22de71f6b11087e3d4716aaee0175f88e1c3552f57e3cd0eeab6ac253a904c8c"
+      },
+      "front": {
+        "path": "results/sikh564-crown/temples564-226-review/front.png",
+        "sha256": "1f94ff4377c4d0eecfd8e5ff3e9baf86ab5fa73b1c117bbb8eca365f3b3548dd"
+      },
+      "angles": {
+        "path": "results/sikh564-crown/temples564-226-review/angles.jpg",
+        "sha256": "dbb18f5f357fde6508ba963a3eb2efa7a8995f548737e2b1b77b9c79f69d5ef8"
+      },
+      "rear": {
+        "path": "results/sikh564-crown/temples564-226-review/wearing.jpg",
+        "sha256": "b1e6ab4b40c8368dba866878a7a0387017e18279c6df8539d98a3fa69b669005"
+      }
+    }
+  },
+  "criteria": [
+    "two_view_fit"
+  ],
+  "views": [
+    {
+      "id": "front",
+      "image": {
+        "path": "results/sikh564-crown/temples564-226-review/front.png",
+        "sha256": "1f94ff4377c4d0eecfd8e5ff3e9baf86ab5fa73b1c117bbb8eca365f3b3548dd"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:source"
+      ]
+    },
+    {
+      "id": "angles",
+      "image": {
+        "path": "results/sikh564-crown/temples564-226-review/angles.jpg",
+        "sha256": "dbb18f5f357fde6508ba963a3eb2efa7a8995f548737e2b1b77b9c79f69d5ef8"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source"
+      ]
+    },
+    {
+      "id": "rear",
+      "image": {
+        "path": "results/sikh564-crown/temples564-226-review/wearing.jpg",
+        "sha256": "b1e6ab4b40c8368dba866878a7a0387017e18279c6df8539d98a3fa69b669005"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "original",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "role": "Governing portrait for the identity and folded indigo crown.",
+      "limits": "Painted three-quarter angle."
+    },
+    {
+      "id": "turnaround",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/actor-turnaround.png",
+        "sha256": "25a701433545747bbdd94ba4a11baba99ce936eef9b60a6a404984ac0561db6a"
+      },
+      "role": "Inspect the frontal upper-right courses, footprint and ochre band. Use the reverse for continuity.",
+      "limits": "Construction study. Compare structure and shadow rather than exact lighting."
+    }
+  ]
+}

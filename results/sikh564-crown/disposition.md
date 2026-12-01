@@ -1,0 +1,7 @@
+# Recurring Sikh rider crown, C229
+
+The builder and independent critic cleared the static crown on the same saved native. C225 improved the physical brow contact but left broad side pockets. C226 seated the sides, and the critic rejected a remaining dark stripe across the upper viewer-right winding. C227 exposed a source-masking error in the newly registered cloth. C228 corrected the frontal image, while internal inspection detected projection compression in the opposite quarter. C229 restricts the frontal source to the front-facing upper courses and returns to the original side reference before the cloth turns away.
+
+Independent observation: The ochre undercloth meets the forehead with a narrow contact edge and no visible projecting dark shelf. Viewer-right indigo folds remain continuous across the frontal, oblique and detail views, without a vertical streak or isolated ochre patch. The reverse supports wrap continuity.
+
+The three matched pairs use the same native revision. The opposite portrait uses a mirrored concept as a directional comparison. All six native renders share one scene hash. The head geometry is preserved. The original C222 and each intermediate have been retained. Scope is the static crown; the shoulder drape, covered configuration and previously open head issues retain their separate dispositions. Ordinary self-shadow between the diagonal laps is intentional. The next wardrobe proof is the same loose cotton reaching the shoulder and covering the lower face without stretching.

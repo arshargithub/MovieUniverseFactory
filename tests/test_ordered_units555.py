@@ -43,3 +43,38 @@ def test_static_review_cannot_replace_motion_or_bypass_outstanding_units(tmp_pat
         ordered.validate_static_queue(tmp_path,con,state,queue)
     with pytest.raises(ValueError,match='STATIC_PENDING_ONLY'):
         ordered.validate_static_queue(tmp_path,con,state,dict(queue,director_approved=True))
+
+
+def test_prepending_a_new_unit_preserves_the_original_order_and_any_clearances(tmp_path):
+    from contextlib import nullcontext
+    from types import SimpleNamespace
+
+    def bind(name, content):
+        path = tmp_path / name
+        path.write_text(json.dumps(content))
+        return {'path': name, 'sha256': pk.file_hash(path)}
+
+    db = sqlite3.connect(':memory:')
+    db.row_factory = sqlite3.Row
+    ledger.install(db)
+    controller = SimpleNamespace(root=tmp_path, transaction=lambda: nullcontext(db))
+    authority = bind('old.json', 'Repair the groom')
+    current = bind('new.json', 'Seat the turban on the same actor')
+    reference = bind('reference.json', 'approved design')
+    def unit(name):
+        return dict(name=name, target=name, edit_recipes=[name], references=[reference])
+    base = dict(task='actor', authority=authority, units=[unit('beard'), unit('drape')])
+    prior = bind('package0.json', base)
+    ordered.register(controller, 'actor', prior, 'initial')
+    expanded = dict(base, authority=current, previous=prior, units=[unit('crown'), *base['units']])
+    new = bind('package1.json', expanded)
+    with pytest.raises(ValueError, match='PACKAGE_ALREADY_REGISTERED'):
+        ordered.register(controller, 'actor', new, 'overwriting')
+    swapped = bind('wrong.json', dict(expanded, units=[unit('crown'), *reversed(base['units'])]))
+    with pytest.raises(ValueError, match='PRESERVE_OPEN_PACKAGE'):
+        ordered.register(controller, 'actor', swapped, 'swap', prepend_to=prior)
+    ordered.register(controller, 'actor', new, 'prepend', prepend_to=prior)
+    ledger.append(db, 'cleared', 'ordered555_clear', dict(definition=new, unit='crown'))
+    later = bind('third.json', dict(expanded, previous=new, units=[unit('nose'), *expanded['units']]))
+    with pytest.raises(ValueError, match='PRESERVE_OPEN_PACKAGE'):
+        ordered.register(controller, 'actor', later, 'would-discard-clearance', prepend_to=new)

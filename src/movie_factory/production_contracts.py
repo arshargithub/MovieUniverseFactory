@@ -328,8 +328,12 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
     elif 'mounted_horse_cache376' in kinds:
         need(op['class'] == 'cache' and 'pose_form' in op['requires'], 'ACTUAL_CACHE_REQUIRES_POSE_PROOF')
     elif kinds in ({'sikh_rider_dressed_head'},{'sikh_rider_surface_loft'}):
+        unit_id = state['brief']['work_unit']['id']
+        crown_fit = (unit_id == 'crown_fit_and_winding' and kinds == {'sikh_rider_surface_loft'}
+                     and recipe['edits'][0].get('phase') == 'smooth_groom_and_wrap'
+                     and state['brief'].get('micro_unit555', {}).get('unit') == 'crown')
         need(state['task'] == 'sikh552-rider-face-turban' and op['class']=='target'
-             and not op['requires'] and op['produces']==['transport'] and state['brief']['work_unit']['id']=='rider_dressed_proof',
+             and not op['requires'] and op['produces']==['transport'] and (unit_id == 'rider_dressed_proof' or crown_fit),
              'SIKH_RIDER_DRESS_DIAGNOSTIC_ONLY')
     elif kinds == {'sikh_rider_facebuilder_fit'}:
         need(state['task'] == 'sikh552-rider-face-turban' and op['class'] == 'target'

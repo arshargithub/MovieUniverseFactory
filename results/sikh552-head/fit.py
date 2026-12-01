@@ -104,7 +104,7 @@ def make():
           evidence_status="hypothesis",discriminating_test=EARLY),resource_scope="One local Blender worker. No provider spending.",replan_triggers=FAIL))
     return stages
 
-def admit():
+def admit(event_namespace="fit"):
     stages=make()
     b=stages["STRATEGIZING"]["brief"]
     state=c.state(TASK)
@@ -128,7 +128,7 @@ def admit():
         state=c.state(TASK)
         if state["planning_step"]!=name: continue
         p=c.packet(TASK)
-        c.submit(TASK,p["actor"],p["ticket"],dict(artifact=stages[name],outcome="complete",input_digest=p["planning_input_digest"]),TASK+f"-fit-{state['cycle']}-r{state.get('technical_recoveries',0)}-"+name)
+        c.submit(TASK,p["actor"],p["ticket"],dict(artifact=stages[name],outcome="complete",input_digest=p["planning_input_digest"]),TASK+f"-{event_namespace}-{state['cycle']}-r{state.get('technical_recoveries',0)}-"+name)
     if c.state(TASK)["planning_step"]=="CHALLENGING":
         p=c.packet(TASK)
         notes=dict(grounding=(WHY,"direction"),expert_coverage=(GUIDANCE,"learnings"),film_alignment=(INTENT,"film_language"),
@@ -140,7 +140,7 @@ def admit():
           checks={NEED:dict(status="PASS",observation=GUIDANCE,counterexample=PROBE,evidence=BINDINGS)}),
           unit_scope_challenge=dict(unit_digest=pk.digest(b["work_unit"]),counterexample=PROBE,checks={k:dict(status="PASS",observation=t,evidence=BINDINGS) for k,t in
             dict(independent_outcome=TARGET,coupled_context=GUIDANCE,positive_target=TARGET,causal_test=EARLY,interfaces=NEXT).items()}))
-        c.submit(TASK,p["actor"],p["ticket"],v,TASK+f"-fit-challenge-{p['planning_input_digest'][:12]}")
+        c.submit(TASK,p["actor"],p["ticket"],v,TASK+f"-{event_namespace}-challenge-{p['planning_input_digest'][:12]}")
     print(c.state(TASK)["stage"],flush=True)
 
 def dispatch():

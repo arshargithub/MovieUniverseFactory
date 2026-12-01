@@ -9,6 +9,17 @@ def build(out,root,parent,control,h):
     import bpy,numpy as np
     from mathutils import Vector
     from mathutils.bvhtree import BVHTree
+    crown_sources = {"sikh552-rider-face-turban-c222-liplocks563-dress":"sikh_rider_crown564.py",
+                     "sikh552-rider-face-turban-c225-seat564-dress":"sikh_rider_temples564.py",
+                     "sikh552-rider-face-turban-c226-temples564-dress":"sikh_rider_winding564.py",
+                     "sikh552-rider-face-turban-c227-winding564-dress":"sikh_rider_winding564.py",
+                     "sikh552-rider-face-turban-c228-cotton564-dress":"sikh_rider_winding564.py"}
+    if parent.name == "scene.blend" and parent.parent.name in crown_sources:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("rider_crown_seat", Path(__file__).with_name(crown_sources[parent.parent.name]))
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        return module.build(out,root,parent,control,h)
     if parent!=(root/SOURCE).resolve(strict=True):raise ValueError("RIDER_FINISH_SOURCE")
     h.checked(parent,SHA)
     guides=root/".runtime/art-direction/sikh552-head/guides"

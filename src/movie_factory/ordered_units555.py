@@ -7,7 +7,7 @@ def require(value, code):
         raise ValueError('ORDERED555_'+code)
 
 
-def register(controller, task, definition, event_id):
+def register(controller, task, definition, event_id, *, prepend_to=None):
     rc.binding(controller.root,definition)
     data=pk.read_json(controller.root,definition['path'])
     rc.binding(controller.root,data['authority'])
@@ -19,7 +19,14 @@ def register(controller, task, definition, event_id):
         for ref in u['references']:rc.binding(controller.root,ref)
     with controller.transaction() as con:
         existing=[e for e in eyes.events(con) if e['kind']=='ordered555_plan' and e['data']['task']==task]
-        require(not existing or existing[-1]['data']['definition']==definition,'PACKAGE_ALREADY_REGISTERED')
+        current = existing[-1]['data']['definition'] if existing else None
+        if prepend_to is not None and current != definition:
+            require(current == prepend_to and current is not None, 'STALE_PREDECESSOR')
+            _, prior, clears = chain(controller.root, con, {'task': task})
+            require(not clears and data['units'][1:] == prior['units'], 'PRESERVE_OPEN_PACKAGE')
+            require(data.get('previous') == current and data['authority'] != prior['authority'], 'NEW_DIRECTION_REQUIRED')
+        else:
+            require(current is None or current == definition,'PACKAGE_ALREADY_REGISTERED')
         eyes.append(con,event_id,'ordered555_plan',dict(task=task,definition=definition))
 
 
