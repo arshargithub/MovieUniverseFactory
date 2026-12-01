@@ -1,0 +1,218 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Complete frontal crown, temple outlines, diagonal winding and forehead interface are visible beside the frontal reference."
+      },
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The original portrait and candidate expose the directional folds, rear contour, temple fit and forehead interface."
+      },
+      {
+        "id": "opposite",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The opposite quarter is visible. Its adjacent portrait guide is mirrored and supplies no independent opposite-side anatomy."
+      },
+      {
+        "id": "surface_details",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Crops reveal the crest terminations, viewer-left diagonal and undercloth edge; full frontal images retain overall context."
+      },
+      {
+        "id": "wearing",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Candidate frontal, quarter, true-side and rear views permit assessment beyond the portrait guides."
+      },
+      {
+        "id": "outline",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The frontal comparison shows close outer-contour agreement while retaining visible differences within the winding."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The substantial frontal crown and overall outline are close to the frontal target, but the winding does not fully match. The viewer-left diagonal contains a transverse kink, and the gathered upper-right turns merge into broader, blunter ends.",
+        "reference_comparable": true,
+        "projection_limits": "The outline overlay establishes frontal silhouette agreement only; surface_details is necessary to assess the internal crease and turn terminations.",
+        "mismatches": [
+          {
+            "observation": "A transverse indentation interrupts the viewer-left diagonal across the cloth surface, even where the outer contour follows the reference.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The upper-right gathered turns have broad, blended terminations instead of the reference's distinct slender tips.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The main diagonal direction is retained, but the candidate's upper-rear contour bulges outward and then steps inward toward the lower rear. The original portrait has a more continuous rear slope and fuller lower-rear transition.",
+        "reference_comparable": true,
+        "projection_limits": "The selected frontal crown height is preserved as an approved exclusion. This finding concerns rear contour and volume distribution independently of crest height; the wearing board supplies additional side and rear evidence.",
+        "mismatches": [
+          {
+            "observation": "The abrupt upper-rear bulge and inward step disrupt the original portrait's continuous sloping rear form.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The opposite quarter and actual true side show crowded, irregular upper-rear ridges and a more abruptly tucked lower wrap than the actual turnaround reference's broad, continuous overlapping folds.",
+        "reference_comparable": true,
+        "projection_limits": "The mirrored portrait is a derived directional guide only. Independent side and rear comparisons use the actual reference turnaround and candidate views on the wearing board.",
+        "mismatches": [
+          {
+            "observation": "The upper-rear folds bunch into irregular ridges, while the lower-rear contour tucks inward abruptly rather than maintaining the reference's continuous layered volume.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "FAIL",
+        "observation": "The triangular undercloth is seated against the forehead without an evident open gap. Its lower border, however, forms a pronounced rounded lip compared with the reference's thin, flatter folded edge.",
+        "reference_comparable": true,
+        "projection_limits": "The frontal detail comparison supports the visible edge assessment; hidden contact beneath the cloth cannot be established from these images.",
+        "mismatches": [
+          {
+            "observation": "The thick rolled lower undercloth edge changes the cloth relief at the forehead interface.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "Close frontal silhouette agreement does not resolve the interrupted diagonal, blunt gathered ends, altered rear slope or heavy forehead border. The rear view also exposes a separate mismatch in the arrangement of the wrap.",
+      "views": [
+        "front",
+        "portrait",
+        "opposite",
+        "surface_details",
+        "wearing",
+        "outline"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "rear wrap and free end",
+          "observation": "Above the broad lower crossing, the candidate rear wrap gathers into a tight central pocket with crowded short folds. The actual rear reference has a more open, elongated arrangement of overlapping turns. The hanging free end is visible in the candidate and is supported by the original portrait's design.",
+          "views": [
+            "wearing",
+            "portrait"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a233b8-3637-78f3-ad45-322bbf4f304f",
+    "turn_id": "01a233b8-36b2-74e3-a081-904fc22f3153",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22810,
+        "inputTokens": 20124,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2686,
+        "reasoningOutputTokens": 1552
+      },
+      "last": {
+        "totalTokens": 22810,
+        "inputTokens": 20124,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2686,
+        "reasoningOutputTokens": 1552
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

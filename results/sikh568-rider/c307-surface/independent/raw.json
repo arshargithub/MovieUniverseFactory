@@ -1,0 +1,222 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "The complete frontal winding, temple edges and forehead interface are visible beside the frontal reference."
+      },
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The native hero quarter shows the crown, rear contour, temple fit and forehead contact beside the original portrait."
+      },
+      {
+        "id": "opposite",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The opposite quarter exposes the other temple and directional folds. Its adjacent portrait guide is mirrored and cannot independently establish opposite-side anatomy."
+      },
+      {
+        "id": "surface_details",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "The crest terminations, viewer-left diagonal and undercloth contact are visible in crops and the accompanying complete frontal view."
+      },
+      {
+        "id": "wearing",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Candidate true-side, rear and quarter views provide additional evidence of crown depth, rear wrapping and temple coverage."
+      },
+      {
+        "id": "outline",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The frontal silhouette is visible alongside the reference. The overlay supports contour comparison but does not establish matching surface relief."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The substantial frontal crown and overall winding direction are close to the target. However, the upper-right turn ends gather into broad, blunt raised lobes, and the viewer-left diagonal contains a conspicuous branching transverse crease absent from the reference's continuous sweep. The close outer contour does not resolve these surface-form differences.",
+        "reference_comparable": true,
+        "projection_limits": "Frontal evidence establishes silhouette and visible relief; rear construction requires the wearing views. Texture and illumination differences are excluded from the finding.",
+        "mismatches": [
+          {
+            "observation": "The gathered upper-right terminations are thick and blunt compared with the reference's slender folded ends.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "A branching indentation interrupts the in-plane viewer-left diagonal; the reference carries the longitudinal folds continuously through this region.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The candidate preserves the sweeping hero-side folds, but its rear contour rounds into a compact, tucked lower wrap. The original portrait carries the sloping cloth mass farther behind the temple. The actual side view also shows reduced rearward fullness and a more abruptly gathered lower-rear termination relative to the turnaround reference.",
+        "reference_comparable": true,
+        "projection_limits": "The agreed frontal crown height is preserved as a scoped exclusion. Rear slope and fullness are assessed separately, using the original portrait and genuine side and rear references; painted lighting is not a geometry requirement.",
+        "mismatches": [
+          {
+            "observation": "The back slope and rearward cloth mass are too compact, with an abrupt lower-rear tuck replacing the reference's fuller descending envelope.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The opposite quarter retains the intended descending fold direction, but its lower temple-to-rear transition gathers into a short, bulky termination. The actual true-side view confirms that this is a form difference from the broader, continuous descending wrap in the turnaround reference.",
+        "reference_comparable": true,
+        "projection_limits": "The mirrored portrait supplies directional context only. The actual side turnaround governs the visible side construction; hidden opposite-quarter relationships are not inferred from the mirror.",
+        "mismatches": [
+          {
+            "observation": "The lower side wrapping compresses into a blunt rear lobe instead of continuing through the reference's fuller temple-to-nape sweep.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "The tan undercloth remains visible inside the frontal opening and meets the forehead continuously. The frontal, quarter and detail views show no evident floating edge or open separation at the visible cloth-to-skin interface.",
+        "reference_comparable": true,
+        "projection_limits": "This assessment covers visible forehead contact. Differences in skin rendering and studio illumination do not establish contact defects.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The frontal envelope is close, but the interrupted diagonal, bulky upper-right ends and compact side-to-rear wrapping remain required-form mismatches. Visible forehead contact is satisfactory.",
+      "views": [
+        "front",
+        "portrait",
+        "opposite",
+        "surface_details",
+        "wearing",
+        "outline"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "both temple outlines",
+          "observation": "The viewer-left lower frontal corner ends in a broader, rounded cloth pad than the reference's narrower descending tip, affecting the complete frontal temple silhouette.",
+          "views": [
+            "front",
+            "surface_details",
+            "outline"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "rear wrap and free end",
+          "observation": "The hanging free end has a stiff, sharply faceted appearance compared with the original portrait's looser folded cloth.",
+          "views": [
+            "portrait",
+            "wearing"
+          ],
+          "severity": "optional"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a233d4-bb05-79d1-8901-d944fa5fae00",
+    "turn_id": "01a233d4-bb76-74e1-8545-8e1df54d1508",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 24241,
+        "inputTokens": 20108,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 4133,
+        "reasoningOutputTokens": 2934
+      },
+      "last": {
+        "totalTokens": 24241,
+        "inputTokens": 20108,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 4133,
+        "reasoningOutputTokens": 2934
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

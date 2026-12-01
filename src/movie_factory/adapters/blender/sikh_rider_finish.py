@@ -9,7 +9,13 @@ def build(out,root,parent,control,h):
     import bpy,numpy as np
     from mathutils import Vector
     from mathutils.bvhtree import BVHTree
-    crown_sources = {"sikh552-rider-face-turban-c272-volume567-dress":"sikh_rider_seat567.py",
+    crown_sources = {"sikh552-rider-face-turban-c308-sidehem568-dress":"sikh_rider_skinseat568.py",
+        "sikh552-rider-face-turban-c307-meridians568-dress":"sikh_rider_sidehem568.py",
+        "sikh552-rider-face-turban-c306-hemfacing568-dress":"sikh_rider_meridians568.py",
+        "sikh552-rider-face-turban-c305-lapcontrol568-dress":"sikh_rider_facing568.py",
+        "sikh552-rider-face-turban-c304-sewnturn568-dress":"sikh_rider_wrapowner568.py",
+        "sikh552-rider-face-turban-c299-twirlreliefbasegatherfringelocksgrainarcbendround567-dress":"sikh_rider_frontal568.py",
+        "sikh552-rider-face-turban-c272-volume567-dress":"sikh_rider_seat567.py",
         "sikh552-rider-face-turban-c271-peak567-dress":"sikh_rider_volume567.py",
         "sikh552-rider-face-turban-c270-crestfall567-dress":"sikh_rider_peak567.py",
                      "sikh552-rider-face-turban-c269-visible567-dress":"sikh_rider_crestfall567.py",

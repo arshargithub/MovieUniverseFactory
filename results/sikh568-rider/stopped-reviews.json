@@ -1,0 +1,34 @@
+{
+  "task": "sikh552-rider-face-turban",
+  "cycle": 309,
+  "candidate": {
+    "native": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c309-skinseat568-dress/scene.blend",
+      "sha256": "0f2ea93ffaec388b1492b61c68cd8abf4633504b8fba9c20f9cd99ab928bea28"
+    }
+  },
+  "independent_critic_request": "r485-e2651c243dc47c73a44f6802",
+  "internal": {
+    "status": "FAIL",
+    "report": {
+      "path": "results/sikh568-rider/c309-surface/builder-review.json",
+      "sha256": "a2c7c6b86ab550fadcbe663792dc8f46aa6a5f7064551e47e5f0cb4b691f908f"
+    },
+    "observation": "The left temple facing ends in a broad dark pad. The opposite ear edge has short, sharp tabs. The retained studio groom and forehead interface can be inspected independently."
+  },
+  "independent": {
+    "status": "FAIL",
+    "response": {
+      "path": "results/sikh568-rider/c309-surface/independent/raw.json",
+      "sha256": "adbcc2841f034a2904587dd5e4a45f428b07c3c1a9f3df21edf10cad6af3099a"
+    },
+    "verdicts": {
+      "two_view_fit:source": "FAIL",
+      "two_view_fit:portrait_form": "FAIL",
+      "two_view_fit:opposite_form": "FAIL",
+      "two_view_fit:brow": "FAIL"
+    },
+    "scope": "Static frontal, side, rear and quarter images of the exact C309 crown.",
+    "observation": "Close frontal outline agreement does not resolve the interrupted diagonal, softened turn ends, temple-fit differences or posterior crown mismatch. Rear-wrap and free-end differences also remain visible within the affected regions."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh568-rider/c301-surface/front.jpg",
+        "sha256": "9932eea11b0d7ea36fc626c4c5e4a09d44d119d4715925603a667fd8eefc38a3"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c301-registeredturns568-dress/scene.blend",
+        "sha256": "91e00aefd5f7791a4c85ed59c03e2e2fdadd0fe533d7eef6252c3e2e7726d8fc"
+      },
+      "opposite": {
+        "path": "results/sikh568-rider/c301-surface/opposite.jpg",
+        "sha256": "a36b13798bd0af31e6649dd56a87ae221d74d332fb0a0906809ef80bd8f68394"
+      },
+      "outline": {
+        "path": "results/sikh567-wrap-and-twirl/front-trace-301.jpg",
+        "sha256": "ac310b3ac4b921f73b471843d8a956d6e65eb7fd2baff4849d9d6c4d66feb3fe"
+      },
+      "portrait": {
+        "path": "results/sikh568-rider/c301-surface/portrait.jpg",
+        "sha256": "04b2574fe20e25facbf5185f2db3bca70753cf1667cf2384f2b5e8be2951547c"
+      },
+      "surface_details": {
+        "path": "results/sikh568-rider/c301-surface/surface_details.jpg",
+        "sha256": "f245accf39e81a46f29a6765bbed07e974567bd501fd909314276f861f675146"
+      },
+      "wearing": {
+        "path": "results/sikh568-rider/c301-surface/wearing.jpg",
+        "sha256": "cbbfec9423f78ebd120c7c2ee134e0d99e87dff9bfa15afb38e07b901a904e7a"
+      }
+    },
+    "version": "registeredturns568 C301"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Against the frontal reference the diagonal now reads across the head as a long cloth fold and the upper-right crossing narrows at its crest. A short highlight remains at the curled edge. The painted source also exposes the folded end in this position.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The frontal crown retains its substantial height. The visible forward-to-rear slope turns down behind the ear. The reference portrait has a lower crest relative to the face than the frontal art, so the assessment distinguishes that known registration difference from excessive rearward fullness.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "From the inferred reverse and the actual side, the individual side turns overlap towards the rear and terminate at the nape. The upper rear has less roundness than on C300.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Front and quarters show a continuous skin-to-ochre boundary. The lower seam makes a shallow shadow and the indigo crossing covers the narrowing upper end.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 301,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh568-rider/c307-surface/front.jpg",
+        "sha256": "67718dad0a763489b19aa3fff882dd0ccfb525303843b59506aa0bc968fbeea7"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c307-meridians568-dress/scene.blend",
+        "sha256": "5345d4ff2a6293568e91991b6099840a7097349afb10ca45b89163e378b69ad4"
+      },
+      "opposite": {
+        "path": "results/sikh568-rider/c307-surface/opposite.jpg",
+        "sha256": "42f252454139834099bd040f105c12c9aff8ce4a382b22426e485156436513e1"
+      },
+      "outline": {
+        "path": "results/sikh567-wrap-and-twirl/front-trace-307.jpg",
+        "sha256": "a49595bbdb33f0b72a712c5f91001ddcbdbf8cb8620afcfeeedccfc6d95e2278"
+      },
+      "portrait": {
+        "path": "results/sikh568-rider/c307-surface/portrait.jpg",
+        "sha256": "d8ecfaca23a85b88f5b82851623deac503e720cfedb80cb9dd782cbb7ee874ff"
+      },
+      "surface_details": {
+        "path": "results/sikh568-rider/c307-surface/surface_details.jpg",
+        "sha256": "5f6e654ecbef86e080493a5db8d3121fb73e6337caf0980064d4e533171783ce"
+      },
+      "wearing": {
+        "path": "results/sikh568-rider/c307-surface/wearing.jpg",
+        "sha256": "8fd82d58f78590753e055a88303144012996f464d6dec2f587692445b2ab7ef1"
+      }
+    },
+    "version": "meridians568 C307"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The full frontal and enlarged crest show two narrow gathered ends entering the crest. I can follow the main viewer-left turn across the head. The crown has the reference's substantial breadth and angular crossing. Surface grain is softer in studio light. The old transverse strip no longer protrudes.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "In the native portrait the high turn travels back down to the nape and terminates behind the jaw. The front and upper side trace closely follow the registration. There is a small residual at the middle of the back slope and the lower edge dips slightly farther into the near temple. I see a continuous cloth edge in the full portrait.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The opposite quarter preserves an asymmetric sequence of descending courses. The actual rear shows an open oval of successive overlapping turns and the lower diagonal sweeping across the back. The lining follows the hem behind the ear without the floating strut seen in the single-layer control. The reverse quarter illustration is inferred, so the actual back and true side are important here.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "At frontal phone scale and in both quarter views the ochre undercloth emerges through the indigo V and meets the skin at a fine edge. The forehead undercloth has a shallow seam. The stripe visible beneath the former independent overlap has disappeared.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 307,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

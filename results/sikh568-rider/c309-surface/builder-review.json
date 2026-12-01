@@ -1,0 +1,86 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh568-rider/c309-surface/front.jpg",
+        "sha256": "078e7a3d2a235fe7a522a17b94c5e1a714f3c28f0a192329f9d280fac38c198a"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c309-skinseat568-dress/scene.blend",
+        "sha256": "0f2ea93ffaec388b1492b61c68cd8abf4633504b8fba9c20f9cd99ab928bea28"
+      },
+      "opposite": {
+        "path": "results/sikh568-rider/c309-surface/opposite.jpg",
+        "sha256": "c77130db402cea830fb6627d7093b1e47ea5b5358941385f1c46d266caef44e7"
+      },
+      "outline": {
+        "path": "results/sikh567-wrap-and-twirl/front-trace-309.jpg",
+        "sha256": "1d0cf3b856fd40e38f1e187e41253c3e4911ed85b372ba5638c3d772ff9f446b"
+      },
+      "portrait": {
+        "path": "results/sikh568-rider/c309-surface/portrait.jpg",
+        "sha256": "69e5d1d8d9f08d91bb6572bd7697615d1444de1aea8177a9808c755ea7ac80ae"
+      },
+      "surface_details": {
+        "path": "results/sikh568-rider/c309-surface/surface_details.jpg",
+        "sha256": "02ba161478b1f68ffb1f73b0cea296c8005ea27c781e6a62806cc984e1618037"
+      },
+      "wearing": {
+        "path": "results/sikh568-rider/c309-surface/wearing.jpg",
+        "sha256": "2ce79280ddb35a00047b23577d1bb752049bb7f75f76325a9f207a9d921c7dcf"
+      }
+    },
+    "version": "skinseat568 C309"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        {
+          "observation": "The near temple has a substantial, abruptly terminating underside.",
+          "required_form": true,
+          "severity": "blocking"
+        }
+      ],
+      "observation": "The broad crown now measures about 411 px against 408 px in the registered frontal reference. The lower viewer-left temple ends as a broad dark inner return and the right tip still misses the reference. I can also see irregular crease contrast across the viewer-left diagonal. The maximum width does not qualify these surfaces.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        {
+          "observation": "Visible junction below the temple interrupts the original continuous wrap.",
+          "required_form": true,
+          "severity": "blocking"
+        }
+      ],
+      "observation": "The hero upper slope is substantial. Below the ear the lower facing reads as a dark insert beneath the indigo cloth. The original portrait has a continuous descending roll around that temple.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        {
+          "observation": "Ear-side rim loses its course near the skin.",
+          "required_form": true,
+          "severity": "blocking"
+        }
+      ],
+      "observation": "The real profile shows the earlier rearward correction exposing the ear, but the edge at the ear still breaks into short abrupt tabs and a purple patch. The opposite quarter reveals an abrupt dark hanging corner. The scarf end on the other shoulder is a separate designed feature.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The previous open incursion of bare forehead at viewer-right is covered again and the ochre undercloth still meets the skin across the forehead. The visible issue is lower at the temple and ear.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 309,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "reason": "method_stop",
+  "evidence": {
+    "parent_disposition554": {
+      "path": "results/sikh568-rider/parent-disposition.json",
+      "sha256": "f8b8a9b0e5b9fd713d9b8ba49afe8d8c855fe88d851865e4351b8af0612fc3ea"
+    },
+    "pass_review_summary": {
+      "path": "results/sikh568-rider/stopped-reviews.json",
+      "sha256": "e4c6d1e710e290cf83d8baa16b8056d1862e466a4da22f6b9587e280561843f0"
+    },
+    "governance": {
+      "path": "results/sikh568-rider/method-stop.json",
+      "sha256": "df3c34df72acf5e3414c511baa7b4f7abed126ca7ad82c1ce00a98d36ba6576c"
+    },
+    "decision": {
+      "path": "results/sikh568-rider/reallocation-choice.json",
+      "sha256": "6c6d852e477d1133a87d8f61a6a1333e09a5c3c1188e43d19dc7d87b0721bdf1"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh552-rider-face-turban",
+  "cycle": 309,
+  "progress": {
+    "task": "sikh552-rider-face-turban",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 305,
+    "historical_slots": 0,
+    "remaining": 88,
+    "feature_age": {
+      "face_identity": 305,
+      "crown_construction": 305,
+      "groom_and_reveal": 305
+    },
+    "completed_result_age": {
+      "face_identity": 304,
+      "crown_construction": 304,
+      "groom_and_reveal": 304
+    },
+    "unresolved_cycles": [
+      "sikh552-rider-face-turban:309"
+    ],
+    "ineffective_interventions": {
+      "face_identity": 0,
+      "crown_construction": 0,
+      "groom_and_reveal": 0
+    },
+    "lineage": [
+      "sikh-rider-facebuilder-fit",
+      "sikh-rider-identity",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-rider-facebuilder-fit": 305,
+      "sikh-rider-identity": 305,
+      "trailer01": 1100,
+      "release01": 1100
+    },
+    "retirement": [],
+    "warnings": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "blocked_features": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "proof_stamps": {
+      "face_identity": "historical-baseline",
+      "crown_construction": "historical-baseline",
+      "groom_and_reveal": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "review_results": [
+    {
+      "internal": {
+        "status": "FAIL",
+        "report": {
+          "path": "results/sikh568-rider/c309-surface/builder-review.json",
+          "sha256": "a2c7c6b86ab550fadcbe663792dc8f46aa6a5f7064551e47e5f0cb4b691f908f"
+        },
+        "observation": "The left temple facing ends in a broad dark pad. The opposite ear edge has short, sharp tabs. The retained studio groom and forehead interface can be inspected independently."
+      },
+      "independent": {
+        "status": "FAIL",
+        "response": {
+          "path": "results/sikh568-rider/c309-surface/independent/raw.json",
+          "sha256": "adbcc2841f034a2904587dd5e4a45f428b07c3c1a9f3df21edf10cad6af3099a"
+        },
+        "verdicts": {
+          "two_view_fit:source": "FAIL",
+          "two_view_fit:portrait_form": "FAIL",
+          "two_view_fit:opposite_form": "FAIL",
+          "two_view_fit:brow": "FAIL"
+        },
+        "scope": "Static frontal, side, rear and quarter images of the exact C309 crown.",
+        "observation": "Close frontal outline agreement does not resolve the interrupted diagonal, softened turn ends, temple-fit differences or posterior crown mismatch. Rear-wrap and free-end differences also remain visible within the affected regions."
+      },
+      "production_ready": false
+    }
+  ]
+}

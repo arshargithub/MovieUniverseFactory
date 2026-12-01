@@ -1,0 +1,237 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Complete frontal crown, winding, temple outlines and forehead interface are visible."
+      },
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Original portrait and candidate show the directional sweep, rear silhouette and near temple interface."
+      },
+      {
+        "id": "opposite",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Opposite candidate quarter exposes the layered side and temple termination. The accompanying portrait guide is derived."
+      },
+      {
+        "id": "surface_details",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Crops reveal crest terminations, the viewer-left diagonal and undercloth contact; frontal thumbnails preserve their context."
+      },
+      {
+        "id": "wearing",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Candidate frontal, quarters, true side and rear provide the required turnaround evidence."
+      },
+      {
+        "id": "outline",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal comparison and overlay show close outer-contour agreement; internal cloth relief remains separately assessable."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The frontal crown scale and outer silhouette closely follow the target. Internally, the lower viewer-left sweep develops a crosswise gathered pinch instead of maintaining the reference's continuous diagonal. Upper-right turn terminations also merge into a softer, broader ridge rather than retaining the reference's slender, individually relieved ends.",
+        "reference_comparable": true,
+        "projection_limits": "The outline comparison supports frontal contour agreement but cannot establish matching fold relief or contact.",
+        "mismatches": [
+          {
+            "observation": "A crosswise pinch interrupts the lower viewer-left diagonal and produces a gathered corner above the temple.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Upper-right folded ends have broader, softened terminations with less distinct separation than the reference.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The candidate preserves the broad directional sweep, but its posterior crown falls away more sharply toward a lower rear bulge. The supplied true side shows less upper-rear fullness than the actual turnaround reference. This difference remains independently visible from the permitted frontal crest-height choice.",
+        "reference_comparable": true,
+        "projection_limits": "Portrait framing and illumination differ. The selected frontal crown height is excluded from the mismatch; the actual true-side comparison supports the rear-slope assessment.",
+        "mismatches": [
+          {
+            "observation": "The upper-rear profile tapers downward too sharply, concentrating fullness lower at the back instead of sustaining the reference's fuller upper-rear contour.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The opposite quarter retains directional layering, but its temple ends form a bulky gathered junction followed by a pointed descending flap. The actual true side confirms this termination and the lowered posterior fullness; the reference side has more continuous nested layers around the temple and rear.",
+        "reference_comparable": true,
+        "projection_limits": "The mirrored portrait is an inferred guide, not independent opposite-view authority. Findings rely on the supplied actual side turnaround for corresponding side structure.",
+        "mismatches": [
+          {
+            "observation": "The temple termination forms a thick gathered junction and isolated pointed flap rather than flowing into the reference's nested side wraps.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The actual side retains a low posterior bulge with reduced upper-rear fullness.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "FAIL",
+        "observation": "The forehead triangle is present and its lower boundary is visible. At the viewer-left temple, however, the outer cloth lifts into a conspicuous dark triangular recess beside the face. The opposite temple has a gathered projecting termination. These interfaces do not reproduce the reference's close, continuous temple fit.",
+        "reference_comparable": true,
+        "projection_limits": "Dark shading does not establish a mesh opening or penetration. The visible lifted edge and recess are sufficient to assess the appearance mismatch.",
+        "mismatches": [
+          {
+            "observation": "The viewer-left cloth edge stands away from the temple, creating a pronounced dark recess visible in the frontal and portrait views.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The opposite temple ends in a bulky projecting junction rather than maintaining the reference's continuous fitted outline.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "Close frontal outline agreement does not resolve the interrupted diagonal, softened turn ends, temple-fit differences or posterior crown mismatch. Rear-wrap and free-end differences also remain visible within the affected regions.",
+      "views": [
+        "front",
+        "portrait",
+        "opposite",
+        "surface_details",
+        "wearing",
+        "outline"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "rear wrap",
+          "observation": "The candidate's lower rear wrap finishes with a flatter, uneven hem and abrupt corner transitions. The actual rear reference carries layered curved bands continuously around a rounded lower contour.",
+          "views": [
+            "wearing"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "free end",
+          "observation": "The candidate free end hangs as a relatively narrow, near-vertical crumpled strip. The original portrait shows a broader folded end sweeping diagonally toward the shoulder. The bust framing limits comparison of its relationship to clothing, but the visible direction and folded shape differ.",
+          "views": [
+            "front",
+            "portrait",
+            "wearing"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a233df-6daa-7162-ad7e-8b747df1244d",
+    "turn_id": "01a233df-6e1e-73c3-a15c-b02e01b658ba",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 23469,
+        "inputTokens": 20108,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3361,
+        "reasoningOutputTokens": 2065
+      },
+      "last": {
+        "totalTokens": 23469,
+        "inputTokens": 20108,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3361,
+        "reasoningOutputTokens": 2065
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}
