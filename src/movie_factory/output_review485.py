@@ -147,10 +147,9 @@ def _check_form_evidence(packet, brief):
             need(isinstance(ids, list) and ids and set(ids) <= critical, 'WHOLE_FORM_CRITICAL_CELLS')
             declared.update(ids)
     need(planned <= declared, 'WHOLE_FORM_REFERENCE_REQUIRED')
-    if declared:
-        observed = {cell for view in packet['views'] for cell in view['cells']}
-        roles = {v['role'] for v in packet['views'] if set(v['cells']) & declared}
-        need(declared <= observed and {'intended', 'revealing'} <= roles, 'WHOLE_FORM_VIEWS')
+    for cell in declared:
+        roles = {v['role'] for v in packet['views'] if cell in v['cells']}
+        need({'intended', 'revealing'} <= roles, 'WHOLE_FORM_VIEWS')
 
 
 def prepare(controller, packet, event_id):

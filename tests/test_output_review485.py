@@ -536,3 +536,16 @@ def test_design_critic_needs_planned_form_evidence_before_dispatch(case, missing
         packet['views'] = packet['views'][:1]
     with pytest.raises(ValueError, match=reason):
         o.prepare(case['c'], packet, 'missing-' + missing)
+
+
+def test_intended_and_revealing_coverage_cannot_be_pooled_across_form_cells(case):
+    state, packet = case['state'], case['packet']
+    state['brief']['production_contract397']['criteria'][0]['cells'].append('outline')
+    cells = ['grasp:plant', 'grasp:outline']
+    state['brief']['output_review485'] = {'whole_form_cells': cells}
+    packet['references'][0].update(whole_form_authority=True, whole_form_cells=cells)
+    packet['views'][1]['cells'] = ['grasp:outline']
+    packet = o.packet_from_state(state, packet['candidate'], packet['domain'], packet['builder'],
+                                 packet['views'], packet['references'])
+    with pytest.raises(ValueError, match='WHOLE_FORM_VIEWS'):
+        o.prepare(case['c'], packet, 'split-coverage')
