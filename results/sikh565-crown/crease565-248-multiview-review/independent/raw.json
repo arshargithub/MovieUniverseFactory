@@ -1,0 +1,192 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Unmarked portrait comparison exposes the crest, descending rear outline, temple fit and brow interface."
+      },
+      {
+        "id": "front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Frontal comparison exposes opposed laps, both temple outlines and the undercloth against the forehead."
+      },
+      {
+        "id": "opposite",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Opposite quarter exposes the rear volume, temple turn and undercloth. Its painted comparison is mirrored and represents an inferred side."
+      },
+      {
+        "id": "wearing",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Rear, revealed and covered panels expose the rear laps, visible free-end root, crown silhouette and brow interface. The face covering overlaps the side attachment."
+      },
+      {
+        "id": "registered_contour",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form"
+        ],
+        "observation": "Registered trace makes the upper rear contour discrepancy visible; the unmarked portrait pair remains the appearance authority."
+      },
+      {
+        "id": "full_head",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Complete candidate heads expose the crown proportions and temple interfaces across the intended and opposite angles."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "PASS",
+        "observation": "The frontal wrap retains a dominant diagonal laid-over lap opposed by the returning turn. Both sides taper closely into the temples, and the crossing remains legible in the complete head views.",
+        "reference_comparable": true,
+        "projection_limits": "The frontal construction study governs turn direction and contact, but its crown height does not govern absolute size.",
+        "mismatches": [],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The forward crest and low rear termination broadly follow the painting, but the upper rear flank is recessed beneath the painted outline and becomes a smoother rounded shoulder. The unmarked portrait pair shows this reduced upper rear fullness; the registered trace corroborates it. The required long angular descent is not fully retained.",
+        "reference_comparable": true,
+        "projection_limits": "The original portrait governs this finding. Registration supports contour comparison, while lighting and painted edge treatment limit fine surface comparisons.",
+        "mismatches": [
+          {
+            "observation": "Restore the upper rear flank toward the painted outline while preserving the forward crest and close temple taper; the current rounded, recessed shoulder changes the governing silhouette.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "Rear laps form a readable continuous wrap, and the visible loose-end root emerges beneath the secured rear turns. However, the opposite quarter presents a rounded, bulbous upper rear mass and predominantly shallow upper surface ridges, weakening the long descending wrap form established by the original and the diagonal turn structure shown in the turnaround.",
+        "reference_comparable": true,
+        "projection_limits": "The opposite painted plate is mirrored and cannot establish an exact unseen-side silhouette. The original governs the overall crest-to-rear character; the turnaround governs construction. Covered attachment layers cannot be inspected internally.",
+        "mismatches": [
+          {
+            "observation": "Reshape the opposite upper rear mass into a clearer descending flank and carry the diagonal wrap structure through that region, retaining the credible rear overlap and end root.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "A restrained tan undercloth occupies the triangular opening between the opposed turns and meets the forehead without a visible gap. It remains subordinate to the indigo cloth across the portrait, frontal, opposite and covered views.",
+        "reference_comparable": true,
+        "projection_limits": "Different lighting and rendering prevent an exact pigment comparison, but contact, exposure and relative contrast are visible.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The temple fit, frontal crossing and brow contact are credible. Required crown form remains unresolved along the portrait upper rear flank and the rounded opposite rear mass. No additional blocking issue is established in the visible rear seam or free-end root; hanging-panel styling below the secured root remains excluded.",
+      "views": [
+        "portrait",
+        "front",
+        "opposite",
+        "wearing",
+        "registered_contour",
+        "full_head"
+      ],
+      "unlisted_findings": []
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23068-7c37-7031-8575-3a2a2fa2245c",
+    "turn_id": "01a23068-7c86-72c1-a208-3d2ae4a99cd5",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22312,
+        "inputTokens": 19041,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3271,
+        "reasoningOutputTokens": 2239
+      },
+      "last": {
+        "totalTokens": 22312,
+        "inputTokens": 19041,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3271,
+        "reasoningOutputTokens": 2239
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

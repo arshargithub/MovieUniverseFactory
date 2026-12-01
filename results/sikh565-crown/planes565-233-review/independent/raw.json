@@ -1,0 +1,198 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The candidate exposes the crest, descending flank, temple outline and undercloth beside the governing portrait."
+      },
+      {
+        "id": "front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Both opposed turns, temple outlines and the forehead interface are visible."
+      },
+      {
+        "id": "opposite",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The opposite crown, rearward outline, temple termination and undercloth are visible. The adjacent painted comparison is mirrored and inferred."
+      },
+      {
+        "id": "wearing",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:source"
+        ],
+        "observation": "Rear, revealed and covered presentations expose the rear crossing and preserve visibility of the crown and brow interface. The lower-face drape is a separate unit."
+      },
+      {
+        "id": "full",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The portrait, frontal and opposite presentations support silhouette and forehead comparisons. Rear seam inspection requires the wearing view."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "Opposed winding and the rear crossing remain readable, and the covered presentation retains the exposed crown and brow arrangement. However, the free end visible beside the neck is a narrow, flat strip rather than the governing portrait\u2019s broad, folded hanging cloth.",
+        "reference_comparable": true,
+        "projection_limits": "The painting establishes the visible free-end appearance; the turnaround supplies rear construction guidance but does not expose an equivalent hanging end. Internal attachment cannot be established from these images.",
+        "mismatches": [
+          {
+            "observation": "The free end loses the broad folded volume and gathered cloth character visible in the original, reading as a thin ribbon with a relatively straight termination.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "At comparable facial landmarks, the candidate has a rounded crown and fuller outward rear flank. The governing portrait has a sharper brow-forward crest and a more sustained descending outer contour toward the rear temple. The candidate\u2019s low rear corner also reads as a blunt hanging edge rather than the reference\u2019s close taper.",
+        "reference_comparable": true,
+        "projection_limits": "Lighting, painted linework and facial differences limit surface comparisons, but the exposed crest and outer silhouette support a form judgment.",
+        "mismatches": [
+          {
+            "observation": "The crest is softened into a rounded crown, weakening the angular forward peak.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The descending flank bows outward and finishes in a blunt low corner, changing the intended rear slope and temple taper.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The opposite view preserves coherent diagonal turns, but the outer form remains inflated and rounded through the rear quarter, with a blunt lower rear termination. This does not recover the angular crest and close descending taper required by the governing design.",
+        "reference_comparable": true,
+        "projection_limits": "The mirrored painting is an inferred guide, not an observed original opposite side. The turnaround supports winding direction and rear construction; exact bilateral silhouette symmetry is not required.",
+        "mismatches": [
+          {
+            "observation": "The opposite crown transitions into a broad rounded rear bulge instead of maintaining the intended angular crest and descending fitted outline.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The lower rear edge forms a blocklike corner behind the temple rather than narrowing closely around the head.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "The opposed indigo turns contain a restrained tan undercloth wedge. Its lower edge appears seated against the forehead, with no visible floating gap. Its prominence relative to the adjacent forehead and indigo remains compatible with the reference.",
+        "reference_comparable": true,
+        "projection_limits": "The images support visible contact and band prominence, but not concealed cloth thickness or pressure against skin.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The visible brow interface is credible, but the complete affected form still differs from the governing design in crest angularity, descending flank, temple and rear taper, and hanging free-end volume. Readable rear winding and preserved covered-state contact do not resolve those form mismatches.",
+      "views": [
+        "portrait",
+        "front",
+        "opposite",
+        "wearing",
+        "full"
+      ],
+      "unlisted_findings": []
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a2300c-c321-7893-a00a-513d0e461c7b",
+    "turn_id": "01a2300c-c38b-71d2-869a-086bf46f319e",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 20963,
+        "inputTokens": 18183,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2780,
+        "reasoningOutputTokens": 1715
+      },
+      "last": {
+        "totalTokens": 20963,
+        "inputTokens": 18183,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2780,
+        "reasoningOutputTokens": 1715
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

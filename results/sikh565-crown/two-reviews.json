@@ -1,0 +1,61 @@
+{
+  "task": "sikh552-rider-face-turban",
+  "cycle": 248,
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh565-crown/crease565-248-review/pair-front.jpg",
+        "sha256": "0ff3f09fa010e3450474a42ed522bd6ac2d91a54493da83d2beb0d523c2154ea"
+      },
+      "full_head": {
+        "path": "results/sikh565-crown/crease565-248-review/three-views.jpg",
+        "sha256": "c3378682544bad78dd79ce93d7975038a7e17b2c259cffb1066beffcc554c9b9"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c248-crease565-dress/scene.blend",
+        "sha256": "72a1606a2ad10fa5f11dd2ae5b4c0f235e6ff87ca5496d548bf4233a25a1c407"
+      },
+      "opposite": {
+        "path": "results/sikh565-crown/crease565-248-review/pair-right.jpg",
+        "sha256": "e25da72237d235bc964a03336f4357b69e2381426d7bb4186b543ae6a9974362"
+      },
+      "portrait": {
+        "path": "results/sikh565-crown/crease565-248-review/pair-left.jpg",
+        "sha256": "4cb0247f558f4a12b23c79b5847e74964cca4e0bbf198645b1b8ec24827d0d13"
+      },
+      "registered_contour": {
+        "path": "results/sikh565-crown/crease565-248-review/portrait-trace.jpg",
+        "sha256": "2d4818673ac987540c39d3cfa685815552221ced6e17fa1cc55a4a88f85ace8f"
+      },
+      "wearing": {
+        "path": "results/sikh565-crown/crease565-248-review/controls.jpg",
+        "sha256": "aa965fa51669a8ae6bd075dac74a6fd3ef2bd4ed3c13736eba3f04d555a9f562"
+      }
+    },
+    "version": "Native crown C248"
+  },
+  "internal": {
+    "status": "PASS",
+    "report": {
+      "path": "results/sikh565-crown/crease565-248-multiview-review/builder-review.json",
+      "sha256": "831984933d01870767c26620fa6cb00fa8112a7983431ef68837f3010896feca"
+    },
+    "observation": "The builder found the worn crown credible in both quarters and judged the remaining projection differences acceptable."
+  },
+  "independent": {
+    "status": "FAIL",
+    "observation": "The temple fit, frontal crossing and brow contact are credible. Required crown form remains unresolved along the portrait upper rear flank and the rounded opposite rear mass. No additional blocking issue is established in the visible rear seam or free-end root; hanging-panel styling below the secured root remains excluded.",
+    "scope": "Static crown, three head angles, rear and both wearing states.",
+    "response": {
+      "path": "results/sikh565-crown/crease565-248-multiview-review/independent/raw.json",
+      "sha256": "c2921e1aa7e78841c504392c3fce0f51010f2d8e79a7a357c78bb0ab032315e1"
+    },
+    "verdicts": {
+      "two_view_fit:source": "PASS",
+      "two_view_fit:portrait_form": "FAIL",
+      "two_view_fit:opposite_form": "FAIL",
+      "two_view_fit:brow": "PASS"
+    }
+  },
+  "independent_critic_request": "r485-4d251daab1236de981317588"
+}

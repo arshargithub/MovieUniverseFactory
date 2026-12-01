@@ -1,0 +1,136 @@
+{
+  "domain": "A close-fitting crown on the existing rider: the ochre forehead undercloth meets the skin without a dark projecting shelf, and viewer-right indigo courses remain continuous with no vertical streak or stray ochre island.",
+  "candidate": {
+    "version": "Native crown C235",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c235-lap565-dress/scene.blend",
+        "sha256": "5340ee0bdf1356db4ed66ce992e9e8e92df7be0f3bf70a42534f7319ef96395d"
+      },
+      "portrait": {
+        "path": "results/sikh565-crown/lap565-235-review/pair-left.jpg",
+        "sha256": "3a2c9842b020a36dd01741bfa043d05d101cc3fcd7a754a7c1da7f81eec17a7d"
+      },
+      "front": {
+        "path": "results/sikh565-crown/lap565-235-review/pair-front.jpg",
+        "sha256": "c0f0aa71d189eab114dfa9bd1580111d84d519674ffaee58d053531475a0cb38"
+      },
+      "opposite": {
+        "path": "results/sikh565-crown/lap565-235-review/pair-right.jpg",
+        "sha256": "82bad854f148913bd8eb94a0e51f3ac92afcb0f7bdb9ec94647fdb54d2e6620b"
+      },
+      "wearing": {
+        "path": "results/sikh565-crown/lap565-235-review/controls.jpg",
+        "sha256": "4bf007d101e91b4288b33a750f59b0db2880e83b7cf5eadab9f94bfb99fbc1b2"
+      },
+      "full": {
+        "path": "results/sikh565-crown/lap565-235-review/three-views.jpg",
+        "sha256": "108ba62463a981202a624fea188046c6e5798a87632720dd635c3bf3782c5927"
+      },
+      "crest_and_nape": {
+        "path": "results/sikh565-crown/lap565-235-review/crest-and-nape.jpg",
+        "sha256": "944d6f478eb435a487ee5064ce10d62df9e32c8db904d7357d5326ccd4b99afe"
+      }
+    }
+  },
+  "criteria": [
+    "two_view_fit"
+  ],
+  "views": [
+    {
+      "id": "portrait",
+      "image": {
+        "path": "results/sikh565-crown/lap565-235-review/pair-left.jpg",
+        "sha256": "3a2c9842b020a36dd01741bfa043d05d101cc3fcd7a754a7c1da7f81eec17a7d"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:portrait_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "front",
+      "image": {
+        "path": "results/sikh565-crown/lap565-235-review/pair-front.jpg",
+        "sha256": "c0f0aa71d189eab114dfa9bd1580111d84d519674ffaee58d053531475a0cb38"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "opposite",
+      "image": {
+        "path": "results/sikh565-crown/lap565-235-review/pair-right.jpg",
+        "sha256": "82bad854f148913bd8eb94a0e51f3ac92afcb0f7bdb9ec94647fdb54d2e6620b"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "wearing",
+      "image": {
+        "path": "results/sikh565-crown/lap565-235-review/controls.jpg",
+        "sha256": "4bf007d101e91b4288b33a750f59b0db2880e83b7cf5eadab9f94bfb99fbc1b2"
+      },
+      "role": "control",
+      "cells": [
+        "two_view_fit:opposite_form",
+        "two_view_fit:source"
+      ]
+    },
+    {
+      "id": "full",
+      "image": {
+        "path": "results/sikh565-crown/lap565-235-review/three-views.jpg",
+        "sha256": "108ba62463a981202a624fea188046c6e5798a87632720dd635c3bf3782c5927"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "crest_and_nape",
+      "image": {
+        "path": "results/sikh565-crown/lap565-235-review/crest-and-nape.jpg",
+        "sha256": "944d6f478eb435a487ee5064ce10d62df9e32c8db904d7357d5326ccd4b99afe"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:portrait_form",
+        "two_view_fit:source"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "original",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "role": "Governing painted appearance and silhouette. Match the forward crest, leftward descending flank and temporal close fit in its own portrait view. Compare band prominence in relation to adjacent forehead and indigo cloth. The source cell judges the straight frontal crown silhouette, crossing laps and taper into the temples. The portrait_form and opposite_form cells judge crest shape, descending flank and low rear corner. The brow cell judges undercloth contact and visual contrast.",
+      "whole_form_authority": true,
+      "limits": "Original is a three-quarter painting. The unseen side is inferred. Lighting and linework differ."
+    },
+    {
+      "id": "turnaround",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/actor-turnaround.png",
+        "sha256": "25a701433545747bbdd94ba4a11baba99ce936eef9b60a6a404984ac0561db6a"
+      },
+      "role": "Construction guide for wrap direction, rear and undercloth.",
+      "limits": "The original portrait governs the outer shape if the studies differ. In the covered view inspect the crown and brow interface. The lower-face drape and groom are separate units. The current physical unit includes the entire secured crown, nape, base of the loose end and brow in both wearing states. Width and styling of the hanging panel below its secured root are tracked in the separate downstream shoulder unit. Record a defect in the crown even if it affects that attachment."
+    }
+  ]
+}

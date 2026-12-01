@@ -1,0 +1,141 @@
+{
+  "domain": "A close-fitting crown on the existing rider: the ochre forehead undercloth meets the skin without a dark projecting shelf, and viewer-right indigo courses remain continuous with no vertical streak or stray ochre island.",
+  "candidate": {
+    "version": "Native crown C248",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c248-crease565-dress/scene.blend",
+        "sha256": "72a1606a2ad10fa5f11dd2ae5b4c0f235e6ff87ca5496d548bf4233a25a1c407"
+      },
+      "portrait": {
+        "path": "results/sikh565-crown/crease565-248-review/pair-left.jpg",
+        "sha256": "4cb0247f558f4a12b23c79b5847e74964cca4e0bbf198645b1b8ec24827d0d13"
+      },
+      "front": {
+        "path": "results/sikh565-crown/crease565-248-review/pair-front.jpg",
+        "sha256": "0ff3f09fa010e3450474a42ed522bd6ac2d91a54493da83d2beb0d523c2154ea"
+      },
+      "opposite": {
+        "path": "results/sikh565-crown/crease565-248-review/pair-right.jpg",
+        "sha256": "e25da72237d235bc964a03336f4357b69e2381426d7bb4186b543ae6a9974362"
+      },
+      "wearing": {
+        "path": "results/sikh565-crown/crease565-248-review/controls.jpg",
+        "sha256": "aa965fa51669a8ae6bd075dac74a6fd3ef2bd4ed3c13736eba3f04d555a9f562"
+      },
+      "registered_contour": {
+        "path": "results/sikh565-crown/crease565-248-review/portrait-trace.jpg",
+        "sha256": "2d4818673ac987540c39d3cfa685815552221ced6e17fa1cc55a4a88f85ace8f"
+      },
+      "full_head": {
+        "path": "results/sikh565-crown/crease565-248-review/three-views.jpg",
+        "sha256": "c3378682544bad78dd79ce93d7975038a7e17b2c259cffb1066beffcc554c9b9"
+      }
+    }
+  },
+  "criteria": [
+    "two_view_fit"
+  ],
+  "views": [
+    {
+      "id": "portrait",
+      "image": {
+        "path": "results/sikh565-crown/crease565-248-review/pair-left.jpg",
+        "sha256": "4cb0247f558f4a12b23c79b5847e74964cca4e0bbf198645b1b8ec24827d0d13"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:portrait_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "front",
+      "image": {
+        "path": "results/sikh565-crown/crease565-248-review/pair-front.jpg",
+        "sha256": "0ff3f09fa010e3450474a42ed522bd6ac2d91a54493da83d2beb0d523c2154ea"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "opposite",
+      "image": {
+        "path": "results/sikh565-crown/crease565-248-review/pair-right.jpg",
+        "sha256": "e25da72237d235bc964a03336f4357b69e2381426d7bb4186b543ae6a9974362"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "wearing",
+      "image": {
+        "path": "results/sikh565-crown/crease565-248-review/controls.jpg",
+        "sha256": "aa965fa51669a8ae6bd075dac74a6fd3ef2bd4ed3c13736eba3f04d555a9f562"
+      },
+      "role": "control",
+      "cells": [
+        "two_view_fit:opposite_form",
+        "two_view_fit:source",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "registered_contour",
+      "image": {
+        "path": "results/sikh565-crown/crease565-248-review/portrait-trace.jpg",
+        "sha256": "2d4818673ac987540c39d3cfa685815552221ced6e17fa1cc55a4a88f85ace8f"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:portrait_form"
+      ]
+    },
+    {
+      "id": "full_head",
+      "role": "intended",
+      "image": {
+        "path": "results/sikh565-crown/crease565-248-review/three-views.jpg",
+        "sha256": "c3378682544bad78dd79ce93d7975038a7e17b2c259cffb1066beffcc554c9b9"
+      },
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "original",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "role": "Governing painted appearance and silhouette. Match the forward crest, leftward descending flank and temporal close fit in its own portrait view. Compare band prominence in relation to adjacent forehead and indigo cloth. The source cell judges the straight frontal crown silhouette, crossing laps and taper into the temples. The portrait_form and opposite_form cells judge crest shape, descending flank and low rear corner. The brow cell judges undercloth contact and visual contrast. Judge overall size and height in the original portrait at registered face scale. The front still must read as a sharp laid-over wrap when viewed head-on.",
+      "whole_form_authority": true,
+      "limits": "Original is a three-quarter painting. The unseen side is inferred. Lighting and linework differ. In the registered_contour plate the same orange trace of the painted upper and lower-rear edges is drawn on each image at facial landmark scale. The unmarked pair is the authority; use both the visible outline and the actual surface.",
+      "whole_form_cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form"
+      ]
+    },
+    {
+      "id": "turnaround",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/actor-turnaround.png",
+        "sha256": "25a701433545747bbdd94ba4a11baba99ce936eef9b60a6a404984ac0561db6a"
+      },
+      "role": "Construction guide for wrap direction, rear and undercloth.",
+      "limits": "The original portrait governs the outer shape if the studies differ. In the covered view inspect the crown and brow interface. The lower-face drape and groom are separate units. The current physical unit includes the entire secured crown, nape, base of the loose end and brow in both wearing states. Width and styling of the hanging panel below its secured root are tracked in the separate downstream shoulder unit. Record a defect in the crown even if it affects that attachment. The generated frontal study and original illustration have different crown-to-brow heights. The frontal study governs turn direction and temple contact. For absolute size and summit height use the original. Identify the governing evidence for any shape finding."
+    }
+  ]
+}

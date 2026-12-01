@@ -1,0 +1,120 @@
+{
+  "domain": "A close-fitting crown on the existing rider: the ochre forehead undercloth meets the skin without a dark projecting shelf, and viewer-right indigo courses remain continuous with no vertical streak or stray ochre island.",
+  "candidate": {
+    "version": "Native crown C233",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c233-planes565-dress/scene.blend",
+        "sha256": "2a59c10ab19482fedf66ecdc6af97fa9c465deabee8e4900e2293672f34a4b0a"
+      },
+      "portrait": {
+        "path": "results/sikh565-crown/planes565-233-review/pair-left.jpg",
+        "sha256": "5df4105d669938864e24ea2bdb4bd5420bbf59ee091e049e271d56a874ae5e2b"
+      },
+      "front": {
+        "path": "results/sikh565-crown/planes565-233-review/pair-front.jpg",
+        "sha256": "329280b78fc61c5418596481a0925f81ab835738be0e3ae5da3556f22e1c53c0"
+      },
+      "opposite": {
+        "path": "results/sikh565-crown/planes565-233-review/pair-right.jpg",
+        "sha256": "6c01c3bf1717e0b6d5a8410da2b3cb99431fe76d53364c195a85ab4342f8b663"
+      },
+      "wearing": {
+        "path": "results/sikh565-crown/planes565-233-review/controls.jpg",
+        "sha256": "230a52666d2a349e684814f56083665483f48d1df3217807572fc7fc16eedae8"
+      },
+      "full": {
+        "path": "results/sikh565-crown/planes565-233-review/three-views.jpg",
+        "sha256": "f0c86f30c4ab031e10453738cb2c7d28ccd29225c8331be0e79544d116f3e92d"
+      }
+    }
+  },
+  "criteria": [
+    "two_view_fit"
+  ],
+  "views": [
+    {
+      "id": "portrait",
+      "image": {
+        "path": "results/sikh565-crown/planes565-233-review/pair-left.jpg",
+        "sha256": "5df4105d669938864e24ea2bdb4bd5420bbf59ee091e049e271d56a874ae5e2b"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:portrait_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "front",
+      "image": {
+        "path": "results/sikh565-crown/planes565-233-review/pair-front.jpg",
+        "sha256": "329280b78fc61c5418596481a0925f81ab835738be0e3ae5da3556f22e1c53c0"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "opposite",
+      "image": {
+        "path": "results/sikh565-crown/planes565-233-review/pair-right.jpg",
+        "sha256": "6c01c3bf1717e0b6d5a8410da2b3cb99431fe76d53364c195a85ab4342f8b663"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "wearing",
+      "image": {
+        "path": "results/sikh565-crown/planes565-233-review/controls.jpg",
+        "sha256": "230a52666d2a349e684814f56083665483f48d1df3217807572fc7fc16eedae8"
+      },
+      "role": "control",
+      "cells": [
+        "two_view_fit:opposite_form",
+        "two_view_fit:source"
+      ]
+    },
+    {
+      "id": "full",
+      "image": {
+        "path": "results/sikh565-crown/planes565-233-review/three-views.jpg",
+        "sha256": "f0c86f30c4ab031e10453738cb2c7d28ccd29225c8331be0e79544d116f3e92d"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "original",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "role": "Governing painted appearance and silhouette. Match the forward crest, leftward descending flank and temporal close fit in its own portrait view. Compare band prominence in relation to adjacent forehead and indigo cloth.",
+      "whole_form_authority": true,
+      "limits": "Original is a three-quarter painting. The unseen side is inferred. Lighting and linework differ."
+    },
+    {
+      "id": "turnaround",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/actor-turnaround.png",
+        "sha256": "25a701433545747bbdd94ba4a11baba99ce936eef9b60a6a404984ac0561db6a"
+      },
+      "role": "Construction guide for wrap direction, rear and undercloth.",
+      "limits": "The original portrait governs the outer shape if the studies differ. In the covered view inspect the crown and brow interface. The lower-face drape and groom are separate units."
+    }
+  ]
+}

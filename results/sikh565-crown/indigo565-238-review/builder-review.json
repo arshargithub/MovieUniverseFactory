@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "crest_and_nape": {
+        "path": "results/sikh565-crown/indigo565-238-review/crest-and-nape.jpg",
+        "sha256": "49da7f38885d0b761f5f0a6bfade64b3b6654d2a7bb493f2982e926702ba3226"
+      },
+      "front": {
+        "path": "results/sikh565-crown/indigo565-238-review/pair-front.jpg",
+        "sha256": "0582215a7f1e02c7a987589b5e1e26a5ec365320656c6f6e8040cac53a39c957"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c238-indigo565-dress/scene.blend",
+        "sha256": "9a0dd8849abe2f373ddc4ffdfc60ce8aee1c7a59baecd12abf6ae4af2f791324"
+      },
+      "opposite": {
+        "path": "results/sikh565-crown/indigo565-238-review/pair-right.jpg",
+        "sha256": "53e8b97e6bac83277304ef582f0ad196c06c7071e59085e862901083a9bc11e3"
+      },
+      "portrait": {
+        "path": "results/sikh565-crown/indigo565-238-review/pair-left.jpg",
+        "sha256": "2ab49504a96f1f8b8939f9dbec810092a4604d79767346ea44bf6fb419394d55"
+      },
+      "registered_contour": {
+        "path": "results/sikh565-crown/indigo565-238-review/portrait-trace.jpg",
+        "sha256": "927657c6b38ffc4e9bc5540f07234dbf108e81ac3f41dcc662f51b55077ae110"
+      },
+      "wearing": {
+        "path": "results/sikh565-crown/indigo565-238-review/controls.jpg",
+        "sha256": "d6096582fd43d6c05d5321a3ec0fff267727f0242bdc058cda8bf5ce5b67ab3c"
+      }
+    },
+    "version": "Native crown C238"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "In the full frontal comparison the indigo turns form a distinct off-centre peak. Their side outlines change direction above the ears and draw in toward the temples. C229's evenly rounded top and high pale cap have gone. The frontal construction study is taller than the governing painted portrait at matched face scale; this crown follows the latter's height.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "On registering the eyes, nose and mouth, the diagonal lap ends in a crest over the brow and falls along a long oblique flank to a compact corner behind the ear. The reference has harder ink accents on the same changes of direction. The exiting indigo strip joins the nape folds and remains distinguishable from the neck.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The opposite quarter shows a forward summit, falling flank and pulled-in bottom corner. The long chalky streaks visible on C237 are gone. The small surface highlights now follow the turn of the cloth. At the back two broad strips visibly cross and meet the nape. The mirrored source supplies the intended direction only; the actual folds are asymmetric.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The frontal undercloth shows a single fine horizontal seam inside the V. It sits close to the skin, with little difference in brightness, while the dark indigo laps define the silhouette. The nose, eyes and groom use the same native geometry throughout the comparison.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 238,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

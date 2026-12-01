@@ -1,0 +1,13 @@
+{
+  "decision": "approve_additional_corrections",
+  "task": "sikh552-rider-face-turban",
+  "additional_corrections": 50,
+  "prior_cycle": 230,
+  "prior_max_corrections": 285,
+  "human_source": {
+    "path": "results/sikh565-crown/director.txt",
+    "sha256": "b359dd8c95716b54e27132e7c39705e234895b706987f4b248d1e384aa28d088"
+  },
+  "director_reply": "check the turban fit and shape closely, and compare it to the reference.\nin the frontal shot, the shape looks like a bulb.\nand the portrait and three-quarter views show the shape is clearly dramatically different from the reference image. our turban is way rounder and bulbous compared to the very sharp turban of the reference.\nthe cloth on the forehead underneath the turban is way more obvious compared to the reference where it blends in more. fix this too,\n\nget the turban right please, approving another 50 cycles. and then we'll have to come back to the beard and moustache because I can already see the better turban fit is exposing issues with the beard too.\n\nI am surprised the critic passed this, so check how you are generating instructions for the critic as well and firm that up so our workflow is better going forward.",
+  "question": "Fifty additional cycles, inclusive of tactical changes, on the existing recurring rider crown task."
+}

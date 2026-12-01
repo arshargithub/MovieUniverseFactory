@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "crest_and_nape": {
+        "path": "results/sikh565-crown/hem565-241-review/crest-and-nape.jpg",
+        "sha256": "859b368510550b21ef860ce8bac0057f8479dba6c0955da80dd8aabed7d07920"
+      },
+      "front": {
+        "path": "results/sikh565-crown/hem565-241-review/pair-front.jpg",
+        "sha256": "acd02b1e885f22bfbca44a70e78fd724fe8fb6b7ef729439251d96003389a84d"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c241-hem565-dress/scene.blend",
+        "sha256": "7eaf7d1d9c925d4a50ad10f81bd66d68592508a1ba86f17424f3c840f0898e30"
+      },
+      "opposite": {
+        "path": "results/sikh565-crown/hem565-241-review/pair-right.jpg",
+        "sha256": "aae178dc3104504335c5f83bfd58a4996904a31f5b2be80ec1c7c6104f1aaae8"
+      },
+      "portrait": {
+        "path": "results/sikh565-crown/hem565-241-review/pair-left.jpg",
+        "sha256": "25397f83bab3fe0ef5bc82188dd4780d9d7fb6f23c8b06248a5f7e99aa52c461"
+      },
+      "registered_contour": {
+        "path": "results/sikh565-crown/hem565-241-review/portrait-trace.jpg",
+        "sha256": "0141452df678f2259cdff8180612c6de459b463f48e7e1f1f08c469f9d3680b7"
+      },
+      "wearing": {
+        "path": "results/sikh565-crown/hem565-241-review/controls.jpg",
+        "sha256": "a68134baaedf8c6415654883eefbb3029428badebd91c94a1ca9f41ef8da7192"
+      }
+    },
+    "version": "Native crown C241"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The straight front has a folded summit where the two broad runs cross. The flank changes direction and then tapers into the temples. The derived study shows a taller crown at this face scale. The original portrait supplies the height. The closer fit exposes more sideburn; this will matter in the separate groom review.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "With corresponding eye, nose and mouth landmarks the native crest sits over the brow and the wrap falls across a long diagonal flank before coming in at the nape. The newly cut-back temple hem exposes a narrow strip of cheek and ear just above the beard. Its upper diagonal tracks the source well. At the bottom the original exposes more earlobe and more separation between individual hairs. The outer low corner, the crest and the broad matte cotton planes are readable at full-head scale.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "This quarter shows the same forward peak and long trailing flank in a physically different winding. It retains a distinct lower corner, the exposed skin meets the hem and the cotton continues around the nape. The rear shows the crossed bands and the base of the free end. The covered and warm views retain the form at their own exposure. The painted mirror supplied a directional check only.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The small tan triangle appears close in brightness to the adjacent forehead in the neutral and warm views. Its lower seam sits on the skin with no deep projecting shelf. The indigo laps have the stronger contrast. I see no repeat of the old warm fleck in the upper viewer-right turn.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 241,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

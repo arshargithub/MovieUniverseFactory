@@ -1,0 +1,60 @@
+{
+  "task": "sikh552-rider-face-turban",
+  "cycle": 248,
+  "remaining": 38,
+  "authority": {
+    "path": "results/sikh565-crown/director.txt",
+    "sha256": "b359dd8c95716b54e27132e7c39705e234895b706987f4b248d1e384aa28d088"
+  },
+  "outcomes": {
+    "crown": {
+      "action": "material_choice",
+      "reason": "The last exact three-cycle outer-turn assignment is fully used, and the parent construction family remains on STOP_AND_REALLOCATE. The two off-axis shape judgments are still open. The next investment is a separately bounded rear-fold construction, not another repeat of shell pressing.",
+      "evidence": {
+        "path": "results/sikh565-crown/crease565-248-multiview-review/independent/receipt.json",
+        "sha256": "156754cb01396e84ffb79f5debf3658a3231c43d76f920a1763d10f231d25f4f"
+      },
+      "alternatives_examined": [
+        "Global resize and radial shell shaping improved the silhouette but did not establish folded planes in both quarters.",
+        "Layered laps and pressed surfaces cleared the forehead, frontal crossing and rear overlap but left two off-axis form failures.",
+        "Retain the frontal work and reallocate a bounded portion of the existing grant to a new folded rear panel governed by separate cross-sections for both quarters."
+      ]
+    },
+    "beard": {
+      "action": "external_blocker",
+      "evidence": {
+        "path": "results/sikh565-crown/crease565-248-multiview-review/independent/receipt.json",
+        "sha256": "156754cb01396e84ffb79f5debf3658a3231c43d76f920a1763d10f231d25f4f"
+      },
+      "reason": "Dependent appearance work requires a cleared crown and the Director requested the turban first.",
+      "alternatives_examined": [
+        "Editing the groom on a held crown can duplicate rework at its temple.",
+        "Preserve the current head, shoulder and covered state as comparison controls."
+      ]
+    },
+    "shoulder": {
+      "action": "external_blocker",
+      "evidence": {
+        "path": "results/sikh565-crown/crease565-248-multiview-review/independent/receipt.json",
+        "sha256": "156754cb01396e84ffb79f5debf3658a3231c43d76f920a1763d10f231d25f4f"
+      },
+      "reason": "Dependent appearance work requires a cleared crown and the Director requested the turban first.",
+      "alternatives_examined": [
+        "Editing the groom on a held crown can duplicate rework at its temple.",
+        "Preserve the current head, shoulder and covered state as comparison controls."
+      ]
+    },
+    "cover": {
+      "action": "external_blocker",
+      "evidence": {
+        "path": "results/sikh565-crown/crease565-248-multiview-review/independent/receipt.json",
+        "sha256": "156754cb01396e84ffb79f5debf3658a3231c43d76f920a1763d10f231d25f4f"
+      },
+      "reason": "Dependent appearance work requires a cleared crown and the Director requested the turban first.",
+      "alternatives_examined": [
+        "Editing the groom on a held crown can duplicate rework at its temple.",
+        "Preserve the current head, shoulder and covered state as comparison controls."
+      ]
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The native portrait shows the complete crown outline, temple taper, exposed undercloth and secured tail root beside the governing painting."
+      },
+      {
+        "id": "front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "The frontal comparison exposes both temples, opposed laps, summit and forehead contact."
+      },
+      {
+        "id": "opposite",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The native opposite quarter shows the descending flank and lower rear return. The adjacent design is explicitly mirrored and represents an inferred side."
+      },
+      {
+        "id": "wearing",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Rear, revealed and covered panels show the rear crossings, secured tail root and retained crown-to-forehead relationship."
+      },
+      {
+        "id": "crest_and_nape",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:source"
+        ],
+        "observation": "Crops clearly expose crest relief and the lower rear corner, but cannot independently establish whole-crown proportions."
+      },
+      {
+        "id": "registered_contour",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form"
+        ],
+        "observation": "The repeated painted trace permits comparison of the upper and lower rear boundaries; the unmarked portrait remains necessary for judging surface form."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "Opposed diagonal turns and close temple contact are present. However, the frontal summit reads as a thick, irregularly ridged cap: the dominant crossing lap loses the crisp laid-over crest shown by the construction study. The study governs turn direction and temple contact; absolute crown height is judged from the original portrait.",
+        "reference_comparable": true,
+        "projection_limits": "The painting does not provide a straight frontal view. The frontal study cannot govern absolute summit height.",
+        "mismatches": [
+          {
+            "observation": "The broad, blunt summit and swollen crossing relief weaken the required sharp laid-over frontal wrap.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The registered boundary follows much of the painted crown closely, so gross size is not the principal mismatch. In the unmarked portrait and detail crops, the native crest is blunter and the descending rear flank remains inflated, ending in a rounded lower return. The governing painting has a more angular crest and long, taut descending planes terminating in a more definite low corner.",
+        "reference_comparable": true,
+        "projection_limits": "Painting and native rendering differ in lighting and linework. The contour trace establishes boundary correspondence but cannot establish matching surface shape.",
+        "mismatches": [
+          {
+            "observation": "The crest and rear flank retain rounded volume where the original establishes sharper folded planes and a more definite lower rear corner.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The opposite quarter and rear control show connected crossing wraps and a plausible tucked tail root. Nevertheless, the opposite flank forms a rounded rear bulge and rolls into the nape rather than sustaining the intended angular descent and low return. This finding concerns the shared crown form established by the original, not exact symmetry with the mirrored guide.",
+        "reference_comparable": true,
+        "projection_limits": "The original leaves this side unseen. The mirrored portrait is derived evidence; the turnaround and rear control support construction continuity rather than an exact opposite-side silhouette.",
+        "mismatches": [
+          {
+            "observation": "The opposite rear quarter remains bulbous, with a rounded lower return that does not carry through the intended angular crown form.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "The opposed indigo turns frame a restrained tan undercloth that meets the forehead without a visible gap. Contact remains readable in the portrait, frontal, opposite and covered panels. The exposed cloth is somewhat paler than the painted ochre reference, but its extent and contact remain credible.",
+        "reference_comparable": true,
+        "projection_limits": "Lighting and painted skin values limit exact color comparison; contact and relative prominence remain visible.",
+        "mismatches": [
+          {
+            "observation": "The undercloth appears lighter and slightly more conspicuous against the forehead than in the original portrait.",
+            "severity": "optional",
+            "required_form": false
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The crown maintains credible wrap continuity, close temple contact and forehead contact, but the rounded crest and rear volume leave the required angular painted form unresolved. The secured free-end root is visible and plausible; hanging-panel styling is outside this scope.",
+      "views": [
+        "portrait",
+        "front",
+        "opposite",
+        "wearing",
+        "crest_and_nape",
+        "registered_contour"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "crest and back slope",
+          "observation": "Irregular raised wrinkles along the crest interrupt the reference's broad directional cloth planes and further soften the reading of a laid-over lap.",
+          "views": [
+            "portrait",
+            "front",
+            "crest_and_nape"
+          ],
+          "severity": "optional"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23042-40ba-7d71-a743-a539e198a630",
+    "turn_id": "01a23042-4131-7723-a2b2-bae335e1bb14",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21785,
+        "inputTokens": 18752,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3033,
+        "reasoningOutputTokens": 1859
+      },
+      "last": {
+        "totalTokens": 21785,
+        "inputTokens": 18752,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3033,
+        "reasoningOutputTokens": 1859
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

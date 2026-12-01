@@ -1,0 +1,139 @@
+{
+  "domain": "A close-fitting crown on the existing rider: the ochre forehead undercloth meets the skin without a dark projecting shelf, and viewer-right indigo courses remain continuous with no vertical streak or stray ochre island.",
+  "candidate": {
+    "version": "Native crown C247",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c247-cross565-dress/scene.blend",
+        "sha256": "627df972d8f213292a5b2e9206d4e4667111340dacbfb5750a81461709f36842"
+      },
+      "portrait": {
+        "path": "results/sikh565-crown/cross565-247-review/pair-left.jpg",
+        "sha256": "2cd9dbd475d7636ac1becfca60e144e46b418f1a7b2614ce9db596a8d90e7678"
+      },
+      "front": {
+        "path": "results/sikh565-crown/cross565-247-review/pair-front.jpg",
+        "sha256": "6d150d0819b4df3657ce30b5b639200439b946716f1c5e800830ea8c70e15fdb"
+      },
+      "opposite": {
+        "path": "results/sikh565-crown/cross565-247-review/pair-right.jpg",
+        "sha256": "25c3a7e7040b08444691bb7387d4718adaee48b65bbb394a362b706d676fd525"
+      },
+      "wearing": {
+        "path": "results/sikh565-crown/cross565-247-review/controls.jpg",
+        "sha256": "cfa5e2a127a923c91b679b0e1a6f22a304cdebe3b2a871867f6d549bbaca9d72"
+      },
+      "crest_and_nape": {
+        "path": "results/sikh565-crown/cross565-247-review/crest-and-nape.jpg",
+        "sha256": "bde1434a95841665d01b15409ce5beabaf3c9db8a02ec29795756923ad738994"
+      },
+      "registered_contour": {
+        "path": "results/sikh565-crown/cross565-247-review/portrait-trace.jpg",
+        "sha256": "c2774e6aafe595229e984b29371dfb58b84dea8e5d47cd9bfad57ff9682c6a92"
+      }
+    }
+  },
+  "criteria": [
+    "two_view_fit"
+  ],
+  "views": [
+    {
+      "id": "portrait",
+      "image": {
+        "path": "results/sikh565-crown/cross565-247-review/pair-left.jpg",
+        "sha256": "2cd9dbd475d7636ac1becfca60e144e46b418f1a7b2614ce9db596a8d90e7678"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:portrait_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "front",
+      "image": {
+        "path": "results/sikh565-crown/cross565-247-review/pair-front.jpg",
+        "sha256": "6d150d0819b4df3657ce30b5b639200439b946716f1c5e800830ea8c70e15fdb"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "opposite",
+      "image": {
+        "path": "results/sikh565-crown/cross565-247-review/pair-right.jpg",
+        "sha256": "25c3a7e7040b08444691bb7387d4718adaee48b65bbb394a362b706d676fd525"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "wearing",
+      "image": {
+        "path": "results/sikh565-crown/cross565-247-review/controls.jpg",
+        "sha256": "cfa5e2a127a923c91b679b0e1a6f22a304cdebe3b2a871867f6d549bbaca9d72"
+      },
+      "role": "control",
+      "cells": [
+        "two_view_fit:opposite_form",
+        "two_view_fit:source",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "crest_and_nape",
+      "image": {
+        "path": "results/sikh565-crown/cross565-247-review/crest-and-nape.jpg",
+        "sha256": "bde1434a95841665d01b15409ce5beabaf3c9db8a02ec29795756923ad738994"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:portrait_form",
+        "two_view_fit:source"
+      ]
+    },
+    {
+      "id": "registered_contour",
+      "image": {
+        "path": "results/sikh565-crown/cross565-247-review/portrait-trace.jpg",
+        "sha256": "c2774e6aafe595229e984b29371dfb58b84dea8e5d47cd9bfad57ff9682c6a92"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:portrait_form"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "original",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "role": "Governing painted appearance and silhouette. Match the forward crest, leftward descending flank and temporal close fit in its own portrait view. Compare band prominence in relation to adjacent forehead and indigo cloth. The source cell judges the straight frontal crown silhouette, crossing laps and taper into the temples. The portrait_form and opposite_form cells judge crest shape, descending flank and low rear corner. The brow cell judges undercloth contact and visual contrast. Judge overall size and height in the original portrait at registered face scale. The front still must read as a sharp laid-over wrap when viewed head-on.",
+      "whole_form_authority": true,
+      "limits": "Original is a three-quarter painting. The unseen side is inferred. Lighting and linework differ. In the registered_contour plate the same orange trace of the painted upper and lower-rear edges is drawn on each image at facial landmark scale. The unmarked pair is the authority; use both the visible outline and the actual surface.",
+      "whole_form_cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form"
+      ]
+    },
+    {
+      "id": "turnaround",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/actor-turnaround.png",
+        "sha256": "25a701433545747bbdd94ba4a11baba99ce936eef9b60a6a404984ac0561db6a"
+      },
+      "role": "Construction guide for wrap direction, rear and undercloth.",
+      "limits": "The original portrait governs the outer shape if the studies differ. In the covered view inspect the crown and brow interface. The lower-face drape and groom are separate units. The current physical unit includes the entire secured crown, nape, base of the loose end and brow in both wearing states. Width and styling of the hanging panel below its secured root are tracked in the separate downstream shoulder unit. Record a defect in the crown even if it affects that attachment. The generated frontal study and original illustration have different crown-to-brow heights. The frontal study governs turn direction and temple contact. For absolute size and summit height use the original. Identify the governing evidence for any shape finding."
+    }
+  ]
+}

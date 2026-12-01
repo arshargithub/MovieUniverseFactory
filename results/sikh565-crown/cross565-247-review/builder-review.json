@@ -1,0 +1,70 @@
+{
+  "candidate": {
+    "artifacts": {
+      "crest_and_nape": {
+        "path": "results/sikh565-crown/cross565-247-review/crest-and-nape.jpg",
+        "sha256": "bde1434a95841665d01b15409ce5beabaf3c9db8a02ec29795756923ad738994"
+      },
+      "front": {
+        "path": "results/sikh565-crown/cross565-247-review/pair-front.jpg",
+        "sha256": "6d150d0819b4df3657ce30b5b639200439b946716f1c5e800830ea8c70e15fdb"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c247-cross565-dress/scene.blend",
+        "sha256": "627df972d8f213292a5b2e9206d4e4667111340dacbfb5750a81461709f36842"
+      },
+      "opposite": {
+        "path": "results/sikh565-crown/cross565-247-review/pair-right.jpg",
+        "sha256": "25c3a7e7040b08444691bb7387d4718adaee48b65bbb394a362b706d676fd525"
+      },
+      "portrait": {
+        "path": "results/sikh565-crown/cross565-247-review/pair-left.jpg",
+        "sha256": "2cd9dbd475d7636ac1becfca60e144e46b418f1a7b2614ce9db596a8d90e7678"
+      },
+      "registered_contour": {
+        "path": "results/sikh565-crown/cross565-247-review/portrait-trace.jpg",
+        "sha256": "c2774e6aafe595229e984b29371dfb58b84dea8e5d47cd9bfad57ff9682c6a92"
+      },
+      "wearing": {
+        "path": "results/sikh565-crown/cross565-247-review/controls.jpg",
+        "sha256": "cfa5e2a127a923c91b679b0e1a6f22a304cdebe3b2a871867f6d549bbaca9d72"
+      }
+    },
+    "version": "Native crown C247"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The summit sits forward and there is a defined crossover above the forehead. The wide diagonal on viewer-left carries through the crown and tapers at the temples. The small under-turn on viewer-right is somewhat streaky.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "At matched face scale the large diagonal indigo turn runs from the pointed forward crest down to the nape. The upper outline is lower and the rear section has less overhang than C229. The original exposes more ear and has crisper painted fold edges.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The opposite quarter has a forward crest and tucked temple. In the rear control a rectangular, differently lit patch interrupts the path of the lower left turn. Its boundary is visible at full-head size."
+      ],
+      "observation": "The opposite quarter has a forward crest and tucked temple. In the rear control a rectangular, differently lit patch interrupts the path of the lower left turn. Its boundary is visible at full-head size.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The little triangle above the brows sits close to the skin in the neutral shots with a slim tan hem. A faint line and color shift keep the cloth identifiable.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 247,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

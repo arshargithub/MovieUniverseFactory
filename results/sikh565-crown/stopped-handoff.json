@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "reason": "method_stop",
+  "evidence": {
+    "parent_disposition554": {
+      "path": "results/sikh565-crown/parent-disposition.json",
+      "sha256": "9ae734b1b1874f733d6da76502538865d2dff85b92a7bdbdb5a19f14642172a8"
+    },
+    "pass_review_summary": {
+      "path": "results/sikh565-crown/two-reviews.json",
+      "sha256": "64f6a7e2a46c11cac97b0c164d642481d337ed16527a8a5e302a1f0b31e8cdf3"
+    },
+    "exact_trial": {
+      "path": "results/sikh565-crown/turn-assignment.json",
+      "sha256": "ef893770108f4d107ec058a1d3e1656803ddeee1ad36738313e894dcaab3f086"
+    },
+    "photo_comparison": {
+      "path": "results/sikh565-crown/crease565-248-review/left.jpg",
+      "sha256": "d5a5c59f90e7bed9f1b6f22076003de86609091030bc74f3e1e387272a4ae926"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh552-rider-face-turban",
+  "cycle": 248,
+  "progress": {
+    "task": "sikh552-rider-face-turban",
+    "decision": "STOP_AND_REALLOCATE",
+    "spent": 245,
+    "historical_slots": 0,
+    "remaining": 38,
+    "feature_age": {
+      "face_identity": 245,
+      "crown_construction": 245,
+      "groom_and_reveal": 245
+    },
+    "completed_result_age": {
+      "face_identity": 244,
+      "crown_construction": 244,
+      "groom_and_reveal": 244
+    },
+    "unresolved_cycles": [
+      "sikh552-rider-face-turban:248"
+    ],
+    "ineffective_interventions": {
+      "face_identity": 0,
+      "crown_construction": 0,
+      "groom_and_reveal": 0
+    },
+    "lineage": [
+      "sikh-rider-facebuilder-fit",
+      "sikh-rider-identity",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-rider-facebuilder-fit": 245,
+      "sikh-rider-identity": 245,
+      "trailer01": 1040,
+      "release01": 1040
+    },
+    "retirement": [],
+    "warnings": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "blocked_features": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "proof_stamps": {
+      "face_identity": "historical-baseline",
+      "crown_construction": "historical-baseline",
+      "groom_and_reveal": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "review_results": [
+    {
+      "internal": {
+        "status": "PASS",
+        "report": {
+          "path": "results/sikh565-crown/crease565-248-multiview-review/builder-review.json",
+          "sha256": "831984933d01870767c26620fa6cb00fa8112a7983431ef68837f3010896feca"
+        },
+        "observation": "The builder found the worn crown credible in both quarters and judged the remaining projection differences acceptable."
+      },
+      "independent": {
+        "status": "FAIL",
+        "observation": "The temple fit, frontal crossing and brow contact are credible. Required crown form remains unresolved along the portrait upper rear flank and the rounded opposite rear mass. No additional blocking issue is established in the visible rear seam or free-end root; hanging-panel styling below the secured root remains excluded.",
+        "scope": "Static crown, three head angles, rear and both wearing states.",
+        "response": {
+          "path": "results/sikh565-crown/crease565-248-multiview-review/independent/raw.json",
+          "sha256": "c2921e1aa7e78841c504392c3fce0f51010f2d8e79a7a357c78bb0ab032315e1"
+        },
+        "verdicts": {
+          "two_view_fit:source": "PASS",
+          "two_view_fit:portrait_form": "FAIL",
+          "two_view_fit:opposite_form": "FAIL",
+          "two_view_fit:brow": "PASS"
+        }
+      },
+      "production_ready": false
+    }
+  ]
+}

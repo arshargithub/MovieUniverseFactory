@@ -1,0 +1,64 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh565-crown/planes565-233-review/pair-front.jpg",
+        "sha256": "329280b78fc61c5418596481a0925f81ab835738be0e3ae5da3556f22e1c53c0"
+      },
+      "full": {
+        "path": "results/sikh565-crown/planes565-233-review/three-views.jpg",
+        "sha256": "f0c86f30c4ab031e10453738cb2c7d28ccd29225c8331be0e79544d116f3e92d"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c233-planes565-dress/scene.blend",
+        "sha256": "2a59c10ab19482fedf66ecdc6af97fa9c465deabee8e4900e2293672f34a4b0a"
+      },
+      "opposite": {
+        "path": "results/sikh565-crown/planes565-233-review/pair-right.jpg",
+        "sha256": "6c01c3bf1717e0b6d5a8410da2b3cb99431fe76d53364c195a85ab4342f8b663"
+      },
+      "portrait": {
+        "path": "results/sikh565-crown/planes565-233-review/pair-left.jpg",
+        "sha256": "5df4105d669938864e24ea2bdb4bd5420bbf59ee091e049e271d56a874ae5e2b"
+      },
+      "wearing": {
+        "path": "results/sikh565-crown/planes565-233-review/controls.jpg",
+        "sha256": "230a52666d2a349e684814f56083665483f48d1df3217807572fc7fc16eedae8"
+      }
+    },
+    "version": "Native crown C233"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "In the frontal study the wide diagonal lap crosses secondary turns. In the native front the sides descend on either side of a low, slightly asymmetric crest and broaden at the temples; the upper half no longer swells into a high dome. The frontal construction study has a taller actual top than the governing painted three-quarter.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "At matched facial landmarks the crest sits over the brow. The long upper edge slopes down toward the back of the head and ends close against the temple. The original painting has harder individual brush edges. The native silhouette and the broad diagonal lap carry its direction at portrait size.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The reverse quarter keeps a forward peak and descending back. The upper-front shelf visible in the preceding trial is resolved. At the back the crossing turns join the nape and the loose end remains visible. Fine highlights follow individual edges and the painting does not supply exact reverse folds.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "A shallow warm triangle shows between the crossed indigo laps. Its lower edge lies against the forehead without a cast-shadow gap. The warm reveal and neutral frontal views both read as a contiguous head covering. Fine horizontal cloth creases remain visible under close inspection.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 233,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

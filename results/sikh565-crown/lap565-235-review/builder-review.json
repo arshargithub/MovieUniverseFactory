@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "crest_and_nape": {
+        "path": "results/sikh565-crown/lap565-235-review/crest-and-nape.jpg",
+        "sha256": "944d6f478eb435a487ee5064ce10d62df9e32c8db904d7357d5326ccd4b99afe"
+      },
+      "front": {
+        "path": "results/sikh565-crown/lap565-235-review/pair-front.jpg",
+        "sha256": "c0f0aa71d189eab114dfa9bd1580111d84d519674ffaee58d053531475a0cb38"
+      },
+      "full": {
+        "path": "results/sikh565-crown/lap565-235-review/three-views.jpg",
+        "sha256": "108ba62463a981202a624fea188046c6e5798a87632720dd635c3bf3782c5927"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c235-lap565-dress/scene.blend",
+        "sha256": "5340ee0bdf1356db4ed66ce992e9e8e92df7be0f3bf70a42534f7319ef96395d"
+      },
+      "opposite": {
+        "path": "results/sikh565-crown/lap565-235-review/pair-right.jpg",
+        "sha256": "82bad854f148913bd8eb94a0e51f3ac92afcb0f7bdb9ec94647fdb54d2e6620b"
+      },
+      "portrait": {
+        "path": "results/sikh565-crown/lap565-235-review/pair-left.jpg",
+        "sha256": "3a2c9842b020a36dd01741bfa043d05d101cc3fcd7a754a7c1da7f81eec17a7d"
+      },
+      "wearing": {
+        "path": "results/sikh565-crown/lap565-235-review/controls.jpg",
+        "sha256": "4bf007d101e91b4288b33a750f59b0db2880e83b7cf5eadab9f94bfb99fbc1b2"
+      }
+    },
+    "version": "Native crown C235"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "In the straight view the two courses meet at a forward summit, with a diagonal from the crossing to each temple. The sides now taper upward from a wider base. The forehead opening remains connected to the temple folds on both sides. C234's exposed scalp islands are gone in all three neutral views.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The crest projects above the brow in the governing view and the long upper flank falls toward the nape. The primary diagonal lap remains legible from the brow to the ear. Fine breaks at the outer edge are softer in the rendered cotton than in the painting. The low back edge now turns inward rather than making C234's outward step.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "In the opposite quarter the front edge turns over toward the back. Successive diagonal turns retain volume and meet at the nape without transverse ribs. The mirrored portrait is directional. The construction turnaround and rear native control supply the winding evidence for the unseen side.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The triangle has a muted warm tint close to the forehead and a fine lower seam. I see no projecting brim, dark standoff or detached island in the neutral portrait, frontal or reverse three-quarter.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 235,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

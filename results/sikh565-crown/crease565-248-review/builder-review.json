@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "crest_and_nape": {
+        "path": "results/sikh565-crown/crease565-248-review/crest-and-nape.jpg",
+        "sha256": "02d99df6ece98091842d9eae44b93cb26068ecf2df9ba7f44f1cb9af924cf07e"
+      },
+      "front": {
+        "path": "results/sikh565-crown/crease565-248-review/pair-front.jpg",
+        "sha256": "0ff3f09fa010e3450474a42ed522bd6ac2d91a54493da83d2beb0d523c2154ea"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c248-crease565-dress/scene.blend",
+        "sha256": "72a1606a2ad10fa5f11dd2ae5b4c0f235e6ff87ca5496d548bf4233a25a1c407"
+      },
+      "opposite": {
+        "path": "results/sikh565-crown/crease565-248-review/pair-right.jpg",
+        "sha256": "e25da72237d235bc964a03336f4357b69e2381426d7bb4186b543ae6a9974362"
+      },
+      "portrait": {
+        "path": "results/sikh565-crown/crease565-248-review/pair-left.jpg",
+        "sha256": "4cb0247f558f4a12b23c79b5847e74964cca4e0bbf198645b1b8ec24827d0d13"
+      },
+      "registered_contour": {
+        "path": "results/sikh565-crown/crease565-248-review/portrait-trace.jpg",
+        "sha256": "2d4818673ac987540c39d3cfa685815552221ced6e17fa1cc55a4a88f85ace8f"
+      },
+      "wearing": {
+        "path": "results/sikh565-crown/crease565-248-review/controls.jpg",
+        "sha256": "aa965fa51669a8ae6bd075dac74a6fd3ef2bd4ed3c13736eba3f04d555a9f562"
+      }
+    },
+    "version": "Native crown C248"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The front view shows two diagonal cloth runs. The leading one crosses the center and ends over a short plane angled away from the viewer. From there the edge turns more steeply down toward the temples. At face size the outline changes direction at the fold. I can read this in the front view at thumbnail size. The construction study has a higher summit and more individually defined smaller folds on the right.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Against the original portrait the native crown now has a distinct break in direction over the forehead, a broad diagonal run from the front crest down across the temple, and a close lower corner at the nape. I judge the three-dimensional shape sufficiently angular in this view. The furthest forward part of the crest is now about 20 pixels inside the original at some heights on the 768-square registration. The drawing shows more ear and its cloth edges are more individually delineated. Those are the least exact areas.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The opposite view shows the leading ridge turning under and a second length laid over the side. The rearward flank has a softer edge than the frontal quarter. The rear control shows the two long runs crossing without the rectangular exposed end seen in the earlier attempt. Warm illumination and the covered control keep the summit, the low corner and the root visible wherever exposed. The original has no independent reverse portrait.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The exposed tan wedge is visible mainly as a change of color and a fine horizontal edge above the forehead. It meets the skin across the front and both temple views. The lower rim remains discernible in close-up and the painting has darker skin overall. I see a seated cloth layer in neutral and warm light.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 248,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}
