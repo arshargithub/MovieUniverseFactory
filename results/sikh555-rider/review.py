@@ -388,10 +388,10 @@ def prepare(slug,cycle,unit,*,diagnostic_hold=False):
                                                   evidence='Verified the file owner on all camera images; shape readback is independent of visual review.'))
     return folder
 
-def execute(folder,state,unit,observation,*,held=False):
+def execute(folder,state,unit,observation,*,held=False,checks=None):
     q=load(folder/'independent-input.json');prefix='sikh555-'+folder.name;cycle=state['cycle']
     builder=dict(task=TASK,unit=unit['name'],cycle=cycle,candidate=q['candidate'],
-                 checks=[dict(criterion=CRIT,cell='source',status='FAIL' if held else 'PASS',observation=observation,mismatches=[])])
+                 checks=checks if checks is not None else [dict(criterion=CRIT,cell='source',status='FAIL' if held else 'PASS',observation=observation,mismatches=[])])
     report=folder/'builder-review.json';write_once(report,builder)
     if not held:
         ordered_units555.builder(c,TASK,bind(report),prefix+'-builder')

@@ -499,3 +499,19 @@ def test_escalation_local_copy_cannot_escape_neutral_directory(case):
         o.run_frozen(case['c'],'diagnostic-grant',prompt,images,root/'neutral',
             root/'escape-response.json','diagnostic-call',escalation=escalation)
     assert not (root/root.name).exists()
+
+
+def test_design_reference_requires_whole_form_and_missing_cell_fails(case):
+    packet = case['packet']
+    packet['references'][0]['whole_form_authority'] = True
+    case['state']['brief']['production_contract397']['criteria'][0]['cells'].append('overall')
+    packet = o.packet_from_state(case['state'], packet['candidate'], packet['domain'], packet['builder'],
+                                 packet['views'], packet['references'])
+    packet['views'][0]['cells'].append('grasp:overall')
+    case['packet'] = packet
+    prompt, images = o.model_input(packet)
+    assert 'whole designed form first' in prompt['instructions']
+    assert 'grasp:overall' in prompt['image_order'][1]['cells']
+    assert len(images) == 3
+    with pytest.raises(ValueError, match='CELL_COVERAGE'):
+        observed(case)

@@ -201,6 +201,20 @@ def model_input(packet):
         'A physical reference is mechanics authority, not a requirement for photographic style. '
         'Do not assume modelled joints, artifact names or a previous result are correct. '
         'Return readiness and cells only; no overall PASS, Director approval, motion/audio judgment or numerical claims.')
+    if packet.get('purpose') == 'production':
+        prompt['instructions'] += (' For appearance corrections, compare the entire visible edited form against the applicable '
+            'positive design reference at its intended framing, as well as each local interface. Flag an observable '
+            'mismatch in the affected form even when the named detail checks succeed.')
+    if packet.get('purpose') == 'production' and any(
+        reference['role'] and reference.get('whole_form_authority') for reference in packet['references']
+    ):
+        prompt['instructions'] += (
+            ' Review the whole designed form first against the governing design image at matched facial or object landmarks. '
+            'Read the outer silhouette, proportions, crest and corner positions, negative spaces and material contrast at the '
+            'intended angle and check the reverse or opposite view. Identify where the form differs in image space. '
+            'Then judge local defects separately. A resolved contact edge or texture detail cannot clear a different overall form. '
+            'Distinguish an original view from mirrored or derived guides. When the supplied comparisons cannot show a required '
+            'relationship, mark that cell NOT_RUN. Report each declared cell independently.')
     if 'outcome_scope517' in packet:
         prompt['outcome_scope517'] = packet['outcome_scope517']
         prompt['instructions'] += (' Also inspect the complete visible affected regions against the original intent, including defects absent from the named cells. '
