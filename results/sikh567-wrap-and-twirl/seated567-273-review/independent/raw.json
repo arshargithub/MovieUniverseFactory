@@ -1,0 +1,182 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "The frontal silhouette, crossover and forehead interface are visible beside the governing frontal reference."
+      },
+      {
+        "id": "left",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The portrait-facing crest, descending diagonal, lower rear corner and forehead contact are visible."
+      },
+      {
+        "id": "right",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The opposite crown, winding and temple interface are visible; the hanging free end is largely concealed behind the head and beard."
+      },
+      {
+        "id": "whole",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The frontal, complementary quarter and rear panels collectively expose the wrap silhouette, rear winding and free end."
+      },
+      {
+        "id": "wearing",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The uncovered candidate panels and rear panel expose the required regions. The covered variant conceals part of the face but does not prevent review using the other panels."
+      },
+      {
+        "id": "registered_front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "The facial registration permits direct comparison of crown height, lateral extent, temple endpoints and forehead opening."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "PASS",
+        "observation": "At the registered facial landmarks, the candidate closely follows the frontal reference's crown envelope, substantial lateral width and low temple endpoints. The broad angular crossover and triangular forehead opening remain legible.",
+        "reference_comparable": true,
+        "projection_limits": "The registered frontal comparison establishes frontal proportions; depth and rear winding require the complementary panels.",
+        "mismatches": [],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "PASS",
+        "observation": "The broad cloth sweep descends from the forward crest to the low rear corner, preserving the portrait's principal diagonal and substantial wrap mass. The taller crown is consistent with the governing frontal reference. The hanging cloth continues visibly from behind the wrap.",
+        "reference_comparable": true,
+        "projection_limits": "The original portrait governs fold direction and the lower rear corner; its crown height does not override the registered frontal reference.",
+        "mismatches": [],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "PASS",
+        "observation": "The opposite view retains the forward crossover, substantial crown and descending side folds. Its complementary winding is consistent with the actual profile studies, and the rear candidate panel shows the crossing bands continuing into the lower wrap.",
+        "reference_comparable": true,
+        "projection_limits": "The mirrored portrait supplies inferred direction only. The actual profile and rear studies govern winding. The free end is mostly concealed at this quarter but is exposed in the portrait and rear candidate panels.",
+        "mismatches": [],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "The cloth edges follow the forehead and temples without a visible floating rim. The forehead opening remains close to the reference, and the rear lower edge sits against the nape without visible separation.",
+        "reference_comparable": true,
+        "projection_limits": "The images establish visible seating at the exposed interfaces; concealed underside contact is not directly shown.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "PASS",
+      "observation": "Across the supplied candidate panels, the complete wrap preserves the registered frontal scale, substantial silhouette, crest, descending diagonal and seated forehead and rear edges. Inspection of both temple outlines, the back slope, rear winding and exposed free end reveals no additional blocking or uncertain form issue.",
+      "views": [
+        "front",
+        "left",
+        "right",
+        "whole",
+        "wearing",
+        "registered_front"
+      ],
+      "unlisted_findings": []
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23319-3495-7210-a763-f44ce2e5a5aa",
+    "turn_id": "01a23319-34fc-7960-b5bc-6168c9328547",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22603,
+        "inputTokens": 19870,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2733,
+        "reasoningOutputTokens": 1832
+      },
+      "last": {
+        "totalTokens": 22603,
+        "inputTokens": 19870,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2733,
+        "reasoningOutputTokens": 1832
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

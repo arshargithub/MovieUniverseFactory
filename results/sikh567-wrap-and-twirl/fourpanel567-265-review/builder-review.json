@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh567-wrap-and-twirl/fourpanel567-265-review/pair-front.jpg",
+        "sha256": "ad90a11176b611ea06c45983024fb6b32184d98449bb6803d115741d66e16665"
+      },
+      "left": {
+        "path": "results/sikh567-wrap-and-twirl/fourpanel567-265-review/pair-left.jpg",
+        "sha256": "c8bf54e17c996cedaf3d03d27dff4f884b97948bc0c077ec127e1eb709779170"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c265-fourpanel567-dress/scene.blend",
+        "sha256": "c6afdb543b25054a0a803a303229ce36c27f0268d2a9d293136379786d2eb01d"
+      },
+      "registered_front": {
+        "path": "results/sikh567-wrap-and-twirl/front-trace-265.jpg",
+        "sha256": "42d1b7c5abd9e9dd17e088a73a45595ae28d40277faaa28c4f7d53c7777a2e9d"
+      },
+      "right": {
+        "path": "results/sikh567-wrap-and-twirl/fourpanel567-265-review/pair-right.jpg",
+        "sha256": "f8a12181e3ef134641ed31005d53ac54092f68ff7b2e61a252b39982f381f7e1"
+      },
+      "wearing": {
+        "path": "results/sikh567-wrap-and-twirl/fourpanel567-265-review/wearing.jpg",
+        "sha256": "cbfd18f3b2f91bdc03a3d5ef75323d814103e30a4ec9733d6518ec03c10d5cdc"
+      },
+      "whole": {
+        "path": "results/sikh567-wrap-and-twirl/fourpanel567-265-review/three-angles.jpg",
+        "sha256": "03300d6da2019dba9ee8c9c35903f9a3544a2a4a33d72ffde75ea1d867908379"
+      }
+    },
+    "version": "fourpanel567 C265"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The registered front matches the substantial height, width and asymmetric upper envelope. The continuous broad diagonal tapers at the sideburn.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The main diagonal reaches the low corner but the lower side still contains a crosswise puckered turn. The source carries a cleaner overlapping course through this area.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The side above the visible ear is dented and a small isolated skin-colored spot appears through the cloth. These distortions are visible at the actual quarter view.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The ochre panel remains seated and the lower forehead edge follows the skin. The hanging end is attached and the rear winding remains visible.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 265,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

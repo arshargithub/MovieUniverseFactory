@@ -1,0 +1,155 @@
+{
+  "domain": "The recurring rider\u2019s beard falls from the chin and jaw, dark and broad with restrained natural waves. In true profile the lower face has an identifiable chin; the hair hangs under it and the outline does not balloon forward of the nose. The moustache grows from the lip and descends into the cheeks. Judge the exposed beard only.",
+  "candidate": {
+    "version": "twirlfollicleroot567 C283",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c283-twirlfollicleroot567-dress/scene.blend",
+        "sha256": "e49e662c58162711c81344e24fcbdf40b268b7371a72199e9b2334995d391a95"
+      },
+      "front": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/pair-front.jpg",
+        "sha256": "c7412bfa574f0fc5a5ebe718e8d19501892ee5824b12d1f51d6b63f072ea0421"
+      },
+      "left": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/pair-left.jpg",
+        "sha256": "ce2f1d4d054c21fb4fa8445dec3e67232556d1a1db55c1102f76cab9ba4edda3"
+      },
+      "right": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/pair-right.jpg",
+        "sha256": "a7b73fa404999fb475b85ea9e6f95a10ab4d43ef5c0d6033ec0498ba4508f203"
+      },
+      "whole": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/three-angles.jpg",
+        "sha256": "1f20532995aa8818ade61029652436d47826d1b4fa8eb9900dc7848cd9d80cd9"
+      },
+      "lip_detail": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/lip-detail.jpg",
+        "sha256": "ab7175e8d47b443560b9689cff697ef7f0d4c74f096ae5bdf5432f693bd9ee60"
+      },
+      "profile": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/reference-and-native-profile.jpg",
+        "sha256": "d7f3199ab5fe690fc7915fbc198e8dc7219185262648bb9b4ae36653242124b5"
+      },
+      "hero_lip": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/hero-lip.jpg",
+        "sha256": "d19a387e358b5906b4246cd020f92d0c48304db3572a944a432052b4a506791a"
+      }
+    }
+  },
+  "criteria": [
+    "two_view_fit"
+  ],
+  "views": [
+    {
+      "id": "left",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/pair-left.jpg",
+        "sha256": "ce2f1d4d054c21fb4fa8445dec3e67232556d1a1db55c1102f76cab9ba4edda3"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "right",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/pair-right.jpg",
+        "sha256": "a7b73fa404999fb475b85ea9e6f95a10ab4d43ef5c0d6033ec0498ba4508f203"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "whole",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/three-angles.jpg",
+        "sha256": "1f20532995aa8818ade61029652436d47826d1b4fa8eb9900dc7848cd9d80cd9"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "lip_detail",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/lip-detail.jpg",
+        "sha256": "ab7175e8d47b443560b9689cff697ef7f0d4c74f096ae5bdf5432f693bd9ee60"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "profile",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/reference-and-native-profile.jpg",
+        "sha256": "d7f3199ab5fe690fc7915fbc198e8dc7219185262648bb9b4ae36653242124b5"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "hero_lip",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleroot567-283-review/hero-lip.jpg",
+        "sha256": "d19a387e358b5906b4246cd020f92d0c48304db3572a944a432052b4a506791a"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "portrait_reference",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "role": "The original portrait governs the character of the moustache: a dark parted root, descending wing and a tapered return visible against the far cheek. Inspect the lip opening and how each root flows into the beard.",
+      "limits": "The artwork has hard, warm side-light. Use shape, direction and continuity without requiring identical studio highlights.",
+      "whole_form_authority": true,
+      "whole_form_cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "front_reference",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/actor-turnaround.png",
+        "sha256": "25a701433545747bbdd94ba4a11baba99ce936eef9b60a6a404984ac0561db6a"
+      },
+      "role": "The actual front and true side studies govern the downward and outward growth, depth along the cheek, and how the curled ends rise beyond the low point. The visible lip and beard silhouette also matter.",
+      "limits": "The profile is an actual source. The opposite three-quarter painting is inferred from the original and does not require perfect symmetry.",
+      "whole_form_authority": true,
+      "whole_form_cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    }
+  ]
+}

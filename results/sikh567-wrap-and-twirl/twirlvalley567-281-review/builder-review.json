@@ -1,0 +1,65 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh567-wrap-and-twirl/twirlvalley567-281-review/pair-front.jpg",
+        "sha256": "e4a306ae80dcca1f50e85f216575d5b92980cffe9a9edcbc7fe6981e36116f17"
+      },
+      "hero_lip": {
+        "path": "results/sikh567-wrap-and-twirl/twirlvalley567-281-review/hero-lip.jpg",
+        "sha256": "6ca397603ffe1d2a2827018a3d6b8e306112dd6eb7273d5257d51fcc9b1f587f"
+      },
+      "left": {
+        "path": "results/sikh567-wrap-and-twirl/twirlvalley567-281-review/pair-left.jpg",
+        "sha256": "8ca2c45149cd51a6405393db874b803a33fdbd4069e996455135e5f583a096a6"
+      },
+      "lip_detail": {
+        "path": "results/sikh567-wrap-and-twirl/twirlvalley567-281-review/lip-detail.jpg",
+        "sha256": "69c4062defd2cf179017c9245dae950c8df814eaddfff2c21e0e3a350229dcf7"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c281-twirlvalley567-dress/scene.blend",
+        "sha256": "16fa05617fad53fa7d41876a8abed0c02d810add1d848177cbc34f521c445168"
+      },
+      "profile": {
+        "path": "results/sikh567-wrap-and-twirl/twirlvalley567-281-review/reference-and-native-profile.jpg",
+        "sha256": "b4e42d090120c0e0507c60eb96af80bccab55d518040ef326e0bab85e6dc2337"
+      },
+      "right": {
+        "path": "results/sikh567-wrap-and-twirl/twirlvalley567-281-review/pair-right.jpg",
+        "sha256": "22cb6e3bffaca130ca4b3c0a50c6bff65e1ef582c287d8dc001d73217c8468a0"
+      },
+      "whole": {
+        "path": "results/sikh567-wrap-and-twirl/twirlvalley567-281-review/three-angles.jpg",
+        "sha256": "262e176e3b2dfae54cbcf9e1e48cc6068dffda7703f3b4da663313d7fbbf31a7"
+      }
+    },
+    "version": "twirlvalley567 C281"
+  },
+  "checks": [
+    {
+      "cell": "growth",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The hairs descend from a central part across the mouth corners before the longer fibres turn outward. The frontal reference and rendered lip now have a narrower, peaked opening between the wings, with the centre of each lip visible. Individual strand groups interrupt the lower edge. At close magnification the render's side bundles have more regular comb marks than the painted original.",
+      "status": "PASS"
+    },
+    {
+      "cell": "tips",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "I can follow both gathered ends through a low point into an upward return from the front and in the portrait. The opposite quarter reveals the far-side upturn clear of the beard, while in a true lateral view the near twirl sits close to the cheek. The hooked end is abbreviated by foreshortening in profile, and the lengths differ slightly.",
+      "status": "PASS"
+    },
+    {
+      "cell": "groom",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The lip corners have more overlapping hair and the lower beard narrows toward small uneven locks beneath the chin instead of ending in the previous wide arc. The portrait, opposite and true side show a hanging beard under the chin. The native face and turban match their controls. The diffuse studio light makes the locks look softer than the directional light in the artwork.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 281,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

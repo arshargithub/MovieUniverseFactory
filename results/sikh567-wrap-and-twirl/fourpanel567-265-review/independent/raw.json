@@ -1,0 +1,217 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Frontal silhouette, crossover, temple edges and forehead interface are visible."
+      },
+      {
+        "id": "left",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Portrait quarter shows the crown, descending side folds, temple edge and hanging cloth."
+      },
+      {
+        "id": "right",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Opposite crown and temple are visible; most of the free end is concealed behind the head and beard."
+      },
+      {
+        "id": "whole",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Front, both quarters and rear expose the overall wrap and visible contact edges."
+      },
+      {
+        "id": "wearing",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Uncovered panels expose the required forms and rear edge; the covered panel obscures part of the face."
+      },
+      {
+        "id": "registered_front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Registered frontal comparison exposes crown scale, lateral outlines and forehead fit; the lower rear is outside the framing."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The registered comparison supports close overall frontal width and crown height. However, the screen-left lower temple terminates in a blunt, bunched projection extending below the reference's cleaner tapered diagonal edge. Matching the upper envelope does not resolve that silhouette difference.",
+        "reference_comparable": true,
+        "projection_limits": "The registered front establishes frontal scale and outlines, not quarter depth or rear winding.",
+        "mismatches": [
+          {
+            "observation": "The screen-left temple outline has a bulky hanging corner instead of the reference's continuous tapered descent.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The substantial crown and hanging cloth are present, but the broad diagonal folds buckle into short corrugated bends near the lower rear corner. The original portrait carries longer, more continuous descending folds into that corner and a more distinctly angular forward crest. The permitted taller crown does not account for these differences.",
+        "reference_comparable": true,
+        "projection_limits": "The original portrait governs fold direction and corner shape; absolute crown size is governed by the registered frontal reference.",
+        "mismatches": [
+          {
+            "observation": "The lower side folds bunch and turn abruptly instead of maintaining the long descending diagonal into the rear corner.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The forward crest reads as a softened rounded roll rather than the reference's angular ridge.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The opposite side has a conspicuous zigzag fold termination and rounded outward bulge above and behind the ear. The actual profile reference shows a more continuous oblique winding seated along that side. The mirrored portrait provides directional guidance only and is not used to require identical opposite-side winding.",
+        "reference_comparable": true,
+        "projection_limits": "The supplied actual profile supports comparison of side winding and temple termination, but is not an identical quarter projection. The concealed free end cannot establish its full descending shape from this quarter.",
+        "mismatches": [
+          {
+            "observation": "Abrupt stepped folds and the projecting lower side lobe interrupt the reference's continuous descending side envelope.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "The exposed forehead boundary remains seated across the front and both quarters, without a visible open gap. The rear views also show the lower wrap resting against the hairline without an evident floating nape edge.",
+        "reference_comparable": true,
+        "projection_limits": "Only exposed interfaces can be assessed; contact beneath the cloth and behind the free end is concealed.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "Frontal scale is close and visible brow and nape seating are maintained, but the lower temple silhouettes, quarter-view descending folds and forward crest still differ from the governing forms.",
+      "views": [
+        "front",
+        "left",
+        "right",
+        "whole",
+        "wearing",
+        "registered_front"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "rear wrap and free end",
+          "observation": "The visible free end reads as a heavily crumpled strip with abrupt dark facets rather than the portrait's longer flowing folded cloth. Its mostly concealed opposite-quarter presentation leaves the required descending read on that side unresolved.",
+          "views": [
+            "left",
+            "right",
+            "whole",
+            "wearing"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a232f6-0864-7b01-a674-12631f78fbbb",
+    "turn_id": "01a232f6-08c7-7553-adef-21403af5ea29",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22550,
+        "inputTokens": 19886,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2664,
+        "reasoningOutputTokens": 1552
+      },
+      "last": {
+        "totalTokens": 22550,
+        "inputTokens": 19886,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2664,
+        "reasoningOutputTokens": 1552
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

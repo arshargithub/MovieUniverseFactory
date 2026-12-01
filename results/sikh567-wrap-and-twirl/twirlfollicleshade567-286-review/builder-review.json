@@ -1,0 +1,65 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleshade567-286-review/pair-front.jpg",
+        "sha256": "c501fdcf2b4ad9f1f14c739e62415248ac7b39ef57be42fec5524726243c002f"
+      },
+      "hero_lip": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleshade567-286-review/hero-lip.jpg",
+        "sha256": "7fcda4c42e2aa0f84935834e3c171baceaf596f2bf8efa49d34ae99adbc9ddcc"
+      },
+      "left": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleshade567-286-review/pair-left.jpg",
+        "sha256": "c1177a814c772b098dd5c2d29eefa857ce695bf623e65f2d259f1fdb39b78fba"
+      },
+      "lip_detail": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleshade567-286-review/lip-detail.jpg",
+        "sha256": "9b18b08bc0ec9a51fc0f7f5321193727b22ce48bf0ea2b8a1bd54af0cf19b20d"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c286-twirlfollicleshade567-dress/scene.blend",
+        "sha256": "2588947f2fee76dffea36f382e2e1fe37b1561795a33ad614c9853f761fff099"
+      },
+      "profile": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleshade567-286-review/reference-and-native-profile.jpg",
+        "sha256": "e23158f2d21bd01517e201ab104e7c67841e991f6f659627d60fdf093ad3a75a"
+      },
+      "right": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleshade567-286-review/pair-right.jpg",
+        "sha256": "a67beb5f1c42dc9cb5cb2c0ccf9fda73114ccd068da34542e8ca94febb395963"
+      },
+      "whole": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfollicleshade567-286-review/three-angles.jpg",
+        "sha256": "25bef107516a6b46326b287db994c0c1eb7b443c9c9f268db03d1806fbd96612"
+      }
+    },
+    "version": "twirlfollicleshade567 C286"
+  },
+  "checks": [
+    {
+      "cell": "growth",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The visible root is joined beneath the nose. Short hairs cross down and outward on both sides, and the dark wings frame a small opening over the centre of the lip. The current upper-lip texture reads more softly in studio light than in the original painting. The very bright clumps visible in C285 are gone.",
+      "status": "PASS"
+    },
+    {
+      "cell": "tips",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Both tips turn through a low point and back upward at the cheeks. In the registered portrait the nearer return curves inward over the underlying lock while the far end projects as a fine hook. The opposite quarter and true side explain the foreshortening; the heavier bands from C279 do not form the terminal silhouette. The finest hairs are less visible in the frontal studio light.",
+      "status": "PASS"
+    },
+    {
+      "cell": "groom",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The middle of the mouth and the lower lip remain readable while shorter hairs descend by each corner. At the quarter and profile the beard drapes from the sides to multiple uneven lower locks under the chin. At the frontal 695-pixel row the earlier candidate ended in 24 pixels of hair, the current in about 80 and the reference in about 90. The reference has additional flyaways at the very bottom and crisper individual strands in side light.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 286,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

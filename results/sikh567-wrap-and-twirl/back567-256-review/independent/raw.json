@@ -1,0 +1,211 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Frontal crown, temple outlines and forehead interface are visible."
+      },
+      {
+        "id": "left",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Portrait quarter reveals the crest, descending wrap, rear corner and forehead contact."
+      },
+      {
+        "id": "right",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Opposite quarter reveals the forward bulge, diagonal folds, rear termination and forehead interface."
+      },
+      {
+        "id": "whole",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The frontal and quarter panels show the complete crown; the hanging end is visible from the front and portrait quarter."
+      },
+      {
+        "id": "wearing",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Rear and uncovered panels supplement the wrap and nape inspection. The covered panel also exposes the forehead interface."
+      },
+      {
+        "id": "registered_front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "The registered frontal comparison reveals close upper crown alignment and differences at the lower temple outlines."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The registered upper crown broadly follows the reference width and height, and the angular crossover is recognizable. Both lower side outlines terminate higher and more bluntly than the reference's descending, tapered temple corners, particularly on image-left.",
+        "reference_comparable": true,
+        "projection_limits": "The registered frontal panel governs frontal scale; the other reference panels do not establish matched reverse proportions.",
+        "mismatches": [
+          {
+            "observation": "The lower temple corners are shortened and rounded, changing the frontal silhouette despite the close upper crown alignment.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The broad diagonal follows the original portrait's direction, but its rear outline forms a projecting rounded shelf and stepped lower mass. The original has a more continuous descending sweep into a tapered lower rear corner.",
+        "reference_comparable": true,
+        "projection_limits": "The original portrait governs fold direction and corner character. Its crown height is not used to override the registered frontal size.",
+        "mismatches": [
+          {
+            "observation": "The descending cloth resolves into a blunt, bulging rear termination instead of the reference's elongated tapered corner.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The opposite quarter retains the diagonal winding, but the forward outline hangs as a rounded bulb and the descending bands accumulate into a thick rounded rear termination. This weakens the angular crest and long descending form established by the design guidance.",
+        "reference_comparable": true,
+        "projection_limits": "The opposite painting is mirrored guidance, not an original opposite observation; comparison supports fold direction and silhouette character, not exact reverse dimensions.",
+        "mismatches": [
+          {
+            "observation": "The rounded forward lobe and bulky rear termination interrupt the intended angular crest-to-corner sweep.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "The forehead cloth follows the skin across the exposed triangular opening without a visible floating edge. The rear control also shows the lower wrap seated against the nape.",
+        "reference_comparable": true,
+        "projection_limits": "Contact is assessed at visible interfaces; concealed contact beneath the wrap cannot be established from these images.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The seated forehead and broadly aligned upper frontal crown do not resolve the shortened temple corners or the rounded quarter-view terminations. The visible free end also differs from the original folded drape.",
+      "views": [
+        "front",
+        "left",
+        "right",
+        "whole",
+        "wearing",
+        "registered_front"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "rear wrap and free end",
+          "observation": "The exposed hanging end has a flat, sharply triangular outline and abrupt angular fold breaks, rather than the gathered, substantial descending cloth visible in the original portrait.",
+          "views": [
+            "left",
+            "whole",
+            "wearing"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a232c9-1124-7ea3-9204-17c5969d4ab7",
+    "turn_id": "01a232c9-1176-7731-8eb1-cfa9b9c3bf4d",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 20988,
+        "inputTokens": 18478,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2510,
+        "reasoningOutputTokens": 1492
+      },
+      "last": {
+        "totalTokens": 20988,
+        "inputTokens": 18478,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2510,
+        "reasoningOutputTokens": 1492
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

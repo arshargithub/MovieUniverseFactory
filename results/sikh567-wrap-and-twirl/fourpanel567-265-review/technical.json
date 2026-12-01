@@ -1,0 +1,180 @@
+{
+  "native": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c265-fourpanel567-dress/scene.blend",
+    "sha256": "c6afdb543b25054a0a803a303229ce36c27f0268d2a9d293136379786d2eb01d"
+  },
+  "source_frames": {
+    "front": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c265-fourpanel567-front/frame.png",
+      "sha256": "1a853f68ed08ab68eddcbd10d42bad8a3591cbd9426536b092ddf48f85cf6c06"
+    },
+    "left": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c265-fourpanel567-left/frame.png",
+      "sha256": "baaf1c64508e149e54b80e57ae6af33deea1ed90e87daca2e376f12abfae10db"
+    },
+    "right": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c265-fourpanel567-right/frame.png",
+      "sha256": "5b1764270c6272e8c24bd253b834417a871c55b6ff21db5ccf3df4e4bf186799"
+    },
+    "rear": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c265-fourpanel567-rear/frame.png",
+      "sha256": "1f6bea66a29b59a5eeef56b79fdc5abd0bc465f16073b3a423861894a9874bcb"
+    },
+    "covered": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c265-fourpanel567-covered/frame.png",
+      "sha256": "4fc6c90926e7d9318d71b42e4fb609e71e350268c72d33f164521f6ccf097347"
+    },
+    "reveal": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c265-fourpanel567-reveal/frame.png",
+      "sha256": "c1362b02dcd0a131c1f36a174d4fd8821132066b1f4c7e57ceb51f1295a3f456"
+    }
+  },
+  "patch": {
+    "actual_hem_change": 0.0,
+    "atlas": "packed sRGB",
+    "centerline_length_error": 1.8440186977386475e-07,
+    "corrected_projected_fall_px": 245,
+    "covered_panel_geometry_change": 0.0,
+    "crest_preserved": 0.0,
+    "crown_ray_misses": 168,
+    "dye_parent": "sikh552-rider-face-turban-c255-edge567-dress",
+    "ear_pixel_surfaces": {
+      "Pagg | continuous wrapped cloth and tucked end": {
+        "distance": 11.678869694638626,
+        "normal": [
+          0.29621943831443787,
+          -0.951206624507904,
+          -0.08637163788080215
+        ],
+        "pos": [
+          0.8118024468421936,
+          0.04640007019042969,
+          0.07696790993213654
+        ]
+      },
+      "Sikh rider head": {
+        "distance": 11.677465691391687,
+        "normal": [
+          0.3020586371421814,
+          -0.9318670034408569,
+          0.20095911622047424
+        ],
+        "pos": [
+          0.8118024468421936,
+          0.04499626159667969,
+          0.07699128985404968
+        ]
+      }
+    },
+    "ear_point_local": [
+      0.8118024468421936,
+      0.04499626159667969,
+      0.07699128985404968
+    ],
+    "face_reference_fit": true,
+    "final_inward": 0,
+    "first_hem_shift": 0.0,
+    "flat_colour_diagnostic": false,
+    "folded_return_faces": 568,
+    "forehead_seam_displacement": 0.0,
+    "four_actual_panels": true,
+    "free_end_displacement": 0.973848819732666,
+    "front_fit_max": 0.3078400102250128,
+    "geometry_held": true,
+    "hem_change": 0.20235320925712585,
+    "hem_median_gap_after": 0.024000000081049633,
+    "hem_median_gap_before": 0.023755312305638876,
+    "high_frequency_peak": 0.02595207840204239,
+    "joined_top_gap": 0.0,
+    "lateral_ear_clearance": 0.11099975358205907,
+    "loose_end_root_movement": 0.0,
+    "lower_crossing_present": true,
+    "matched_lower_curves": true,
+    "material_width_error": 1.0058283805847168e-07,
+    "max_new_crown_shift": 0.1144033893942833,
+    "multiview_fitted": true,
+    "multiview_hem_landmarks": 13,
+    "nape_shift_range": [
+      -0.011386725582752267,
+      0.20798025517352797
+    ],
+    "new_facing_quads": 2880,
+    "new_rear_courses": [
+      "Pagg | long upper rear lap",
+      "Pagg | opposite diagonal rear lap"
+    ],
+    "original_panel_width_range": [
+      0.18478501925131224,
+      0.5515582668729739
+    ],
+    "outer_lap_faces": 6998,
+    "packed_shared_atlas": "worn-indigo.png",
+    "panel_delta": 0.07492394745349884,
+    "parent": "sikh552-rider-face-turban-c264-seam567-dress",
+    "pinned_forehead_and_root": true,
+    "pinned_row_error": 0.0,
+    "pressed_surface_vertices": 8562,
+    "readback_parent": "sikh552-rider-face-turban-c260-outerturn567-dress",
+    "rear_lap_seated_vertices": 2290,
+    "rear_source": "actual rear panel of the actor turnaround",
+    "rebuilt_inward": 0,
+    "rebuilt_owners": {
+      "Pagg | continuous wrapped cloth and tucked end": 556,
+      "Sikh rider head": 1
+    },
+    "registered_rear_faces": 8592,
+    "returned_hem_max_separation": 0.0,
+    "root_seam": 0.0,
+    "seam_delta": 0.0,
+    "seated_facing_max_root_error": 0.0040000000000000036,
+    "skin_clearance_points": 2553,
+    "skin_interferences_corrected": 1443,
+    "source_inward": 2751,
+    "source_owners": {
+      "Pagg | continuous wrapped cloth and tucked end": 557
+    },
+    "surface_only": false,
+    "temple_curve_fitted": true,
+    "temple_hem_lift_px": 35.0,
+    "top_closed_triangles": 320,
+    "tucked_ends_below_mm_native": -0.038000000000000034,
+    "upper_form_displacement": 1.295538603951485e-06,
+    "visible_wrap_objects": [
+      {
+        "material": [
+          "Indigo folded cotton",
+          "Indigo | loose end of the same cotton"
+        ],
+        "name": "Pagg | continuous wrapped cloth and tucked end"
+      },
+      {
+        "material": [
+          "Inner face of indigo cotton"
+        ],
+        "name": "Pagg | turned temple selvage"
+      },
+      {
+        "material": [
+          "Indigo folded cotton"
+        ],
+        "name": "Pagg | folded top return"
+      },
+      {
+        "material": [
+          "Indigo folded cotton"
+        ],
+        "name": "Pagg | registered upper rear fold"
+      },
+      {
+        "material": [
+          "Indigo folded cotton"
+        ],
+        "name": "Pagg | returned close outer edge"
+      }
+    ],
+    "warm_brow_texels": 26839,
+    "wrapped_flanks": true,
+    "wrapped_phase_radians": 4.61329460144043
+  },
+  "original_head_positions_identical": true
+}

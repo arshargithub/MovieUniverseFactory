@@ -1,0 +1,65 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/pair-front.jpg",
+        "sha256": "403f423316b488ddcfb478b3adc02e98f951650e58e850fb8f4b1ab33a22ec0f"
+      },
+      "hero_lip": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/hero-lip.jpg",
+        "sha256": "49aa6e745c912e4b921c05c9fe395df31700cab0b3d2bd65871d56b5a2193f61"
+      },
+      "left": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/pair-left.jpg",
+        "sha256": "866514e7ee801e20786dbf0f91e9fbe22ee9c7e2aa02c627b4cad77f777dc81a"
+      },
+      "lip_detail": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/lip-detail.jpg",
+        "sha256": "c32a90c54ec0d02ffcd31506717128d421f53f6d71ec756afbb69cf45a4c012b"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c279-twirlfree567-dress/scene.blend",
+        "sha256": "906668c082f350f61c63bd5f55fd807b5747af9b101b391f1f0a8fa02a257e70"
+      },
+      "profile": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/reference-and-native-profile.jpg",
+        "sha256": "efc5c6bf18b6413fb5e8c79cb11e43745f7ebeea568c6a8c2fa1334e963abf91"
+      },
+      "right": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/pair-right.jpg",
+        "sha256": "e72034fd911328f1402dc48cdd41c72607360ffa268c58c5d838ef3ee751772b"
+      },
+      "whole": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/three-angles.jpg",
+        "sha256": "e4ef912912678559e561974735c406a204473039f89ee995f359e3756b01c3f2"
+      }
+    },
+    "version": "twirlfree567 C279"
+  },
+  "checks": [
+    {
+      "cell": "growth",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The moustache parts immediately under the nose. The first hairs descend and spread over the lip, with short fibres crossing the longer sweep. Both wings come from that root and stay continuous to the turn. The studio highlights on the combed ends are more regular than the painted strokes.",
+      "status": "PASS"
+    },
+    {
+      "cell": "tips",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Both ends rise above their low point in the frontal view. In the hero and opposite three-quarters I can follow the near curl and see the far tip lift clear of the face. The true side shows a foreshortened turn with its bulk against the upper cheek and the longer fibres curving forward. End lengths and light differ slightly. It reads as a deliberately groomed twirl.",
+      "status": "PASS"
+    },
+    {
+      "cell": "groom",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The upper lip is visible through the central opening and the lower lip remains exposed across the front and both quarters. The roots sit beneath the nostrils and the ends sit above the beard. The same-sightline controls show the earlier beard envelope and fitted face. A few upper-cheek hairs overlap the rear of the twirl as in the sources.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 279,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

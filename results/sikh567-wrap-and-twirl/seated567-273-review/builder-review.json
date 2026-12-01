@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh567-wrap-and-twirl/seated567-273-review/pair-front.jpg",
+        "sha256": "66d2de13cbe10ed2469bb192b4e0751adbbab43aa79f1f317112e09c0cee5d83"
+      },
+      "left": {
+        "path": "results/sikh567-wrap-and-twirl/seated567-273-review/pair-left.jpg",
+        "sha256": "af062f7a26c0170d3ca6621f6433666966d701c70d676191a8f97c03668a145f"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c273-seated567-dress/scene.blend",
+        "sha256": "d150e5014ab8ce96a8ae0d302e1fd6a04f6f0df8a15e6601d6c3efbde10f026a"
+      },
+      "registered_front": {
+        "path": "results/sikh567-wrap-and-twirl/front-trace-273.jpg",
+        "sha256": "d9469717bd65e26e1947173db9184fdf2eb138dbc251ec294f8057c858b8b918"
+      },
+      "right": {
+        "path": "results/sikh567-wrap-and-twirl/seated567-273-review/pair-right.jpg",
+        "sha256": "8bb22056129292c093bfd41cf2d4ffb3b09ce94b0b5eaf4307e767eebb4a3cf3"
+      },
+      "wearing": {
+        "path": "results/sikh567-wrap-and-twirl/seated567-273-review/wearing.jpg",
+        "sha256": "6e5fd411a1c1e48735cae8286f7be8650fc599fc76e9cc1fa30f9cc3dbd245b4"
+      },
+      "whole": {
+        "path": "results/sikh567-wrap-and-twirl/seated567-273-review/three-angles.jpg",
+        "sha256": "a7a2618c24ec2104d2f91624bb233953dc085ae3751dc5cee1161df736f46c70"
+      }
+    },
+    "version": "seated567 C273"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "On eye-registered 768 px frontal images I measure 407.4 px across against 407.5 in the study, a crest 1.8 px lower, and mean upper outline separation 2.64 px. The front crosses diagonally over a seated ochre triangle. The lower temple points overlap the actual face differently, by about 20 px on the viewer's left and 10 px on the right.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "In the hero camera the peak is forward, on the right of the image, and the prominent turn runs diagonally to a much lower termination behind the ear. The transverse fold that cut across this band in C272 has gone. There are shallow creases behind the high point. The narrower, pinched loose end folds toward the shoulder. The frontal study governs its greater overall volume than in the original painting.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The opposing wrap descends on the other side of the crossing in long courses with a visible lower return. Both actual profile studies show different courses on each side. In the rear, indigo returns cross the nape and horizontal cloth fills the upper centre as in the true rear study. Soft studio highlights emphasise some edges. I see no raised cap over an empty centre or a split in the visible scalp.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The ochre forehead cloth follows the brow surface from front and both quarters. The temple hems terminate against the head; the triangular patch has visible fine crosswise lines. The silhouette of the shoulder end changes width and folds near its tip. The accepted face coordinates are preserved.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 273,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

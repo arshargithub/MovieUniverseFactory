@@ -1,0 +1,65 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh567-wrap-and-twirl/twirlreliefbase567-289-review/pair-front.jpg",
+        "sha256": "71a3b0fcc3118a13690dea0777f62a6c7779842b4f359714d76a527e462da597"
+      },
+      "hero_lip": {
+        "path": "results/sikh567-wrap-and-twirl/twirlreliefbase567-289-review/hero-lip.jpg",
+        "sha256": "7a225a4703af2ce33e6b69b4a3d9e32739b83bf27b837ddffaba34f78a9653b1"
+      },
+      "left": {
+        "path": "results/sikh567-wrap-and-twirl/twirlreliefbase567-289-review/pair-left.jpg",
+        "sha256": "ceb6af259cb21c7e5dda49d83a1792d77399ab9dfc0441b3b5fd2f6bc0c58807"
+      },
+      "lip_detail": {
+        "path": "results/sikh567-wrap-and-twirl/twirlreliefbase567-289-review/lip-detail.jpg",
+        "sha256": "0e1203548cb98e003bb1c8f46ef3a54d4b77cff0787be2552273158e70ddc82d"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c289-twirlreliefbase567-dress/scene.blend",
+        "sha256": "042f20351f69d275b11daf7ef9126245efc076382fb79317fea5c1a97319d5d0"
+      },
+      "profile": {
+        "path": "results/sikh567-wrap-and-twirl/twirlreliefbase567-289-review/reference-and-native-profile.jpg",
+        "sha256": "f9338cb026bc765a285b0c31b18cc78177e66a0f29ba944a793d32550749f7e7"
+      },
+      "right": {
+        "path": "results/sikh567-wrap-and-twirl/twirlreliefbase567-289-review/pair-right.jpg",
+        "sha256": "1e133a7a8cfeb8526dff3bcd7269261d33aaab101017f74e22bdbb12966fe8a0"
+      },
+      "whole": {
+        "path": "results/sikh567-wrap-and-twirl/twirlreliefbase567-289-review/three-angles.jpg",
+        "sha256": "4661b57175fb6fd54ca07ce3b73ef7893c4eda8d7a377e451de20a4fe694f1ca"
+      }
+    },
+    "version": "twirlreliefbase567 C289"
+  },
+  "checks": [
+    {
+      "cell": "growth",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Front and portrait show a small central part just under the nose. The two denser groups fall away towards the corners; scattered shorter hairs soften their lower edge. The lip stays visible in the middle. The source has higher-contrast fine strands.",
+      "status": "PASS"
+    },
+    {
+      "cell": "tips",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Both wings reach a low point and turn back up. In the actual portrait the far return is slender, with space between it and the main wing; the near return sits in the cheek hair. The opposite quarter shows the other tip projecting from the cheek. The near wing is still more evenly combed than the painting.",
+      "status": "PASS"
+    },
+    {
+      "cell": "groom",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The frontal, portrait and true lateral comparison show mouth corners framed by darker hair, a clear central lip opening, and a beard that narrows from the cheeks toward irregular longer locks below the chin. The profile retains a few longer end locks; front beard clumps are less individually lit and the lip corners show slightly more skin than in the image. The displaced sideways lower locks seen in C288 are gone.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 289,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

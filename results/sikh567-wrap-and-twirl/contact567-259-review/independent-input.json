@@ -1,0 +1,146 @@
+{
+  "domain": "A close-fitting crown on the existing rider: the ochre forehead undercloth meets the skin without a dark projecting shelf, and viewer-right indigo courses remain continuous with no vertical streak or stray ochre island.",
+  "candidate": {
+    "version": "contact567 C259",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c259-contact567-dress/scene.blend",
+        "sha256": "9ad3f641dbf13ecf1ab9f311ae37122a938f22b63699359b0bc6b312c4fa37f4"
+      },
+      "front": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/pair-front.jpg",
+        "sha256": "5fd96078616a449d6836f09bc4fec6dc81726ca4fcef607cdfbc4fe3b04237cb"
+      },
+      "left": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/pair-left.jpg",
+        "sha256": "9af5a99de8c8d330e7559af68de14e8f282bf2d1713dfbd3226d7e1eaf7acea9"
+      },
+      "right": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/pair-right.jpg",
+        "sha256": "fcf4c1a960eca5a334274a5203dff17b3db26059515a5736c7b6b127702da2d7"
+      },
+      "whole": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/three-angles.jpg",
+        "sha256": "cf76adc7fb0de5468279ea1d6ef3f55e2fa0507c5d45105ef0bbb34b8a0cd025"
+      },
+      "wearing": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/wearing.jpg",
+        "sha256": "f0552747a7bfca317af9328d1e73799989ce0a68d99b3db3719d9d5cf9d8a148"
+      },
+      "registered_front": {
+        "path": "results/sikh567-wrap-and-twirl/front-trace-259.jpg",
+        "sha256": "a1d657ce64e0c8f12ca6483bab51bc3ee7ac6bf0799acc38600962e7e1195355"
+      }
+    }
+  },
+  "criteria": [
+    "two_view_fit"
+  ],
+  "views": [
+    {
+      "id": "front",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/pair-front.jpg",
+        "sha256": "5fd96078616a449d6836f09bc4fec6dc81726ca4fcef607cdfbc4fe3b04237cb"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "left",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/pair-left.jpg",
+        "sha256": "9af5a99de8c8d330e7559af68de14e8f282bf2d1713dfbd3226d7e1eaf7acea9"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:portrait_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "right",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/pair-right.jpg",
+        "sha256": "fcf4c1a960eca5a334274a5203dff17b3db26059515a5736c7b6b127702da2d7"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "whole",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/three-angles.jpg",
+        "sha256": "cf76adc7fb0de5468279ea1d6ef3f55e2fa0507c5d45105ef0bbb34b8a0cd025"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "wearing",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/wearing.jpg",
+        "sha256": "f0552747a7bfca317af9328d1e73799989ce0a68d99b3db3719d9d5cf9d8a148"
+      },
+      "role": "control",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "registered_front",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/front-trace-259.jpg",
+        "sha256": "a1d657ce64e0c8f12ca6483bab51bc3ee7ac6bf0799acc38600962e7e1195355"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:brow"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "portrait_reference",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "role": "Original three-quarter authority for the direction of the folds and how they reach the lower rear corner. For facial hair use this rider\u2019s particular curl, depth, root and taper.",
+      "limits": "The frontal reference now governs absolute size. In the portrait judge the shape of the diagonal on a crown that is taller. The far side painting is mirrored design guidance.",
+      "whole_form_authority": true,
+      "whole_form_cells": [
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form"
+      ]
+    },
+    {
+      "id": "front_reference",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/actor-turnaround.png",
+        "sha256": "25a701433545747bbdd94ba4a11baba99ce936eef9b60a6a404984ac0561db6a"
+      },
+      "role": "The front panel governs size, angular crossover, left/right width and close forehead fit. Its other panels establish rear winding and complementary views of the facial hair.",
+      "limits": "Only the frontal panel is the matched straight-front view; its scale is registered to eyes and nose. Rear and reverse proportions use directional evidence.",
+      "whole_form_authority": true,
+      "whole_form_cells": [
+        "two_view_fit:source"
+      ]
+    }
+  ]
+}

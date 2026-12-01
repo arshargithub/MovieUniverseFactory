@@ -1,0 +1,229 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Frontal crown, crossover and temple outlines are visible; the rear contact is hidden and the free end is cropped."
+      },
+      {
+        "id": "left",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The portrait quarter reveals the crest, main diagonal and lower rear corner; the descending free end is cropped."
+      },
+      {
+        "id": "right",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The opposite quarter reveals the crown and temple silhouette. Rear contact and the full free end are not exposed."
+      },
+      {
+        "id": "whole",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The candidate ensemble shows the frontal and complementary quarter silhouettes, with the descending free end visible."
+      },
+      {
+        "id": "wearing",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The rear panel exposes the lower winding and nape; the uncovered quarter supplies forehead contact. This composite does not supply a matched frontal or original portrait-quarter comparison."
+      },
+      {
+        "id": "registered_front",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "The registered comparison exposes the frontal envelope and forehead interface; rear seating remains hidden."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The registered frontal crown height and overall width closely follow the governing frontal envelope, and the angular crossover is recognizable. At the image-left lower temple, however, the candidate bows outward and turns under into a conspicuous dark recess. The reference carries its descending cloth edge more continuously against the temple. Matching the upper envelope does not resolve this lower outline difference.",
+        "reference_comparable": true,
+        "projection_limits": "The registered frontal panel supports frontal size and outline comparison. It cannot establish rear seating or quarter-view fold direction.",
+        "mismatches": [
+          {
+            "observation": "The image-left lower temple forms an outward lobe with a recessed underside instead of the reference's close descending temple edge.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "Against the original portrait, allowing the taller crown governed by the frontal reference, the candidate's broad diagonal swells over a rounded side mass and curls underneath at the rear. The reference carries a longer descending folded plane into a more definite low rear corner. The candidate's rounded termination weakens that angular trajectory even though the separate hanging end remains visible in the whole view.",
+        "reference_comparable": true,
+        "projection_limits": "The original portrait governs diagonal direction and rear-corner arrival, not absolute crown height. The close comparison crops the hanging end, which is supplemented by the whole view.",
+        "mismatches": [
+          {
+            "observation": "The descending main fold rounds underneath the rear mass rather than continuing into the reference's distinct lower rear corner.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The crown-to-back transition reads as a broad convex dome, reducing the distinction between the forward crest and descending back slope.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The opposite quarter retains substantial volume, but its folds fan laterally into a rounded rear bulge. The forward crest is blunt and the descending cloth does not establish the long angular route to the lower rear corner indicated by the directional guide and complementary reference panels.",
+        "reference_comparable": true,
+        "projection_limits": "The opposite painting is mirrored guidance, not an independently observed original view. It supports fold direction and angular organization; absolute size remains governed by the frontal reference.",
+        "mismatches": [
+          {
+            "observation": "The opposite side presents a rounded rear bulge and lateral fold fan instead of a clearly descending folded plane ending at a low rear corner.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The forward crest merges into the rounded crown instead of remaining a distinct angular leading feature.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "The forehead undercloth meets the skin along a continuous visible edge in the frontal and quarter views. The rear control shows the lower wrap seated along the nape without an observable open gap. These local contacts do not clear the temple-outline and overall-form mismatches.",
+        "reference_comparable": true,
+        "projection_limits": "Seating is assessed from visible surface boundaries. Contact beneath overlapping cloth is hidden.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The frontal envelope is close and the visible brow and nape remain seated, but the temple termination, crest and descending quarter-view cloth still differ from the required angular form. The rear control also reveals a flattened lower winding that merits correction alongside the quarter silhouettes.",
+      "views": [
+        "front",
+        "left",
+        "right",
+        "whole",
+        "wearing",
+        "registered_front"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "rear wrap and free end",
+          "observation": "The rear control terminates in a broad, nearly horizontal lower band. The rear reference shows a rounded layered return, so the candidate loses that winding structure even though its lower edge remains seated.",
+          "views": [
+            "wearing"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "crest and back slope",
+          "observation": "Broad light-blue ridges dominate the candidate side surfaces, reducing the dark separation between overlapping cloth planes visible in the design references.",
+          "views": [
+            "left",
+            "right",
+            "whole"
+          ],
+          "severity": "optional"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a232d8-0fb8-7de1-b68a-a972445f6d9c",
+    "turn_id": "01a232d8-1025-72d3-a8ae-e5d745e52c4d",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21548,
+        "inputTokens": 18486,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3062,
+        "reasoningOutputTokens": 1761
+      },
+      "last": {
+        "totalTokens": 21548,
+        "inputTokens": 18486,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3062,
+        "reasoningOutputTokens": 1761
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

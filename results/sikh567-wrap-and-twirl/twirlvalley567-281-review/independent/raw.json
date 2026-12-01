@@ -1,0 +1,198 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "left",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:growth",
+          "two_view_fit:tips",
+          "two_view_fit:groom"
+        ],
+        "observation": "The portrait comparison exposes both wings, the lip opening, beard overlap and lower beard silhouette."
+      },
+      {
+        "id": "right",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:growth",
+          "two_view_fit:tips",
+          "two_view_fit:groom"
+        ],
+        "observation": "The opposite quarter exposes the wing return and cheek interface. Its painted comparison is inferred rather than an independent original view."
+      },
+      {
+        "id": "whole",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:growth",
+          "two_view_fit:tips",
+          "two_view_fit:groom"
+        ],
+        "observation": "Front and both quarters show the complete moustache and beard at intended framing."
+      },
+      {
+        "id": "lip_detail",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:growth",
+          "two_view_fit:tips",
+          "two_view_fit:groom"
+        ],
+        "observation": "The frontal comparison clearly exposes root direction, the central opening and both curled lower edges."
+      },
+      {
+        "id": "profile",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:growth",
+          "two_view_fit:tips",
+          "two_view_fit:groom"
+        ],
+        "observation": "The near wing, cheek depth and lower beard contour are visible; the far wing and much of the lip opening are hidden by the profile projection."
+      },
+      {
+        "id": "hero_lip",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:growth",
+          "two_view_fit:tips",
+          "two_view_fit:groom"
+        ],
+        "observation": "The portrait close-up exposes the descending wings, terminal returns, lip opening and moustache-to-beard boundary."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:growth",
+        "status": "FAIL",
+        "observation": "The roots part and the hairs descend outward, but the candidate wings form broad, regular curtains whose lower edges sweep into pronounced bands. The original shows a more gradual diagonal gathering from the lip into narrower returning ends. This difference remains visible at whole-head framing and in both quarters.",
+        "reference_comparable": true,
+        "projection_limits": "The original portrait governs character; the actual front and side studies support growth and depth. The inferred opposite painting does not establish exact symmetry, and lighting differences are excluded.",
+        "mismatches": [
+          {
+            "observation": "The broad descending wings retain too much sheet-like width before gathering into the returns, changing the reference growth silhouette around the mouth corners.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:tips",
+        "status": "FAIL",
+        "observation": "Both ends turn upward and reach pointed terminals. However, thick, closely stacked lower-edge bands carry into conspicuous hooks; the original returns narrow more gradually into lighter, irregular hair tips. The candidate therefore reads as a heavy curled ribbon across each wing despite its pointed extremities.",
+        "reference_comparable": true,
+        "projection_limits": "Front and both quarters establish the paired silhouette. The profile supports only the near-side return; identical painted highlights and perfect bilateral symmetry are not required.",
+        "mismatches": [
+          {
+            "observation": "The terminal points are present, but their heavy banded bases and abrupt hook silhouettes do not provide the required natural taper from descending lip hairs.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:groom",
+        "status": "FAIL",
+        "observation": "The lip remains visible and the moustache has a distinct boundary against the beard. The central opening is nevertheless a broader angular arch beneath the heavy wings. Across the whole and quarter views, the beard also reads shorter and rounder through the lower side-to-chin contour than the longer descending taper of the governing portrait and side study.",
+        "reference_comparable": true,
+        "projection_limits": "The frontal detail establishes the lip relationship; the whole and quarter views establish the beard silhouette. The side comparison supports the contour difference without requiring identical pose, texture or illumination.",
+        "mismatches": [
+          {
+            "observation": "The heavy wing arch enlarges and regularizes the central lip opening relative to the reference root-and-lip relationship.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The lower beard forms a compact rounded mass with an earlier rise toward the neck, losing the reference's longer side-to-chin taper.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The visible lip, distinct moustache boundary and upturned terminal points are present, but the complete form still differs in wing proportions, natural tip gathering and lower beard taper.",
+      "views": [
+        "left",
+        "right",
+        "whole",
+        "lip_detail",
+        "profile",
+        "hero_lip"
+      ],
+      "unlisted_findings": []
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23336-db3c-7561-b1cc-60ab147ae5b8",
+    "turn_id": "01a23336-dbb9-7e42-9a46-f1eef500b229",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 20244,
+        "inputTokens": 18193,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2051,
+        "reasoningOutputTokens": 1034
+      },
+      "last": {
+        "totalTokens": 20244,
+        "inputTokens": 18193,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2051,
+        "reasoningOutputTokens": 1034
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

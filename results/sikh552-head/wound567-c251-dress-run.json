@@ -1,0 +1,42 @@
+{
+  "id": "sikh552-rider-face-turban-c251-wound567-dress",
+  "task": "sikh552-rider-face-turban",
+  "step": "dress",
+  "cycle": 251,
+  "fingerprint": "ff4fefc8de2e6374a5357c41245ecea3cb314e3daafbae789e6c3f3ea990de12",
+  "parent": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c250-neutral567-dress/scene.blend",
+    "sha256": "ab9e56198e1b1cac347198d73c39fdbd1a3ddb6194211fc294ab0c43796475b6"
+  },
+  "job_digest": "5107ed19d7e1db23408930172c2ed37b4f6f5a19d8f8edbd269fc2ef20716e2e",
+  "handler_digest": "20d2ab26b60021824415fa792d613bcf7b3a237e2d721a3836ff9c6cbe93cd2d",
+  "status": "RETURNED",
+  "timeout_seconds": 300,
+  "artifacts": {
+    "snapshot": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c251-wound567-dress/snapshot.json",
+      "sha256": "c3555578f336ff6e9664d41287dec9540b424444460bde0390643da615486281"
+    },
+    "dependencies": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c251-wound567-dress/dependencies.json",
+      "sha256": "e9b039a17eb8b98c90f88f2622abc3c937c87d351022aeee5a0a3239ae18728d"
+    },
+    "scripts": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c251-wound567-dress/script-diagnostics.json",
+      "sha256": "ac90604e1cfa48eaa5ea3d4fe9a5c9b31ca90297f5ce97ba782d5f770c2bbb1c"
+    },
+    "native": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c251-wound567-dress/scene.blend",
+      "sha256": "f536da5fe40ef1af3901d95e65e4d0246bc9dcc4b21bc9cd374db13c5c671d04"
+    },
+    "patch": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c251-wound567-dress/patch-evidence.json",
+      "sha256": "f750748b1550de6a80650ad7aa646e0604bd57635156a0573b1b1541c58543ec"
+    }
+  },
+  "dependencies": {},
+  "recipe": {
+    "path": "results/sikh552-head/wound567-author.json",
+    "sha256": "66221d6f6033c7fd5e00caa58d938fecc19ce4d8fdf71f8886f78485aae9bd91"
+  }
+}

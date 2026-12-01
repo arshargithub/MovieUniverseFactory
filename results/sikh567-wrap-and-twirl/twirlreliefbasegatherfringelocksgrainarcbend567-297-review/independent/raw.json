@@ -1,0 +1,192 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "left",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:growth",
+          "two_view_fit:tips",
+          "two_view_fit:groom"
+        ],
+        "observation": "The portrait quarter exposes the descending wings, upturned ends, lip opening and complete beard outline beside the original portrait."
+      },
+      {
+        "id": "right",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:growth",
+          "two_view_fit:tips",
+          "two_view_fit:groom"
+        ],
+        "observation": "The opposite quarter reveals the reverse wing and beard contour. Its painted comparison is inferred, so it does not establish exact symmetry."
+      },
+      {
+        "id": "whole",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:growth",
+          "two_view_fit:tips",
+          "two_view_fit:groom"
+        ],
+        "observation": "The front, quarters and side show the complete affected form at intended framing, including the lower beard silhouette."
+      },
+      {
+        "id": "lip_detail",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:growth",
+          "two_view_fit:tips",
+          "two_view_fit:groom"
+        ],
+        "observation": "The frontal crop exposes root direction, wing taper, terminal curls and lip clearance; the lower beard is outside the crop."
+      },
+      {
+        "id": "profile",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:growth",
+          "two_view_fit:groom"
+        ],
+        "observation": "The actual side comparison exposes cheek depth and the lower beard contour. Overlap prevents independent assessment of the terminal curl."
+      },
+      {
+        "id": "hero_lip",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:growth",
+          "two_view_fit:tips",
+          "two_view_fit:groom"
+        ],
+        "observation": "The portrait crop reveals the lip opening, descending wings and returning ends against the original. It excludes the lower beard contour."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:growth",
+        "status": "PASS",
+        "observation": "The dark parted roots flow down and outward into the wings. The front and quarter views retain a low outer sweep before the ends return upward, consistent with the governing references.",
+        "reference_comparable": true,
+        "projection_limits": "The original portrait governs its visible quarter; the actual front and side studies support direction and depth. The inferred opposite painting supplies only supporting guidance.",
+        "mismatches": [],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:tips",
+        "status": "PASS",
+        "observation": "The front and complementary quarters reveal tapered upturned ends continuing from the descending wings. Their projecting terminal silhouettes remain distinguishable from the beard.",
+        "reference_comparable": true,
+        "projection_limits": "The profile overlaps the terminal region and cannot establish curl shape by itself; the frontal and quarter evidence supplies that relationship.",
+        "mismatches": [],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:groom",
+        "status": "FAIL",
+        "observation": "The lip opening remains readable and the moustache ends are identifiable, but the complete beard does not retain the reference lower taper. The candidate narrows into a pointed lower mass with a steep side-to-chin underside, while the source retains fuller, rounded lower-side volume before tapering.",
+        "reference_comparable": true,
+        "projection_limits": "Lighting and rendering style differ. The actual side comparison and complete front and quarter views nevertheless expose the silhouette difference independently of highlights; the opposite painting is inferred.",
+        "mismatches": [
+          {
+            "observation": "The lower rear beard recedes upward too sharply toward the cheek in profile, reducing the rounded volume between the side and chin. The front and quarters also show a more pinched, pointed termination than the fuller reference contour.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The moustache growth, returning tips and visible lip opening read, but the required beard silhouette remains mismatched across the complete views and actual side comparison.",
+      "views": [
+        "left",
+        "right",
+        "whole",
+        "lip_detail",
+        "profile",
+        "hero_lip"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "lower beard side-to-chin contour",
+          "observation": "The complete affected form has a steeply receding underside and pinched lower termination, losing the reference's fuller rounded transition from the lower side into the chin. Successful local lip and curl details do not resolve this contour mismatch.",
+          "views": [
+            "left",
+            "right",
+            "whole",
+            "profile"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23378-3a88-7103-8e93-afcbf6b1ed15",
+    "turn_id": "01a23378-3aff-75e0-b49c-c336565e0f1a",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21944,
+        "inputTokens": 19259,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2685,
+        "reasoningOutputTokens": 1759
+      },
+      "last": {
+        "totalTokens": 21944,
+        "inputTokens": 19259,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2685,
+        "reasoningOutputTokens": 1759
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

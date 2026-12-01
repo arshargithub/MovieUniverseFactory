@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh567-wrap-and-twirl/back567-256-review/pair-front.jpg",
+        "sha256": "54e3d2f1d11a4f19ac8356bd7c5707f5651811baf5530815bed9809085a4ccfc"
+      },
+      "left": {
+        "path": "results/sikh567-wrap-and-twirl/back567-256-review/pair-left.jpg",
+        "sha256": "6f2bde0c9115287576611af3a4977e685e8b84650102926f5bc3363f9a345132"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c256-back567-dress/scene.blend",
+        "sha256": "b37aee75c71ba00c16af4526c4e082981a59ad70f9e372b8717dc67f9e50dcce"
+      },
+      "registered_front": {
+        "path": "results/sikh567-wrap-and-twirl/front-trace-256.jpg",
+        "sha256": "bd76b14bdbc00c20b236c9127a009cd25317b5fe3f8d458d2ba703904d2433e1"
+      },
+      "right": {
+        "path": "results/sikh567-wrap-and-twirl/back567-256-review/pair-right.jpg",
+        "sha256": "d475da2b887e0188bc980344b35c59ce6df353da5b331ea1cd080ffb1a64dcab"
+      },
+      "wearing": {
+        "path": "results/sikh567-wrap-and-twirl/back567-256-review/wearing.jpg",
+        "sha256": "cc8b538634ce2afa168b1fd5b42dd290e2ff89b2a5062b5ea93f68774b3baec0"
+      },
+      "whole": {
+        "path": "results/sikh567-wrap-and-twirl/back567-256-review/three-angles.jpg",
+        "sha256": "e2a99acf77d0ce592ee70b31acc6c634193fc4d1914b7b0f509fcd49f00131aa"
+      }
+    },
+    "version": "back567 C256"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "With facial anchors fixed, the front crest and side extents closely follow the reference. The broad main turn rises diagonally from beside the cheek and crosses the narrower opposing courses. Small outer-edge irregularities remain.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The portrait has a high front crest and descends obliquely to a lower gathered nape, with a full diagonal crossing beside the temple. The original painting has stronger edge contrast and the lower rear corner is softer on the model. The frontal source governs crown height.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The far quarter shows a descending outer shoulder and multiple continuous oblique courses. The little skin-colored holes are closed. The true rear has a crossed wrap and visible loose end; some rear-side highlights are soft but I can follow the turns.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The triangular ochre undercloth lies inside the two main courses. Its lower seam remains visible, with a narrow shadow just above the forehead. No protruding brow lip or stray yellow at the side in the new frontal and oblique views.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 256,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

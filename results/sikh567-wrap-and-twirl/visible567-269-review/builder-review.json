@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh567-wrap-and-twirl/visible567-269-review/pair-front.jpg",
+        "sha256": "a1211854f215f4d11ff39d77ba52cda3fbadbcd666766d05e3d45a65c2048afc"
+      },
+      "left": {
+        "path": "results/sikh567-wrap-and-twirl/visible567-269-review/pair-left.jpg",
+        "sha256": "1de3cad2d7abc455e86648ded4e238c9482b1697e857c38685772aae57c6abb7"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c269-visible567-dress/scene.blend",
+        "sha256": "49146e52250ddd241d46fe9f6ee3fb44a33129d6f6460e6e997659f6aa89db36"
+      },
+      "registered_front": {
+        "path": "results/sikh567-wrap-and-twirl/front-trace-269.jpg",
+        "sha256": "74a0ef1cfc3bae521e82187dfb63aa0af3065bfd2a5956591878eadb7ac4e9cb"
+      },
+      "right": {
+        "path": "results/sikh567-wrap-and-twirl/visible567-269-review/pair-right.jpg",
+        "sha256": "74e1014251c24f3b89888161e688730f15e0319640ba604a1da740fd6ff5bfb1"
+      },
+      "wearing": {
+        "path": "results/sikh567-wrap-and-twirl/visible567-269-review/wearing.jpg",
+        "sha256": "f9c6379ad398601b2aa4bbfb8ea002077616392d0f0fb2f5c77cc54e38eaec3a"
+      },
+      "whole": {
+        "path": "results/sikh567-wrap-and-twirl/visible567-269-review/three-angles.jpg",
+        "sha256": "e39f6f0361ba6de64eddd14b983bbf5fb07eabf4dbe740de5b60048cf28d1cad"
+      }
+    },
+    "version": "visible567 C269"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The frontal silhouette measures 407.7 px across against 407.5 in the actor study, and the crest is 1.8 px lower. The broad outer turn now tapers beside the cheek and stays seated. The lower left point is about 20 px farther inward and 12 px lower, and the opposite point about 10 px farther outward. These differences occur at the overlap with this fitted face and do not compress the crown or break its angular crossover.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "In the original portrait and the native matched quarter a broad forward turn descends over the temple to a distinct low cloth corner. The shadow now runs along its length. The rear edge has small edge breaks at individual folds. The factual height difference between the portrait and frontal references is retained in favour of the requested frontal size.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The opposing quarter shows an uninterrupted indigo course down beside the cheek. I can no longer see the isolated skin breakthrough or horizontal corrugations around the ear. The actual back view carries crossed fabric over the nape, including the area that previously contained an obvious lighter pigment patch. The hanging end is partly hidden from this quarter.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The ochre undercloth is muted and remains seated above the brows. The temple and nape edges contact the head and the hanging cloth now reads as one length emerging from the wearer's right. Frontal, quarter and rear controls show the same garment.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 269,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

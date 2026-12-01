@@ -1,0 +1,168 @@
+{
+  "domain": "The recurring rider\u2019s beard falls from the chin and jaw, dark and broad with restrained natural waves. In true profile the lower face has an identifiable chin; the hair hangs under it and the outline does not balloon forward of the nose. The moustache grows from the lip and descends into the cheeks. Judge the exposed beard only.",
+  "candidate": {
+    "version": "twirlfree567 C279",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c279-twirlfree567-dress/scene.blend",
+        "sha256": "906668c082f350f61c63bd5f55fd807b5747af9b101b391f1f0a8fa02a257e70"
+      },
+      "front": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/pair-front.jpg",
+        "sha256": "403f423316b488ddcfb478b3adc02e98f951650e58e850fb8f4b1ab33a22ec0f"
+      },
+      "left": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/pair-left.jpg",
+        "sha256": "866514e7ee801e20786dbf0f91e9fbe22ee9c7e2aa02c627b4cad77f777dc81a"
+      },
+      "right": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/pair-right.jpg",
+        "sha256": "e72034fd911328f1402dc48cdd41c72607360ffa268c58c5d838ef3ee751772b"
+      },
+      "whole": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/three-angles.jpg",
+        "sha256": "e4ef912912678559e561974735c406a204473039f89ee995f359e3756b01c3f2"
+      },
+      "lip_detail": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/lip-detail.jpg",
+        "sha256": "c32a90c54ec0d02ffcd31506717128d421f53f6d71ec756afbb69cf45a4c012b"
+      },
+      "profile": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/reference-and-native-profile.jpg",
+        "sha256": "efc5c6bf18b6413fb5e8c79cb11e43745f7ebeea568c6a8c2fa1334e963abf91"
+      },
+      "hero_lip": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/hero-lip.jpg",
+        "sha256": "49aa6e745c912e4b921c05c9fe395df31700cab0b3d2bd65871d56b5a2193f61"
+      }
+    }
+  },
+  "criteria": [
+    "two_view_fit"
+  ],
+  "views": [
+    {
+      "id": "front",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/pair-front.jpg",
+        "sha256": "403f423316b488ddcfb478b3adc02e98f951650e58e850fb8f4b1ab33a22ec0f"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "left",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/pair-left.jpg",
+        "sha256": "866514e7ee801e20786dbf0f91e9fbe22ee9c7e2aa02c627b4cad77f777dc81a"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "right",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/pair-right.jpg",
+        "sha256": "e72034fd911328f1402dc48cdd41c72607360ffa268c58c5d838ef3ee751772b"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "whole",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/three-angles.jpg",
+        "sha256": "e4ef912912678559e561974735c406a204473039f89ee995f359e3756b01c3f2"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "lip_detail",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/lip-detail.jpg",
+        "sha256": "c32a90c54ec0d02ffcd31506717128d421f53f6d71ec756afbb69cf45a4c012b"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "profile",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/reference-and-native-profile.jpg",
+        "sha256": "efc5c6bf18b6413fb5e8c79cb11e43745f7ebeea568c6a8c2fa1334e963abf91"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "hero_lip",
+      "image": {
+        "path": "results/sikh567-wrap-and-twirl/twirlfree567-279-review/hero-lip.jpg",
+        "sha256": "49aa6e745c912e4b921c05c9fe395df31700cab0b3d2bd65871d56b5a2193f61"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "portrait_reference",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "role": "The original portrait governs the character of the moustache: a dark parted root, descending wing and a tapered return visible against the far cheek. Inspect the lip opening and how each root flows into the beard.",
+      "limits": "The artwork has hard, warm side-light. Use shape, direction and continuity without requiring identical studio highlights.",
+      "whole_form_authority": true,
+      "whole_form_cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    },
+    {
+      "id": "front_reference",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/actor-turnaround.png",
+        "sha256": "25a701433545747bbdd94ba4a11baba99ce936eef9b60a6a404984ac0561db6a"
+      },
+      "role": "The actual front and true side studies govern the downward and outward growth, depth along the cheek, and how the curled ends rise beyond the low point. The visible lip and beard silhouette also matter.",
+      "limits": "The profile is an actual source. The opposite three-quarter painting is inferred from the original and does not require perfect symmetry.",
+      "whole_form_authority": true,
+      "whole_form_cells": [
+        "two_view_fit:growth",
+        "two_view_fit:tips",
+        "two_view_fit:groom"
+      ]
+    }
+  ]
+}

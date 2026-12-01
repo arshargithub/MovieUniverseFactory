@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/pair-front.jpg",
+        "sha256": "5fd96078616a449d6836f09bc4fec6dc81726ca4fcef607cdfbc4fe3b04237cb"
+      },
+      "left": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/pair-left.jpg",
+        "sha256": "9af5a99de8c8d330e7559af68de14e8f282bf2d1713dfbd3226d7e1eaf7acea9"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c259-contact567-dress/scene.blend",
+        "sha256": "9ad3f641dbf13ecf1ab9f311ae37122a938f22b63699359b0bc6b312c4fa37f4"
+      },
+      "registered_front": {
+        "path": "results/sikh567-wrap-and-twirl/front-trace-259.jpg",
+        "sha256": "a1d657ce64e0c8f12ca6483bab51bc3ee7ac6bf0799acc38600962e7e1195355"
+      },
+      "right": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/pair-right.jpg",
+        "sha256": "fcf4c1a960eca5a334274a5203dff17b3db26059515a5736c7b6b127702da2d7"
+      },
+      "wearing": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/wearing.jpg",
+        "sha256": "f0552747a7bfca317af9328d1e73799989ce0a68d99b3db3719d9d5cf9d8a148"
+      },
+      "whole": {
+        "path": "results/sikh567-wrap-and-twirl/contact567-259-review/three-angles.jpg",
+        "sha256": "cf76adc7fb0de5468279ea1d6ef3f55e2fa0507c5d45105ef0bbb34b8a0cd025"
+      }
+    },
+    "version": "contact567 C259"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The crest, broad diagonal, temple width and long left taper follow the frontal source. The right tip sits about fourteen pixels farther out and nine higher at this face scale; the corner still turns down beside the sideburn. The original forehead triangle remains visible.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The broad winding runs from the cheek side up to the forward crest. The outside edge descends and tapers into the root, with overlapping fabric turning down toward the shoulder. There is a small change of slope on the lower rear edge. Native fill is brighter than the painted night scene.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "In the opposing camera the side turns narrow towards the ear and return under the rear wrap. The crossed winding is identifiable from behind. The earlier skin flecks have disappeared from the ear under the fabric. The unseen side of the original portrait is inferred.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The narrow ochre opening is seated and the crossover is continuous in the frontal and oblique views. The free end emerges from the winding and the forehead edge stays in contact when worn.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 259,
+  "task": "sikh552-rider-face-turban",
+  "unit": "crown"
+}

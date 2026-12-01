@@ -13,6 +13,8 @@ def build(out,root,parent,control,h,phase):
     hair=sibling('sikh_rider_rootgroom')
     bpy.ops.wm.open_mainfile(filepath=str(parent),load_ui=False,use_scripts=False)
     if control.script_diagnostics(bpy)['blocked_drivers']:raise ValueError('RIDER_DRIVER')
+    if phase=='tapered_wave_groups' and parent.parent.name=='sikh552-rider-face-turban-c273-seated567-dress':
+        return sibling('sikh_rider_twirl567').build(out,root,parent,control,h,sibling('sikh_rider_beard555'))
     head=bpy.data.objects['Sikh rider head'];beard=bpy.data.objects[hair.BASE];crown=bpy.data.objects[hair.CROWN]
     c27=root/'.runtime/factory-native/sikh552-rider-face-turban-c27-cascade-dress/scene.blend'
     if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c221-lipfan563-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
