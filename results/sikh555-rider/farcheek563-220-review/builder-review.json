@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/farcheek563-220-review/sideburn.jpg",
+        "sha256": "6c516000e030dee7be93996536e44f5b03889f4f6a3061abb9567761b06d2023"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/farcheek563-220-review/mouth-and-growth.jpg",
+        "sha256": "e18d39948057907b336291361a49700e6d8114d75eed5d03405ce6177ccc79e1"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c220-farcheek563-dress/scene.blend",
+        "sha256": "ff7951570663b4c703230615dd14b7e16f137ca3a0e41a3b09d4b93af1075f05"
+      },
+      "portrait": {
+        "path": "results/sikh563-groom/critic-220.jpg",
+        "sha256": "d2a16ca6c61a06c0dbf18a32df616d523e2c07f03bf52f846ca035a368d10889"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/farcheek563-220-review/profile-and-neighbors.jpg",
+        "sha256": "0a6ccbd5586cc4af81b65fc55ac2da39e2784d16a899cbb5bc4652024835b648"
+      }
+    },
+    "version": "beard unit, native 220"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "C220 far silhouette reads as a continuous fall from the distant mouth corner through the chin in the opposite angle. Both projecting ledges are gone. The frontal and portrait-side fall and visible lips survive. The moustache still reads as two bands with their texture following the upper lip sideways. Hold the integrated groom.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 220,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

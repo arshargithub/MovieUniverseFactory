@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/lipfan563-221-review/sideburn.jpg",
+        "sha256": "9f7144d5974dcd5c276440c6c61d5d8a9ec66f7eddee748dacb61f4775033ebf"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/lipfan563-221-review/mouth-and-growth.jpg",
+        "sha256": "e5055ba0b5ca84fc35c67cabf8a582f6729c2ae0403506387437f7f7df3e9c1f"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c221-lipfan563-dress/scene.blend",
+        "sha256": "3faf20addb60ba68f52a0567fbce45ab7ff49ff666d9d6b3efe1a84c84931eae"
+      },
+      "portrait": {
+        "path": "results/sikh563-groom/critic-221.jpg",
+        "sha256": "9fcbd71b1ba8c93411ce24646ef963b8aff678d13c494a20a544f43d2d445463"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/lipfan563-221-review/profile-and-neighbors.jpg",
+        "sha256": "e29e580d759344a9ef61c8de71ea147fa345e4a33a2ed6263bfcfdb33b74492d"
+      }
+    },
+    "version": "beard unit, native 221"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The opposite edge still reads as a coherent fall. Both wings now grow diagonally, and the lips remain visible. In the enlarged comparison the shorter hairs coalesce into a dense matte pad and the lower edge follows one clean arc. The reference shows longer individual hairs crossing the surface and interrupting the lower edge. Hold for a more legible coat in the reveal close-up.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 221,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

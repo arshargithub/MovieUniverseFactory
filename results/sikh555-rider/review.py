@@ -276,6 +276,9 @@ def prepare(slug,cycle,unit,*,diagnostic_hold=False):
             plate.save(path,quality=95)
             views[key]=bind(path)
         references[0]={**references[0],'role':references[0]['role']+' Separately describe whether the revised width matches the frontal study at cheeks, lower sides and taper. Inspect the clean views as well as the contour overlay. Distinguish a width discrepancy from internal lock pattern or jaw profile.'}
+    if native_proof.get('reference_beard',{}).get('opposite_cheek563'):
+        views['portrait']=bind(Path('results/sikh563-groom')/f'critic-{cycle}.jpg')
+        references[0]['role']+=' The portrait plate shows both actual obliques, front, an enlarged crop of the opposite far side, frontal reference and actual moustache. Give separate explicit verdicts for two director requirements. (1) Is the far silhouette below and beside the far mouth corner in the OPPOSITE three-quarter free of an artificial bulge, projecting card, shelf, notch or isolated side clump? Compare the portrait side. (2) In each moustache wing do the individual visible hairs grow downward and outward from the middle like the reference? A downward outline with internal horizontal strokes, a pasted ribbon and visible skin gaps under the entire wing all fail. Check visible lips, cheek joins, depth and other protected regions. Use the actual pixels, regardless of whether any correction is observable.'
     q=dict(candidate=dict(version=f'{unit["name"]} unit, native {cycle}',artifacts={'native':native,**views}),
         domain=unit['target'],references=references,criteria=[CRIT],views=[dict(id=k,role='intended' if k=='portrait' else 'revealing',cells=[CRIT+':source'],image=b) for k,b in views.items()])
     write_once(folder/'independent-input.json',q)

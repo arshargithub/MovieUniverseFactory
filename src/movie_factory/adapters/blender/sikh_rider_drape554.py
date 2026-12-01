@@ -15,7 +15,22 @@ def build(out,root,parent,control,h,phase):
     if control.script_diagnostics(bpy)['blocked_drivers']:raise ValueError('RIDER_DRIVER')
     head=bpy.data.objects['Sikh rider head'];beard=bpy.data.objects[hair.BASE];crown=bpy.data.objects[hair.CROWN]
     c27=root/'.runtime/factory-native/sikh552-rider-face-turban-c27-cascade-dress/scene.blend'
-    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c217-lowertraced562-dress/scene.blend').resolve() and phase=='continuous_follicles':
+    if parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c221-lipfan563-dress/scene.blend').resolve() and phase=='tapered_wave_groups':
+        h.checked(parent,'3faf20addb60ba68f52a0567fbce45ab7ff49ff666d9d6b3efe1a84c84931eae')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        fall=sibling('sikh_moustache_fall563').fit(bpy,head,root,h,outer=True)
+        info={'reference_beard':{**prior,**fall}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c220-farcheek563-dress/scene.blend').resolve() and phase=='continuous_follicles':
+        h.checked(parent,'ff7951570663b4c703230615dd14b7e16f137ca3a0e41a3b09d4b93af1075f05')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        fall=sibling('sikh_moustache_fall563').fit(bpy,head,root,h)
+        info={'reference_beard':{**prior,**fall}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c219-lowerattached562-dress/scene.blend').resolve() and phase=='groom_surface_flow':
+        h.checked(parent,'672e1c916eb849bf179352a26d309a9a99f04c10a78b8c66dae05e9c7f35ee96')
+        prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
+        shape=sibling('sikh_far_cheek563').fit(bpy,root,sibling('sikh_rider_beard555'))
+        info={'reference_beard':{**prior,**shape}}
+    elif parent==(root/'.runtime/factory-native/sikh552-rider-face-turban-c217-lowertraced562-dress/scene.blend').resolve() and phase=='continuous_follicles':
         h.checked(parent,'04023d2dc3057cfadf59f3b17f587fa14345ac18432949915156c76b3d08003a')
         prior=json.loads((parent.parent/'patch-evidence.json').read_text())['reference_beard']
         attachment=sibling('sikh_beard_attach_fibres562').fit(bpy,root,h,sibling('sikh_rider_beard555'))

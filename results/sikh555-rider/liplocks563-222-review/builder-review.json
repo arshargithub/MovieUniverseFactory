@@ -1,0 +1,39 @@
+{
+  "candidate": {
+    "artifacts": {
+      "attachment": {
+        "path": "results/sikh555-rider/liplocks563-222-review/sideburn.jpg",
+        "sha256": "439fd7936025bce96ee18bcded046490e910d0f84aa85afed7af087e49d3fedc"
+      },
+      "junction": {
+        "path": "results/sikh555-rider/liplocks563-222-review/mouth-and-growth.jpg",
+        "sha256": "0ad0b16860c6df2e5fa547771783064e079e6d34d3501b46219eeb72e075b561"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c222-liplocks563-dress/scene.blend",
+        "sha256": "32ba0066c2e45080544b97d017f5a3736180d5a8d57647a0e2c0da022d45ff43"
+      },
+      "portrait": {
+        "path": "results/sikh563-groom/critic-222.jpg",
+        "sha256": "a5a78b4ebc2b5cab831f71757a943beabb279e2ae8f227bad232bb946b1ba8b4"
+      },
+      "profile": {
+        "path": "results/sikh555-rider/liplocks563-222-review/profile-and-neighbors.jpg",
+        "sha256": "8aed8dfaa0c816bef7ed426e9de221600170fec396291f50c272916d5489a4f7"
+      }
+    },
+    "version": "beard unit, native 222"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Both reopened criteria pass in the stills. The far edge no longer pushes out below the mouth and again halfway down the opposite cheek. Both wings show individual hairs falling diagonally from the centre into the corners, including the previously lateral viewer-left side. Lips are exposed and both obliques retain the cheek joins. The outer whiskers catch more grey-brown light than the darker reference. The whole-head ear and low-angle nose judgments remain separate.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 222,
+  "task": "sikh552-rider-face-turban",
+  "unit": "beard"
+}

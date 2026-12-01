@@ -1,0 +1,157 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Frontal, both obliques, enlarged opposite far edge and native moustache provide comparable exposed-beard evidence."
+      },
+      {
+        "id": "profile",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Native profile exposes the chin-to-beard relationship; lower crops show cheek growth in profile and near three-quarter."
+      },
+      {
+        "id": "junction",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Registered frontal and portrait comparisons show beard grouping and mouth visibility. The worn middle column supplies the moustache evidence; the hidden-moustache column is only an anatomical control."
+      },
+      {
+        "id": "attachment",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "Inspection crop exposes the ear and adjacent sideburn attachment. The worn crop conceals the ear and much of that junction beneath the turban."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "BEARD-ONLY PASS for chin continuity, broad dark fall beneath the jaw, overlapping wave groups and free silhouette. In profile the identifiable chin remains above the hanging hair, whose outline stays behind the nose tip. Frontal and both oblique views show layered groups with shadowed breaks and uneven ends; the lower mass is rounder and more compact than the references, but does not establish a blocking shelf or disconnected chin. OPPOSITE FAR-SILHOUETTE PASS: below and beside the far mouth corner, the enlarged edge descends into the beard without a distinct projecting card, isolated side clump or artificial notch. LOCAL CHEEK-GROWTH PASS in profile and near three-quarter: skin remains visible between short roots, which merge into longer overlapping groups with visible ends; no continuous pasted stripe is evident. LOCAL MOUTH-VISIBILITY PASS in the worn middle column: upper and lower lips, central cleft and mouth corners remain readable, with predictable foreshortening in obliques. MOUSTACHE-GROWTH FAIL: both wings retain long, flattened, predominantly lateral internal strokes instead of the reference's individually descending outward hairs. This is strongest in the viewer-left wing; the viewer-right wing also reads as a swept ribbon before its outer downturn. The cheek joins remain continuous, but the descending outer outline does not resolve the internal growth-direction defect. Separate ear and low-angle nose findings do not determine these beard-local verdicts.",
+        "reference_comparable": true,
+        "projection_limits": "The painted portrait governs identity and hair character; the turnaround supports frontal and profile construction without prescribing identical lighting or density. Overlapping views support the beard assessment, but concealed roots beneath the turban remain unverified. No supplied candidate low-angle view resolves the prior nose issue.",
+        "mismatches": [
+          {
+            "observation": "Portrait native moustache enlargement and junction worn middle column, both moustache wings: broad parallel lateral strokes create a flattened ribbon appearance, especially on the viewer-left side. Individual hairs do not consistently descend outward from the central lip roots as required. This is a visible growth-form defect rather than a lighting or expression difference.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Frontal and oblique lower beard groups are somewhat rounder and more compact, with less varied taper than the approved portrait and frontal study. Layer separation and irregular free ends remain visible.",
+            "severity": "optional",
+            "required_form": false
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The exposed brow and cheek regions show no additional clearly blocking anatomical defect in these plates. Preserve the separate open ear finding: the inspection ear remains structurally simplified against the supplied ear reference. Preserve the prior low-angle nose issue as unresolved because its required projection is absent; these views do not establish a new nose defect or its correction.",
+      "views": [
+        "portrait",
+        "profile",
+        "junction",
+        "attachment"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "ears",
+          "observation": "In the attachment inspection crop, the inner ear has broad, smoothed folds and a weakly articulated antihelix/conchal junction compared with the distinct internal folds and recesses of actor-ear. The previously flagged ear issue remains open; concealment in the worn crop does not demonstrate correction.",
+          "views": [
+            "attachment"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "nose",
+          "observation": "The previously open low-angle nose issue cannot be reassessed from the supplied frontal, oblique and profile candidates. Its resolution remains uncertain.",
+          "views": [
+            "portrait",
+            "profile",
+            "junction"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a22f8f-83ee-7dc3-9f1f-1af378f81337",
+    "turn_id": "01a22f8f-845e-7e13-b673-23d8920dc818",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21802,
+        "inputTokens": 19775,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2027,
+        "reasoningOutputTokens": 1034
+      },
+      "last": {
+        "totalTokens": 21802,
+        "inputTokens": 19775,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2027,
+        "reasoningOutputTokens": 1034
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}
