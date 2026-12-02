@@ -1206,7 +1206,7 @@ class Controller:
         from . import production_governance as gov
         require(action in {'node', 'migrate', 'scope_review', 'retire', 'invalidate',
                            'exception', 'rebind', 'allocation', 'task_allocation', 'profile', 'milestone',
-                           'feature_scope438','checkpoint_enroll','checkpoint_open','checkpoint_close',
+                           'feature_scope438','checkpoint_enroll','checkpoint_reallocate','checkpoint_open','checkpoint_close',
                            'checkpoint_investment'}, 'GOV397_ACTION')
         with self.transaction() as con:
             state = self._public(self._state(con, task))

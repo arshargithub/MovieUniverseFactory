@@ -377,6 +377,12 @@ def study(out,job,control):
         bpy.context.view_layer.update()
     def aim(o):
         o.rotation_euler=(center-o.location).to_track_quat("-Z","Y").to_euler()
+    fit_crown=bpy.data.objects.get("Pagg | continuous wrapped cloth and tucked end")
+    if fit_crown and fit_crown.get("shamla573_fitting") and q["frame"] in (310,312,315,336,337,338,342):
+        if q["frame"]==337:
+            fit_crown.data.shape_keys.key_blocks["Cover tucked above left ear"].value=1.
+        center=Vector((-.05,0,-1.15))
+        height=6.55
     cam=bpy.data.cameras.new("Portrait lens")
     camera=bpy.data.objects.new("Head study camera",cam)
     s.collection.objects.link(camera)

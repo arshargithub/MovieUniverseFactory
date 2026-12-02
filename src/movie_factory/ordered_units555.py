@@ -104,6 +104,23 @@ def builder(controller,task,report,event_id):
         eyes.append(con,event_id,'ordered555_builder',dict(task=task,cycle=st['cycle'],definition=bound,report=report))
 
 
+def presented_reference(root, expected, records):
+    if any(expected == row['image'] for row in records):
+        return True
+    # A reference role sheet can accompany a photograph. Only its complete,
+    # checksum-verified text in the actual critic prompt counts as presented.
+    # Visual files still require the exact image binding.
+    path = rc.path(root, expected['path'])
+    if path.suffix.lower() != '.md' or path.stat().st_size > 8192:
+        return False
+    rc.binding(root, expected)
+    content = path.read_text().strip()
+    return bool(content) and any(
+        expected in row.get('role_sources', []) and content in row['role']
+        for row in records
+    )
+
+
 def clear(controller,task,report,receipt,event_id):
     rc.binding(controller.root,report)
     r=pk.read_json(controller.root,report['path'])
@@ -116,7 +133,7 @@ def clear(controller,task,report,receipt,event_id):
         pkt=req['data']['packet']
         require(real['visual_verdict']=='PASS' and not real['stale_by_new_evidence'] and pkt['purpose']=='production'
             and real['candidate_digest']==pk.digest(r['candidate']) and real['domain']==unit['target'],'CRITIC_NOT_CLEAR')
-        require(all(ref in [a['image'] for a in pkt['references']] for ref in unit['references']),'REFERENCES_MISSING')
+        require(all(presented_reference(controller.root, ref, pkt['references']) for ref in unit['references']),'REFERENCES_MISSING')
         require(any(e['kind']=='ordered555_builder' and e['seq']<req['seq'] and e['data']==dict(task=task,cycle=st['cycle'],definition=bound,report=report) for e in events),'BUILDER_NOT_FIRST')
         queue=dict(candidate=r['candidate'],independent_critic_request=real['request'],pass_internal_review=report)
         checked=pass_review.validate(controller.root,con,st,queue)

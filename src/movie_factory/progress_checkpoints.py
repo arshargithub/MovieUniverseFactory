@@ -33,7 +33,9 @@ def replay(s, kind, d):
             used_proofs=[], retained=[], spent_since_review=0)
         return
     entry = s['checkpoint_tasks'][task]
-    if kind == 'checkpoint_open':
+    if kind == 'checkpoint_reallocate':
+        entry['rule']['methods'][d['method']] = d['configuration']
+    elif kind == 'checkpoint_open':
         entry['window'] = d
         entry['methods'].setdefault(d['method'], dict(misses=0, state='active'))
     elif kind == 'checkpoint_close':
@@ -140,7 +142,28 @@ def record(root,con,state,ident,action,data):
     gov.need(e is not None,'CHECKPOINT_NOT_ENROLLED')
     rule=e['rule'];w=e['window'];st=status(s,task)
     gov.need(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'ACTIVE_JOB')
-    if action=='checkpoint_open':
+    if action=='checkpoint_reallocate':
+        registry=data['registry']
+        gov.need(registry['path']=='docs/knowledge/checkpoints/reallocations.json','CHECKPOINT_REALLOCATION_REGISTRY')
+        rc.binding(root,registry)
+        directive=pk.read_json(root,registry['path'])[data['entry']]
+        for key in ('director','disposition','baseline'):
+            rc.binding(root,directive[key])
+        stopped=pk.read_json(root,directive['disposition']['path'])
+        gov.need(st['action']=='reallocate' and directive['task']==task
+                 and directive['baseline']==rule['baseline'] and stopped['reason']=='method_stop'
+                 and stopped['task']==task and stopped['cycle']==state['cycle']
+                 and directive['after'] in {m.get('last_close') for m in st['methods'].values()},
+                 'CHECKPOINT_STALE_REALLOCATION')
+        method=directive['method']
+        gov.need(method not in rule['methods'] and method not in rule['retired']
+                 and directive['recipe'] not in [r['recipe'] for r in rule['methods'].values()]
+                 and directive['target'] in rule['targets']
+                 and 0<directive['limit']<=directive['total_limit']<=gov.task_progress(s,task)['remaining'],
+                 'CHECKPOINT_REALLOCATION_SCOPE')
+        payload=dict(task=task,method=method,registry=registry,director=directive['director'],
+                     configuration={k:directive[k] for k in ('recipe','limit','total_limit','target')})
+    elif action=='checkpoint_open':
         method=data['method']
         gov.need(not w and st['action']=='select_window','CHECKPOINT_ALREADY_OPEN_OR_REVIEW_DUE')
         gov.need(method in rule['methods'] and method not in rule['retired'],'CHECKPOINT_UNKNOWN_OR_RETIRED_METHOD')
@@ -161,6 +184,7 @@ def record(root,con,state,ident,action,data):
         if last.get('state') in ('reassess','recover'):
             gov.need(bool(plan.get('discriminating_test')) and plan.get('responds_to')==last['last_close'],
                      'CHECKPOINT_RETRO_REQUIRED')
+        gov.need(method_rule.get('target',plan['target'])==plan['target'],'CHECKPOINT_REALLOCATION_TARGET')
         proof_conditions=rule['targets'][plan['target']]
         gov.need(not any(s['proofs'][i]['conditions'].get('criteria485') and
                     set(proof_conditions)<=set(s['proofs'][i]['conditions']['criteria485'])

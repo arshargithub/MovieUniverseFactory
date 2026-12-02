@@ -1,0 +1,32 @@
+{
+  "shamla573": {
+    "task": "sikh552-rider-face-turban",
+    "method": "fit-released-shamla",
+    "after": "winding570-judge-315",
+    "director": {
+      "path": "results/sikh573-shamla/director.txt",
+      "sha256": "991d93f0b5cc759bc7aefd87321618426a4249cdd0d00bead24910877f3c257a"
+    },
+    "disposition": {
+      "path": "results/sikh570-winding/stopped-handoff.json",
+      "sha256": "cdf9f03d0afb0f337357f7a089165508309794ea7070669ef1e5a3732dc96e30"
+    },
+    "baseline": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c307-meridians568-dress/scene.blend",
+      "sha256": "5345d4ff2a6293568e91991b6099840a7097349afb10ca45b89163e378b69ad4"
+    },
+    "target": "cloth surface and free-end connection",
+    "limit": 6,
+    "total_limit": 12,
+    "recipe": {
+      "operation": "nihang_patch",
+      "edits": [
+        {
+          "kind": "sikh_rider_surface_loft",
+          "target": "Sikh rider head",
+          "phase": "released_shamla_shoulder_fit"
+        }
+      ]
+    }
+  }
+}
