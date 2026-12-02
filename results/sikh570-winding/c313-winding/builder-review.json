@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh570-winding/c313-winding/front.jpg",
+        "sha256": "ef278324e2973b2632f3049bdab38647d4207fd5aa9090b44e310b3ab3c48422"
+      },
+      "frontal_details": {
+        "path": "results/sikh570-winding/c313-winding/frontal_details.jpg",
+        "sha256": "f9c3c126524ca34bb16bcebcb1f913805a49ade4aaed4fb532ecf78095b8ebec"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c313-ribbon570-dress/scene.blend",
+        "sha256": "ba25d31baecb1d960d1ab60efcbcc07b208cc1ed572b241d06a33b2ffdf96dab"
+      },
+      "opposite": {
+        "path": "results/sikh570-winding/c313-winding/opposite.jpg",
+        "sha256": "bb39484a9dbd957e8a38ddd3d7fcddb029c1b575a0ebd4176f36ed9cdfc0b01b"
+      },
+      "portrait": {
+        "path": "results/sikh570-winding/c313-winding/portrait.jpg",
+        "sha256": "733e8f1ef86a52024239d53ab9e0db83450dcb9556722ed2e3e7d7a52f0d00a7"
+      },
+      "rear_worn": {
+        "path": "results/sikh570-winding/c313-winding/rear_worn.jpg",
+        "sha256": "8723b443f6572b59d9be57110bdbb2cf45b7eaf68ae7a96486a94c645a28e056"
+      },
+      "true_side": {
+        "path": "results/sikh570-winding/c313-winding/true_side.jpg",
+        "sha256": "658509baa15da5abd8287d273e42fb565cc9404f9f18fd5cccd34e9f729e8ad2"
+      }
+    },
+    "version": "C313 continuous winding"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The width is close but the left cloth ends too low and blunt, the right tip is far below the reference and courses arc across the brow rather than crossing diagonally."
+      ],
+      "observation": "The width is close but the left cloth ends too low and blunt, the right tip is far below the reference and courses arc across the brow rather than crossing diagonally.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The dominant flat band follows the hairline. The original portrait has fabric running obliquely to a crest."
+      ],
+      "observation": "The dominant flat band follows the hairline. The original portrait has fabric running obliquely to a crest.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The physical strip is visible but creates shelf-like horizontal ledges and a loose triangular flap at the rear crest."
+      ],
+      "observation": "The physical strip is visible but creates shelf-like horizontal ledges and a loose triangular flap at the rear crest.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The new band conceals the ochre triangle and makes the frontal brow nearly flat."
+      ],
+      "observation": "The new band conceals the ochre triangle and makes the frontal brow nearly flat.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 313,
+  "task": "sikh552-rider-face-turban",
+  "unit": "cloth_winding"
+}

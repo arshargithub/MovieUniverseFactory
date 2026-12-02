@@ -1,0 +1,28 @@
+{
+  "cycle": 315,
+  "remaining": 82,
+  "checkpoint": {
+    "defect": "recurring-rider-exposed-wrap",
+    "feature": "crown_construction",
+    "action": "reallocate",
+    "method": null,
+    "window": null,
+    "spent_in_window": 0,
+    "limit": null,
+    "spent_since_investment": 6,
+    "methods": {
+      "continuous-winding": {
+        "last_close": "winding570-judge-315",
+        "misses": 2,
+        "state": "retired"
+      }
+    },
+    "available_methods": [],
+    "invalid_proofs": []
+  },
+  "decision": "STOP_AND_REALLOCATE",
+  "proof": {
+    "path": "results/sikh570-winding/c315-winding/independent/receipt.json",
+    "sha256": "5a5e9418e1b0af5649c1e916f12bd92373c9e00570ddfb9f774aaa4169984a2b"
+  }
+}

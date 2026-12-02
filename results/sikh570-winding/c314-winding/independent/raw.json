@@ -1,0 +1,220 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Complete frontal winding, temple outlines, crest and forehead contact are visible beside the frontal reference."
+      },
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form"
+        ],
+        "observation": "The oblique silhouette, dominant diagonal winding and upper-rear profile are visible beside the original portrait."
+      },
+      {
+        "id": "opposite",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form"
+        ],
+        "observation": "The opposite temple and rear outline are visible. The adjacent portrait is a mirrored inference, not an independent opposite-view reference."
+      },
+      {
+        "id": "true_side",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form"
+        ],
+        "observation": "The native profile exposes the crown-to-back slope, ear interface and lower rear wrap beside the actual turnaround side."
+      },
+      {
+        "id": "rear_worn",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The board shows the rear winding and hanging end, plus released and covered oblique configurations. Forehead contact remains visible in the released configuration."
+      },
+      {
+        "id": "frontal_details",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "The enlarged frontal comparison exposes the diagonal band's surface crease, gathered crest ends and cloth-to-forehead boundary."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The frontal silhouette broadly follows the target, but the dominant viewer-left diagonal has a broad flattened surface interrupted by an angular transverse crease. At the upper-right crest, the native winding forms a flattened projecting lap rather than the reference's compact gathered ends. These remain visible form differences even where the outer outline is similar.",
+        "reference_comparable": true,
+        "projection_limits": "Frontal comparisons establish the frontal form; depth and rear continuity require the accompanying oblique, side and rear views. Texture and lighting differences are excluded.",
+        "mismatches": [
+          {
+            "observation": "The viewer-left diagonal contains a conspicuous crosswise bend across its broad face, disrupting the reference's continuous directional fold flow.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The upper-right gathered ends read as a flattened, stepped projecting flap rather than the compact folded termination in the frontal target.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The candidate preserves the broad diagonal direction and a released end, but its upper-rear mass carries farther upward into a flatter roof before descending. The original portrait has a more consistently descending rearward silhouette. This assessment excludes the explicitly accepted frontal crest-height difference.",
+        "reference_comparable": true,
+        "projection_limits": "The original portrait governs this oblique profile. Its hidden opposite side cannot be established by mirroring it, and the cropped wearing view does not establish the full hanging length of the end.",
+        "mismatches": [
+          {
+            "observation": "Upper-rear fullness and the crest-to-back transition remain too roof-like relative to the original portrait's sloping rear profile.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The broad diagonal face develops an angular crease and flattened lower section instead of sustaining the original portrait's sloping fold flow toward the temple.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The actual side comparison exposes a shallower, more tapered rear profile with a compressed lower rear roll. The reference carries a fuller convex back and a longer descending diagonal sweep behind the ear. The native opposite temple also ends in a more angular cloth corner around the exposed ear.",
+        "reference_comparable": true,
+        "projection_limits": "The mirrored portrait supplies only an inferred opposite-quarter guide. The actual turnaround side is the authority for the side slope and behind-ear wrap; it supports the reported failures independently of that mirror.",
+        "mismatches": [
+          {
+            "observation": "The native true-side back contour slopes into a compressed rear profile rather than preserving the actual reference's fuller curved back.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Behind the ear, the native winding resolves into a short stacked nape roll and angular temple termination instead of the reference's continuous descending outer sweep.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "The visible forehead underwrap meets the skin continuously in the frontal and enlarged comparisons. No visible lifted edge or open gap interrupts that contact. The separate diagonal-band and crest-form failures remain unresolved.",
+        "reference_comparable": true,
+        "projection_limits": "This establishes visible frontal contact only; concealed surfaces beneath the winding are not exposed.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "Visible forehead contact and the released end are preserved, but the continuous diagonal winding, gathered crest termination, oblique rear slope and actual side profile still differ from the governing references. These are required form mismatches, independent of texture, illumination and the accepted frontal height choice.",
+      "views": [
+        "front",
+        "portrait",
+        "opposite",
+        "true_side",
+        "rear_worn",
+        "frontal_details"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "rear wrap and free end",
+          "observation": "The native rear wrap has a flatter, tighter lower boundary than the turnaround reference's rounded lower sweep. The hanging end is visible, but its presence does not resolve the rear-wrap shape difference.",
+          "views": [
+            "rear_worn",
+            "true_side"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a237d7-ef08-7542-a9af-6f1380aaf03a",
+    "turn_id": "01a237d7-ef48-7340-a694-9d160a55e09e",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 20968,
+        "inputTokens": 17794,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3174,
+        "reasoningOutputTokens": 1909
+      },
+      "last": {
+        "totalTokens": 20968,
+        "inputTokens": 17794,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3174,
+        "reasoningOutputTokens": 1909
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

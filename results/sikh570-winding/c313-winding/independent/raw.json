@@ -1,0 +1,235 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Complete frontal winding, both temple edges and forehead opening are visible against the frontal reference."
+      },
+      {
+        "id": "portrait",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:portrait_form"
+        ],
+        "observation": "Oblique silhouette, directional folds, temple contact and upper-rear volume are visible alongside the original portrait."
+      },
+      {
+        "id": "opposite",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form"
+        ],
+        "observation": "Opposite temple and rear volume are visible. The adjacent portrait guide is mirrored and inferred."
+      },
+      {
+        "id": "true_side",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:opposite_form"
+        ],
+        "observation": "Native profile and actual turnaround profile expose the crown-to-rear slope and lower rear termination."
+      },
+      {
+        "id": "rear_worn",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Rear winding and free end are exposed; accompanying released and covered views also show the front interfaces. The covered state obscures the lower face."
+      },
+      {
+        "id": "frontal_details",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:brow"
+        ],
+        "observation": "Enlarged frontal comparison clearly exposes the winding direction, crest, temple outlines and forehead contact."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The complete frontal form differs from the actual frontal target. The reference's dominant viewer-left diagonal rises into gathered upper-right ends; the candidate instead presents stacked, shallow arches across a broad dome. Both lower temple terminations are broader and more rounded. These are structural fold and silhouette differences, independent of texture or lighting.",
+        "reference_comparable": true,
+        "projection_limits": "The frontal comparisons support frontal form assessment; rear construction is additionally exposed by rear_worn. No hidden internal cloth path is inferred.",
+        "mismatches": [
+          {
+            "observation": "The continuous viewer-left diagonal and its upper-right gathering are replaced by transverse arched layers, changing the crest and full frontal winding pattern.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Broad rounded temple lobes replace the reference's narrower, diagonally gathered temple terminations.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "Against the original portrait, the candidate's visible cloth courses run much more horizontally and its upper-rear mass remains broadly domed. The reference carries steep directional folds from the lower rear/temple toward the forward crest, with a more sloping rear outline. The agreed frontal crest size does not resolve these differences.",
+        "reference_comparable": true,
+        "projection_limits": "The portrait angles permit qualitative comparison at facial landmarks. The approved frontal height choice is preserved; absolute crest-height disagreement with the original portrait is excluded.",
+        "mismatches": [
+          {
+            "observation": "The dominant oblique sweep and overlapping broad diagonal band are absent from the candidate's portrait-facing winding.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Upper-rear fullness and the rounded back contour depart from the original portrait's sloping form, independently of crest height.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The opposite view shows shallow arched courses and a swollen rounded rear. The actual true-side comparison confirms that the candidate lacks the turnaround's steep diagonal layering and tapered rear descent; its lower rear instead forms a projecting rounded cuff.",
+        "reference_comparable": true,
+        "projection_limits": "The mirrored portrait supplies inferred directional guidance only. The actual turnaround side and rear provide independent authority for the visible side slope and rear wrap.",
+        "mismatches": [
+          {
+            "observation": "Opposite-side layers flatten into transverse courses instead of continuing the reference's diagonal winding toward the temple.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The true-side rear remains bulbous and ends in a projecting lower cuff rather than following the reference's tapered descending contour.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "FAIL",
+        "observation": "The candidate's cloth appears to meet the forehead without an obvious open gap. However, the complete interface differs: a low, nearly horizontal forehead opening replaces the reference's tall triangular opening with exposed ochre underwrap, and the adjoining diagonal layers have become broad arched lobes.",
+        "reference_comparable": true,
+        "projection_limits": "The enlarged frontal view supports visible contact and opening-shape assessment. It cannot establish hidden pressure or internal overlap.",
+        "mismatches": [
+          {
+            "observation": "Forehead opening shape and layer placement differ substantially from the frontal target, including the missing visible ochre underwrap wedge.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The supplied views expose the required relationships, but the candidate does not match the governing frontal winding, oblique directional folds, temple terminations or true-side rear slope. Visible forehead contact and the presence of a released end do not resolve the overall form differences.",
+      "views": [
+        "front",
+        "portrait",
+        "opposite",
+        "true_side",
+        "rear_worn",
+        "frontal_details"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "rear wrap",
+          "observation": "The actual turnaround has conspicuous crossing diagonal bands across the rear. The candidate rear instead consists of broadly transverse courses with a rounded lower rim, changing the complete rear winding pattern.",
+          "views": [
+            "rear_worn"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "free end",
+          "observation": "A released end is present, but its visible form is a narrow irregular strip compared with the original portrait's broad folded drape. Cropping limits comparison of its complete length.",
+          "views": [
+            "front",
+            "portrait",
+            "rear_worn"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a237d0-cef7-7cf2-8835-86d42aa7e654",
+    "turn_id": "01a237d0-cf6b-73b3-9665-0f453e9acf25",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 19960,
+        "inputTokens": 17802,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2158,
+        "reasoningOutputTokens": 828
+      },
+      "last": {
+        "totalTokens": 19960,
+        "inputTokens": 17802,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2158,
+        "reasoningOutputTokens": 828
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

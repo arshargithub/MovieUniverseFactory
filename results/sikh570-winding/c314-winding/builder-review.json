@@ -1,0 +1,74 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh570-winding/c314-winding/front.jpg",
+        "sha256": "4a9ba77b26fb58c243e1941bd388358ea8649d6c8f7baf296d4bee69b305a933"
+      },
+      "frontal_details": {
+        "path": "results/sikh570-winding/c314-winding/frontal_details.jpg",
+        "sha256": "12dc00eee70f1a67307d3aa3438df61bb880c00c440048d235320acc3f49c264"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c314-ribbon570-dress/scene.blend",
+        "sha256": "36c427c259413afbcbafb10a741961fea7a64f6da728efbbae4c51f0adcbac54"
+      },
+      "opposite": {
+        "path": "results/sikh570-winding/c314-winding/opposite.jpg",
+        "sha256": "e4624a12cbfbaaa0e1d8558c769b6e02db9216f65d12a92975c5b1ad1f3eff0d"
+      },
+      "portrait": {
+        "path": "results/sikh570-winding/c314-winding/portrait.jpg",
+        "sha256": "c203ce1ccd8d25f42b724c52c5f098420c35eed2fa86e7a3f77098a786c1f2d9"
+      },
+      "rear_worn": {
+        "path": "results/sikh570-winding/c314-winding/rear_worn.jpg",
+        "sha256": "8e6367f542dcd2271be13cc4e41039634bedf5997c354890414c4dfd01134fa8"
+      },
+      "true_side": {
+        "path": "results/sikh570-winding/c314-winding/true_side.jpg",
+        "sha256": "f6c7765ee4a4173f5a3af9c7468d5d1ae9a5230b1c881f5b3e91e5791791ff99"
+      }
+    },
+    "version": "C314 continuous winding"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Both tips miss the trace. Thin transverse raised seams cut through the dominant frontal diagonal, with a raised lip on the upper right."
+      ],
+      "observation": "Both tips miss the trace. Thin transverse raised seams cut through the dominant frontal diagonal, with a raised lip on the upper right.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The main dyed diagonal reads again but physical ledges cut into it near the crest. The shaded triangular flap below the near temple looks separate."
+      ],
+      "observation": "The main dyed diagonal reads again but physical ledges cut into it near the crest. The shaded triangular flap below the near temple looks separate.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Rear crossed dye and the side sweep read more convincingly. The upper edge still floats in the opposite quarter and the lower side curls up irregularly."
+      ],
+      "observation": "Rear crossed dye and the side sweep read more convincingly. The upper edge still floats in the opposite quarter and the lower side curls up irregularly.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The ochre triangular forehead opening reads continuously against skin from front and both quarters.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 314,
+  "task": "sikh552-rider-face-turban",
+  "unit": "cloth_winding"
+}

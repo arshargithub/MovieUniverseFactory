@@ -1,0 +1,76 @@
+{
+  "task": "sikh552-rider-face-turban",
+  "cycle": 315,
+  "remaining": 82,
+  "authority": {
+    "path": "results/sikh570-winding/director.txt",
+    "sha256": "6988872cda7dc8d18ecfc2d8de2bd1f1b3edcf5505e0ecb56fd42c357f23b823"
+  },
+  "outcomes": {
+    "cloth_winding": {
+      "action": "no_viable_route",
+      "reason": "Both bounded windows missed the paired temple and side criteria.",
+      "evidence": {
+        "path": "results/sikh570-winding/method-stop.json",
+        "sha256": "0e728ee5d2de4a0e478224742203145ea57483ba8619b6a08ebe5681ddb7c413"
+      },
+      "alternatives_examined": [
+        "Use retained C307 for a shot-size test in the original face reveal.",
+        "Change source or construction for the visible temple junction if it fails the reveal.",
+        "Three continuous-winding versions tested against the original frontal and rear criteria."
+      ]
+    },
+    "crown": {
+      "action": "material_choice",
+      "reason": "The new construction has failed. C307 is available for provisional shot use.",
+      "evidence": {
+        "path": "results/sikh570-winding/c315-winding/findings.json",
+        "sha256": "8acb7e788a16cf3f04a311a75e7515193bda66203894092c7c68cdea1b655a32"
+      },
+      "alternatives_examined": [
+        "Use retained C307 for a shot-size test in the original face reveal.",
+        "Change source or construction for the visible temple junction if it fails the reveal.",
+        "Three continuous-winding versions tested against the original frontal and rear criteria."
+      ]
+    },
+    "beard": {
+      "action": "external_blocker",
+      "reason": "The integrated review depends on a stable fitted crown. Mouth and lower beard are preserved.",
+      "evidence": {
+        "path": "results/sikh570-winding/protected-pixels.json",
+        "sha256": "56bd0ec92e61dcfbf17b8dd3bba0842a32b668fbf91522af23b9f4a1b2f91c74"
+      },
+      "alternatives_examined": [
+        "Use retained C307 for a shot-size test in the original face reveal.",
+        "Change source or construction for the visible temple junction if it fails the reveal.",
+        "Three continuous-winding versions tested against the original frontal and rear criteria."
+      ]
+    },
+    "shoulder": {
+      "action": "external_blocker",
+      "reason": "The shoulder drape needs a stable tied end.",
+      "evidence": {
+        "path": "results/sikh570-winding/c315-winding/technical.json",
+        "sha256": "b16257bc7696173203014c2966e3eeedd7b85bd675dc38b21e0cefe7a5df0cf2"
+      },
+      "alternatives_examined": [
+        "Use retained C307 for a shot-size test in the original face reveal.",
+        "Change source or construction for the visible temple junction if it fails the reveal.",
+        "Three continuous-winding versions tested against the original frontal and rear criteria."
+      ]
+    },
+    "cover": {
+      "action": "external_blocker",
+      "reason": "Uncovering in motion needs the settled wrap and its connection across the shoulder.",
+      "evidence": {
+        "path": "results/sikh570-winding/c315-winding/technical.json",
+        "sha256": "b16257bc7696173203014c2966e3eeedd7b85bd675dc38b21e0cefe7a5df0cf2"
+      },
+      "alternatives_examined": [
+        "Use retained C307 for a shot-size test in the original face reveal.",
+        "Change source or construction for the visible temple junction if it fails the reveal.",
+        "Three continuous-winding versions tested against the original frontal and rear criteria."
+      ]
+    }
+  }
+}

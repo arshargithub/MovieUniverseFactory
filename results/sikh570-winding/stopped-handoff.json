@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "reason": "method_stop",
+  "evidence": {
+    "parent_disposition554": {
+      "path": "results/sikh570-winding/parent-disposition.json",
+      "sha256": "31eb5f90b1bf407b47079b94792b953c31adb9046d9396a8307c6d65b305148e"
+    },
+    "pass_review_summary": {
+      "path": "results/sikh570-winding/stopped-reviews.json",
+      "sha256": "565d6ab2dc068d7f9d0b790f902f01049d00d3c5d96e2f1788633e09dec1314a"
+    },
+    "governance": {
+      "path": "results/sikh570-winding/method-stop.json",
+      "sha256": "0e728ee5d2de4a0e478224742203145ea57483ba8619b6a08ebe5681ddb7c413"
+    },
+    "decision": {
+      "path": "results/sikh570-winding/reallocation-choice.json",
+      "sha256": "cb47855bd59898b049a9596454ce89a9245e8ad43c1033bf1c9eec192b317b76"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh552-rider-face-turban",
+  "cycle": 315,
+  "progress": {
+    "task": "sikh552-rider-face-turban",
+    "decision": "STOP_AND_REALLOCATE",
+    "legacy_decision": "STOP_AND_REALLOCATE",
+    "spent": 311,
+    "historical_slots": 0,
+    "remaining": 82,
+    "feature_age": {
+      "face_identity": 305,
+      "crown_construction": 311,
+      "groom_and_reveal": 305
+    },
+    "completed_result_age": {
+      "face_identity": 305,
+      "crown_construction": 311,
+      "groom_and_reveal": 305
+    },
+    "artistic_result_age": {
+      "face_identity": 272,
+      "crown_construction": 277,
+      "groom_and_reveal": 272
+    },
+    "checkpoint": {
+      "defect": "recurring-rider-exposed-wrap",
+      "feature": "crown_construction",
+      "action": "reallocate",
+      "method": null,
+      "window": null,
+      "spent_in_window": 0,
+      "limit": null,
+      "spent_since_investment": 6,
+      "methods": {
+        "continuous-winding": {
+          "last_close": "winding570-judge-315",
+          "misses": 2,
+          "state": "retired"
+        }
+      },
+      "available_methods": [],
+      "invalid_proofs": []
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "face_identity": 0,
+      "crown_construction": 0,
+      "groom_and_reveal": 0
+    },
+    "lineage": [
+      "sikh-rider-facebuilder-fit",
+      "sikh-rider-identity",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-rider-facebuilder-fit": 311,
+      "sikh-rider-identity": 311,
+      "trailer01": 1106,
+      "release01": 1106
+    },
+    "retirement": [],
+    "warnings": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "blocked_features": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "proof_stamps": {
+      "face_identity": "historical-baseline",
+      "crown_construction": "historical-baseline",
+      "groom_and_reveal": "historical-baseline"
+    },
+    "investment_review_required": [
+      "crown_construction"
+    ],
+    "scope_review_required": false
+  },
+  "review_results": [
+    {
+      "internal": {
+        "status": "FAIL",
+        "report": {
+          "path": "results/sikh570-winding/c315-winding/builder-review.json",
+          "sha256": "641421751671bee86af1664948559a2d4bc8d3863aaf66f5b6ab7f06e51104e8"
+        },
+        "observation": "The foreground course is more continuous at the front. At the viewer-left temple the sharp ends meet a dark triangular underside and exposed background before reaching hair. The opposing tip still misses its trace."
+      },
+      "independent": {
+        "status": "FAIL",
+        "response": {
+          "path": "results/sikh570-winding/c315-winding/independent/raw.json",
+          "sha256": "b55e837dd7313196cf9f0a497c39ed0f2ebf400005b0f6f15f546bbce5513d93"
+        },
+        "verdicts": {
+          "two_view_fit:source": "FAIL",
+          "two_view_fit:portrait_form": "FAIL",
+          "two_view_fit:opposite_form": "FAIL",
+          "two_view_fit:brow": "PASS"
+        },
+        "scope": "Matched front, both quarters, profile and rear",
+        "observation": "Forehead contact and a visible released end are preserved, but the frontal diagonal, crest gathering, oblique rear fullness and actual side slope do not yet match the governing references. The rear comparison also exposes an additional change in the lower wrap shape."
+      },
+      "production_ready": false
+    }
+  ]
+}

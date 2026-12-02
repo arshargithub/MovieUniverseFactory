@@ -1,0 +1,142 @@
+{
+  "domain": "A continuous outer winding matches both temple points, the oblique portrait and the true-side slope while preserving forehead contact and the released end.",
+  "candidate": {
+    "version": "C314 continuous winding",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c314-ribbon570-dress/scene.blend",
+        "sha256": "36c427c259413afbcbafb10a741961fea7a64f6da728efbbae4c51f0adcbac54"
+      },
+      "front": {
+        "path": "results/sikh570-winding/c314-winding/front.jpg",
+        "sha256": "4a9ba77b26fb58c243e1941bd388358ea8649d6c8f7baf296d4bee69b305a933"
+      },
+      "portrait": {
+        "path": "results/sikh570-winding/c314-winding/portrait.jpg",
+        "sha256": "c203ce1ccd8d25f42b724c52c5f098420c35eed2fa86e7a3f77098a786c1f2d9"
+      },
+      "opposite": {
+        "path": "results/sikh570-winding/c314-winding/opposite.jpg",
+        "sha256": "e4624a12cbfbaaa0e1d8558c769b6e02db9216f65d12a92975c5b1ad1f3eff0d"
+      },
+      "true_side": {
+        "path": "results/sikh570-winding/c314-winding/true_side.jpg",
+        "sha256": "f6c7765ee4a4173f5a3af9c7468d5d1ae9a5230b1c881f5b3e91e5791791ff99"
+      },
+      "rear_worn": {
+        "path": "results/sikh570-winding/c314-winding/rear_worn.jpg",
+        "sha256": "8e6367f542dcd2271be13cc4e41039634bedf5997c354890414c4dfd01134fa8"
+      },
+      "frontal_details": {
+        "path": "results/sikh570-winding/c314-winding/frontal_details.jpg",
+        "sha256": "12dc00eee70f1a67307d3aa3438df61bb880c00c440048d235320acc3f49c264"
+      }
+    }
+  },
+  "references": [
+    {
+      "id": "front_reference",
+      "image": {
+        "path": ".runtime/art-direction/sikh552-head/guides/actor-turnaround.png",
+        "sha256": "25a701433545747bbdd94ba4a11baba99ce936eef9b60a6a404984ac0561db6a"
+      },
+      "role": "Actual frontal target. Compare the complete frontal silhouette and layer contact, the scale of gathered upper-right ends and the continuity of the viewer-left diagonal. Assess the in-plane crease even if the traced outline agrees.",
+      "limits": "Texture and studio illumination may differ. Do not require erasing authentic turn ends and cloth creases. Genuine turnaround includes rear and true side.",
+      "whole_form_authority": true,
+      "whole_form_cells": [
+        "two_view_fit:source",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "portrait_reference",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "role": "Original portrait governs sloping directional folds, depth, temple fit and rear slope.",
+      "limits": "Opposite quarter inferred from the hero. The actual side turnaround and native true side are on the wearing board. The director explicitly selected the frontal size when the matched face-scale original portrait and frontal crest heights conflict. Assess the rear slope and upper-rear fullness independently from that agreed height difference.",
+      "whole_form_authority": true,
+      "whole_form_cells": [
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form"
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "front",
+      "image": {
+        "path": "results/sikh570-winding/c314-winding/front.jpg",
+        "sha256": "4a9ba77b26fb58c243e1941bd388358ea8649d6c8f7baf296d4bee69b305a933"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "portrait",
+      "image": {
+        "path": "results/sikh570-winding/c314-winding/portrait.jpg",
+        "sha256": "c203ce1ccd8d25f42b724c52c5f098420c35eed2fa86e7a3f77098a786c1f2d9"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:portrait_form"
+      ]
+    },
+    {
+      "id": "opposite",
+      "image": {
+        "path": "results/sikh570-winding/c314-winding/opposite.jpg",
+        "sha256": "e4624a12cbfbaaa0e1d8558c769b6e02db9216f65d12a92975c5b1ad1f3eff0d"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:opposite_form"
+      ]
+    },
+    {
+      "id": "true_side",
+      "image": {
+        "path": "results/sikh570-winding/c314-winding/true_side.jpg",
+        "sha256": "f6c7765ee4a4173f5a3af9c7468d5d1ae9a5230b1c881f5b3e91e5791791ff99"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:opposite_form"
+      ]
+    },
+    {
+      "id": "rear_worn",
+      "image": {
+        "path": "results/sikh570-winding/c314-winding/rear_worn.jpg",
+        "sha256": "8e6367f542dcd2271be13cc4e41039634bedf5997c354890414c4dfd01134fa8"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "frontal_details",
+      "image": {
+        "path": "results/sikh570-winding/c314-winding/frontal_details.jpg",
+        "sha256": "12dc00eee70f1a67307d3aa3438df61bb880c00c440048d235320acc3f49c264"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:brow"
+      ]
+    }
+  ],
+  "criteria": [
+    "two_view_fit"
+  ]
+}

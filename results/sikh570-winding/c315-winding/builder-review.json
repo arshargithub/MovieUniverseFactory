@@ -1,0 +1,74 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh570-winding/c315-winding/front.jpg",
+        "sha256": "7cdb75c7f7ef40bbd70a0336a4e353864a480b9be645ada88b37e969fcec1520"
+      },
+      "frontal_details": {
+        "path": "results/sikh570-winding/c315-winding/frontal_details.jpg",
+        "sha256": "084640f30ea1fabe103493efa71436f593b9d82bf90a982cf60ce880bae86336"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c315-ribbon570-dress/scene.blend",
+        "sha256": "f8da774a13c0dab4b0f823da14e431acd09192be95e64e55d7295a817f0451e8"
+      },
+      "opposite": {
+        "path": "results/sikh570-winding/c315-winding/opposite.jpg",
+        "sha256": "7d7e74d9da25966622340d59c364a71b0b0bda6ce55c4f9a6b698701cdb98ae9"
+      },
+      "portrait": {
+        "path": "results/sikh570-winding/c315-winding/portrait.jpg",
+        "sha256": "d39ed49b62d00f9243ec1404a03c277684a1c7bb13f8699f669d0d8f1adea958"
+      },
+      "rear_worn": {
+        "path": "results/sikh570-winding/c315-winding/rear_worn.jpg",
+        "sha256": "df50cef164735eb8a5cf6b60ff1645f352c8fb98cf5242cfd55374aa2995f6ee"
+      },
+      "true_side": {
+        "path": "results/sikh570-winding/c315-winding/true_side.jpg",
+        "sha256": "214e03ca9d3e9efc0141997bbfa237c507cbc858f836f2e3a5ab9a1ec1d4d8a8"
+      }
+    },
+    "version": "C315 continuous winding"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The foreground course is more continuous at the front. At the viewer-left temple the sharp ends meet a dark triangular underside and exposed background before reaching hair. The opposing tip still misses its trace."
+      ],
+      "observation": "The foreground course is more continuous at the front. At the viewer-left temple the sharp ends meet a dark triangular underside and exposed background before reaching hair. The opposing tip still misses its trace.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The main diagonal reads from the quarter, but the left edge opens over the free end. The crest still has a projecting near-horizontal lip."
+      ],
+      "observation": "The main diagonal reads from the quarter, but the left edge opens over the free end. The crest still has a projecting near-horizontal lip.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "In true profile the lower windings bunch above the near ear and turn back upward instead of following the reference slope to the nape. The crossed rear is present."
+      ],
+      "observation": "In true profile the lower windings bunch above the near ear and turn back upward instead of following the reference slope to the nape. The crossed rear is present.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The ochre triangle meets the forehead continuously in all three facial views. The face and groom remain recognizable.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 315,
+  "task": "sikh552-rider-face-turban",
+  "unit": "cloth_winding"
+}
