@@ -1,0 +1,13 @@
+{
+  "hypothesis": "The previous blunt frontal arch came from mapping every winding to the complete lower support and using a single course inclination.",
+  "coverage": "Freeze the same head, pose, scale, cameras and light. Register frontal, portrait, side and rear images against their respective reference roles. Inspect the frontal upper right for breaks or doubled edges and compare the forehead band and both temple tips.",
+  "falsifier": "Reject a winding that trades one temple for the other, introduces a frontal edge artifact, changes the underlying groom or breaks continuity at the rear. Withhold if the reference or any required view is missing.",
+  "target": "matte winding around the temples",
+  "protected": [
+    "face_and_groom",
+    "forehead_seating",
+    "fixed_wearing_poses"
+  ],
+  "responds_to": "winding570-judge-313",
+  "discriminating_test": "Hold cameras and C307 source fixed. Route alternating bias turns over the registered brow outline, project the actual cloth dye through its UVs, then compare both tip errors, rear crossover and brow opening."
+}

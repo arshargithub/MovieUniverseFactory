@@ -1,0 +1,5 @@
+# Exposed rider turban, registered winding test
+
+Compare the frontal study at the frozen face scale, the original portrait, both native quarters, the actual side and rear, and the released and covered poses. Retain C307 as the independent source and preserve its head and groom. The principal test is whether real overlapping turns can meet at both temples, carry the front diagonal toward the crest, maintain a credible rear winding and leave the forehead seated. The independent critic sees the same frozen candidate and positive references. Opposite portrait is inferred. Diagnostic crops add evidence and cannot alter the intended camera.
+
+The first window tested a physically continuous matte strip. The follow-up used the traced opening, the original UV dye and directional passes. Its final correction seated the upper end, routed one uninterrupted foreground diagonal and reshaped the temple facing. The lower border must be judged visually where the wrap, its lining, sideburn and hanging end meet. A blue-mask detector alone cannot separate those objects. Preserve the original metric for comparability and withhold any component-specific claim it cannot support.
