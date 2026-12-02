@@ -1,0 +1,37 @@
+{
+  "decision": "CONTINUE_WITHIN_AUTHORITY",
+  "legacy_decision": "STOP_AND_REALLOCATE",
+  "spent": 305,
+  "remaining": 88,
+  "checkpoint": {
+    "defect": "recurring-rider-exposed-wrap",
+    "feature": "crown_construction",
+    "action": "continue",
+    "method": "continuous-winding",
+    "window": "workflow569-winding-initial",
+    "spent_in_window": 0,
+    "limit": 4,
+    "spent_since_investment": 0,
+    "methods": {
+      "continuous-winding": {
+        "misses": 0,
+        "state": "active"
+      }
+    },
+    "available_methods": [
+      "continuous-winding"
+    ],
+    "invalid_proofs": []
+  },
+  "unresolved_cycles": [
+    "sikh552-rider-face-turban:309"
+  ],
+  "task": "sikh552-rider-face-turban",
+  "cycle": 309,
+  "replay_equal": true,
+  "idempotent": true,
+  "qualification": {
+    "path": "results/workflow569/qualification.json",
+    "sha256": "004bceb9d8efbf2e21c8fd7784781ea64e76f741b3a0c70d6345a0457e5406ac"
+  }
+}

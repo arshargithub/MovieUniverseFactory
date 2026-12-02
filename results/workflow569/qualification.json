@@ -1,0 +1,151 @@
+{
+  "protocol": {
+    "path": "results/workflow569/qualification.md",
+    "sha256": "ffc095874b9d2a4133ef78ba2d9ab888b014e35fb6a305fe91dd5e4dfba96b78"
+  },
+  "archival_replay": [
+    {
+      "cycle": 298,
+      "source": {
+        "path": "results/horse416/c298/PREFLIGHT_REJECTION.md",
+        "sha256": "63fd20b80b3b32c00dc5ed0b9fb5b5bc20d9cc7f7493ba0684ee053af6bfaf6b"
+      },
+      "assessment": "continue within window",
+      "reason": "Recorded invalid brush, no retained change."
+    },
+    {
+      "cycle": 299,
+      "source": {
+        "path": "results/horse416/c299/PREFLIGHT_REJECTION.md",
+        "sha256": "d898399da18b33e12341e1dc9a46f963fbd16d176caf7ab5ffacd5ba6812131f"
+      },
+      "assessment": "continue within window",
+      "reason": "Recorded invalid brush, no retained change."
+    },
+    {
+      "cycle": 300,
+      "source": {
+        "path": "results/horse416/c300/FORM_REJECTION.md",
+        "sha256": "986db97cd46794f2c7bebb4a36f00c243bd841328f40143e10c747324a02a99f"
+      },
+      "assessment": "continue within window",
+      "reason": "First complete visual test makes the target worse."
+    },
+    {
+      "cycle": 301,
+      "source": {
+        "path": "results/horse416/c301/SOURCE_FINDING.md",
+        "sha256": "b93c8a43dd268114fdea60f69f53c98ca4b064307b0c836ef4c42ede025f0c7b"
+      },
+      "assessment": "verification pending",
+      "reason": "Multiple views inspected; the formal dependencies are still missing."
+    },
+    {
+      "cycle": 303,
+      "source": {
+        "path": "results/horse416/c303/scoped-proof-review.json",
+        "sha256": "a8ed812341516df56330fe1976854e8ff9c74f7aa6adbb987427205c6b95a257"
+      },
+      "assessment": "retain frame 316 only",
+      "reason": "At316 the sharp upperroot pinching is softened into a supported transition; no newcap,hollow,gap orlegdistortion in matched side/front/opposite. Lower natural armpit crease remains. This qualifies only the stated local316form; later317+sourcefolds and fullspeed/finish remain open."
+    },
+    {
+      "cycle": 304,
+      "source": {
+        "path": "results/horse416/c304/scoped-proof-review.json",
+        "sha256": "41731d61d567b2fc1df29ae82789a3e0449f617acdef369e2a8925d4d9b2aaee"
+      },
+      "assessment": "scoped result only",
+      "reason": "PASS"
+    },
+    {
+      "cycle": "later",
+      "source": {
+        "path": "results/horse417/PRIMARY_TARGET_RECONCILIATION.md",
+        "sha256": "4d9ad047a112473dc60e5b97970c217c49fa9ed4e1eea5dd986e92fd7381e2a2"
+      },
+      "assessment": "reopen original blocker",
+      "reason": "Keep localized evidence; original contour witnesses were outside that brush."
+    },
+    {
+      "cycle": 306,
+      "source": {
+        "path": "results/sikh567-wrap-and-twirl/held-306.json",
+        "sha256": "4c5167134b759657f222344de07cd23f4564f55c82d811e4dd9799e9aa4d0f33"
+      },
+      "assessment": "candidate for local credit",
+      "reason": "All 320 outer lining points now coincide with the cloth hem and the former dark detached line behind the ear is gone. The frontal and top folds still include low contrast and pale crown texels, which are visible in the rear view."
+    },
+    {
+      "cycle": 307,
+      "source": {
+        "path": "results/sikh567-wrap-and-twirl/held-307.json",
+        "sha256": "accc1e8f22955ee7b479cb3ea84ed830f58b61217c5c47099ad69632b16fbf6e"
+      },
+      "assessment": "first missed integrated checkpoint",
+      "reason": "The upper frontal width now measures 400.6 px versus 407.5, without the earlier transverse shell lip. The independent review still rejects the temple tips, compact lower-rear form and distinct local in-plane folds. The forehead contact passed and is protected."
+    },
+    {
+      "cycle": 308,
+      "source": {
+        "path": "results/sikh567-wrap-and-twirl/held-308.json",
+        "sha256": "580ade6882611b1ae3bd37154caa3b85e7915f7e975f109c91b4274be7331094"
+      },
+      "assessment": "diagnostic only",
+      "reason": "True side now exposes the ear and slopes to the nape, but the frontal right side reveals an unwanted incursion of forehead skin and a broken cloth surface at the ear. This version is withheld."
+    },
+    {
+      "cycle": 309,
+      "source": {
+        "path": "results/sikh567-wrap-and-twirl/held-309.json",
+        "sha256": "f64d86cdad0ca017ed35dc983768039bf8a1ac98fdd7d10f542a586963cf4a0b"
+      },
+      "assessment": "retire shell fitting",
+      "reason": "Builder and independent critic both reject the fitted rim. The frontal size is close, but the temple, interrupted course and rear hem still fail across angles. The feature-level allocation is stopped and an exact structural reassignment is proposed."
+    }
+  ],
+  "live_shadow": {
+    "task": "sikh552-rider-face-turban",
+    "legacy": "STOP_AND_REALLOCATE",
+    "reserved": 305,
+    "remaining": 88,
+    "native": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c309-skinseat568-dress/scene.blend",
+      "sha256": "0f2ea93ffaec388b1492b61c68cd8abf4633504b8fba9c20f9cd99ab928bea28"
+    },
+    "width_error_px": 3.1346511395867083,
+    "temple_error_px": [
+      19.340007329238844,
+      14.648803834327017
+    ],
+    "independent": "FAIL",
+    "eligible_for_retention": false
+  },
+  "limitations": "Retrospective classifications and one new diagnostic decision on frozen live media. No new artistic candidate.",
+  "implemented_decisions": {
+    "horse": [
+      [
+        301,
+        "reassess"
+      ],
+      [
+        303,
+        "advance"
+      ],
+      [
+        304,
+        "advance"
+      ]
+    ],
+    "turban": [
+      [
+        307,
+        "reassess"
+      ],
+      [
+        309,
+        "retired"
+      ]
+    ]
+  }
+}

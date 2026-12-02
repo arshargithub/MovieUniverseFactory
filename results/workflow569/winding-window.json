@@ -1,0 +1,7 @@
+{
+  "hypothesis": "Physically overlapping turns can reach the two temple tips while maintaining the angular front, a continuous side winding and a seated rear hem.",
+  "coverage": "Freeze the same head, pose, scale, cameras and light. Register frontal, portrait, side and rear images against their respective reference roles. Inspect the frontal upper right for breaks or doubled edges and compare the forehead band and both temple tips.",
+  "falsifier": "Reject a winding that trades one temple for the other, introduces a frontal edge artifact, changes the underlying groom or breaks continuity at the rear. Withhold if the reference or any required view is missing.",
+  "target": "matte winding around the temples",
+  "protected": ["face_and_groom", "forehead_seating", "fixed_wearing_poses"]
+}

@@ -1206,7 +1206,8 @@ class Controller:
         from . import production_governance as gov
         require(action in {'node', 'migrate', 'scope_review', 'retire', 'invalidate',
                            'exception', 'rebind', 'allocation', 'task_allocation', 'profile', 'milestone',
-                           'feature_scope438'}, 'GOV397_ACTION')
+                           'feature_scope438','checkpoint_enroll','checkpoint_open','checkpoint_close',
+                           'checkpoint_investment'}, 'GOV397_ACTION')
         with self.transaction() as con:
             state = self._public(self._state(con, task))
             request_digest=pk.digest(dict(task=task,action=action,data=data))
@@ -1215,7 +1216,9 @@ class Controller:
                 require(prior[0]==request_digest,'GOV397_REQUEST_ID_CONFLICT')
                 value=gov.snapshot(con)
                 return gov.task_progress(value,task) if task in value['tasks'] else {'registered':True}
-            if action == 'node': gov.define_node(self.root, con, event_id, data)
+            if action.startswith('checkpoint_'):
+                gov.checkpoints.record(self.root,con,state,event_id,action,data)
+            elif action == 'node': gov.define_node(self.root, con, event_id, data)
             elif action == 'migrate': gov.migrate(self.root, con, state, event_id, data)
             elif action == 'scope_review': gov.scope_review(self.root, con, state, event_id, data)
             elif action == 'retire': gov.retire(self.root, con, event_id, data)
@@ -1251,6 +1254,7 @@ class Controller:
         for item in evidence.values(): rc.binding(self.root,item)
         state=self.state(task);bridge=Bridge(self);runs=bridge.runs(state)
         progress=self.governance_status(task)
+        gov.checkpoints.before_handoff(progress,reason)
         from . import ordered_units555, parent_handoff554
         parent_handoff554.validate(self.root, state, reason, progress, evidence)
         with closing(self.connect()) as con:

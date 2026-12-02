@@ -3,6 +3,7 @@
 Only the trusted Controller writes these events. Derived state is never accepted
 from a model packet. Cached replay is disposable and checked against its ledger.
 """
+from . import progress_checkpoints as checkpoints
 from copy import deepcopy
 import json
 from . import production_knowledge as pk
@@ -57,9 +58,13 @@ def replay(history, base=None):
         elif k == 'migration':
             need(d['task'] not in s['tasks'], 'TASK_ALREADY_MIGRATED')
             s['tasks'][d['task']] = d
+        elif k.startswith('checkpoint_'):
+            checkpoints.replay(s,k,d)
         elif k == 'cycle':
             need(d['id'] not in s['cycles'], 'DUPLICATE_CYCLE')
             s['cycles'][d['id']] = dict(d, completed=False, reserved_sequence=e['seq'])
+            if d.get('checkpoint_window'):
+                s['checkpoint_tasks'][d['task']]['spent_since_review'] += 1
         elif k == 'cycle_result':
             need(d['id'] in s['cycles'], 'UNRESERVED_CYCLE_RESULT')
             s['cycles'][d['id']].update(completed=True, result=d['status'])
@@ -248,6 +253,7 @@ def task_progress(s, task):
                         if v['id'] in scope['cycle_features'] else v for v in lineage_cycles]
     ages = {f:max(x['historical_age'].get(f,0) for x in peers.values()) for f in t['features']}
     result_ages = dict(ages)
+    artistic_ages = dict(ages)
     proof_stamps={}
     for f in t['features']:
         cutoff=max(s.get('regression_sequence',{}).get(k+':'+f,-1) for k in peers)
@@ -261,10 +267,12 @@ def task_progress(s, task):
                         c['reserved_sequence'] > latest['qualified_sequence']]
             ages[f] = len(affected)
             result_ages[f] = sum(c['completed'] for c in affected)
+            artistic_ages[f] = sum(c.get('result') in ('PASS','FAIL') for c in affected)
         else:
             proof_stamps[f]='historical-baseline'
             ages[f] += sum(f in c['features'] for c in lineage_cycles)
             result_ages[f] += sum(c['completed'] and f in c['features'] for c in lineage_cycles)
+            artistic_ages[f] += sum(c.get('result') in ('PASS','FAIL') and f in c['features'] for c in lineage_cycles)
     effects = [e for e in s['effects'].values() if e['task'] in peers and e['result'] != 'effective']
     failures = {f: len({e['experiment'] for e in effects if e['feature'] == f}) for f in t['features']}
     r = s['reviews'].get(task)
@@ -283,17 +291,31 @@ def task_progress(s, task):
          (not investment or investment.get('proof_stamps',{}).get(f)!=proof_stamps[f] or
           investment.get('reviewed_ages',{}).get(f,-1)<(n//t['profile']['review_after'])*t['profile']['review_after'])]
     decision=('STOP_AND_REALLOCATE' if any(n in s['retirements'] for n in line) or any(
-        n>=t['profile']['stop_after'] for n in ages.values()) else
+        n>=t['profile']['stop_after'] for n in artistic_ages.values()) else
         'REASSESS' if due or any(n>=2 for n in failures.values()) else
         'ALLOCATION_EXHAUSTED' if len(cycles)>=t['remaining_allocation'] else 'CONTINUE_WITHIN_AUTHORITY')
-    return dict(task=task, decision=decision,spent=len(cycles), historical_slots=t['baseline_slots'],
+    legacy_decision = decision
+    checkpoint = checkpoints.status(s,task) if checkpoints.eligible(s,task) else None
+    if checkpoint and not any(n in s['retirements'] for n in line):
+        decision = {'continue':'CONTINUE_WITHIN_AUTHORITY', 'select_window':'SELECT_CHECKPOINT_WINDOW',
+                    'judge_window':'JUDGE_CHECKPOINT', 'reassess_regression':'REASSESS',
+                    'investment_review':'REASSESS', 'reallocate':'STOP_AND_REALLOCATE',
+                    'scoped_targets_met':'SCOPED_TARGETS_MET'}[checkpoint['action']]
+        if decision in ('SELECT_CHECKPOINT_WINDOW','CONTINUE_WITHIN_AUTHORITY'):
+            if len(cycles)>=t['remaining_allocation'] or any(used[n]>=s['nodes'][n]['limit'] for n in line if s['nodes'][n]['limit'] is not None):
+                decision='ALLOCATION_EXHAUSTED'
+    blocked = [f for f,n in artistic_ages.items() if n>=t['profile']['stop_after']]
+    if checkpoint and checkpoint['action']=='reallocate' and checkpoint['feature'] not in blocked:
+        blocked.append(checkpoint['feature'])
+    return dict(task=task, decision=decision,legacy_decision=legacy_decision,spent=len(cycles), historical_slots=t['baseline_slots'],
                 remaining=max(0, t['remaining_allocation'] - len(cycles)), feature_age=ages,
-                completed_result_age=result_ages,
+                completed_result_age=result_ages, artistic_result_age=artistic_ages,
+                checkpoint=checkpoint,
                 unresolved_cycles=[c['id'] for c in lineage_cycles if not c['completed']],
                 ineffective_interventions=failures, lineage=line, ancestor_spent=used,
                 retirement=[n for n in line if n in s['retirements']],
                 warnings=[f for f, n in ages.items() if n >= t['profile']['review_after']],
-                blocked_features=[f for f, n in ages.items() if n >= t['profile']['stop_after']],
+                blocked_features=blocked,
                 proof_stamps=proof_stamps,investment_review_required=due,
                 scope_review_required=any(n >= 2 for n in failures.values()))
 
@@ -345,6 +367,10 @@ def guard(con, state, *, operation='construction', allow_existing=False, recipe_
     key = state['task'] + ':' + str(state['cycle'])
     if operation == 'review' and key in s['cycles']:
         return p  # Finish existing evidence at the ceiling; never reserve new work.
+    active = s['tasks'][state['task']]['features']
+    checkpoint_feature = checkpoints.admission(root,s,state,recipe_binding,recipe_digest,active)
+    if checkpoint_feature:
+        active=[checkpoint_feature]
     recovery=(state.get('recovery_history') or [{}])[-1]
     recovery_limit = 3
     if (allow_existing and recovery.get('cycle') == state['cycle']
@@ -376,23 +402,23 @@ def guard(con, state, *, operation='construction', allow_existing=False, recipe_
                   int(key in s['cycles'] and (not s['cycles'][key]['completed'] or startup_recovery)) < x['limit'] and
                   operation in x['operations'] and (recipe_digest is None or bool(recipe_digests & set(x['recipes'])))]
     exception = exceptions[-1] if exceptions else None
-    need(not p['retirement'] or exception, 'RETIRED_FOR_PRODUCTION')
-    need(not p['blocked_features'] or exception or in_flight, 'NO_PROGRESS_STOP_RECOMMEND_REALLOCATION')
+    need(not p['retirement'] or (exception and not checkpoint_feature), 'RETIRED_FOR_PRODUCTION')
+    need(not set(active).intersection(p['blocked_features']) or checkpoint_feature or exception or in_flight, 'NO_PROGRESS_STOP_RECOMMEND_REALLOCATION')
     if operation == 'construction':
-        need(not p['investment_review_required'] or exception or in_flight, 'INVESTMENT_REVIEW_REQUIRED')
+        need(not set(active).intersection(p['investment_review_required']) or checkpoint_feature or exception or in_flight, 'INVESTMENT_REVIEW_REQUIRED')
         if state.get('brief', {}).get('production_contract397'):
             contract = state['brief']['production_contract397']
             need(contract['family'] == s['tasks'][state['task']]['node'] and
                  contract['capability'] in p['lineage'], 'BRIEF_LINEAGE_CHANGED')
             need({f for v in contract['feature_map'].values() for f in v} == set(s['tasks'][state['task']]['features']),
                  'FEATURE_SCOPE_CHANGED')
-        need(not p['scope_review_required'], 'SCOPE_REASSESSMENT_REQUIRED')
+        need(not any(p['ineffective_interventions'][f]>=2 for f in active), 'SCOPE_REASSESSMENT_REQUIRED')
         if not (allow_existing and key in s['cycles']):
             need(p['remaining'] > 0, 'TASK_ALLOCATION_EXHAUSTED')
             for n, used in p['ancestor_spent'].items():
                 limit = s['nodes'][n]['limit']
                 need(limit is not None and used < limit, 'ANCESTOR_ALLOCATION_EXHAUSTED')
-    return p
+    return dict(p,active_features=list(active),checkpoint_lane=bool(checkpoint_feature))
 
 
 def authorize_exception(root, con, state, ident, data):
@@ -558,7 +584,9 @@ def reserve(con, state, root=None):
     if key in s['cycles']: return
     need(state['cycle'] <= state['max_corrections'], 'ORIGINAL_ALLOWANCE_EXHAUSTED')
     append(con, 'cycle:' + key, 'cycle', dict(id=key, task=state['task'], node=t['node'],
-        cycle=state['cycle'], features=t['features'], profile=t['profile'],
+        cycle=state['cycle'], features=p['active_features'], profile=t['profile'],
+        **({'checkpoint_window':p['checkpoint']['window'],'checkpoint_method':p['checkpoint']['method']}
+           if p.get('checkpoint_lane') else {}),
         lane=t.get('lane','production'),phase=state.get('planning_step') or state['stage']))
 
 

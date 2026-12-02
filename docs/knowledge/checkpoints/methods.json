@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "adoption": {
+    "path": "results/workflow569/director.txt",
+    "sha256": "f90bc92207e5cd84f023429b06d838ee96475b44a409dc288feaffcdebdc9487"
+  },
+  "tasks": {
+    "sikh552-rider-face-turban": {
+      "defect": "recurring-rider-exposed-wrap",
+      "feature": "crown_construction",
+      "node": "sikh-rider-facebuilder-fit",
+      "ceiling": 398,
+      "authority": {
+        "path": "results/sikh568-rider/director.txt",
+        "sha256": "cad393bfc7a24512aa62eed56a65936828221390a5046acad17d50c6aa49ba70"
+      },
+      "baseline": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c307-meridians568-dress/scene.blend",
+        "sha256": "5345d4ff2a6293568e91991b6099840a7097349afb10ca45b89163e378b69ad4"
+      },
+      "retired": [
+        "fitted-shell"
+      ],
+      "targets": {
+        "matte winding around the temples": [
+          "frontal_temple",
+          "profile_winding",
+          "rear_hem"
+        ],
+        "cloth surface and free-end connection": [
+          "surface_turns",
+          "connected_end"
+        ]
+      },
+      "protected": [
+        "face_and_groom",
+        "forehead_seating",
+        "fixed_wearing_poses"
+      ],
+      "observations": [
+        {
+          "operation": "nihang_render",
+          "view": "sikh_rider_head_study"
+        }
+      ],
+      "methods": {
+        "continuous-winding": {
+          "limit": 6,
+          "recipe": {
+            "operation": "nihang_patch",
+            "edits": [
+              {
+                "kind": "sikh_rider_surface_loft",
+                "target": "Sikh rider head",
+                "phase": "continuous_winding_proof"
+              }
+            ]
+          },
+          "total_limit": 6
+        }
+      },
+      "prior_review": {
+        "path": "results/sikh568-rider/stopped-handoff.json",
+        "sha256": "f19102f52d98859f56b157b63552a559e8bf5ab88c6e199ba5b0a1b8cd66ee51"
+      }
+    }
+  }
+}

@@ -194,7 +194,9 @@ class Bridge:
         previous = self.runs(state)
         from . import production_governance as gov
         with closing(self.c.connect()) as con:
-            gov.guard(con,state,allow_existing=True,recipe_digest=pk.digest(recipe_data) if recipe_data else None,root=self.c.root,recipe_binding=recipe)
+            progress = gov.guard(con,state,allow_existing=True,recipe_digest=pk.digest(recipe_data) if recipe_data else None,root=self.c.root,recipe_binding=recipe)
+            if progress and progress.get('checkpoint_lane'):
+                gov.checkpoints.native_parent(self.c.root,con,state,parent,recipe)
             gov.validate_plan(con,state,state['brief'],self.c.root)
             from . import output_review485
             from . import ordered_units555
@@ -254,6 +256,11 @@ class Bridge:
             require(False, 'NATIVE_ADMISSION_CHANGED')
         with self.c.transaction() as con:
             current = self.c._state(con,task)
+            if gov.checkpoints.eligible(gov.snapshot(con),task):
+                progress = gov.guard(con,current,allow_existing=True,recipe_digest=pk.digest(recipe_data) if recipe_data else None,
+                          root=self.c.root,recipe_binding=recipe)
+                if progress.get('checkpoint_lane'):
+                    gov.checkpoints.native_parent(self.c.root,con,current,parent,recipe)
             native_admission(self.c.root,con,current,step,recipe_data or {},record_id=run_id)
             retro.guard(con,current)
             retro.check_proofs(self.c.root,con,current)
