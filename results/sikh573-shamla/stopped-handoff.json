@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "reason": "method_stop",
+  "evidence": {
+    "parent_disposition554": {
+      "path": "results/sikh573-shamla/parent-disposition.json",
+      "sha256": "40acd0400cb1323969e224dfd71d531b235dcbf8033c4cc449671391cfff3d8e"
+    },
+    "pass_review_summary": {
+      "path": "results/sikh573-shamla/stopped-reviews.json",
+      "sha256": "d3ae892353f741f887d4c7a61e77f05294fa492a4025dbb88ed5acec2c5f51c9"
+    },
+    "governance": {
+      "path": "results/sikh573-shamla/method-stop.json",
+      "sha256": "d737b795db05e89f3dad6be9d1f2920d113cc247358ea2f782bac29ea4cb8349"
+    },
+    "decision": {
+      "path": "results/sikh573-shamla/reallocation-choice.json",
+      "sha256": "deddc1dd4b4e8f7d9299854f9855a645dc68d1a77840291f5170234c7ea44a2d"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh552-rider-face-turban",
+  "cycle": 324,
+  "progress": {
+    "task": "sikh552-rider-face-turban",
+    "decision": "STOP_AND_REALLOCATE",
+    "legacy_decision": "STOP_AND_REALLOCATE",
+    "spent": 320,
+    "historical_slots": 0,
+    "remaining": 73,
+    "feature_age": {
+      "face_identity": 305,
+      "crown_construction": 320,
+      "groom_and_reveal": 305
+    },
+    "completed_result_age": {
+      "face_identity": 305,
+      "crown_construction": 320,
+      "groom_and_reveal": 305
+    },
+    "artistic_result_age": {
+      "face_identity": 272,
+      "crown_construction": 284,
+      "groom_and_reveal": 272
+    },
+    "checkpoint": {
+      "defect": "recurring-rider-exposed-wrap",
+      "feature": "crown_construction",
+      "action": "reallocate",
+      "method": null,
+      "window": null,
+      "spent_in_window": 0,
+      "limit": null,
+      "spent_since_investment": 15,
+      "methods": {
+        "continuous-winding": {
+          "last_close": "winding570-judge-315",
+          "misses": 2,
+          "state": "retired"
+        },
+        "fit-released-shamla": {
+          "last_close": "shamla573-judge-324",
+          "misses": 2,
+          "state": "retired"
+        }
+      },
+      "available_methods": [],
+      "invalid_proofs": []
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "face_identity": 0,
+      "crown_construction": 0,
+      "groom_and_reveal": 0
+    },
+    "lineage": [
+      "sikh-rider-facebuilder-fit",
+      "sikh-rider-identity",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-rider-facebuilder-fit": 320,
+      "sikh-rider-identity": 320,
+      "trailer01": 1115,
+      "release01": 1115
+    },
+    "retirement": [],
+    "warnings": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "blocked_features": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "proof_stamps": {
+      "face_identity": "historical-baseline",
+      "crown_construction": "historical-baseline",
+      "groom_and_reveal": "historical-baseline"
+    },
+    "investment_review_required": [
+      "crown_construction"
+    ],
+    "scope_review_required": false
+  },
+  "review_results": [
+    {
+      "internal": {
+        "status": "PASS",
+        "report": {
+          "path": "results/sikh573-shamla/c324-fit/builder-review.json",
+          "sha256": "80cd794c5a7d253bb6318302d6fa1c2e1002a94101aadda3cc542b07ea61599b"
+        },
+        "observation": "In the registered front the shorter outer ply ends visibly above the longer inner length. The principal folds descend from the shoulder; the C323 hook no longer dominates the lower edge. Visible lower width is about 0.61 of the crown against 0.62 in the reference. The textile still reads cleaner than the photo."
+      },
+      "independent": {
+        "status": "FAIL",
+        "response": {
+          "path": "results/sikh573-shamla/c324-fit/independent/raw.json",
+          "sha256": "64c72bee4eeb1e019af994a35f021af15218975ff4e9ebfb3f584a8a45a378fd"
+        },
+        "verdicts": {
+          "two_view_fit:source": "FAIL",
+          "two_view_fit:portrait_form": "FAIL",
+          "two_view_fit:opposite_form": "FAIL",
+          "two_view_fit:brow": "PASS"
+        },
+        "scope": "Matched front, both quarters, profile and rear",
+        "observation": "The visible crown and covered endpoint are preserved, and the released cloth has shoulder reach and downward folds. Its overall proportions, fold grouping and pointed lower silhouette still differ materially from the governing drape. All shoulder evidence uses a neutral tailoring stand. The continuous crown attachment remains unverified."
+      },
+      "production_ready": false
+    }
+  ]
+}

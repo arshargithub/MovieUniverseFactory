@@ -1,0 +1,33 @@
+{
+  "cycle": 324,
+  "remaining": 73,
+  "checkpoint": {
+    "defect": "recurring-rider-exposed-wrap",
+    "feature": "crown_construction",
+    "action": "reallocate",
+    "method": null,
+    "window": null,
+    "spent_in_window": 0,
+    "limit": null,
+    "spent_since_investment": 15,
+    "methods": {
+      "continuous-winding": {
+        "last_close": "winding570-judge-315",
+        "misses": 2,
+        "state": "retired"
+      },
+      "fit-released-shamla": {
+        "last_close": "shamla573-judge-324",
+        "misses": 2,
+        "state": "retired"
+      }
+    },
+    "available_methods": [],
+    "invalid_proofs": []
+  },
+  "decision": "STOP_AND_REALLOCATE",
+  "proof": {
+    "path": "results/sikh573-shamla/c324-fit/independent/receipt.json",
+    "sha256": "6e8ebe4ffb63eb7d884d0cad3e3c24b04efd85fbcac1db266aceb389b91856cc"
+  }
+}

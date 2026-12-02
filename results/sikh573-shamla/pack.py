@@ -68,5 +68,10 @@ if N>=323:
         assert bind(doc['path'])==doc
         role+='\n\n'+Path(doc['path']).read_text().strip()
     refs.append(dict(id='directors_original',image=pic_source,role=role,role_sources=docs,limits='Evaluate the released still and preservation of the covered pose. The final dressed shot and animated uncover have separate dependencies. For each passing criterion cite both the intended and revealing candidate views in that cell, using their precise supplied view IDs. If either cannot be observed, mark it unobserved.'))
+if N>=324:
+    # The frontal board already shows the mirrored crop. Use the intact
+    # original as its governing source, keeping every distinct view.
+    refs=[r for r in refs if r['id']!='drape_reference']
+    refs[-1].update(whole_form_authority=True,whole_form_cells=[cell(c) for c in cells])
 save(folder/'technical.json',dict(native=native,frames=frames,metrics=run('dress')['artifacts'].get('patch_evidence',{}),support='neutral fitting form'))
 save(folder/'independent-input.json',dict(domain=read(D/'order.json')['units'][0]['target'],candidate=dict(version=f'C{N} released shamla fitting',artifacts=candidate),references=refs,views=views,criteria=['two_view_fit']))

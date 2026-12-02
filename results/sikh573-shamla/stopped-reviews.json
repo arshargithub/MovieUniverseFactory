@@ -1,0 +1,57 @@
+{
+  "task": "sikh552-rider-face-turban",
+  "cycle": 324,
+  "candidate": {
+    "artifacts": {
+      "construction": {
+        "path": "results/sikh573-shamla/c324-fit/mesh-readback.png",
+        "sha256": "7255c8a7635f55ff34e6c02c3b4622b82f6657e640f7f1bc9863f9eb8fd65c63"
+      },
+      "cover": {
+        "path": "results/sikh573-shamla/c324-fit/cover.jpg",
+        "sha256": "3798ffc16b93252571eb5685b03cf0288f92472013b28bc4493fd6571b35d4ec"
+      },
+      "front": {
+        "path": "results/sikh573-shamla/c324-fit/front.jpg",
+        "sha256": "077c6131a2b4b4ccea9bc8468f00629bcc11fc5f5226b58fc9f5cf0ec463e33d"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c324-shamla573-dress/scene.blend",
+        "sha256": "4bd61646461b316a9700e9fffd738f53827f426f0155a3b1fe39519f72fd328c"
+      },
+      "portrait": {
+        "path": "results/sikh573-shamla/c324-fit/portrait.jpg",
+        "sha256": "acf572b046f6d60a3ea9f223e76771dcf0ffeb3f149ddc596784ecbb47e4ee51"
+      },
+      "reverse": {
+        "path": "results/sikh573-shamla/c324-fit/reverse.jpg",
+        "sha256": "5b40b51b745b07572683b6f57a9f15a1765998c52e8d62c8c81d017b3b253173"
+      }
+    },
+    "version": "C324 released shamla fitting"
+  },
+  "independent_critic_request": "r485-cfaef395eb5ebf5c32565879",
+  "internal": {
+    "status": "PASS",
+    "report": {
+      "path": "results/sikh573-shamla/c324-fit/builder-review.json",
+      "sha256": "80cd794c5a7d253bb6318302d6fa1c2e1002a94101aadda3cc542b07ea61599b"
+    },
+    "observation": "In the registered front the shorter outer ply ends visibly above the longer inner length. The principal folds descend from the shoulder; the C323 hook no longer dominates the lower edge. Visible lower width is about 0.61 of the crown against 0.62 in the reference. The textile still reads cleaner than the photo."
+  },
+  "independent": {
+    "status": "FAIL",
+    "response": {
+      "path": "results/sikh573-shamla/c324-fit/independent/raw.json",
+      "sha256": "64c72bee4eeb1e019af994a35f021af15218975ff4e9ebfb3f584a8a45a378fd"
+    },
+    "verdicts": {
+      "two_view_fit:source": "FAIL",
+      "two_view_fit:portrait_form": "FAIL",
+      "two_view_fit:opposite_form": "FAIL",
+      "two_view_fit:brow": "PASS"
+    },
+    "scope": "Matched front, both quarters, profile and rear",
+    "observation": "The visible crown and covered endpoint are preserved, and the released cloth has shoulder reach and downward folds. Its overall proportions, fold grouping and pointed lower silhouette still differ materially from the governing drape. All shoulder evidence uses a neutral tailoring stand. The continuous crown attachment remains unverified."
+  }
+}

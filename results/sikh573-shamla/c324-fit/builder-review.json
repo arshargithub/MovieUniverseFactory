@@ -1,0 +1,64 @@
+{
+  "candidate": {
+    "artifacts": {
+      "construction": {
+        "path": "results/sikh573-shamla/c324-fit/mesh-readback.png",
+        "sha256": "7255c8a7635f55ff34e6c02c3b4622b82f6657e640f7f1bc9863f9eb8fd65c63"
+      },
+      "cover": {
+        "path": "results/sikh573-shamla/c324-fit/cover.jpg",
+        "sha256": "3798ffc16b93252571eb5685b03cf0288f92472013b28bc4493fd6571b35d4ec"
+      },
+      "front": {
+        "path": "results/sikh573-shamla/c324-fit/front.jpg",
+        "sha256": "077c6131a2b4b4ccea9bc8468f00629bcc11fc5f5226b58fc9f5cf0ec463e33d"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c324-shamla573-dress/scene.blend",
+        "sha256": "4bd61646461b316a9700e9fffd738f53827f426f0155a3b1fe39519f72fd328c"
+      },
+      "portrait": {
+        "path": "results/sikh573-shamla/c324-fit/portrait.jpg",
+        "sha256": "acf572b046f6d60a3ea9f223e76771dcf0ffeb3f149ddc596784ecbb47e4ee51"
+      },
+      "reverse": {
+        "path": "results/sikh573-shamla/c324-fit/reverse.jpg",
+        "sha256": "5b40b51b745b07572683b6f57a9f15a1765998c52e8d62c8c81d017b3b253173"
+      }
+    },
+    "version": "C324 released shamla fitting"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "In the registered front the shorter outer ply ends visibly above the longer inner length. The principal folds descend from the shoulder; the C323 hook no longer dominates the lower edge. Visible lower width is about 0.61 of the crown against 0.62 in the reference. The textile still reads cleaner than the photo.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The cloth fans out directly beneath the right ear into broad descending folds at the shoulder. The shorter forward lap is distinguishable from the longer chest panel at both frontal and shoulder-quarter angles.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The profile and rear show the cloth passing over the rider's right shoulder. There is no isolated rear tail or collar shelf. The 11-vertex crown edge and both shape-key grids come from the same connected native mesh.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The same-camera covered control preserves the original wrapped endpoint. The head, crown and shared edge are retained. This is a static released fitting on a neutral torso; measured intrinsic widths keep the moving cover unqualified.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 324,
+  "task": "sikh552-rider-face-turban",
+  "unit": "released_shamla"
+}

@@ -1,0 +1,57 @@
+{
+  "revision": 324,
+  "scope": "Visible released shoulder fitting on the neutral tailor form.",
+  "released_still_cleared": false,
+  "native": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c324-shamla573-dress/scene.blend",
+    "sha256": "4bd61646461b316a9700e9fffd738f53827f426f0155a3b1fe39519f72fd328c"
+  },
+  "positive_reference": {
+    "path": "results/sikh573-shamla/references.md",
+    "sha256": "077b7c28bfde8441ca2a670a2bb1457e5b1139b1238827dbf309a9ff21b2bccd"
+  },
+  "front": {
+    "path": "results/sikh573-shamla/c324-fit/director-front.jpg",
+    "sha256": "cae307ce1d5ef2c5a7f14bab3da8fd001e208e18a90ab96aa441cc7edc8bf5b8"
+  },
+  "builder": {
+    "path": "results/sikh573-shamla/c324-fit/builder-review.json",
+    "sha256": "80cd794c5a7d253bb6318302d6fa1c2e1002a94101aadda3cc542b07ea61599b"
+  },
+  "critic": {
+    "path": "results/sikh573-shamla/c324-fit/independent/receipt.json",
+    "sha256": "6e8ebe4ffb63eb7d884d0cad3e3c24b04efd85fbcac1db266aceb389b91856cc"
+  },
+  "critic_observation": "The visible crown and covered endpoint are preserved, and the released cloth has shoulder reach and downward folds. Its overall proportions, fold grouping and pointed lower silhouette still differ materially from the governing drape. All shoulder evidence uses a neutral tailoring stand. The continuous crown attachment remains unverified.",
+  "matched_endpoint_pixels": {
+    "crown": {
+      "mean_rgb_pixel_difference": 0.004,
+      "max_rgb_pixel_difference": 1
+    },
+    "covered_face": {
+      "mean_rgb_pixel_difference": 0.003,
+      "max_rgb_pixel_difference": 1
+    }
+  },
+  "matched_frontal_width": {
+    "approx_crown_pixels": 235,
+    "visible_width_pixels": {
+      "395": 63,
+      "450": 109,
+      "500": 119,
+      "560": 136,
+      "610": 146,
+      "645": 144,
+      "670": 131
+    },
+    "lower_width_in_crowns": 0.61,
+    "reference_lower_width_in_crowns": 0.62,
+    "limits": "Approximate visible widths. Beard occlusion, material threshold and view direction affect comparison. Does not measure yarn lengths."
+  },
+  "free_edge_native_units": {
+    "released": 3.961540838082055,
+    "covered": 0.18406051097525306
+  },
+  "next_unit": "Re-pattern the opposite-ear tuck to store the released material in folds; check warp and weft throughout the uncover and test the actual rider costume.",
+  "moving_cloth": "HELD"
+}

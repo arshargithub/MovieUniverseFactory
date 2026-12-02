@@ -1,0 +1,89 @@
+{
+  "task": "sikh552-rider-face-turban",
+  "cycle": 324,
+  "remaining": 73,
+  "authority": {
+    "path": "results/sikh573-shamla/director.txt",
+    "sha256": "991d93f0b5cc759bc7aefd87321618426a4249cdd0d00bead24910877f3c257a"
+  },
+  "outcomes": {
+    "released_shamla": {
+      "action": "no_viable_route",
+      "reason": "The registered shoulder-form method is retired after two misses. Width improved but the fold grouping and hem shape still failed.",
+      "evidence": {
+        "path": "results/sikh573-shamla/c324-fit/independent/receipt.json",
+        "sha256": "6e8ebe4ffb63eb7d884d0cad3e3c24b04efd85fbcac1db266aceb389b91856cc"
+      },
+      "alternatives_examined": [
+        "Keep C324 as a layout guide and fit one constant-material-width panel to the rider collar and the opposite-ear tuck. Use corresponding front and side views in the reveal shot.",
+        "Use the retained C307 geometry without promoting the shamla design; defer the moving cover and the costume fit.",
+        "Preserve the two failed shoulder-fitting windows and their independent reviews."
+      ]
+    },
+    "cloth_winding": {
+      "action": "no_viable_route",
+      "reason": "Retired in the preceding crown task; its failure history remains.",
+      "evidence": {
+        "path": "results/sikh570-winding/method-stop.json",
+        "sha256": "0e728ee5d2de4a0e478224742203145ea57483ba8619b6a08ebe5681ddb7c413"
+      },
+      "alternatives_examined": [
+        "Keep C324 as a layout guide and fit one constant-material-width panel to the rider collar and the opposite-ear tuck. Use corresponding front and side views in the reveal shot.",
+        "Use the retained C307 geometry without promoting the shamla design; defer the moving cover and the costume fit.",
+        "Preserve the two failed shoulder-fitting windows and their independent reviews."
+      ]
+    },
+    "crown": {
+      "action": "material_choice",
+      "reason": "C307 was authorized as the provisional costume attachment; a new wrap and tucking construction should keep the visible crown.",
+      "evidence": {
+        "path": "results/sikh573-shamla/director.txt",
+        "sha256": "991d93f0b5cc759bc7aefd87321618426a4249cdd0d00bead24910877f3c257a"
+      },
+      "alternatives_examined": [
+        "Keep C324 as a layout guide and fit one constant-material-width panel to the rider collar and the opposite-ear tuck. Use corresponding front and side views in the reveal shot.",
+        "Use the retained C307 geometry without promoting the shamla design; defer the moving cover and the costume fit.",
+        "Preserve the two failed shoulder-fitting windows and their independent reviews."
+      ]
+    },
+    "beard": {
+      "action": "external_blocker",
+      "reason": "The actor and groom are held during the shamla fitting, with final overlap dependent on a fixed cloth path.",
+      "evidence": {
+        "path": "results/sikh573-shamla/c324-fit/technical.json",
+        "sha256": "4d535d7bda627da9cbf22c1b41478d99effca64889b7fc38def9a02b0a8e8590"
+      },
+      "alternatives_examined": [
+        "Keep C324 as a layout guide and fit one constant-material-width panel to the rider collar and the opposite-ear tuck. Use corresponding front and side views in the reveal shot.",
+        "Use the retained C307 geometry without promoting the shamla design; defer the moving cover and the costume fit.",
+        "Preserve the two failed shoulder-fitting windows and their independent reviews."
+      ]
+    },
+    "shoulder": {
+      "action": "external_blocker",
+      "reason": "The final costume collar and a cleared released fall are both needed for this dressing proof.",
+      "evidence": {
+        "path": "results/sikh573-shamla/c324-fit/scoped-result.json",
+        "sha256": "e9c0beaaa7f1f37c6fba3e99cf30e8e353d40c06823faed6b2b4a6d8726dcd6f"
+      },
+      "alternatives_examined": [
+        "Keep C324 as a layout guide and fit one constant-material-width panel to the rider collar and the opposite-ear tuck. Use corresponding front and side views in the reveal shot.",
+        "Use the retained C307 geometry without promoting the shamla design; defer the moving cover and the costume fit.",
+        "Preserve the two failed shoulder-fitting windows and their independent reviews."
+      ]
+    },
+    "cover": {
+      "action": "external_blocker",
+      "reason": "Material width changes between endpoints in the provisional native. Cloth movement requires a fit with enough stored breadth at the tuck.",
+      "evidence": {
+        "path": "results/sikh573-shamla/c324-fit/scoped-result.json",
+        "sha256": "e9c0beaaa7f1f37c6fba3e99cf30e8e353d40c06823faed6b2b4a6d8726dcd6f"
+      },
+      "alternatives_examined": [
+        "Keep C324 as a layout guide and fit one constant-material-width panel to the rider collar and the opposite-ear tuck. Use corresponding front and side views in the reveal shot.",
+        "Use the retained C307 geometry without promoting the shamla design; defer the moving cover and the costume fit.",
+        "Preserve the two failed shoulder-fitting windows and their independent reviews."
+      ]
+    }
+  }
+}
