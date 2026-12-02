@@ -12,4 +12,4 @@ with p.scope():
         path=f.D/f'investment-{cycle}.json';p.write(path,evidence)
         p.c.governance(p.TASK,'checkpoint_investment',dict(method='fit-released-shamla',decision='keep',review=p.bind(path)),f'shamla573-invest-{cycle}')
     if p.c.state(p.TASK)['cycle']==cycle:
-        p.c.revise(p.TASK,b,p.bind(f.A),'Use the fixed frontal silhouette and the actual shoulder-side failure. Smooth the path over the collar and form downward folds with a broader layered end.',f'shamla573-cloth-{cycle}')
+        p.c.revise(p.TASK,b,p.bind(f.A),('Carry the outer pleat through from the neckline and let its shorter edge hang vertically. Verify the former hook, overlapping hem, side contact and both static states.' if cycle>=323 else 'The full reference review identified the hem as the remaining blocking silhouette feature. Form a shorter outer ply over a longer inner one and inspect the overlap from the front and shoulder.' if cycle>=322 else 'Use the fixed frontal silhouette and the actual shoulder-side failure. Smooth the path over the collar and form downward folds with a broader layered end.'),f'shamla573-cloth-{cycle}')

@@ -12,8 +12,10 @@ def bind(p):return dict(path=str(p),sha256=hashlib.sha256(Path(p).read_bytes()).
 def check(b):assert bind(b['path'])==b
 tech=read(folder/'technical.json');check(tech['native'])
 for frame in tech['frames'].values():check(frame)
-builder=read(folder/'builder-review.json');critic=read(folder/'independent/receipt.json')
-verdict=read(folder/'independent/raw.json')['result']['outcome_review517']
+builder=read(folder/'builder-review.json');judge=d/f'c{n}-complete-references'
+if not (judge/'independent/receipt.json').exists():judge=folder
+critic=read(judge/'independent/receipt.json')
+verdict=read(judge/'independent/raw.json')['result']['outcome_review517']
 evidence=Path(tech['native']['path']).parent/'patch-evidence.json'
 metrics=read(evidence)['dimensions'];width=read(folder/'silhouette.json')
 assert builder['candidate']['artifacts']['native']==tech['native']
@@ -27,7 +29,7 @@ for name,box in [('crown',(176,26,568,302)),('covered_face',(255,412,449,470))]:
     regions[name]=dict(mean_rgb_pixel_difference=round(float(delta.mean()),3),max_rgb_pixel_difference=int(delta.max()))
 report=dict(revision=n,scope='Visible released shoulder fitting on the neutral tailor form.',released_still_cleared=closed,
     native=tech['native'],positive_reference=bind(d/'references.md'),front=bind(folder/'director-front.jpg'),
-    builder=bind(folder/'builder-review.json'),critic=bind(folder/'independent/receipt.json'),critic_observation=verdict['observation'],
+    builder=bind(folder/'builder-review.json'),critic=bind(judge/'independent/receipt.json'),critic_observation=verdict['observation'],
     matched_endpoint_pixels=regions,matched_frontal_width=width,free_edge_native_units={k:metrics[k+'_breadths'][-1] for k in ('released','covered')},
     next_unit='Re-pattern the opposite-ear tuck to store the released material in folds; check warp and weft throughout the uncover and test the actual rider costume.',moving_cloth='HELD')
 put(folder/'scoped-result.json',report)

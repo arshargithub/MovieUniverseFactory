@@ -47,6 +47,12 @@ if N>=321:
     register('cover',[('C307 | opposite-ear tuck',pic(original_cover)),('Same camera | current tuck',v('covered')),('Shoulder scale',v('shoulder-covered'))],'revealing',['brow','opposite_form'])
 else:
     register('cover',[('Rear',v('rear')),('Covered control',v('shoulder-covered'))],'revealing',['brow','opposite_form'])
+if N>=324:
+    from mesh_plate import plate
+    patch=Path(native['path']).parent/'patch-evidence.json'
+    diagram=folder/'mesh-readback.png';plate(read(patch)).save(diagram)
+    candidate['construction']=bind(diagram)
+    views.append(dict(id='construction',image=candidate['construction'],role='revealing',cells=[cell(c) for c in cells]))
 ref=bind(sheet('reference',[('Director photo | rider side',positive)]))
 refs=[dict(id='drape_reference',image=ref,role='The photographed hanging panel is the target. Track the visible cloth from behind the ear across the shoulder to a broad, layered chest-length hem. Evaluate the whole fall in frontal and oblique views.',limits='Original photograph is mirrored. Its hidden knot and far side are unknown. This is a neutral fitting form; it cannot qualify the motorcycle costume or the uncovering motion.',whole_form_authority=True,whole_form_cells=[cell(c) for c in cells])]
 # Earlier fitting source supplies the exact held crown and facial identity.
@@ -55,5 +61,12 @@ refs.append(dict(id='retained_rider',image=bind(prev),role='Preserve C307 face, 
 if N>=319:
     approved_cover=Path('.runtime/factory-native')/(T+'-c307-meridians568-covered')/'frame.png'
     refs.append(dict(id='prior_covered_endpoint',image=bind(approved_cover),role='Matched historic covered endpoint. Inspect lower-face coverage, opposite-ear tuck and crown relative to the face.',limits='Compare at the head, allowing the wider inspection framing. Static endpoint only.'))
+if N>=323:
+    pic_source,*docs=read(D/'order.json')['units'][0]['references']
+    role='Original Director photograph. The same hanging end is on the opposite side of the rider. The shorter upper plies should visibly overlap a longer end. The two attached reference role sheets follow.'
+    for doc in docs:
+        assert bind(doc['path'])==doc
+        role+='\n\n'+Path(doc['path']).read_text().strip()
+    refs.append(dict(id='directors_original',image=pic_source,role=role,role_sources=docs,limits='Evaluate the released still and preservation of the covered pose. The final dressed shot and animated uncover have separate dependencies. For each passing criterion cite both the intended and revealing candidate views in that cell, using their precise supplied view IDs. If either cannot be observed, mark it unobserved.'))
 save(folder/'technical.json',dict(native=native,frames=frames,metrics=run('dress')['artifacts'].get('patch_evidence',{}),support='neutral fitting form'))
 save(folder/'independent-input.json',dict(domain=read(D/'order.json')['units'][0]['target'],candidate=dict(version=f'C{N} released shamla fitting',artifacts=candidate),references=refs,views=views,criteria=['two_view_fit']))

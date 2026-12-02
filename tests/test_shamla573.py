@@ -10,7 +10,7 @@ def test_end_broadens_below_anchored_seam():
     panel=cut(seam,78)
     np.testing.assert_allclose(panel[0],seam)
     assert np.ptp(panel[-1,:,0])>1 and np.ptp(panel[-1,:,2])>.12
-    assert panel[-1,:,2].max()< -3.8
+    assert panel[-1,:,2].min()< -4.0 and panel[-1,:,2].max()< -3.4
 
 def test_reallocation_preserves_retirement_and_spend(ledger):
     root,con,a=setup(ledger,limit=1)
@@ -42,8 +42,9 @@ def test_gather_follows_the_join_and_lower_plies_overlap():
     panel=cut(seam,78)
     across=panel[8,-1]-panel[8,0]
     assert across[0]>.25 and across[1]<-.25
-    assert np.count_nonzero(np.diff(panel[-1,:,0])<0)==3
-    assert np.ptp(panel[-1,:,2])>.32
+    assert np.count_nonzero(np.diff(panel[-1,:,0])<0)>=2
+    assert np.ptp(panel[-1,:,2])>.60
+    assert panel[-1,2,2]-panel[-1,4,2]>.47
 
 
 def test_role_sheet_requires_bound_complete_prompt_text_and_cannot_replace_photo(tmp_path):

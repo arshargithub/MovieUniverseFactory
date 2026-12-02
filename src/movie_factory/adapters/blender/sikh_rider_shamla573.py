@@ -23,13 +23,22 @@ def cut(seam, rows):
     heading = -.86*(1-ease(t/.49))-.10
     plies = np.maximum(u-.22,0)*ease((t-.26)/.57)
     ends=np.linspace(-.5,.5,11)
-    lower=ease((t-.15)/.72)
-    layers=np.interp(u,ends,[-.50,-.40,-.47,-.28,-.12,-.22,.02,.19,.10,.31,.44])
+    lower=ease((t-.10)/.48)
+    # The short outer lap runs across the longer underlayer before
+    # it doubles back in depth. Its hem therefore crosses the body of
+    # the hanging cloth instead of only scalloping the outer contour.
+    pleats=np.interp(u,ends,[-.50,-.40,-.47,-.28,-.12,-.22,.02,.19,.10,.31,.44])
+    outer_lap=np.interp(u,ends,[-.50,-.30,-.095,-.15,-.47,-.25,.015,.19,.10,.31,.44])
+    lap=ease((t-.10)/.39)
+    layers=(1-lap)*pleats+lap*outer_lap
     transverse=width*(u*(1-lower)+layers*lower)*(.93+.07*(1-lower))
     ridge = (.5+.5*np.cos(2*np.pi*(2.25*u-.15*t+.07*np.sin(5*u+3*t))))**1.25
     relief = ease(t/.25)*(.12*ridge + .38*plies)
-    hem=ease((t-.63)/.37)*np.interp(u,ends,[.04,.13,.27,.12,.23,.32,.02,-.08,.12,.045,-.065])
+    hem=ease((t-.63)/.37)*np.interp(u,ends,[.48,.57,.66,.45,.035,.12,.03,-.09,.15,.04,-.075])
     surface=np.stack(np.broadcast_arrays(x+transverse*np.cos(heading), y+transverse*np.sin(heading)-relief,z+hem),axis=-1)
+    hem_wrinkle=ease((t-.62)/.38)
+    surface[:,:,0]+=hem_wrinkle*.018*np.sin(22*t+13*u)
+    surface[:,:,2]+=hem_wrinkle*(.03*np.sin(19*u+6*t)+.016*np.sin(34*u-9*t))
     if seam[-1,0]<seam[0,0]:
         surface=surface[:,::-1].copy()
     blend=np.clip(t/.12,0,1)
@@ -49,7 +58,7 @@ def fold_field(width=256, height=448):
     # Cotton compresses into small oblique buckles near its hem.
     distal=np.clip((t-.52)/.48,0.,1.)**1.5
     creases=(.5+.5*np.cos(8*u+51*t+4*np.sin(11*u+3*t)+1.5*np.sin(10*t)))**9
-    grain=.022*np.sin(42*u+18*t)*np.sin(63*t-8*u)
+    grain=.045*np.sin(42*u+18*t)*np.sin(63*t-8*u)+.013*np.sin(91*u-78*t)*np.cos(35*u+175*t)
     weave=.035*np.sin(2*np.pi*(u*81+.2*np.sin(t*21)))*np.sin(t*780)
     return np.asarray(np.clip(.75-.73*valleys+weave+grain-.11*creases*distal,.07,.98),np.float32)
 
@@ -114,7 +123,11 @@ def build(out,root,parent,control,h):
             # lines let the material bridge adjacent hollows naturally.
             ridge=(.5+.5*np.cos(2*np.pi*(2.25*u-.15*t+.07*np.sin(5*u+3*t))))**1.25
             lower=min(1.,max(0.,(t-.16)/.71))
-            ridge_layers=np.interp(u,np.linspace(-.5,.5,11),[.03,.04,.22,.075,.02,.24,.10,.014,.25,.115,.03])
+            stations=np.linspace(-.5,.5,11)
+            upper=np.interp(u,stations,[.03,.04,.22,.075,.02,.24,.10,.014,.25,.115,.03])
+            lower_plies=np.interp(u,stations,[.16,.24,.19,.13,.035,.075,.11,.03,.24,.105,.03])
+            blend=np.clip((t-.20)/.34,0.,1.);blend=blend**2*(3.-2.*blend)
+            ridge_layers=(1-blend)*upper+blend*lower_plies
             collar_pad=.083*np.exp(-((pz+1.77)/.46)**2)
             offset=.026+(.16*ridge)*(1-lower)+ridge_layers*lower+collar_pad
             weight=np.clip((-pz-1.18)/.39,0,1)
