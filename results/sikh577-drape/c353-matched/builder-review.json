@@ -1,0 +1,78 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c353-drape577-covered/frame.png",
+        "sha256": "5bf024096b153681529400067eb816e65c69a87a4ad65d9fce30f199c0e7749b"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c353-matched/film-cameras.png",
+        "sha256": "0a93b7bb0fa53d018909909622fd1d235a90f159d713fe48737a4a6046aad77c"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c353-drape577-front/frame.png",
+        "sha256": "592f89ba1c5330f1e5580f12106d810a40cd672140c4ffc205644a332f4397d2"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c353-drape577-left/frame.png",
+        "sha256": "caa076d267e466ca0267a5215f27142b55446644084b967b88844507c027fde0"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c353-drape577-high-rear/frame.png",
+        "sha256": "3b427f245668c56f0ca4296b58d4a0862bf8fe5b4660dd2b2d95566fdccd37f9"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c353-drape577-dress/scene.blend",
+        "sha256": "3d6a1e94514eb9973db04b64f06e5bbacaf6ea063f965084934578f3fd4f2f84"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c353-drape577-rear/frame.png",
+        "sha256": "fc5f2dd834d0e62a6da950870f7fc976f39f7a8acfa1b834c8f0fad2f9e2e4f5"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c353-drape577-right/frame.png",
+        "sha256": "70432cb67446316730f01d1e1d28c6a333bb027d8b4faf8414df4c5dfbbf6b92"
+      }
+    },
+    "version": "C353 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The front is now closed down to the waist. The upper closure remains a broad flat strip and the shoulder flows without the defined turned layers visible in the reference."
+      ],
+      "observation": "The front is now closed down to the waist. The upper closure remains a broad flat strip and the shoulder flows without the defined turned layers visible in the reference.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "In the illuminated approach the cuffs read as rings and the folded sections are distributed around both sides of the sleeve. The chest has a raised straight-edged strip that needs to read as folded fabric in this same light."
+      ],
+      "observation": "In the illuminated approach the cuffs read as rings and the folded sections are distributed around both sides of the sleeve. The chest has a raised straight-edged strip that needs to read as folded fabric in this same light.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The sleeve remains attached at the ear and halfway through the reach, but regular spiral ridges on the elbow look equally compressed front and back."
+      ],
+      "observation": "The sleeve remains attached at the ear and halfway through the reach, but regular spiral ridges on the elbow look equally compressed front and back.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The reverse neckline is clear and continuous. The old tan tab below the edge is gone. In the intended and ear views the shoulder does not poke through the head or collar.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 353,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

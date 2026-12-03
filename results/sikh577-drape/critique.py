@@ -24,11 +24,19 @@ with p.scope():
             cand[k]=image;views.append(dict(id=k,image=image,role=role,cells=rows))
         if len(views)>5:
             from PIL import ImageDraw,ImageFont
-            panel=Image.new('RGB',(864,804),(32,32,32));draw=ImageDraw.Draw(panel)
+            panel=Image.new('RGB',(864,1090 if cycle>=354 else 804),(32,32,32));draw=ImageDraw.Draw(panel)
             font=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial.ttf',20)
             for i,(label,name) in enumerate([('Riding / source f13','front'),('At the tuck / source f208','left')]):
                 panel.paste(Image.open(cand[name]['path']).convert('RGB').crop((168,0,600,768)),(432*i,36))
                 draw.text((432*i+8,6),label,font=font,fill='white')
+                if cycle>=354:
+                    # Preserve the film frame above a marked detail of its actual pixels.
+                    crop=(260,248,507,407) if name=='front' else (257,267,504,426)
+                    if cycle>=356:
+                        crop=(254,205,515,373) if name=='front' else (250,224,511,392)
+                    detail=Image.open(cand[name]['path']).convert('RGB').crop(crop).resize((432,278),Image.Resampling.LANCZOS)
+                    panel.paste(detail,(i*432,812))
+                    draw.text((i*432+8,784),'Same frame / upper-body detail',font=font,fill='white')
             sheet=folder/'film-cameras.png';panel.save(sheet)
             cand['film_cameras']=p.bind(sheet);views=views[2:]+[dict(id='film_cameras',image=cand['film_cameras'],role='intended',cells=rows)]
         ref1,ref2,ref3=unit['references']

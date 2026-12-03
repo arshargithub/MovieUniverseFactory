@@ -191,7 +191,7 @@ def fit(bpy,scene,rig,head,textile):
     return dict(strain=strain,shoulder_probe_208=torso_probe,tailoring_samples=list(times),strap_width_range_m=[min(widths),max(widths)],sewn_neck_points=length,queried_seams=witnesses)
 
 
-def identify_contact(scene, camera):
+def identify_contact(scene, camera, view=315):
     """Identify the visible nape and shoulder surfaces in the frozen reverse camera."""
     import bpy
     from mathutils import Vector
@@ -199,6 +199,8 @@ def identify_contact(scene, camera):
     eye=camera.matrix_world.translation
     locations=[(346,360),(350,367),(358,365),(331,361),(345,348),(345,379),(368,408),(389,419),(405,422),(435,424)]
     rows=[]
+    if view==324:
+        locations=[(359,385),(362,395),(375,382),(399,390),(408,408),(347,400),(390,375)]
     for x,y in locations:
         direction=camera.matrix_world.to_quaternion()@Vector(((x+.5-384)/768*36/58,(384-y-.5)/768*36/58,-1))
         ray=direction.normalized()
@@ -248,7 +250,7 @@ def rounds(rows,route):
                 out.append(c+x*distance+r*(normal*math.cos(angle)+t*math.sin(angle)))
     return out
 
-def hardware_mesh(rows,route):
+def hardware_mesh(rows,route,rigid_buckle=False):
     """A rectangular brass adjustment slide and the two pressed seam lines."""
     from mathutils import Vector
     vertices=[];faces=[];materials=[]
@@ -282,6 +284,21 @@ def hardware_mesh(rows,route):
         n=x.cross(route[i+1]-route[i-1]).normalized()
         if n.y>0:n=-n
         points.append(row[0].lerp(row[-1],frac)+n*.003)
+    if rigid_buckle:
+        # A buckle is rigid. Its two long bars must clear the intervening
+        # rows of leather even where the underlying chest curves forward.
+        start,end=rows[a],rows[b]
+        x=((start[-1]-start[0])+(end[-1]-end[0])).normalized()
+        stride=route[b]-route[a]
+        y=(stride-x*stride.dot(x)).normalized()
+        normal=x.cross(y).normalized()
+        if normal.y>0:normal=-normal
+        center=(route[a]+route[b])/2
+        rise=max((v-center).dot(normal) for row in rows[a:b+1] for v in row)
+        center+=normal*(rise+.003)
+        hx=((start[-1]-start[0]).length+(end[-1]-end[0]).length)*.2625
+        hy=abs(stride.dot(y))/2
+        points=[center+ix*hx*x+iy*hy*y for ix,iy in ((-1,-1),(1,-1),(1,1),(-1,1),(-1,-1))]
     line(points,1,.0027)
     line([points[0].lerp(points[3],.48),points[1].lerp(points[2],.48)],1,.002)
     return vertices,faces,materials

@@ -1,0 +1,64 @@
+{
+  "cycle": 354,
+  "retained_head_rest_mesh": true,
+  "garment": {
+    "coat_faces": 5480,
+    "method": "Connected torso and set-in sleeves with common armhole vertices. Skin confined to the neck opening.",
+    "sewn_neck_points": 73,
+    "strap_width_range_m": [
+      0.061999810757547694,
+      0.06200018253553106
+    ],
+    "tailoring_samples": [
+      13,
+      37,
+      62,
+      86,
+      111,
+      135,
+      159,
+      184,
+      208
+    ]
+  },
+  "hidden_donor": {
+    "faces": 54752,
+    "neck": "continuous collar sewn in posed space",
+    "sling": "constant width separate leather",
+    "source": "Elvaerwyn male boho top 1",
+    "vertices": 27618
+  },
+  "source_frame_cameras": true,
+  "index_to_cloth_target_m": 9.920469747844454e-07,
+  "dependency_check": {
+    "bindings": {},
+    "scope": "Images, libraries, cache_files, clips, sounds, fonts, volumes; not arbitrary node paths or complete simulation-cache closure"
+  },
+  "images": {
+    "front": {
+      "source_frame": 13,
+      "sha256": "8337875a5e99c2396ea4a8b50011a88dbc2163821cbd5baa7defad5f0ea4bd14"
+    },
+    "left": {
+      "source_frame": 208,
+      "sha256": "e4c43229260edcc8767adb8364aa769c6e18312134db0587f892806fc2a7dff9"
+    },
+    "right": {
+      "source_frame": 208,
+      "sha256": "de226201db5484ecbc3cd07aa33f264e6ab07ca70678548a762cad953d31deb1"
+    },
+    "rear": {
+      "source_frame": 208,
+      "sha256": "19298fe0f607ebe2d8212da228db0d876cc29ac062a0cb51d2ebe45ca0d2581a"
+    },
+    "high-rear": {
+      "source_frame": 111,
+      "sha256": "5ef2056a2b741b982a9cf35a28a1645b714e54289df515fb4517ed3937d1a233"
+    },
+    "covered": {
+      "source_frame": 13,
+      "sha256": "c45986fca2d05abf4383268afb0bd8ae46c3ea20552800c669c4f7394e4f4eb3"
+    }
+  },
+  "limits": "Six stills, including a mid-reach sample. Wrist orientation, cloth contact and visible collar fit require image review. No continuous movement or production lighting is asserted."
+}

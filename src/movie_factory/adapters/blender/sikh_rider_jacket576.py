@@ -292,10 +292,10 @@ def capture(out,scene,q,report,control,root,snapshot):
         im.scale(768,768);im.pixels.foreach_set(canvas.ravel());im.filepath_raw=str(out/'frame.png');im.save();bpy.data.images.remove(im)
     import hashlib
     frames=dict(frames=[dict(frame=q['frame'],source_frame=frame,view=q['view'],engine='CYCLES',samples=q['samples'],camera_matrix=[list(r) for r in camera.matrix_world],sha256=hashlib.sha256((out/'frame.png').read_bytes()).hexdigest(),purpose=label)])
-    if scene.get('drape577') and q['frame']==315:
+    if scene.get('drape577') and q['frame'] in (315,324):
         import importlib.util
         spec=importlib.util.spec_from_file_location('drape577',Path(__file__).with_name('sikh_rider_drape577.py'))
         helper=importlib.util.module_from_spec(spec);spec.loader.exec_module(helper)
-        frames['contact_pixels']=helper.identify_contact(scene,camera)
+        frames['contact_pixels']=helper.identify_contact(scene,camera,q['frame'])
     for n,v in [('frames',frames),('snapshot',snapshot),('dependencies',control.dependencies(bpy,root)),('script-diagnostics',control.script_diagnostics(bpy))]:report(out,n+'.json',v)
     return ['frame.png','snapshot.json','dependencies.json','script-diagnostics.json','frames.json']

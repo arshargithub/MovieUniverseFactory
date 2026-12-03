@@ -66,16 +66,26 @@ def build(out, root, parent, control, h):
                     for v in row:v+=norm*d
                 widths.append((row[-1]-row[0]).length)
             route=[r[2] for r in rows]
-            trim,trim_f,trim_idx=old.hardware_mesh(rows,route)
+            trim,trim_f,trim_idx=old.hardware_mesh(rows,route,rigid_buckle=True)
+            # An under-collar follows the face scan and continues underneath
+            # both wrap leaves. Gather the front slightly and roll its top
+            # toward the skin. This leaves an actual cloth surface behind
+            # the opening even when viewed obliquely as the rider reaches.
             neckskin=[]
-            for j in range(4):
+            for j in range(13):
+                u=j/12
                 for i in range(pattern.N+1):
                     t=i*math.tau/pattern.N
-                    signed=(t+math.pi)%math.tau-math.pi;fore=math.exp(-(signed/1.10)**2)
+                    signed=(t+math.pi)%math.tau-math.pi
+                    fore=math.exp(-(signed/1.10)**2)
                     t+=.36*fore+(-.12 if i<pattern.N/2 else .12)*fore
-                    v=neck(t).lerp(neck(t,True),j/3)
-                    direction=Vector((math.sin(t),-math.cos(t),0))
-                    neckskin.append(v-direction*.002)
+                    radial=Vector((math.sin(t),-math.cos(t),0))
+                    front=max(0.,math.cos(t));skin=neck(t,True)
+                    bottom=neck(t)-radial*.014-Vector((0,0,.035+.015*front))
+                    lip=skin+radial*.002+Vector((0,0,.004+.010*front))
+                    pos=bottom.lerp(lip,u)
+                    pos+=radial*(.0027*math.sin(math.pi*u)+.0017*math.sin(6*t-2*u)*math.sin(math.pi*u))
+                    neckskin.append(pos)
             samples[frame]=(garment,[v for r in rows for v in r],old.rounds(rows,route),trim,neckskin)
         def piece(label,which,polys,mats,ids,thickness=.002):
             m=bpy.data.meshes.new(label);m.from_pydata(samples[13][which],[],polys);m.update()
@@ -92,16 +102,17 @@ def build(out, root, parent, control, h):
                 solid=ob.modifiers.new('Cloth edge thickness','SOLIDIFY');solid.thickness=thickness;solid.offset=-1
             return ob
         canvas=textile(bpy,'Rider robe | heavy walnut cotton',(.108,.067,.039))
-        lapel=textile(bpy,'Rider robe | returned lapel',(.038,.029,.023))
+        lapel=textile(bpy,'Rider robe | returned lapel',(.029,.022,.020))
+        seam=textile(bpy,'Rider robe | crease of turned edge',(.034,.026,.022))
         tex=bpy.data.images.load(str(patch));tex.pack()
-        for mat,amount in ((canvas,.67),(lapel,.22)):
+        for mat,amount in ((canvas,.80),(lapel,.64)):
             nodes=mat.node_tree.nodes;links=mat.node_tree.links;bs=nodes['Principled BSDF']
             im=nodes.new('ShaderNodeTexImage');im.image=tex;im.projection='BOX';im.projection_blend=.28
             scale=nodes.new('ShaderNodeVectorMath');scale.operation='SCALE';scale.inputs['Scale'].default_value=1.7
             links.new(nodes.new('ShaderNodeTexCoord').outputs['Generated'],scale.inputs[0]);links.new(scale.outputs[0],im.inputs['Vector'])
             mix=nodes.new('ShaderNodeMixRGB');mix.inputs[0].default_value=amount
             links.new(bs.inputs['Base Color'].links[0].from_socket,mix.inputs[1]);links.new(im.outputs[0],mix.inputs[2]);links.new(mix.outputs[0],bs.inputs['Base Color'])
-        piece('Rider | continuous tailored riding coat',0,faces,[canvas,lapel],shade)
+        piece('Rider | continuous tailored riding coat',0,faces,[canvas,lapel,seam],shade)
         leather=textile(bpy,'Rider robe | saddle brown leather',(.158,.068,.028),True)
         welt=textile(bpy,'Rider robe | dark burnished edge',(.102,.039,.016),True)
         brass=textile(bpy,'Rider robe | old brass',(.32,.174,.063),True);brass.node_tree.nodes['Principled BSDF'].inputs['Metallic'].default_value=.70
@@ -116,8 +127,8 @@ def build(out, root, parent, control, h):
         piece('Rider | band fittings',2,loops,[welt,brass],matidx,0)
         piece('Rider | buckle and stitching',3,trim_f,[welt,brass],trim_idx,0)
         length=pattern.N+1
-        skinfaces=[(j*length+i,j*length+i+1,(j+1)*length+i+1,(j+1)*length+i) for j in range(3) for i in range(length-1) if math.cos(math.tau*(i+.5)/pattern.N)>.30]
-        piece('Rider | visible neckline skin',4,skinfaces,[bpy.data.materials['Rider | hand skin']],[0]*len(skinfaces),0)
+        skinfaces=[(j*length+i,j*length+i+1,(j+1)*length+i+1,(j+1)*length+i) for j in range(12) for i in range(length-1)]
+        piece('Rider | wrapped inner collar',4,skinfaces,[lapel,seam],[int(j//(length-1)==10) for j in range(len(skinfaces))],.001)
         scene['drape577']=True
         return dict(tailoring_samples=list(times),strap_width_range_m=[min(widths),max(widths)],method='Connected torso and set-in sleeves with common armhole vertices. Skin confined to the neck opening.',coat_faces=len(faces),sewn_neck_points=length)
     return jacket.build(out,root,parent,control,h,posed_fitting=dress)

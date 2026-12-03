@@ -21,7 +21,7 @@ for name,source in [('front',13),('left',208),('right',208),('rear',208),('high-
     if name in ('front','left'):assert np.allclose(f['camera_matrix'],ev['cameras'][str(source)]['matrix'],atol=1e-6,rtol=0)
     shots[name]=dict(source_frame=source,sha256=f['sha256'])
 assert len(set(x['sha256'] for x in shots.values()))==6
-r=dict(cycle=n,retained_head_rest_mesh=True,garment=ev.get('garment'),source_frame_cameras=True,
+r=dict(cycle=n,retained_head_rest_mesh=True,garment=ev.get('details',ev.get('garment')),hidden_donor=ev.get('garment') if 'details' in ev else None,source_frame_cameras=True,
        index_to_cloth_target_m=ev['reach_error_m'],dependency_check=read(native/'dependencies.json'),
        images=shots,limits='Six stills, including a mid-reach sample. Wrist orientation, cloth contact and visible collar fit require image review. No continuous movement or production lighting is asserted.')
 (d/f'c{n}').mkdir(exist_ok=True);(d/f'c{n}'/'verification.json').write_text(json.dumps(r,indent=2)+'\n')

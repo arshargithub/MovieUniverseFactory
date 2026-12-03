@@ -1,0 +1,80 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c355-drape577-covered/frame.png",
+        "sha256": "745691fdc2d1251b10385d8ce8eb29a95da9c43606a812ece66434502840a22a"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c355-matched/film-cameras.png",
+        "sha256": "f2ed74f4ad414a71c6179b14db31851a0a321dfad426512c75a3245506b247d0"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c355-drape577-front/frame.png",
+        "sha256": "f48a10626cc935b447f87a48000b4b0a74fb483cfffc2148a5ef51e23363424d"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c355-drape577-left/frame.png",
+        "sha256": "782ddaf123fc2c6fb20a466abf1a4583acb48573b1836594342497db13d66196"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c355-drape577-high-rear/frame.png",
+        "sha256": "9660c777003ad5a94c0db43553945da39e5c268bb2d75815e765599f40c35ebf"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c355-drape577-dress/scene.blend",
+        "sha256": "62e17a30c46d88686ee3370b2c6693101424231db069f1bec0b1296748b89d36"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c355-drape577-rear/frame.png",
+        "sha256": "bc42de48adae0c5a1e5a8bcd03c2b0de4000bd6b894e5b0d113cd550f1a6a169"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c355-drape577-right/frame.png",
+        "sha256": "12d2b89549fa88238999da6ba9e450307ae8143092ab271329c88a97f5ba57ef"
+      }
+    },
+    "version": "C355 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The layered front and diagonal fold now read at the bars, distinct from the C354 flat dark lapel. The short shoulder panels still have thick, even bound edges and a domed silhouette on both sides. The illustrated cloth falls on the upper arms in broken folds."
+      ],
+      "observation": "The layered front and diagonal fold now read at the bars, distinct from the C354 flat dark lapel. The short shoulder panels still have thick, even bound edges and a domed silhouette on both sides. The illustrated cloth falls on the upper arms in broken folds.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The sleeves retain shape and are less cylindrical in the illuminated approach. A chest fold ends in a hard point during the middle reach. The front lapel still rises into a small pointed shape under the beard."
+      ],
+      "observation": "The sleeves retain shape and are less cylindrical in the illuminated approach. A chest fold ends in a hard point during the middle reach. The front lapel still rises into a small pointed shape under the beard.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The reaching sleeve remains connected and the bent elbow is visible at the ear. From this side, the raised shoulder cap has a dark uniformly thick rim around most of its width. Midway through the reach there is a black slit under the beard beside the lapel."
+      ],
+      "observation": "The reaching sleeve remains connected and the bent elbow is visible at the ear. From this side, the raised shoulder cap has a dark uniformly thick rim around most of its width. Midway through the reach there is a black slit under the beard beside the lapel.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The exposed rear nape meets the coat cleanly, but the dark opening next to the throat at the mid-reach still needs support beneath the front wrap. The protected face and turban remain clear."
+      ],
+      "observation": "The exposed rear nape meets the coat cleanly, but the dark opening next to the throat at the mid-reach still needs support beneath the front wrap. The protected face and turban remain clear.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 355,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}
