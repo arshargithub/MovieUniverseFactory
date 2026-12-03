@@ -33,7 +33,12 @@ def replay(s, kind, d):
             used_proofs=[], retained=[], spent_since_review=0)
         return
     entry = s['checkpoint_tasks'][task]
-    if kind == 'checkpoint_reallocate':
+    if kind == 'checkpoint_parent_extension':
+        rule=entry['rule']
+        for method in rule['methods'].values():
+            method.setdefault('total_limit', rule['ceiling'])
+        rule['ceiling']=d['ceiling']
+    elif kind == 'checkpoint_reallocate':
         entry['rule']['methods'][d['method']] = d['configuration']
     elif kind == 'checkpoint_open':
         entry['window'] = d
@@ -53,6 +58,15 @@ def replay(s, kind, d):
         if d['decision']=='pivot':
             entry['methods'][d['method']]['state']='retired'
             entry['window']=None
+
+
+def extend_parent(con, task, previous, additional, declaration, decision, event):
+    """Carry a signed extension into the matching outer checkpoint ceiling."""
+    entry=eligible(gov.snapshot(con),task)
+    gov.need(entry and declaration==entry['rule']['ceiling']==previous
+             and type(additional) is int and additional>0,'CHECKPOINT_EXTENSION_SCOPE')
+    return gov.append(con,event,'checkpoint_parent_extension',dict(
+        task=task,prior=previous,ceiling=previous+additional,authority=decision))
 
 
 def enroll(root, con, state, ident, data):

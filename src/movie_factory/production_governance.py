@@ -479,7 +479,8 @@ def amend_task_allocation(root, con, state, ident, data):
     history=state.get('allowance_history',[])
     if history and state.get('stage')=='BRIEFING' and state.get('planning_step')=='GROUNDING' and not state.get('planning_artifacts'):
         last=history[-1]
-        unused=(state['cycle']==last['prior_cycle']+1 and
+        advance=0 if last.get('prior_stage')=='BRIEFING' else 1
+        unused=(state['cycle']==last['prior_cycle']+advance and
                 state['max_corrections']==last['prior_max_corrections']+last['additional_corrections'] and
                 state['task']+':'+str(state['cycle']) not in s['cycles'])
         if unused:available+=1

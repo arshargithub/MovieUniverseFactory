@@ -154,3 +154,34 @@ def test_method_stop_handoff_cannot_use_stale_broad_stop(ledger):
     assert p['blocked_features'] and p['decision']=='CONTINUE_WITHIN_AUTHORITY'
     with pytest.raises(wf.Blocked,match='CHECKPOINT_WORK_REMAINS'):
         cp.before_handoff(p,'method_stop')
+
+
+def test_explicit_parent_topup_preserves_active_window_and_method_limits(ledger):
+    root, con, authority = setup(ledger)
+    open_window(ledger)
+    run(ledger, 1)
+    before = cp.eligible(gov.snapshot(con), 't')
+    with pytest.raises(wf.Blocked, match='EXTENSION_SCOPE'):
+        cp.extend_parent(con, 't', 100, 50, 99, authority, 'wrong')
+    cp.extend_parent(con, 't', 100, 50, 100, authority, 'topup')
+    after = cp.eligible(gov.snapshot(con), 't')
+    assert after['rule']['ceiling'] == 150
+    assert after['rule']['methods']['brush']['total_limit'] == 100
+    assert after['window'] == before['window']
+    assert after['methods'] == before['methods']
+    assert after['spent_since_review'] == before['spent_since_review']
+    assert gov.snapshot(con, full=True) == gov.snapshot(con)
+
+
+def test_task_topup_counts_already_planned_but_unused_first_slot(ledger):
+    root, con, authority = ledger
+    fail_cycles(con, 0, 1)
+    task = state(cycle=2, limit=3)
+    task.update(stage='BRIEFING', planning_step='GROUNDING', planning_artifacts={},
+                allowance_history=[dict(prior_stage='BRIEFING', prior_cycle=2,
+                                        prior_max_corrections=2, additional_corrections=1)])
+    decision=file(root, 'untouched.json', dict(decision='approve_task_allocation', task='t',
+                  old_allocation=100, new_allocation=3, human_source=authority))
+    gov.amend_task_allocation(root, con, task, 'untouched-grant',
+                              dict(task='t', allocation=3, authority=decision))
+    assert gov.task_progress(gov.snapshot(con), 't')['remaining'] == 2

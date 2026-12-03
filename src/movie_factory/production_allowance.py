@@ -61,6 +61,10 @@ def extend(controller, task, admission, decision, event_id, *, grounding=None):
             'additional_corrections':count,'prior_engine':state['planning_engine'],
             'prior_fingerprint':state.get('fingerprint'),'prior_stage':state['stage'],
             'prior_direction':prior_direction, 'grounding_reconciliation':grounding})
+        if 'checkpoint_prior_ceiling' in approved:
+            from . import progress_checkpoints
+            progress_checkpoints.extend_parent(con, task, state['max_corrections'], count,
+                approved['checkpoint_prior_ceiling'], decision, event_id+'-checkpoint')
         state['max_corrections']+=count
         if exhausted:
             state['cycle']+=1  # untouched planning keeps its already reserved cycle
