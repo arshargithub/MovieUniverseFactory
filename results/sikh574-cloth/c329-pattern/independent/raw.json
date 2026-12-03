@@ -1,0 +1,256 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The released panel, face, crown, chest and diagonal strap are visible beside a mirrored derivative of the Director photograph. The panel has a comparatively uniform blade and nearly level hem. The covered state and hidden attachment are absent."
+      },
+      {
+        "id": "shoulder",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Released and covered endpoints show the shoulder, chest, face and crown. The released cloth descends beside the beard with little visible spreading over the shoulder. The covered cloth forms a projecting pleated band. Its under-crown attachment is concealed."
+      },
+      {
+        "id": "reverse",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Profile, rear oblique and opposite oblique expose the released panel's narrow depth, longitudinal folds and relationship to the shoulder. The root is partly concealed by crown and beard. Covered-state opposite-side contact is absent."
+      },
+      {
+        "id": "wrap",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The supplied C307 comparison and candidate covered view expose the face-wrap silhouette. The candidate has angular layers projecting beyond the cheek toward the far-ear region. The rear image conceals the attachment beneath the crown; complete far-ear contact is unobserved."
+      },
+      {
+        "id": "seated_donor",
+        "status": "partial",
+        "visible_cells": [],
+        "observation": "The donor alone shows shoulders carried forward and bent elbows, supporting provisional retention as a static motorcycle-reach base. Actual motorcycle contact is unobserved. Shoulder, elbow, wrist, hip, knee and ankle regions are visible; rider-head integration, dressed shoulder support, collar and strap interfaces are absent. The donor's own head is present, so overlap with or disappearance of the original rider face cannot be assessed. Its pose does not establish the sleeve posture in the dressed renders."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "Against the original Director photograph, using its mirrored derivative only for side alignment, the released panel achieves a broad chest fall but lacks the reference's unequal overlapping layer groups and soft broken hem. It reads as a relatively uniform blade with shallow longitudinal folds and a nearly level lower edge. The profile does not clearly show the reference's broad directional turn over the shoulder.",
+        "reference_comparable": true,
+        "projection_limits": "The photograph supports visible drape mechanics and silhouette, not hidden attachment or literal cloth dimensions. The supplied donor is undressed; the dressed renders do not establish the final riding posture or final costume fit.",
+        "views": [
+          "front",
+          "shoulder",
+          "reverse"
+        ],
+        "mismatches": [
+          {
+            "observation": "The released panel's lower silhouette is too uniform and lacks distinctly unequal layered ends.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The visible shoulder transition remains narrow and predominantly vertical rather than spreading into the reference's shoulder-supported fall.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The rider face and indigo crown remain recognizable, but the complete dressed shoulder and chest differ materially from the approved portrait. The garment appears smooth and brown-gray, with little of the portrait's dark overlapping cross-front construction and substantial sleeve folds. In the covered shoulder view, the diagonal strap has an exposed upper end on the chest rather than the portrait's visible continuation over the shoulder. The supplied clothing is therefore a provisional fitting representation, not demonstrated final rider-costume support.",
+        "reference_comparable": true,
+        "projection_limits": "The portrait supplies clothing and identity direction, not body geometry. Cropped arms prevent a complete sleeve-to-elbow comparison, and the undressed donor cannot verify garment support or head integration.",
+        "views": [
+          "front",
+          "shoulder",
+          "reverse",
+          "wrap",
+          "seated_donor"
+        ],
+        "mismatches": [
+          {
+            "observation": "The visible garment lacks the governing portrait's dark cross-front layering and sleeve volume.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The covered-state diagonal strap terminates visibly below the supporting shoulder.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The collar has jagged, interrupted edges and a small skin-colored opening near the side neckline in the opposite and covered views.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The candidate covered panel forms stiff-looking angular shelves that extend beyond the cheek toward the far ear. Compared with the supplied C307 covered control, the outer contour flares outward instead of following the side of the face. The rear endpoint does not expose a seated far-ear junction or establish continuity with the released panel.",
+        "reference_comparable": true,
+        "projection_limits": "C307 supplies the visible covered-pose control. The Director photograph governs released drape only. The hidden far-ear seating and shared-panel construction cannot be verified from these endpoints.",
+        "views": [
+          "shoulder",
+          "reverse",
+          "wrap"
+        ],
+        "mismatches": [
+          {
+            "observation": "The covered wrap's angular projecting ends break the close facial silhouette of the supplied covered control.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "NOT_RUN",
+        "observation": "The exposed brow, forehead opening and general crown silhouette remain visibly consistent across the candidate endpoints and the supplied C307 comparison. However, the required seating beneath the crown is concealed, so these images cannot establish that the same broad panel remains seated in both wearing states.",
+        "reference_comparable": true,
+        "projection_limits": "Visible brow preservation does not demonstrate the occluded crown attachment, unchanged panel dimensions or far-ear seating. Those required relationships remain unobserved.",
+        "views": [
+          "front",
+          "shoulder",
+          "reverse",
+          "wrap"
+        ],
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "Observable drape, covered-wrap silhouette and clothing-interface mismatches prevent the intended fit from passing. The shared panel's hidden seating remains unobserved. The donor supports provisional static reach only; the supplied dressed shoulder and chest do not demonstrate the final portrait costume.",
+      "views": [
+        "front",
+        "shoulder",
+        "reverse",
+        "wrap",
+        "seated_donor"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "ear junction",
+          "observation": "The far-ear junction is concealed or obscured by projecting cloth; a seated termination cannot be established.",
+          "views": [
+            "shoulder",
+            "wrap"
+          ],
+          "severity": "uncertain"
+        },
+        {
+          "region": "jaw and cheek",
+          "observation": "The projecting folded band obscures the side-of-face relationship, leaving cheek contact versus clearance unresolved.",
+          "views": [
+            "shoulder",
+            "wrap"
+          ],
+          "severity": "uncertain"
+        },
+        {
+          "region": "shoulder contact",
+          "observation": "The dressed arms extend outward in the supplied framing, while the separate donor reaches forward. Final sleeve posture and cloth support in the intended seated configuration are unobserved.",
+          "views": [
+            "shoulder",
+            "reverse",
+            "seated_donor"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23952-70fc-78c2-aba7-37b920783ef4",
+    "turn_id": "01a23952-7168-7fe0-9515-0e529904bcfe",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22056,
+        "inputTokens": 18901,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3155,
+        "reasoningOutputTokens": 1552
+      },
+      "last": {
+        "totalTokens": 22056,
+        "inputTokens": 18901,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3155,
+        "reasoningOutputTokens": 1552
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

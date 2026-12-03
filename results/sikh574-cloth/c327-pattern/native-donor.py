@@ -1,0 +1,132 @@
+"""A seated body fitting from core MakeHuman geometry. The FaceBuilder head stays authoritative."""
+import json
+import math
+import numpy as np
+
+DONOR='a621515bc9e573de31c840a387d4ab45577df6b4938f094a30e41ce370812b91'
+TOPOLOGY='4ebc50c6e074a3ea4a699fd927468213f2769c2c550f0672999256e082554a31'
+
+def fitted_jacket(bpy,root,h):
+    from mathutils import Vector,Matrix,Quaternion
+    from mathutils.bvhtree import BVHTree
+    donor=root/'.runtime/art-direction/series01-sikh265/candidate-04/character.blend'
+    topology=root/'results/sikh575-body/body-faces.json'
+    h.checked(donor,DONOR);h.checked(topology,TOPOLOGY)
+    name='Sikh265 coherent MPFB male'
+    with bpy.data.libraries.load(str(donor),link=False) as (src,dst):
+        if not {name,name+'.rig'}<=set(src.objects):raise ValueError('RIDER575_MISSING_DONOR')
+        dst.objects=[name,name+'.rig']
+    body,rig=dst.objects
+    if body.type!='MESH' or rig.type!='ARMATURE' or len(body.data.vertices)!=19158:raise ValueError('RIDER575_SOURCE')
+    group=bpy.data.collections.new('Editable MPFB donor | body and armature')
+    bpy.context.scene.collection.children.link(group)
+    for obj in (rig,body):group.objects.link(obj)
+    arm=[m for m in body.modifiers if m.type=='ARMATURE']
+    if not arm or arm[0].object!=rig:raise ValueError('RIDER575_RIG_BINDING')
+    # Keep vertex indices for the verified core body polygons; exclude helper
+    # cages, eyes, donor head, facial hair, donor wardrobe and custom UI.
+    for m in body.modifiers:
+        if m.type!='ARMATURE':m.show_viewport=False;m.show_render=False
+    bones=rig.pose.bones
+    bpy.context.view_layer.update()
+    def point(k):return bones[k].head.copy()
+    def rotate(k,q):
+        bone=bones[k];p=bone.head.copy()
+        bone.matrix=Matrix.Translation(p)@q.to_matrix().to_4x4()@Matrix.Translation(-p)@bone.matrix
+        bpy.context.view_layer.update()
+    def joint(a,b,length1,length2,pole):
+        d=b-a;r=d.length
+        if r>length1+length2+.001 or r<abs(length1-length2)-.001:raise ValueError(f'RIDER575_UNREACHABLE {r:.4f} {length1+length2:.4f}')
+        axis=d.normalized();side=(pole-pole.dot(axis)*axis).normalized()
+        x=(length1**2-length2**2+r**2)/(2*r)
+        return a+axis*x+side*math.sqrt(max(0,length1*length1-x*x))
+    def aim(k,next_bone,wanted):
+        start=point(k);rotate(k,(point(next_bone)-start).rotation_difference(wanted-start))
+    def limb(top,middle,end,target,pole):
+        a,e,f=point(top),point(middle),point(end)
+        elbow=joint(a,target,(e-a).length,(f-e).length,Vector(pole))
+        aim(top,middle,elbow);aim(middle,end,target)
+        return (point(end)-target).length
+    hip=(point('upperleg01.L')+point('upperleg01.R'))/2
+    offset=Vector((0,.40,.85))-hip
+    tilt=Quaternion((1,0,0),math.radians(15))
+    rotate('spine05',tilt);rotate('neck01',tilt.inverted())
+    reach={}
+    for sig,lr in [(1,'L'),(-1,'R')]:
+        grip=Vector((sig*.37,-.145,1.08))-offset
+        # Center of a fist lies beyond the wrist joint, measured here by the
+        # midpoint of wrist and second knuckle; no finger closure is claimed.
+        wrist='wrist.'+lr;knuckle='finger2-1.'+lr
+        palm_length=(point(knuckle)-point(wrist)).length*.56
+        direction=Vector((sig*.10,-.93,-.16)).normalized()
+        wrist_target=grip-direction*palm_length
+        arm_err=limb('upperarm01.'+lr,'lowerarm01.'+lr,wrist,wrist_target,(sig*.7,.25,-.60))
+        aim(wrist,knuckle,wrist_target+direction*(palm_length/.56))
+        palm=point(wrist)+(point(knuckle)-point(wrist))*.56
+        peg=Vector((sig*.27,-.16,.37))-offset
+        leg_err=limb('upperleg01.'+lr,'lowerleg01.'+lr,'foot.'+lr,peg,(sig*.3,-1,.05))
+        reach[lr]=dict(wrist_error_m=arm_err,palm_center_error_m=(palm-grip).length,
+                       ankle_target_error_m=leg_err,grip_local_m=list(grip+offset))
+    dg=bpy.context.evaluated_depsgraph_get()
+    posed=body.evaluated_get(dg)
+    if len(posed.data.vertices)!=19158:raise ValueError('RIDER575_TOPOLOGY_CHANGED')
+    xyz=np.array([tuple(posed.matrix_world@v.co) for v in posed.data.vertices])
+    normal=np.array([tuple((posed.matrix_world.to_3x3()@v.normal).normalized()) for v in posed.data.vertices])
+    rest=np.array([tuple(body.matrix_world@v.co) for v in body.data.vertices])
+    # Register eye spacing from the donor readback to the retained head. The
+    # eye position here is a fitting landmark, not a production neck seam.
+    local_eye=Vector((0,-.1351945,1.7768134))
+    eye=rig.matrix_world@bones['head'].matrix@bones['head'].bone.matrix_local.inverted()@local_eye
+    scale=11.4;center=np.array([0,-.91,.21])
+    xyz=(xyz-np.array(eye))*scale+center
+    faces=json.loads(topology.read_text())
+    valid=(rest[:,2]>.94)&(rest[:,2]<1.635)&(np.abs(rest[:,0])<.51)
+    kept=[tuple(f) for f in faces if all(valid[i] for i in f)]
+    if not 1300<len(kept)<11000:raise ValueError(f'RIDER575_SHIRT_REGION {len(kept)}')
+    # Cut the garment from the actual posed surface with wearing ease over
+    # deltoids, upper arms and chest. Its edges define the sleeve and neckline.
+    side=np.minimum(1,np.abs(rest[:,0])/.30);z=rest[:,2]
+    ease=(.013+.007*side+.007*np.exp(-((z-1.30)/.14)**2))*scale
+    folds=.018*np.sin(45*z+18*rest[:,0])*np.sin(42*rest[:,0]-13*z)
+    garment_points=xyz+(ease+folds)[:,None]*normal
+    def surface(title,vertices,faces,col):
+        mesh=bpy.data.meshes.new(title);mesh.from_pydata(vertices,[],faces);mesh.update()
+        obj=bpy.data.objects.new(title,mesh);bpy.context.scene.collection.objects.link(obj)
+        obj.parent=bpy.data.objects['Sikh rider head']
+        for poly in mesh.polygons:poly.use_smooth=True
+        mat=bpy.data.materials.new(title);mat.use_nodes=True
+        nt=mat.node_tree;bs=nt.nodes.get('Principled BSDF');bs.inputs['Roughness'].default_value=.92
+        tex=nt.nodes.new('ShaderNodeTexNoise');tex.inputs['Scale'].default_value=18
+        ramp=nt.nodes.new('ShaderNodeValToRGB')
+        ramp.color_ramp.elements[0].color=tuple(.62*c for c in col)+(1,)
+        ramp.color_ramp.elements[1].color=tuple(1.42*c for c in col)+(1,)
+        nt.links.new(tex.outputs[0],ramp.inputs[0]);nt.links.new(ramp.outputs[0],bs.inputs['Base Color']);mesh.materials.append(mat)
+        return obj
+    ids=np.unique(np.concatenate(kept));mapping={v:i for i,v in enumerate(ids)}
+    shell=surface('Rider donor fitting | riding coat',garment_points[ids].tolist(),[[mapping[v] for v in f] for f in kept],(.055,.036,.025))
+    bvh=BVHTree.FromPolygons(garment_points[ids].tolist(),[[mapping[v] for v in f] for f in kept])
+    placed={}
+    for title,x0,x1,width,col,offset_y in [
+        ('Cross collar',.58,-1.02,.33,(.071,.052,.038),.045),
+        ('Under collar',-.57,.63,.24,(.041,.032,.027),.023),
+        ('Diagonal leather belt',-1.40,1.62,.28,(.096,.050,.024),.075)]:
+        verts=[];polys=[];miss=0
+        for i in range(70):
+            t=i/69; xx=x0+(x1-x0)*t;zz=-1.31-4.8*t
+            for j in range(7):
+                u=j/6-.5;x=xx+2*width*u
+                hit=bvh.ray_cast(Vector((x,-6,zz)),Vector((0,1,0)),14)[0]
+                if hit is None:verts.append(None);miss+=1
+                else:verts.append((x,hit.y-offset_y-.018*(1-4*u*u),zz))
+            if i:
+                for j in range(6):
+                    q=(7*(i-1)+j,7*i+j,7*i+j+1,7*(i-1)+j+1)
+                    if all(verts[k] is not None for k in q):polys.append(q)
+        kept_ids=sorted({v for f in polys for v in f});index={v:i for i,v in enumerate(kept_ids)}
+        if not polys:raise ValueError('RIDER575_COLLAR_MISSING')
+        surface('Rider donor fitting | '+title,[verts[v] for v in kept_ids],[[index[v] for v in f] for f in polys],col)
+        placed[title]=dict(faces=len(polys),samples_outside_coat=miss)
+    for obj in (rig,body):obj.hide_render=True;obj.hide_set(True)
+    return dict(source=DONOR,body_vertices=len(body.data.vertices),core_body_faces=len(faces),bones=len(rig.data.bones),
+                seated_pose=reach,world_eyes=list(eye),registration_scale=scale,shirt_faces=len(kept),lapels=placed,
+                qualifications='One static fitting with posed donor rig retained. Shell derived in this pose only. Actual controls and glove contact through motion, skinned jacket, neck seam, and visual approval remain open.')

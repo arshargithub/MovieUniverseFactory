@@ -1,0 +1,66 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh574-cloth/c325-pattern/front.jpg",
+        "sha256": "afe951163ae0622e5a0a4221f64b210996a044e52c96cf1cb660ace408ca658e"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c325-shamla574-dress/scene.blend",
+        "sha256": "a00a996165b4a277e72f75444b004493f55d625ccb9f7507d2d0686cfc2fea35"
+      },
+      "reverse": {
+        "path": "results/sikh574-cloth/c325-pattern/reverse.jpg",
+        "sha256": "a626f51893758574bfcc0de42508cc6ef9959f04681a41d17d58c92a02b9a609"
+      },
+      "shoulder": {
+        "path": "results/sikh574-cloth/c325-pattern/shoulder.jpg",
+        "sha256": "260e915299d508b779dd19911fb380fcc7a33504e9cab1ee39b3c1d4bca2a0c5"
+      },
+      "wrap": {
+        "path": "results/sikh574-cloth/c325-pattern/wrap.jpg",
+        "sha256": "040a4abbf6600c94be23f51e62dedcfe60cf031ce9db6af6e25b1ce5df2cbae3"
+      }
+    },
+    "version": "C325 fixed material wardrobe proof"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The shoulder end flares like a tie, narrows where it meets the coat and exposes a triangular break in the lower front. The photograph has a fuller drape at the shoulder with shorter plies hanging over a longer body."
+      ],
+      "observation": "The shoulder end flares like a tie, narrows where it meets the coat and exposes a triangular break in the lower front. The photograph has a fuller drape at the shoulder with shorter plies hanging over a longer body.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "A shadow gap separates the ear turn from the neck. Face coverage is visible but the heavy horizontal ridges resemble a bunched mask."
+      ],
+      "observation": "A shadow gap separates the ear turn from the neck. Face coverage is visible but the heavy horizontal ridges resemble a bunched mask.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "In profile the exposed cloth makes a narrow, angular upright ribbon. Rear and shirt contact cannot establish natural support on the seated rider."
+      ],
+      "observation": "In profile the exposed cloth makes a narrow, angular upright ribbon. Rear and shirt contact cannot establish natural support on the seated rider.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The crown and forehead silhouette, beard identity and eye opening remain recognizable in both wear states.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 325,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

@@ -1,0 +1,66 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh574-cloth/c326-pattern/front.jpg",
+        "sha256": "53b49a3aad103cf37475582dc32c80888dcc30b1ad4156786851b7770e4eff66"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c326-shamla574-dress/scene.blend",
+        "sha256": "58002a961523a183806cbac9b4e073f1990e00bb3dae91b639c92340282138fc"
+      },
+      "reverse": {
+        "path": "results/sikh574-cloth/c326-pattern/reverse.jpg",
+        "sha256": "59b98a6b3ff5f619153f32ecf4718673e1f844155603c010d431f07afa01c47f"
+      },
+      "shoulder": {
+        "path": "results/sikh574-cloth/c326-pattern/shoulder.jpg",
+        "sha256": "c56e5c9d8604a4f5ac85d6f498e8d362cdac15a468130c5dd12968477a58c4ab"
+      },
+      "wrap": {
+        "path": "results/sikh574-cloth/c326-pattern/wrap.jpg",
+        "sha256": "0818919fc0ab8e6ec09f46b4c572673613a9014f91ca136a9b15dbfb5335913a"
+      }
+    },
+    "version": "C326 fixed material wardrobe proof"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The hanging cloth opens to a more credible breadth, but several crosswise ridges break up the lower half. In the photograph, a few unequal plies fall substantially vertically."
+      ],
+      "observation": "The hanging cloth opens to a more credible breadth, but several crosswise ridges break up the lower half. In the photograph, a few unequal plies fall substantially vertically.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The same fixed root connects both poses; in the covered oblique view, folds stick out at the far side. In front, the shoulder and collar are still provisional."
+      ],
+      "observation": "The same fixed root connects both poses; in the covered oblique view, folds stick out at the far side. In front, the shoulder and collar are still provisional.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Profile does not establish the photographed broad supported turn onto the shoulder. The opaque cloth exposes angular folds and the flatter cut edge."
+      ],
+      "observation": "Profile does not establish the photographed broad supported turn onto the shoulder. The opaque cloth exposes angular folds and the flatter cut edge.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Crown, forehead outline, eyes and groom remain recognizable together in the correct handedness.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 326,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

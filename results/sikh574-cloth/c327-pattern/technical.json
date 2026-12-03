@@ -1,0 +1,98 @@
+{
+  "native": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c327-shamla574-dress/scene.blend",
+    "sha256": "906c8b657238e6841a6e7ff4cacc62acb2b2659bac801a83182acfd01f380049"
+  },
+  "frames": {
+    "front": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c327-shamla574-front/frame.png",
+      "sha256": "2d38e1b1c888bbe0b7fbc88bcbdf0049db9a6b22ad51591cc5ae4ac9d45e678f"
+    },
+    "right": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c327-shamla574-right/frame.png",
+      "sha256": "9d3ff789fe08f3fb35710c2d3f9c96af4b09e17f737a8fec51f8d4c7e504dba2"
+    },
+    "rear": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c327-shamla574-rear/frame.png",
+      "sha256": "baeb70f5309c8ab8e5c5a83e8c69dc5847c76a7831a54f1694e55bec007b2de2"
+    },
+    "shoulder-released": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c327-shamla574-shoulder-released/frame.png",
+      "sha256": "c8948994d42d98136c1205f2e553223956c753045767ce5c3a81904533bb2ff8"
+    },
+    "shoulder-profile": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c327-shamla574-shoulder-profile/frame.png",
+      "sha256": "d4304f79dc75e289bb21b40e73e01e9304736ea2b463e19d0036b7b7bbdd2dff"
+    },
+    "shoulder-rear": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c327-shamla574-shoulder-rear/frame.png",
+      "sha256": "36df09c123fdc64598a7d6e5c2d8101cb175956aa6b1da2a21ae2bc617070833"
+    },
+    "shoulder-covered": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c327-shamla574-shoulder-covered/frame.png",
+      "sha256": "fac61d4043cc1b388721a1bf7d89c97af546a23648dd5fb2578f720050240cd5"
+    },
+    "covered": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c327-shamla574-covered/frame.png",
+      "sha256": "ceea1495b35246fb52ab3cfc8b6109beed107fd0923f97343d234436d99f27d6"
+    },
+    "reveal": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c327-shamla574-reveal/frame.png",
+      "sha256": "b78697b642d59ee30e541c669013408e8137411ab4c8ebcba9bec36044e8fab3"
+    }
+  },
+  "patch": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c327-shamla574-dress/patch-evidence.json",
+    "sha256": "582ee99a415efdbdc7dc5dfd546be24e62efa2e52361f95f38418d080f6820d5"
+  },
+  "support": {
+    "body_vertices": 19158,
+    "bones": 163,
+    "core_body_faces": 13378,
+    "lapels": {
+      "Cross collar": {
+        "faces": 414,
+        "samples_outside_coat": 0
+      },
+      "Diagonal leather belt": {
+        "faces": 393,
+        "samples_outside_coat": 22
+      },
+      "Under collar": {
+        "faces": 414,
+        "samples_outside_coat": 0
+      }
+    },
+    "qualifications": "One static fitting with posed donor rig retained. Shell derived in this pose only. Actual controls and glove contact through motion, skinned jacket, neck seam, and visual approval remain open.",
+    "registration_scale": 11.4,
+    "seated_pose": {
+      "L": {
+        "ankle_target_error_m": 1.2320295935031406e-06,
+        "grip_local_m": [
+          0.3700000047683716,
+          -0.14500001072883606,
+          1.0800000429153442
+        ],
+        "palm_center_error_m": 4.460403188197543e-07,
+        "wrist_error_m": 9.508762439217458e-07
+      },
+      "R": {
+        "ankle_target_error_m": 1.2320295935031406e-06,
+        "grip_local_m": [
+          -0.3700000047683716,
+          -0.14500001072883606,
+          1.0800000429153442
+        ],
+        "palm_center_error_m": 4.460403188197543e-07,
+        "wrist_error_m": 9.508762439217458e-07
+      }
+    },
+    "shirt_faces": 9806,
+    "source": "a621515bc9e573de31c840a387d4ab45577df6b4938f094a30e41ce370812b91",
+    "world_eyes": [
+      6.166069876911706e-09,
+      -0.2909683585166931,
+      1.7541992664337158
+    ]
+  }
+}

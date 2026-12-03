@@ -1,0 +1,106 @@
+{
+  "native": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c329-shamla574-dress/scene.blend",
+    "sha256": "61060343f34ad1abb3d5ae464cd8fba4781288537cf8df06377f8b0ad1765e73"
+  },
+  "frames": {
+    "front": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c329-shamla574-front/frame.png",
+      "sha256": "da541ec651a32f8aade171860866d7a4605f5cf449c4a3a8f023a8d02c105b6f"
+    },
+    "right": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c329-shamla574-right/frame.png",
+      "sha256": "3aef0acba428191fc54a15df9d3d3fe9d78a21724ad491447d24f36751c3f37e"
+    },
+    "rear": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c329-shamla574-rear/frame.png",
+      "sha256": "eea6d5d79e7876eb5feafa6fffa1db7c26133ef63b4be1eb27131b29f7ee619f"
+    },
+    "shoulder-released": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c329-shamla574-shoulder-released/frame.png",
+      "sha256": "091277eaef3515e8cf47e4f975284de3b3d0268ee26991827eb25ba596af40d2"
+    },
+    "shoulder-profile": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c329-shamla574-shoulder-profile/frame.png",
+      "sha256": "ee2c51b2239de9f7861443c08c103a80761f38d10cfe1367cc7079749e7dc09d"
+    },
+    "shoulder-rear": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c329-shamla574-shoulder-rear/frame.png",
+      "sha256": "0f4ac21b7280281810f459c85c1c0262f66c25d9bb04e2cda23653c0dcd94182"
+    },
+    "shoulder-covered": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c329-shamla574-shoulder-covered/frame.png",
+      "sha256": "56e50fe48d9359ba7d0e98b8b88e419f0ad6757b519ebcb7c9cdef29078e3da5"
+    },
+    "covered": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c329-shamla574-covered/frame.png",
+      "sha256": "2ba941539662513c3a876223d4e02011c76e3606bbd22dd0b5f596b867919997"
+    },
+    "reveal": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c329-shamla574-reveal/frame.png",
+      "sha256": "4eee0ba3a164472754a8882bb2c1f30fcd1add7c4df7da8110d803f59d31c221"
+    }
+  },
+  "patch": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c329-shamla574-dress/patch-evidence.json",
+    "sha256": "19d6a5ba9189e5e3ecb17a9d8ed4a695c3546a4cd66bc742120f0d984c9c6c26"
+  },
+  "support": {
+    "body_vertices": 19158,
+    "bones": 163,
+    "cloth_intersection": {
+      "covered": {
+        "crossed_garment_faces": 0
+      },
+      "released": {
+        "crossed_garment_faces": 1
+      }
+    },
+    "core_body_faces": 13378,
+    "lapels": {
+      "Cross collar": {
+        "faces": 414,
+        "samples_outside_coat": 0
+      },
+      "Diagonal leather belt": {
+        "faces": 412,
+        "samples_outside_coat": 2
+      },
+      "Under collar": {
+        "faces": 414,
+        "samples_outside_coat": 0
+      }
+    },
+    "qualifications": "One static fitting with posed donor rig retained. Shell derived in this pose only. Actual controls and glove contact through motion, skinned jacket, neck seam, and visual approval remain open.",
+    "registration_scale": 11.4,
+    "seated_pose": {
+      "L": {
+        "ankle_target_error_m": 1.2320295935031406e-06,
+        "grip_local_m": [
+          0.3700000047683716,
+          -0.14500001072883606,
+          1.0800000429153442
+        ],
+        "palm_center_error_m": 4.460403188197543e-07,
+        "wrist_error_m": 9.508762439217458e-07
+      },
+      "R": {
+        "ankle_target_error_m": 1.2320295935031406e-06,
+        "grip_local_m": [
+          -0.3700000047683716,
+          -0.14500001072883606,
+          1.0800000429153442
+        ],
+        "palm_center_error_m": 4.460403188197543e-07,
+        "wrist_error_m": 9.508762439217458e-07
+      }
+    },
+    "shirt_faces": 2922,
+    "source": "a621515bc9e573de31c840a387d4ab45577df6b4938f094a30e41ce370812b91",
+    "world_eyes": [
+      6.166069876911706e-09,
+      -0.2909683585166931,
+      1.7541992664337158
+    ]
+  }
+}

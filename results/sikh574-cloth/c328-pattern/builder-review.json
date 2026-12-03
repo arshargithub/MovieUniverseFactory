@@ -1,0 +1,70 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh574-cloth/c328-pattern/front.jpg",
+        "sha256": "fbd6d3f239e2caa4d1395d156f2ad57d722485575df88eca752165410f491fff"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c328-shamla574-dress/scene.blend",
+        "sha256": "27d90e0e6316b66c714dd731ed0d7fa52de2ab8aaa7cd1918008eeaba6385d56"
+      },
+      "reverse": {
+        "path": "results/sikh574-cloth/c328-pattern/reverse.jpg",
+        "sha256": "0f1ab8b820ab8cbd947cb2a482a2682525b679392091321882b728557c08b54a"
+      },
+      "seated_donor": {
+        "path": "results/sikh575-body/seated-pose-328.jpg",
+        "sha256": "c3232efd039ad2abf0689091d41ef622961978032a6e515e31961e73fa65004f"
+      },
+      "shoulder": {
+        "path": "results/sikh574-cloth/c328-pattern/shoulder.jpg",
+        "sha256": "adeec9bb176a8a03b2a51082f1fc0d83c348e6b68515cbf0132df459c8f85b2d"
+      },
+      "wrap": {
+        "path": "results/sikh574-cloth/c328-pattern/wrap.jpg",
+        "sha256": "637225354e6bbbcc6ad9293c5cc8d6a7db5011759e8a34f15e60ab4ad70b4d25"
+      }
+    },
+    "version": "C328 fixed material wardrobe proof"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Compared with the seated photograph, C328 retains a broad, flatter, more level bottom and lacks the overlapping soft hanging layers."
+      ],
+      "observation": "Compared with the seated photograph, C328 retains a broad, flatter, more level bottom and lacks the overlapping soft hanging layers.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The retained eyes, groom and crown are visible again. The crop of the FaceBuilder neck protrudes above the flat-cut coat. The crossing collar currently ends abruptly."
+      ],
+      "observation": "The retained eyes, groom and crown are visible again. The crop of the FaceBuilder neck protrudes above the flat-cut coat. The crossing collar currently ends abruptly.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "From the rear the donor supplies a plausible shoulder slope, but a gap remains at the neckline. Native surface intersection finds three coat faces crossed in release."
+      ],
+      "observation": "From the rear the donor supplies a plausible shoulder slope, but a gap remains at the neckline. Native surface intersection finds three coat faces crossed in release.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Front, right and rear show the original brow, crown and head again. The seated donor diagnostic shows bent elbows and both palms near the intended controls, with finger grip outside the static fit.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 328,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

@@ -1,0 +1,513 @@
+{
+  "packet_digest": "cd8b76917630bd162a2519cd614c745de33f4d3b9afa5a51e2fbbfc59dd8b428",
+  "scope": "Technical donor selection with a failed garment trial. Full-shot gate held.",
+  "checks": [
+    {
+      "id": "construction_interfaces",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Checked shoulder, contact and original identity across native views and against the original photograph.",
+      "observation": "One coat polygon crosses the released panel; its full transition and clothing deformation remain unqualified.",
+      "evidence": [
+        {
+          "path": "results/sikh574-cloth/c329-pattern/findings.json",
+          "sha256": "29667fca96e97b5a2ecf1120a29ea8a82a5926bfe67f2e925cbd0e7de13851ab"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "reuse_envelope",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Audited native donor and original landmarks.",
+      "observation": "The existing skin and armature achieved the static seated pose, with bent elbows; the source asset and fallback are hash-pinned.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/source-register.json",
+          "sha256": "362e762efa349863da5b8cee81e0195fede2184f676ab93ce186584da3d6168d"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "vehicle_response",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "animal_coordination",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "crowd_support",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Bound the Director instruction and continued the existing task.",
+      "observation": "Local reversible body fitting was admitted; source search and native work have separate routes.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/fit-route.json",
+          "sha256": "d52acd5ed5677dde8adaed12285298f0f5ef27a38d912b88761daebd48ecbe55"
+        },
+        {
+          "path": "results/sikh575-body/research-route.json",
+          "sha256": "f33ce4a23368e2001611e61271f359949a822daea254a35a69a841b23bd39602"
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Audited native donor and original landmarks.",
+      "observation": "The existing skin and armature achieved the static seated pose, with bent elbows; the source asset and fallback are hash-pinned.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/source-register.json",
+          "sha256": "362e762efa349863da5b8cee81e0195fede2184f676ab93ce186584da3d6168d"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "visual_gate",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Checked shoulder, contact and original identity across native views and against the original photograph.",
+      "observation": "One coat polygon crosses the released panel; its full transition and clothing deformation remain unqualified.",
+      "evidence": [
+        {
+          "path": "results/sikh574-cloth/c329-pattern/findings.json",
+          "sha256": "29667fca96e97b5a2ecf1120a29ea8a82a5926bfe67f2e925cbd0e7de13851ab"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "anticipation",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Checked shoulder, contact and original identity across native views and against the original photograph.",
+      "observation": "One coat polygon crosses the released panel; its full transition and clothing deformation remain unqualified.",
+      "evidence": [
+        {
+          "path": "results/sikh574-cloth/c329-pattern/findings.json",
+          "sha256": "29667fca96e97b5a2ecf1120a29ea8a82a5926bfe67f2e925cbd0e7de13851ab"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "stopping",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "versioning",
+      "kind": "technical",
+      "status": "PASS",
+      "action_taken": "Audited native donor and original landmarks.",
+      "observation": "The existing skin and armature achieved the static seated pose, with bent elbows; the source asset and fallback are hash-pinned.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/source-register.json",
+          "sha256": "362e762efa349863da5b8cee81e0195fede2184f676ab93ce186584da3d6168d"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Verified the core MakeHuman mesh and the official Blender asset register.",
+      "observation": "The body/rig only were selected; no old third-party hair or garment is imported.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/source-register.json",
+          "sha256": "362e762efa349863da5b8cee81e0195fede2184f676ab93ce186584da3d6168d"
+        }
+      ]
+    },
+    {
+      "id": "representation",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "anatomy",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Audited native donor and original landmarks.",
+      "observation": "The existing skin and armature achieved the static seated pose, with bent elbows; the source asset and fallback are hash-pinned.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/source-register.json",
+          "sha256": "362e762efa349863da5b8cee81e0195fede2184f676ab93ce186584da3d6168d"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "secondary",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Checked shoulder, contact and original identity across native views and against the original photograph.",
+      "observation": "One coat polygon crosses the released panel; its full transition and clothing deformation remain unqualified.",
+      "evidence": [
+        {
+          "path": "results/sikh574-cloth/c329-pattern/findings.json",
+          "sha256": "29667fca96e97b5a2ecf1120a29ea8a82a5926bfe67f2e925cbd0e7de13851ab"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "captions",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Verified the core MakeHuman mesh and the official Blender asset register.",
+      "observation": "The body/rig only were selected; no old third-party hair or garment is imported.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/source-register.json",
+          "sha256": "362e762efa349863da5b8cee81e0195fede2184f676ab93ce186584da3d6168d"
+        }
+      ]
+    },
+    {
+      "id": "current_state",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Bound the Director instruction and continued the existing task.",
+      "observation": "Local reversible body fitting was admitted; source search and native work have separate routes.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/fit-route.json",
+          "sha256": "d52acd5ed5677dde8adaed12285298f0f5ef27a38d912b88761daebd48ecbe55"
+        },
+        {
+          "path": "results/sikh575-body/research-route.json",
+          "sha256": "f33ce4a23368e2001611e61271f359949a822daea254a35a69a841b23bd39602"
+        }
+      ]
+    },
+    {
+      "id": "au_reference",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Checked shoulder, contact and original identity across native views and against the original photograph.",
+      "observation": "One coat polygon crosses the released panel; its full transition and clothing deformation remain unqualified.",
+      "evidence": [
+        {
+          "path": "results/sikh574-cloth/c329-pattern/findings.json",
+          "sha256": "29667fca96e97b5a2ecf1120a29ea8a82a5926bfe67f2e925cbd0e7de13851ab"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "au_deformation",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "au_performance",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "au_contact",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Checked shoulder, contact and original identity across native views and against the original photograph.",
+      "observation": "One coat polygon crosses the released panel; its full transition and clothing deformation remain unqualified.",
+      "evidence": [
+        {
+          "path": "results/sikh574-cloth/c329-pattern/findings.json",
+          "sha256": "29667fca96e97b5a2ecf1120a29ea8a82a5926bfe67f2e925cbd0e7de13851ab"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "au_surface",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Checked shoulder, contact and original identity across native views and against the original photograph.",
+      "observation": "One coat polygon crosses the released panel; its full transition and clothing deformation remain unqualified.",
+      "evidence": [
+        {
+          "path": "results/sikh574-cloth/c329-pattern/findings.json",
+          "sha256": "29667fca96e97b5a2ecf1120a29ea8a82a5926bfe67f2e925cbd0e7de13851ab"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "au_audio",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "au_reuse",
+      "kind": "review",
+      "status": "PASS",
+      "action_taken": "Audited native donor and original landmarks.",
+      "observation": "The existing skin and armature achieved the static seated pose, with bent elbows; the source asset and fallback are hash-pinned.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/source-register.json",
+          "sha256": "362e762efa349863da5b8cee81e0195fede2184f676ab93ce186584da3d6168d"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "sikh_scope",
+      "kind": "process",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "sikh_cloth",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Checked shoulder, contact and original identity across native views and against the original photograph.",
+      "observation": "One coat polygon crosses the released panel; its full transition and clothing deformation remain unqualified.",
+      "evidence": [
+        {
+          "path": "results/sikh574-cloth/c329-pattern/findings.json",
+          "sha256": "29667fca96e97b5a2ecf1120a29ea8a82a5926bfe67f2e925cbd0e7de13851ab"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "sikh_motion",
+      "kind": "review",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    },
+    {
+      "id": "standing_ops528",
+      "kind": "process",
+      "status": "PASS",
+      "action_taken": "Bound the Director instruction and continued the existing task.",
+      "observation": "Local reversible body fitting was admitted; source search and native work have separate routes.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/fit-route.json",
+          "sha256": "d52acd5ed5677dde8adaed12285298f0f5ef27a38d912b88761daebd48ecbe55"
+        },
+        {
+          "path": "results/sikh575-body/research-route.json",
+          "sha256": "f33ce4a23368e2001611e61271f359949a822daea254a35a69a841b23bd39602"
+        }
+      ]
+    },
+    {
+      "id": "posed_interface528",
+      "kind": "review",
+      "status": "FAIL",
+      "action_taken": "Checked shoulder, contact and original identity across native views and against the original photograph.",
+      "observation": "One coat polygon crosses the released panel; its full transition and clothing deformation remain unqualified.",
+      "evidence": [
+        {
+          "path": "results/sikh574-cloth/c329-pattern/findings.json",
+          "sha256": "29667fca96e97b5a2ecf1120a29ea8a82a5926bfe67f2e925cbd0e7de13851ab"
+        },
+        {
+          "path": "results/sikh575-body/fit-verification-329.json",
+          "sha256": "8dabfe628b556a4b788048405c63b1d96c4f8ad79f8d56c364bca997e4bc2254"
+        }
+      ]
+    },
+    {
+      "id": "native_precision528",
+      "kind": "technical",
+      "status": "NOT_RUN",
+      "action_taken": "Excluded from the static body and shoulder-fitting evidence.",
+      "observation": "Requires a different beat, production asset or evidence modality.",
+      "evidence": [
+        {
+          "path": "results/sikh575-body/strategy.md",
+          "sha256": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7"
+        }
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "prediction": "A coat cut on the neutral basis alone could include the donor face.",
+      "observation": "C327 showed a blank face. The evaluated rest and posed neck cut removed it in C328 and C329.",
+      "response": "Keep both limits and verify the retained face in the render.",
+      "result": "resolved"
+    }
+  ],
+  "adjacent_regressions": "Head coordinates match C307. Collar and shamla can still visibly intersect or hover.",
+  "stopping_reason": "Static reach provides a basis to select the donor. The independently checked garment cannot qualify the complete dressed rider."
+}

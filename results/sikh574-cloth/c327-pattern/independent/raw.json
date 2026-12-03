@@ -1,0 +1,248 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Released frontal form and complete hem are visible beside a mirrored photographic guide. The original face is obscured by the gray head, and final dressed shoulder contact is unavailable."
+      },
+      {
+        "id": "shoulder",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Released and covered endpoints are visible at an oblique angle. The released fall is readable; the covered endpoint exposes most of the lower face with small cloth fragments around it. Final garment support and hidden attachment are unresolved."
+      },
+      {
+        "id": "reverse",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Profile, behind-shoulder and opposite-oblique views reveal the released silhouette, exposed rear head and cloth-to-body separation. The root and final dressed shoulder bearing remain obscured or unavailable."
+      },
+      {
+        "id": "wrap",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The supplied C307 comparison shows an intact covered face. The candidate instead shows a gray head, exposed mouth and cheeks, scattered cloth fragments and an exposed rear skull. Hidden panel continuity cannot be assessed."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "Against the original Director photograph, using the mirrored crop in front only as a derived side-comparison guide, the released candidate forms a relatively straight blade with closely grouped, nearly level lower ends. It lacks the photograph's wider layered fall, unequal longitudinal groups and soft broken hem. The covered endpoint does not show the required broad lower-face wrap.",
+        "reference_comparable": true,
+        "projection_limits": "The photograph supports visible breadth, falling direction and layer comparisons, but does not establish hidden attachment. Candidate shoulder support is shown on a neutral body rather than the final dressed rider. Actual shared panel dimensions and continuity between endpoints are NOT_RUN.",
+        "mismatches": [
+          {
+            "observation": "The released fall reads as a narrow, comparatively rectangular pleated blade rather than the broad, unevenly layered photographic drape.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "In shoulder and wrap, most of the lower face remains exposed instead of being covered by a broad panel reaching toward the far ear.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "At the face and crown landmarks, front and shoulder show a smooth gray face, short beard and shallow crown silhouette that do not preserve the approved rider's visible identity, full beard or broad turban. The visible torso also lacks the portrait's dark sleeved shoulder garment and substantial cross-front layering. The brown diagonal strap alone does not establish the intended costume interface.",
+        "reference_comparable": true,
+        "projection_limits": "The rider illustration governs identity, silhouette and costume direction rather than exact body geometry or photographic finish. The gray head obscures assessment of any original face underneath. Final garment contact and riding sleeve posture are NOT_RUN.",
+        "mismatches": [
+          {
+            "observation": "The visible gray head replaces or obscures the approved face, while the beard and crown proportions differ substantially from the rider design.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The smooth exposed shoulder and torso do not supply the dark, sleeved cross-front garment required beneath the released cloth.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "Reverse confirms that the released cloth hangs beside the neck as a thin forward fall, with a pronounced dark separation behind it in profile rather than a broad visible turn bearing across a dressed shoulder. The opposite oblique retains the comparatively straight lower silhouette. Behind-shoulder and rear views expose a large gray head surface beyond the indigo crown. Wrap reveals no continuous visible cover across the jaw and cheek to the far ear.",
+        "reference_comparable": true,
+        "projection_limits": "The photographic reference does not reveal its rear attachment. Candidate rear views reveal silhouette failures but do not establish a hidden root, final garment contact or a single joined panel; those relationships are NOT_RUN.",
+        "mismatches": [
+          {
+            "observation": "The profile does not show the required broad shoulder-bearing transition; the cloth remains visibly separated beside the neck and shoulder.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The reverse crown silhouette leaves a large exposed gray rear head, and the covered opposite-side endpoint shows fragments around the ear instead of a coherent wrap.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "FAIL",
+        "observation": "Compared with the rider design and the intact C307 covered comparison, the candidate crown is a shallow indigo cap over an exposed gray forehead and rear head. Its lower boundary and side coverage do not preserve the approved crown silhouette. In wrap, cloth fragments appear around the nose, cheek and ear while the required continuous lower-face panel is absent.",
+        "reference_comparable": true,
+        "projection_limits": "The visible crown boundary and facial exposure are assessable. The concealed seating of the panel under the crown and attachment integrity in both states are NOT_RUN; endpoint images cannot establish them.",
+        "mismatches": [
+          {
+            "observation": "Crown height, side coverage and rear coverage visibly differ from the governing rider and C307 forms.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The covered endpoint exposes the mouth and cheeks and shows broken-looking cloth fragments rather than a broad seated wrap.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The visible endpoints fail the intended crown, identity, continuous face-cover and layered shoulder-drape forms. Hidden attachment, shared material continuity and final dressed shoulder support remain NOT_RUN.",
+      "views": [
+        "front",
+        "shoulder",
+        "reverse",
+        "wrap"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "covered cloth and crown",
+          "observation": "Large gray head surfaces extend beyond the indigo crown at the back and sides, disrupting the complete head silhouette.",
+          "views": [
+            "reverse",
+            "wrap"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "ear junction",
+          "observation": "Small separated cloth slivers appear around the ear in the covered candidate; a continuous visible ear-side wrap is absent.",
+          "views": [
+            "wrap"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "jaw and cheek",
+          "observation": "The gray face obscures the original actor, while cloth fragments appear around the nose and cheek and leave the intended covered region exposed.",
+          "views": [
+            "shoulder",
+            "wrap"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "shoulder contact",
+          "observation": "The neutral exposed torso substitutes for the rider's dark garment. Thin angular edges near the shoulder and collar do not establish a continuous dressed support surface beneath the cloth and strap.",
+          "views": [
+            "front",
+            "shoulder",
+            "reverse",
+            "wrap"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23943-5609-7033-8b52-bc7d7853a1fa",
+    "turn_id": "01a23943-5684-74b1-b522-c4ee690cf0f2",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 19945,
+        "inputTokens": 17643,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2302,
+        "reasoningOutputTokens": 710
+      },
+      "last": {
+        "totalTokens": 19945,
+        "inputTokens": 17643,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2302,
+        "reasoningOutputTokens": 710
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

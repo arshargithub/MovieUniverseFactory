@@ -1,0 +1,70 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": "results/sikh574-cloth/c329-pattern/front.jpg",
+        "sha256": "f5b960202d643dea960814febcf17b9ffb9c253a2659debdf9134bcce364d48d"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c329-shamla574-dress/scene.blend",
+        "sha256": "61060343f34ad1abb3d5ae464cd8fba4781288537cf8df06377f8b0ad1765e73"
+      },
+      "reverse": {
+        "path": "results/sikh574-cloth/c329-pattern/reverse.jpg",
+        "sha256": "304ace03816c7b49868cf884472867c7eee08bb49b3d5cead406ebcf068f328f"
+      },
+      "seated_donor": {
+        "path": "results/sikh575-body/seated-pose-329.jpg",
+        "sha256": "c3232efd039ad2abf0689091d41ef622961978032a6e515e31961e73fa65004f"
+      },
+      "shoulder": {
+        "path": "results/sikh574-cloth/c329-pattern/shoulder.jpg",
+        "sha256": "39276a6ee34975568059a74705d33483b6d1f9908cb10682d3fc94f2b92ea4a8"
+      },
+      "wrap": {
+        "path": "results/sikh574-cloth/c329-pattern/wrap.jpg",
+        "sha256": "bdd7328543667084b7cae9f27e89114257401a9fa193fa3245a3f3cc03409160"
+      }
+    },
+    "version": "C329 fixed material wardrobe proof"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The material has the correct measured free width and the fall stays broad. In the matched front it still reads as one panel with a comparatively even lower edge. The photographed shamla has deep soft overlapping plies and free ends of different lengths."
+      ],
+      "observation": "The material has the correct measured free width and the fall stays broad. In the matched front it still reads as one panel with a comparatively even lower edge. The photographed shamla has deep soft overlapping plies and free ends of different lengths.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The donor shoulder and retained face read together more clearly than in C327. There is a skin-colored break at the right collar edge of the front image, the lapel ends short and the lower cloth stands clear of the chest."
+      ],
+      "observation": "The donor shoulder and retained face read together more clearly than in C327. There is a skin-colored break at the right collar edge of the front image, the lapel ends short and the lower cloth stands clear of the chest.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The rear view has a connected neck-to-shoulder silhouette, but a small dark zigzag breaks the lower collar line. The physical check finds one shirt polygon crossing the released cloth, and its largest yarn elongation reaches 31 percent."
+      ],
+      "observation": "The rear view has a connected neck-to-shoulder silhouette, but a small dark zigzag breaks the lower collar line. The physical check finds one shirt polygon crossing the released cloth, and its largest yarn elongation reaches 31 percent.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The front view and reverse view both preserve the exposed brow, eyes, crown, beard and source side. Shoulder construction no longer projects over the face. Native head positions match the retained head.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 329,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}
