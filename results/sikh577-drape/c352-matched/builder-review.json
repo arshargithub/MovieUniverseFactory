@@ -1,0 +1,78 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c352-drape577-covered/frame.png",
+        "sha256": "f294b5d7d05c6bde396e9e678c18753ef25ef28b6bb840f64c7889c26fa1b58d"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c352-matched/film-cameras.png",
+        "sha256": "daffb603248ab3ec32fec2b81471d7aa5bcb00a78d0382000bf44191812827bc"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c352-drape577-front/frame.png",
+        "sha256": "fd6324bdb3751a6b0b78559f615daba46e48436855f37db21010141e0fa6fec9"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c352-drape577-left/frame.png",
+        "sha256": "e6590f4a53a0fa755b025cdcf8afef489dd9604e7575833b2316b260f21692cd"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c352-drape577-high-rear/frame.png",
+        "sha256": "9cc44546f92822fd40de54ac310c3b8e7f61c1e7bf203871e6b2adaf6b44243f"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c352-drape577-dress/scene.blend",
+        "sha256": "10a94a2aa0670ab7c9f7849bcb967ac073d49dc6af50f1ff9da7f424f8a38913"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c352-drape577-rear/frame.png",
+        "sha256": "0e1b4de3028fc5689c0c919dee729458ecd6e5a74809adf9f0cdb0046737fcb0"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c352-drape577-right/frame.png",
+        "sha256": "b58bfd63d2566dc8054dd433e0c0f4f294433aa754f91b52ae1b5878ee59c271"
+      }
+    },
+    "version": "C352 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "A continuous garment now spans the shoulders and the rugged coat has a visibly diagonal cut and chest hardware. The closure is separated by a black slot rather than the overlapping folded fabric in the reference."
+      ],
+      "observation": "A continuous garment now spans the shoulders and the rugged coat has a visibly diagonal cut and chest hardware. The closure is separated by a black slot rather than the overlapping folded fabric in the reference.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The bar pose and sleeves read clearly in the original shot. In the illuminated approach the opening extends below the buckle as a hole. The nearly smooth shoulder and chest also need the load-bearing folds that give the painting its shape."
+      ],
+      "observation": "The bar pose and sleeves read clearly in the original shot. In the illuminated approach the opening extends below the buckle as a hole. The nearly smooth shoulder and chest also need the load-bearing folds that give the painting its shape.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The far-ear, rear and source seated views show the arm rotating into the chest and staying attached to the same garment. The cuff and shoulder retain volume without the disconnected sleeve and deep hole of C349.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The neck is enclosed at the old witness pixels but a short skin-coloured tab appears lower than the skin-to-coat seam in the rear. The face and turban remain separate from the sleeve at the far ear."
+      ],
+      "observation": "The neck is enclosed at the old witness pixels but a short skin-coloured tab appears lower than the skin-to-coat seam in the rear. The face and turban remain separate from the sleeve at the far ear.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 352,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

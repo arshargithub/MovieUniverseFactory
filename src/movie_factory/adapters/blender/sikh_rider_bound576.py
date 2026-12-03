@@ -4,7 +4,7 @@ from collections import Counter,defaultdict
 import numpy as np
 
 
-def finish(bpy,rig,body,xyz,points,faces,refs,skinmesh,textile,root):
+def finish(bpy,rig,body,xyz,points,faces,refs,skinmesh,textile,root,posed=False):
     from mathutils import Vector
     from mathutils.bvhtree import BVHTree
     import json
@@ -25,6 +25,20 @@ def finish(bpy,rig,body,xyz,points,faces,refs,skinmesh,textile,root):
             row[k]=row.get(k,0)+g.weight
         donor[i]=row
     weights=[blend((donor[int(i)],max(t,0)) for i,t in zip(ids,w)) for ids,w in refs]
+    if posed:
+        # The donor's nearest-body binding brings arm twist into the trapezius.
+        # Grade rotation out of the shoulder cap before it reaches the neck.
+        for i,(x,y,z) in enumerate(points):
+            if z<1.38 or abs(x)>.31:continue
+            t=float(np.clip((abs(x)-.106)/.167,0,1))
+            t=t*t*(3-2*t)
+            shoulder='shoulder01.'+('L' if x>0 else 'R')
+            row=weights[i].copy()
+            mobile=[k for k in row if k.startswith(('upperarm','lowerarm','wrist'))]
+            hold=sum(row[key] for key in mobile)*(1-t)
+            for key in mobile:row[key]*=t
+            row[shoulder]=row.get(shoulder,0)+hold
+            weights[i]=row
     basefaces=json.loads((root/'results/sikh575-body/body-faces.json').read_text())
     head=BVHTree.FromPolygons(xyz.tolist(),[f for f in basefaces if all(abs(xyz[i,0])<.27 and 1.47<xyz[i,2]<1.72 for i in f)])
     edges=Counter(tuple(sorted((f[i-1],v))) for f in faces for i,v in enumerate(f))
@@ -34,6 +48,7 @@ def finish(bpy,rig,body,xyz,points,faces,refs,skinmesh,textile,root):
     # Follow and stitch the actual donor neckline. This closes its deep V down
     # to a cut opening at the base of the neck. The boundary shares vertices.
     remaining=set(graph)
+    neckline=[]
     while remaining:
         start=next(iter(remaining));loop=[start];previous=-1;cur=start
         for _ in range(len(graph)):
@@ -44,6 +59,9 @@ def finish(bpy,rig,body,xyz,points,faces,refs,skinmesh,textile,root):
             loop.append(nxt);previous,cur=cur,nxt
         remaining.difference_update(loop)
         if len(loop)!=56:continue
+        if posed:
+            neckline=loop
+            continue
         # Equal arc order prevents a crease when both sides of the front V
         # point in the same radial direction.
         a=np.unwrap([math.atan2(points[i][0],-(points[i][1]+.006)) for i in loop])
@@ -75,6 +93,9 @@ def finish(bpy,rig,body,xyz,points,faces,refs,skinmesh,textile,root):
         for a,b,c in triangles:
             x,y,z=mid(a,b),mid(b,c),mid(c,a)
             next_faces.extend(((a,x,z),(x,b,y),(z,y,c),(x,y,z)))
+        if posed:
+            # Keep the complete curved seam, including both subdivision levels.
+            neckline=[v for i,b in enumerate(neckline) for v in (b,mid(b,neckline[(i+1)%len(neckline)]))]
         triangles=next_faces
     p=np.array(points);tri=np.array(triangles)
     def normals(pts):
@@ -92,6 +113,26 @@ def finish(bpy,rig,body,xyz,points,faces,refs,skinmesh,textile,root):
     elbow=np.exp(-((ax-.396)/.074)**2-((z-1.30)/.13)**2)
     chest=(np.clip((.255-ax)/.07,0,1)*np.clip((1.61-z)/.12,0,1))
     fold=.007*chest*np.cos(45*x+9*z)*np.sin(13*z+7*y)+.005*elbow*np.sin(95*z+36*x+15*y)
+    if posed:
+        # A folded shoulder is continuous with the sleeve. Work the shallow
+        # creases into the cloth itself and diminish them into the chest.
+        sleeve_fold=np.exp(-((ax-.255)/.12)**2-((z-1.49)/.095)**2)
+        crest=(z+.42*ax-1.555)
+        fold+=sleeve_fold*(.007*np.exp(-(crest/.015)**2)-.006*np.exp(-((crest-.022)/.012)**2))
+        # Lower armhole / crossed torso folds give the coat some breadth at
+        # the sleeve head and softer vertical breaks at its front and waist.
+        front=np.clip((-y-.035)/.055,0,1);zone=np.clip((.255-ax)/.06,0,1)*front
+        inner=x-(-.118+.55*(z-1.17))
+        fold+=zone*(.012*np.cos(53*x-20*z+4*np.sin(4*z))+.006*np.cos(81*x+29*z))*np.clip((1.61-z)/.08,0,1)
+        fold+=zone*(.007*np.exp(-((inner-.004)/.017)**2)+.009*np.sin(46*x-19*z)*np.exp(-((z-1.27)/.21)**2))
+        p[:,0]+=.016*np.sign(x)*np.exp(-((ax-.213)/.095)**2-((z-1.48)/.13)**2)
+    if posed:
+        # Cut a generously crossed neck and lapel into the same sheet. Across
+        # the chest it changes direction toward the opposite hip.
+        front=np.clip((-y+.005)/.06,0,1)*np.exp(-(x/.17)**4)
+        mid=np.interp(z,[1.05,1.26,1.36,1.48,1.56,1.64],[-.11,-.11,-.085,-.045,0,0])
+        widen=np.exp(-((z-1.47)/.12)**2)
+        p[:,0]+=front*(mid+.024*np.tanh(x/.016)*widen)
     p+=n*(fold+.007*shoulder)[:,None];n=normals(p);x,y,z=p.T
     def mat(label,rgb,leather=False):return textile(bpy,'Rider | '+label,rgb,leather)
     cloth=mat('washed tobacco canvas',(.093,.062,.040))
@@ -136,6 +177,20 @@ def finish(bpy,rig,body,xyz,points,faces,refs,skinmesh,textile,root):
     inner=x-(-.116+.53*(z-1.18))
     fore=(-y+.012)
     overlap=within(inner,.213-x,fore,z-.985,1.64-z)
+    if posed:
+        # Construct the outer wrap and shoulder fold on the continuous coat.
+        # Independent patches of shell over the clavicle separate at the far ear.
+        cloth_ids=[cloth,lapel,lining]
+        for material in cloth_ids[1:]:coat.data.materials.append(material)
+        for poly,triangle in zip(coat.data.polygons,tri):
+            sx,sy,sz=p[triangle].mean(axis=0)
+            distance=sx-(-.118+.55*(sz-1.17))
+            if sy<-.012 and .965<sz<1.62:
+                if -.115<distance<.003:poly.material_index=1
+                if .003<distance<.009:poly.material_index=2
+        coat['neck_indices']=neckline
+        if len(neckline)!=224:raise ValueError('DRAPE577_NECK')
+        return dict(source='Elvaerwyn male boho top 1',vertices=len(p),faces=len(tri),neck='continuous collar sewn in posed space',sling='constant width separate leather')
     overlay('crossed outer front',overlap,.0045+.004*np.exp(-(inner/.013)**2),cloth)
     facing=within(inner,.058-inner,fore,z-.985,1.64-z)
     overlay('soft diagonal facing',facing,.009+.005*np.exp(-((inner-.014)/.009)**2),lapel)

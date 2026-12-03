@@ -1,0 +1,78 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c349-drape577-covered/frame.png",
+        "sha256": "f0bc14c6334424ddd18f90841ffbfb4529b1c4bcfadba46b4337d2f8cd44bf59"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c349-matched/film-cameras.png",
+        "sha256": "389700a8c181ccebbefcec86d2e07befe0779566f56aeded682774c9a5722da7"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c349-drape577-front/frame.png",
+        "sha256": "bafacec87d5f379a68cd0d5e26aca08bd77d8ded56524009e5a689d06145e44b"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c349-drape577-left/frame.png",
+        "sha256": "be29b9888cb7e1b69f52011fc39c5c3f9958fab09ec4103a04a97d8ac4b0fd6e"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c349-drape577-high-rear/frame.png",
+        "sha256": "7aaffbfcd54b2c43e198fa7f623e303be3055047709c6996d772b5d7995cc712"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c349-drape577-dress/scene.blend",
+        "sha256": "50b10ac28f09037d6619c71313f99e9951a259531a3175ef6b309f01608acf9d"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c349-drape577-rear/frame.png",
+        "sha256": "92ca6bf6e4f983b9fee1e61e404020bb4994ed12ddcd6f144d3ed49c0586b350"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c349-drape577-right/frame.png",
+        "sha256": "835750b0082e85eece5d5c8c79616220d623d8c79e127eccf2e25a462f534203"
+      }
+    },
+    "version": "C349 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "In the close approach the strap buckle and dark loops now sit on the chest, separately from the fabric. The discontinuities in the donor front under both arms and its narrow dark insert are clearly different from the broad open-front robe."
+      ],
+      "observation": "In the close approach the strap buckle and dark loops now sit on the chest, separately from the fabric. The discontinuities in the donor front under both arms and its narrow dark insert are clearly different from the broad open-front robe.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The source riding view has the intended broad outline and bar pose. The closer front reveals a stiff jagged lapel edge separating from the base near the chest. Independent layers are deforming differently."
+      ],
+      "observation": "The source riding view has the intended broad outline and bar pose. The closer front reveals a stiff jagged lapel edge separating from the base near the chest. Independent layers are deforming differently.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Rear at the ear shows a more continuous sleeve silhouette toward the elbow, but there is still an inward pit in the top of the raised shoulder and the belt spans that pit."
+      ],
+      "observation": "Rear at the ear shows a more continuous sleeve silhouette toward the elbow, but there is still an inward pit in the top of the raised shoulder and the belt spans that pit.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Both previous nape witnesses again hit garment. In the source and reverse views the collar encloses the neck without the exposed sliver from C348.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 349,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

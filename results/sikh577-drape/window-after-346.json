@@ -1,0 +1,18 @@
+{
+  "hypothesis": "The collar must enclose the body at the nape while the band loads the shoulder without sinking or arching away. Match the actual references as well as the ray controls.",
+  "coverage": [
+    "mounted actual cameras",
+    "both sleeve states",
+    "neck and shoulder contact",
+    "retained actor identity"
+  ],
+  "target": "cloth surface and free-end connection",
+  "protected": [
+    "face_and_groom",
+    "forehead_seating",
+    "fixed_wearing_poses"
+  ],
+  "falsifier": "Any open rear neck, shoulder shell, folded or interpenetrating leather, or lost film reach blocks clearance.",
+  "responds_to": "drape577-judge-346",
+  "discriminating_test": "The same cut width should meet the posed garment on both sides at the bars, intermediate reach and ear."
+}

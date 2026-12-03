@@ -87,5 +87,63 @@
         }
       ]
     }
+  },
+  "drape577": {
+    "task": "sikh552-rider-face-turban",
+    "method": "pose-fitted-collar-and-cut-leather",
+    "after": "jacket576-judge-339",
+    "director": {
+      "path": "results/sikh577-drape/director.txt",
+      "sha256": "8addf3490c31fc2f2d17bae7a03b889021a86e0ce5abb95f1bb836a0f488f3a6"
+    },
+    "disposition": {
+      "path": "results/sikh577-drape/prior-stop.json",
+      "sha256": "acfcaf28fa5cae8c1a034bb304544f5261b65654bcc224c08337a6b843ee61a7"
+    },
+    "baseline": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c307-meridians568-dress/scene.blend",
+      "sha256": "5345d4ff2a6293568e91991b6099840a7097349afb10ca45b89163e378b69ad4"
+    },
+    "target": "cloth surface and free-end connection",
+    "limit": 5,
+    "total_limit": 12,
+    "recipe": {
+      "edits": [
+        {
+          "kind": "sikh_rider_surface_loft",
+          "target": "Sikh rider head",
+          "phase": "posed_shoulder_and_independent_leather"
+        }
+      ]
+    }
+  },
+  "sewn577": {
+    "task": "sikh552-rider-face-turban",
+    "method": "continuous-pattern-to-motorcycle-poses",
+    "after": "drape577-judge-351",
+    "director": {
+      "path": "results/sikh577-drape/director.txt",
+      "sha256": "8addf3490c31fc2f2d17bae7a03b889021a86e0ce5abb95f1bb836a0f488f3a6"
+    },
+    "disposition": {
+      "path": "results/sikh577-drape/retire-351.json",
+      "sha256": "9b1d61d5c1bbdafe04cb29c5629330349ac7fa2e3737202c1682ac0d447c82a3"
+    },
+    "baseline": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c307-meridians568-dress/scene.blend",
+      "sha256": "5345d4ff2a6293568e91991b6099840a7097349afb10ca45b89163e378b69ad4"
+    },
+    "target": "cloth surface and free-end connection",
+    "limit": 5,
+    "total_limit": 15,
+    "recipe": {
+      "edits": [
+        {
+          "kind": "sikh_rider_surface_loft",
+          "target": "Sikh rider head",
+          "phase": "pattern_cut_riding_coat"
+        }
+      ]
+    }
   }
 }

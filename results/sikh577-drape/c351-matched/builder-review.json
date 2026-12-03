@@ -1,0 +1,80 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c351-drape577-covered/frame.png",
+        "sha256": "4a54ec2ce5b5fcde1e174366cc1fce6a92278082ffc8051046ab99cceeec4e18"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c351-matched/film-cameras.png",
+        "sha256": "69dccf29a1cf8fb696ce6c2835f524523024b4ec64de833245c59d0ecdffdf7a"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c351-drape577-front/frame.png",
+        "sha256": "6223a606399c1d82b8bac873d596b46d0799d00b59b70acc0ef16ecdbd32c0b0"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c351-drape577-left/frame.png",
+        "sha256": "f76b0c17f59b0bf821142f74856f8967255276a4b22fa8af7666c0f541be9197"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c351-drape577-high-rear/frame.png",
+        "sha256": "202c2ccbbb54f44ddd9e515beb715543485b11089c955c97fea8d32d87750e9a"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c351-drape577-dress/scene.blend",
+        "sha256": "832d815497d2cd183e167e913f85b8efe6b6606948532df12e745578b37b5dbb"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c351-drape577-rear/frame.png",
+        "sha256": "baad3738789e27433e3f3135e282486bf6d2e8c494ed7942f1f381f9184554db"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c351-drape577-right/frame.png",
+        "sha256": "e1c059fcee397f22b933fe84d58a6aa420f2ef4a017618f2b4c6deb6968aa14f"
+      }
+    },
+    "version": "C351 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The camera retains the intended broad seated form and diagonal leather. The front still contains a tall, detached-looking cloth tongue and visible bare patches where the illustration shows a wrapped jacket."
+      ],
+      "observation": "The camera retains the intended broad seated form and diagonal leather. The front still contains a tall, detached-looking cloth tongue and visible bare patches where the illustration shows a wrapped jacket.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "At the bars a skin island lies in the chest above and beside the buckle. The inner-facing material also crosses the leather and the upper wrap does not form the broad folded V of the artwork."
+      ],
+      "observation": "At the bars a skin island lies in the chest above and beside the buckle. The inner-facing material also crosses the leather and the upper wrap does not form the broad folded V of the artwork.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The solved donor garment reduces excessive stretch at the ear, but the rear shows exposed skin crossing the shoulder and back and exposed cuff/shoulder junctions. The reduced stretch cannot qualify these pixels."
+      ],
+      "observation": "The solved donor garment reduces excessive stretch at the ear, but the rear shows exposed skin crossing the shoulder and back and exposed cuff/shoulder junctions. The reduced stretch cannot qualify these pixels.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The original two skin leaks at the nape are covered, but the new chest insert emerges well outside the neck opening, including a large area over the back. The costume fails its adjacent-region guard."
+      ],
+      "observation": "The original two skin leaks at the nape are covered, but the new chest insert emerges well outside the neck opening, including a large area over the back. The costume fails its adjacent-region guard.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 351,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

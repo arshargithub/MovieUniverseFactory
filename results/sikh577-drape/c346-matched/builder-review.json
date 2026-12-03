@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c346-drape577-covered/frame.png",
+        "sha256": "2eea51b47aca967f26bc97028dfadc788a44a4a3480c8d236da73e14d320d1ed"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c346-matched/film-cameras.png",
+        "sha256": "adfa6ead13e6283681d1a5c3ef9da928fa67a4cf6e6e2acb9f0dc232418cba5f"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c346-drape577-front/frame.png",
+        "sha256": "3e5d5f1d3fa6ff419ae4a1250b8a395e199e1d659a0ffbd9ae7efeb1e1b3b2ad"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c346-drape577-left/frame.png",
+        "sha256": "9c319f15815424266af704c059f31cd51a5975d01fa7046add6d27e78f82d01b"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c346-drape577-high-rear/frame.png",
+        "sha256": "05483ae5f1ac306fe2faf4387b2b5bf337e76013b17e0248c6ce10aeaab29990"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c346-drape577-dress/scene.blend",
+        "sha256": "c670b0fbc26a173a9d344760e34dc8a47db4e1df6d6ad108f22e04c3c0e737fa"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c346-drape577-rear/frame.png",
+        "sha256": "d7e22d1fd458ccf9d8fc42fac9e0a1ba6260d3d5443d0e77a11b13b4f45d7922"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c346-drape577-right/frame.png",
+        "sha256": "60efb5821884a551865cc3d192df6e2e00ab4e162d79ffa43a9202aa3c640b66"
+      }
+    },
+    "version": "C346 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The neck is enclosed and the front leather hardware reads in the approach close. The reverse reach exposes a deep dark cleft as leather bridges the shoulder. The reference has a supported strap lying against the fabric."
+      ],
+      "observation": "The neck is enclosed and the front leather hardware reads in the approach close. The reverse reach exposes a deep dark cleft as leather bridges the shoulder. The reference has a supported strap lying against the fabric.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "In the source riding camera and illuminated approach close, the actor wears a distinct diagonal leather band over a dark folded front and both sleeves reach the bars.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The shoulder roll in the rear of the far-ear reach opens a dark notch beside the strip. Its fit during the arm raise still needs a visible correction."
+      ],
+      "observation": "The shoulder roll in the rear of the far-ear reach opens a dark notch beside the strip. Its fit during the arm raise still needs a visible correction.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The matched nape ray witnesses now encounter garment before skin. The rear and far-ear images retain a continuous collar around the neck and the protected face and head remain recognizable in the approach.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 346,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

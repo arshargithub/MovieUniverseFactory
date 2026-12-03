@@ -1,0 +1,80 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c348-drape577-covered/frame.png",
+        "sha256": "75069ee032fe034fba66db4de51a50f2dc01a3143ff50224362cf0e409ba006d"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c348-matched/film-cameras.png",
+        "sha256": "c0446b18fa94391083cca4075ff660f9a694e7ec5b35ae7def0c6c862f119f3f"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c348-drape577-front/frame.png",
+        "sha256": "3ee89275d4cfd0e0178b807e47039efc8842db9e8c3223108d5bcb2d087f2830"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c348-drape577-left/frame.png",
+        "sha256": "efba4242e9d1c074477fdcbc7de75b50048fe137d9f95b00eebdd761f619d164"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c348-drape577-high-rear/frame.png",
+        "sha256": "7b3e2ef9f76cfc7a645f20116958da30a2f3ee63433d87862afdbf86a0141796"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c348-drape577-dress/scene.blend",
+        "sha256": "6e65270f2882570e851e22d0c36b45f562314ee2a1de480c2528f2daaba73348"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c348-drape577-rear/frame.png",
+        "sha256": "1f967a247add69c34cf7f33e69bec3a52bcf99b71121361a8bdc50fd8bfad959"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c348-drape577-right/frame.png",
+        "sha256": "ce2f7b2ec5be70633e2584cba03947506febfcfb0e3bac0cb3eaf891e8812b6c"
+      }
+    },
+    "version": "C348 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The bias facing now crosses the front. Its finish and the leather details are less substantial than the painted design, and the cut breaks into small fragments at the edge of the chest."
+      ],
+      "observation": "The bias facing now crosses the front. Its finish and the leather details are less substantial than the painted design, and the cut breaks into small fragments at the edge of the chest.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The source approach establishes the seated pose but the inspection close exposes a flat central insert and interrupted front edge. The leather fittings cluster at the bottom of the visible chest."
+      ],
+      "observation": "The source approach establishes the seated pose but the inspection close exposes a flat central insert and interrupted front edge. The leather fittings cluster at the bottom of the visible chest.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "In the rear ear-reaching view the sleeve still caves inward at the raised shoulder. Shifting the leather toward the neck exposes more of that cavity."
+      ],
+      "observation": "In the rear ear-reaching view the sleeve still caves inward at the raised shoulder. Shifting the leather toward the neck exposes more of that cavity.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Lowering the entire neckline again exposed a sliver of the fitted head below the rear collar. One of two nape witnesses now hits skin. Restore the earlier posterior seam while opening only the front."
+      ],
+      "observation": "Lowering the entire neckline again exposed a sliver of the fitted head below the rear collar. One of two nape witnesses now hits skin. Restore the earlier posterior seam while opening only the front.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 348,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

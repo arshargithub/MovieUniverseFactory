@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c343-drape577-front/frame.png",
+        "sha256": "cced88ac93bb327a254e2f206db65a1843fe6ccf1f185e9f19196def38bb5014"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c343-drape577-left/frame.png",
+        "sha256": "877fbff8cd3c2285d50563c85c3ad0b32893c232a59a5e40201806297d4fdfc5"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c343-drape577-high-rear/frame.png",
+        "sha256": "436ae34fb7f463238abdf9902aa65aa5401c0993fff887f8bbbf98904beb1a45"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c343-drape577-dress/scene.blend",
+        "sha256": "a78f65af78d7d573b4cfae8245ad8f98df0de3cdc20c56f026767e9dce86b3c2"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c343-drape577-rear/frame.png",
+        "sha256": "bd4d0ce49d3df7fd707f1b7971a7e4665ae2f2477bd79d392012e938ae3f74ee"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c343-drape577-right/frame.png",
+        "sha256": "2ab6ca115134c8b8df8d4780c2f7c52f66a242020185dcfb0c01077133c3c134"
+      }
+    },
+    "version": "C343 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The rear leather now has a continuous diagonal with a cleaner edge, but it sinks into the shoulder near the crest, its terminal contact uncertain. The front has less visual separation between fabric and belt than the illustrated source."
+      ],
+      "observation": "The rear leather now has a continuous diagonal with a cleaner edge, but it sinks into the shoulder near the crest, its terminal contact uncertain. The front has less visual separation between fabric and belt than the illustrated source.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The film approach and opposite inspection retain the rider's breadth and the crossing of two fabrics at the front.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "At mid reach and the tuck, the cloth follows the bend of the right arm without the old shell separating from the upper sleeve. The other hand stays at the grip.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "A triangular wedge of skin is exposed beneath the rear collar even though the measured upper neckline encloses the fitted head. This requires object-level intersection evidence."
+      ],
+      "observation": "A triangular wedge of skin is exposed beneath the rear collar even though the measured upper neckline encloses the fitted head. This requires object-level intersection evidence.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 343,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

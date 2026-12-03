@@ -34,7 +34,7 @@ def textile(bpy, name, color, leather=False):
     return mat
 
 
-def build(out,root,parent,control,h):
+def build(out,root,parent,control,h,posed_fitting=None):
     import bpy
     from mathutils import Vector,Matrix,Quaternion
     from mathutils.kdtree import KDTree
@@ -105,8 +105,11 @@ def build(out,root,parent,control,h):
     ids=sorted({i for face in original for i in face if .77<xyz[i,2]<1.65})
     spec=importlib.util.spec_from_file_location('shirt576',Path(__file__).with_name('sikh_rider_shirt576.py'))
     shirt=importlib.util.module_from_spec(spec);spec.loader.exec_module(shirt)
-    inset,_=subset('Riding jacket | woven chest inset',xyz+.003*normal,(span<.248)&(z>1.04)&(z<1.65),textile(bpy,'Rider | dyed linen beneath the opening',(.105,.073,.045)))
-    shirt_proof=shirt.fit(bpy,root,rig,body,xyz,skinmesh,textile,h.checked)
+    if not posed_fitting:
+        inset,_=subset('Riding jacket | woven chest inset',xyz+.003*normal,(span<.248)&(z>1.04)&(z<1.65),textile(bpy,'Rider | dyed linen beneath the opening',(.105,.073,.045)))
+    shirt_proof=shirt.fit(bpy,root,rig,body,xyz,skinmesh,textile,h.checked,posed=bool(posed_fitting))
+    if posed_fitting:
+        subset('Rider | skin behind open collar',xyz,(z>1.42)&(z<1.605)&(span<.13),skin)
     subset('Rider | hands',xyz,arm&(from_wrist>-.025),skin)
     subset('Rider | seated trousers',xyz+.009*normal,(z<.92)&(z>.07),denim)
     boot=textile(bpy,'Rider | boot leather',(.047,.024,.014),True)
@@ -192,6 +195,11 @@ def build(out,root,parent,control,h):
     for side in ('L','R'):on_bar(side,13)
     keypose();pose_witness['13']=frozen()
     studio.frame_set(208);on_bar('L',208)
+    if posed_fitting:
+        # The scapula travels around the rib cage as the right hand crosses
+        # to the far ear. Solve the same fingertip target from that shoulder.
+        sh=bones['upperarm01.R'].head.copy()
+        aim('shoulder01.R','upperarm01.R',sh+Vector((.022,-.084,.024)))
     crown=bpy.data.objects['Pagg | continuous wrapped cloth and tucked end']
     key=crown.data.shape_keys.key_blocks['Cover tucked above left ear']
     corner=max([v.co.copy() for v in list(key.data)[-11:]],key=lambda v:v.z)
@@ -217,6 +225,12 @@ def build(out,root,parent,control,h):
     for i,v in enumerate(((-.25,.33,.82),(-.51,.14,.76),(-.72,-.04,.47)),1):direct(f'finger1-{i}.R',v)
     keypose();pose_witness['208']=frozen()
     studio['jacket576_poses']=json.dumps(pose_witness)
+    if posed_fitting:
+        detail=posed_fitting(bpy,studio,rig,head,textile)
+        studio.frame_set(208)
+        for k,matrix in pose_witness['208'].items():
+            bones[k].matrix_basis=Matrix(matrix)
+        bpy.context.view_layer.update()
     error=(bones['finger2-3.R'].tail-target).length
     if error>.006:raise ValueError('JACKET576_EAR_TARGET '+str(error))
     studio['jacket576']=True;studio['jacket576_aspect']=aspect
@@ -241,18 +255,19 @@ def capture(out,scene,q,report,control,root,snapshot):
     import bpy
     from mathutils import Vector
     from mathutils import Matrix
-    frame,label=VIEWS[q['frame']];scene.frame_set(frame)
+    frame,label=VIEWS.get(q['frame'],(13,'front wardrobe study') if q['frame']==319 else (111,'crossing midpoint'));scene.frame_set(frame)
     rig=bpy.data.objects['Sikh265 coherent MPFB male.rig'];rig.hide_set(False)
     poses=json.loads(scene['jacket576_poses'])
-    for k,m in poses[str(frame)].items():rig.pose.bones[k].matrix_basis=Matrix(m)
+    for k,m in poses.get(str(frame),{}).items():rig.pose.bones[k].matrix_basis=Matrix(m)
     bpy.context.view_layer.update()
-    camera=bpy.data.objects['Retained film camera '+str(frame)]
+    camera=bpy.data.objects['Retained film camera '+str(frame if frame in (13,208) else 208)]
     for o in scene.objects:
-        if o.name.startswith('Bike fit '):o.hide_render=not o.name.startswith(f'Bike fit {frame} |')
-    if q['frame'] in (312,315):
+        if o.name.startswith('Bike fit '):o.hide_render=not o.name.startswith(f'Bike fit {13 if frame==13 else 208} |')
+    if q['frame'] in (312,315,319,324):
         camera=bpy.data.objects.new('Wardrobe inspection',bpy.data.cameras.new('Wardrobe inspection'))
         scene.collection.objects.link(camera)
-        camera.location=(1.64,-.98,1.73) if q['frame']==312 else (-1.04,1.14,1.79)
+        camera.location=(1.64,-.98,1.73) if q['frame'] in (312,324) else (-1.04,1.14,1.79)
+        if q['frame']==319:camera.location=(-.86,-1.60,1.65)
         camera.rotation_euler=(Vector((0,.12,1.39))-camera.location).to_track_quat('-Z','Y').to_euler()
         camera.data.lens=58
     crown=bpy.data.objects['Pagg | continuous wrapped cloth and tucked end']
@@ -277,5 +292,10 @@ def capture(out,scene,q,report,control,root,snapshot):
         im.scale(768,768);im.pixels.foreach_set(canvas.ravel());im.filepath_raw=str(out/'frame.png');im.save();bpy.data.images.remove(im)
     import hashlib
     frames=dict(frames=[dict(frame=q['frame'],source_frame=frame,view=q['view'],engine='CYCLES',samples=q['samples'],camera_matrix=[list(r) for r in camera.matrix_world],sha256=hashlib.sha256((out/'frame.png').read_bytes()).hexdigest(),purpose=label)])
+    if scene.get('drape577') and q['frame']==315:
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('drape577',Path(__file__).with_name('sikh_rider_drape577.py'))
+        helper=importlib.util.module_from_spec(spec);spec.loader.exec_module(helper)
+        frames['contact_pixels']=helper.identify_contact(scene,camera)
     for n,v in [('frames',frames),('snapshot',snapshot),('dependencies',control.dependencies(bpy,root)),('script-diagnostics',control.script_diagnostics(bpy))]:report(out,n+'.json',v)
     return ['frame.png','snapshot.json','dependencies.json','script-diagnostics.json','frames.json']

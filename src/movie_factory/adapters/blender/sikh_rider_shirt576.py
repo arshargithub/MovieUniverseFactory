@@ -4,7 +4,7 @@ import math
 import numpy as np
 
 
-def fit(bpy,root,rig,body,xyz,skinmesh,textile,check):
+def fit(bpy,root,rig,body,xyz,skinmesh,textile,check,posed=False):
     from mathutils import Vector,geometry
     from mathutils.bvhtree import BVHTree
     from mathutils.kdtree import KDTree
@@ -41,8 +41,8 @@ def fit(bpy,root,rig,body,xyz,skinmesh,textile,check):
         rr=np.linalg.norm(v,axis=1)
         vol=np.exp(-((dist-.115)/.14)**2)*(.019+.007*np.cos(35*dist+21*v[:,2]))
         region=(rr>.022)&(rr<.13)&(dist>-.05)&(dist<.25)
-        pts[region]+=v[region]/rr[region,None]*vol[region,None]
+        pts[region]+=v[region]/rr[region,None]*vol[region,None]*(.85 if posed else 1.)
     import importlib.util
     spec=importlib.util.spec_from_file_location('bound576',Path(__file__).with_name('sikh_rider_bound576.py'))
     bound=importlib.util.module_from_spec(spec);spec.loader.exec_module(bound)
-    return bound.finish(bpy,rig,body,xyz,pts,fac,refs,skinmesh,textile,root)
+    return bound.finish(bpy,rig,body,xyz,pts,fac,refs,skinmesh,textile,root,posed)

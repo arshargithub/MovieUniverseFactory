@@ -1,0 +1,232 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The overall seated silhouette, shoulders and head are visible at intended framing; the headlamp and bars obscure the lower chest, and shoulder interfaces are small."
+      },
+      {
+        "id": "left",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The cross-body reach and jacket silhouette are visible. The raised sleeve obscures the upper wrap, collar and part of the leather."
+      },
+      {
+        "id": "right",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The ear-side hand, raised cuff, near shoulder and sleeve are clearly exposed; the crossed arm conceals part of the collar and opposite shoulder."
+      },
+      {
+        "id": "rear",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The back shoulder interfaces, leather crossing and nape are clearly exposed. The chest wrap and facial clearance are hidden."
+      },
+      {
+        "id": "mid_reach",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The intermediate arm pose exposes the front collar, chest overlap, cuffs and near shoulder seam; the opposite shoulder and rear leather attachment remain hidden."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The intended views retain dark cloth and a diagonal brown band, but the complete upper garment differs from the design reference: the torso has a shallow, close-fitting overlap and high collar instead of the substantial layered wrap, while the shoulder caps read as separate raised panels. The rear view reveals open-looking shoulder edges beneath the leather.",
+        "reference_comparable": true,
+        "projection_limits": "The portrait governs garment proportions, layering and material identity, not photographic rendering. The motorcycle obscures part of the torso at intended framing; lower leather attachments are not established.",
+        "mismatches": [
+          {
+            "observation": "The visible chest and neck construction loses the reference's substantial overlapping layers and open wrapped neckline.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Raised shoulder-panel edges and the dark opening beneath the rear leather interrupt the continuous cloth silhouette required over the deltoids.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The visible leather is a largely featureless band compared with the reference's articulated, worn bandolier and fastening details.",
+            "severity": "optional",
+            "required_form": false
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The front establishes the approach silhouette, and mid_reach exposes the chest and shoulder construction. The near shoulder has an elevated cap edge rather than a continuous layered sleeve transition; rear inspection reveals separation along that shoulder construction. The jacket's high collar and shallow chest overlap also depart from the governing garment design.",
+        "reference_comparable": true,
+        "projection_limits": "The intended front framing supports silhouette comparison but cannot resolve small contact edges. The supplied gray body supports seated anatomy, not the ear-reach clothing interfaces.",
+        "mismatches": [
+          {
+            "observation": "The shoulder seam forms a raised panel lip, with an open dark separation visible from behind, so the approach garment is not demonstrated as coherent around the shoulder.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The visible upper torso lacks the reference's substantial cross-front layering at the intended framing.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The left and right views establish the cross-body arm placement and a bent sleeve reaching the ear. Rear inspection exposes a dark slit beneath the leather at the raised shoulder and a lifted edge at the other shoulder. The leather crosses the same unresolved shoulder junction. Mid_reach shows the sleeve and cap interface but does not clear these openings.",
+        "reference_comparable": true,
+        "projection_limits": "The current cut supports reach direction and framing. The gray donor does not supply a matching ear-reach pose, so exact underlying joint placement cannot be verified from it. Hidden strap attachments remain unverified.",
+        "mismatches": [
+          {
+            "observation": "The raised shoulder has an open-looking gap between the upper cloth panels beneath the leather, breaking the required sleeve-to-body continuity.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The opposite shoulder also presents a lifted, separated panel edge in the rear view, so both deltoid transitions are not coherent.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "FAIL",
+        "observation": "The visible brow and turban retain their silhouette, and the raised sleeve stays below the face. However, the rear collar turns into a pointed flap with a skin-colored triangular opening beneath it, separate from the normally exposed nape. That neck interface remains unresolved.",
+        "reference_comparable": true,
+        "projection_limits": "The reference supports head silhouette and collar layering. The face cloth and its future release are scoped exclusions. The raised arm obscures some front collar contact at the ear-side endpoint.",
+        "mismatches": [
+          {
+            "observation": "A pointed rear collar edge leaves a skin-colored triangular opening below the neck seam, interrupting the garment closure.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The supplied stills establish the intended seated reach, but visible shoulder separations, the rear neck opening and the reduced wrap construction prevent the wardrobe proof from clearing. The close and rear inspections expose defects that the intended framing alone conceals.",
+      "views": [
+        "front",
+        "left",
+        "right",
+        "rear",
+        "mid_reach"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "Leather over the rear shoulder",
+          "observation": "The broad band bridges the raised cloth junction; its seating and attachment across that opening cannot be established from the supplied views.",
+          "views": [
+            "rear",
+            "right"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a239db-5eb1-7e93-b063-8a01c654b9d5",
+    "turn_id": "01a239db-5f6f-7080-a93d-bd27c936631a",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 20687,
+        "inputTokens": 18059,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2628,
+        "reasoningOutputTokens": 1233
+      },
+      "last": {
+        "totalTokens": 20687,
+        "inputTokens": 18059,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2628,
+        "reasoningOutputTokens": 1233
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

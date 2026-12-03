@@ -1,0 +1,232 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Approach framing shows the jacket silhouette and head; the motorcycle obscures the lower wrap and the framing limits seam inspection."
+      },
+      {
+        "id": "left",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The crossed arm reaches the ear. It obscures the upper chest, leather and part of the collar."
+      },
+      {
+        "id": "right",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Close ear-side inspection exposes sleeve shape, shoulder layering and cuffs; the raised wrist conceals part of the ear and collar interface."
+      },
+      {
+        "id": "rear",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The nape, rear shoulder edges and leather route are visible. The face and front wrap are hidden."
+      },
+      {
+        "id": "mid_reach",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The intermediate pose exposes the ear-side shoulder, sleeve, front wrap and collar for inspection."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The candidate retains a dark cross-front garment, but its comparatively narrow torso and smooth sleeves do not preserve the reference's broad, full, rugged shoulder silhouette. The leather reads as a plain, uniform band rather than the substantial fitted bandolier in the design reference. Rear inspection also exposes lifted shoulder edges.",
+        "views": [
+          "front",
+          "left",
+          "right",
+          "rear",
+          "mid_reach"
+        ],
+        "reference_comparable": true,
+        "projection_limits": "The portrait governs wardrobe shape and layering, not photographic finish. The motorcycle and crossed arm obscure portions of the front garment at intended framing.",
+        "mismatches": [
+          {
+            "observation": "Shoulder and sleeve fullness, together with the front layering, fall short of the governing costume silhouette.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "Leather width, weight and visible fittings do not carry through from the reference; the rear route ends in an abrupt angular shoulder transition.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The approach view establishes the wrapped jacket, but its shoulder silhouette lacks the reference's fullness. The close intermediate view shows a sharply outlined shoulder panel, and the rear view reveals lifted edges rather than a consistently seated shoulder seam.",
+        "views": [
+          "front",
+          "mid_reach",
+          "rear"
+        ],
+        "reference_comparable": true,
+        "projection_limits": "The portrait supports comparison of shoulder proportions and garment layering. The gray donor supports seated body placement but supplies no matching crossed-arm reach reference.",
+        "mismatches": [
+          {
+            "observation": "The complete visible shoulder form differs from the broad layered design, while the revealing views expose raised panel edges and dark separations at the shoulder junctions.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The crossed arm visibly reaches the ear and its sleeve continues around the bent elbow. However, the rear raised shoulder has an open-looking dark slit beneath an angular flap beside the leather. The intermediate view does not resolve that shoulder construction.",
+        "views": [
+          "left",
+          "right",
+          "rear",
+          "mid_reach"
+        ],
+        "reference_comparable": true,
+        "projection_limits": "The supplied donor depicts a seated resting pose, so it cannot independently establish anatomical correctness at the reach. The candidate images do expose the garment separation directly.",
+        "mismatches": [
+          {
+            "observation": "The raised shoulder presents a lifted shell-like edge and dark opening at the leather junction, breaking the required continuous sleeve-to-body form.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "FAIL",
+        "observation": "The visible brow and turban retain coherent contours without an evident garment crease through the face. At the rear, however, a triangular skin-colored opening appears beneath the collar band, with an overlapping pointed edge interrupting the neck seam.",
+        "views": [
+          "front",
+          "left",
+          "right",
+          "rear",
+          "mid_reach"
+        ],
+        "reference_comparable": true,
+        "projection_limits": "The reference does not expose the rear collar. The candidate rear view directly reveals the neck-seam interruption; the raised hand limits ear-side contact inspection.",
+        "mismatches": [
+          {
+            "observation": "The rear collar exposes a triangular opening below its upper band and an angular overlapping edge instead of a coherent neck seam.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The supplied stills show the intended seated reach, but the complete wardrobe form departs from the reference and revealing views expose shoulder and neck-seam openings. The visible head contours remain coherent. Stationary controls, unfinished hand clasp, fitting light and future cloth release remain outside this review.",
+      "views": [
+        "front",
+        "left",
+        "right",
+        "rear",
+        "mid_reach"
+      ],
+      "unlisted_findings": []
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a239c7-049b-7aa1-b202-22c77aea81da",
+    "turn_id": "01a239c7-0510-7953-8337-ab8c49895701",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 20315,
+        "inputTokens": 18067,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2248,
+        "reasoningOutputTokens": 1034
+      },
+      "last": {
+        "totalTokens": 20315,
+        "inputTokens": 18067,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2248,
+        "reasoningOutputTokens": 1034
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

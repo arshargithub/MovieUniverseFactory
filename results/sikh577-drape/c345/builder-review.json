@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c345-drape577-covered/frame.png",
+        "sha256": "539dd07676f01215a5e960a9219d7d0c600ad7999d816444af9571fc24abd6df"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c345-drape577-front/frame.png",
+        "sha256": "9b6aa1ed008b8fd6855c4f96d3134cebb0ab6d765bf1184ad48d9c8b3a6a6164"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c345-drape577-left/frame.png",
+        "sha256": "0f1d7fa7f96cd309a69fb3763a2be9e781f816c1c3a20de993bf9ded09f9b8fc"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c345-drape577-high-rear/frame.png",
+        "sha256": "fdd26b7f487abef130109bb243a8ee31e09f6c84a37e527130f1f2812844b375"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c345-drape577-dress/scene.blend",
+        "sha256": "cc1e4d22285ed5729f19245132872b943992c1b38080f0a0f7fdb1d88c737cc8"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c345-drape577-rear/frame.png",
+        "sha256": "a795afc7494ed34ac06401ea71d0d7050bc899553caf1ef4bf2e9cda2b02fca7"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c345-drape577-right/frame.png",
+        "sha256": "54d95f1c1a1bce1d0429a590a9d8a67cf075dd467f13156621f6fc4483b08b65"
+      }
+    },
+    "version": "C345 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The close bars view now shows the band and its small fittings, but radial spikes and a broken lapel appear at the shoulder. The painting has a broad continuous wrap and fabric folds."
+      ],
+      "observation": "The close bars view now shows the band and its small fittings, but radial spikes and a broken lapel appear at the shoulder. The painting has a broad continuous wrap and fabric folds.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The two hands are at the bars and the crossover is visible in the closer shot. The collar and upper sleeve were torn by the collision modifier."
+      ],
+      "observation": "The two hands are at the bars and the crossover is visible in the closer shot. The collar and upper sleeve were torn by the collision modifier.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The arm reaches the tuck, but the exposed shoulder in the rear is pinched into multiple sharp spikes."
+      ],
+      "observation": "The arm reaches the tuck, but the exposed shoulder in the rear is pinched into multiple sharp spikes.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Both previously observed nape pixels still hit the head first. The attempt to push the body garment outside a collision surface also introduced severe adjacent deformation. Reject this modifier and retain C344 as the body control."
+      ],
+      "observation": "Both previously observed nape pixels still hit the head first. The attempt to push the body garment outside a collision surface also introduced severe adjacent deformation. Reject this modifier and retain C344 as the body control.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 345,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

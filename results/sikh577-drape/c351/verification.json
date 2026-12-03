@@ -1,0 +1,44 @@
+{
+  "cycle": 351,
+  "retained_head_rest_mesh": true,
+  "garment": {
+    "faces": 54752,
+    "neck": "continuous collar sewn in posed space",
+    "sling": "constant width separate leather",
+    "source": "Elvaerwyn male boho top 1",
+    "vertices": 27618
+  },
+  "source_frame_cameras": true,
+  "index_to_cloth_target_m": 9.920469747844454e-07,
+  "dependency_check": {
+    "bindings": {},
+    "scope": "Images, libraries, cache_files, clips, sounds, fonts, volumes; not arbitrary node paths or complete simulation-cache closure"
+  },
+  "images": {
+    "front": {
+      "source_frame": 13,
+      "sha256": "6223a606399c1d82b8bac873d596b46d0799d00b59b70acc0ef16ecdbd32c0b0"
+    },
+    "left": {
+      "source_frame": 208,
+      "sha256": "f76b0c17f59b0bf821142f74856f8967255276a4b22fa8af7666c0f541be9197"
+    },
+    "right": {
+      "source_frame": 208,
+      "sha256": "e1c059fcee397f22b933fe84d58a6aa420f2ef4a017618f2b4c6deb6968aa14f"
+    },
+    "rear": {
+      "source_frame": 208,
+      "sha256": "baad3738789e27433e3f3135e282486bf6d2e8c494ed7942f1f381f9184554db"
+    },
+    "high-rear": {
+      "source_frame": 111,
+      "sha256": "202c2ccbbb54f44ddd9e515beb715543485b11089c955c97fea8d32d87750e9a"
+    },
+    "covered": {
+      "source_frame": 13,
+      "sha256": "4a54ec2ce5b5fcde1e174366cc1fce6a92278082ffc8051046ab99cceeec4e18"
+    }
+  },
+  "limits": "Six stills, including a mid-reach sample. Wrist orientation, cloth contact and visible collar fit require image review. No continuous movement or production lighting is asserted."
+}

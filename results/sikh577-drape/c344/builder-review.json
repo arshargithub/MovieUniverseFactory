@@ -1,0 +1,70 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c344-drape577-front/frame.png",
+        "sha256": "d2ac19036171c90bea39f679818b0a0ef021893ec4a66efe4a752db2daee6670"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c344-drape577-left/frame.png",
+        "sha256": "87e29fcff7d3922bfa6a9732a5d060f3ae88f680aafba60c6870149aeb028408"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c344-drape577-high-rear/frame.png",
+        "sha256": "7fba5fb2b39c58b929b9c4582c0d562d3521740d462417ba8c037a41a8f77e80"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c344-drape577-dress/scene.blend",
+        "sha256": "265533a37b88ef4c13458286100c79ed3de4180af89fd97b58220c2f86f6a31c"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c344-drape577-rear/frame.png",
+        "sha256": "abf73c80ae2d5626a9e96c363909041aa01df18f1ae42eeb5be2f7cd840a37d0"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c344-drape577-right/frame.png",
+        "sha256": "644d2d5f024e53cd335d419d5224540673aabe59b4227e96700a45372a373346"
+      }
+    },
+    "version": "C344 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The band retains its diagonal from the back and the nearer camera reads a wrapped jacket, but the crest is still rough and the leather looks plain against the portrait's fitted loops."
+      ],
+      "observation": "The band retains its diagonal from the back and the nearer camera reads a wrapped jacket, but the crest is still rough and the leather looks plain against the portrait's fitted loops.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The actual riding view and mid-reach preserve the broad forward riding position and wrapped shoulders. The old detached caps are gone.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The two camera views show the ear reachable, but the reverse exposes an angular dark sliver at the raised deltoid where the leather meets a rounded sleeve."
+      ],
+      "observation": "The two camera views show the ear reachable, but the reverse exposes an angular dark sliver at the raised deltoid where the leather meets a rounded sleeve.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The skin triangle beneath the collar persists. Rays through the reverse view at (346,360) and (331,361) hit the fitted head in front of the one-piece coat, not a missing bandolier or a turban artifact."
+      ],
+      "observation": "The skin triangle beneath the collar persists. Rays through the reverse view at (346,360) and (331,361) hit the fitted head in front of the one-piece coat, not a missing bandolier or a turban artifact.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 344,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}
