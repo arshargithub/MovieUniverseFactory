@@ -1,0 +1,36 @@
+{
+  "cycle": 339,
+  "retained_head_rest_mesh": true,
+  "garment": {
+    "faces": 65504,
+    "neck": "joined to the original 56-vertex neckline",
+    "sling": "leather and hardware clipped from shared garment skin",
+    "source": "Elvaerwyn male boho top 1",
+    "vertices": 32994
+  },
+  "source_frame_cameras": true,
+  "index_to_cloth_target_m": 1.1475103565356902e-06,
+  "dependency_check": {
+    "bindings": {},
+    "scope": "Images, libraries, cache_files, clips, sounds, fonts, volumes; not arbitrary node paths or complete simulation-cache closure"
+  },
+  "images": {
+    "front": {
+      "source_frame": 13,
+      "sha256": "a68045028dc931e2b2c6dd50895e364b4fc952e742e35ef165b5e8dd3920b4b9"
+    },
+    "left": {
+      "source_frame": 208,
+      "sha256": "aef81c1a2c15f0cc77c2c01938403ad706681af48ed0b5f158c1938ad05e6f38"
+    },
+    "right": {
+      "source_frame": 208,
+      "sha256": "b6db99ad149710ea9e5dc9fdbbef6b4725bbbfa546f8d8090961a031f4acc8e5"
+    },
+    "rear": {
+      "source_frame": 208,
+      "sha256": "b535952050e0266c448727298716c6fbb440be64200e4926f00a581e7a0ba9f9"
+    }
+  },
+  "limits": "Four stills. Wrist orientation, cloth contact and visible collar fit require image review. No continuous movement or production lighting is asserted."
+}

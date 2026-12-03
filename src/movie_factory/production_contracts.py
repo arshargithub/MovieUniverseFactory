@@ -341,12 +341,16 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
                       and recipe['edits'][0].get('phase') == 'released_shamla_shoulder_fit'
                       and state['brief'].get('micro_unit555', {}).get('unit') == 'released_shamla'
                       and bool(state['brief'].get('checkpoint569')))
+        jacket_fit = (unit_id == "seated_jacket_shoulder" and kinds == {"sikh_rider_surface_loft"}
+                      and recipe["edits"][0].get("phase") == "seated_weighted_jacket"
+                      and state["brief"].get("micro_unit555", {}).get("unit") == "seated_jacket"
+                      and bool(state["brief"].get("checkpoint569")))
         pattern_fit = (unit_id == 'fixed_width_shamla_fit' and kinds == {'sikh_rider_surface_loft'}
                        and recipe['edits'][0].get('phase') == 'fixed_width_shamla_endpoints'
                        and state['brief'].get('micro_unit555', {}).get('unit') == 'fixed_width_shamla'
                        and bool(state['brief'].get('checkpoint569')))
         need(state['task'] == 'sikh552-rider-face-turban' and op['class']=='target'
-             and not op['requires'] and op['produces']==['transport'] and (unit_id == 'rider_dressed_proof' or crown_fit or winding_fit or shamla_fit or pattern_fit),
+             and not op['requires'] and op['produces']==['transport'] and (unit_id == 'rider_dressed_proof' or crown_fit or winding_fit or shamla_fit or pattern_fit or jacket_fit),
              'SIKH_RIDER_DRESS_DIAGNOSTIC_ONLY')
     elif kinds == {'sikh_rider_facebuilder_fit'}:
         need(state['task'] == 'sikh552-rider-face-turban' and op['class'] == 'target'

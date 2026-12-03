@@ -1,0 +1,168 @@
+--- a/src/movie_factory/adapters/blender/sikh_rider_jacket576.py
++++ b/src/movie_factory/adapters/blender/sikh_rider_jacket576.py
+@@ -31,6 +31,13 @@
+     link(coord.outputs['Generated'],weave.inputs['Vector'])
+     bump=nodes.new('ShaderNodeBump');bump.inputs['Strength'].default_value=.16;bump.inputs['Distance'].default_value=.001
+     link(weave.outputs['Fac'],bump.inputs['Height']);link(bump.outputs['Normal'],bs.inputs['Normal'])
++    cloth=bpy.data.images.get('Rider | approved painted canvas')
++    if cloth and name in ('Rider | washed tobacco canvas','Rider | deep umber folded canvas','Rider | lapel welt'):
++        tex=nodes.new('ShaderNodeTexImage');tex.image=cloth;tex.projection='BOX';tex.projection_blend=.28
++        mapping=nodes.new('ShaderNodeVectorMath');mapping.operation='SCALE';mapping.inputs['Scale'].default_value=4.7
++        link(coord.outputs['Generated'],mapping.inputs[0]);link(mapping.outputs[0],tex.inputs['Vector'])
++        mix=nodes.new('ShaderNodeMixRGB');mix.inputs[0].default_value=.65 if 'washed' in name else .30
++        link(dyed.outputs[0],mix.inputs[1]);link(tex.outputs['Color'],mix.inputs[2]);link(mix.outputs[0],bs.inputs['Base Color'])
+     return mat
+ 
+ 
+@@ -105,7 +112,10 @@
+     ids=sorted({i for face in original for i in face if .77<xyz[i,2]<1.65})
+     spec=importlib.util.spec_from_file_location('shirt576',Path(__file__).with_name('sikh_rider_shirt576.py'))
+     shirt=importlib.util.module_from_spec(spec);spec.loader.exec_module(shirt)
+-    inset,_=subset('Riding jacket | woven chest inset',xyz+.003*normal,(span<.248)&(z>1.04)&(z<1.65),textile(bpy,'Rider | dyed linen beneath the opening',(.105,.073,.045)))
++
++    sample=root/'results/sikh576-jacket/canvas.png'
++    h.checked(sample,'7161d37bf4f45c5638c69a08f8ac8e04333c163480a728e615f8a42009b9b65e')
++    cloth=bpy.data.images.load(str(sample),check_existing=False);cloth.name='Rider | approved painted canvas';cloth.pack()
+     shirt_proof=shirt.fit(bpy,root,rig,body,xyz,skinmesh,textile,h.checked)
+     subset('Rider | hands',xyz,arm&(from_wrist>-.025),skin)
+     subset('Rider | seated trousers',xyz+.009*normal,(z<.92)&(z>.07),denim)
+@@ -220,7 +230,21 @@
+     error=(bones['finger2-3.R'].tail-target).length
+     if error>.006:raise ValueError('JACKET576_EAR_TARGET '+str(error))
+     studio['jacket576']=True;studio['jacket576_aspect']=aspect
+-    studio.frame_set(13);body.hide_render=True
++    for ob in studio.objects:
++        if ob.name.startswith('Bike fit '):
++            for frame in (13,208):
++                hidden=not ob.name.startswith(f'Bike fit {frame} |')
++                for prop in ('hide_render','hide_viewport'):
++                    setattr(ob,prop,hidden);ob.keyframe_insert(data_path=prop,frame=frame)
++    for marker in list(studio.timeline_markers):
++        if marker.camera:studio.timeline_markers.remove(marker)
++    for frame in (13,208):
++        m=studio.timeline_markers.new('Wardrobe fitting',frame=frame);m.camera=bpy.data.objects['Retained film camera '+str(frame)]
++    studio.frame_start=13;studio.frame_end=208;studio.frame_set(13)
++    studio.camera=bpy.data.objects['Retained film camera 13']
++    studio.render.resolution_x=432;studio.render.resolution_y=768;studio.render.resolution_percentage=100
++    fitting_light(bpy,studio)
++    body.hide_render=True
+     body.hide_set(True);rig.hide_set(False)
+     for o in studio.objects:
+         if o.name.startswith(('Fitting only','Fitting garment')):o.hide_render=True
+@@ -235,6 +259,18 @@
+     while o.parent:
+         o=o.parent
+         yield o
++
++
++def fitting_light(bpy,scene):
++    from mathutils import Vector
++    for ob in scene.objects:
++        if ob.type=='LIGHT':ob.hide_render=True
++    scene.world=bpy.data.worlds.new('Rider fitting studio');scene.world.use_nodes=True
++    scene.world.node_tree.nodes['Background'].inputs[0].default_value=(.14,.18,.25,1.)
++    for name,loc,energy,size in [('Warm key',(-2,-3,3.6),155,1.8),('Shoulder rim',(1.5,1.3,2.5),95,1.4)]:
++        data=bpy.data.lights.new(name,'AREA');data.color=(1.,.83,.68) if name=='Warm key' else (.68,.79,1.);data.energy=energy;data.shape='DISK';data.size=size
++        light=bpy.data.objects.new(name,data);scene.collection.objects.link(light);light.location=loc
++        light.rotation_euler=(Vector((0,0,1.35))-light.location).to_track_quat('-Z','Y').to_euler()
+ 
+ 
+ def capture(out,scene,q,report,control,root,snapshot):
+@@ -258,14 +294,6 @@
+     crown=bpy.data.objects['Pagg | continuous wrapped cloth and tucked end']
+     crown.data.shape_keys.key_blocks['Cover tucked above left ear'].value=1.
+     scene.camera=camera;scene.render.engine='CYCLES';scene.cycles.samples=q['samples'];scene.cycles.use_denoising=True
+-    for ob in scene.objects:
+-        if ob.type=='LIGHT':ob.hide_render=True
+-    scene.world=bpy.data.worlds.new('Rider fitting studio');scene.world.use_nodes=True
+-    scene.world.node_tree.nodes['Background'].inputs[0].default_value=(.14,.18,.25,1.)
+-    for name,loc,energy,size in [('Warm key',(-2,-3,3.6),155,1.8),('Shoulder rim',(1.5,1.3,2.5),95,1.4)]:
+-        data=bpy.data.lights.new(name,'AREA');data.energy=energy;data.shape='DISK';data.size=size
+-        light=bpy.data.objects.new(name,data);scene.collection.objects.link(light);light.location=loc
+-        light.rotation_euler=(Vector((0,0,1.35))-light.location).to_track_quat('-Z','Y').to_euler()
+     aspect=scene['jacket576_aspect'] if q['frame'] in (310,311) else 1.
+     # Keep the real camera fit and lens in its original sensor aspect.
+     w=int(round(768*aspect));scene.render.resolution_x=w;scene.render.resolution_y=768;scene.render.resolution_percentage=100
+--- a/src/movie_factory/adapters/blender/sikh_rider_bound576.py
++++ b/src/movie_factory/adapters/blender/sikh_rider_bound576.py
+@@ -25,8 +25,16 @@
+             row[k]=row.get(k,0)+g.weight
+         donor[i]=row
+     weights=[blend((donor[int(i)],max(t,0)) for i,t in zip(ids,w)) for ids,w in refs]
+-    basefaces=json.loads((root/'results/sikh575-body/body-faces.json').read_text())
+-    head=BVHTree.FromPolygons(xyz.tolist(),[f for f in basefaces if all(abs(xyz[i,0])<.27 and 1.47<xyz[i,2]<1.72 for i in f)])
++    # Prior renders exposed the bottom cut of the fitted head. Use that
++    # actor's posed neck as the upper seam of the fitted donor garment.
++    rig.data.pose_position='POSE';bpy.context.view_layer.update()
++    face=bpy.data.objects['Sikh rider head']
++    neck_in_rig=rig.matrix_world.inverted()@face.matrix_world
++    nb=rig.pose.bones['neck01'];undo_neck=(nb.matrix@nb.bone.matrix_local.inverted()).inverted()
++    yoke_center=neck_in_rig@Vector((0,0,-1.42))
++    neck_surface=BVHTree.FromPolygons([tuple(neck_in_rig@v.co) for v in face.data.vertices],[tuple(f.vertices) for f in face.data.polygons])
++    rig.data.pose_position='REST';bpy.context.view_layer.update()
++    edges_direction={(f[i-1],v) for f in faces for i,v in enumerate(f)}
+     edges=Counter(tuple(sorted((f[i-1],v))) for f in faces for i,v in enumerate(f))
+     graph=defaultdict(list)
+     for (a,b),count in edges.items():
+@@ -44,6 +52,7 @@
+             loop.append(nxt);previous,cur=cur,nxt
+         remaining.difference_update(loop)
+         if len(loop)!=56:continue
++        if (loop[0],loop[1]) in edges_direction:loop.reverse()
+         # Equal arc order prevents a crease when both sides of the front V
+         # point in the same radial direction.
+         a=np.unwrap([math.atan2(points[i][0],-(points[i][1]+.006)) for i in loop])
+@@ -54,14 +63,24 @@
+             t=step/6;row=[]
+             for i,turn in zip(loop,angles):
+                 sn,cs=math.sin(turn),math.cos(turn);direction=Vector((sn,-cs,0))
+-                z=1.632-.050*max(0.,cs)**1.5
+-                c=Vector((0,-.014,z));hit=head.ray_cast(c+direction*.19,-direction,.24)[0]
+-                radius=.073 if hit is None else max(.052,min(.128,(hit-c).dot(direction)))
+-                end=np.array(c+direction*(radius+.007))
+-                at=(1-t)*points[i]+t*end+np.array(direction)*.003*math.sin(t*math.pi)
+-                row.append(len(points));points.append(at);weights.append(blend([(weights[i],1-t),({'spine01':.74,'neck01':.26},t)]))
++                c=yoke_center.copy();c.z+=.002-.010*max(0.,cs)**1.5
++                hit=neck_surface.ray_cast(c+direction*.18,-direction,.32)[0]
++                if hit is None:raise ValueError('JACKET_NECK_RAY')
++                end=np.array(undo_neck@(hit+direction*.003))
++                at=(1-t)*points[i]+t*end+np.array(direction)*.002*math.sin(t*math.pi)
++                row.append(len(points));points.append(at);weights.append(blend([(weights[i],1-t),({'neck01':1.},t)]))
+             for j in range(len(row)):faces.append([prev[j-1],prev[j],row[j],row[j-1]])
+             prev=row
++    # Smooth donor mapping noise before tessellation. Keep the back strap's
++    # working area on the chest wall. The upper sleeve takes the shoulder motion.
++    neighbours=defaultdict(set)
++    for f in faces:
++        for i,k in enumerate(f):neighbours[k].update((f[i-1],f[(i+1)%len(f)]))
++    for _ in range(2):
++        weights=[blend([(row,.7)]+[(weights[j],.3/len(neighbours[i])) for j in neighbours[i]]) if neighbours[i] else row for i,row in enumerate(weights)]
++    for i,(x,y,z) in enumerate(points):
++        t=np.clip((.220-abs(x))/.064,0,1)*np.clip((z-1.30)/.09,0,1)*np.clip((1.61-z)/.045,0,1)
++        if t>0:weights[i]=blend([(weights[i],1-t),({'spine01':1.},t)])
+     # Store common tessellation and interpolated skin influences for the cloth
+     # and each overlay. Offsets can now differ by millimetres without floating.
+     triangles=[(f[0],f[j],f[j+1]) for f in faces for j in range(1,len(f)-1)]
+@@ -131,7 +150,7 @@
+             if len(set(face))>=3:polys.append(face)
+         if not polys:return
+         o=mesh(name,vertices,polys,w,material)
+-        thickness=o.modifiers.new('Fold thickness','SOLIDIFY');thickness.thickness=.0015;thickness.offset=-1
++        thickness=o.modifiers.new('Fold thickness','SOLIDIFY');thickness.thickness=.0030;thickness.offset=-1
+     def within(*limits):return np.minimum.reduce(np.broadcast_arrays(*limits))
+     inner=x-(-.116+.53*(z-1.18))
+     fore=(-y+.012)
+@@ -143,8 +162,12 @@
+     overlay('fold beneath crossover',within(lower,.040-lower,-inner,fore,z-1.32,1.64-z),.005,lapel)
+     # A cap made from the sleeve itself preserves the armpit beneath the step.
+     cap=within(ax-.101,.302-ax,z-(1.53-.42*ax),1.604-z)
+-    overlay('layered shoulder yoke',cap,.008+.003*np.cos(44*x+16*z),cloth)
++    overlay('layered shoulder yoke',cap,.003+.001*np.cos(44*x+16*z),cloth)
+     stripe=x+.46*(z-1.31)
++    # Constant width on a surface requires the tangent-plane gradient, so
++    # the band remains narrow around the convex shoulder and side of the waist.
++    grad=np.sqrt(np.maximum(.12,1+.46**2-(n[:,0]+.46*n[:,2])**2))
++    stripe=stripe/grad
+     limits=within(.231-ax,z-.902,1.652-z)
+     band=within(.039-np.abs(stripe),limits)
+     overlay('one continuous leather bandolier',band,.014,harness)

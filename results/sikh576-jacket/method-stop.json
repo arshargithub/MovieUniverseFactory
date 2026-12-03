@@ -1,0 +1,49 @@
+{
+  "task": "sikh552-rider-face-turban",
+  "cycle": 340,
+  "last_rendered": 339,
+  "reason": "method_stop",
+  "remaining": 58,
+  "checkpoint": {
+    "defect": "recurring-rider-exposed-wrap",
+    "feature": "crown_construction",
+    "action": "reallocate",
+    "method": null,
+    "window": null,
+    "spent_in_window": 0,
+    "limit": null,
+    "spent_since_investment": 10,
+    "methods": {
+      "continuous-winding": {
+        "last_close": "winding570-judge-315",
+        "misses": 2,
+        "state": "retired"
+      },
+      "fit-released-shamla": {
+        "last_close": "shamla573-judge-324",
+        "misses": 2,
+        "state": "retired"
+      },
+      "material-pattern-on-collar": {
+        "last_close": "shamla574-judge-329",
+        "misses": 2,
+        "state": "retired"
+      },
+      "skinned-garment-on-riding-rig": {
+        "last_close": "jacket576-judge-339",
+        "misses": 2,
+        "state": "retired"
+      }
+    },
+    "available_methods": [],
+    "invalid_proofs": []
+  },
+  "critic": {
+    "path": "results/sikh576-jacket/c339/independent/receipt.json",
+    "sha256": "05130af3ac236c3a7aaa8c16990815b6619f5c904a8dec888414bac76ff64007"
+  },
+  "builder": {
+    "path": "results/sikh576-jacket/c339/builder-review.json",
+    "sha256": "8d6dfaa4935005cf4137ae0931d2a3b6c2fad47e36a02d27e802a7207f43e7e0"
+  }
+}

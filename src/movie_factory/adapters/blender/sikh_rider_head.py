@@ -193,6 +193,11 @@ def study(out,job,control):
         bpy.context.preferences.filepaths.save_version=0
         bpy.ops.wm.save_as_mainfile(filepath=str(out/"scene.blend"),compress=True,check_existing=False)
         return ["scene.blend","snapshot.json","dependencies.json","script-diagnostics.json"]
+    if s.get('jacket576') and q['frame'] in (310,311,312,315):
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('jacket576',Path(__file__).with_name('sikh_rider_jacket576.py'))
+        module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+        return module.capture(out,s,q,report,control,root,snap)
     studio=bpy.data.collections.get("Portrait setup")
     if studio:studio.hide_render=True
     clay=bpy.data.materials.new("Untextured neutral clay")

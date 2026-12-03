@@ -1,0 +1,242 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "front",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The head, shoulder outline and upper jacket are visible at approach framing; the headlamp and controls obscure the lower chest and sleeve interfaces. This view does not show the ear reach."
+      },
+      {
+        "id": "left",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The raised sleeve, frontal jacket opening and protected head are visible. The crossed hand overlaps the beard and throat, concealing its contact with the neck."
+      },
+      {
+        "id": "right",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The closer oblique view reveals the jacket panels, near shoulder seam, both sleeve directions, raised hand beneath the jaw, collar edges and carried bars. The far arm root remains partly concealed."
+      },
+      {
+        "id": "rear",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The back drape, shoulder-to-sleeve transition, nape collar and bars are visible. The head and torso conceal the raised hand's ear contact and most frontal layering."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "Across the intended front and left views and the revealing right view, the broad shoulder mass is present, but the costume loses the reference's defining layered cross-front silhouette and prominent diagonal leather bandolier. The chest reads as an upright central opening between broad, smooth panels; the sleeves read as rounded gray tubes rather than substantial folded cloth.",
+        "reference_comparable": true,
+        "projection_limits": "The portrait reference establishes visible costume design and material relationships, not photographic rendering or an unseen back construction. Lighting differences do not establish a color defect.",
+        "views": [
+          "front",
+          "left",
+          "right",
+          "rear"
+        ],
+        "mismatches": [
+          {
+            "observation": "The visible chest lacks the reference's broad overlapping diagonal cloth layers and wide diagonal leather bandolier with distinct hardware.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The shoulder and sleeve surfaces lack the reference's rugged cloth articulation and clear cloth-to-leather material contrast, including at the intended framing.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "At approach framing, the jacket presents a narrow upright chest opening and rounded shoulder caps. The revealing right view confirms that these are the visible garment forms rather than merely frontal overlap: the broad cross-front layering and readable leather diagonal remain absent.",
+        "reference_comparable": true,
+        "projection_limits": "The current-cut strip supports framing and reach direction only. The headlamp hides part of the torso in front, but the left and right views expose enough chest to establish the design mismatch.",
+        "views": [
+          "front",
+          "left",
+          "right"
+        ],
+        "mismatches": [
+          {
+            "observation": "The neckline-to-chest arrangement does not preserve the reference's layered wrap at the intended approach angle.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The left and right views show the arm crossing the upper chest, but the hand sits beneath the beard along the jaw and neck rather than visibly reaching the left ear. The right and rear views also reveal abrupt sleeve-cap boundaries and an angular upper-back-to-shoulder transition that interrupt the intended substantial cloth form.",
+        "reference_comparable": true,
+        "projection_limits": "The gray donor establishes seated body and bent-arm proportions but does not show an ear-reaching pose. Concealed arm roots cannot establish underlying joint correctness, and the stills cannot establish motion.",
+        "views": [
+          "left",
+          "right",
+          "rear"
+        ],
+        "mismatches": [
+          {
+            "observation": "The visible raised-hand placement is below the exposed ear, leaving the required reach-to-ear relationship unfulfilled in the supplied pose.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The revealing views show a sharply outlined sleeve-cap boundary and an angular interruption at the upper-back/shoulder junction rather than a coherent articulated cloth transition.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "FAIL",
+        "observation": "The turban, visible brow and face covering retain a readable protected-head silhouette. The collar does not retain the governing layered neckline: the right view exposes blunt upright edges beneath the beard, while the rear shows a thin nape band with an abrupt termination beside the raised hand.",
+        "reference_comparable": true,
+        "projection_limits": "The reference supports comparison of the frontal layered neckline, not an exact rear collar design. Beard and hand overlap prevent confirmation of the complete neck seam; future cloth release is excluded.",
+        "views": [
+          "front",
+          "left",
+          "right",
+          "rear"
+        ],
+        "mismatches": [
+          {
+            "observation": "The visible collar-to-chest form replaces the reference's nested folded neckline with a narrow upright opening and blunt panel edges.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The supplied views show blocking differences in the complete jacket design, shoulder and sleeve transitions, collar form and raised-hand placement. The protected head remains readable, but these findings prevent the still wardrobe proof from satisfying the stated intent.",
+      "views": [
+        "front",
+        "left",
+        "right",
+        "rear"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "head, bars and strap",
+          "observation": "The revealing views expose the bars and a rigid-looking horizontal support, but do not establish a continuous leather carrying strap over the shoulder comparable to the reference. The visible attachment relationship remains uncertain.",
+          "views": [
+            "right",
+            "rear"
+          ],
+          "severity": "uncertain"
+        },
+        {
+          "region": "neck seam",
+          "observation": "The raised hand and beard conceal part of the collar-to-neck interface, so continuous fit through that contact area cannot be confirmed.",
+          "views": [
+            "left",
+            "right",
+            "rear"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23974-d2fa-7c10-a725-d71eec0e98ff",
+    "turn_id": "01a23974-d373-7182-8340-1620f5003296",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 19631,
+        "inputTokens": 17215,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2416,
+        "reasoningOutputTokens": 1034
+      },
+      "last": {
+        "totalTokens": 19631,
+        "inputTokens": 17215,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2416,
+        "reasoningOutputTokens": 1034
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

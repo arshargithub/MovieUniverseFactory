@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c338-jacket576-front/frame.png",
+        "sha256": "afb7500ef50f63d223d16d86e099d3bbefa4fb0354a238a935af8b057bb01d26"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c338-jacket576-left/frame.png",
+        "sha256": "da1a06189973aac835718e7d734048ddcef6e38819863be4d616cc8894eec6c7"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c338-jacket576-dress/scene.blend",
+        "sha256": "4ffc4e91e170af841588dd4631d400c30e81911ee18db51cb8028d6b262c0f86"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c338-jacket576-rear/frame.png",
+        "sha256": "f2fc0c0f9690a2f09a7990c10dce5f9a7515ea44bad611abf4a7d3c53567ee52"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c338-jacket576-right/frame.png",
+        "sha256": "1a4429793f52c0eb4b472a164cfb80ca89cd4e08c2ac24ff8e28e43afde656a9"
+      }
+    },
+    "version": "C338 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The cross-front covers the previous chest opening and the hand stays outside the head. The collar reads as a freestanding cone instead of the edge of the garment."
+      ],
+      "observation": "The cross-front covers the previous chest opening and the hand stays outside the head. The collar reads as a freestanding cone instead of the edge of the garment.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The collar flares away from the neckline in the approach. The chest and natural sleeve volume otherwise occupy the intended frame."
+      ],
+      "observation": "The collar flares away from the neckline in the approach. The chest and natural sleeve volume otherwise occupy the intended frame.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The fingertip is visible at the wrap in the ear-side inspection, but the raised cuff flares sharply into a point. Hardware floats free of the leather under the arm."
+      ],
+      "observation": "The fingertip is visible at the wrap in the ear-side inspection, but the raised cuff flares sharply into a point. Hardware floats free of the leather under the arm.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The reverse shows a broken collar and the sling widening onto the moving deltoid. The technical bar and fingertip targets cannot qualify these visible faults."
+      ],
+      "observation": "The reverse shows a broken collar and the sling widening onto the moving deltoid. The technical bar and fingertip targets cannot qualify these visible faults.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 338,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

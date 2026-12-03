@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c331-jacket576-front/frame.png",
+        "sha256": "0d4bfd113be2827f1e5e819e1d1247979d445bfef03f33371b14151adae4ecd6"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c331-jacket576-left/frame.png",
+        "sha256": "a929be0bda0356c9bf9724c2b6bfb9cffcb80cc6a20f5bdf6fe4a95225cbfb6f"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c331-jacket576-dress/scene.blend",
+        "sha256": "108152a6bbe3e394f78db3cb50a2bc94c9e6fb9173467b3a1906423270606eab"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c331-jacket576-rear/frame.png",
+        "sha256": "0a496e632f92cc66397a0b700bbfd0610e7bfc568e5dc1164171eb1ae867e413"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c331-jacket576-right/frame.png",
+        "sha256": "f2ba7fad540f57b584af93f016056108faa65dd37b4ec400ada07675ea9fc887"
+      }
+    },
+    "version": "C331 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The two poses now differ correctly, with a broad shoulder and a bent reaching elbow. At film framing the gray-brown costume still reads as a painted body with crossing strips. The reference has an overlapping coat with sleeves and finished edges."
+      ],
+      "observation": "The two poses now differ correctly, with a broad shoulder and a bent reaching elbow. At film framing the gray-brown costume still reads as a painted body with crossing strips. The reference has an overlapping coat with sleeves and finished edges.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "In the approach camera a detached grip and splayed hand obscure the wrist interface. The camera contains the real bike mesh, but misses the curve that joins its grips."
+      ],
+      "observation": "In the approach camera a detached grip and splayed hand obscure the wrist interface. The camera contains the real bike mesh, but misses the curve that joins its grips.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "In the reach the arm moves across the chest, but the shirt sleeve has too little construction and the left hand stays open past the grip."
+      ],
+      "observation": "In the reach the arm moves across the chest, but the shirt sleeve has too little construction and the left hand stays open past the grip.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The retained face and crown are identifiable, but there is collar breakthrough beside the beard and an exposed oval at the lower back in the reverse view."
+      ],
+      "observation": "The retained face and crown are identifiable, but there is collar breakthrough beside the beard and an exposed oval at the lower back in the reverse view.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 331,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

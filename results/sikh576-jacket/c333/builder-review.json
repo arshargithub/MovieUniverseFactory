@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c333-jacket576-front/frame.png",
+        "sha256": "187c4364f1ba1a3d3eaee80644ff6acc2a8988c98f4919b1dc5985612f203053"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c333-jacket576-left/frame.png",
+        "sha256": "532587ec69d8002c1fe8bb1c2a1354a6f026345e0bcc5673f95923ba9ff373bc"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c333-jacket576-dress/scene.blend",
+        "sha256": "d74738be405f13bd8a5e02bd3ca179ef807d807b8963cb0cfd4cf040af837ae4"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c333-jacket576-rear/frame.png",
+        "sha256": "befba78559974cb4ad1a5c161e0aef0ca5f3eb7d8115a59079167a1a1e70b27a"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c333-jacket576-right/frame.png",
+        "sha256": "bfa335590acfabca5c6e6088e224828882ef002d144198cc1ba3644fbcd9404a"
+      }
+    },
+    "version": "C333 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The buckle, placket, turned cuffs and boot now read as equipment; the shoulders still read as separate floating pieces."
+      ],
+      "observation": "The buckle, placket, turned cuffs and boot now read as equipment; the shoulders still read as separate floating pieces.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Through the actual approach camera a break remains above the rider's left elbow. The underlying sleeve must form an uninterrupted mesh."
+      ],
+      "observation": "Through the actual approach camera a break remains above the rider's left elbow. The underlying sleeve must form an uninterrupted mesh.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "At maximum reach the forearm is clothed and the opposite hand stays on the bar, but the near upper sleeve has a dark open seam from both sides."
+      ],
+      "observation": "At maximum reach the forearm is clothed and the opposite hand stays on the bar, but the near upper sleeve has a dark open seam from both sides.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The prop support is removed and the collar is more continuous from behind. The back leather strap stops abruptly below the shoulder instead of completing the loop."
+      ],
+      "observation": "The prop support is removed and the collar is more continuous from behind. The back leather strap stops abruptly below the shoulder instead of completing the loop.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 333,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

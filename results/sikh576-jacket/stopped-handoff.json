@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "reason": "method_stop",
+  "evidence": {
+    "pass_review_summary": {
+      "path": "results/sikh576-jacket/stopped-reviews.json",
+      "sha256": "68376209f248159c52808e11833cd6da30022ee66f88be7eb6e3a2de3fca7606"
+    },
+    "decision": {
+      "path": "results/sikh576-jacket/decision.json",
+      "sha256": "8709929e874e7c41da988b69dcb8311f89cfc522707dba5a6bd00d3196cffb41"
+    },
+    "parent_disposition554": {
+      "path": "results/sikh576-jacket/parent-disposition.json",
+      "sha256": "788b9394efe4f419bf78330397550a0cd326922a4bae9b74c640a3a0ff4b68b6"
+    },
+    "governance": {
+      "path": "results/sikh576-jacket/method-stop.json",
+      "sha256": "275fc7e998890ea8a68f1fa04b90be54e81994a607e26fb8592a83973efa952a"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh552-rider-face-turban",
+  "cycle": 340,
+  "progress": {
+    "task": "sikh552-rider-face-turban",
+    "decision": "STOP_AND_REALLOCATE",
+    "legacy_decision": "STOP_AND_REALLOCATE",
+    "spent": 335,
+    "historical_slots": 0,
+    "remaining": 58,
+    "feature_age": {
+      "face_identity": 305,
+      "crown_construction": 335,
+      "groom_and_reveal": 305
+    },
+    "completed_result_age": {
+      "face_identity": 305,
+      "crown_construction": 335,
+      "groom_and_reveal": 305
+    },
+    "artistic_result_age": {
+      "face_identity": 272,
+      "crown_construction": 298,
+      "groom_and_reveal": 272
+    },
+    "checkpoint": {
+      "defect": "recurring-rider-exposed-wrap",
+      "feature": "crown_construction",
+      "action": "reallocate",
+      "method": null,
+      "window": null,
+      "spent_in_window": 0,
+      "limit": null,
+      "spent_since_investment": 10,
+      "methods": {
+        "continuous-winding": {
+          "last_close": "winding570-judge-315",
+          "misses": 2,
+          "state": "retired"
+        },
+        "fit-released-shamla": {
+          "last_close": "shamla573-judge-324",
+          "misses": 2,
+          "state": "retired"
+        },
+        "material-pattern-on-collar": {
+          "last_close": "shamla574-judge-329",
+          "misses": 2,
+          "state": "retired"
+        },
+        "skinned-garment-on-riding-rig": {
+          "last_close": "jacket576-judge-339",
+          "misses": 2,
+          "state": "retired"
+        }
+      },
+      "available_methods": [],
+      "invalid_proofs": []
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "face_identity": 0,
+      "crown_construction": 0,
+      "groom_and_reveal": 0
+    },
+    "lineage": [
+      "sikh-rider-facebuilder-fit",
+      "sikh-rider-identity",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-rider-facebuilder-fit": 335,
+      "sikh-rider-identity": 335,
+      "trailer01": 1130,
+      "release01": 1130
+    },
+    "retirement": [],
+    "warnings": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "blocked_features": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "proof_stamps": {
+      "face_identity": "historical-baseline",
+      "crown_construction": "historical-baseline",
+      "groom_and_reveal": "historical-baseline"
+    },
+    "investment_review_required": [
+      "crown_construction"
+    ],
+    "scope_review_required": false
+  },
+  "review_results": [
+    {
+      "internal": "No artistic deliverable in this task.",
+      "independent": "Not applicable to this operational handoff."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c334-jacket576-front/frame.png",
+        "sha256": "265a801360e76e0ac72156b01583caaec3dc7c2c95063f55e8c52d38f0aceb3d"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c334-jacket576-left/frame.png",
+        "sha256": "28502a645a81cc8547bcfbfd1c5a27eab3e7b8ad66ce111d0acfb25c0bca1bd3"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c334-jacket576-dress/scene.blend",
+        "sha256": "96d1884fd99b1cf7b877e709c4c0acc4ee6953ee20aa533696b330facdf0dd98"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c334-jacket576-rear/frame.png",
+        "sha256": "ae03ecc1cf749f2e881e75468d7abcb6387896bb918a7eb64b3e0b9f8719552f"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c334-jacket576-right/frame.png",
+        "sha256": "f66d55eae9d7f97b13709588f916071d05467abb9face1d7225c85c9470eddd6"
+      }
+    },
+    "version": "C334 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The one-piece shirt resolves the broken deltoids and the leather now goes over the shoulder. The open V reads as an empty black hole below the neck."
+      ],
+      "observation": "The one-piece shirt resolves the broken deltoids and the leather now goes over the shoulder. The open V reads as an empty black hole below the neck.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Broad build and both bent sleeves are visible at approach scale. The dark rectangular opening remains conspicuous under the beard."
+      ],
+      "observation": "Broad build and both bent sleeves are visible at approach scale. The dark rectangular opening remains conspicuous under the beard.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The raised sleeve stays continuous and follows the elbow. The finger touches the actual cloth corner, but the palm crosses the cheek and thumb projects through the side of the neck."
+      ],
+      "observation": "The raised sleeve stays continuous and follows the elbow. The finger touches the actual cloth corner, but the palm crosses the cheek and thumb projects through the side of the neck.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Rear inspection confirms the shirt and belt span the far shoulder. The inner edge of the earlier collar cuts the neck and the right thumb intersects it."
+      ],
+      "observation": "Rear inspection confirms the shirt and belt span the far shoulder. The inner edge of the earlier collar cuts the neck and the right thumb intersects it.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 334,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c332-jacket576-front/frame.png",
+        "sha256": "8fa7e4f2f5df8b6396ec2be4cfecda589e99f34f9f0952f7d1fb5a2415a4e3a8"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c332-jacket576-left/frame.png",
+        "sha256": "4cc0f611ab069ea53ca5971e300aab33a4237acce8f1abe031412e624e9a2c36"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c332-jacket576-dress/scene.blend",
+        "sha256": "e6c8a56eb86dcbff26583dc65cf195bad4f488eccfddf8b6193531c8a415cad2"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c332-jacket576-rear/frame.png",
+        "sha256": "29ab91a250032c0a2d76c224c186371c67acfd0951e7d70aa3cf13c3aec6d631"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c332-jacket576-right/frame.png",
+        "sha256": "2365ca0b6f1c815748e75e80862cc8148d0e45078f1acd8efd4029f850c0b7fd"
+      }
+    },
+    "version": "C332 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The overcoat and its turned cuffs now exist and the full bar bridges both hands. The front loses most of the crossed leather in underlying cloth. The sleeve still reads as a smooth tube against the layered illustrated shoulder."
+      ],
+      "observation": "The overcoat and its turned cuffs now exist and the full bar bridges both hands. The front loses most of the crossed leather in underlying cloth. The sleeve still reads as a smooth tube against the layered illustrated shoulder.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The bar is restored and the rider is broad enough, but the dark facing and buckle do not make a continuous diagonal at approach scale."
+      ],
+      "observation": "The bar is restored and the rider is broad enough, but the dark facing and buckle do not make a continuous diagonal at approach scale.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The right wrist reaches the far ear; the left hand stays on the bar. The front panel creases into the chest at the shoulder and the leather vanishes in the fold."
+      ],
+      "observation": "The right wrist reaches the far ear; the left hand stays on the bar. The front panel creases into the chest at the shoulder and the leather vanishes in the fold.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The head is retained and the exposed hip oval is mostly closed. A broken edge is still visible on the rear collar and the protruding prop support cuts across the back."
+      ],
+      "observation": "The head is retained and the exposed hip oval is mostly closed. A broken edge is still visible on the rear collar and the protruding prop support cuts across the back.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 332,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

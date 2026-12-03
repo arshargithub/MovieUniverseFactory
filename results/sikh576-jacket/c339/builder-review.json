@@ -1,0 +1,64 @@
+{
+  "candidate": {
+    "artifacts": {
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c339-jacket576-front/frame.png",
+        "sha256": "a68045028dc931e2b2c6dd50895e364b4fc952e742e35ef165b5e8dd3920b4b9"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c339-jacket576-left/frame.png",
+        "sha256": "aef81c1a2c15f0cc77c2c01938403ad706681af48ed0b5f158c1938ad05e6f38"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c339-jacket576-dress/scene.blend",
+        "sha256": "9a7952a7300c06163eb28ffc4d77d1733cfe9c300148ff395513aac9ecf8e8c2"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c339-jacket576-rear/frame.png",
+        "sha256": "b535952050e0266c448727298716c6fbb440be64200e4926f00a581e7a0ba9f9"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c339-jacket576-right/frame.png",
+        "sha256": "b6db99ad149710ea9e5dc9fdbbef6b4725bbbfa546f8d8090961a031f4acc8e5"
+      }
+    },
+    "version": "C339 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The leather fittings, wrap facing and sleeve yoke now lie on the same continuous garment in the front views. The reverse exposes a widened, puckered strap at the raised shoulder."
+      ],
+      "observation": "The leather fittings, wrap facing and sleeve yoke now lie on the same continuous garment in the front views. The reverse exposes a widened, puckered strap at the raised shoulder.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "At the low actual approach angle the jacket now crosses the chest, the shoulders remain broad and both wrists sit at the bars. The three-quarter inspection confirms the same wrap and layered shoulders.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The right sleeve bends continuously and the right hand stays outside the cheek at the visible tuck; the non-reaching sleeve and left hand remain supported on the bar. Both the stopped source view and closer ear-side angle show the change.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The front collar no longer projects out like a cone. In the reverse the nape has angular fabric tabs and exposed edges. Protected face and turban retain their silhouette."
+      ],
+      "observation": "The front collar no longer projects out like a cone. In the reverse the nape has angular fabric tabs and exposed edges. Protected face and turban retain their silhouette.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 339,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}
