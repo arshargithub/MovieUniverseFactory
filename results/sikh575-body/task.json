@@ -1,0 +1,42 @@
+{
+  "id": "sikh575-seated-shoulder",
+  "operation": "modeling",
+  "entities": [
+    "sikh",
+    "sikh_beard",
+    "sikh_turban_cover",
+    "film"
+  ],
+  "phase": "planning",
+  "query": "body donor seated jacket contact figure motorcycle shoulder cloth registration head fit",
+  "intent": "Verify free rigged upper body donor, seated riding pose and shoulder costume fit with the existing face/turban and attached shamla.",
+  "inputs": {
+    "results/sikh552-head/FITTING_BRIEF.md": "af673e9cfdcf7d4e0800b5bf3f6d5b575e78d6c9282de832ece10942c579bd42",
+    "docs/planning/RECURRING_CHARACTER_QUALIFICATION.md": "8009310d087dd22b2a71022f28db7c334fe37dcca45fc98fb5d74f55ab1e3785",
+    "docs/knowledge/SIKH_FOUNDATION_REJECTION_271.md": "813411158cb1122cfa476c1148e6ae81e662822372704d0b33a60cf61e3428ef",
+    "docs/planning/SERIES_01_BILATERAL_FACE_REVIEW.md": "3429a963c069e9733d5ead1dd5464b70db2e13f3f74539869506db0e98814970",
+    "docs/planning/SERIES_01_FACEBUILDER_TRIAL_01.md": "1c63e9272fa8113c6a5b5784531555899fce1d9d1b6d8e9ae14f93e549accc94",
+    "docs/knowledge/PASHTUN_CHARACTER_RETROSPECTIVE.md": "67f1c39957d7062e8b8190c41351694b2d54dd140541f604391e9adf4f6460da",
+    "docs/planning/SERIES_01_FACE_SURFACE_INTEGRATION_01.md": "5e2fc8428507687f500e370131ea161f8d12f0b8bd66ba015e95f1ce559840b8",
+    "docs/planning/SERIES_01_SIKH_BASELINE_V01.md": "8d588dad3970aa7c2f8de09fc537ae2f4d928a7725791d8ed6132bb1ffebb8ab",
+    ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f",
+    ".runtime/art-direction/series01-sikh272/construction-study/form-study.png": "4afd71b392ebe0daab8f8755d2127a3d0edcd458ef87e6ffb76c49cf022d678e",
+    ".runtime/art-direction/series01-facebuilder-trial-01/natural152-preview-16/front.png": "dbb5874780754d14e0639739aab6be64fd0c9c9858fa0648f1c354437ba1c529",
+    ".runtime/requests/sikh-hero-facebuilder552.txt": "f4f94cec509976cf849c7927090e6c8f9365aa7995387cbb42ab3230fbdac5a1",
+    ".runtime/requests/sikh552-pashtun-lessons-first.txt": "e185257090ae73654e29b4ed9d8609538d6972b204d0ff6f9445b4dedae0529d",
+    "results/sikh573-shamla/director.txt": "991d93f0b5cc759bc7aefd87321618426a4249cdd0d00bead24910877f3c257a",
+    "results/sikh573-shamla/references.md": "077b7c28bfde8441ca2a670a2bb1457e5b1139b1238827dbf309a9ff21b2bccd",
+    "results/sikh574-cloth/director.txt": "c4bf3ea967d95d3dd3aa60f198962e9eadc6869185db6391a115a426cbe12e3b",
+    "results/sikh573-shamla/c324-fit/scoped-result.json": "e9c0beaaa7f1f37c6fba3e99cf30e8e353d40c06823faed6b2b4a6d8726dcd6f",
+    "results/sikh573-shamla/reallocation-choice.json": "deddc1dd4b4e8f7d9299854f9855a645dc68d1a77840291f5170234c7ea44a2d",
+    "results/sikh575-body/director.txt": "c46491dc1b3bcdbc252cec7f2b6a57a9aca48000fc78faf275da74260d10cda9",
+    "results/sikh575-body/strategy.md": "d25cef1a29b989d758ff8a0e18291306ba00df05119e89c683bbe6a7875babf7",
+    "results/sikh575-body/source-register.json": "362e762efa349863da5b8cee81e0195fede2184f676ab93ce186584da3d6168d",
+    "results/sikh575-body/reach.json": "5531990a432aa9ecafa8cce7576a901e4d0e09fccbc2f11393ecd7e3c18d2423"
+  },
+  "open_decisions": [],
+  "execution_prerequisites": [
+    "Fit guides must pass bonded identity, headwear, input projection and orthogonal sightline checks. Native handler, stage and source must be admitted before native fitting."
+  ],
+  "max_context_characters": 60000
+}

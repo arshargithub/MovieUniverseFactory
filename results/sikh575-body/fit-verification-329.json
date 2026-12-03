@@ -1,0 +1,39 @@
+{
+  "cycle": 329,
+  "source": "a621515bc9e573de31c840a387d4ab45577df6b4938f094a30e41ce370812b91",
+  "native_sha256": "61060343f34ad1abb3d5ae464cd8fba4781288537cf8df06377f8b0ad1765e73",
+  "head_positions_equal_to_C307": true,
+  "seated_reach": {
+    "L": {
+      "included_elbow_angle_degrees": 99.14,
+      "ankle_target_error_m": 1.2320295935031406e-06,
+      "grip_local_m": [
+        0.3700000047683716,
+        -0.14500001072883606,
+        1.0800000429153442
+      ],
+      "palm_center_error_m": 4.460403188197543e-07,
+      "wrist_error_m": 9.508762439217458e-07
+    },
+    "R": {
+      "included_elbow_angle_degrees": 99.14,
+      "ankle_target_error_m": 1.2320295935031406e-06,
+      "grip_local_m": [
+        -0.3700000047683716,
+        -0.14500001072883606,
+        1.0800000429153442
+      ],
+      "palm_center_error_m": 4.460403188197543e-07,
+      "wrist_error_m": 9.508762439217458e-07
+    }
+  },
+  "cloth_coat": {
+    "covered": {
+      "crossed_garment_faces": 0
+    },
+    "released": {
+      "crossed_garment_faces": 1
+    }
+  },
+  "scope": "Source and static posture selection. Does not test fingers around bars, boot sole, a moving shirt or a release."
+}

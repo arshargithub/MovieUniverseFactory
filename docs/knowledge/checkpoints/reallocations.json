@@ -28,5 +28,35 @@
         }
       ]
     }
+  },
+  "shamla574": {
+    "task": "sikh552-rider-face-turban",
+    "method": "material-pattern-on-collar",
+    "after": "shamla573-judge-324",
+    "director": {
+      "path": "results/sikh574-cloth/director.txt",
+      "sha256": "c4bf3ea967d95d3dd3aa60f198962e9eadc6869185db6391a115a426cbe12e3b"
+    },
+    "disposition": {
+      "path": "results/sikh573-shamla/stopped-handoff.json",
+      "sha256": "e9ee76976a9f7bcbccae42e480cf00e7a80a24f0d27b846d41cf1abf48fea02f"
+    },
+    "baseline": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c307-meridians568-dress/scene.blend",
+      "sha256": "5345d4ff2a6293568e91991b6099840a7097349afb10ca45b89163e378b69ad4"
+    },
+    "target": "cloth surface and free-end connection",
+    "limit": 6,
+    "total_limit": 12,
+    "recipe": {
+      "operation": "nihang_patch",
+      "edits": [
+        {
+          "kind": "sikh_rider_surface_loft",
+          "target": "Sikh rider head",
+          "phase": "fixed_width_shamla_endpoints"
+        }
+      ]
+    }
   }
 }
