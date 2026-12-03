@@ -1,0 +1,72 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c365-drape577-covered/frame.png",
+        "sha256": "df0fe0df422cf6199f31ddc336867dd88bb58f7b8d0a13d90f1a1f06fdb9a962"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c365-matched/film-cameras.png",
+        "sha256": "77737c875670100fa75fbd6b74439be57973c0f692b9a43869d675d84516a65a"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c365-drape577-front/frame.png",
+        "sha256": "6c3b1fd74091f59094308e886ad0d8eef8b74cbeb47ea872f51b8436990ea78a"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c365-drape577-left/frame.png",
+        "sha256": "f39236a7996080171f2304dca8794a51f9965b4989bf24fb2e2dfee347adf296"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c365-drape577-high-rear/frame.png",
+        "sha256": "f07daa8e3433e4d79d81b8590ace1152f4297d952e3e44d2efd355a29570f74e"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c365-drape577-dress/scene.blend",
+        "sha256": "a73ce523605633be667c96b2199a3ddb4af12c910b59ae00b93f88e3e08af11f"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c365-drape577-rear/frame.png",
+        "sha256": "873a10f0e413c2138f872d7e6f135af7dfcdcd853497544edd7e44da82efd04c"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c365-drape577-right/frame.png",
+        "sha256": "b6857b87cf02cfd2a4571ee2d59e4832409144f11d78073771dd7392676336fc"
+      }
+    },
+    "version": "C365 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The outer wrap extends from the shoulder to the chest and the separate long sleeve remains visible beneath its opening. At both motorcycle cameras the dark layered coat retains its breadth and the diagonal band follows the torso.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "In the approach close the shoulder edge slopes into the armpit with a narrow shadow over the sleeve. Following the edge to its bottom shows a clean opening in the vest. The metal buckle, cloth lapel and wrist folds remain readable.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The intermediate and far-ear views keep the long sleeve seated under the outer layer. The reverse has a continuous rounded shoulder and the former ragged cluster at the bottom of the armhole is now a clean, tapered opening.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The neckline remains circumscribed by cloth at the midpoint and the rear. The leather crosses above the coat at the nape. The cuff stops at the ear and clears the face and crown. The two known nape points show leather and cloth respectively, with no skin protrusion.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 365,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

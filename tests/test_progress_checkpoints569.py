@@ -185,3 +185,26 @@ def test_task_topup_counts_already_planned_but_unused_first_slot(ledger):
     gov.amend_task_allocation(root, con, task, 'untouched-grant',
                               dict(task='t', allocation=3, authority=decision))
     assert gov.task_progress(gov.snapshot(con), 't')['remaining'] == 2
+
+
+def test_ordered_advance_needs_actual_clearance(ledger,monkeypatch):
+    from movie_factory import ordered_units555
+    root,con,_=setup(ledger)
+    open_window(ledger)
+    run(ledger,1,None)
+    monkeypatch.setattr(ordered_units555,'registered_package',lambda *args:None)
+    with pytest.raises(wf.Blocked,match='ORDERED_SUCCESSOR'):
+        cp.record(root,con,state(cycle=1),'advance','checkpoint_advance_unit',dict(window='w1'))
+    assert not gov.snapshot(con)['cycles']['t:1']['completed']
+
+
+def test_advancing_an_ordered_unit_keeps_proofs_and_prior_misses(ledger):
+    _,con,_=setup(ledger)
+    open_window(ledger)
+    snapshot=gov.snapshot(con)
+    entry=cp.eligible(snapshot,'t')
+    entry['methods']['brush']['misses']=1
+    cp.replay(snapshot,'checkpoint_advance_unit',dict(task='t',from_method='brush',id='done',method='scarf',plan={'path':'bound-plan'},receipt={'id':'verified'},next_unit='scarf',configuration=dict(limit=2,recipe={'operation':'scarf'})))
+    assert entry['retained']==[] and entry['window'] is None
+    assert entry['methods']['brush']==dict(misses=1,state='unit_complete',last_close='done')
+    assert 'brush' not in cp.status(snapshot,'t')['available_methods']

@@ -1207,7 +1207,7 @@ class Controller:
         require(action in {'node', 'migrate', 'scope_review', 'retire', 'invalidate',
                            'exception', 'rebind', 'allocation', 'task_allocation', 'profile', 'milestone',
                            'feature_scope438','checkpoint_enroll','checkpoint_reallocate','checkpoint_open','checkpoint_close',
-                           'checkpoint_investment'}, 'GOV397_ACTION')
+                           'checkpoint_investment','checkpoint_advance_unit'}, 'GOV397_ACTION')
         with self.transaction() as con:
             state = self._public(self._state(con, task))
             request_digest=pk.digest(dict(task=task,action=action,data=data))

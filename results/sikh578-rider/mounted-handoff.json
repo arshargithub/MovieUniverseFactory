@@ -1,0 +1,43 @@
+{
+  "definition": {
+    "path": "results/sikh576-jacket/order.json",
+    "sha256": "e3034d3381dc61dcce2e3ab3826436684f481a55e78fbe9d76edee0809a09072"
+  },
+  "parent": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c365-drape577-dress/scene.blend",
+    "sha256": "a73ce523605633be667c96b2199a3ddb4af12c910b59ae00b93f88e3e08af11f"
+  },
+  "next_unit": "fixed_width_shamla",
+  "target": "One broad panel seats under the crown in both wearing states, wraps the lower face to the far ear, and falls onto a dark cross-front shoulder in uneven layers like the Director photograph.",
+  "method": "fixed-material-on-qualified-seated-coat",
+  "recipe": {
+    "operation": "nihang_patch",
+    "edits": [
+      {
+        "kind": "sikh_rider_surface_loft",
+        "target": "Sikh rider head",
+        "phase": "fixed_width_on_mounted_wrap"
+      }
+    ],
+    "frame": 310,
+    "width": 768,
+    "height": 768,
+    "samples": 16
+  },
+  "base_recipe": {
+    "operation": "nihang_patch",
+    "edits": [
+      {
+        "kind": "sikh_rider_surface_loft",
+        "target": "Sikh rider head",
+        "phase": "fixed_width_shamla_endpoints"
+      }
+    ],
+    "frame": 310,
+    "width": 768,
+    "height": 768,
+    "samples": 16
+  },
+  "limit": 6,
+  "total_limit": 18
+}

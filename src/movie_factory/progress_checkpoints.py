@@ -38,6 +38,12 @@ def replay(s, kind, d):
         for method in rule['methods'].values():
             method.setdefault('total_limit', rule['ceiling'])
         rule['ceiling']=d['ceiling']
+    elif kind == 'checkpoint_advance_unit':
+        previous=entry['methods'][d['from_method']]
+        previous.update(state='unit_complete',last_close=d['id'])
+        entry.setdefault('ordered_handoffs',{})[d['method']]={'plan':d['plan'],'receipt':d['receipt'],'next_unit':d['next_unit']}
+        entry['window']=None
+        entry['rule']['methods'][d['method']]=d['configuration']
     elif kind == 'checkpoint_reallocate':
         entry['rule']['methods'][d['method']] = d['configuration']
     elif kind == 'checkpoint_open':
@@ -118,7 +124,7 @@ def status(s, task):
     available = []
     for name, limits in e['rule']['methods'].items():
         used = sum(v.get('checkpoint_method') == name and v['task'] == task for v in s['cycles'].values())
-        if e['methods'].get(name, {}).get('state') != 'retired' and used < limits.get('total_limit',e['rule']['ceiling']):
+        if e['methods'].get(name, {}).get('state') not in ('retired','unit_complete') and used < limits.get('total_limit',e['rule']['ceiling']):
             available.append(name)
     if all_retained and not invalid and not w:
         action='scoped_targets_met'
@@ -156,7 +162,52 @@ def record(root,con,state,ident,action,data):
     gov.need(e is not None,'CHECKPOINT_NOT_ENROLLED')
     rule=e['rule'];w=e['window'];st=status(s,task)
     gov.need(not con.execute('SELECT 1 FROM heavy_job').fetchone(),'ACTIVE_JOB')
-    if action=='checkpoint_reallocate':
+    if action=='checkpoint_advance_unit':
+        from . import ordered_units555 as ordered, output_review485 as eyes
+        gov.need(w and w['id']==data['window'] and st['action'] in ('continue','judge_window'),
+                 'CHECKPOINT_CURRENT_WINDOW_REQUIRED')
+        package=ordered.registered_package(root,con,state)
+        gov.need(package and 0<len(package[2])<len(package[1]['units']), 'CHECKPOINT_ORDERED_SUCCESSOR')
+        definition,plan,clears=package
+        cleared=clears[-1]
+        next_unit=plan['units'][len(clears)]
+        gov.need(cleared['cycle']==state['cycle'] and cleared['receipt']==data['receipt']
+                 and cleared['definition']==definition and cleared['unit']==state['brief']['micro_unit555']['unit']
+                 and next_unit['name']==data['next_unit'], 'CHECKPOINT_CURRENT_UNIT_CLEARANCE')
+        receipt=eyes._receipt(root,con,cleared['receipt'],acceptance_required=False)
+        gov.need(receipt['visual_verdict']=='PASS' and not receipt['stale_by_new_evidence'],
+                 'CHECKPOINT_STALE_UNIT_CLEARANCE')
+        rc.binding(root,cleared['native'])
+        cycles=charged(s,e)
+        gov.need(any(v['cycle']==state['cycle'] for v in cycles)
+                 and all(v['completed'] for v in cycles if v['cycle']!=state['cycle']),
+                 'CHECKPOINT_UNRESOLVED_CYCLES')
+        rc.binding(root,data['plan'])
+        transfer=pk.read_json(root,data['plan']['path'])
+        gov.need(transfer['definition']==definition and transfer['parent']==cleared['native']
+                 and transfer['next_unit']==next_unit['name'] and transfer['target']==next_unit['target'],
+                 'CHECKPOINT_UNIT_HANDOFF_SCOPE')
+        method=transfer['method']
+        recipe=transfer['recipe']
+        original=transfer['base_recipe']
+        gov.need(pk.digest(original) in next_unit['edit_recipes'] and len(original.get('edits',[]))==1
+                 and len(recipe.get('edits',[]))==1 and isinstance(recipe['edits'][0],dict)
+                 and all(recipe.get(k)==v for k,v in original.items() if k!='edits')
+                 and set(recipe)==set(original)
+                 and {k:v for k,v in original['edits'][0].items() if k!='phase'}==
+                     {k:v for k,v in recipe['edits'][0].items() if k!='phase'},
+                 'CHECKPOINT_SUCCESSOR_RECIPE')
+        gov.need(recipe.get('operation')=='nihang_patch' and isinstance(recipe.get('edits'),list)
+                 and len(recipe['edits'])==1 and method not in rule['methods'] and method not in rule['retired']
+                 and not any(v['recipe'].get('edits')==recipe['edits'] for v in rule['methods'].values())
+                 and 0<transfer['limit']<=transfer['total_limit']<=gov.task_progress(s,task)['remaining'],
+                 'CHECKPOINT_UNIT_HANDOFF_BOUNDS')
+        gov.finish_cycle(con,state,'PASS',ident+':scoped-cycle')
+        payload=dict(task=task,id=ident,from_method=w['method'],window=w['id'],method=method,
+                     unit=cleared['unit'],next_unit=next_unit['name'],receipt=cleared['receipt'],
+                     plan=data['plan'],configuration=dict(recipe=recipe,limit=transfer['limit'],
+                     total_limit=transfer['total_limit'],target=w['target']))
+    elif action=='checkpoint_reallocate':
         registry=data['registry']
         gov.need(registry['path']=='docs/knowledge/checkpoints/reallocations.json','CHECKPOINT_REALLOCATION_REGISTRY')
         rc.binding(root,registry)
@@ -182,7 +233,7 @@ def record(root,con,state,ident,action,data):
         gov.need(not w and st['action']=='select_window','CHECKPOINT_ALREADY_OPEN_OR_REVIEW_DUE')
         gov.need(method in rule['methods'] and method not in rule['retired'],'CHECKPOINT_UNKNOWN_OR_RETIRED_METHOD')
         last=e['methods'].get(method,{})
-        gov.need(last.get('state')!='retired','CHECKPOINT_RETIRED_METHOD')
+        gov.need(last.get('state') not in ('retired','unit_complete'),'CHECKPOINT_RETIRED_METHOD')
         charged_method=sum(v.get('checkpoint_method')==method and v['task']==task for v in s['cycles'].values())
         method_rule=rule['methods'][method]
         method_remaining=method_rule.get('total_limit',rule['ceiling'])-charged_method
@@ -283,6 +334,20 @@ def native_parent(root,con,state,parent,recipe):
     gov.need(w and recipe is not None,'CHECKPOINT_NATIVE_OPERATION_REQUIRED')
     admission(root,s,state,None,None)
     allowed=[e['rule']['baseline']]
+    handoff=e.get('ordered_handoffs',{}).get(w['method'])
+    if handoff:
+        from . import ordered_units555 as units, output_review485 as eyes
+        package=units.registered_package(root,con,state)
+        gov.need(package and package[2] and len(package[2])<len(package[1]['units'])
+                 and package[1]['units'][len(package[2])]['name']==handoff['next_unit']
+                 and package[2][-1]['receipt']==handoff['receipt'], 'CHECKPOINT_UNIT_PARENT_REOPENED')
+        rc.binding(root,handoff['plan'])
+        transfer=pk.read_json(root,handoff['plan']['path'])
+        gov.need(package[2][-1]['native']==transfer['parent'], 'CHECKPOINT_UNIT_PARENT_MISMATCH')
+        current=eyes._receipt(root,con,handoff['receipt'],acceptance_required=False)
+        gov.need(current['visual_verdict']=='PASS' and not current['stale_by_new_evidence'],
+                 'CHECKPOINT_STALE_UNIT_CLEARANCE')
+        allowed.append(transfer['parent'])
     for ident in e['retained']:
         if live_proof(s,task,ident):
             evidence=s['proofs'][ident]['evidence']

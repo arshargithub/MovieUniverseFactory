@@ -23,6 +23,10 @@ def outer_wrap(p, inner):
     normals=np.cross(across,along)
     normals/=np.maximum(np.linalg.norm(normals,axis=2,keepdims=True),1.e-10)
     cloth=[];faces=[];materials=[]
+    anchors=[];directions=[];weights=[]
+    axis=grid.mean(axis=1)
+    for _ in range(5):
+        axis[1:-1]=(axis[:-2]+2*axis[1:-1]+axis[2:])*.25
     lengths=42
     bottom,top=2,p.H-1
     cache={}
@@ -42,7 +46,17 @@ def outer_wrap(p, inner):
                 normal/=max(1.e-8,np.linalg.norm(normal))
                 arm_edge=(lengths-k if side in (0,2) else k)/lengths
                 dist=arm_edge*(end-start)*2*np.pi
-                lift=.003+.006*np.sin(np.pi*u)
+                radial=pos-axis[j]
+                radial[2]*=.25
+                radial/=max(1.e-8,np.linalg.norm(radial))
+                # At the armpit the instantaneous surface normal can face
+                # back into the torso. Bound the outward cloth direction
+                # by the overall cross section of the garment.
+                compression=np.exp(-((u-.57)/.19)**4)
+                blend=compression*np.exp(-(dist/.48)**2)
+                normal=(1-.82*blend)*normal+.82*blend*radial
+                normal/=max(1.e-8,np.linalg.norm(normal))
+                lift=.006+.008*np.sin(np.pi*u)
                 # A broad hanging fold with a turned-under lip. It narrows
                 # at the pit and collar and runs down the chest, independent
                 # of the direction of the humerus.
@@ -54,14 +68,30 @@ def outer_wrap(p, inner):
                 token=(j,round(t,8))
                 if token not in cache:
                     cache[token]=len(cloth)
-                    cloth.append(Vector(pos+normal*lift))
+                    cloth.append(pos+normal*lift)
+                    anchors.append(pos);directions.append(normal)
+                    weights.append(blend)
                 row.append(cache[token])
             if prior:
                 for k in range(lengths):
                     faces.append((prior[k],prior[k+1],row[k+1],row[k]))
                     materials.append(1 if (k==0 and side==0 or k==lengths-1 and side==3) else 0)
             prior=row
-    return cloth,faces,materials
+    points=np.asarray(cloth);anchors=np.asarray(anchors);directions=np.asarray(directions)
+    # Let the weave span depressions in the underarm instead of following
+    # every turn of the inner tunic. Preserve the actual supporting surface
+    # and taper the fairing to zero before the shoulder top and waist.
+    quads=np.asarray(faces)
+    pairs=np.unique(np.sort(np.stack((quads,np.roll(quads,-1,axis=1)),axis=-1).reshape(-1,2),axis=1),axis=0)
+    left,right=np.concatenate((pairs,pairs[:,::-1])).T
+    degree=np.bincount(left)
+    weight=.72*np.asarray(weights)[:,None]
+    for _ in range(64):
+        average=np.column_stack([np.bincount(left,weights=points[right,i])/degree for i in range(3)])
+        points+=weight*(average-points)
+        clearance=((points-anchors)*directions).sum(axis=1)
+        points+=np.maximum(.004-clearance,0)[:,None]*directions
+    return [Vector(v) for v in points],faces,materials
 
 
 def build(out,root,parent,control,h):

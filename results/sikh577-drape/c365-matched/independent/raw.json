@@ -1,0 +1,198 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "right",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Ear-side reach shows the raised sleeve, opposite shoulder, collar and dimensional leather. The crossed arm obscures part of the chest and its shoulder attachment."
+      },
+      {
+        "id": "rear",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Rear view reveals the raised shoulder, descending armhole seam, leather over the back and exposed nape; the front wrap is hidden."
+      },
+      {
+        "id": "mid_reach",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Intermediate reach exposes the chest wrap, shoulder overlap, bent sleeve and leather attachment with less obstruction than the ear endpoint."
+      },
+      {
+        "id": "approach_close",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Illuminated approach shows both shoulder silhouettes, sleeve transitions, crossed front and leather at the bars."
+      },
+      {
+        "id": "film_cameras",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The supplied approach and ear-reach framings are readable. Lower panels are enlarged details of those same frames, not independent views."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "PASS",
+        "observation": "The visible costume retains the reference's broad shoulders, dark crossed front, substantial sleeves and contrasting brown leather. The reference's lit shoulder has an overlapping cloth boundary descending toward the armpit; the candidate's shoulder overlap and descending seam read consistently with that draped construction. The leather has visible width, edge thickness, hardware and a continuous route across the shoulder and back.",
+        "reference_comparable": true,
+        "projection_limits": "The portrait establishes design and layering; its standing crop does not establish seated mechanics or hidden attachments. Temporary fitting illumination is excluded.",
+        "views": [
+          "film_cameras",
+          "approach_close",
+          "right",
+          "rear",
+          "mid_reach"
+        ],
+        "mismatches": [],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "PASS",
+        "observation": "At approach, the shoulder cloth extends into the sleeve region with a descending armhole boundary, rather than reading as an isolated cap. Both sleeves retain volume, the wrapped front remains legible and the bandolier follows the chest. No exposed near-side armhole opening is established by these views.",
+        "reference_comparable": true,
+        "projection_limits": "The headlamp obscures part of the torso in the intended framing; approach_close supplies the revealing upper-costume comparison.",
+        "views": [
+          "film_cameras",
+          "approach_close"
+        ],
+        "mismatches": [],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "PASS",
+        "observation": "The intermediate and ear-side poses retain a connected shoulder-to-sleeve form and a bent, volumetric sleeve across the chest. The rear view supports the same draped armhole construction behind the raised shoulder. The visible leather remains dimensional and follows the torso without an evident floating span or abrupt twist.",
+        "reference_comparable": true,
+        "projection_limits": "The crossed arm hides part of its front attachment at the endpoint; the intermediate and rear views provide complementary inspection. These stills establish the supplied poses only.",
+        "views": [
+          "film_cameras",
+          "right",
+          "rear",
+          "mid_reach"
+        ],
+        "mismatches": [],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "The brow and visible face remain clear of jacket folds and leather. The raised cuff terminates below the hand without an evident collision with the head. The rear view shows exposed nape above a continuous collar edge, with the strap passing over the shoulder away from the neck.",
+        "reference_comparable": true,
+        "projection_limits": "The beard, head wrap and raised hand conceal portions of the neck and ear interface. Future cloth release and unfinished hand clasp are outside this still-wardrobe review.",
+        "views": [
+          "film_cameras",
+          "approach_close",
+          "right",
+          "rear",
+          "mid_reach"
+        ],
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "PASS",
+      "observation": "Across the supplied intended and revealing stills, the visible shoulders, sleeves, crossed arm, head interfaces, leather and neck seam read coherently with the governing layered-jacket design. No additional blocking affected-region mismatch is established.",
+      "views": [
+        "right",
+        "rear",
+        "mid_reach",
+        "approach_close",
+        "film_cameras"
+      ],
+      "unlisted_findings": []
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23a73-5ca8-7f91-b698-4fb0a751e2bb",
+    "turn_id": "01a23a73-5d23-7501-874d-c405ae1d53c4",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21722,
+        "inputTokens": 18596,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3126,
+        "reasoningOutputTokens": 2070
+      },
+      "last": {
+        "totalTokens": 21722,
+        "inputTokens": 18596,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3126,
+        "reasoningOutputTokens": 2070
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}
