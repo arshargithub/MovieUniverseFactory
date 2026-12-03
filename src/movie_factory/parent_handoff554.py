@@ -32,5 +32,18 @@ def validate(root, state, reason, progress, evidence):
         if row['action'] != 'integrated':
             if not stopped or not row.get('reason') or not row.get('alternatives_examined'):
                 raise ValueError('PARENT554_OPEN_OUTCOME')
+    if stopped:
+        for row in rows.values():
+            if row['action'] == 'integrated':
+                continue
+            for option in row['alternatives_examined']:
+                if not isinstance(option, dict) or not option.get('method'):
+                    raise ValueError('PARENT577_UNASSESSED_ALTERNATIVE')
+                boundary = option.get('boundary')
+                if boundary == 'within_grant':
+                    raise ValueError('PARENT554_AUTHORIZED_WORK_REMAINS')
+                if boundary not in {'external_dependency', 'material_direction', 'missing_authority', 'demonstrated_infeasibility'} or not option.get('consequence'):
+                    raise ValueError('PARENT577_UNSUPPORTED_STOP')
+                rc.binding(root, option['evidence'])
     if stopped and all(row['action']=='integrated' for row in rows.values()):
         raise ValueError('PARENT554_NO_BLOCKER')

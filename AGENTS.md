@@ -47,6 +47,8 @@ audience-visible outcome, included/excluded scope, evidence, remaining blocker
 and one concrete next work package with its exit criteria. Check the actual
 response against this contract; recording a rule is not applying it.
 
+Director577: switch tactical execution methods internally within the existing grant. Record the evidence and first discriminating test. An empty method registry alone cannot trigger a Director handoff.
+
 Director554: deliver the integrated parent package. A failed review, completed micro-task or expired method trial stays internal while another authorized action can advance the requested outcome within the remaining grant. Apply docs/knowledge/PARENT_GRANT_554.md before a stopped handoff. Keep method retirements, actual quality evidence and the original cycle ledger.
 
 Director555: sequence dependent appearance and motion micro-tasks. Freeze the candidate and compare it with the positive reference at the intended and revealing angles. Record the builder’s verdict before a fresh independent critic reviews the same candidate. FAIL, NOT_RUN or missing evidence keeps that unit active. Both reviews must clear it before starting dependent construction. Intermediate clearance belongs inside the parent grant. Changes to a cleared input invalidate downstream evidence. Register the ordered units and their exact operations in the controller for a substantial dependent package.

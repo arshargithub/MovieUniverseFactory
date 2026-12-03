@@ -78,3 +78,18 @@ def test_prepending_a_new_unit_preserves_the_original_order_and_any_clearances(t
     later = bind('third.json', dict(expanded, previous=new, units=[unit('nose'), *expanded['units']]))
     with pytest.raises(ValueError, match='PRESERVE_OPEN_PACKAGE'):
         ordered.register(controller, 'actor', later, 'would-discard-clearance', prepend_to=new)
+
+def test_alternative_is_scoped_to_its_exact_open_unit_and_window(tmp_path):
+    con = sqlite3.connect(':memory:')
+    ledger.install(con)
+    recipe = dict(operation='nihang_patch', edits=['separate leather'])
+    plan = tmp_path/'order.json'
+    plan.write_text(json.dumps({'units':[{'name':'jacket','edit_recipes':['old']}, {'name':'shamla','edit_recipes':['later']}]}))
+    bound = dict(path=plan.name, sha256=pk.file_hash(plan))
+    ledger.append(con, 'order','ordered555_plan', dict(task='rider',definition=bound))
+    ledger.append(con, 'switch','ordered555_alternative', dict(task='rider',definition=bound,unit='jacket',recipe=pk.digest(recipe),window='strap'))
+    state = dict(task='rider',brief=dict(checkpoint569='strap',micro_unit555=dict(unit='jacket',definition=bound)))
+    ordered.before_edit(tmp_path,con,state,recipe,None)
+    state['brief']['checkpoint569']='next'
+    with pytest.raises(ValueError,match='UPSTREAM_REVIEW_REQUIRED'):
+        ordered.before_edit(tmp_path,con,state,recipe,None)

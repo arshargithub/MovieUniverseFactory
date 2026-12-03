@@ -78,6 +78,25 @@ def before_handoff(root,con,state,reason):
             eyes._receipt(root,con,row['receipt'],acceptance_required=False)
 
 
+def register_method(controller, task, unit_name, recipe, window, event_id):
+    """Bind a replacement recipe to the active unit and its finite method window."""
+    from . import production_governance as gov, progress_checkpoints as checkpoints
+    with controller.transaction() as con:
+        state = controller._state(con, task)
+        definition, plan, clears = chain(controller.root, con, state)
+        require(len(clears) < len(plan['units']) and plan['units'][len(clears)]['name'] == unit_name,
+                'METHOD_WRONG_UNIT')
+        snapshot = gov.snapshot(con)
+        entry = checkpoints.eligible(snapshot, task)
+        require(entry and entry['window'] and entry['window']['id'] == window, 'METHOD_WINDOW_REQUIRED')
+        method = entry['window']['method']
+        pattern = entry['rule']['methods'][method]['recipe']
+        require(recipe.get('operation') == 'nihang_patch' and recipe.get('edits') == pattern.get('edits'),
+                'METHOD_RECIPE_MISMATCH')
+        eyes.append(con, event_id, 'ordered555_alternative', dict(task=task, definition=definition,
+                    unit=unit_name, recipe=pk.digest(recipe), window=window))
+
+
 def before_edit(root,con,state,recipe,parent):
     if not recipe or recipe.get('operation') in {'nihang_render','nihang_frames','nihang_evidence517','nihang_save'}:return
     active=registered_package(root,con,state)
@@ -85,7 +104,12 @@ def before_edit(root,con,state,recipe,parent):
     bound,plan,clears=active
     require(len(clears)<len(plan['units']),'CLOSED_PACKAGE')
     unit=plan['units'][len(clears)]
-    require(pk.digest(recipe) in unit['edit_recipes'],'UPSTREAM_REVIEW_REQUIRED')
+    digest = pk.digest(recipe)
+    if digest not in unit['edit_recipes']:
+        expected = dict(task=state['task'], definition=bound, unit=unit['name'], recipe=digest,
+                        window=state['brief'].get('checkpoint569'))
+        require(expected['window'] and any(event['kind'] == 'ordered555_alternative'
+                and event['data'] == expected for event in eyes.events(con)), 'UPSTREAM_REVIEW_REQUIRED')
     require(state['brief'].get('micro_unit555')==dict(definition=bound,unit=unit['name']),'WRONG_OR_MISSING_UNIT')
     if clears:
         require(parent==clears[-1]['native'],'DEPENDENCY_NATIVE_MISMATCH')

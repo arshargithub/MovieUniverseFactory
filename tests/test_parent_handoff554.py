@@ -16,5 +16,11 @@ def test_rejected_child_and_partial_package_never_end_the_parent_grant(tmp_path)
     done=dict(action='integrated',evidence=source)
     for reason,rows,msg in [('director_review',{'groom':done},'INCOMPLETE_SCOPE'),('method_stop',dict(groom=dict(action='continue_internally'),cloth=done),'AUTHORIZED_WORK'),('director_review',dict(groom=done,cloth=dict(action='external_blocker',evidence=source)),'OPEN_OUTCOME')]:
         with pytest.raises(ValueError,match=msg):try_handoff(reason,rows)
-    try_handoff('method_stop',dict(groom=done,cloth=dict(action='material_choice',evidence=source,reason='Requires different attire',alternatives_examined=['existing attire'])))
+    def stopped(options):
+        try_handoff('method_stop', dict(groom=done, cloth=dict(action='material_choice', evidence=source, reason='Scope', alternatives_examined=options)))
+    with pytest.raises(ValueError, match='UNASSESSED_ALTERNATIVE'):
+        stopped(['change the garment construction'])
+    with pytest.raises(ValueError, match='AUTHORIZED_WORK_REMAINS'):
+        stopped([dict(method='Fit a separate shoulder seam', boundary='within_grant')])
+    stopped([dict(method='Simplify the costume', boundary='material_direction', consequence='Removes the approved layered shoulder', evidence=source)])
     try_handoff('director_review',dict(groom=done,cloth=done))
