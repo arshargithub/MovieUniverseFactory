@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": "results/sikh578-rider/c396-shamla/seam-shoulder.jpg",
+        "sha256": "eaed1170694a55c43c4d01ae13f77e9b2418af6417ab87227ef67270e22bfaf3"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c396-shamla/comparison.jpg",
+        "sha256": "81053e6faf915f3dae25ff508e880b008189faec50c455c3e02388b3e66f6e3f"
+      },
+      "masked_comparison": {
+        "path": "results/sikh578-rider/c396-shamla/masked-comparison.jpg",
+        "sha256": "c08b0ec7cd9d0900f10fbcab87cad840461137f0fffe3b71992e37fc866435d9"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c396-shamla/mounted.jpg",
+        "sha256": "b8d0a42e9962383425562e02dc3c86eae80f3ac56f2824a0e2b77a2e2f314b41"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c396-mounted578-dress/scene.blend",
+        "sha256": "5d5466611fe7d04d77010a686f8a9b3ee13b56a70509fb4bf495578708e64145"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c396-mounted578-right/frame.png",
+        "sha256": "dd4915b0836aa8e52084c3aa991ee335ee4f209e45cd1a14e0576fbdc56f9fdb"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c396-shamla/ear-comparison.jpg",
+        "sha256": "119e5a790e48377d17f487430794ba08db2e12dff0ddd8b01102b3e0b76d1823"
+      },
+      "sections": {
+        "path": "results/sikh578-rider/c396-shamla/native-sections.jpg",
+        "sha256": "49f7f68f48a3f60241a14ff88ecd19ae75a3a0bd554d5f2ba6dee46bfaa6b52b"
+      }
+    },
+    "version": "C396 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The panel opens over the shoulder and the frontal hem now has two uneven leaves, clear of the band and buckle. In the front and reverse the shoulder still opens too early and the first turn looks stiff. The release coordinate grid also acquires a 22.6 cm weft at the buckle while its covered counterpart is 18 cm."
+      ],
+      "observation": "The panel opens over the shoulder and the frontal hem now has two uneven leaves, clear of the band and buckle. In the front and reverse the shoulder still opens too early and the first turn looks stiff. The release coordinate grid also acquires a 22.6 cm weft at the buckle while its covered counterpart is 18 cm.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The worn shoulder-side view shows an unbroken fall onto the jacket. It is close to the shoulder across the first load and again below the band. The posed shirt, leather, hardware, buckle and collar have zero native intersection pairs. A middle group of troughs bridges up to 9.5 mm from the surface.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Both states have zero source and receiving skin or turban intersections. The final seven material samples that form the held corner are all behind the actual crown turn in the ear camera. The lower free edge is visible along the cheek as intended.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The lower face remains covered and the face, dressed beard and sheet are clear. The close arrival crop has a squared lower front edge, with too little diagonal tension and too little under-chin return compared with the concept. The checks apply to both still endpoints only."
+      ],
+      "observation": "The lower face remains covered and the face, dressed beard and sheet are clear. The close arrival crop has a squared lower front edge, with too little diagonal tension and too little under-chin return compared with the concept. The checks apply to both still endpoints only.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 396,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

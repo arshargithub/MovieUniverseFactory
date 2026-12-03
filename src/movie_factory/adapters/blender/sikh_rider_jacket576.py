@@ -332,7 +332,7 @@ def capture(out,scene,q,report,control,root,snapshot):
     frames=dict(frames=[dict(frame=q['frame'],source_frame=frame,view=q['view'],engine='CYCLES',samples=q['samples'],camera_matrix=[list(r) for r in camera.matrix_world],sha256=hashlib.sha256((out/'frame.png').read_bytes()).hexdigest(),purpose=label)])
     if scene.get('mounted_shamla578'):
         frames['wearing_state']='covered' if covered else 'released'
-        frames['body_pose']=frame if covered else 13
+        frames['body_pose']=scene.frame_current
     if scene.get('drape577') and not scene.get('mounted_shamla578') and q['frame'] in (315,324):
         import importlib.util
         spec=importlib.util.spec_from_file_location('drape577',Path(__file__).with_name('sikh_rider_drape577.py'))

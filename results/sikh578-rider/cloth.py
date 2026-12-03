@@ -10,13 +10,15 @@ pocket_mode=(D/'pocket-window.json').exists()
 why='Refit the face covering to the actual receiving space between the fitted turban and current temple, preserving seated shoulder bearing.' if pocket_mode else 'Fit the measured cloth panel in crown coordinates to the outermost registered surface of the actual seated shoulder, collar and bandolier. Check a face wrap and the released fall against the mirrored reference.'
 A=Path('results/sikh577-drape/director.txt')
 parent=p.load(D/'mounted-handoff.json')['parent'];fall_mode=(D/"fall-window.json").exists()
-selected_edit=loft.FALL_EDIT if fall_mode else loft.RETHREAD_EDIT
+neck_mode=(D/"neck-window.json").exists()
+selected_edit=loft.NECK_EDIT if neck_mode else loft.FALL_EDIT if fall_mode else loft.RETHREAD_EDIT
+if neck_mode:why="Dress the under-chin fold on the registered neck and shoulder surfaces. Verify the true common breadth in both wearing states."
 args=(parent,selected_edit if pocket_mode else loft.MOUNTED_SHAMLA_EDIT,'mounted578',why,[319,324,328,329,344,345])
 views=['dress','front','left','right','rear','covered','high-rear','ear-covered','ear-cutaway','root-detail','root-cutaway']
 def stages(*aa):
     p.crown_plan.views[:]=views
     spec=p.stages(*aa);b=spec['STRATEGIZING']['brief']
-    for src in [O,A,D/'mounted-handoff.json',D/('fall-window.json' if fall_mode else 'pocket-window.json' if pocket_mode else 'mounted-window.json'),*map(lambda ref:Path(ref['path']),unit['references']),Path('results/sikh577-drape/c365-matched/independent/receipt.json')]:
+    for src in [O,A,D/'mounted-handoff.json',D/('neck-window.json' if neck_mode else 'fall-window.json' if fall_mode else 'pocket-window.json' if pocket_mode else 'mounted-window.json'),*map(lambda ref:Path(ref['path']),unit['references']),Path('results/sikh577-drape/c365-matched/independent/receipt.json')]:
         ref=p.bind(src);b['source_bindings'][ref['path']]=ref
     b.update(scope='Connected cloth from the lower crown around the face to its ear tuck, and down over the dressed shoulder in release.',intent=target,audience_result=target,strategy=why,early_proof='Compare the complete hem and shoulder turn in frontal, both three-quarters and reverse, then inspect the covered bar and tuck endpoint.')
     b['requirements'][0]['criterion']=target

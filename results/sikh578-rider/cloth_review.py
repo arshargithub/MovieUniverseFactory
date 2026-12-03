@@ -88,6 +88,16 @@ with p.scope():
         role='The seated man on the right controls the material fall and broken hem. The sheet mirrors only the photograph. Judge the whole released shape in comparison, both obliques and back, and examine seated collar contact. The two images in mounted show the covered state. For each PASS give both intended and revealing view IDs. Use the director photograph for the cloth. The approved film portrait supplies the rider identity; the film camera and seated pose can differ.'
         for b in notes:role+='\n\n'+Path(b['path']).read_text().strip()
         refs=[dict(id='director_photo',image=photo,role=role,role_sources=notes,limits='Mirror direction only. The photograph does not show the hidden attachment or motion.',whole_form_authority=True,whole_form_cells=cells),dict(id='film_portrait',image=concept,role='Use for actor, separate dark leather and layered riding coat, beard, indigo turban and exposed face.',limits='The reference photograph governs the fall.')]
+        if n>=392:
+            masked=p.bind('.runtime/art-direction/series01-sikh257/sikh-moonlit-concept-v01.png')
+            masked_img=Image.open(masked['path'])
+            out['masked_comparison']=plate('masked-comparison',[('Arrival concept, costume direction',masked_img),('Mounted native, covered',imgs['covered'])])
+            film=plate('film-designs',[('Arrival, lower face covered',masked_img),('Exposed actor, identity',Image.open(concept['path']))])
+            if n>=396:
+                detail=masked_img.crop((353,245,643,641))
+                film=plate('film-designs',[('Masked rider, complete design',masked_img),('Cheek, jaw and neck folds',detail),('Exposed rider',Image.open(concept['path']))])
+                refs[0]['role']+=' The free end is held at the receiving ear by its upper corner. The rest of that edge follows the jaw. Use the cutaway to see that actual corner and the worn view to judge the silhouette.'
+            refs[-1].update(image=film,role='The arrival illustration governs the covered lower-face silhouette. The exposed design governs identity and garment. Compare each to its corresponding actual wearing state.',limits='These illustrations do not prove the concealed beard arrangement, fabric length, attachment, or movement.')
         p.write(folder/'independent-input.json',dict(domain=unit['target'],candidate=dict(version=f'C{n} mounted shamla',artifacts=out),references=refs,views=views,criteria=['two_view_fit']))
         print(stats)
     else:

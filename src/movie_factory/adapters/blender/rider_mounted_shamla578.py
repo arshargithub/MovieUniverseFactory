@@ -20,7 +20,7 @@ def fit_drape(seed, front_depth):
     return solver.solve(seed, front_depth)
 
 
-def build(out,root,parent,control,h,*,measured_tuck=False,folded_fall=False):
+def build(out,root,parent,control,h,*,measured_tuck=False,folded_fall=False,neck_form=False):
     import bpy
     from mathutils import Vector, Matrix
     from mathutils.bvhtree import BVHTree
@@ -126,22 +126,42 @@ def build(out,root,parent,control,h,*,measured_tuck=False,folded_fall=False):
         temple=importlib.util.module_from_spec(spec);spec.loader.exec_module(temple)
         rest,backing=temple.inner_turn(crown,first,skin,wrapped)
     if folded_fall:
-        fall=root/'results/sikh578-rider/corrected-bearing.npz'
-        h.checked(fall,'fc350a4d62e88d5a38eb9d3046ed1ba95062a6df833b7c9d152466780f6078d0')
+        fall=root/'results/sikh578-rider/supported-turn.npz'
+        if neck_form:
+            fall=root/'results/sikh578-rider/bent-corner-supported-fall.npz'
+        h.checked(fall,'4e442d0868d6de57f50de5695403b77b959bbf222a967eaff752a469df350beb' if neck_form else 'cbc54460e12704b97bd1dfcb8dfa141b5d19370b13b8399b41c0b075b62f2543')
         actual=np.load(fall,allow_pickle=False)['released']
-        yy=np.arange(len(actual));hardware=np.minimum(abs(yy-48),abs(yy-67))
-        actual[:,:,1]-=(.030*np.exp(-.15*hardware**2))[:,None]
-        cheek=root/'results/sikh578-rider/returned-cheek.npz'
-        h.checked(cheek,'004ae595675276ece0773a4cf7e2c634884e151e1e3a27211a9807c52f2681d2')
+        cheek=root/'results/sikh578-rider/worn-weft-final.npz'
+        if neck_form:
+            cheek=root/'results/sikh578-rider/curved-jaw-hem.npz'
+        h.checked(cheek,'4e1f56bebf85911ce2c8d4ba0e043d610c90e0b2d73f74491f1e33839eefdd20' if neck_form else 'df7c8011ff13df8d0ab09b7c9f5ef7ea6fe19db87bfda058a06e0f39b89b7ac0')
         wrapped=np.load(cheek,allow_pickle=False)['covered']
         spec=importlib.util.spec_from_file_location('mounted_face_envelope',Path(__file__).with_name('rider_mounted_face578.py'))
         face_fit=importlib.util.module_from_spec(spec);spec.loader.exec_module(face_fit)
-        wrapped,groom_clearance=face_fit.fit(bpy,crown,wrapped,fabric.layout,out)
+        spec=importlib.util.spec_from_file_location('wardrobe_pressure',Path(__file__).with_name('rider_dressed_cover578.py'))
+        dressing=importlib.util.module_from_spec(spec);spec.loader.exec_module(dressing)
+        key=keys['Cover tucked above left ear'];value=key.value
+        objects=dressing.tuck_hair(bpy,crown,key)
+        try:
+            key.value=1.;bpy.context.view_layer.update()
+            if neck_form:
+                wrapped,groom_clearance=face_fit.fit(bpy,crown,wrapped,fabric.layout,out,dressing=dressing,fit_existing=True)
+            else:
+                groom_clearance=dict(after=face_fit.fit(bpy,crown,wrapped,fabric.layout,out,measure_only=True),worn_beard=True)
+            groom_clearance['dressed_objects']=objects
+        finally:
+            key.value=value;bpy.context.view_layer.update()
+        cover_key=keys['Cover tucked above left ear']
+        for index in np.flatnonzero(np.any(rest!=backing,axis=1)):
+            cover_key.data[int(index)].co=rest[index]
+        rest,backing=temple.inner_turn(crown,first,skin,wrapped)
     verified=fabric.attach(bpy,scene,crown,first,seam,actual,wrapped,mesh.materials[-1],anchor=anchor)
     if measured_tuck:
         spec=importlib.util.spec_from_file_location('mounted_cotton_uv',Path(__file__).with_name('rider_cloth_uv578.py'))
         textile_uv=importlib.util.module_from_spec(spec);spec.loader.exec_module(textile_uv)
         textile_uv.assign(bpy,bpy.data.objects['Shamla | evaluated textile pattern'],*actual.shape[:2],root,h)
+        if neck_form:
+            textile_uv.finish_folds(mesh.materials[-1])
         shell,lip,pocket_evidence=temple.outer_lap(bpy,crown,first,rest,backing)
         vertices,ff=fabric.layout(wrapped)
         tail=[f for f in ff if min(f)>=len(vertices)-27*wrapped.shape[1]]
@@ -178,7 +198,7 @@ def build(out,root,parent,control,h,*,measured_tuck=False,folded_fall=False):
     report['actual_clothing_distances_m']=[[min(surface.find_nearest(Vector(point))[3] for surface in surfaces)*report['head_scale'][0] for point in row] for row in actual]
     spec=importlib.util.spec_from_file_location('mounted_section',Path(__file__).with_name('rider_section578.py'))
     cutaway=importlib.util.module_from_spec(spec);spec.loader.exec_module(cutaway)
-    report['evaluated_sections']=cutaway.sections(bpy,crown,keys,mesh.materials[-1],float(np.median(wrapped[-1,:,2])))
+    report['evaluated_sections']=cutaway.sections(bpy,crown,keys,mesh.materials[-1],float(np.median(wrapped[-1,24:,2])) if folded_fall else float(np.median(wrapped[-1,:,2])))
     if measured_tuck:
         spec=importlib.util.spec_from_file_location('covered_ear_sight',Path(__file__).with_name('rider_cloth_sight578.py'))
         sight=importlib.util.module_from_spec(spec);spec.loader.exec_module(sight)

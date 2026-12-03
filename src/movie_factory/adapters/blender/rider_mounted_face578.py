@@ -3,7 +3,7 @@ import numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
-def fit(bpy, crown, panel, layout, output):
+def fit(bpy, crown, panel, layout, output, *, measure_only=False, dressing=None, fit_existing=False):
     graph=bpy.context.evaluated_depsgraph_get()
     frame=crown.matrix_world.inverted()
     surfaces={}
@@ -24,25 +24,56 @@ def fit(bpy, crown, panel, layout, output):
             surfaces[obj.name]=BVHTree.FromPolygons(points.tolist(),tri.reshape(-1,3).tolist(),all_triangles=True)
         finally:
             evaluated.to_mesh_clear()
-    angles=np.linspace(-1.66,1.66,165);heights=np.linspace(-2.3,.38,124)
-    rad=np.zeros((len(heights),len(angles)))
-    for i,angle in enumerate(angles):
-        v=Vector((np.sin(angle),-np.cos(angle),0))
-        for j,z in enumerate(heights):
-            start=v*3;start.z=z
-            rad[j,i]=max([0.]+[p.dot(v) for surf in surfaces.values() if (p:=surf.ray_cast(start,-v,3.)[0]) is not None])
-    np.savez_compressed(output/'posed-facial-envelope.npz',angle=angles,z=heights,radius=rad)
-    def radius(points):
-        x,y,z=points.T
-        a=np.interp(np.arctan2(x,-y),angles,np.arange(len(angles)))
-        h=np.interp(z,heights,np.arange(len(heights)))
-        lo=np.minimum(a.astype(int),len(angles)-2);i=np.minimum(h.astype(int),len(heights)-2)
-        u=a-lo;f=h-i
-        return (1-f)*((1-u)*rad[i,lo]+u*rad[i,lo+1])+f*((1-u)*rad[i+1,lo]+u*rad[i+1,lo+1])
+    if measure_only:
+        pts,faces=layout(panel)
+        sheet=BVHTree.FromPolygons(pts.tolist(),faces)
+        return {name:len(surface.overlap(sheet)) for name,surface in surfaces.items()}
     def intersections(p):
         pts,faces=layout(p)
         b=BVHTree.FromPolygons(pts.tolist(),faces)
         return {k:len(v.overlap(b)) for k,v in surfaces.items()}
+    if dressing is not None and fit_existing:
+        q=panel.copy()
+    else:
+        angles=np.linspace(-1.82,1.82,183);heights=np.linspace(-2.3,.38,124)
+        rad=np.zeros((len(heights),len(angles)))
+        for i,angle in enumerate(angles):
+            v=Vector((np.sin(angle),-np.cos(angle),0))
+            for j,z in enumerate(heights):
+                start=v*3;start.z=z
+                rad[j,i]=max([0.]+[p.dot(v) for surf in surfaces.values() if (p:=surf.ray_cast(start,-v,3.)[0]) is not None])
+        np.savez_compressed(output/'posed-facial-envelope.npz',angle=angles,z=heights,radius=rad)
+        def radius(points):
+            x,y,z=points.T
+            a=np.interp(np.arctan2(x,-y),angles,np.arange(len(angles)))
+            h=np.interp(z,heights,np.arange(len(heights)))
+            lo=np.minimum(a.astype(int),len(angles)-2);i=np.minimum(h.astype(int),len(heights)-2)
+            u=a-lo;f=h-i
+            return (1-f)*((1-u)*rad[i,lo]+u*rad[i,lo+1])+f*((1-u)*rad[i+1,lo]+u*rad[i+1,lo+1])
+        if dressing is not None:
+            q=dressing.shape(panel,angles,heights,rad)
+    if dressing is not None:
+        before=intersections(q)
+        packed,faces=layout(q)
+        ij=np.indices(q.shape[:2])
+        indices=np.arange(q.shape[0]*q.shape[1]).reshape(q.shape[:2])
+        packed_id=np.r_[indices[:17,::3].ravel(),indices[17:].ravel()]
+        # Keep the secured corner and the root under their respective turns.
+        mobility=dressing.ease((ij[0]-8)/6.)*(1.-dressing.ease((ij[0]-62)/10.)*dressing.ease((ij[1]-20)/4.))
+        shift=np.zeros_like(mobility)
+        for iteration in range(18):
+            packed,faces=layout(q);tree=BVHTree.FromPolygons(packed.tolist(),faces)
+            hit={b for surf in surfaces.values() for a,b in surf.overlap(tree)}
+            if not hit:break
+            vertex=np.unique([packed_id[i] for b in hit for i in faces[b]])
+            active=np.zeros(q.shape[:2]);active.ravel()[vertex]=1.
+            for k in range(3):
+                padded=np.pad(active,1,mode='edge')
+                active=np.maximum(active,.71*np.maximum.reduce([padded[:-2,1:-1],padded[2:,1:-1],padded[1:-1,:-2],padded[1:-1,2:]]))
+            rr=np.maximum(.3,np.linalg.norm(q[:,:,:2],axis=2))
+            step=.015*mobility*active
+            q[:,:,:2]+=(q[:,:,:2]/rr[:,:,None])*step[:,:,None];shift+=step
+        return q,dict(before=before,after=intersections(q),adjusted_courses=np.flatnonzero(shift.max(1)>0).tolist(),adjusted_vertices=int((shift>0).sum()),solver_extra_mm=float(shift.max()*87.72),worn_beard=True)
     q=panel.copy();before=intersections(q)
     demand=np.zeros(len(q))
     for j,row in enumerate(panel[13:61],13):

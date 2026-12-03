@@ -1,0 +1,21 @@
+{
+  "status": "FAIL",
+  "cycle": 393,
+  "frame": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c393-mounted578-front/frame.png",
+    "sha256": "c5e95ea231de046c58c7d40bf0d11f2dc8d7c48d6944a5c4786c3e66deb1fdc9"
+  },
+  "native": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c393-mounted578-dress/scene.blend",
+    "sha256": "6bba74e1cce8288fe284482a7d784d3c45a4c250d834a4ba2836b1be573c685b"
+  },
+  "reference": {
+    "path": "results/sikh572-shamla/director-photo.jpg",
+    "sha256": "587e1d4704b4eb82fb61120b5f58968f295513275b910ee94e792e51ed0c7c96"
+  },
+  "observations": [
+    "The common-cut native relaxation introduced 91 cloth self-intersections in release. It protected the torso and the physical pocket but is unsuitable in its current transferred form.",
+    "Under the old full-edge hold the covered state had 54 yarn crossings and length ranged from 43.4 to 59.6 cm despite a 43.4 cm rest cut. The Director requires a tuck above the ear; returning every yarn to that one point was an extra construction condition. A corner tuck is a materially distinct, same-cloth construction worth testing."
+  ],
+  "critic": "NOT_RUN: builder rejected the visible form in the early proof. No clearance."
+}

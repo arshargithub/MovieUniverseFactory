@@ -1,0 +1,166 @@
+{
+  "domain": "One broad panel seats under the crown in both wearing states, wraps the lower face to the far ear, and falls onto a dark cross-front shoulder in uneven layers like the Director photograph.",
+  "candidate": {
+    "version": "C397 mounted shamla",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c397-mounted578-dress/scene.blend",
+        "sha256": "4a7308bfb446b69ebe7baed93bba0209d64ff208063041d177cd78f9107d80a9"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c397-shamla/comparison.jpg",
+        "sha256": "e267f16c57b318d7e8f85d040b9f373a251f03e541103c946ba47c128243abe9"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c397-shamla/mounted.jpg",
+        "sha256": "98ea96c22a9c706743a9418e0b6c8719edc83870fd64ef78e0f29385d41683e7"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c397-mounted578-right/frame.png",
+        "sha256": "7d8ffe4ba56cd6909e1083a442e6b9b1344f6cfddd1954930e77d8059a22705f"
+      },
+      "back": {
+        "path": "results/sikh578-rider/c397-shamla/seam-shoulder.jpg",
+        "sha256": "45c14cd5caf304affb4c3ea818c86ed450d6b77422856ad978c85923d0501188"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c397-shamla/ear-comparison.jpg",
+        "sha256": "8bbec9110b246a8b206d61311c3af28af220e0a2484ed6a4075bcf0369658ada"
+      },
+      "sections": {
+        "path": "results/sikh578-rider/c397-shamla/native-sections.jpg",
+        "sha256": "fd6b62d4f45949cdd95321bac2ee8daa169d11cfd7a4608a48f72ff0c7b44f5c"
+      },
+      "masked_comparison": {
+        "path": "results/sikh578-rider/c397-shamla/masked-comparison.jpg",
+        "sha256": "df08b3dcac2d18f0539f2e40d475ce7622224d9691abc51c57bda93836237286"
+      }
+    }
+  },
+  "references": [
+    {
+      "id": "director_photo",
+      "image": {
+        "path": "results/sikh572-shamla/director-photo.jpg",
+        "sha256": "587e1d4704b4eb82fb61120b5f58968f295513275b910ee94e792e51ed0c7c96"
+      },
+      "role": "The seated man on the right controls the material fall and broken hem. The sheet mirrors only the photograph. Judge the whole released shape in comparison, both obliques and back, and examine seated collar contact. The two images in mounted show the covered state. For each PASS give both intended and revealing view IDs. Use the director photograph for the cloth. The approved film portrait supplies the rider identity; the film camera and seated pose can differ.\n\n# Photographs for the released rider shamla\n\nThe director's seated man governs the final breadth, reach onto the chest and unequal longitudinal folds. Mirror the photograph only. C307 stays on the rider's right. Its crown, attached seam, actor and covered pose are the controls. The decision to use C307 as the fitting base resolves the prior material choice for this fit only.\n\nThe Angrej still of Ammy Virk holding a cup supplies a high-contrast second example. White cloth emerges immediately below the lower edge beside the ear. It passes over the dark shoulder, opening into a wider blade. The outer layer ends higher and the nearer layer continues down the chest. The attachment remains occluded. Use the folded edge, change in breadth and falling direction for comparison.\nhttps://photogallery.indiatimes.com/movies/punjabi/angrej/ammy-virk-in-a-still/articleshow/49137733.cms\n\nDastan-e-Dastar, Folk Singer's Turban, p.55, includes three photographs. Its annotated pale-turban musician distinguishes the hanging side end (captioned LADH in that study) from the upright fan (captioned SHAMLA). Both search terms retrieve different costumes. This is a placement control, not a source for crown styling, actor identity or literal dimensions. The source's indexed photographic plate and annotations were accessible; the standalone PDF download timed out.\nhttps://www.dsource.in/sites/default/files/case-study/dastan-e-dastar/introduction/file/Dastan-e-Dastar.pdf#page=55\n\nDirect visual inspection excluded the Delhi Haat yellow veil photograph, three stage photographs whose main feature was a fan, and two portraits where a hanging end could not be followed. Neither selected example establishes a rear tie. Preserve C307's existing root. Evaluate the released end independently of the crown and disclose any use of the neutral tailoring stand in place of the final rider costume.\n\n# Sikh rider shamla fitting target\n\nThe Director supplied the photograph and identified the seated man on the right. The ChatGPT conversation *Identify Sikh Turban Tail* (6b10649e-0b04-83ea-8660-b81bc9a8778b, three turns) establishes the loose end at the base of the wrap and the Director's preference for photographic examples. Its final reply distinguishes shoulder drape from cloth hanging straight down the back. This photograph governs the released drape. The rider portrait continues to govern the crown, face, indigo cloth and identity.\n\nThe production shoulder specification places the attached end behind the rider's right ear, viewer-left in a straight front. The photo shows the opposite side. The comparison mirrors only the photograph and matches apparent crown widths. Neither image is an orthographic cloth pattern. The tie is hidden in the photograph. The head-only C307 studio image does not establish shoulder contact. The reference study and its samples are in reference.py and visible-landmarks.json.\n\nIn the reference a narrow gathering opens into a broad fall. The cloth changes direction over the shoulder and hangs down the front of the shirt, with long unequal folds and a layered hem across the upper chest. The C307 end dwindles beside the beard and ends in a point. The difference persists in the oblique reveal view where only a small tip emerges. Approximate visible falls and lower breadths in the study are screen measurements for diagnosis. Do not scale the underlying mesh by those ratios. Build against the actual actor's shoulder and the distance to the opposite tuck.\n\n## Acceptance for the fitting\n\n1. Use the original frontal and both obliques, the shoulder-side profile and a rear view. Include the dressed shoulder and enough chest to see the complete hem at the intended riding posture. An isolated head cannot pass contact.\n2. Follow the indigo material from the lower side/back of the crown behind the ear. It clears the sideburn and beard, bears on the shoulder and falls forward naturally. Reject a hanging point, a second scarf, a floating bridge and a flat rectangular apron.\n3. Judge the shape in the face reveal at shot size. The broad body, several unequal downward folds, and layered lower edge must remain legible. Preserve the approved actor identity and existing crown shape.\n4. Check the same joined panel in the covered and released poses. Its actual material breadth and length must support both states without extension or a detached duplicate. Review intervening poses for beard, ear, neck, collar and hand intersections before motion approval.\n\n## Current dependency\n\nThe released shoulder and moving cover remain downstream of a stable crown attachment in the existing package. C307 is provisional and C315 was rejected. A reference comparison can establish the target now. Fixing C307's attachment as the costume interface is a creative disposition of the open crown choice. Once settled, fit the released shoulder first and carry its verified material dimensions into the cover. Preserve both independent verdicts from the prior crown work. The free end is held at the receiving ear by its upper corner. The rest of that edge follows the jaw. Use the cutaway to see that actual corner and the worn view to judge the silhouette.",
+      "role_sources": [
+        {
+          "path": "results/sikh573-shamla/references.md",
+          "sha256": "077b7c28bfde8441ca2a670a2bb1457e5b1139b1238827dbf309a9ff21b2bccd"
+        },
+        {
+          "path": "results/sikh572-shamla/fitting-target.md",
+          "sha256": "40a29daeb8b5a7027e87b558c02eea8d4e27fe0911be1ec3f37abd98ec075c1c"
+        }
+      ],
+      "limits": "Mirror direction only. The photograph does not show the hidden attachment or motion.",
+      "whole_form_authority": true,
+      "whole_form_cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "film_portrait",
+      "image": {
+        "path": "results/sikh578-rider/c397-shamla/film-designs.jpg",
+        "sha256": "d13abc958042369b0093b207ed7fc5c6e69cadd75ea38dd0c257fd100519178d"
+      },
+      "role": "The arrival illustration governs the covered lower-face silhouette. The exposed design governs identity and garment. Compare each to its corresponding actual wearing state.",
+      "limits": "These illustrations do not prove the concealed beard arrangement, fabric length, attachment, or movement."
+    }
+  ],
+  "views": [
+    {
+      "id": "comparison",
+      "image": {
+        "path": "results/sikh578-rider/c397-shamla/comparison.jpg",
+        "sha256": "e267f16c57b318d7e8f85d040b9f373a251f03e541103c946ba47c128243abe9"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "mounted",
+      "image": {
+        "path": "results/sikh578-rider/c397-shamla/mounted.jpg",
+        "sha256": "98ea96c22a9c706743a9418e0b6c8719edc83870fd64ef78e0f29385d41683e7"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "near",
+      "image": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c397-mounted578-right/frame.png",
+        "sha256": "7d8ffe4ba56cd6909e1083a442e6b9b1344f6cfddd1954930e77d8059a22705f"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "back",
+      "image": {
+        "path": "results/sikh578-rider/c397-shamla/seam-shoulder.jpg",
+        "sha256": "45c14cd5caf304affb4c3ea818c86ed450d6b77422856ad978c85923d0501188"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "opposite",
+      "image": {
+        "path": "results/sikh578-rider/c397-shamla/ear-comparison.jpg",
+        "sha256": "8bbec9110b246a8b206d61311c3af28af220e0a2484ed6a4075bcf0369658ada"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "sections",
+      "image": {
+        "path": "results/sikh578-rider/c397-shamla/native-sections.jpg",
+        "sha256": "fd6b62d4f45949cdd95321bac2ee8daa169d11cfd7a4608a48f72ff0c7b44f5c"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    }
+  ],
+  "criteria": [
+    "two_view_fit"
+  ]
+}

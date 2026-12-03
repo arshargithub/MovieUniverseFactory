@@ -27,6 +27,7 @@ RIDER554_PHASES=("continuous_follicles","tapered_wave_groups","cotton_material_p
 RIDER554_EDITS=tuple(dict(EDIT,phase=phase) for phase in RIDER554_PHASES)
 GROOM_EDITS = tuple(dict(EDIT, phase=phase) for phase in GROOM_PHASES)
 
+NECK_EDIT=dict(EDIT,phase='wrapping_on_registered_dressed_neck')
 FALL_EDIT=dict(EDIT,phase='bias_cut_mounted_cotton')
 RETHREAD_EDIT=dict(EDIT,phase="fit_end_under_current_turban")
 MOUNTED_SHAMLA_EDIT=dict(EDIT,phase="fixed_width_on_mounted_wrap")
@@ -39,7 +40,7 @@ SHAMLA_EDIT=dict(EDIT,phase="released_shamla_shoulder_fit")
 WINDING_EDIT=dict(EDIT,phase="continuous_winding_proof")
 
 def validate(recipe):
-    if recipe not in [dict(operation="nihang_patch",frame=310,width=768,height=768,samples=16,edits=[edit]) for edit in (FALL_EDIT,RETHREAD_EDIT,MOUNTED_SHAMLA_EDIT,LAYER_EDIT,SEWN_EDIT,POSED_EDIT,JACKET_EDIT,PATTERN_EDIT,SHAMLA_EDIT,WINDING_EDIT,EDIT,FIT_EDIT,SMOOTH_EDIT,PORTRAIT_EDIT,REVEAL_EDIT,TUCK_EDIT,CLEAR_EDIT,LID_EDIT,SKIN_EDIT,BEARD_EDIT,JAW_EDIT,LOCKS_EDIT,*GROOM_EDITS,*RIDER554_EDITS)]:
+    if recipe not in [dict(operation="nihang_patch",frame=310,width=768,height=768,samples=16,edits=[edit]) for edit in (NECK_EDIT,FALL_EDIT,RETHREAD_EDIT,MOUNTED_SHAMLA_EDIT,LAYER_EDIT,SEWN_EDIT,POSED_EDIT,JACKET_EDIT,PATTERN_EDIT,SHAMLA_EDIT,WINDING_EDIT,EDIT,FIT_EDIT,SMOOTH_EDIT,PORTRAIT_EDIT,REVEAL_EDIT,TUCK_EDIT,CLEAR_EDIT,LID_EDIT,SKIN_EDIT,BEARD_EDIT,JAW_EDIT,LOCKS_EDIT,*GROOM_EDITS,*RIDER554_EDITS)]:
         raise ValueError("RIDER_LOFT_RECIPE")
 
 def material(bpy,part,path):
@@ -67,6 +68,7 @@ def build(out,job,control,h):
     from mathutils.bvhtree import BVHTree
     validate(job["recipe"]);root=Path(job["repository_root"]).resolve(strict=True);parent=Path(job["parent_native"]).resolve(strict=True)
     handlers={e["phase"]:f for e,f in [(FIT_EDIT,"sikh_rider_articulation.py"),(SMOOTH_EDIT,"sikh_rider_finish.py"),(PORTRAIT_EDIT,"sikh_rider_portrait.py"),(REVEAL_EDIT,"sikh_rider_reveal.py"),(TUCK_EDIT,"sikh_rider_tuck.py"),(CLEAR_EDIT,"sikh_rider_clearance.py"),(LID_EDIT,"sikh_rider_lids.py"),(SKIN_EDIT,"sikh_rider_skinfill.py"),(BEARD_EDIT,"sikh_rider_beard.py"),(JAW_EDIT,"sikh_rider_jaw.py"),(LOCKS_EDIT,"sikh_rider_locks.py")]}
+    handlers[NECK_EDIT["phase"]]="rider_cowl578.py"
     handlers[FALL_EDIT["phase"]]="rider_fall578.py"
     handlers[RETHREAD_EDIT["phase"]]="rider_retuck578.py"
     handlers[MOUNTED_SHAMLA_EDIT["phase"]]="rider_mounted_shamla578.py"

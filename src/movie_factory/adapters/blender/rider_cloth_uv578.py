@@ -27,3 +27,22 @@ def assign(bpy,donor,rows,cols,root,h):
     shader.inputs['Sheen Weight'].default_value=.24;shader.inputs['Roughness'].default_value=.85
     bump=nodes.new('ShaderNodeBump');bump.inputs['Strength'].default_value=.22;bump.inputs['Distance'].default_value=.0011
     link(weave.outputs['Color'],bump.inputs['Height']);link(bump.outputs[0],shader.inputs['Normal'])
+
+
+def finish_folds(material):
+    """Break up the fine woven relief under soft studio and torch light."""
+    tree=material.node_tree;nodes=tree.nodes;link=tree.links.new
+    shader=nodes.get('Principled BSDF')
+    yarn=shader.inputs['Normal'].links[0].from_socket
+    uv=next(n for n in nodes if n.bl_idname=='ShaderNodeUVMap')
+    grain=nodes.new('ShaderNodeVectorMath');grain.operation='MULTIPLY'
+    grain.inputs[1].default_value=(21.,6.,1.);link(uv.outputs[0],grain.inputs[0])
+    slack=nodes.new('ShaderNodeTexNoise');slack.inputs['Scale'].default_value=1.6
+    slack.inputs['Detail'].default_value=2.3;slack.inputs['Distortion'].default_value=.4
+    link(grain.outputs[0],slack.inputs['Vector'])
+    ripple=nodes.new('ShaderNodeBump');ripple.inputs['Strength'].default_value=.33
+    ripple.inputs['Distance'].default_value=.002
+    link(slack.outputs['Fac'],ripple.inputs['Height']);link(yarn,ripple.inputs['Normal'])
+    link(ripple.outputs[0],shader.inputs['Normal'])
+    shader.inputs['Sheen Weight'].default_value=.11
+    shader.inputs['Specular IOR Level'].default_value=.15

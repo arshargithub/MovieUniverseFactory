@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": "results/sikh578-rider/c392-shamla/seam-shoulder.jpg",
+        "sha256": "1687f925449e91722fbf3df178ad69e248e6ffe8a4da0e1efee159303f9cc043"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c392-shamla/comparison.jpg",
+        "sha256": "4fd93e415d39165476389d571f12594ba4146b35fb6f087e52a360418b378c1c"
+      },
+      "masked_comparison": {
+        "path": "results/sikh578-rider/c392-shamla/masked-comparison.jpg",
+        "sha256": "78625a0fa645f5608f26607c5f3146be1dd02593f3294531718ed57207d886d8"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c392-shamla/mounted.jpg",
+        "sha256": "5ee914c68c4576ef4936cd8025dacceb487d59b35367f35b61838fdd016908b7"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c392-mounted578-dress/scene.blend",
+        "sha256": "b6714a7ba418beea09610948880794b8e55c259e4838ed9ea12c05e158e480fa"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c392-mounted578-right/frame.png",
+        "sha256": "53ef00b2d293026dc0f794e1322218583b84ebdf03f1f74101b2ad765a888f78"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c392-shamla/ear-comparison.jpg",
+        "sha256": "b36a1a4e3f68750e159c3f0fa8ed3a3cc49c2d9aeb5e84dc6313e8cf51205519"
+      },
+      "sections": {
+        "path": "results/sikh578-rider/c392-shamla/native-sections.jpg",
+        "sha256": "89fdb074775e7e86c76f8c7a26576848c2cc1415a49c9003866e5cf234a2307f"
+      }
+    },
+    "version": "C392 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The cotton now has distinct long folds and an uneven lower edge, but each lower pleat ends in the same sheet. The shorter returned front leaf seen in the photograph remains missing."
+      ],
+      "observation": "The cotton now has distinct long folds and an uneven lower edge, but each lower pleat ends in the same sheet. The shorter returned front leaf seen in the photograph remains missing.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The shoulder troughs are supported in consecutive courses and the native sheet clears all five dressed surfaces. The side and section views show it changing direction over the jacket.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The endpoint at the left ear lies behind the blue turn in the actual cut through the tip, with an unbroken outer surface in the worn view. Rendered sheet, underlying turn, outer turn and skin are clear of one another at the tuck.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The wider panel clears most of the facial hair, with 36 residual triangle pairs in the source-side turn. It has gained a protruding lobe by the far cheek. The lower beard remains exposed and the cutoff sits much higher than the original masked arrival concept. A common 43.4 cm woven-grid control reduced the yarn differences but introduced hundreds of self-intersections when transferred."
+      ],
+      "observation": "The wider panel clears most of the facial hair, with 36 residual triangle pairs in the source-side turn. It has gained a protruding lobe by the far cheek. The lower beard remains exposed and the cutoff sits much higher than the original masked arrival concept. A common 43.4 cm woven-grid control reduced the yarn differences but introduced hundreds of self-intersections when transferred.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 392,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

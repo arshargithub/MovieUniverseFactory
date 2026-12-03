@@ -1,0 +1,19 @@
+{
+  "hypothesis": "Native cloth settling on the same physical rectangle can remove the manual meridian length mismatch.",
+  "coverage": [
+    "covered and released actual motorcycle poses",
+    "straight frontal",
+    "shoulder-side oblique and reverse",
+    "intact original face and crown",
+    "both measured material states"
+  ],
+  "target": "cloth surface and free-end connection",
+  "protected": [
+    "face_and_groom",
+    "forehead_seating",
+    "fixed_wearing_poses"
+  ],
+  "falsifier": "Exposed gaps through the face or ear, loss of material breadth, self-crossing cloth, hovering at the coat, or flat rectangular fall.",
+  "responds_to": "fall578-judge392",
+  "discriminating_test": "Hold the crop, material, shoulder and turban fittings fixed. Test cloth solve, tissue/groom collision, unequal lengths, self-crossings and the two references."
+}

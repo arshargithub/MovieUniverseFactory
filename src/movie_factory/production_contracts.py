@@ -346,7 +346,7 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
                       and state["brief"].get("micro_unit555", {}).get("unit") == "seated_jacket"
                       and bool(state["brief"].get("checkpoint569")))
         pattern_fit = (unit_id == 'fixed_width_shamla_fit' and kinds == {'sikh_rider_surface_loft'}
-                       and recipe['edits'][0].get('phase') in {'fixed_width_shamla_endpoints', 'fixed_width_on_mounted_wrap', 'fit_end_under_current_turban', 'bias_cut_mounted_cotton'}
+                       and recipe['edits'][0].get('phase') in {'fixed_width_shamla_endpoints', 'fixed_width_on_mounted_wrap', 'fit_end_under_current_turban', 'bias_cut_mounted_cotton', 'wrapping_on_registered_dressed_neck'}
                        and state['brief'].get('micro_unit555', {}).get('unit') == 'fixed_width_shamla'
                        and bool(state['brief'].get('checkpoint569')))
         need(state['task'] == 'sikh552-rider-face-turban' and op['class']=='target'

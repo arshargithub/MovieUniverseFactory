@@ -232,5 +232,34 @@
         }
       ]
     }
+  },
+  "neck578": {
+    "task": "sikh552-rider-face-turban",
+    "method": "dress-against-registered-jaw-and-shoulder",
+    "after": "cloth578-close-396",
+    "director": {
+      "path": "results/sikh577-drape/director.txt",
+      "sha256": "8addf3490c31fc2f2d17bae7a03b889021a86e0ce5abb95f1bb836a0f488f3a6"
+    },
+    "disposition": {
+      "path": "results/sikh578-rider/neck-investment396.json",
+      "sha256": "94dbe76eff61bb8f467bb5ce6d13c9a1814778a063e146f93d31d1878005f81b"
+    },
+    "baseline": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c307-meridians568-dress/scene.blend",
+      "sha256": "5345d4ff2a6293568e91991b6099840a7097349afb10ca45b89163e378b69ad4"
+    },
+    "target": "cloth surface and free-end connection",
+    "limit": 4,
+    "total_limit": 8,
+    "recipe": {
+      "edits": [
+        {
+          "kind": "sikh_rider_surface_loft",
+          "target": "Sikh rider head",
+          "phase": "wrapping_on_registered_dressed_neck"
+        }
+      ]
+    }
   }
 }
