@@ -1,0 +1,232 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "comparison",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The frontal released candidate shows the crown, face, shoulder and complete hem beside a mirrored derivative of the Director photograph."
+      },
+      {
+        "id": "mounted",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The covered silhouette is readable in the closer view. The distant receiving-ear view is too small and partly obscured by the hand to establish the tuck."
+      },
+      {
+        "id": "near",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The released oblique shows the gathered exit, shoulder approach, chest folds, complete hem and exposed face."
+      },
+      {
+        "id": "back",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source"
+        ],
+        "observation": "The worn rear and side images reveal the gathered exit and shoulder relationship. The opened crown is a derived inspection view; the clearance graphic does not independently establish contact."
+      },
+      {
+        "id": "opposite",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The covered reverse and opened-crown inspection expose the receiving edge. The released opposite oblique shows the garment and crown, with much of the hanging panel concealed by the body."
+      },
+      {
+        "id": "sections",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:opposite_form"
+        ],
+        "observation": "Annotated worn images locate the evaluated regions. The isolated section traces are derived evidence and do not establish the complete panel or its continuity between states."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The released panel has longitudinal folds and an unequal lower edge, but the revealing side view shows a pronounced curved bridge between the gathered ear exit and the descending cloth, with an open gap toward the neck and shoulder. In the intended frontal and near views, the lower edge reads as a sloping blade with a projecting corner rather than the Director photograph's soft, overlapping broken hems. These differences affect the complete released fall.",
+        "reference_comparable": true,
+        "projection_limits": "The original Director photograph governs the visible drape; comparison contains its mirrored derivative. Neither establishes the hidden root. Pose and perspective differ, so the comparison supports qualitative shape and contact judgments only.",
+        "mismatches": [
+          {
+            "observation": "The gathered exit bows away from the neck and shoulder before descending, producing a bridge rather than a convincing shoulder-bearing fall.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The projecting lower corner and dominant sloping edge do not reproduce the reference's overlapping, unequal hanging layers.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The covered candidate retains the exposed eyes and indigo crown, but its cloth forms a compact projecting face pouch ending beneath the chin. The approved covered portrait carries substantial layered cloth around the jaw and down the neck into the garment. The exposed candidate also has a shorter, broader-ended beard silhouette than the longer tapered beard in the approved exposed portrait.",
+        "reference_comparable": true,
+        "projection_limits": "The approved illustrations provide appearance controls. Different cameras and riding poses limit direct garment-proportion comparisons; they do not obscure the missing neck folds or the beard silhouette difference.",
+        "mismatches": [
+          {
+            "observation": "The covered cloth lacks the reference's descending neck folds and integrated transition into the upper chest.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The exposed beard ends in a compact broad mass rather than the approved elongated taper, changing the visible identity silhouette.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The worn reverse and opened-crown inspection place the receiving corner above the opposite ear. Below that corner, however, the free edge descends as a largely upright side flap toward the neck instead of resolving along the jaw. Seating the upper corner does not clear this remaining edge-shape mismatch.",
+        "reference_comparable": true,
+        "projection_limits": "The reverse and cutaway reveal the corner's placement, but the concealed hold and continuity of the same physical panel between wearing states cannot be established from these stills.",
+        "mismatches": [
+          {
+            "observation": "The receiving edge hangs down beside the ear and neck rather than following the jaw beneath its held upper corner.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "In intended views comparison and mounted, and revealing views near and opposite, the crown frames the forehead while keeping the brows and eyes exposed, consistent with the corresponding approved portraits.",
+        "reference_comparable": true,
+        "projection_limits": "This passes the visible brow relationship only. The supplied portraits do not establish preservation of an unseen original crown attachment.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The visible released shoulder bridge, lower-edge shape, covered neck treatment and receiving-edge form prevent the supplied fitting from meeting the stated intent. The stills also leave continuity of the same joined panel between states unverified.",
+      "views": [
+        "comparison",
+        "mounted",
+        "near",
+        "back",
+        "opposite",
+        "sections"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "face and turban",
+          "observation": "The exposed beard's compact, broad-ended silhouette differs from the approved portrait's longer taper and remains an affected identity issue beyond the brow check.",
+          "views": [
+            "comparison",
+            "near",
+            "opposite"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "gathered ear exit and opposite tuck",
+          "observation": "Separate worn states and opened-crown illustrations do not demonstrate that the complete released panel and covered panel retain the same material extent and joined root.",
+          "views": [
+            "comparison",
+            "mounted",
+            "back",
+            "opposite",
+            "sections"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23baa-1085-7b03-bd69-3e3fff47c333",
+    "turn_id": "01a23baa-10fe-7750-bfc3-bad13f66ff8e",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22036,
+        "inputTokens": 18624,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3412,
+        "reasoningOutputTokens": 2070
+      },
+      "last": {
+        "totalTokens": 22036,
+        "inputTokens": 18624,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 3412,
+        "reasoningOutputTokens": 2070
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

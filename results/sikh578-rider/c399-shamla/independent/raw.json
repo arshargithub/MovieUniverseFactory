@@ -1,0 +1,238 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "comparison",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Shows the mirrored photographic guide and frontal released rider with the complete hanging hem. Shoulder bearing and concealed crown attachment cannot be resolved from this angle."
+      },
+      {
+        "id": "mounted",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The approach view makes the covered silhouette readable at riding posture. The distant tuck view and raised hand obscure the receiving interface; neither view exposes the covered root."
+      },
+      {
+        "id": "near",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Shows the released shoulder-side oblique, exposed face, broad hanging body and complete hem. The crown conceals the attachment itself."
+      },
+      {
+        "id": "back",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The worn rear and side views reveal the shoulder interface and an open space beneath the curved cloth span. The opened-crown inspection exposes the released root but changes its surrounding occlusion. The clearance graphic does not independently establish contact."
+      },
+      {
+        "id": "opposite",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Shows the covered receiving-ear side, an opened-crown inspection and the released opposite quarter. The released fall is largely concealed beside the beard and bandolier."
+      },
+      {
+        "id": "sections",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Repeats annotated worn views and supplies derived section drawings. These help locate the proposed interfaces but cannot independently establish cloth identity, support or concealed seating."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The released panel has a broad longitudinally folded body in comparison and near. However, back reveals a curved root-to-chest span with an open gap beneath it rather than a settled turn onto the dressed shoulder. Its hem also reads as a consolidated blade with limited stepping, while the mirrored Director photograph shows more distinctly overlapping unequal falling layers.",
+        "reference_comparable": true,
+        "projection_limits": "The original Director photograph governs cloth fall; comparison contains a mirrored derivative. Neither establishes the hidden attachment. The section drawings and clearance graphic cannot substitute for visible shoulder bearing.",
+        "mismatches": [
+          {
+            "observation": "The released cloth bridges outward around the neck and shoulder interface, leaving visible unsupported space beneath the span.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The visible lower blade lacks the reference's distinctly separated overlapping lengths and broken layered hem.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "At the intended mounted framing, the cover forms a projecting, angular muzzle with a bunched pointed lower edge. The film portrait shows a closer cheek-and-jaw wrap continuing into broad stacked neck folds. The reverse confirms exposed side neck beneath the candidate cover. In release, the broad rounded beard ending also differs from the exposed portrait's longer tapered silhouette.",
+        "reference_comparable": true,
+        "projection_limits": "The film illustrations establish visible design and identity, not concealed beard arrangement or attachment mechanics. Camera and riding pose differences do not explain the projecting cover edge or missing neck-fold silhouette.",
+        "mismatches": [
+          {
+            "observation": "The cover projects sharply ahead of the face and ends in irregular under-chin points instead of continuing through the portrait's layered jaw-and-neck fall.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The exposed beard has a shorter, broader rounded ending than the governing portrait's tapered beard.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The covered reverse shows the upper corner rising toward the crown at the receiving ear, but the lower edge ends beside an exposed neck with an angular, pointed outline. In the released opposite quarter, the fall reads as a narrow strip beside the beard and bandolier; the broad layered body and broken hem established in the frontal view do not remain legible.",
+        "reference_comparable": true,
+        "projection_limits": "The Director photograph supplies the released layering target but no opposite-side photograph. The candidate reverse can still reveal whether its own broad fall and the film portrait's wrapped-neck form survive the changed angle; concealed portions cannot be inferred.",
+        "mismatches": [
+          {
+            "observation": "The covered opposite side leaves the neck exposed below a pointed cloth edge, differing from the film portrait's substantial neck wrapping.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The released opposite-quarter presentation reduces the designed fall to a narrow visible strip without a readable layered hem.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "NOT_RUN",
+        "observation": "The worn reverse and opened-crown inspection suggest that the receiving corner rises beneath the crown near the opposite ear. The released root is exposed separately in back. The covered root and an uninterrupted shared panel across the wearing states remain concealed, so seating of the same joined panel in both states cannot be established.",
+        "reference_comparable": false,
+        "projection_limits": "Neither positive reference reveals the concealed attachment. Opened-crown and derived section views cannot establish every hidden relationship in the corresponding worn states.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The supplied views show blocking differences in shoulder bearing, released layering and covered face-and-neck silhouette. They also leave the shared panel's concealed seating across the wearing states unresolved.",
+      "views": [
+        "comparison",
+        "mounted",
+        "near",
+        "back",
+        "opposite",
+        "sections"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "face and turban",
+          "observation": "The released beard ends as a broad rounded mass rather than the exposed design's longer tapered beard. This affects the complete visible identity silhouette independently of the cloth interfaces.",
+          "views": [
+            "comparison",
+            "near",
+            "opposite"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "face and turban",
+          "observation": "The candidate crown has conspicuous corrugated surface ridges compared with the film portrait's broader directional wrap bands.",
+          "views": [
+            "near",
+            "back",
+            "opposite"
+          ],
+          "severity": "optional"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23ba1-6ab2-7a83-bd56-ba5402038749",
+    "turn_id": "01a23ba1-6b3e-7511-986a-fe1e850d502e",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22651,
+        "inputTokens": 18624,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 4027,
+        "reasoningOutputTokens": 2588
+      },
+      "last": {
+        "totalTokens": 22651,
+        "inputTokens": 18624,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 4027,
+        "reasoningOutputTokens": 2588
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

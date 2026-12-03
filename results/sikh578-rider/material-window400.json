@@ -1,0 +1,83 @@
+{
+  "cycle": 400,
+  "remaining": 50,
+  "checkpoint": {
+    "defect": "recurring-rider-exposed-wrap",
+    "feature": "crown_construction",
+    "action": "select_window",
+    "method": null,
+    "window": null,
+    "spent_in_window": 0,
+    "limit": null,
+    "spent_since_investment": 7,
+    "methods": {
+      "continuous-pattern-to-motorcycle-poses": {
+        "last_close": "drape577-judge-362",
+        "misses": 2,
+        "state": "retired"
+      },
+      "continuous-winding": {
+        "last_close": "winding570-judge-315",
+        "misses": 2,
+        "state": "retired"
+      },
+      "cut-and-fold-supported-voile": {
+        "last_close": "cloth578-close-396",
+        "misses": 2,
+        "state": "retired"
+      },
+      "dress-against-registered-jaw-and-shoulder": {
+        "last_close": "rider578-close400",
+        "misses": 1,
+        "state": "reassess"
+      },
+      "fit-released-shamla": {
+        "last_close": "shamla573-judge-324",
+        "misses": 2,
+        "state": "retired"
+      },
+      "fixed-material-on-qualified-seated-coat": {
+        "last_close": "mounted578-judge-377",
+        "misses": 2,
+        "state": "retired"
+      },
+      "material-pattern-on-collar": {
+        "last_close": "shamla574-judge-329",
+        "misses": 2,
+        "state": "retired"
+      },
+      "measured-current-crown-pocket": {
+        "last_close": "pocket578-judge388",
+        "misses": 2,
+        "state": "retired"
+      },
+      "pose-fitted-collar-and-cut-leather": {
+        "last_close": "drape577-judge-351",
+        "misses": 2,
+        "state": "retired"
+      },
+      "skinned-garment-on-riding-rig": {
+        "last_close": "jacket576-judge-339",
+        "misses": 2,
+        "state": "retired"
+      },
+      "sleeveless-outer-wrap-over-complete-tunic": {
+        "last_close": "sikh578-coat-to-shamla",
+        "misses": 0,
+        "state": "unit_complete"
+      }
+    },
+    "available_methods": [
+      "dress-against-registered-jaw-and-shoulder"
+    ],
+    "invalid_proofs": []
+  },
+  "evidence": {
+    "path": "results/sikh578-rider/c400-shamla/independent/receipt.json",
+    "sha256": "00aa6660567ba660629b7f49ef85f6ba05110c35d66efbfd763a7ba9b968f30e"
+  },
+  "measurement": {
+    "path": "results/sikh578-rider/c400-shamla/reveal-control.json",
+    "sha256": "6b09a45d34cf15dcccbc90d163ff83e47850d8d6e9bc321003f8f19bf3a41c9c"
+  }
+}

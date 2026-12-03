@@ -1,0 +1,78 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": "results/sikh578-rider/c399-shamla/seam-shoulder.jpg",
+        "sha256": "0750a4050ac018978cecac5a03a35d0b810619147cb266e03e8f2a1184558955"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c399-shamla/comparison.jpg",
+        "sha256": "0a4e37aa00c0a75ee290ed801a27fa7cf78e5c476970a7d8ed17a52c3cb3e067"
+      },
+      "masked_comparison": {
+        "path": "results/sikh578-rider/c399-shamla/masked-comparison.jpg",
+        "sha256": "8555076c36ada81cf748754e38f61337c756d9d254edb16e9916c3c7ef0b6588"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c399-shamla/mounted.jpg",
+        "sha256": "b94059205b459fd7eb462f6ca4454ad9144d25cb3169d6cb5766862e42844c9f"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-dress/scene.blend",
+        "sha256": "5bb06bb4027e82403cd58266813fcef5125c841b94f0d8b07ae5ed7c26e5f7fb"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-right/frame.png",
+        "sha256": "48ce73907d138cff4a2010d495d39ac65f041a1077cda191a814cade5b5b0e2d"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c399-shamla/ear-comparison.jpg",
+        "sha256": "ca1e1b557456d52a0319520bdf3a7bf1eda5a8ef3ade1e1cc65f4caba214e003"
+      },
+      "sections": {
+        "path": "results/sikh578-rider/c399-shamla/native-sections.jpg",
+        "sha256": "f3b9f15059df91ae4e5e217e785ab8f717cf281bc663b59b76ba64b4009fc81c"
+      }
+    },
+    "version": "C399 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The released frontal shape now grows from a narrow gathering and extends to the chest without the pinch at the buckle. The low silhouette still has close to one hemline. The photograph shows a shorter outside leaf over a longer one."
+      ],
+      "observation": "The released frontal shape now grows from a narrow gathering and extends to the chest without the pinch at the buckle. The low silhouette still has close to one hemline. The photograph shows a shorter outside leaf over a longer one.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Five garment surfaces have zero crossing pairs. Shoulder courses are within about 4\u20136 mm at their nearest points. In the covered front a point on the far cheek and the abrupt break below the chin interrupt the tension lines of the illustrated cloth."
+      ],
+      "observation": "Five garment surfaces have zero crossing pairs. Shoulder courses are within about 4\u20136 mm at their nearest points. In the covered front a point on the far cheek and the abrupt break below the chin interrupt the tension lines of the illustrated cloth.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The opposite-corner tuck is intact in the worn and opened views, and the source exit is continuous. Actual hair, skin, crown and both sheets separately have zero intersection pairs at the tested static poses.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The eyes, exposed beard and crown are retained. The full mask reads as a face covering but the cloth bunches into a projecting cheek point and a scalloped lower edge. Released and covered yarn lengths differ by up to 6.2 cm. The existing linear movement between the poses produces self intersections and visible breadth loss."
+      ],
+      "observation": "The eyes, exposed beard and crown are retained. The full mask reads as a face covering but the cloth bunches into a projecting cheek point and a scalloped lower edge. Released and covered yarn lengths differ by up to 6.2 cm. The existing linear movement between the poses produces self intersections and visible breadth loss.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 399,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

@@ -5,7 +5,7 @@ def ease(v):
     t=np.clip(v,0.,1.)
     return t*t*(3.-2.*t)
 
-def tuck_hair(bpy,crown,key):
+def tuck_hair(bpy,crown,key,*,fold_ends=False):
     from mathutils import Vector
     # Lattice strength follows the existing covering slider. The bare actor
     # has the original groom, including the ends, at strength zero.
@@ -25,6 +25,9 @@ def tuck_hair(bpy,crown,key):
         # Roots and cheek line stay in place. Loose ends fold upward and
         # toward the throat under the fabric, with less lateral volume.
         move=np.array([-.23*x*lower,(.11-.14*y)*lower,.55*lower])
+        if fold_ends:
+            bend=ease((-.12-z)/1.08)
+            move+=np.array([-.09*x*bend,(.14-.08*y)*bend,.36*bend])
         p.co_deform=pt+move/scale
     cage.hide_render=True;cage.hide_set(True)
     objects=[]

@@ -1,0 +1,65 @@
+{
+  "task": "sikh552-rider-face-turban",
+  "cycle": 400,
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": "results/sikh578-rider/c400-shamla/seam-shoulder.jpg",
+        "sha256": "1c763cf800ee81a68019f13f004a81add2d1ac38d57a8c9941387ace2e3f4410"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c400-shamla/comparison.jpg",
+        "sha256": "4589bd83c841cc053ac5a8535835a517565e5b75dd9336d20392ae3d6fc4047f"
+      },
+      "masked_comparison": {
+        "path": "results/sikh578-rider/c400-shamla/masked-comparison.jpg",
+        "sha256": "31740afd54c0f82bbbc0b17ff18fa6ca4c878fb5efc2ce73bc05e298777f5df1"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c400-shamla/mounted.jpg",
+        "sha256": "cf6090f1c5f8dd20fbc1a2e161cb41368a542957020e57f0a001a100606a4f18"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c400-mounted578-dress/scene.blend",
+        "sha256": "f9220a1e9865291fd7f8e3cf2e1cc832b3136600617a537ae0eb7d8a0e76bdf0"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c400-mounted578-right/frame.png",
+        "sha256": "27aef0128e8a9b89ec5c25533dcc69e99a165ac5b3b9004c60ce305a364cffff"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c400-shamla/ear-comparison.jpg",
+        "sha256": "72bac29a104a097cbca0684d6460b584c713c7911219b08fdfa8502348af6093"
+      },
+      "sections": {
+        "path": "results/sikh578-rider/c400-shamla/native-sections.jpg",
+        "sha256": "436994e48363b386a4c36ec08383a40294b7feb942de611746fc736ccc157bd4"
+      }
+    },
+    "version": "C400 mounted shamla"
+  },
+  "independent_critic_request": "r485-6b2eb6ae739441605eff6eb8",
+  "internal": {
+    "status": "FAIL",
+    "report": {
+      "path": "results/sikh578-rider/c400-shamla/builder-review.json",
+      "sha256": "a7604a9187428ee81c4d960ed8cb0a9ba68f24700b90df758397adbc8268fb74"
+    },
+    "observation": "The covered mesh clears the evaluated head and compressed groom. The lip at the cheek still projects and the line below it is pointed. The same longitudinal yarn measures about 32.8 cm in the covered shape and 40.8 cm in the released shape. The linear halfway control crosses itself in 73 triangle pairs. This remains a fitting study."
+  },
+  "independent": {
+    "status": "FAIL",
+    "response": {
+      "path": "results/sikh578-rider/c400-shamla/independent/raw.json",
+      "sha256": "7d8b7de9b2250304d1229f4453b43672b2218966159e86f64eb8154db7c76346"
+    },
+    "verdicts": {
+      "two_view_fit:source": "FAIL",
+      "two_view_fit:portrait_form": "FAIL",
+      "two_view_fit:opposite_form": "FAIL",
+      "two_view_fit:brow": "PASS"
+    },
+    "scope": "Frozen seated static front, mounted, near, back, opposite and section evidence with source photos and film designs.",
+    "observation": "The visible released shoulder bridge, lower-edge shape, covered neck treatment and receiving-edge form prevent the supplied fitting from meeting the stated intent. The stills also leave continuity of the same joined panel between states unverified."
+  }
+}

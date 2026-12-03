@@ -36,9 +36,10 @@ def dispatch_stage(parent,edit,slug,reason,extra,*,through=None):
     changed_binding=previous and previous["next_operation_binding"]!=b["production_contract397"]["operations"][0]
     if progress["investment_review_required"] or progress["scope_review_required"] or changed_binding:
         contract=b["production_contract397"];diagnostic=contract["scope"]
-        c.governance(TASK,"scope_review",dict(task=TASK,decision=diagnostic["decision"],diagnostic=diagnostic,
+        review=dict(task=TASK,decision=diagnostic["decision"],diagnostic=diagnostic,
             effect_counts={k:v+previous.get("effect_counts",{}).get(k,0) for k,v in progress["ineffective_interventions"].items()},
-            next_operation=diagnostic["first_operation"],next_operation_binding=contract["operations"][0]),TASK+"-investment-"+slug)
+            next_operation=diagnostic["first_operation"],next_operation_binding=contract["operations"][0])
+        c.governance(TASK,"scope_review",review,TASK+"-investment-"+slug+"-"+pk.digest(review))
     fit.make=lambda:stages
     fit.admit();admit_change()
     state=c.state(TASK);bridge=native_admission.Bridge(c)

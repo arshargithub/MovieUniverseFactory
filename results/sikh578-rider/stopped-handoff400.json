@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "reason": "material_decision",
+  "evidence": {
+    "parent_disposition554": {
+      "path": "results/sikh578-rider/parent-disposition400.json",
+      "sha256": "817ae600cf4eab44ef1fd9a8706a01a8c2633fd6ec06403c530262c35e58e7ac"
+    },
+    "pass_review_summary": {
+      "path": "results/sikh578-rider/reviews400.json",
+      "sha256": "ae7ce7418b1abe2f1e06a792657c40129fa67b2fc791821bf1d90a9a11e1eb78"
+    },
+    "governance": {
+      "path": "results/sikh578-rider/material-window400.json",
+      "sha256": "9a91e50f8a26f06870957b197439f419f3feac1c3eace472dbd03e7066018116"
+    },
+    "decision": {
+      "path": "results/sikh578-rider/decision400.json",
+      "sha256": "d5e892f1a2fcda19b61b7dae9bf76114b6061ef087c0333b036b69c4fcf2a443"
+    }
+  },
+  "manual_semantic_review_required": true,
+  "raw_chat_intercepted": false,
+  "task": "sikh552-rider-face-turban",
+  "cycle": 400,
+  "progress": {
+    "task": "sikh552-rider-face-turban",
+    "decision": "SELECT_CHECKPOINT_WINDOW",
+    "legacy_decision": "STOP_AND_REALLOCATE",
+    "spent": 392,
+    "historical_slots": 0,
+    "remaining": 50,
+    "feature_age": {
+      "face_identity": 305,
+      "crown_construction": 392,
+      "groom_and_reveal": 305
+    },
+    "completed_result_age": {
+      "face_identity": 305,
+      "crown_construction": 392,
+      "groom_and_reveal": 305
+    },
+    "artistic_result_age": {
+      "face_identity": 272,
+      "crown_construction": 353,
+      "groom_and_reveal": 272
+    },
+    "checkpoint": {
+      "defect": "recurring-rider-exposed-wrap",
+      "feature": "crown_construction",
+      "action": "select_window",
+      "method": null,
+      "window": null,
+      "spent_in_window": 0,
+      "limit": null,
+      "spent_since_investment": 7,
+      "methods": {
+        "continuous-pattern-to-motorcycle-poses": {
+          "last_close": "drape577-judge-362",
+          "misses": 2,
+          "state": "retired"
+        },
+        "continuous-winding": {
+          "last_close": "winding570-judge-315",
+          "misses": 2,
+          "state": "retired"
+        },
+        "cut-and-fold-supported-voile": {
+          "last_close": "cloth578-close-396",
+          "misses": 2,
+          "state": "retired"
+        },
+        "dress-against-registered-jaw-and-shoulder": {
+          "last_close": "rider578-close400",
+          "misses": 1,
+          "state": "reassess"
+        },
+        "fit-released-shamla": {
+          "last_close": "shamla573-judge-324",
+          "misses": 2,
+          "state": "retired"
+        },
+        "fixed-material-on-qualified-seated-coat": {
+          "last_close": "mounted578-judge-377",
+          "misses": 2,
+          "state": "retired"
+        },
+        "material-pattern-on-collar": {
+          "last_close": "shamla574-judge-329",
+          "misses": 2,
+          "state": "retired"
+        },
+        "measured-current-crown-pocket": {
+          "last_close": "pocket578-judge388",
+          "misses": 2,
+          "state": "retired"
+        },
+        "pose-fitted-collar-and-cut-leather": {
+          "last_close": "drape577-judge-351",
+          "misses": 2,
+          "state": "retired"
+        },
+        "skinned-garment-on-riding-rig": {
+          "last_close": "jacket576-judge-339",
+          "misses": 2,
+          "state": "retired"
+        },
+        "sleeveless-outer-wrap-over-complete-tunic": {
+          "last_close": "sikh578-coat-to-shamla",
+          "misses": 0,
+          "state": "unit_complete"
+        }
+      },
+      "available_methods": [
+        "dress-against-registered-jaw-and-shoulder"
+      ],
+      "invalid_proofs": []
+    },
+    "unresolved_cycles": [],
+    "ineffective_interventions": {
+      "face_identity": 0,
+      "crown_construction": 0,
+      "groom_and_reveal": 0
+    },
+    "lineage": [
+      "sikh-rider-facebuilder-fit",
+      "sikh-rider-identity",
+      "trailer01",
+      "release01"
+    ],
+    "ancestor_spent": {
+      "sikh-rider-facebuilder-fit": 392,
+      "sikh-rider-identity": 392,
+      "trailer01": 1187,
+      "release01": 1187
+    },
+    "retirement": [],
+    "warnings": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "blocked_features": [
+      "face_identity",
+      "crown_construction",
+      "groom_and_reveal"
+    ],
+    "proof_stamps": {
+      "face_identity": "historical-baseline",
+      "crown_construction": "historical-baseline",
+      "groom_and_reveal": "historical-baseline"
+    },
+    "investment_review_required": [],
+    "scope_review_required": false
+  },
+  "review_results": [
+    {
+      "internal": {
+        "status": "FAIL",
+        "report": {
+          "path": "results/sikh578-rider/c400-shamla/builder-review.json",
+          "sha256": "a7604a9187428ee81c4d960ed8cb0a9ba68f24700b90df758397adbc8268fb74"
+        },
+        "observation": "The covered mesh clears the evaluated head and compressed groom. The lip at the cheek still projects and the line below it is pointed. The same longitudinal yarn measures about 32.8 cm in the covered shape and 40.8 cm in the released shape. The linear halfway control crosses itself in 73 triangle pairs. This remains a fitting study."
+      },
+      "independent": {
+        "status": "FAIL",
+        "response": {
+          "path": "results/sikh578-rider/c400-shamla/independent/raw.json",
+          "sha256": "7d8b7de9b2250304d1229f4453b43672b2218966159e86f64eb8154db7c76346"
+        },
+        "verdicts": {
+          "two_view_fit:source": "FAIL",
+          "two_view_fit:portrait_form": "FAIL",
+          "two_view_fit:opposite_form": "FAIL",
+          "two_view_fit:brow": "PASS"
+        },
+        "scope": "Frozen seated static front, mounted, near, back, opposite and section evidence with source photos and film designs.",
+        "observation": "The visible released shoulder bridge, lower-edge shape, covered neck treatment and receiving-edge form prevent the supplied fitting from meeting the stated intent. The stills also leave continuity of the same joined panel between states unverified."
+      },
+      "production_ready": false
+    }
+  ]
+}

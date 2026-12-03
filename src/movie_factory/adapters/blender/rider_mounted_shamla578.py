@@ -128,20 +128,20 @@ def build(out,root,parent,control,h,*,measured_tuck=False,folded_fall=False,neck
     if folded_fall:
         fall=root/'results/sikh578-rider/supported-turn.npz'
         if neck_form:
-            fall=root/'results/sikh578-rider/bent-corner-supported-fall.npz'
-        h.checked(fall,'4e442d0868d6de57f50de5695403b77b959bbf222a967eaff752a469df350beb' if neck_form else 'cbc54460e12704b97bd1dfcb8dfa141b5d19370b13b8399b41c0b075b62f2543')
+            fall=root/'results/sikh578-rider/diagonal-returned-tip.npz'
+        h.checked(fall,'92c922dfa0af819e1f919d9ef27e67972bf016d1cc4ddb83df2d8fab4ede2ce5' if neck_form else 'cbc54460e12704b97bd1dfcb8dfa141b5d19370b13b8399b41c0b075b62f2543')
         actual=np.load(fall,allow_pickle=False)['released']
         cheek=root/'results/sikh578-rider/worn-weft-final.npz'
         if neck_form:
-            cheek=root/'results/sikh578-rider/curved-jaw-hem.npz'
-        h.checked(cheek,'4e1f56bebf85911ce2c8d4ba0e043d610c90e0b2d73f74491f1e33839eefdd20' if neck_form else 'df7c8011ff13df8d0ab09b7c9f5ef7ea6fe19db87bfda058a06e0f39b89b7ac0')
+            cheek=root/'results/sikh578-rider/continuous-cheek-line.npz'
+        h.checked(cheek,'c39fe6842a8bc1c6ed07ed74a5029e5daf4af595f2ae67bfb96874d18fd9dd07' if neck_form else 'df7c8011ff13df8d0ab09b7c9f5ef7ea6fe19db87bfda058a06e0f39b89b7ac0')
         wrapped=np.load(cheek,allow_pickle=False)['covered']
         spec=importlib.util.spec_from_file_location('mounted_face_envelope',Path(__file__).with_name('rider_mounted_face578.py'))
         face_fit=importlib.util.module_from_spec(spec);spec.loader.exec_module(face_fit)
         spec=importlib.util.spec_from_file_location('wardrobe_pressure',Path(__file__).with_name('rider_dressed_cover578.py'))
         dressing=importlib.util.module_from_spec(spec);spec.loader.exec_module(dressing)
         key=keys['Cover tucked above left ear'];value=key.value
-        objects=dressing.tuck_hair(bpy,crown,key)
+        objects=dressing.tuck_hair(bpy,crown,key,fold_ends=neck_form)
         try:
             key.value=1.;bpy.context.view_layer.update()
             if neck_form:

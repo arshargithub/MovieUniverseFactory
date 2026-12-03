@@ -1,0 +1,341 @@
+{
+  "task": "sikh552-rider-face-turban",
+  "cycle": 400,
+  "remaining": 50,
+  "authority": {
+    "path": "results/sikh576-jacket/director.txt",
+    "sha256": "ebaf05234c9b7ce602b2a31cb60e0f6a54768e22dac347592269cc704aa8ac36"
+  },
+  "outcomes": {
+    "seated_jacket": {
+      "action": "integrated",
+      "reason": "Scope is the two seated riding/ear-reaching poses.",
+      "evidence": {
+        "path": "results/sikh577-drape/c365-matched/independent/receipt.json",
+        "sha256": "3d8132c6760ab7c0847b9101132079c8a907211004c8930eca9fb7d2b7c9a158"
+      }
+    },
+    "fixed_width_shamla": {
+      "action": "material_choice",
+      "reason": "Keep the one-handed reveal fully visible and obtain a practical reference, or cover part of the release with an editorial cut?",
+      "evidence": {
+        "path": "results/sikh578-rider/c400-shamla/reveal-control.json",
+        "sha256": "6b09a45d34cf15dcccbc90d163ff83e47850d8d6e9bc321003f8f19bf3a41c9c"
+      },
+      "alternatives_examined": [
+        {
+          "method": "Reposition end around jaw, including guided pulls",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three tested controls still intersect in the middle.",
+          "evidence": {
+            "path": "results/sikh578-rider/c400-shamla/path-controls.json",
+            "sha256": "e260bf83d2096df823c105d5adbba38a064b7fbff19163af91594410ed69436c"
+          }
+        },
+        {
+          "method": "Add breadth and store it in the shoulder folds",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three physical breadth trials introduce intersections and fail yarn conservation.",
+          "evidence": {
+            "path": "results/sikh578-rider/wider-cut-controls.jsonl",
+            "sha256": "fc00c9eba12ce0972eb2a415ff524dde14b1fe1db3898c6744ff2d201d742df6"
+          }
+        },
+        {
+          "method": "Ground the one-hand action in a practical reference",
+          "boundary": "external_dependency",
+          "consequence": "Searched references show the endpoint or wrapping a crown. A moving example is still needed to choose the physical cloth route.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        },
+        {
+          "method": "Cut to the leader across the release",
+          "boundary": "material_direction",
+          "consequence": "The audience sees the start and end of the gesture but misses the middle of the continuous face reveal.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        }
+      ]
+    },
+    "released_shamla": {
+      "action": "external_blocker",
+      "reason": "The free end has to retain the length and breadth that it had on his face.",
+      "evidence": {
+        "path": "results/sikh578-rider/c400-shamla/reveal-control.json",
+        "sha256": "6b09a45d34cf15dcccbc90d163ff83e47850d8d6e9bc321003f8f19bf3a41c9c"
+      },
+      "alternatives_examined": [
+        {
+          "method": "Reposition end around jaw, including guided pulls",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three tested controls still intersect in the middle.",
+          "evidence": {
+            "path": "results/sikh578-rider/c400-shamla/path-controls.json",
+            "sha256": "e260bf83d2096df823c105d5adbba38a064b7fbff19163af91594410ed69436c"
+          }
+        },
+        {
+          "method": "Add breadth and store it in the shoulder folds",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three physical breadth trials introduce intersections and fail yarn conservation.",
+          "evidence": {
+            "path": "results/sikh578-rider/wider-cut-controls.jsonl",
+            "sha256": "fc00c9eba12ce0972eb2a415ff524dde14b1fe1db3898c6744ff2d201d742df6"
+          }
+        },
+        {
+          "method": "Ground the one-hand action in a practical reference",
+          "boundary": "external_dependency",
+          "consequence": "Searched references show the endpoint or wrapping a crown. A moving example is still needed to choose the physical cloth route.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        },
+        {
+          "method": "Cut to the leader across the release",
+          "boundary": "material_direction",
+          "consequence": "The audience sees the start and end of the gesture but misses the middle of the continuous face reveal.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        }
+      ]
+    },
+    "cloth_winding": {
+      "action": "external_blocker",
+      "reason": "The concealed cloth storage and route around the crown depend on the wrapping construction.",
+      "evidence": {
+        "path": "results/sikh578-rider/c400-shamla/reveal-control.json",
+        "sha256": "6b09a45d34cf15dcccbc90d163ff83e47850d8d6e9bc321003f8f19bf3a41c9c"
+      },
+      "alternatives_examined": [
+        {
+          "method": "Reposition end around jaw, including guided pulls",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three tested controls still intersect in the middle.",
+          "evidence": {
+            "path": "results/sikh578-rider/c400-shamla/path-controls.json",
+            "sha256": "e260bf83d2096df823c105d5adbba38a064b7fbff19163af91594410ed69436c"
+          }
+        },
+        {
+          "method": "Add breadth and store it in the shoulder folds",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three physical breadth trials introduce intersections and fail yarn conservation.",
+          "evidence": {
+            "path": "results/sikh578-rider/wider-cut-controls.jsonl",
+            "sha256": "fc00c9eba12ce0972eb2a415ff524dde14b1fe1db3898c6744ff2d201d742df6"
+          }
+        },
+        {
+          "method": "Ground the one-hand action in a practical reference",
+          "boundary": "external_dependency",
+          "consequence": "Searched references show the endpoint or wrapping a crown. A moving example is still needed to choose the physical cloth route.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        },
+        {
+          "method": "Cut to the leader across the release",
+          "boundary": "material_direction",
+          "consequence": "The audience sees the start and end of the gesture but misses the middle of the continuous face reveal.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        }
+      ]
+    },
+    "crown": {
+      "action": "external_blocker",
+      "reason": "The underlying crown is retained. The ear contact and combined silhouette need a cleared cloth edge.",
+      "evidence": {
+        "path": "results/sikh578-rider/c400-shamla/reveal-control.json",
+        "sha256": "6b09a45d34cf15dcccbc90d163ff83e47850d8d6e9bc321003f8f19bf3a41c9c"
+      },
+      "alternatives_examined": [
+        {
+          "method": "Reposition end around jaw, including guided pulls",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three tested controls still intersect in the middle.",
+          "evidence": {
+            "path": "results/sikh578-rider/c400-shamla/path-controls.json",
+            "sha256": "e260bf83d2096df823c105d5adbba38a064b7fbff19163af91594410ed69436c"
+          }
+        },
+        {
+          "method": "Add breadth and store it in the shoulder folds",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three physical breadth trials introduce intersections and fail yarn conservation.",
+          "evidence": {
+            "path": "results/sikh578-rider/wider-cut-controls.jsonl",
+            "sha256": "fc00c9eba12ce0972eb2a415ff524dde14b1fe1db3898c6744ff2d201d742df6"
+          }
+        },
+        {
+          "method": "Ground the one-hand action in a practical reference",
+          "boundary": "external_dependency",
+          "consequence": "Searched references show the endpoint or wrapping a crown. A moving example is still needed to choose the physical cloth route.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        },
+        {
+          "method": "Cut to the leader across the release",
+          "boundary": "material_direction",
+          "consequence": "The audience sees the start and end of the gesture but misses the middle of the continuous face reveal.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        }
+      ]
+    },
+    "beard": {
+      "action": "external_blocker",
+      "reason": "The exposed groom is retained. Covered compression and comparison against the longer design taper depend on the final cloth.",
+      "evidence": {
+        "path": "results/sikh578-rider/c400-shamla/reveal-control.json",
+        "sha256": "6b09a45d34cf15dcccbc90d163ff83e47850d8d6e9bc321003f8f19bf3a41c9c"
+      },
+      "alternatives_examined": [
+        {
+          "method": "Reposition end around jaw, including guided pulls",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three tested controls still intersect in the middle.",
+          "evidence": {
+            "path": "results/sikh578-rider/c400-shamla/path-controls.json",
+            "sha256": "e260bf83d2096df823c105d5adbba38a064b7fbff19163af91594410ed69436c"
+          }
+        },
+        {
+          "method": "Add breadth and store it in the shoulder folds",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three physical breadth trials introduce intersections and fail yarn conservation.",
+          "evidence": {
+            "path": "results/sikh578-rider/wider-cut-controls.jsonl",
+            "sha256": "fc00c9eba12ce0972eb2a415ff524dde14b1fe1db3898c6744ff2d201d742df6"
+          }
+        },
+        {
+          "method": "Ground the one-hand action in a practical reference",
+          "boundary": "external_dependency",
+          "consequence": "Searched references show the endpoint or wrapping a crown. A moving example is still needed to choose the physical cloth route.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        },
+        {
+          "method": "Cut to the leader across the release",
+          "boundary": "material_direction",
+          "consequence": "The audience sees the start and end of the gesture but misses the middle of the continuous face reveal.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        }
+      ]
+    },
+    "shoulder": {
+      "action": "external_blocker",
+      "reason": "The mounted jacket is cleared in two poses. Contact of the complete hanging end depends on the physical cut.",
+      "evidence": {
+        "path": "results/sikh578-rider/c400-shamla/reveal-control.json",
+        "sha256": "6b09a45d34cf15dcccbc90d163ff83e47850d8d6e9bc321003f8f19bf3a41c9c"
+      },
+      "alternatives_examined": [
+        {
+          "method": "Reposition end around jaw, including guided pulls",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three tested controls still intersect in the middle.",
+          "evidence": {
+            "path": "results/sikh578-rider/c400-shamla/path-controls.json",
+            "sha256": "e260bf83d2096df823c105d5adbba38a064b7fbff19163af91594410ed69436c"
+          }
+        },
+        {
+          "method": "Add breadth and store it in the shoulder folds",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three physical breadth trials introduce intersections and fail yarn conservation.",
+          "evidence": {
+            "path": "results/sikh578-rider/wider-cut-controls.jsonl",
+            "sha256": "fc00c9eba12ce0972eb2a415ff524dde14b1fe1db3898c6744ff2d201d742df6"
+          }
+        },
+        {
+          "method": "Ground the one-hand action in a practical reference",
+          "boundary": "external_dependency",
+          "consequence": "Searched references show the endpoint or wrapping a crown. A moving example is still needed to choose the physical cloth route.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        },
+        {
+          "method": "Cut to the leader across the release",
+          "boundary": "material_direction",
+          "consequence": "The audience sees the start and end of the gesture but misses the middle of the continuous face reveal.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        }
+      ]
+    },
+    "cover": {
+      "action": "external_blocker",
+      "reason": "The moving reveal depends on the first cloth fitting and hand contact.",
+      "evidence": {
+        "path": "results/sikh578-rider/c400-shamla/reveal-control.json",
+        "sha256": "6b09a45d34cf15dcccbc90d163ff83e47850d8d6e9bc321003f8f19bf3a41c9c"
+      },
+      "alternatives_examined": [
+        {
+          "method": "Reposition end around jaw, including guided pulls",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three tested controls still intersect in the middle.",
+          "evidence": {
+            "path": "results/sikh578-rider/c400-shamla/path-controls.json",
+            "sha256": "e260bf83d2096df823c105d5adbba38a064b7fbff19163af91594410ed69436c"
+          }
+        },
+        {
+          "method": "Add breadth and store it in the shoulder folds",
+          "boundary": "demonstrated_infeasibility",
+          "consequence": "All three physical breadth trials introduce intersections and fail yarn conservation.",
+          "evidence": {
+            "path": "results/sikh578-rider/wider-cut-controls.jsonl",
+            "sha256": "fc00c9eba12ce0972eb2a415ff524dde14b1fe1db3898c6744ff2d201d742df6"
+          }
+        },
+        {
+          "method": "Ground the one-hand action in a practical reference",
+          "boundary": "external_dependency",
+          "consequence": "Searched references show the endpoint or wrapping a crown. A moving example is still needed to choose the physical cloth route.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        },
+        {
+          "method": "Cut to the leader across the release",
+          "boundary": "material_direction",
+          "consequence": "The audience sees the start and end of the gesture but misses the middle of the continuous face reveal.",
+          "evidence": {
+            "path": "results/sikh578-rider/reference-coverage400.md",
+            "sha256": "f8c6050369c2f19085d0f3dcb6bb039836e2040c98b54dd85f5401345074d1a1"
+          }
+        }
+      ]
+    }
+  }
+}

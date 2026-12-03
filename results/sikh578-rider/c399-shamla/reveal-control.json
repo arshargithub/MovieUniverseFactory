@@ -1,0 +1,60 @@
+{
+  "cycle": 399,
+  "source": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-dress/patch-evidence.json",
+    "sha256": "75af87df117a2d43523e771de488380ae5ffe39381494bf2baa30d752b90c967"
+  },
+  "tested": "Static geometry sampled from the existing single, linear tuck control in the frozen ride pose. No performance, hand-contact or motion simulation claim.",
+  "wearing_states": [
+    {
+      "covered_fraction": 1,
+      "median_breadth_cm": 17.865009254878277,
+      "breadth_range_cm": [
+        10.908627591892197,
+        19.49194930294212
+      ],
+      "self_intersection_pairs": 0
+    },
+    {
+      "covered_fraction": 0.75,
+      "median_breadth_cm": 14.437707315548641,
+      "breadth_range_cm": [
+        9.430658858759921,
+        17.98308062557544
+      ],
+      "self_intersection_pairs": 19
+    },
+    {
+      "covered_fraction": 0.5,
+      "median_breadth_cm": 13.097913380541083,
+      "breadth_range_cm": [
+        10.407220696622533,
+        17.982461446433952
+      ],
+      "self_intersection_pairs": 141
+    },
+    {
+      "covered_fraction": 0.25,
+      "median_breadth_cm": 14.526267326029268,
+      "breadth_range_cm": [
+        11.1237354436285,
+        17.982545056835537
+      ],
+      "self_intersection_pairs": 135
+    },
+    {
+      "covered_fraction": 0,
+      "median_breadth_cm": 18.02594845475911,
+      "breadth_range_cm": [
+        13.579158110225526,
+        18.395526214647088
+      ],
+      "self_intersection_pairs": 0
+    }
+  ],
+  "max_end_to_end_fiber_difference_cm": 6.182904034767027,
+  "material_column": 27,
+  "released_length_cm": 41.69861647709376,
+  "covered_length_cm": 47.881520511860785,
+  "implication": "A continuous mesh and individually collision-free endpoints cannot qualify the installed linear route through the untuck."
+}

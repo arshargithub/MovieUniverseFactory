@@ -1,0 +1,526 @@
+{
+  "native": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-dress/scene.blend",
+    "sha256": "5bb06bb4027e82403cd58266813fcef5125c841b94f0d8b07ae5ed7c26e5f7fb"
+  },
+  "returned_views": {
+    "front": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-front/frame.png",
+      "sha256": "2ca5650324acc51894823d2fbfcf067e6add0bd5b7f27a3f2bb046de510d2e8e"
+    },
+    "left": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-left/frame.png",
+      "sha256": "1d0fd2cc0aab12e1795727b7a8a36a29ae3ecb9bc064613c349a48363e994842"
+    },
+    "right": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-right/frame.png",
+      "sha256": "48ce73907d138cff4a2010d495d39ac65f041a1077cda191a814cade5b5b0e2d"
+    },
+    "rear": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-rear/frame.png",
+      "sha256": "d11070326f10250755f94626551d41678bf4b8115b20e7364ddcf27d9c35436c"
+    },
+    "covered": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-covered/frame.png",
+      "sha256": "691ed4e1c9332f161a1b649d7fa9e98993b896c22b08f1a0405fee3c394b3895"
+    },
+    "high-rear": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-high-rear/frame.png",
+      "sha256": "b447e10f73ece56319cd8cdf0265348ab8f035c11a635767f49930b2f42fc270"
+    },
+    "ear-covered": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-ear-covered/frame.png",
+      "sha256": "841c2df7ddc7ba4120fd229dec9a3e5907ad08e9a8598b511ed01d7905715cb9"
+    },
+    "ear-cutaway": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-ear-cutaway/frame.png",
+      "sha256": "05479293dcfd8bfabc22bf9268efdb08fbb7b0fb1b5e7ae297b2e5096726922a"
+    },
+    "root-detail": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-root-detail/frame.png",
+      "sha256": "fe193039ea91d2fca1703473245ffb847010188cb7a047ae26834835741fa006"
+    },
+    "root-cutaway": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c399-mounted578-root-cutaway/frame.png",
+      "sha256": "5d593e6b035444657c4ef6c459d20aeaa28275dfe9b832cb383ae00cc6b4323c"
+    }
+  },
+  "frames": {
+    "front": {
+      "body_pose": 13,
+      "frames": [
+        {
+          "camera_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.06370015442371368,
+              -0.9979690909385681,
+              -1.75
+            ],
+            [
+              0.0,
+              0.9979690909385681,
+              0.06370015442371368,
+              1.5700000524520874
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "engine": "CYCLES",
+          "frame": 310,
+          "purpose": "approach",
+          "samples": 16,
+          "sha256": "2ca5650324acc51894823d2fbfcf067e6add0bd5b7f27a3f2bb046de510d2e8e",
+          "source_frame": 13,
+          "view": "sikh_rider_head_study"
+        }
+      ],
+      "wearing_state": "released"
+    },
+    "left": {
+      "body_pose": 208,
+      "frames": [
+        {
+          "camera_matrix": [
+            [
+              0.9960805773735046,
+              0.01063589472323656,
+              -0.08781030774116516,
+              -0.044733524322509766
+            ],
+            [
+              -0.0883917585015297,
+              0.08302851766347885,
+              -0.9926193356513977,
+              -4.458694934844971
+            ],
+            [
+              -0.0032666358165442944,
+              0.9964903593063354,
+              0.08364321291446686,
+              1.4985740184783936
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "engine": "CYCLES",
+          "frame": 311,
+          "purpose": "ear reach",
+          "samples": 16,
+          "sha256": "1d0fd2cc0aab12e1795727b7a8a36a29ae3ecb9bc064613c349a48363e994842",
+          "source_frame": 208,
+          "view": "sikh_rider_head_study"
+        }
+      ],
+      "wearing_state": "covered"
+    },
+    "right": {
+      "body_pose": 13,
+      "frames": [
+        {
+          "camera_matrix": [
+            [
+              0.655353307723999,
+              0.0751342847943306,
+              -0.7515762448310852,
+              -1.3600000143051147
+            ],
+            [
+              -0.7553224563598633,
+              0.06519009917974472,
+              -0.6521029472351074,
+              -1.0499999523162842
+            ],
+            [
+              4.4807155319404046e-08,
+              0.995040237903595,
+              0.09947316348552704,
+              1.6299999952316284
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "engine": "CYCLES",
+          "frame": 312,
+          "purpose": "reaching sleeve",
+          "samples": 16,
+          "sha256": "48ce73907d138cff4a2010d495d39ac65f041a1077cda191a814cade5b5b0e2d",
+          "source_frame": 208,
+          "view": "sikh_rider_head_study"
+        }
+      ],
+      "wearing_state": "released"
+    },
+    "rear": {
+      "body_pose": 13,
+      "frames": [
+        {
+          "camera_matrix": [
+            [
+              -0.7388692498207092,
+              0.07911081612110138,
+              -0.6691888570785522,
+              -1.1399999856948853
+            ],
+            [
+              -0.6738488078117371,
+              -0.08674423396587372,
+              0.7337596416473389,
+              1.3799999952316284
+            ],
+            [
+              5.102123523670343e-08,
+              0.9930845499038696,
+              0.1174013763666153,
+              1.649999976158142
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "engine": "CYCLES",
+          "frame": 315,
+          "purpose": "back of reaching shoulder",
+          "samples": 16,
+          "sha256": "d11070326f10250755f94626551d41678bf4b8115b20e7364ddcf27d9c35436c",
+          "source_frame": 208,
+          "view": "sikh_rider_head_study"
+        }
+      ],
+      "wearing_state": "released"
+    },
+    "covered": {
+      "body_pose": 13,
+      "frames": [
+        {
+          "camera_matrix": [
+            [
+              0.8944271206855774,
+              0.05991978943347931,
+              -0.4431813657283783,
+              -0.8600000143051147
+            ],
+            [
+              -0.447213739156723,
+              0.11983957886695862,
+              -0.8863624334335327,
+              -1.600000023841858
+            ],
+            [
+              1.9951507113091793e-08,
+              0.9909834265708923,
+              0.1339847296476364,
+              1.649999976158142
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "engine": "CYCLES",
+          "frame": 319,
+          "purpose": "front wardrobe study",
+          "samples": 16,
+          "sha256": "691ed4e1c9332f161a1b649d7fa9e98993b896c22b08f1a0405fee3c394b3895",
+          "source_frame": 13,
+          "view": "sikh_rider_head_study"
+        }
+      ],
+      "wearing_state": "covered"
+    },
+    "high-rear": {
+      "body_pose": 13,
+      "frames": [
+        {
+          "camera_matrix": [
+            [
+              0.7337606549263,
+              -0.0625106543302536,
+              0.6765262484550476,
+              1.25
+            ],
+            [
+              0.679408073425293,
+              0.0675114169716835,
+              -0.7306482791900635,
+              -1.2200000286102295
+            ],
+            [
+              5.385317081163521e-08,
+              0.9957582950592041,
+              0.09200745820999146,
+              1.6200000047683716
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "engine": "CYCLES",
+          "frame": 324,
+          "purpose": "crossing midpoint",
+          "samples": 16,
+          "sha256": "b447e10f73ece56319cd8cdf0265348ab8f035c11a635767f49930b2f42fc270",
+          "source_frame": 111,
+          "view": "sikh_rider_head_study"
+        }
+      ],
+      "wearing_state": "released"
+    },
+    "ear-covered": {
+      "body_pose": 13,
+      "frames": [
+        {
+          "camera_matrix": [
+            [
+              0.20551714301109314,
+              -0.03828102722764015,
+              0.9779044985771179,
+              0.5857033729553223
+            ],
+            [
+              0.9786534905433655,
+              0.008038998581469059,
+              -0.20535986125469208,
+              0.07332413643598557
+            ],
+            [
+              1.306928787414563e-08,
+              0.999234676361084,
+              0.039116013795137405,
+              1.5966678857803345
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "engine": "CYCLES",
+          "frame": 328,
+          "purpose": "Actual opposite tuck",
+          "samples": 16,
+          "sha256": "841c2df7ddc7ba4120fd229dec9a3e5907ad08e9a8598b511ed01d7905715cb9",
+          "source_frame": 111,
+          "view": "sikh_rider_head_study"
+        }
+      ],
+      "wearing_state": "covered"
+    },
+    "ear-cutaway": {
+      "body_pose": 13,
+      "frames": [
+        {
+          "camera_matrix": [
+            [
+              0.20551714301109314,
+              -0.03828102722764015,
+              0.9779044985771179,
+              0.5857033729553223
+            ],
+            [
+              0.9786534905433655,
+              0.008038998581469059,
+              -0.20535986125469208,
+              0.07332413643598557
+            ],
+            [
+              1.306928787414563e-08,
+              0.999234676361084,
+              0.039116013795137405,
+              1.5966678857803345
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "engine": "CYCLES",
+          "frame": 329,
+          "purpose": "Inspection only: actual tucked edge",
+          "samples": 16,
+          "sha256": "05479293dcfd8bfabc22bf9268efdb08fbb7b0fb1b5e7ae297b2e5096726922a",
+          "source_frame": 111,
+          "view": "sikh_rider_head_study"
+        }
+      ],
+      "wearing_state": "covered"
+    },
+    "root-detail": {
+      "body_pose": 13,
+      "frames": [
+        {
+          "camera_matrix": [
+            [
+              -0.2864416837692261,
+              0.03310209885239601,
+              -0.9575256705284119,
+              -0.5637028217315674
+            ],
+            [
+              -0.9580976963043213,
+              -0.009896534495055676,
+              0.2862706482410431,
+              0.33335795998573303
+            ],
+            [
+              -2.5813609028091378e-08,
+              0.9994029998779297,
+              0.03454982489347458,
+              1.535521388053894
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "engine": "CYCLES",
+          "frame": 344,
+          "purpose": "Actual sewn ear exit",
+          "samples": 16,
+          "sha256": "fe193039ea91d2fca1703473245ffb847010188cb7a047ae26834835741fa006",
+          "source_frame": 111,
+          "view": "sikh_rider_head_study"
+        }
+      ],
+      "wearing_state": "released"
+    },
+    "root-cutaway": {
+      "body_pose": 13,
+      "frames": [
+        {
+          "camera_matrix": [
+            [
+              -0.2864416837692261,
+              0.03310209885239601,
+              -0.9575256705284119,
+              -0.5637028217315674
+            ],
+            [
+              -0.9580976963043213,
+              -0.009896534495055676,
+              0.2862706482410431,
+              0.33335795998573303
+            ],
+            [
+              -2.5813609028091378e-08,
+              0.9994029998779297,
+              0.03454982489347458,
+              1.535521388053894
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "engine": "CYCLES",
+          "frame": 345,
+          "purpose": "Inspection only: actual joined selvage",
+          "samples": 16,
+          "sha256": "5d593e6b035444657c4ef6c459d20aeaa28275dfe9b832cb383ae00cc6b4323c",
+          "source_frame": 111,
+          "view": "sikh_rider_head_study"
+        }
+      ],
+      "wearing_state": "released"
+    }
+  },
+  "material": {
+    "released": {
+      "width_range": [
+        1.5480238815481189,
+        2.0970897947255156
+      ],
+      "warp_ratio_range": [
+        0.5838026839286277,
+        2.753090586518136
+      ],
+      "warp_percentiles": [
+        0.7277253309305708,
+        1.0652460643310588,
+        1.8155502457851886
+      ],
+      "self_crossings": 0
+    },
+    "covered": {
+      "width_range": [
+        1.24358343058452,
+        2.2220820152434673
+      ],
+      "warp_ratio_range": [
+        0.12385795675919842,
+        5.596936901966575
+      ],
+      "warp_percentiles": [
+        0.28712742517798373,
+        1.068418813641167,
+        2.783462194784282
+      ],
+      "self_crossings": 0
+    },
+    "shoulder_bearing": {
+      "nearest_mm_by_material_course_24_to_45": [
+        6.0,
+        5.6,
+        5.1,
+        5.1,
+        5.9,
+        6.1,
+        5.3,
+        5.4,
+        5.5,
+        5.4,
+        5.2,
+        5.1,
+        5.1,
+        4.9,
+        4.8,
+        4.2,
+        3.8,
+        4.5,
+        4.2,
+        4.7,
+        4.9,
+        4.9
+      ]
+    }
+  },
+  "wearing_states": "Still endpoints only.",
+  "preserved_upper_body": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c365-drape577-dress/scene.blend",
+    "sha256": "a73ce523605633be667c96b2199a3ddb4af12c910b59ae00b93f88e3e08af11f"
+  },
+  "unreturned_inspections": []
+}

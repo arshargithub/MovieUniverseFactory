@@ -1,0 +1,9 @@
+# Reference coverage for the mounted shamla
+
+The Director's photograph governs the fall from the turban onto the shoulder. The approved masked illustration governs the coverage from nose to neck. The existing positive references and both full poses are in c400-shamla. Both the photograph and drawing hide the material inside the tuck. The Sikh reference intake (docs/planning/SERIES_01_SIKH_REFERENCE_INTAKE_256.json) includes the approach references and the mounted leader's response. Neither clip documents how the rider uncovers his beard.
+
+The Angrej photograph and Dastan-e-Dastar plate in results/sikh573-shamla/references.md add examples of the hanging end. D'Source's turban-tying process (https://www.dsource.in/resource/sikh-turbans/process-turban-tying) concerns wrapping the crown. The illustrated chèche tying sequence (https://travelphotographies.blogspot.com/2006/04/nouer-un-cheche-2.html) uses another wrap and tuck arrangement. No verified moving example among these shows this single end covering a beard and throat, releasing from above the opposite ear with one hand, then landing on the shoulder.
+
+The current ordered fit unit already couples the tucked/untucked cuts. Its onward dependencies use this very panel. More polishing of the static hem cannot establish where the missing length is stored. A practical clip can settle the contact sequence without matching actor, colour, lighting or motorcycle. An editorial cut to the leader during release would instead change which part of the reveal the audience sees.
+
+Carry forward: when a single garment has two dramatically important states, test its hand path, stored length, and collision at intermediate poses on a fitting proxy at the start. Two good endpoint silhouettes are cheap to compare but expensive to reconcile after detailed patterning.
