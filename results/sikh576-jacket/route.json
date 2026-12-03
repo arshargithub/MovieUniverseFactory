@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "route": "production",
+  "production_workflow": true,
+  "request": {
+    "text": "Go ahead",
+    "operations": [
+      "asset",
+      "edit",
+      "native_inspect",
+      "render"
+    ],
+    "rationale": "Static asset fitting at two explicit rig poses, rendering and inspection. The separate production scope records the downstream motion dependency; no motion performance is being qualified.",
+    "authority": {
+      "path": "results/sikh576-jacket/director.txt",
+      "sha256": "ebaf05234c9b7ce602b2a31cb60e0f6a54768e22dac347592269cc704aa8ac36"
+    },
+    "continuation": true
+  },
+  "authority_granted": false,
+  "semantic_classification": "agent_declared_operations",
+  "engine": "f6581ddcbbbd9e31f6a9d5440f485bb401c7270635e3c1d883fa90fef73df6ec",
+  "id": "sikh576-jacket-poses",
+  "continuation_task": "sikh552-rider-face-turban"
+}

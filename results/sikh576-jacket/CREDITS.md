@@ -1,0 +1,3 @@
+The garment base for C334 onward is **Male Boho Top 1** by **Elvaerwyn**, licensed CC BY. Movie Factory fitted the mesh to the rider, changed the material and added the wrap facing and bandolier. Carry this credit into the release asset register if retained. The official [MakeHuman Shirts 02 page](https://static.makehumancommunity.org/assets/assetpacks/shirts02.html) and the OBJ and MHClO headers agree on the attribution requirement. The local source manifest pins the exact files. The published files specify CC BY without a version in the header.
+
+The RehmanPolanski tunic was screened out before native use. The pack index and MHClO list CC0, but the downloaded OBJ identifies AGPL3. No geometry or texture from that candidate is used.

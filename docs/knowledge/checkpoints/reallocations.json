@@ -58,5 +58,34 @@
         }
       ]
     }
+  },
+  "jacket576": {
+    "task": "sikh552-rider-face-turban",
+    "method": "skinned-garment-on-riding-rig",
+    "after": "shamla574-judge-329",
+    "director": {
+      "path": "results/sikh576-jacket/director.txt",
+      "sha256": "ebaf05234c9b7ce602b2a31cb60e0f6a54768e22dac347592269cc704aa8ac36"
+    },
+    "disposition": {
+      "path": "results/sikh576-jacket/disposition329.json",
+      "sha256": "a30a5effbad57d566d8f6b8a6a3a9732bd2d3160c3a0b53a87562858a62ab596"
+    },
+    "baseline": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c307-meridians568-dress/scene.blend",
+      "sha256": "5345d4ff2a6293568e91991b6099840a7097349afb10ca45b89163e378b69ad4"
+    },
+    "target": "cloth surface and free-end connection",
+    "limit": 5,
+    "total_limit": 12,
+    "recipe": {
+      "edits": [
+        {
+          "kind": "sikh_rider_surface_loft",
+          "target": "Sikh rider head",
+          "phase": "seated_weighted_jacket"
+        }
+      ]
+    }
   }
 }
