@@ -11,7 +11,14 @@ with p.scope():
     checks=p.load(folder/'findings.json')
     bad=[v[1] for v in checks.values() if v[0]=='FAIL']
     receipt=folder/'independent/receipt.json'
-    if '--first-view' in sys.argv:
+    if '--critic-inadmissible' in sys.argv:
+        raw=folder/'independent/raw.json'
+        report=p.load(raw)['result']['outcome_review517']
+        assert bad and not receipt.exists() and report['status']=='FAIL'
+        screen=dict(status='FAIL',cycle=n,native=r['parent'],reference=p.bind('results/sikh572-shamla/director-photo.jpg'),observations=bad,critic='Overall FAIL. The evidence gate rejected a separate unsupported cell pass. No artistic receipt.',critic_evidence=p.bind(raw))
+        p.write(folder/'early-screen.json',screen)
+        critic={'visual_verdict':'NOT_QUALIFIED'}
+    elif '--first-view' in sys.argv:
         assert bad and not receipt.exists()
         screen=dict(status='FAIL',cycle=n,frame=r['artifacts']['frame'],native=r['parent'],reference= p.bind('results/sikh572-shamla/director-photo.jpg'),observations=bad,critic='NOT_RUN: builder rejected the visible form in the early proof. No clearance.')
         p.write(folder/'early-screen.json',screen)

@@ -1,0 +1,226 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "comparison",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Shows the complete frontal released fall beside a mirrored crop of the Director photograph. The crop is a comparison guide, not another original reference view."
+      },
+      {
+        "id": "mounted",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Shows covered riding poses and the shoulder costume. The distant framing and raised hand obscure the terminal attachment."
+      },
+      {
+        "id": "near",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The released oblique shows the crown, gathered exit, shoulder transition and complete hem. The attachment beneath the crown remains concealed."
+      },
+      {
+        "id": "back",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form"
+        ],
+        "observation": "Rear and close side views expose the shoulder relationship and gathered exit. The opened-crown panel is an altered inspection view; the clearance graphic is derived evidence."
+      },
+      {
+        "id": "opposite",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The covered reverse clearly shows the diagonal terminal strip against the outer crown. The released opposite quarter shows the fall partly hidden by the beard. The opened-crown panel is an altered inspection view."
+      },
+      {
+        "id": "sections",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Annotated exterior views locate the shoulder and opposite-ear inspections. Derived sections support examination of separation, but do not replace the as-worn views or prove concealed attachment continuity."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "In comparison, the released body reads as a compact, squared stack with transverse ledges and a relatively level lower boundary. Near reveals a narrow twisted upper run opening into a blade held away from the shoulder. The mirrored Director reference instead gathers beside the ear, spreads over the shoulder and descends in long unequal folds with a broken layered hem. The mismatch remains visible in the opposite released view.",
+        "reference_comparable": true,
+        "projection_limits": "The photograph governs visible fall and silhouette, not hidden attachment. Its mirrored crop permits side correspondence; pose and perspective differ.",
+        "mismatches": [
+          {
+            "observation": "The whole released fall lacks the reference's longitudinal folds and unequal layered termination; local pleating does not resolve the overall silhouette.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "The upper body projects forward beside the beard rather than visibly settling across the shoulder before falling onto the chest.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The indigo crown, exposed face, beard and separate brown leather remain recognizable. However, comparison and near show a broad smooth rolled collar and rounded shoulder mass where the film portrait has distinct overlapping dark coat layers. Back also shows a raised leather shoulder ridge. Together these change the visible support and contrast beneath the shamla.",
+        "reference_comparable": true,
+        "projection_limits": "Near provides the closest portrait-side comparison. Lighting and rendering style limit exact color and texture judgments; the finding concerns garment edges, overlap and silhouette.",
+        "mismatches": [
+          {
+            "observation": "The rounded collar and shoulder replace the intended layered dark cross-front coat form, changing the complete affected shoulder region beneath the cloth.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "Mounted establishes lower-face coverage. Opposite reveals folds converging into a narrow diagonal strip visibly laid across the outer turban above the far ear. The terminal edge remains externally legible instead of disappearing beneath the crown. Sections likewise depicts the gathered terminal outside the crown outline.",
+        "reference_comparable": true,
+        "projection_limits": "The Director photograph supplies no authority for the hidden tuck. This finding compares the visible terminal treatment with the stated under-crown wearing intent. Concealed retention remains unverified.",
+        "mismatches": [
+          {
+            "observation": "The opposite terminal reads as an exterior strip on the crown rather than a broad panel seated beneath it.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "NOT_RUN",
+        "observation": "The exposed brow and eye line are visible, but the required seating beneath the crown cannot be followed in both wearing states. The opened-crown panels reveal narrow attachment elements without establishing the complete broad-panel relationship in the intact costume.",
+        "reference_comparable": false,
+        "projection_limits": "As-worn crown overlap conceals the critical interface. Altered inspection views and derived sections do not independently establish that the same broad panel seats beneath the intact crown in both states.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The supplied views show blocking differences in the released silhouette, shoulder support and visible opposite terminal. Concealed under-crown seating across both states remains unverified.",
+      "views": [
+        "comparison",
+        "mounted",
+        "near",
+        "back",
+        "opposite",
+        "sections"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "gathered ear exit",
+          "observation": "The opened attachment view shows a narrow exposed band crossing the skin toward a block-like connector below the ear. Its relationship to the broad cloth beneath the intact crown is unresolved.",
+          "views": [
+            "back"
+          ],
+          "severity": "uncertain"
+        },
+        {
+          "region": "shoulder and bandolier",
+          "observation": "The leather shoulder edge forms a raised ridge behind the gathered cloth. Near and back show the cloth projecting away from the shoulder through this transition; the derived section also depicts separation. Settled bearing on the dressed shoulder is not demonstrated.",
+          "views": [
+            "near",
+            "back",
+            "sections"
+          ],
+          "severity": "blocking"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23b1a-9a4b-71d3-96bb-86aeee0f174e",
+    "turn_id": "01a23b1a-9abc-74a1-a19e-bee4519278e4",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 22562,
+        "inputTokens": 19674,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2888,
+        "reasoningOutputTokens": 1552
+      },
+      "last": {
+        "totalTokens": 22562,
+        "inputTokens": 19674,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2888,
+        "reasoningOutputTokens": 1552
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

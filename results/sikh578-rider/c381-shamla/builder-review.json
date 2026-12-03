@@ -1,0 +1,74 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": "results/sikh578-rider/c381-shamla/seam-shoulder.jpg",
+        "sha256": "d60813fca2af8fc7792cd7d3a98d9731c7fcbdfd49aff135dd713cff3da40965"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c381-shamla/comparison.jpg",
+        "sha256": "41c63101929eeb93656dffefb9c05cfcea92a2b83e2382375dddfb4c6d2e29d1"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c381-shamla/mounted.jpg",
+        "sha256": "6d4f875ef7df6d338eefb55b804fff14e3c46cea25ca92b5d02fff7e5df4714b"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c381-mounted578-dress/scene.blend",
+        "sha256": "93d000f1e4d2e3083372422f43140d7ff8d93b3812a98c5e20dc0d2546aa12e2"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c381-mounted578-right/frame.png",
+        "sha256": "7eb37303fe28d5580c71f3c36120dc8b8890920e911fb2ee29ad69a0f4642452"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c381-shamla/ear-comparison.jpg",
+        "sha256": "d0a4f5c33567868121d1152104c30d30f99d850047b96ac3645e6f8c9856c458"
+      },
+      "sections": {
+        "path": "results/sikh578-rider/c381-shamla/native-sections.jpg",
+        "sha256": "333e4d919c9c68bf655907464a90123bcb8411cee7b74e9be2b7ea7b7fb43059"
+      }
+    },
+    "version": "C381 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Front release has the right side and approximate length. The photo has soft thin nested folds and angled overlap at the hem. Ours has two heavy strips with squared ends."
+      ],
+      "observation": "Front release has the right side and approximate length. The photo has soft thin nested folds and angled overlap at the hem. Ours has two heavy strips with squared ends.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Four successive cloth rows sit within 0.8 mm of the dressed shoulder and release has no self or garment intersections. The frontal and three-quarter views show the same connected dark cloth on the coat.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Ear reverse shows horizontal spikes of skin and cloth through one another. The distorted terminal measures just 97 mm across instead of 180 mm. There are 325 sheet self-crossings."
+      ],
+      "observation": "Ear reverse shows horizontal spikes of skin and cloth through one another. The distorted terminal measures just 97 mm across instead of 180 mm. There are 325 sheet self-crossings.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The eyes remain legible from the film camera, but from the side the cover forms four shelves and slices through the ear. The cutaway confirms physical penetration."
+      ],
+      "observation": "The eyes remain legible from the film camera, but from the side the cover forms four shelves and slices through the ear. The cutaway confirms physical penetration.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 381,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

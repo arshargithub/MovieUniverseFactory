@@ -1,0 +1,72 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": "results/sikh578-rider/c376-shamla/seam-shoulder.jpg",
+        "sha256": "49338179a80478b3b901c152456037209d88c1d0b221659d04e2892b51af199f"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c376-shamla/comparison.jpg",
+        "sha256": "0afb95ee3309d099517a62b16525ad6eabb43a626ef519a87a18f382ef8af1b7"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c376-shamla/mounted.jpg",
+        "sha256": "8d70b60a001af6e311ca528f774cd7705bedada3c22bbbb13a1bf05bb8f0be91"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c376-mounted578-dress/scene.blend",
+        "sha256": "c1772757014ec61b7139e7be3f1306aa7b7e8727e7de524d1445ff8b754d1f26"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c376-mounted578-right/frame.png",
+        "sha256": "c643b813ec904b3841e9a69cb599352d987e505cd6362d33284ee4cb88595db6"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c376-shamla/ear-comparison.jpg",
+        "sha256": "c7d29a17f55dc199773ed31023895aee2d5e50e86bf30c7e455ce70b7469b792"
+      },
+      "sections": {
+        "path": "results/sikh578-rider/c376-shamla/native-sections.jpg",
+        "sha256": "95ac574f9a5b4bcc1d25b3da489950aa9ce1da56b296ac0b707db84dddbfa893"
+      }
+    },
+    "version": "C376 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The released frontal and near views show distinct outside and middle hanging lengths with a shorter overfold and the lower edge beneath it. At the whole-rider scale it reads as a broad end of the indigo wrap. The photo has a more relaxed lower outline.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The near quarter and rear expose a span between the gathered ear exit and the garment. The hanging plies are distinct, but the underside needs to sit down on the jacket. Even the nearest yarn on several shoulder rows is 8 to 14 mm away."
+      ],
+      "observation": "The near quarter and rear expose a span between the gathered ear exit and the garment. The hanging plies are distinct, but the underside needs to sit down on the jacket. Even the nearest yarn on several shoulder rows is 8 to 14 mm away.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The covered far-ear and opened crown demonstrate the fabric reaches the opposite tuck. The cheek profile still ends in prominent stacked pleat noses. The released rear has a dark span above the coat."
+      ],
+      "observation": "The covered far-ear and opened crown demonstrate the fabric reaches the opposite tuck. The cheek profile still ends in prominent stacked pleat noses. The released rear has a dark span above the coat.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The original eyes, forehead and face remain readable in the covered camera and in the frontal release. Both use the same measured panel on the same seated actor. The movement between these positions has not been tested.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 376,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

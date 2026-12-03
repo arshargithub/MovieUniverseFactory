@@ -1,0 +1,19 @@
+{
+  "hypothesis": "A local rigid packing of the existing width fits above the same ear when both limiting surfaces are enforced simultaneously. Correct the perspective and depth of the overlap instead of moving the ear or raising the whole visible crown.",
+  "coverage": [
+    "covered and released actual motorcycle poses",
+    "straight frontal",
+    "shoulder-side oblique and reverse",
+    "intact original face and crown",
+    "both measured material states"
+  ],
+  "target": "cloth surface and free-end connection",
+  "protected": [
+    "face_and_groom",
+    "forehead_seating",
+    "fixed_wearing_poses"
+  ],
+  "falsifier": "Exposed gaps through the face or ear, loss of material breadth, self-crossing cloth, hovering at the coat, or flat rectangular fall.",
+  "responds_to": "temple578-judge383",
+  "discriminating_test": "Test all three physical interfaces and intended/reverse silhouette. Audit release separately against the photo. Ambiguous or inadequate appearance holds the package."
+}

@@ -1,0 +1,74 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": "results/sikh578-rider/c388-shamla/seam-shoulder.jpg",
+        "sha256": "00e2982982e4781cbc983a9187f4395d3e4f830d86b2174210e229133368de70"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c388-shamla/comparison.jpg",
+        "sha256": "b01bbe69394b15dafebd91c7fceff8bb5d70576845320b23423aa5c1c08ee5f2"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c388-shamla/mounted.jpg",
+        "sha256": "f8896dadaa640a3c3c18e2274dc37cd2a3b327781d88dba71f16a506472b8388"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c388-mounted578-dress/scene.blend",
+        "sha256": "aea4cef659e4d205b6b0314cde4665b69a40d04b46eb20db320d7b6ca373fc18"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c388-mounted578-right/frame.png",
+        "sha256": "ea87691c70ff4212ed6b9337972b813400f7fd4ac9a5ccb07126db4b3d5e3b7f"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c388-shamla/ear-comparison.jpg",
+        "sha256": "43962edb7d5b2b176c1d1d4ab84d767d44504e4504f9512595bc262abc42fd33"
+      },
+      "sections": {
+        "path": "results/sikh578-rider/c388-shamla/native-sections.jpg",
+        "sha256": "0af89fb985814be65c03261f9beeb45e67ffe1aba88077b8213a4434116188aa"
+      }
+    },
+    "version": "C388 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "In the matched frontal comparison two broad ends hang like folded belts. The photograph shows multiple long, unequal, softer folds."
+      ],
+      "observation": "In the matched frontal comparison two broad ends hang like folded belts. The photograph shows multiple long, unequal, softer folds.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The source-side section no longer pierces the original crown or skin in either wearing state. In the worn oblique view a thick abrupt turn and a visible gap above the shoulder still break the continuous fall."
+      ],
+      "observation": "The source-side section no longer pierces the original crown or skin in either wearing state. In the worn oblique view a thick abrupt turn and a visible gap above the shoulder still break the continuous fall.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The endpoint at the left ear lies behind the blue turn in the actual cut through the tip, with an unbroken outer surface in the worn view. Rendered sheet, underlying turn, outer turn and skin are clear of one another at the tuck.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The eyes remain clear. Five sharply parallel ridges protrude in the near cheek view. The measured lengths of some longitudinal yarns exceed the original cut, so clearing collisions does not qualify the face wrap."
+      ],
+      "observation": "The eyes remain clear. Five sharply parallel ridges protrude in the near cheek view. The measured lengths of some longitudinal yarns exceed the original cut, so clearing collisions does not qualify the face wrap.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 388,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

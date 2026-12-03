@@ -112,18 +112,25 @@ def drape(bpy,source,crown,garments,seed,covered,chart):
     return last,wrapped,probes
 
 
-def attach(bpy,scene,crown,first,seam,released,covered,fabric):
+def attach(bpy,scene,crown,first,seam,released,covered,fabric,anchor=None):
     """Replace the coarse tail at evaluation and weld the new sheet to the original crown."""
     rows,cols,_=released.shape;stride=(cols-1)//10
     basis,faces=layout(released)
     other,_=layout(covered)
+    weld_ids=list(range(11))
+    if anchor is not None:
+        # Turnback of the outer wrap. The gathered textile retains its full
+        # width under the turn and meets the original, undistorted rim.
+        extra=len(basis);weld_ids=list(range(extra,extra+11))
+        basis=np.vstack([basis,anchor]);other=np.vstack([other,anchor])
+        faces+= [(i,i+1,extra+i+1,extra+i) for i in range(10)]
     donor=mesh_object(bpy,scene,'Shamla | evaluated textile pattern',basis.tolist(),faces)
     donor.hide_render=True;donor.hide_set(True)
     donor.data.materials.append(fabric)
     for f in donor.data.polygons:f.use_smooth=True
     delta=donor.data.attributes.new('tuck_offset','FLOAT_VECTOR','POINT')
     delta.data.foreach_set('vector',np.asarray(other-basis,'f').ravel())
-    for mesh,ids in [(crown.data,seam),(donor.data,list(range(11)))]:
+    for mesh,ids in [(crown.data,seam),(donor.data,weld_ids)]:
         mark=mesh.attributes.new('joined_sewn_edge','BOOLEAN','POINT')
         for i in ids:mark.data[i].value=True
     tree=bpy.data.node_groups.new('Single joined shamla on its fixed crown','GeometryNodeTree')
@@ -202,6 +209,10 @@ def inspect_attachment(bpy,crown,tuck):
         x,y,z=poly.center
         if tuck and x>.26 or not tuck and x<-.37 and -.80<z<.60 and -.54<y<.58:
             poly.material_index=h
+    lap=bpy.data.objects.get('Shamla | outer turn above left ear')
+    if tuck and lap:
+        lap.data.materials.append(ghost)
+        for poly in lap.data.polygons:poly.material_index=len(lap.data.materials)-1
     sup=bpy.data.objects.get('Shamla | evaluated textile pattern')
     if sup:
         sup.data.materials.append(gold);label=len(sup.data.materials)-1

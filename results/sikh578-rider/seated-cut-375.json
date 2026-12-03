@@ -1,0 +1,30 @@
+{
+  "physical_input": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c373-mounted578-dress/patch-evidence.json",
+    "sha256": "61e4606fe91972847569a7a76564a6b4813a85e9af9eaa853081506b303c63ed"
+  },
+  "collision_chart": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c373-mounted578-dress/contact-chart.json",
+    "sha256": "9097acc6271d93358d8a5f320662681f26cf3be3ee146b643918d6385b901de6"
+  },
+  "pattern": {
+    "path": "results/sikh578-rider/seated-cut-375.npz",
+    "sha256": "f0ee7cda40a15c701e942decddfc6a6f13d3fc4579d6f479c595dfede51ec9c8"
+  },
+  "solver": {
+    "path": "results/sikh578-rider/fit_textile.py",
+    "sha256": "eb5c21af940e517f11eb6adbefd080c9ead90fb29cbc964f12bf9171f6c4b774"
+  },
+  "crossings": {
+    "released": 172,
+    "covered": 32
+  },
+  "coarse_control_sha256": "f3642e64f442bc7e45abcc8e3b25c705a7e38d62da289ed514660fb00a319a5a",
+  "approved_parent": "a73ce523605633be667c96b2199a3ddb4af12c910b59ae00b93f88e3e08af11f",
+  "hidden_gather": "First 17 material courses keep their original 11 knots. Exact triangle checks use those faces and the triangular transition to the denser cloth.",
+  "static_only": true,
+  "bias_layout": {
+    "path": "results/sikh578-rider/bias_pleat.py",
+    "sha256": "d6326d29bee8982215d2399dd0ee3dc6c68ea6a0855b18984909f3452864c24e"
+  }
+}

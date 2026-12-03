@@ -1,0 +1,22 @@
+{
+  "status": "FAIL",
+  "cycle": 391,
+  "frame": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c391-mounted578-front/frame.png",
+    "sha256": "169291df67804cd4d2ef77c1c5f25ccd2216c0ad49c63d0a4c77c8c8dad611f4"
+  },
+  "native": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c391-mounted578-dress/scene.blend",
+    "sha256": "0f2f8dd0cc9540e8dd2c975444c7b64e6c0c6899e3f5a38e3ca7d714130f63e1"
+  },
+  "reference": {
+    "path": "results/sikh572-shamla/director-photo.jpg",
+    "sha256": "587e1d4704b4eb82fb61120b5f58968f295513275b910ee94e792e51ed0c7c96"
+  },
+  "observations": [
+    "The separate longitudinal folds and uneven hem read more clearly. The shoulder now supports consecutive courses within about 1\u20132 mm, but one small region intersects the buckle.",
+    "Two triangles of buckle hardware still overlap the released cloth in Blender; the offline triangulation registered none. Use the actual evaluated native surface for the correction.",
+    "Using the mounted groom reduced cloth/groom intersections from 37,490 pairs to 1,252. Actual curled cheek geometry still passes through the wider panel. Expanding the sheet by up to 18.65 mm also makes the cheek bulkier."
+  ],
+  "critic": "NOT_RUN: builder rejected the visible form in the early proof. No clearance."
+}

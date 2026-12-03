@@ -1,0 +1,67 @@
+{
+  "physical_input": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c373-mounted578-dress/patch-evidence.json",
+    "sha256": "61e4606fe91972847569a7a76564a6b4813a85e9af9eaa853081506b303c63ed"
+  },
+  "collision_chart": {
+    "path": ".runtime/factory-native/sikh552-rider-face-turban-c373-mounted578-dress/contact-chart.json",
+    "sha256": "9097acc6271d93358d8a5f320662681f26cf3be3ee146b643918d6385b901de6"
+  },
+  "pattern": {
+    "path": "results/sikh578-rider/seated-knife-376.npz",
+    "sha256": "672e59d8532454fca7d6c7aad120295c4c6173f6c8827fee58ce6dd648be0f09"
+  },
+  "solver": {
+    "path": "/Volumes/MovieFactorySSD/MovieUniverseFactory/results/sikh578-rider/fit_textile.py",
+    "sha256": "1de2566d0dd2570654b35c4dc4425a11224a0b52f582814104e042f36354af0e"
+  },
+  "crossings": {
+    "released": 0,
+    "covered": 0
+  },
+  "coarse_control_sha256": "f3642e64f442bc7e45abcc8e3b25c705a7e38d62da289ed514660fb00a319a5a",
+  "approved_parent": "a73ce523605633be667c96b2199a3ddb4af12c910b59ae00b93f88e3e08af11f",
+  "hidden_gather": "First 17 material courses keep their original 11 knots. Exact triangle checks use those faces and the triangular transition to the denser cloth.",
+  "static_only": true,
+  "input_control": {
+    "path": "results/sikh578-rider/seated-bias-375.json",
+    "sha256": "9b3fc25df4b490ef99c1dda2e0799a18b9b8def92cb71633bc5c7fb62fb76f80"
+  },
+  "process": [
+    {
+      "path": "results/sikh578-rider/bias_pleat.py",
+      "sha256": "792ebc651dd6c5da0e1fb2fd329214baf83188cb629cc8fb63fe08e50611b30c"
+    },
+    {
+      "path": "results/sikh578-rider/fit_textile.py",
+      "sha256": "eb5c21af940e517f11eb6adbefd080c9ead90fb29cbc964f12bf9171f6c4b774"
+    },
+    {
+      "path": "results/sikh578-rider/pleat_fit.py",
+      "sha256": "a332f0af916d632e82fe48a242ab5d1aabc7708ffddcb3cec645aab3d6efb9e2"
+    },
+    {
+      "path": "results/sikh578-rider/cover_fairing.py",
+      "sha256": "4aeafd3569207ed0d141df16a834a6937c0082373a7982403044be5766a1bab5"
+    },
+    {
+      "path": "results/sikh578-rider/complete_fit.py",
+      "sha256": "7bfa6befc3ca15e0cc838cead51aea889dd56eba79b6f635976fb1ac84b4fc59"
+    }
+  ],
+  "solver_stages": [
+    {
+      "path": "results/sikh578-rider/knife_fit.py",
+      "sha256": "ab32a59e95f16b24e86fdb3a6371dd863b1caee299cd95a7dfdae660183bae1c"
+    },
+    {
+      "path": "results/sikh578-rider/layer_clearance.py",
+      "sha256": "a902a27ede7cdf4efb6e6fe2b7106cef8064cdd02909303eda214ba56289060b"
+    },
+    {
+      "path": "results/sikh578-rider/ease_knife.py",
+      "sha256": "70b41aebcf8a3d6961e04bf7691b0171f7eac9f5446dc844eac45b39073dd52c"
+    }
+  ],
+  "review": "The first three material relaxation rounds retained zero intersections; later unstable relaxations were discarded."
+}

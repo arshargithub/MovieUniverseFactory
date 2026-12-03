@@ -1,0 +1,74 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": "results/sikh578-rider/c384-shamla/seam-shoulder.jpg",
+        "sha256": "edb1141db159e5676d5bdf2242d02921b488eebd349d88cb2a8ee85e390b221c"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c384-shamla/comparison.jpg",
+        "sha256": "0a10d33b62405d20029b1bf05ff77de173c3025b54790797a5b90ec2b3d28a5b"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c384-shamla/mounted.jpg",
+        "sha256": "5db1759624fc180be416f4026dc75de3f3ec91667f7701a39582419581b3d90a"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c384-mounted578-dress/scene.blend",
+        "sha256": "78b8dde05a4b03ea32227e5b496a26e854d5bffd7238b2c124904fe90f3b9055"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c384-mounted578-right/frame.png",
+        "sha256": "a032c94fde090c152133f1eea5daf0770f80b2b51aa6cbd2e4615cdde844301e"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c384-shamla/ear-comparison.jpg",
+        "sha256": "8231da2162f8b4152a73ca11436d47951ad75401e3515f65e782b5bb3a68d537"
+      },
+      "sections": {
+        "path": "results/sikh578-rider/c384-shamla/native-sections.jpg",
+        "sha256": "9f265f4820500d6cca9b8f540bf12a9e5aac6c3e7ae9f6080663c510b3004dac"
+      }
+    },
+    "version": "C384 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The released cloth is the right general width. Its outside leaf is higher than the inside, but its relief and edge still read as broad heavy strips beside the fine unequal folds in the photograph."
+      ],
+      "observation": "The released cloth is the right general width. Its outside leaf is higher than the inside, but its relief and edge still read as broad heavy strips beside the fine unequal folds in the photograph.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The close root is knotted. The C329 source record shows the original attachment was only 13.4 mm along its ten edges. Representing the full material width on those edges moved vertices by up to 14.4 mm. The current crown and shoulder match the retained source in the shared film view."
+      ],
+      "observation": "The close root is knotted. The C329 source record shows the original attachment was only 13.4 mm along its ten edges. Representing the full material width on those edges moved vertices by up to 14.4 mm. The current crown and shoulder match the retained source in the shared film view.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The same connected folded material sits between the inner layer and the diagonal outer turn directly above the left ear. The worn side view and indicated section locate it. Native distal skin, outer lip and backing intersections are all zero. Both configurations have zero self-intersections and the original released crown surface stays in place.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The mounted approach leaves the eyes clear. The near cheek still projects several evenly spaced ridges and the fabric looks different from the crown. Stored length varies substantially along several fibers of this fixed cut."
+      ],
+      "observation": "The mounted approach leaves the eyes clear. The near cheek still projects several evenly spaced ridges and the fabric looks different from the crown. Stored length varies substantially along several fibers of this fixed cut.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 384,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

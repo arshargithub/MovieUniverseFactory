@@ -28,3 +28,42 @@ def rear_board(folder,images,evidence):
     closest=d[24:46].min(1)
     draw.text((x+16,y+447),f'Shoulder rows, nearest yarn  {closest.min():.1f}–{closest.max():.1f} mm',font=normal,fill='white')
     f=folder/'seam-shoulder.jpg';out.save(f,quality=94);return f
+
+
+def section_board(folder, images, evidence, frames=None):
+    sections=evidence['evaluated_sections']
+    w,h=500,475
+    out=Image.new('RGB',(2*w,2*h),(25,30,37));d=ImageDraw.Draw(out)
+    font=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial.ttf',17)
+    bold=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Bold.ttf',20)
+    for col,(name,view,label) in enumerate([('shoulder','rear','Released on the loaded shoulder'),('far_ear','ear-covered','Wrapped end above the opposite ear')]):
+        x=col*w
+        d.text((x+12,9),label,font=bold,fill='white')
+        im=ImageOps.contain(images[view],(w-12,h-40));out.paste(im,(x+(w-im.width)//2,35))
+        s=sections[name];(xmin,xmax),(ymin,ymax)=s['ranges']
+        if frames is not None:
+            # Project the measured sheet intersections onto a copy of the worn
+            # view. The adjacent unmarked evidence remains separately archived.
+            matrix=np.linalg.inv(np.array(frames[view]['frames'][0]['camera_matrix'])) @ np.array(evidence['crown_local_to_world'])
+            lens=70. if name=='shoulder' else 69.
+            for seg in s['paths'].get('shamla',[]):
+                points=np.ones((2,4));points[:,s['axis']]=s['level']
+                points[:,s['axes']]=seg
+                eye=points@matrix.T
+                if np.any(eye[:,2]>=0):continue
+                px=im.width*(.5+eye[:,0]/(-eye[:,2])*lens/36.)
+                py=im.height*(.5-eye[:,1]/(-eye[:,2])*lens/36.)
+                d.line([(x+(w-im.width)//2+xx,35+yy) for xx,yy in zip(px,py)],fill='#f3be41',width=2)
+        scale=min((w-92)/(xmax-xmin),(h-100)/(ymax-ymin))
+        ox=x+(w-(xmax-xmin)*scale)/2;oy=h+52
+        d.text((x+12,h+4), 'Evaluated vertical section' if name=='shoulder' else 'Evaluated horizontal section',font=bold,fill='white')
+        colors={'head':'#dda579','crown':'#98a8df','garment':'#dcd3be','leather':'#bc926f','shamla':'#f3be41'}
+        for tag in colors:
+            for line in s['paths'].get(tag,[]):
+                xy=[(ox+(a-xmin)*scale,oy+(ymax-b)*scale) for a,b in line]
+                d.line(xy,fill=colors[tag],width=3 if tag=='shamla' else 2)
+        ley=h*2-35
+        for k,title in ([('shamla','Shamla'),('garment','Coat'),('leather','Leather')] if name=='shoulder' else [('shamla','Shamla'),('crown','Turban'),('head','Head')]):
+            d.line((x+11,ley,x+36,ley),fill=colors[k],width=4)
+            d.text((x+42,ley-10),title,font=font,fill='white');x+=125
+    path=folder/'native-sections.jpg';out.save(path,quality=95);return path

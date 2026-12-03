@@ -1,0 +1,72 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": "results/sikh578-rider/c377-shamla/seam-shoulder.jpg",
+        "sha256": "d60813fca2af8fc7792cd7d3a98d9731c7fcbdfd49aff135dd713cff3da40965"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c377-shamla/comparison.jpg",
+        "sha256": "41c63101929eeb93656dffefb9c05cfcea92a2b83e2382375dddfb4c6d2e29d1"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c377-shamla/mounted.jpg",
+        "sha256": "2b97a016d1a668ef805deab43e8dd11f7949b59a0672b4f1bd2f3835903fef2b"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c377-mounted578-dress/scene.blend",
+        "sha256": "c9fc98f2a4aee593fb92a9b01d8c174e603fdb401d4b76f784a8c714b656cfbe"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c377-mounted578-right/frame.png",
+        "sha256": "c6ca917a7695ccb0d655308d19c7a9c7f544a3982b4bd042bbf32d7147093c47"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c377-shamla/ear-comparison.jpg",
+        "sha256": "66f42799c4dcbf1614bc610a80d8580f147dbcc7866e1132bf8834f30eec23ef"
+      },
+      "sections": {
+        "path": "results/sikh578-rider/c377-shamla/native-sections.jpg",
+        "sha256": "3d7bd7172d8617f6df5a1694c6179bbd3b31148d9ef810b00c0c4794bfeb4df6"
+      }
+    },
+    "version": "C377 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The frontal shows an outside return, a deeper central fold and a lower inner edge, all in the same indigo material. The shoulder section and face-on view use the same native. The photographic fall is softer.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The frontal and shoulder-side views retain the long hanging leaves and the joined exit. Four consecutive shoulder courses now come within 0.8 mm of the actual clothes. The released cloth has zero triangle intersections against the coat, collar, band or buckles. The near angle still compresses the visible breadth.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The as-worn ear reverse looks like a termination on the outside of the turban. The horizontal mesh section confirms it. At local height 0.27 and depth 0.08, crown exterior x is 0.917 and cloth lies at x 1.058, about 12 mm outside. At depth 0.12 the offset reaches 14 mm. The former proxy tuck does not fit the current head and crown."
+      ],
+      "observation": "The as-worn ear reverse looks like a termination on the outside of the turban. The horizontal mesh section confirms it. At local height 0.27 and depth 0.08, crown exterior x is 0.917 and cloth lies at x 1.058, about 12 mm outside. At depth 0.12 the offset reaches 14 mm. The former proxy tuck does not fit the current head and crown.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The eyes and brow remain readable at shot size. At the closer far ear the lower face still has projecting horizontal pleat noses. Refit the free end to the actual lower turban turn and reconsider the squashed covering across the cheek."
+      ],
+      "observation": "The eyes and brow remain readable at shot size. At the closer far ear the lower face still has projecting horizontal pleat noses. Refit the free end to the actual lower turban turn and reconsider the squashed covering across the cheek.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 377,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

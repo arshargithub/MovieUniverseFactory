@@ -57,6 +57,9 @@ with p.scope():
         if 'actual_clothing_distances_m' in evidence and 'root-cutaway' in imgs:
             from cloth_section import rear_board
             out['back']=p.bind(rear_board(folder,imgs,evidence))
+        if 'evaluated_sections' in evidence:
+            from cloth_section import section_board
+            out['sections']=p.bind(section_board(folder,imgs,evidence,frames))
         fixed=np.load('results/sikh574-cloth/native-pattern.npz')['rest']
         stats={}
         for k in ('released','covered'):
@@ -68,7 +71,6 @@ with p.scope():
             warp=np.linalg.norm(np.diff(a,axis=0),axis=2)/np.maximum(1.e-9,np.linalg.norm(np.diff(fixed,axis=0),axis=2))
             weft=np.linalg.norm(np.diff(a,axis=1),axis=2)
             stats[k]=dict(width_range=weft.sum(1)[[weft.sum(1).argmin(),weft.sum(1).argmax()]].tolist(),warp_ratio_range=[float(warp.min()),float(warp.max())],warp_percentiles=np.percentile(warp,[1,50,99]).tolist(),self_crossings=len(crossings(a)[0]))
-        p.write(folder/'technical.json',dict(native=native,returned_views=files,frames=frames,material=stats,wearing_states='Still endpoints only.',preserved_upper_body=cloth.parent,unreturned_inspections=pending))
         if 'native_render_paths' in evidence and n>=374:
             from fabric_proof import actual_crossings
             for k,v in evidence['native_render_paths'].items():
@@ -80,6 +82,7 @@ with p.scope():
                 stats[k]['warp_percentiles']=np.percentile(measured,[1,50,99]).tolist()
             d=np.array(evidence['actual_clothing_distances_m'])
             stats['shoulder_bearing']={'nearest_mm_by_material_course_24_to_45':(1000*d[24:46].min(1)).round(1).tolist()}
+        p.write(folder/'technical.json',dict(native=native,returned_views=files,frames=frames,material=stats,wearing_states='Still endpoints only.',preserved_upper_body=cloth.parent,unreturned_inspections=pending))
         cells=['two_view_fit:'+key for key in ('source','portrait_form','opposite_form','brow')]
         views=[dict(id=k,image=v,role='intended' if k in ('comparison','mounted') else 'revealing',cells=cells) for k,v in out.items() if k!='native']
         role='The seated man on the right controls the material fall and broken hem. The sheet mirrors only the photograph. Judge the whole released shape in comparison, both obliques and back, and examine seated collar contact. The two images in mounted show the covered state. For each PASS give both intended and revealing view IDs. Use the director photograph for the cloth. The approved film portrait supplies the rider identity; the film camera and seated pose can differ.'

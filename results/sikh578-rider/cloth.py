@@ -6,14 +6,17 @@ import fit
 from movie_factory.adapters.blender import sikh_rider_loft as loft
 D=Path('results/sikh578-rider')
 O=Path('results/sikh576-jacket/order.json');unit=p.load(O)['units'][1];target=unit['target']
-why='Fit the measured cloth panel in crown coordinates to the outermost registered surface of the actual seated shoulder, collar and bandolier. Check a face wrap and the released fall against the mirrored reference.'
+pocket_mode=(D/'pocket-window.json').exists()
+why='Refit the face covering to the actual receiving space between the fitted turban and current temple, preserving seated shoulder bearing.' if pocket_mode else 'Fit the measured cloth panel in crown coordinates to the outermost registered surface of the actual seated shoulder, collar and bandolier. Check a face wrap and the released fall against the mirrored reference.'
 A=Path('results/sikh577-drape/director.txt')
-parent=p.load(D/'mounted-handoff.json')['parent'];args=(parent,loft.MOUNTED_SHAMLA_EDIT,'mounted578',why,[319,324,328,329,344,345])
+parent=p.load(D/'mounted-handoff.json')['parent'];fall_mode=(D/"fall-window.json").exists()
+selected_edit=loft.FALL_EDIT if fall_mode else loft.RETHREAD_EDIT
+args=(parent,selected_edit if pocket_mode else loft.MOUNTED_SHAMLA_EDIT,'mounted578',why,[319,324,328,329,344,345])
 views=['dress','front','left','right','rear','covered','high-rear','ear-covered','ear-cutaway','root-detail','root-cutaway']
 def stages(*aa):
     p.crown_plan.views[:]=views
     spec=p.stages(*aa);b=spec['STRATEGIZING']['brief']
-    for src in [O,A,D/'mounted-handoff.json',D/'mounted-window.json',*map(lambda ref:Path(ref['path']),unit['references']),Path('results/sikh577-drape/c365-matched/independent/receipt.json')]:
+    for src in [O,A,D/'mounted-handoff.json',D/('fall-window.json' if fall_mode else 'pocket-window.json' if pocket_mode else 'mounted-window.json'),*map(lambda ref:Path(ref['path']),unit['references']),Path('results/sikh577-drape/c365-matched/independent/receipt.json')]:
         ref=p.bind(src);b['source_bindings'][ref['path']]=ref
     b.update(scope='Connected cloth from the lower crown around the face to its ear tuck, and down over the dressed shoulder in release.',intent=target,audience_result=target,strategy=why,early_proof='Compare the complete hem and shoulder turn in frontal, both three-quarters and reverse, then inspect the covered bar and tuck endpoint.')
     b['requirements'][0]['criterion']=target

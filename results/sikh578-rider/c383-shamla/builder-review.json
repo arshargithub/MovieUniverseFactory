@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": "results/sikh578-rider/c383-shamla/seam-shoulder.jpg",
+        "sha256": "a6b2cdc0ed6b96614dd558ed336814663d088d7b4e035f3096b71bb0e8e85c74"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c383-shamla/comparison.jpg",
+        "sha256": "05d48003af9da3db9fcbaf60d51838b9019773c06bab64a1cf2f804d27070225"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c383-shamla/mounted.jpg",
+        "sha256": "0c235e473f19744659faa860b25f749e093c2077af73c3c333d2287aaa4dc20b"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c383-mounted578-dress/scene.blend",
+        "sha256": "936cb1a12a19158cd1e05cd8b186dcd90161cf879bb738301bad25240521c2e2"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c383-mounted578-right/frame.png",
+        "sha256": "f9c7f6b0ed55b75ee66984eeda954d55ed6f566ce1f034826d210847de439c9f"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c383-shamla/ear-comparison.jpg",
+        "sha256": "d8fb92a792fd024f2bb56a2c57f3cc5a26f7e4c5326d6685b25ab72bebb1c197"
+      },
+      "sections": {
+        "path": "results/sikh578-rider/c383-shamla/native-sections.jpg",
+        "sha256": "45c9db912bb21932dfea30fb77264ca6a6f6aca3a06d38c25a6ef410cafcd132"
+      }
+    },
+    "version": "C383 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The frontal release retains two blunt leaves. The actual seated comparison still lacks the photograph's fine vertical overlaps and uneven outer hem."
+      ],
+      "observation": "The frontal release retains two blunt leaves. The actual seated comparison still lacks the photograph's fine vertical overlaps and uneven outer hem.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "A dark bulb remains beside the beard in the near profile and the cloth abruptly bends over the shoulder. The coat and strap were checked against C365 in the same film camera. Their appearance was inherited."
+      ],
+      "observation": "A dark bulb remains beside the beard in the near profile and the cloth abruptly bends over the shoulder. The coat and strap were checked against C365 in the same film camera. Their appearance was inherited.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "In the ear close-up the leading folds of the face cloth come out through the receiving turn. The registered native has zero distal skin or backing intersections, but 129 outer-turn intersections. The same cloth retains its full 178\u2013183 mm breadth and zero self-crossings."
+      ],
+      "observation": "In the ear close-up the leading folds of the face cloth come out through the receiving turn. The registered native has zero distal skin or backing intersections, but 129 outer-turn intersections. The same cloth retains its full 178\u2013183 mm breadth and zero self-crossings.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The brow and eyes remain legible. The sheet continues to form stiff ridges projecting away from the mouth in the close side view."
+      ],
+      "observation": "The brow and eyes remain legible. The sheet continues to form stiff ridges projecting away from the mouth in the close side view.",
+      "status": "FAIL"
+    }
+  ],
+  "cycle": 383,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

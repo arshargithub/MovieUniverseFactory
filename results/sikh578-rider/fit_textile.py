@@ -5,7 +5,7 @@ from scipy.optimize import least_squares
 from cloth_support import Support
 
 
-def fit(raw,base,chart):
+def fit(raw,base,chart, *, placement=None):
     n,m,_=raw.shape
     idx=np.arange(n*m).reshape(n,m)
     j,i=np.indices((n,m));t=j/(n-1);u=i/(m-1)
@@ -17,6 +17,8 @@ def fit(raw,base,chart):
     flap=(1-smooth((u-.025)/.275))*smooth((t-.35)/.65)
     goal[:,:,0]+=.27*flap;goal[:,:,1]-=.22*flap;goal[:,:,2]+=.34*flap
     support=Support(chart)
+    if placement is not None:
+        goal=placement(base,raw,support)
     # Smoothly bridge the hard fittings. Displace broad plies before
     # solving; the optimization can then redistribute the available cloth.
     demand=np.maximum(0,goal[:,:,1]-support.ceiling(goal));demand[:16]=0
@@ -29,6 +31,8 @@ def fit(raw,base,chart):
     locked=16;free=np.arange(3*n*m).reshape(n*m,3)[locked*m:].ravel()
     points=base.copy().reshape(-1,3)
     targets=goal.reshape(-1,3)
+    if placement is not None:
+        points[locked*m:]=targets[locked*m:]
     def pairs(a,b,x,w,mode):
         a=a.ravel();b=b.ravel()
         return a,b,np.broadcast_to(x,a.shape),np.broadcast_to(w,a.shape),np.broadcast_to(mode,a.shape)
@@ -43,6 +47,8 @@ def fit(raw,base,chart):
     a,b,l,w,mode=[np.concatenate(q) for q in zip(*ls)]
     contact_samples=idx[16:].ravel()
     anchor=np.full((n,m,3),(.37,.25,.32));anchor[-2:]*=2.8;anchor[:,:,2]+=.22*flap;anchor=anchor.reshape(-1,3)
+    if placement is not None:
+        anchor=anchor*2.8
     nj=len(points)
     def solve_for(goal,iterations):
         def ev(x,deriv):

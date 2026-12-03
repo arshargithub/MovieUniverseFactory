@@ -174,5 +174,63 @@
         }
       ]
     }
+  },
+  "pocket578": {
+    "task": "sikh552-rider-face-turban",
+    "method": "measured-current-crown-pocket",
+    "after": "mounted578-judge-377",
+    "director": {
+      "path": "results/sikh577-drape/director.txt",
+      "sha256": "8addf3490c31fc2f2d17bae7a03b889021a86e0ce5abb95f1bb836a0f488f3a6"
+    },
+    "disposition": {
+      "path": "results/sikh578-rider/retire-proxy.json",
+      "sha256": "c01bbe59a075b175c492b682112283e77fe678c549a5a0f7f3ab0c8b7716ac3d"
+    },
+    "baseline": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c307-meridians568-dress/scene.blend",
+      "sha256": "5345d4ff2a6293568e91991b6099840a7097349afb10ca45b89163e378b69ad4"
+    },
+    "target": "cloth surface and free-end connection",
+    "limit": 5,
+    "total_limit": 15,
+    "recipe": {
+      "edits": [
+        {
+          "kind": "sikh_rider_surface_loft",
+          "target": "Sikh rider head",
+          "phase": "fit_end_under_current_turban"
+        }
+      ]
+    }
+  },
+  "fall578": {
+    "task": "sikh552-rider-face-turban",
+    "method": "cut-and-fold-supported-voile",
+    "after": "pocket578-judge388",
+    "director": {
+      "path": "results/sikh577-drape/director.txt",
+      "sha256": "8addf3490c31fc2f2d17bae7a03b889021a86e0ce5abb95f1bb836a0f488f3a6"
+    },
+    "disposition": {
+      "path": "results/sikh578-rider/fall-reallocation.json",
+      "sha256": "cd3e9103ef2bb3be149510c8bffd140e67116fdae80f3bdecf1ec6ab689cd8eb"
+    },
+    "baseline": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c307-meridians568-dress/scene.blend",
+      "sha256": "5345d4ff2a6293568e91991b6099840a7097349afb10ca45b89163e378b69ad4"
+    },
+    "target": "cloth surface and free-end connection",
+    "limit": 4,
+    "total_limit": 8,
+    "recipe": {
+      "edits": [
+        {
+          "kind": "sikh_rider_surface_loft",
+          "target": "Sikh rider head",
+          "phase": "bias_cut_mounted_cotton"
+        }
+      ]
+    }
   }
 }
