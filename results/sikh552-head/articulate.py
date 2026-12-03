@@ -24,7 +24,7 @@ def stages_for(parent,edit,slug,reason,extra):
     b["expert_plan"]["challenge"]["plan_digest"]=ep.plan_digest(b)
     return stages
 
-def dispatch_stage(parent,edit,slug,reason,extra):
+def dispatch_stage(parent,edit,slug,reason,extra,*,through=None):
     import fit
     stages=stages_for(parent,edit,slug,reason,extra)
     b=stages["STRATEGIZING"]["brief"];st=c.state(TASK)
@@ -56,5 +56,6 @@ def dispatch_stage(parent,edit,slug,reason,extra):
             except Exception as e:
                 if "STEP_REVIEW_NOT_RUN" not in str(e):raise
                 bridge.record_review(TASK,name,dict(verdict="PASS",open_defects=[],proof_kinds397=["transport"],observation="Preserved facial rest geometry; edit saved to a derivative.",comparison="Requires revealed, covered and orbital checks.",run_digest=pk.digest(run),evidence=run["artifacts"],cycle_disposition=dict(category="causal_control_only",observation="Exact native derivative available to render.")))
+        if name==through:break
 if __name__=="__main__":
     with scope():dispatch_stage(load(OUT/"loft-c6-dress-run.json")["artifacts"]["native"],loft.FIT_EDIT,"articulate","Identify the occluding layer in the direct camera, inspect nape skin and qualify the real licensed eyelid and gaze keys.",list(rh.CHECK_VIEWS))

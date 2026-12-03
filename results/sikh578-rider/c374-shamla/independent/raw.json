@@ -1,0 +1,216 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "comparison",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Shows the released frontal silhouette and complete hem beside a mirrored derivative of the Director photograph. The opposite tuck and concealed attachment are unavailable."
+      },
+      {
+        "id": "mounted",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Both panels show the covered state on the dressed rider. The wider framing and raised hand limit inspection of the tuck; neither panel establishes concealed seating."
+      },
+      {
+        "id": "near",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The released oblique shows the gathered exit, shoulder, chest and complete hem. It does not reveal the opposite covered tuck."
+      },
+      {
+        "id": "back",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form"
+        ],
+        "observation": "As-worn rear and side views expose the neck and shoulder relationship but crop the lower fall. The opened-crown inspection is an altered configuration; the clearance graphic does not establish visible cloth contact."
+      },
+      {
+        "id": "opposite",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Shows the covered far-ear exterior and released opposite quarter. The opened-crown inspection exposes a different configuration from the worn crown, leaving the actual concealed tuck unresolved."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The original Director photograph governs the fall; comparison mirrors that photograph appropriately. In comparison the candidate ends as a compact blade with an almost shared bottom edge. Near reveals a curved, comparatively flat strip with few broad folds. Neither view reproduces the reference's spreading body, unequal longitudinal layers and broken hem. The rear view cannot establish the complete fall.",
+        "reference_comparable": true,
+        "projection_limits": "Photographic perspective and rider pose differ. The comparison is useful for visible silhouette and layering, not pattern dimensions or concealed mechanics.",
+        "mismatches": [
+          {
+            "observation": "The released panel lacks the reference's distinct higher outer layer and longer descending layers; its lower silhouette reads as one rounded, nearly level end.",
+            "severity": "blocking",
+            "required_form": true
+          },
+          {
+            "observation": "In near the panel follows a narrow curved path down the inner shoulder and chest rather than opening into the reference's broader layered shoulder fall.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "The indigo crown, exposed bearded face and separate brown leather strap remain recognizable. Across comparison, near and opposite, however, the shoulder and chest read as bulky rounded coat masses with broad smooth lapels. The film portrait has a darker, more visibly layered cross-front coat beneath distinct leather. This changes the complete affected shoulder silhouette and material contrast.",
+        "reference_comparable": true,
+        "projection_limits": "The film portrait supplies design and identity rather than a matching seated camera. Painterly rendering alone is not treated as a defect, and exact likeness cannot be established from these differing angles.",
+        "mismatches": [
+          {
+            "observation": "The raised rounded shoulder and broad lapel shapes replace the film portrait's layered dark cross-front construction, weakening the intended cloth-over-coat relationship.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "NOT_RUN",
+        "observation": "Mounted supplies intended covered views and opposite supplies the revealing far-ear exterior. Cloth reaches the far-ear region, but its seating beneath the worn crown remains concealed. The opened-crown illustration cannot establish that relationship with the crown closed, or demonstrate that the released and covered shapes use the same uninterrupted panel.",
+        "reference_comparable": false,
+        "projection_limits": "The Director photograph does not establish covered mechanics. Static exterior views and altered inspection configurations cannot verify hidden seating or shared material extent.",
+        "mismatches": [
+          {
+            "observation": "The covered reverse in opposite shows stiff projecting pleat tips along the face-facing edge. This visible silhouette requires correction toward a continuous cloth wrap even while the concealed tuck remains unresolved.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "The visible crown retains its indigo diagonal wrapping and forehead opening, and the covered cloth leaves the eyes and brows clear. Intended views comparison and mounted are supported by revealing views near and opposite for this visible interface.",
+        "reference_comparable": true,
+        "projection_limits": "This finding covers the visible brow and crown exterior only; it does not establish concealed attachment or exact actor likeness.",
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The released hem and shoulder fall differ visibly from the governing photograph, and the coat's affected shoulder construction differs from the film portrait. Concealed seating and shared-panel continuity remain unresolved.",
+      "views": [
+        "comparison",
+        "mounted",
+        "near",
+        "back",
+        "opposite"
+      ],
+      "unlisted_findings": [
+        {
+          "region": "gathered ear exit",
+          "observation": "The as-worn side in back shows a pronounced bulbous gathering below the crown beside the beard, followed by a narrow descending neck section. Near also reads as a narrow neck-side transition before the blade opens, rather than the reference's immediate soft spread onto the shoulder.",
+          "views": [
+            "near",
+            "back"
+          ],
+          "severity": "blocking"
+        },
+        {
+          "region": "shoulder and bandolier",
+          "observation": "The panel overlaps the inner shoulder and strap, but the supplied as-worn views do not clearly establish bearing against the dressed shoulder and collar. The clearance graphic cannot resolve that visual uncertainty.",
+          "views": [
+            "comparison",
+            "near",
+            "back"
+          ],
+          "severity": "uncertain"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23ab8-aac4-71d1-adeb-45c7497705fa",
+    "turn_id": "01a23ab8-ab43-7102-8b78-7a2fe03f86ff",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21066,
+        "inputTokens": 18447,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2619,
+        "reasoningOutputTokens": 1319
+      },
+      "last": {
+        "totalTokens": 21066,
+        "inputTokens": 18447,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2619,
+        "reasoningOutputTokens": 1319
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

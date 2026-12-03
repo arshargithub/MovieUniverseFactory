@@ -1,0 +1,70 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c369-mounted578-rear/frame.png",
+        "sha256": "9361bab76879aff99bae0a8d8502463d3756cfd20e45d28d4fe47e140dcedcc2"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c369-shamla/comparison.jpg",
+        "sha256": "20d5a8ef33765af993f35a94b21254233d4dc9ec0434f649a95c5076c8651bfe"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c369-shamla/mounted.jpg",
+        "sha256": "fa513f3383768f8c51ef694933f23eeadd9834beb84243ccbc2101ddfbb7499d"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c369-mounted578-dress/scene.blend",
+        "sha256": "e0ee459f52ba0f5ce2a39e215bfc633fdc397d337ed947be26683b53e78e4dbe"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c369-mounted578-right/frame.png",
+        "sha256": "a94e22daff3b9463c4bb6f741c340790d4e13b19760b8d3a4655448e3efb8bc3"
+      },
+      "opposite": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c369-mounted578-high-rear/frame.png",
+        "sha256": "c3cc83515a601f06078b4b72a6615264ee4c0ff8d23b72fef8e97bd1a14ad3a8"
+      }
+    },
+    "version": "C369 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The released cloth now has a continuous vertical fall and the long and transverse yarns hold their measured length. Its lower corners still terminate in a nearly level single hem, unlike the uneven overlapping hem in the photograph."
+      ],
+      "observation": "The released cloth now has a continuous vertical fall and the long and transverse yarns hold their measured length. Its lower corners still terminate in a nearly level single hem, unlike the uneven overlapping hem in the photograph.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The buckle clears the middle of the cloth from the front, but a pale sliver interrupts the nearer blue surface in the shoulder-side view. The cause needs identification on the actual posed geometry."
+      ],
+      "observation": "The buckle clears the middle of the cloth from the front, but a pale sliver interrupts the nearer blue surface in the shoulder-side view. The cause needs identification on the actual posed geometry.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The return past the ear still makes a straight projecting lip from the rear. The upper plies need to bear on the shoulder around its turn."
+      ],
+      "observation": "The return past the ear still makes a straight projecting lip from the rear. The upper plies need to bear on the shoulder around its turn.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Both covered views retain the established head and wrapped lower face. These views show the exterior only.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 369,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

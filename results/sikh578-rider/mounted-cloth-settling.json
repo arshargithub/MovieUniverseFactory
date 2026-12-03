@@ -1,0 +1,19 @@
+{
+  "hypothesis": "Sparse cloth edges can clear the gear while the triangles between them cut through it. Let a finer sheet settle in gravity against the exact mounted coat and hard fittings.",
+  "coverage": [
+    "covered and released actual motorcycle poses",
+    "straight frontal",
+    "shoulder-side oblique and reverse",
+    "intact original face and crown",
+    "both measured material states"
+  ],
+  "target": "cloth surface and free-end connection",
+  "protected": [
+    "face_and_groom",
+    "forehead_seating",
+    "fixed_wearing_poses"
+  ],
+  "falsifier": "Exposed gaps through the face or ear, loss of material breadth, self-crossing cloth, hovering at the coat, or flat rectangular fall.",
+  "responds_to": "mounted578-judge-371",
+  "discriminating_test": "Check the welded evaluated mesh in both states, the front at matched crown width, the worn and opened far ear, the shoulder from behind, and the entire chest hem. An opaque spot in the cloth or a broadened shoulder that tapers down to a flat edge fails."
+}

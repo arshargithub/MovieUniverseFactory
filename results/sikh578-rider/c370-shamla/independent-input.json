@@ -1,0 +1,144 @@
+{
+  "domain": "One broad panel seats under the crown in both wearing states, wraps the lower face to the far ear, and falls onto a dark cross-front shoulder in uneven layers like the Director photograph.",
+  "candidate": {
+    "version": "C370 mounted shamla",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c370-mounted578-dress/scene.blend",
+        "sha256": "c5acab8aa59429eeaf6e9e9bf77defb2a054e969e88c93fcc35686fd0b693495"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c370-shamla/comparison.jpg",
+        "sha256": "1dad981ec3b616769c7e3541e7c53d734a0c185240a067092fbff2dd2715ec7a"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c370-shamla/mounted.jpg",
+        "sha256": "785f2c06350e07189af4b841cafd23a34a4e59b42394ed10054681be4d26c385"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c370-mounted578-right/frame.png",
+        "sha256": "ab1be79e2e7e0fe34068c1f6455b44e7d9d9a27490426c8c79c8af07c438bf49"
+      },
+      "back": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c370-mounted578-rear/frame.png",
+        "sha256": "21a31f9a6ff98c109ce0c25fd07cfaa9ede5b6cf88eb774ea53e17e1bfc09bec"
+      },
+      "opposite": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c370-mounted578-high-rear/frame.png",
+        "sha256": "92e7623f5bb4ad562c5cc3a5b3d2d483e1637e8dd12a444bda3c0501257303d5"
+      }
+    }
+  },
+  "references": [
+    {
+      "id": "director_photo",
+      "image": {
+        "path": "results/sikh572-shamla/director-photo.jpg",
+        "sha256": "587e1d4704b4eb82fb61120b5f58968f295513275b910ee94e792e51ed0c7c96"
+      },
+      "role": "The seated man on the right controls the material fall and broken hem. The sheet mirrors only the photograph. Judge the whole released shape in comparison, both obliques and back, and examine seated collar contact. The two images in mounted show the covered state. For each PASS give both intended and revealing view IDs. Use the director photograph for the cloth. The approved film portrait supplies the rider identity; the film camera and seated pose can differ.\n\n# Photographs for the released rider shamla\n\nThe director's seated man governs the final breadth, reach onto the chest and unequal longitudinal folds. Mirror the photograph only. C307 stays on the rider's right. Its crown, attached seam, actor and covered pose are the controls. The decision to use C307 as the fitting base resolves the prior material choice for this fit only.\n\nThe Angrej still of Ammy Virk holding a cup supplies a high-contrast second example. White cloth emerges immediately below the lower edge beside the ear. It passes over the dark shoulder, opening into a wider blade. The outer layer ends higher and the nearer layer continues down the chest. The attachment remains occluded. Use the folded edge, change in breadth and falling direction for comparison.\nhttps://photogallery.indiatimes.com/movies/punjabi/angrej/ammy-virk-in-a-still/articleshow/49137733.cms\n\nDastan-e-Dastar, Folk Singer's Turban, p.55, includes three photographs. Its annotated pale-turban musician distinguishes the hanging side end (captioned LADH in that study) from the upright fan (captioned SHAMLA). Both search terms retrieve different costumes. This is a placement control, not a source for crown styling, actor identity or literal dimensions. The source's indexed photographic plate and annotations were accessible; the standalone PDF download timed out.\nhttps://www.dsource.in/sites/default/files/case-study/dastan-e-dastar/introduction/file/Dastan-e-Dastar.pdf#page=55\n\nDirect visual inspection excluded the Delhi Haat yellow veil photograph, three stage photographs whose main feature was a fan, and two portraits where a hanging end could not be followed. Neither selected example establishes a rear tie. Preserve C307's existing root. Evaluate the released end independently of the crown and disclose any use of the neutral tailoring stand in place of the final rider costume.\n\n# Sikh rider shamla fitting target\n\nThe Director supplied the photograph and identified the seated man on the right. The ChatGPT conversation *Identify Sikh Turban Tail* (6b10649e-0b04-83ea-8660-b81bc9a8778b, three turns) establishes the loose end at the base of the wrap and the Director's preference for photographic examples. Its final reply distinguishes shoulder drape from cloth hanging straight down the back. This photograph governs the released drape. The rider portrait continues to govern the crown, face, indigo cloth and identity.\n\nThe production shoulder specification places the attached end behind the rider's right ear, viewer-left in a straight front. The photo shows the opposite side. The comparison mirrors only the photograph and matches apparent crown widths. Neither image is an orthographic cloth pattern. The tie is hidden in the photograph. The head-only C307 studio image does not establish shoulder contact. The reference study and its samples are in reference.py and visible-landmarks.json.\n\nIn the reference a narrow gathering opens into a broad fall. The cloth changes direction over the shoulder and hangs down the front of the shirt, with long unequal folds and a layered hem across the upper chest. The C307 end dwindles beside the beard and ends in a point. The difference persists in the oblique reveal view where only a small tip emerges. Approximate visible falls and lower breadths in the study are screen measurements for diagnosis. Do not scale the underlying mesh by those ratios. Build against the actual actor's shoulder and the distance to the opposite tuck.\n\n## Acceptance for the fitting\n\n1. Use the original frontal and both obliques, the shoulder-side profile and a rear view. Include the dressed shoulder and enough chest to see the complete hem at the intended riding posture. An isolated head cannot pass contact.\n2. Follow the indigo material from the lower side/back of the crown behind the ear. It clears the sideburn and beard, bears on the shoulder and falls forward naturally. Reject a hanging point, a second scarf, a floating bridge and a flat rectangular apron.\n3. Judge the shape in the face reveal at shot size. The broad body, several unequal downward folds, and layered lower edge must remain legible. Preserve the approved actor identity and existing crown shape.\n4. Check the same joined panel in the covered and released poses. Its actual material breadth and length must support both states without extension or a detached duplicate. Review intervening poses for beard, ear, neck, collar and hand intersections before motion approval.\n\n## Current dependency\n\nThe released shoulder and moving cover remain downstream of a stable crown attachment in the existing package. C307 is provisional and C315 was rejected. A reference comparison can establish the target now. Fixing C307's attachment as the costume interface is a creative disposition of the open crown choice. Once settled, fit the released shoulder first and carry its verified material dimensions into the cover. Preserve both independent verdicts from the prior crown work.",
+      "role_sources": [
+        {
+          "path": "results/sikh573-shamla/references.md",
+          "sha256": "077b7c28bfde8441ca2a670a2bb1457e5b1139b1238827dbf309a9ff21b2bccd"
+        },
+        {
+          "path": "results/sikh572-shamla/fitting-target.md",
+          "sha256": "40a29daeb8b5a7027e87b558c02eea8d4e27fe0911be1ec3f37abd98ec075c1c"
+        }
+      ],
+      "limits": "Mirror direction only. The photograph does not show the hidden attachment or motion.",
+      "whole_form_authority": true,
+      "whole_form_cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "film_portrait",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "role": "Use for actor, separate dark leather and layered riding coat, beard, indigo turban and exposed face.",
+      "limits": "The reference photograph governs the fall."
+    }
+  ],
+  "views": [
+    {
+      "id": "comparison",
+      "image": {
+        "path": "results/sikh578-rider/c370-shamla/comparison.jpg",
+        "sha256": "1dad981ec3b616769c7e3541e7c53d734a0c185240a067092fbff2dd2715ec7a"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "mounted",
+      "image": {
+        "path": "results/sikh578-rider/c370-shamla/mounted.jpg",
+        "sha256": "785f2c06350e07189af4b841cafd23a34a4e59b42394ed10054681be4d26c385"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "near",
+      "image": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c370-mounted578-right/frame.png",
+        "sha256": "ab1be79e2e7e0fe34068c1f6455b44e7d9d9a27490426c8c79c8af07c438bf49"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "back",
+      "image": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c370-mounted578-rear/frame.png",
+        "sha256": "21a31f9a6ff98c109ce0c25fd07cfaa9ede5b6cf88eb774ea53e17e1bfc09bec"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "opposite",
+      "image": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c370-mounted578-high-rear/frame.png",
+        "sha256": "92e7623f5bb4ad562c5cc3a5b3d2d483e1637e8dd12a444bda3c0501257303d5"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    }
+  ],
+  "criteria": [
+    "two_view_fit"
+  ]
+}

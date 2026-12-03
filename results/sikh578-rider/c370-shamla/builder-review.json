@@ -1,0 +1,70 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c370-mounted578-rear/frame.png",
+        "sha256": "21a31f9a6ff98c109ce0c25fd07cfaa9ede5b6cf88eb774ea53e17e1bfc09bec"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c370-shamla/comparison.jpg",
+        "sha256": "1dad981ec3b616769c7e3541e7c53d734a0c185240a067092fbff2dd2715ec7a"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c370-shamla/mounted.jpg",
+        "sha256": "785f2c06350e07189af4b841cafd23a34a4e59b42394ed10054681be4d26c385"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c370-mounted578-dress/scene.blend",
+        "sha256": "c5acab8aa59429eeaf6e9e9bf77defb2a054e969e88c93fcc35686fd0b693495"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c370-mounted578-right/frame.png",
+        "sha256": "ab1be79e2e7e0fe34068c1f6455b44e7d9d9a27490426c8c79c8af07c438bf49"
+      },
+      "opposite": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c370-mounted578-high-rear/frame.png",
+        "sha256": "92e7623f5bb4ad562c5cc3a5b3d2d483e1637e8dd12a444bda3c0501257303d5"
+      }
+    },
+    "version": "C370 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The free corner now falls lower on one side and the native surface stays continuous. At crown-matched scale the greatest breadth is still at the shoulder rather than down the chest. The hem reads as one angled edge rather than distinct overlapping lengths."
+      ],
+      "observation": "The free corner now falls lower on one side and the native surface stays continuous. At crown-matched scale the greatest breadth is still at the shoulder rather than down the chest. The hem reads as one angled edge rather than distinct overlapping lengths.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The end bears on the dressed shoulder and clears the buckle, but its outside edge makes an S in the oblique. The pictured cotton drops in several longer folds after the shoulder turn."
+      ],
+      "observation": "The end bears on the dressed shoulder and clears the buckle, but its outside edge makes an S in the oblique. The pictured cotton drops in several longer folds after the shoulder turn.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The lower portion returns toward the chest more than before, but the outgoing border still projects from the top of the shoulder. The covered hand position occludes the ear tuck and needs a cutaway inspection."
+      ],
+      "observation": "The lower portion returns toward the chest more than before, but the outgoing border still projects from the top of the shoulder. The covered hand position occludes the ear tuck and needs a cutaway inspection.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The two wearing-state poses preserve the visible brow, cheek and rider identity in the approved crown. This does not assess the reveal in motion.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 370,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

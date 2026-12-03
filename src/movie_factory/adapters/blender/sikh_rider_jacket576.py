@@ -271,7 +271,44 @@ def capture(out,scene,q,report,control,root,snapshot):
         camera.rotation_euler=(Vector((0,.12,1.39))-camera.location).to_track_quat('-Z','Y').to_euler()
         camera.data.lens=58
     crown=bpy.data.objects['Pagg | continuous wrapped cloth and tucked end']
-    crown.data.shape_keys.key_blocks['Cover tucked above left ear'].value=1.
+    if scene.get('mounted_shamla578'):
+        covered=q['frame'] in (311,319,328,329)
+        if not covered:
+            # Gauge the released cloth with the arm lowered. This is an
+            # endpoint fitting, separate from the actual uncover animation.
+            scene.frame_set(13)
+            for k,m in poses['13'].items():rig.pose.bones[k].matrix_basis=Matrix(m)
+            bpy.context.view_layer.update()
+            if q['frame'] in (310,312,315,324):
+                angles={310:(0,-1.75,1.57),312:(-1.36,-1.05,1.63),315:(-1.14,1.38,1.65),324:(1.25,-1.22,1.62)}
+                if q['frame']==310:
+                    camera=bpy.data.objects.new('Straight frontal shamla fitting',bpy.data.cameras.new('Frontal cloth fit'))
+                    scene.collection.objects.link(camera)
+                camera.location=angles[q['frame']]
+                camera.rotation_euler=(Vector((0,.13,1.45))-camera.location).to_track_quat('-Z','Y').to_euler()
+                camera.data.lens=70
+        if q['frame'] in (328,329,344,345):
+            import importlib.util
+            f=q['frame'];tuck=f in (328,329)
+            scene.frame_set(13)
+            for k,m in poses['13'].items():rig.pose.bones[k].matrix_basis=Matrix(m)
+            bpy.context.view_layer.update()
+            camera=bpy.data.objects.new('Mounted cloth inspection',bpy.data.cameras.new('Mounted cloth inspection'))
+            scene.collection.objects.link(camera)
+            center=crown.matrix_world@Vector((.88,-.025,.13) if tuck else (-.75,.025,-.54))
+            offset=Vector((1.,-.21,.04) if tuck else (-.97,.29,.035)).normalized()
+            camera.location=center+offset*.52
+            camera.rotation_euler=(center-camera.location).to_track_quat('-Z','Y').to_euler()
+            camera.data.lens=69
+            if f in (329,345):
+                file=Path(__file__).with_name('rider_fabric578.py')
+                spec=importlib.util.spec_from_file_location('mounted_cloth_inspection',file)
+                mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
+                mod.inspect_attachment(bpy,crown,tuck)
+            label={328:'Actual opposite tuck',329:'Inspection only: actual tucked edge',344:'Actual sewn ear exit',345:'Inspection only: actual joined selvage'}[f]
+        crown.data.shape_keys.key_blocks['Cover tucked above left ear'].value=float(covered)
+    else:
+        crown.data.shape_keys.key_blocks['Cover tucked above left ear'].value=1.
     scene.camera=camera;scene.render.engine='CYCLES';scene.cycles.samples=q['samples'];scene.cycles.use_denoising=True
     for ob in scene.objects:
         if ob.type=='LIGHT':ob.hide_render=True
@@ -282,6 +319,7 @@ def capture(out,scene,q,report,control,root,snapshot):
         light=bpy.data.objects.new(name,data);scene.collection.objects.link(light);light.location=loc
         light.rotation_euler=(Vector((0,0,1.35))-light.location).to_track_quat('-Z','Y').to_euler()
     aspect=scene['jacket576_aspect'] if q['frame'] in (310,311) else 1.
+    if scene.get('mounted_shamla578') and q['frame']==310:aspect=1.
     # Keep the real camera fit and lens in its original sensor aspect.
     w=int(round(768*aspect));scene.render.resolution_x=w;scene.render.resolution_y=768;scene.render.resolution_percentage=100
     scene.render.image_settings.file_format='PNG';scene.render.filepath=str(out/'frame.png')
@@ -292,7 +330,10 @@ def capture(out,scene,q,report,control,root,snapshot):
         im.scale(768,768);im.pixels.foreach_set(canvas.ravel());im.filepath_raw=str(out/'frame.png');im.save();bpy.data.images.remove(im)
     import hashlib
     frames=dict(frames=[dict(frame=q['frame'],source_frame=frame,view=q['view'],engine='CYCLES',samples=q['samples'],camera_matrix=[list(r) for r in camera.matrix_world],sha256=hashlib.sha256((out/'frame.png').read_bytes()).hexdigest(),purpose=label)])
-    if scene.get('drape577') and q['frame'] in (315,324):
+    if scene.get('mounted_shamla578'):
+        frames['wearing_state']='covered' if covered else 'released'
+        frames['body_pose']=frame if covered else 13
+    if scene.get('drape577') and not scene.get('mounted_shamla578') and q['frame'] in (315,324):
         import importlib.util
         spec=importlib.util.spec_from_file_location('drape577',Path(__file__).with_name('sikh_rider_drape577.py'))
         helper=importlib.util.module_from_spec(spec);spec.loader.exec_module(helper)

@@ -1,0 +1,70 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c371-mounted578-rear/frame.png",
+        "sha256": "47f61337a725fc1243a5330fe7abb125ac9199457e901bb431262b208fd692d6"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c371-shamla/comparison.jpg",
+        "sha256": "a7aee411c4af67ac8ace307ae52f22dcdf03f56f0120dcb091fad7e854853d9f"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c371-shamla/mounted.jpg",
+        "sha256": "1ee195adb945087156ff24eb08a7a67c6061cfa62c86b9bcacfc16e9afdfee42"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c371-mounted578-dress/scene.blend",
+        "sha256": "89678366434147bfb7379d67c5a454305919c73000ceadd6df5914dd7923d993"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c371-mounted578-right/frame.png",
+        "sha256": "3a1d1a9403129761b98fe1bfc9fd8e485b75f47ae00dcb0e1b027eeb84689e71"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c371-shamla/ear-comparison.jpg",
+        "sha256": "d1a138cdb9314f41c1611afbda8050cd632820fb15c7d74e380d9bfe37cbf915"
+      }
+    },
+    "version": "C371 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The silhouette is wider low on the chest and the return pleat is visible at the outside hem. Three small brown areas break through the sheet from the front. This blocks the wearing-state result."
+      ],
+      "observation": "The silhouette is wider low on the chest and the return pleat is visible at the outside hem. Three small brown areas break through the sheet from the front. This blocks the wearing-state result.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The front ribs are too evenly repeated and the free edge still reads as one dominant blade at shot scale. The free return must overlap as an actual layer without penetrating the hard band fittings."
+      ],
+      "observation": "The front ribs are too evenly repeated and the free edge still reads as one dominant blade at shot scale. The free return must overlap as an actual layer without penetrating the hard band fittings.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The exterior view of the covered ear returned. The cutaway worker expected a lining object this crown does not contain. The hidden tuck and root inspection pair are incomplete."
+      ],
+      "observation": "The exterior view of the covered ear returned. The cutaway worker expected a lining object this crown does not contain. The hidden tuck and root inspection pair are incomplete.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The frontal release and covered exterior preserve the visible brow and face. This verdict concerns only the exposed face.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 371,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

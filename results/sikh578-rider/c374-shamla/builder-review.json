@@ -1,0 +1,68 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": "results/sikh578-rider/c374-shamla/seam-shoulder.jpg",
+        "sha256": "0413195f52bbbfcdc7e9ef23f9918c4be98dd3be971961d4e49e64654c3e6528"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c374-shamla/comparison.jpg",
+        "sha256": "1bada35a9ed7ee318e1e404232a6cc72e0f91ae766d3e99c86a8e6b500e41f59"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c374-shamla/mounted.jpg",
+        "sha256": "db3b5b804039c73c2870e627d0dc9a3cae83110d8590693ed323c6f516da83b3"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c374-mounted578-dress/scene.blend",
+        "sha256": "b1c18b4c417b2f43ecc3223f046e4eb6bff43813fa4abe9fb468d11b876ef77d"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c374-mounted578-right/frame.png",
+        "sha256": "0121496c47b106281f2a289a332bb5d002714814411d62be91255023e8d02ec3"
+      },
+      "opposite": {
+        "path": "results/sikh578-rider/c374-shamla/ear-comparison.jpg",
+        "sha256": "b9fc583b89c43eaf13cd40cbc24bb5d49da77908f0c05c25b9ba39a1fb48b61d"
+      }
+    },
+    "version": "C374 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "At crown-matched frontal scale there are descending folds and an outer corner higher than the centre. The low hem still reads mostly as a single straight edge. In the photograph a wider panel carries several visibly displaced layers to the hem."
+      ],
+      "observation": "At crown-matched frontal scale there are descending folds and an outer corner higher than the centre. The low hem still reads mostly as a single straight edge. In the photograph a wider panel carries several visibly displaced layers to the hem.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The exposed panel clears the metal that previously came through it, but in the near three-quarter its upper section follows the slope of the band while the lower fall narrows and bends toward the centre. This loses the broad hanging front leaf in the photograph."
+      ],
+      "observation": "The exposed panel clears the metal that previously came through it, but in the near three-quarter its upper section follows the slope of the band while the lower fall narrows and bends toward the centre. This loses the broad hanging front leaf in the photograph.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The far-ear reverse and opened-crown inspection show the wrapped end reaching under the turban over the left ear. In the rear the sewn side comes down over the dressed shoulder, with several consecutive material courses within five millimetres of the clothing.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "In the covered approach and the hand-at-tuck view the eyes and distinctive crown remain visible, with the beard visible beneath the covering. The heavy compressed cheek pleats in close inspection need reassessment for a moving reveal.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 374,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}

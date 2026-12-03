@@ -1,0 +1,6 @@
+import cloth
+p=cloth.p;D=cloth.D
+with p.scope():
+    report=D/'investment-372.json'
+    p.write(report,dict(remaining_work='Fit the released length and layered hem at the dressed shoulder and retain the single broad cover to the far ear.',observed_rate='One ordered predecessor cleared during the last 20 charged slots. The present method has one missed window. The physical sheet now conserves material length and the evaluated weld holds in both poses. Free settling bunched the hem 13 cm upward and is rejected.',alternative='A broader pleated pattern could carry more material on the shoulder. A cut change would also require requalifying the hidden sewn edge and opposite ear. Test guided settling on the unchanged cut first.',opportunity_cost='Six-view native renders of a visibly bunched frontal drape add little. Use a frontal early screen and preserve the cap of this reassessment window. If the measured garment or material budget prevents the result, retire the failing construction and compare the alternative.',evidence=[p.bind(D/'c371-shamla/independent/receipt.json'),p.bind(D/'c372-shamla/early-screen.json'),p.bind('results/sikh577-drape/c365-matched/independent/receipt.json')]))
+    c=p.c;c.governance(p.TASK,'checkpoint_investment',dict(review=p.bind(report),method='fixed-material-on-qualified-seated-coat',decision='keep'),'sikh578-investment-372')

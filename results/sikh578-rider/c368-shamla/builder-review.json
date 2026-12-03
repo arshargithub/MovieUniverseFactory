@@ -1,0 +1,70 @@
+{
+  "candidate": {
+    "artifacts": {
+      "back": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c368-mounted578-rear/frame.png",
+        "sha256": "b1a29276cc187eded0843b7a1a0076706f973643c16c9f3ee42ff1253632b3f9"
+      },
+      "comparison": {
+        "path": "results/sikh578-rider/c368-shamla/comparison.jpg",
+        "sha256": "d894d6e6c28d4a2f9db8af0cda91c10d362d0b2344153fed26e33d4816602348"
+      },
+      "mounted": {
+        "path": "results/sikh578-rider/c368-shamla/mounted.jpg",
+        "sha256": "6f770539bdde88a01432af1af5d632d0a74f7a0563b4bfa59aa9d9710404fad0"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c368-mounted578-dress/scene.blend",
+        "sha256": "103a5e3c1572171b7c23521d6df36d4840ee1bcd89dec2a6ed7aee88c07902c9"
+      },
+      "near": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c368-mounted578-right/frame.png",
+        "sha256": "87378b312a420e2b90e4209c974e2cc1f4a90c1511d42fc9cc8912aab8df190c"
+      },
+      "opposite": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c368-mounted578-high-rear/frame.png",
+        "sha256": "f0efa6d8a32e10e31a6b256ff83717b9a9e0a990663ee3db0f1b9a3542532ef0"
+      }
+    },
+    "version": "C368 mounted shamla"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The panel emerges on the correct side and reaches the chest, but reads as three horizontal shelves with one long tongue. The photograph shows several uneven plies falling vertically. The measured released length also stretches to over three times the flat material length at the shoulder turn."
+      ],
+      "observation": "The panel emerges on the correct side and reaches the chest, but reads as three horizontal shelves with one long tongue. The photograph shows several uneven plies falling vertically. The measured released length also stretches to over three times the flat material length at the shoulder turn.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "From the shoulder side the buckle shows through the middle of the blue. The upper panel leaves the ear and then bridges the shoulder instead of settling in the photographed direction."
+      ],
+      "observation": "From the shoulder side the buckle shows through the middle of the blue. The upper panel leaves the ear and then bridges the shoulder instead of settling in the photographed direction.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The reverse exposes a stiff projecting upper strip and open space beneath it. The released cloth keeps its breadth but is not supported through its full turn."
+      ],
+      "observation": "The reverse exposes a stiff projecting upper strip and open space beneath it. The released cloth keeps its breadth but is not supported through its full turn.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The face, beard, brow and crown remain visible and coherent in release; the covered film view and opposite quarter show the original actor in the same coat. These stills do not qualify the motion of removal.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 368,
+  "task": "sikh552-rider-face-turban",
+  "unit": "fixed_width_shamla"
+}
