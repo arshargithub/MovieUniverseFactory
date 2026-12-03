@@ -335,6 +335,24 @@ def native_parent(root,con,state,parent,recipe):
     admission(root,s,state,None,None)
     allowed=[e['rule']['baseline']]
     handoff=e.get('ordered_handoffs',{}).get(w['method'])
+    if not handoff and parent not in allowed and e.get('ordered_handoffs'):
+        # A new method on the same ordered unit may still need its exact
+        # cleared predecessor. The method must already be admitted for this
+        # window, and the predecessor's live receipt is rechecked below.
+        from . import ordered_units555 as units
+        package=units.registered_package(root,con,state)
+        if package and package[2] and len(package[2])<len(package[1]['units']):
+            active=package[1]['units'][len(package[2])]['name']
+            previous=package[2][-1]
+            from . import output_review485 as eyes
+            method_bound=any(event['kind']=='ordered555_alternative'
+                        and all(event['data'].get(k)==v for k,v in {
+                            'task':task,'definition':package[0],'unit':active,'window':w['id']}.items())
+                        for event in eyes.events(con))
+            records=[v for v in e['ordered_handoffs'].values()
+                     if v['next_unit']==active and v['receipt']==previous['receipt']]
+            if method_bound and len(records)==1:
+                handoff=records[0]
     if handoff:
         from . import ordered_units555 as units, output_review485 as eyes
         package=units.registered_package(root,con,state)

@@ -208,3 +208,29 @@ def test_advancing_an_ordered_unit_keeps_proofs_and_prior_misses(ledger):
     assert entry['retained']==[] and entry['window'] is None
     assert entry['methods']['brush']==dict(misses=1,state='unit_complete',last_close='done')
     assert 'brush' not in cp.status(snapshot,'t')['available_methods']
+
+
+@pytest.mark.parametrize('matching_window,stale,allowed', [(True,False,True),(False,False,False),(True,True,False)])
+def test_alternative_parent_requires_same_window_and_live_predecessor(ledger,monkeypatch,matching_window,stale,allowed):
+    from movie_factory import ordered_units555 as units, output_review485 as eyes
+    root,con,authority=setup(ledger)
+    open_window(ledger)
+    snapshot=gov.snapshot(con)
+    entry=cp.eligible(snapshot,'t')
+    con.execute('CREATE TABLE native_runs (task TEXT, cycle INTEGER, record TEXT)')
+    parent=file(root,'coat.json',{'mesh':'verified coat'})
+    handoff=file(root,'handoff.json',{'parent':parent})
+    entry['ordered_handoffs']={'former method':dict(next_unit='cotton',receipt='coat-review',plan=handoff)}
+    monkeypatch.setattr(gov,'snapshot',lambda db:snapshot)
+    monkeypatch.setattr(cp,'admission',lambda *a:None)
+    package=('order',{'units':[{'name':'coat'},{'name':'cotton'}]},[{'native':parent,'receipt':'coat-review'}])
+    monkeypatch.setattr(units,'registered_package',lambda *a:package)
+    monkeypatch.setattr(eyes,'events',lambda db:[{'kind':'ordered555_alternative','data':
+        dict(task='t',definition='order',unit='cotton',window='w1' if matching_window else 'old')}])
+    monkeypatch.setattr(eyes,'_receipt',lambda *a,**kw:{'visual_verdict':'PASS','stale_by_new_evidence':stale})
+    s=state(cycle=2)
+    if allowed:
+        cp.native_parent(root,con,s,parent,{'operation':'brush'})
+    else:
+        with pytest.raises(wf.Blocked,match='STALE_UNIT_CLEARANCE|UNREVIEWED_PARENT'):
+            cp.native_parent(root,con,s,parent,{'operation':'brush'})
