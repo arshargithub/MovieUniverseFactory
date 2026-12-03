@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c357-drape577-covered/frame.png",
+        "sha256": "b5a6dbb2457b657e7ea6fa25d2f41070b03c09cd6003bc8b51c990fa4b61d557"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c357-matched/film-cameras.png",
+        "sha256": "f85546e547ef0b5883873c147cecf894d5e59b97b8ce4f7cd9b8490621088f1c"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c357-drape577-front/frame.png",
+        "sha256": "3c9142f45316bef785891e452a7e19db2754f3eea2ff0e77bd503ca083f0cf17"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c357-drape577-left/frame.png",
+        "sha256": "6310d11bd4300328a63cf1fee7ef6bd892fb2758c551e654792d2e40e5b1857a"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c357-drape577-high-rear/frame.png",
+        "sha256": "822d523ed74a64ec7565d6b25296c5986419f6a08c811abdc63b0bbf061f5196"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c357-drape577-dress/scene.blend",
+        "sha256": "7566bd78000b147c1111341d3e7740fa6cacea55f71d898d095736b4fb272290"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c357-drape577-rear/frame.png",
+        "sha256": "5abbe4cb9e39e44c307fc3f16409f2a7daebfc0b3369ae6905f92a1331683411"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c357-drape577-right/frame.png",
+        "sha256": "a0266761e5f5b1e83764d70a450db574d54f5d171a47682a72e59be6e7020f7e"
+      }
+    },
+    "version": "C357 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "From the ear side and the illuminated approach the edge now follows the armhole from outer shoulder into armpit as in the portrait. The reverse exposes a triangular collapsed surface on the reaching upper arm and a point at the shoulder tip."
+      ],
+      "observation": "From the ear side and the illuminated approach the edge now follows the armhole from outer shoulder into armpit as in the portrait. The reverse exposes a triangular collapsed surface on the reaching upper arm and a point at the shoulder tip.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "Both the film approach and close inspection show the broad overlapping front, visible rigid buckle and diagonal sleeve joins. The outline narrows into the sleeve without a separate cap across the biceps.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The supported armhole works with the arm down, but during the cross-body reach it stays too far back. From behind the right upper arm is pulled into a pinned triangular hollow and the shoulder tip bunches up. This is a real deformation in the required reverse."
+      ],
+      "observation": "The supported armhole works with the arm down, but during the cross-body reach it stays too far back. From behind the right upper arm is pulled into a pinned triangular hollow and the shoulder tip bunches up. This is a real deformation in the required reverse.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The nape sits inside a low cloth seam; the cuff stays beside the ear in the film camera. The mid-reach neckline has cloth behind the V and there is no new crossing of the face or turban.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 357,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

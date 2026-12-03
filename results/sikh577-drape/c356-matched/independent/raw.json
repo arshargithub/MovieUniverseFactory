@@ -1,0 +1,219 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "right",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Ear-side endpoint exposes the crossed sleeve, cuff and near shoulder; the arm obscures much of the chest and collar."
+      },
+      {
+        "id": "rear",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Rear shoulder volume, leather route and exposed nape are visible; the front wrap and ear contact are hidden."
+      },
+      {
+        "id": "mid_reach",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The intermediate pose reveals the shoulder-cap edges, sleeve bends, front wrap and neckline."
+      },
+      {
+        "id": "approach_close",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Both shoulders, sleeves, collar and front leather are visible at the bars."
+      },
+      {
+        "id": "film_cameras",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Intended approach and ear-reach framing are supplied with upper-body enlargements; these are endpoint views."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "FAIL",
+        "observation": "The dark cross-front layering, broad silhouette and contrasting leather follow the reference generally, but the shoulder construction reads as separate cap-like shells. The pronounced hanging edges over the deltoids differ from the reference's softer, folded shoulder-to-sleeve transitions.",
+        "reference_comparable": true,
+        "projection_limits": "The portrait governs visible wardrobe form and layering, not photographic finish. Rear leather attachment is not fully exposed.",
+        "views": [
+          "film_cameras",
+          "approach_close",
+          "mid_reach",
+          "rear"
+        ],
+        "mismatches": [
+          {
+            "observation": "Both shoulder caps have broad, comparatively rigid surfaces and sharply projecting lower lips, altering the shoulder silhouette and sleeve interface.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "FAIL",
+        "observation": "At the approach, the wrapped chest and sleeves remain readable, but both deltoids are topped by conspicuous projecting flaps. The same cap construction remains visible in the intended upper-body framing.",
+        "reference_comparable": true,
+        "projection_limits": "The close view supports shoulder and collar comparison; handlebars and the headlamp obscure the lower front costume.",
+        "views": [
+          "film_cameras",
+          "approach_close"
+        ],
+        "mismatches": [
+          {
+            "observation": "The low, crisp shoulder-cap borders create an armored overhang instead of the reference's integrated cloth shoulder seam and folds.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "FAIL",
+        "observation": "The crossed sleeve follows the bent arm and reaches the ear-side endpoint. However, the intermediate view exposes a projecting shoulder flap, while the rear view shows a broad, smooth shoulder mass with little corresponding cloth articulation. Endpoint placement does not resolve that shoulder-form mismatch.",
+        "reference_comparable": true,
+        "projection_limits": "The gray donor establishes seated body proportions and bent-arm mechanics but does not depict the ear-reaching pose. These stills cannot establish behavior between supplied poses.",
+        "views": [
+          "film_cameras",
+          "right",
+          "rear",
+          "mid_reach"
+        ],
+        "mismatches": [
+          {
+            "observation": "The shoulder covering retains a shell-like overhang through the supplied reach poses rather than presenting a coherent folded cloth transition into the sleeve.",
+            "severity": "blocking",
+            "required_form": true
+          }
+        ],
+        "closed_defects": []
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "The visible brow and turban retain their form. The crossed cuff stays below the face, and the exposed rear nape meets a continuous neckline without an evident opening. No garment crease visibly crosses the exposed face.",
+        "reference_comparable": true,
+        "projection_limits": "The face cloth is preserved within the supplied scope. Ear contact and portions of the front collar are obscured by the raised hand and arm.",
+        "views": [
+          "film_cameras",
+          "right",
+          "rear",
+          "mid_reach",
+          "approach_close"
+        ],
+        "mismatches": [],
+        "closed_defects": []
+      }
+    ],
+    "outcome_review517": {
+      "status": "FAIL",
+      "observation": "The supplied views establish a recognizable wrapped rider costume and an ear-reaching sleeve, but the cap-like construction over both deltoids remains a blocking mismatch in the affected shoulder form.",
+      "views": [
+        "right",
+        "rear",
+        "mid_reach",
+        "approach_close",
+        "film_cameras"
+      ],
+      "unlisted_findings": []
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23a44-8e6d-7663-a7d1-8469eca30f27",
+    "turn_id": "01a23a44-8fa3-7b13-91ec-ab53b3099790",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 20972,
+        "inputTokens": 18521,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2451,
+        "reasoningOutputTokens": 1364
+      },
+      "last": {
+        "totalTokens": 20972,
+        "inputTokens": 18521,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2451,
+        "reasoningOutputTokens": 1364
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

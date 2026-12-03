@@ -24,3 +24,10 @@ def test_smooth_shoulder_passes_through_measured_sections_without_a_bulge():
         assert min(result) >= min(wa, wb) - 1e-8
         assert max(result) <= max(wa, wb) + 1e-8
         assert np.all(np.diff(result) * np.sign(wb - wa) >= -1e-8)
+
+
+def test_outer_wrap_exposes_the_entire_sleeve_root_but_has_closed_shoulders():
+    from movie_factory.adapters.blender.rider_outer578 import side_opening
+    for row in range(coat.LO, coat.HI+1):
+        assert side_opening(row/coat.H) > coat.HALF/coat.N
+    assert side_opening(.42) == side_opening(.95) == 0

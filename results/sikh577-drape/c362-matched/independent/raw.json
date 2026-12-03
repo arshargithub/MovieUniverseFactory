@@ -1,0 +1,198 @@
+{
+  "result": {
+    "readiness": [
+      {
+        "id": "right",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Ear contact, crossed sleeve, near shoulder and head covering are visible; the raised forearm obscures part of the chest and collar."
+      },
+      {
+        "id": "rear",
+        "status": "partial",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Shows the raised shoulder, back, leather crossing and exposed nape; front layering and ear contact are mostly hidden."
+      },
+      {
+        "id": "mid_reach",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Shows both shoulder volumes, the bent reaching sleeve, front wrap, leather and neck interface at the intermediate pose."
+      },
+      {
+        "id": "approach_close",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "Illuminated approach view exposes both shoulder-to-sleeve transitions, cross-front layering, leather thickness and collar."
+      },
+      {
+        "id": "film_cameras",
+        "status": "clear",
+        "visible_cells": [
+          "two_view_fit:source",
+          "two_view_fit:portrait_form",
+          "two_view_fit:opposite_form",
+          "two_view_fit:brow"
+        ],
+        "observation": "The intended approach and ear-side poses are visible, with accompanying upper-body crops supporting inspection of the costume silhouette."
+      }
+    ],
+    "cells": [
+      {
+        "id": "two_view_fit:source",
+        "status": "PASS",
+        "observation": "The broad shoulders, sleeved silhouette, overlapping front and substantial brown leather retain the governing costume design. The reference's lit shoulder has an overlapping cloth boundary above the sleeve; the candidate likewise reads as a draped armhole. Its visible shoulder transitions do not establish a detached cap. Leather has visible thickness, edges and hardware rather than reading as a painted stripe.",
+        "reference_comparable": true,
+        "projection_limits": "The portrait supplies design and layering authority; fitting illumination and rendering style differ. The film-camera crops are derived details of their corresponding intended views.",
+        "mismatches": [],
+        "closed_defects": [],
+        "views": [
+          "film_cameras",
+          "approach_close",
+          "right",
+          "rear",
+          "mid_reach"
+        ]
+      },
+      {
+        "id": "two_view_fit:portrait_form",
+        "status": "PASS",
+        "observation": "At the intended approach framing, both shoulders retain a broad, clothed silhouette. The closer view shows the shoulder cloth continuing into overlapping sleeve interfaces, with dark underarm recesses bounded by cloth. The diagonal front wrap and raised leather remain legible across the torso.",
+        "reference_comparable": true,
+        "projection_limits": "Approach construction is judged from the intended still and illuminated close view; the gray donor supplies seated body context rather than a matching clothed design.",
+        "mismatches": [],
+        "closed_defects": [],
+        "views": [
+          "film_cameras",
+          "approach_close"
+        ]
+      },
+      {
+        "id": "two_view_fit:opposite_form",
+        "status": "PASS",
+        "observation": "The supplied intermediate and ear-contact poses preserve connected shoulder and sleeve volumes around the bent arm. The rear view supports a continuous raised shoulder and back silhouette. The shoulder overlap reads consistently with the reference's draped armhole, and the leather follows the visible back and shoulder contour without an observable free-floating span.",
+        "reference_comparable": true,
+        "projection_limits": "The crossed forearm hides part of the front at ear contact; the intermediate and rear views supply complementary evidence. These stills establish the shown poses, not continuous deformation between them.",
+        "mismatches": [],
+        "closed_defects": [],
+        "views": [
+          "film_cameras",
+          "right",
+          "rear",
+          "mid_reach"
+        ]
+      },
+      {
+        "id": "two_view_fit:brow",
+        "status": "PASS",
+        "observation": "The brow and eyes remain unobstructed by garment folds in the intended views. The ear-side view preserves the head-covering boundary beside the hand, while the rear view exposes a continuous nape-to-neckline interface. No visible collar fold crosses the exposed face or opens the near shoulder.",
+        "reference_comparable": true,
+        "projection_limits": "The beard and crossed arm obscure portions of the front neckline; the approach, intermediate and rear views reveal the remaining interfaces. The future cloth release is outside this proof.",
+        "mismatches": [],
+        "closed_defects": [],
+        "views": [
+          "film_cameras",
+          "approach_close",
+          "right",
+          "rear",
+          "mid_reach"
+        ]
+      }
+    ],
+    "outcome_review517": {
+      "status": "PASS",
+      "observation": "Across the supplied stills, both deltoids and sleeves, the crossed arm at the ear, head covering, leather and neck seam retain a coherent relationship to the intended layered costume. No additional blocking affected-region mismatch is observable. Temporary fitting light, stationary controls and the unfinished hand clasp remain scoped exclusions.",
+      "views": [
+        "right",
+        "rear",
+        "mid_reach",
+        "approach_close",
+        "film_cameras"
+      ],
+      "unlisted_findings": []
+    }
+  },
+  "runtime": {
+    "auth_type": "chatgpt",
+    "user_agent": "movie_factory_stage_qualification/0.171.0-alpha.13.2 (Mac OS 27.2.1; arm64) unknown (movie_factory_stage_qualification; 324)",
+    "disabled_features": [
+      "shell_tool",
+      "apps",
+      "plugins",
+      "remote_plugin",
+      "browser_use",
+      "in_app_browser",
+      "multi_agent",
+      "memories",
+      "hooks",
+      "view_image",
+      "workspace_dependencies",
+      "goals"
+    ],
+    "web_search": "disabled",
+    "mcp_servers_disabled_count": 2,
+    "inference_started": true,
+    "thread_id": "01a23a66-2ea6-7182-b353-ee2a0b8b5e26",
+    "turn_id": "01a23a66-2f20-7b73-9b3a-57142dc16661",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "usage": {
+      "total": {
+        "totalTokens": 21155,
+        "inputTokens": 18604,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2551,
+        "reasoningOutputTokens": 1482
+      },
+      "last": {
+        "totalTokens": 21155,
+        "inputTokens": 18604,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 2551,
+        "reasoningOutputTokens": 1482
+      },
+      "modelContextWindow": 475000
+    },
+    "requested_route": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "actor": "reviewer",
+      "policy_digest": "cb457607e9dcaf7cbb57d74de6f83e2a0e976539c136c33d97d891eeac0ab119",
+      "reason": "explicit_director_default",
+      "escalation": null,
+      "assignment_call": null,
+      "director_default": {
+        "binding": {
+          "path": "docs/engineering-intelligence/ACTIVE_MODEL_DIRECTIVE.json",
+          "sha256": "4eb25ae5f0a467d7a4951b37596e887cf67acab7de713a43e7dd1cf6a4434623"
+        },
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "human_source": {
+          "path": "results/grip501-form-diagnosis/MODEL_DIRECTOR501.md",
+          "sha256": "51561fb3575f13d68e69aeaa9ed841d1245466f95f385422177238251f64b29b"
+        }
+      }
+    },
+    "environment_access_requested": false,
+    "new_context": true
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c361-drape577-covered/frame.png",
+        "sha256": "af2ce874e31b97419cd18a6b8d8cbfb505224d98fef6560f7176bbd2e1bb3a67"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c361-matched/film-cameras.png",
+        "sha256": "fe0415152b8474d2d4846a4538b76a5d114891d512db1482d72b3922dab366c9"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c361-drape577-front/frame.png",
+        "sha256": "dd86ea1e08bb70abc6df53cc15647d34bc13a605e64af2e5743ca6681c45c66f"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c361-drape577-left/frame.png",
+        "sha256": "2b4ac15f7aacc3d6030be76365a064805f4de2996a6399d7dcb2ed09dbe81a4a"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c361-drape577-high-rear/frame.png",
+        "sha256": "484695c1dae039afdddf2abc2ddce0f63cada09aefa097bf7958bcd152c91212"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c361-drape577-dress/scene.blend",
+        "sha256": "77dcff23fa27b24372c034a293797264173a2bd85bf9f39ba33554d54aada0b5"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c361-drape577-rear/frame.png",
+        "sha256": "b1144122793b94e5b0e6268d5f92be944b443a7172e473d16a762ebaab0a78fc"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c361-drape577-right/frame.png",
+        "sha256": "1d72281e1b76bfe750d9cc1f121257b90c85075cdc2f2b13cf47b83c94850840"
+      }
+    },
+    "version": "C361 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The continuous brown coat has enough mass on the donor, but at the bars the top of both armholes has a point sticking above the outline. In the reference this is a fold that lies along the shoulder."
+      ],
+      "observation": "The continuous brown coat has enough mass on the donor, but at the bars the top of both armholes has a point sticking above the outline. In the reference this is a fold that lies along the shoulder.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "Most visible in approach_close on the viewer's left, the returned seam has a small triangular spur. Its counterpart on the opposite side is blunter. The cuffs, sleeve folds and buckle read."
+      ],
+      "observation": "Most visible in approach_close on the viewer's left, the returned seam has a small triangular spur. Its counterpart on the opposite side is blunter. The cuffs, sleeve folds and buckle read.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The final ear pose and the halfway reach both have clothed, attached upper arms. The reverse is now rounded through the turn under the leather, replacing the former near-square step at the outside of the arm.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The dark inner collar backs the wrap, including the partial reach. At the endpoint the cuff finishes at the wrist and the ear, face, nape and turban stay clear.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 361,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

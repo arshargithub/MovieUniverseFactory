@@ -1,0 +1,151 @@
+{
+  "domain": "A seated rider in a dark wrapped jacket can reach across to his left ear; his shoulder, sleeve, collar and leather stay coherent at the actual approach and uncover camera angles.",
+  "candidate": {
+    "version": "C358 riding costume",
+    "artifacts": {
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c358-drape577-dress/scene.blend",
+        "sha256": "8d5b18bcc34bd4fb29cccb9fc3d3d155ded3cff9aeafaedb16b4891ca13b980d"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c358-drape577-front/frame.png",
+        "sha256": "016a3deb7d699703e43d816a6da5d4b0659ed48df60c2bce1c7859e0769a4abe"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c358-drape577-left/frame.png",
+        "sha256": "c965a0cc5da86b84977b2861d95a8eaeba2b7bb93490a50b42e3229f4242a725"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c358-drape577-right/frame.png",
+        "sha256": "bace2f1d53278178da4832725af752e8e268397b35a0e70d7a0676dbe2a98f57"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c358-drape577-rear/frame.png",
+        "sha256": "bedff35233f2b40a7e9e4223c3ac3839fdbc4624ead04908b6252499a90620bc"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c358-drape577-high-rear/frame.png",
+        "sha256": "eb7769b233ad3f3cebc02a523ac790725d669cf23facbce994ef1d04e1a58d28"
+      },
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c358-drape577-covered/frame.png",
+        "sha256": "8d49bcecd757cebf7b4046532d614d850e03cb02eccbb21a85026db4f92750a2"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c358-matched/film-cameras.png",
+        "sha256": "29e8ec3bc64edca055df80f4c7a871bc5828bec7b681deacc34bf0fbeaa9ecdc"
+      }
+    }
+  },
+  "references": [
+    {
+      "id": "film_portrait",
+      "image": {
+        "path": ".runtime/art-direction/series01-sikh257/sikh-uncovered-concept-v03.png",
+        "sha256": "7aaa7a8433d85024681e427b5cd290ec35fd5b78adfa0aea67035847665a151f"
+      },
+      "role": "Dark, layered cross-front jacket with sleeves, leather bandolier, rugged and broad shoulders. Compare the shirt seam over both shoulders with the reference; inspect the leather width, twist and attachment and the exposed nape. Judge the middle of the reach as well as its endpoints. A flat painted stripe, shell, floating strap, crease through the face or near-side opening fails. Image approach_close is the illuminated upper-costume view at the bars. The labelled film camera diptych shows frames 13 and 208, right is a close ear-side view, rear is from behind the raised shoulder and mid_reach is an inspection from the ear side halfway through the diagnostic reach. Cell source judges the full costume silhouette; portrait_form judges the approach; opposite_form judges the reach; brow judges protected head and collar. For each PASS name at least one intended and one revealing view in its views list. If unobservable use NOT_RUN. In the supplied costume portrait, inspect the lit shoulder on the viewer\u2019s right. Follow the actual boundary of the cloth from the top of that shoulder down toward the armpit. At the front, ear and rear distinguish a draped armhole from a detached cap. Differences in wrinkles or stitching alone are allowed if the garment reads coherently as that design.",
+      "limits": "Style and layering only. Temporary fitting light, stationary controls, unfinished hand clasp and a future cloth release are outside this still-wardrobe proof.",
+      "whole_form_authority": true,
+      "whole_form_cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "current_cut",
+      "image": {
+        "path": "results/sikh576-jacket/edit-framing.jpg",
+        "sha256": "6191d49739eacf66b6437231d9f05c0edb8012a2faea9640897bf9459518d019"
+      },
+      "role": "Actual camera framing and right arm reaching across. Direction and framing only.",
+      "limits": "The old actor is a stand-in."
+    },
+    {
+      "id": "donor_pose",
+      "image": {
+        "path": "results/sikh575-body/seated-pose-329.jpg",
+        "sha256": "c3232efd039ad2abf0689091d41ef622961978032a6e515e31961e73fa65004f"
+      },
+      "role": "Seated reach and elbow bend, shoulder build. Verify that the clothing actually follows the body.",
+      "limits": "Diagnostic gray body only."
+    }
+  ],
+  "views": [
+    {
+      "id": "right",
+      "image": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c358-drape577-right/frame.png",
+        "sha256": "bace2f1d53278178da4832725af752e8e268397b35a0e70d7a0676dbe2a98f57"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "rear",
+      "image": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c358-drape577-rear/frame.png",
+        "sha256": "bedff35233f2b40a7e9e4223c3ac3839fdbc4624ead04908b6252499a90620bc"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "mid_reach",
+      "image": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c358-drape577-high-rear/frame.png",
+        "sha256": "eb7769b233ad3f3cebc02a523ac790725d669cf23facbce994ef1d04e1a58d28"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "approach_close",
+      "image": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c358-drape577-covered/frame.png",
+        "sha256": "8d49bcecd757cebf7b4046532d614d850e03cb02eccbb21a85026db4f92750a2"
+      },
+      "role": "revealing",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    },
+    {
+      "id": "film_cameras",
+      "image": {
+        "path": "results/sikh577-drape/c358-matched/film-cameras.png",
+        "sha256": "29e8ec3bc64edca055df80f4c7a871bc5828bec7b681deacc34bf0fbeaa9ecdc"
+      },
+      "role": "intended",
+      "cells": [
+        "two_view_fit:source",
+        "two_view_fit:portrait_form",
+        "two_view_fit:opposite_form",
+        "two_view_fit:brow"
+      ]
+    }
+  ],
+  "criteria": [
+    "two_view_fit"
+  ]
+}

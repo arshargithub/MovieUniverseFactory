@@ -1,0 +1,78 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c356-drape577-covered/frame.png",
+        "sha256": "beb192dca23205cdd758f69043cc729dae5813ec1a7965cb4ffdf3270c4626bc"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c356-matched/film-cameras.png",
+        "sha256": "c788d14d2c2b4e7aa8049b9a91e37d4dc9e5fd4a7db99c8ea0de356efc27db88"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c356-drape577-front/frame.png",
+        "sha256": "511778305e0edc654c1f8a88f66aafea01fae24bc80a1d285c30e607004cdcf6"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c356-drape577-left/frame.png",
+        "sha256": "8700a6be495920da9e09ce87bb5a3ac9c1cb7305225c99319edd4c70122a68e9"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c356-drape577-high-rear/frame.png",
+        "sha256": "b621c4a868fe704b6c68fee49e735c7b929d787bf7575f4a020adb76769dcb31"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c356-drape577-dress/scene.blend",
+        "sha256": "397eeec883c817e5fcba963192bd95fd1841279a93b2b78edd06bf06faba4aa9"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c356-drape577-rear/frame.png",
+        "sha256": "1208485faff63fcd6105ff7e403b140172e4798a001f906f716ef2536b15e10f"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c356-drape577-right/frame.png",
+        "sha256": "6477cc7b1fdb4c48502b8a5fec61395f512c54f5f2ca70569508fcd766e4f314"
+      }
+    },
+    "version": "C356 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The brown diagonal wrap, leather and visible buckle are readable on the motorcycle. The remaining mismatch is the upper sleeve: the free edge runs across the biceps like a short separate overlay. In the portrait its folded opening follows the side of the chest up to the shoulder."
+      ],
+      "observation": "The brown diagonal wrap, leather and visible buckle are readable on the motorcycle. The remaining mismatch is the upper sleeve: the free edge runs across the biceps like a short separate overlay. In the portrait its folded opening follows the side of the chest up to the shoulder.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The collar and chest are folded and the complete buckle is visible in the approach close. The exterior shoulder flaps still sit low over nearly the full sleeve width; both remain visible on the intended motorcycle frame."
+      ],
+      "observation": "The collar and chest are folded and the complete buckle is visible in the approach close. The exterior shoulder flaps still sit low over nearly the full sleeve width; both remain visible on the intended motorcycle frame.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The cuff, elbow and hand travel together in the sampled poses and the inner opening is backed. At the tuck the outer sleeve edge has one prominent curved line across the near biceps. The corresponding reference edge turns steeply back into the armpit."
+      ],
+      "observation": "The cuff, elbow and hand travel together in the sampled poses and the inner opening is backed. At the tuck the outer sleeve edge has one prominent curved line across the near biceps. The corresponding reference edge turns steeply back into the armpit.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The midedge probes all hit the coat or band; the undercollar now reads as dark cloth behind the near neckline during the reach. From the rear the nape and turban are clear, and from the actual film angle the cuff ends beside the ear without obscuring the face.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 356,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

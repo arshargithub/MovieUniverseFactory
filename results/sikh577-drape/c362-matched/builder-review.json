@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c362-drape577-covered/frame.png",
+        "sha256": "055c3e239377a97c6a7954b550f4e24e9df9a30b1a171c77b373e6072447e792"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c362-matched/film-cameras.png",
+        "sha256": "3b7db14ced83bc3a22586561f447a853b51fb05001b84c932959934677be9698"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c362-drape577-front/frame.png",
+        "sha256": "b0c21cd5ca9af913b822a971f2aef4096f3b98ca242d60241694c0052c678993"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c362-drape577-left/frame.png",
+        "sha256": "0f9afe531dd9c975ac7853c20ce923ac73b98f8530d411214e597a340dc044a3"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c362-drape577-high-rear/frame.png",
+        "sha256": "d4e13a5fcfd50c96bf1df94f8b9838af6d301c87ef47fda607be17a3489cc269"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c362-drape577-dress/scene.blend",
+        "sha256": "1441a8a52d682c90aaa1ca399bac7985c18987a371d185f3c327bd9ab29db0c4"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c362-drape577-rear/frame.png",
+        "sha256": "3b2ce7e4646a40b797f1b16b872c58ec550b8b7309e53eb8c7e35e4f672b62a8"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c362-drape577-right/frame.png",
+        "sha256": "a1f8ef0f1f9f0f9d569d81c2f144e76aa5a92e8cd946ea5512fcbe2a4b8bc568"
+      }
+    },
+    "version": "C362 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The rider now wears a convincing continuous long-sleeved inner coat. The lit approach exposes one uninterrupted surface from neck onto sleeve, where the portrait has an outer wrap visibly overlapping the sleeve. The layered costume is still incomplete."
+      ],
+      "observation": "The rider now wears a convincing continuous long-sleeved inner coat. The lit approach exposes one uninterrupted surface from neck onto sleeve, where the portrait has an outer wrap visibly overlapping the sleeve. The layered costume is still incomplete.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "At the bars the pointed seams have gone on both sides. In their place is a smooth shoulder with virtually no separate weight of cloth or hanging edge. The buckle, wrist folds and diagonal lapel read."
+      ],
+      "observation": "At the bars the pointed seams have gone on both sides. In their place is a smooth shoulder with virtually no separate weight of cloth or hanging edge. The buckle, wrist folds and diagonal lapel read.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "At the far-ear endpoint the arm rests in a continuous sleeve. The reverse profile rounds underneath the leather and the mid-reach has neither the lifted corner nor the open pocket.",
+      "status": "PASS"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The nape and inner collar are enclosed through the reach, with the turban and face readable in the two film cameras and reverse. The new seam treatment is remote from the preserved head.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 362,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

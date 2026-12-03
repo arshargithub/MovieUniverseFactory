@@ -10,7 +10,7 @@ def helper(name):
     mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
     return mod
 
-def build(out, root, parent, control, h):
+def build(out, root, parent, control, h, outer_wrap=None):
     jacket=helper('sikh_rider_jacket576')
     patch=root/'results/sikh577-drape/walnut-canvas.png'
     h.checked(patch,'e99b19142126f4f14f89a49429dba5b30f8e82fddeaf4154e6fd5fa438773a3d')
@@ -41,16 +41,32 @@ def build(out, root, parent, control, h):
             if hit is None:raise ValueError('SEWN577_MISSING_NECK')
             if skin:return hit+direction*.001
             return hit+direction*(.004+.014*front**3)-Vector((0,0,.047*front**5))
-        samples={};widths=[];penetration=[]
+        body_faces=json.loads((root/'results/sikh575-body/body-faces.json').read_text())
+        support=helper('rider_deltoid577').ShoulderSupport(bpy,rig,body_faces)
+        samples={};widths=[];shoulders={};muscle={}
         for frame in times:
             scene.frame_set(frame)
             for bn,m in pose.get(str(frame),{}).items():rig.pose.bones[bn].matrix_basis=Matrix(m)
             bpy.context.view_layer.update()
             spine=rig.pose.bones['spine01'];basis=spine.matrix@spine.bone.matrix_local.inverted();inv=basis.inverted()
+            shoulders[frame]={}
+            for side,sign in (('L',1),('R',-1)):
+                shoulder=rig.pose.bones['upperarm01.'+side].head
+                wrist=rig.pose.bones['wrist.'+side].head
+                shoulders[frame][side]=round(sign*(shoulder.x-wrist.x),5)
             garment,faces,shade,body_count=pattern.pattern(basis,rig,neck)
+            garment,muscle[frame]=support.fit(bpy,garment)
             # Only cloth on the torso supports a diagonal strap. The arm crossing
             # the chest belongs outside it.
             torso_faces=[f for f in faces if all(i<body_count for i in f)]
+            if outer_wrap:
+                outer,outer_faces,outer_shades=outer_wrap(pattern,garment)
+                start=len(garment)
+                garment.extend(outer)
+                posed_faces=[tuple(i+start for i in face) for face in outer_faces]
+                faces.extend(posed_faces)
+                shade.extend(3+i for i in outer_shades)
+                torso_faces.extend(posed_faces)
             used=sorted({i for f in torso_faces for i in f})
             cut=belts.cut(np.array([tuple(inv@garment[i]) for i in used]))
             bvh=BVHTree.FromPolygons(garment,torso_faces)
@@ -112,7 +128,20 @@ def build(out, root, parent, control, h):
             links.new(nodes.new('ShaderNodeTexCoord').outputs['Generated'],scale.inputs[0]);links.new(scale.outputs[0],im.inputs['Vector'])
             mix=nodes.new('ShaderNodeMixRGB');mix.inputs[0].default_value=amount
             links.new(bs.inputs['Base Color'].links[0].from_socket,mix.inputs[1]);links.new(im.outputs[0],mix.inputs[2]);links.new(mix.outputs[0],bs.inputs['Base Color'])
-        piece('Rider | continuous tailored riding coat',0,faces,[canvas,lapel,seam],shade)
+        materials=[canvas,lapel,seam]
+        if outer_wrap:
+            outer_canvas=canvas.copy()
+            outer_canvas.name='Rider robe | outer wrap, warm walnut'
+            mix=next(n for n in outer_canvas.node_tree.nodes if n.type=='MIX_RGB' and n.inputs[0].default_value>.75)
+            tint=outer_canvas.node_tree.nodes.new('ShaderNodeMixRGB')
+            tint.blend_type='MULTIPLY'
+            tint.inputs[0].default_value=.50
+            tint.inputs[2].default_value=(.79,.70,.60,1.)
+            bs=outer_canvas.node_tree.nodes.get('Principled BSDF')
+            outer_canvas.node_tree.links.new(mix.outputs[0],tint.inputs[1])
+            outer_canvas.node_tree.links.new(tint.outputs[0],bs.inputs['Base Color'])
+            materials.extend([outer_canvas,lapel])
+        piece('Rider | continuous tailored riding coat',0,faces,materials,shade)
         leather=textile(bpy,'Rider robe | saddle brown leather',(.158,.068,.028),True)
         welt=textile(bpy,'Rider robe | dark burnished edge',(.102,.039,.016),True)
         brass=textile(bpy,'Rider robe | old brass',(.32,.174,.063),True);brass.node_tree.nodes['Principled BSDF'].inputs['Metallic'].default_value=.70
@@ -130,5 +159,5 @@ def build(out, root, parent, control, h):
         skinfaces=[(j*length+i,j*length+i+1,(j+1)*length+i+1,(j+1)*length+i) for j in range(12) for i in range(length-1)]
         piece('Rider | wrapped inner collar',4,skinfaces,[lapel,seam],[int(j//(length-1)==10) for j in range(len(skinfaces))],.001)
         scene['drape577']=True
-        return dict(tailoring_samples=list(times),strap_width_range_m=[min(widths),max(widths)],method='Connected torso and set-in sleeves with common armhole vertices. Skin confined to the neck opening.',coat_faces=len(faces),sewn_neck_points=length)
+        return dict(tailoring_samples=list(times),pose_support=muscle,inward_wrist_travel_from_shoulder_m=shoulders,strap_width_range_m=[min(widths),max(widths)],method='Connected torso and set-in sleeves with common armhole vertices. Skin confined to the neck opening.',coat_faces=len(faces),sewn_neck_points=length)
     return jacket.build(out,root,parent,control,h,posed_fitting=dress)

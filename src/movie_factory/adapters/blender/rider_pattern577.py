@@ -36,6 +36,28 @@ def profile(u, x, y):
     return (2*t**3-3*t*t+1)*y[section]+(t**3-2*t*t+t)*m0+(-2*t**3+3*t*t)*y[section+1]+(t**3-t*t)*m1
 
 
+def press_seams(vertices, faces, seam):
+    from mathutils import Vector
+    edges=np.asarray(faces,dtype=np.int32)
+    pairs=np.sort(np.stack((edges,np.roll(edges,-1,axis=1)),axis=-1).reshape(-1,2),axis=1)
+    pairs=np.unique(pairs,axis=0)
+    left,right=np.concatenate((pairs,pairs[:,::-1])).T
+    depth=np.full(len(vertices),9,dtype=np.int32)
+    depth[list(seam)]=0
+    for ring in range(1,9):
+        np.minimum.at(depth,right[depth[left]==ring-1],ring)
+    active=depth[left]<9
+    left,right=left[active],right[active]
+    points=np.array(vertices,dtype=float)
+    counts=np.bincount(left,minlength=len(points))
+    ids=np.flatnonzero(counts)
+    strength=(.5+.5*np.cos(np.pi*depth[ids]/9))*.68
+    for _ in range(28):
+        means=np.column_stack([np.bincount(left,weights=points[right,k],minlength=len(points))[ids] for k in range(3)])
+        points[ids]+=strength[:,None]*(means/counts[ids,None]-points[ids])
+    return [Vector(point) for point in points]
+
+
 def pattern(basis,rig,neck):
     from mathutils import Vector
     ugrid=np.linspace(0.,1.,H+1)
@@ -88,20 +110,43 @@ def pattern(basis,rig,neck):
         wr=rig.pose.bones['wrist.'+side].head.copy()
         arm=(el-sh).normalized();fore=(wr-el).normalized()
         outward=(basis.to_3x3()@Vector((sign,0,-.12))).normalized()
-        root_axis=(arm*.57+outward*.43).normalized()
+        # Relative cross-body reach moves the seam with the deltoid. A
+        # chest-side armhole in the riding pose rotates anteriorly during
+        # adduction; pinning it to the side tears the back of the sleeve.
+        cross=clamp((sign*(sh.x-wr.x)-.025)/.18)
+        cross=cross*cross*(3-2*cross)
+        arm_weight=.22+.35*cross
+        root_axis=(arm*arm_weight+outward*(1-arm_weight)).normalized()
         up=Vector((0,0,1));up=(up-root_axis*up.dot(root_axis)).normalized()
         back=root_axis.cross(up).normalized()
         if back.y<0:back=-back
-        joint=sh+arm*.025
+        joint=sh+arm*(.015+.010*cross)-Vector((0,0,.023*(1-cross)))
         ring=rim(k);phis=[];root=[]
         for i,j in ring:
             q=(i-k)/HALF*sign
             v=(2*j-LO-HI)/(HI-LO)
             angle=math.atan2(v,q);phis.append(angle)
-            pt=joint+back*(.079*math.cos(angle))+up*(.082*math.sin(angle))
+            # The armhole follows the side of the chest. Its front and back
+            # bottoms fall toward the armpit while its top sits at the shoulder.
+            # This orientation differs markedly from a cuff around the biceps.
+            v=math.sin(angle);body_side=(.012+.035*v)*(1-cross)
+            pt=joint+back*(.083*math.cos(angle))+up*((.110-.028*cross)*v)+outward*body_side
             shift[j,i]=np.array(pt)-pts[j,i];pinned[j,i]=True;root.append(index(i,j))
-        sleeves.append((side,sh,el,wr,root_axis,up,back,phis,root))
-    for _ in range(100*RES**2):
+        sleeves.append((side,sh,el,wr,root_axis,up,back,phis,root,cross))
+    boundary=shift.copy()
+    coarse=shift[::RES,::RES].copy()
+    fixed=pinned[::RES,::RES]
+    for _ in range(100):
+        avg=coarse.copy()
+        avg[1:-1,1:-1]=(coarse[:-2,1:-1]+coarse[2:,1:-1]+coarse[1:-1,:-2]+coarse[1:-1,2:])*.25
+        coarse[~fixed]=avg[~fixed]
+    iy,ix=np.meshgrid(np.arange(H+1)/RES,np.arange(N+1)/RES,indexing='ij')
+    jl,il=iy.astype(int),ix.astype(int)
+    jh,ih=np.minimum(jl+1,coarse.shape[0]-1),np.minimum(il+1,coarse.shape[1]-1)
+    fy,fx=(iy-jl)[:,:,None],(ix-il)[:,:,None]
+    shift=(coarse[jl,il]*(1-fx)+coarse[jl,ih]*fx)*(1-fy)+(coarse[jh,il]*(1-fx)+coarse[jh,ih]*fx)*fy
+    shift[pinned]=boundary[pinned]
+    for _ in range(28):
         avg=shift.copy()
         avg[1:-1,1:-1]=(shift[:-2,1:-1]+shift[2:,1:-1]+shift[1:-1,:-2]+shift[1:-1,2:])*.25
         shift[~pinned]=avg[~pinned]
@@ -131,7 +176,7 @@ def pattern(basis,rig,neck):
             materials.append(2 if k==5 else 1)
         faces.append((index(N,j-1),index(N,j),now,prev));materials.append(1)
     torso_count=len(verts)
-    for side,sh,el,wr,oldaxis,up,back,phis,prev in sleeves:
+    for side,sh,el,wr,oldaxis,up,back,phis,prev,cross in sleeves:
         shoulder=sh+(el-sh).normalized()*.025
         wrist=wr+(el-wr).normalized()*.006
         middle=el
@@ -139,12 +184,17 @@ def pattern(basis,rig,neck):
         # A rounded sleeve path through the flexing elbow. The inside of
         # the bend compresses without flipping the cross-section.
         steps=[.018,.038,.058,.078,.098]+list(np.linspace(.12,1,55))+[1.035]
-        # Keep a narrow second leaf on the outer shoulder. Its free edge
-        # follows the sleeve itself through the reach. Its underside returns
-        # onto the sleeve instead of bridging across an exposed armhole.
         root=list(prev)
-        sleeve_rings=[]
         inside=(fore-arm).normalized()
+        # Carry the armhole basis down the deltoid before aligning the
+        # sleeve to the humerus. Rotating the entire section in the first
+        # 9 mm produced a squared shelf behind the raised arm.
+        root_axis=oldaxis.copy()
+        back0,up0=back.copy(),up.copy()
+        sleeve_turn=root_axis.rotation_difference(arm)
+        from mathutils import Quaternion
+        identity=Quaternion()
+        fit=[verts[idx]-(shoulder+.083*(back0*math.cos(a)+up0*math.sin(a))) for idx,a in zip(root,phis)]
         for row,t in enumerate(steps,1):
             if t<=.43:center=shoulder.lerp(el,2*t);axis=arm
             elif t>=.57:center=el.lerp(wrist,2*t-1);axis=fore
@@ -154,10 +204,17 @@ def pattern(basis,rig,neck):
                 center=a*(1-f)**2+2*middle*(1-f)*f+b*f*f
                 axis=((el-a)*(1-f)+(b-el)*f).normalized()
             if t>=1:center=wrist+fore*(.007 if t>1 else 0)
-            rot=oldaxis.rotation_difference(axis);up=rot@up;back=rot@back;oldaxis=axis
+            if t<=.43:
+                blend=clamp(t/(.16+.13*cross))
+                blend=blend*blend*(3-2*blend)
+                turn=identity.slerp(sleeve_turn,blend)
+                up,back=turn@up0,turn@back0
+            else:
+                turn=arm.rotation_difference(axis)@sleeve_turn
+                up,back=turn@up0,turn@back0
             rad=float(np.interp(t,[0,.17,.33,.47,.58,.72,.90,1,1.045],[.083,.082,.068,.062,.064,.062,.052,.052,.047]))
             nextrow=[]
-            for ang in phis:
+            for h,ang in enumerate(phis):
                 dr=.0047*math.cos(5*ang+3*t)+.003*math.sin(3*ang-7*t)
                 # A standing seam at the top of the sleeve turns down into
                 # the arm. The underside continues as a softer stitched join.
@@ -176,33 +233,16 @@ def pattern(basis,rig,neck):
                 slack=.008*(math.sin(math.pi*min(t,1))**.8)
                 down=Vector((0,0,-1));gravity=down-axis*down.dot(axis)
                 point=center+radial*(rad+dr+pleat)+gravity*slack*(1+.5*radial.dot(gravity))
+                weight=clamp(1-t/(.255+.025*cross))
+                point+=fit[h]*(weight*weight*(3-2*weight))
                 nextrow.append(len(verts));verts.append(point)
             for h,a in enumerate(prev):
-                k=(h+1)%len(prev);faces.append((a,prev[k],nextrow[k],nextrow[h]));materials.append(1 if t>=.984 else (2 if .071<t<=.077 and math.sin(phis[h])>-.4 else 0))
-            if t<=.27:sleeve_rings.append((t,nextrow))
+                k=(h+1)%len(prev);faces.append((a,prev[k],nextrow[k],nextrow[h]));materials.append(1 if t>=.984 else 0)
             prev=nextrow
-        # Bias-cut shoulder flap. The hem hangs longer toward the outer
-        # upper arm. Its underside is fully seated on the garment beneath.
-        last=root
-        for frac,offset in ((.15,.004),(.47,.007),(.72,.009),(.88,.010),(1.,.010),(1.02,.003)):
-            ring=[]
-            for h,ang in enumerate(phis):
-                end=.128+.065*math.sin(ang)+.036*math.cos(2*ang+.72)+.016*math.cos(3*ang-.30)
-                depth=max(.019,end*frac)
-                rows=[(0,root),*sleeve_rings]
-                row=next(i for i in range(1,len(rows)) if rows[i][0]>=depth)
-                t0,r0=rows[row-1];t1,r1=rows[row]
-                surface=verts[r0[h]].lerp(verts[r1[h]],(depth-t0)/(t1-t0))
-                center=shoulder.lerp(el,2*depth)
-                n=(surface-center).normalized()
-                # Long flutes run out of the shoulder and collapse into an
-                # irregular hem. The cut falls nearer the body at its ends.
-                phase=3*ang+1.2*frac+(.7 if side=='R' else 0)
-                flute=(.010*math.cos(phase)+.005*math.cos(2*phase-.62))*math.sin(math.pi*min(1.,frac))**.75
-                offset_local=offset*(.23+.45*(.5+.5*math.cos(phase)))
-                ring.append(len(verts));verts.append(surface+n*(offset_local+flute))
-            for h,a in enumerate(last):
-                k=(h+1)%len(last);faces.append((a,last[k],ring[k],ring[h]))
-                materials.append(0 if frac<=1 else 2)
-            last=ring
+    # Press the allowances inside the common sewn edge. The previous
+    # overlapping flap emitted a small spike above each shoulder at the bars.
+    # Smooth only a narrow band around the stitch line. The neighboring
+    # torso, sleeve, lapel and cuff retain their original cloth forms.
+    seam_vertices={i for sleeve in sleeves for i in sleeve[-2]}
+    verts=press_seams(verts,faces,seam_vertices)
     return verts,faces,materials,torso_count

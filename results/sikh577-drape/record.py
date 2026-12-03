@@ -13,7 +13,17 @@ with p.scope():
     newer=D/f'c{n}-matched'
     judge=newer if (newer/'independent/raw.json').exists() else folder
     evidence=judge/'independent/receipt.json'
-    if evidence.exists():
+    if '--builder-rejected-runtime-failed' in sys.argv:
+        from movie_factory import output_review485 as eyes
+        with c.connect() as con:
+            events=eyes.events(con)
+        call='sikh555-'+newer.name+'-call'
+        failure=next(e for e in events if e['kind']=='call_closed' and e['data']['call']==call)
+        assert bad and '--within-window' in sys.argv and failure['data']['status']=='FAILED'
+        assert not evidence.exists() and not (newer/'independent/raw.json').exists()
+        critic={'visual_verdict':'NOT_QUALIFIED'}
+        p.write(newer/'independent/not-run.json',dict(status='NOT_RUN',failure=failure,decision='Builder rejection. No artistic clearance.'))
+    elif evidence.exists():
         critic=p.load(evidence)
     else:
         assert '--within-window' in sys.argv and bad and (judge/'independent/raw.json').exists()

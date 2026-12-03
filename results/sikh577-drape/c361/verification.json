@@ -1,0 +1,212 @@
+{
+  "cycle": 361,
+  "retained_head_rest_mesh": true,
+  "garment": {
+    "coat_faces": 40416,
+    "inward_wrist_travel_from_shoulder_m": {
+      "13": {
+        "L": -0.17337,
+        "R": -0.17337
+      },
+      "37": {
+        "L": -0.1756,
+        "R": -0.15025
+      },
+      "62": {
+        "L": -0.18146,
+        "R": -0.07873
+      },
+      "86": {
+        "L": -0.18853,
+        "R": 0.02941
+      },
+      "111": {
+        "L": -0.19555,
+        "R": 0.15914
+      },
+      "135": {
+        "L": -0.20073,
+        "R": 0.26524
+      },
+      "159": {
+        "L": -0.20396,
+        "R": 0.32959
+      },
+      "184": {
+        "L": -0.20554,
+        "R": 0.35481
+      },
+      "208": {
+        "L": -0.20595,
+        "R": 0.35883
+      }
+    },
+    "method": "Connected torso and set-in sleeves with common armhole vertices. Skin confined to the neck opening.",
+    "pose_support": {
+      "13": {
+        "L": {
+          "affected_vertices": 2581,
+          "max_shift_m": 0.03948,
+          "usable_rays": 156
+        },
+        "R": {
+          "affected_vertices": 2713,
+          "max_shift_m": 0.03948,
+          "usable_rays": 153
+        }
+      },
+      "37": {
+        "L": {
+          "affected_vertices": 2584,
+          "max_shift_m": 0.03948,
+          "usable_rays": 157
+        },
+        "R": {
+          "affected_vertices": 2707,
+          "max_shift_m": 0.03948,
+          "usable_rays": 152
+        }
+      },
+      "62": {
+        "L": {
+          "affected_vertices": 2590,
+          "max_shift_m": 0.03948,
+          "usable_rays": 157
+        },
+        "R": {
+          "affected_vertices": 2714,
+          "max_shift_m": 0.03948,
+          "usable_rays": 153
+        }
+      },
+      "86": {
+        "L": {
+          "affected_vertices": 2608,
+          "max_shift_m": 0.03948,
+          "usable_rays": 157
+        },
+        "R": {
+          "affected_vertices": 2689,
+          "max_shift_m": 0.03948,
+          "usable_rays": 156
+        }
+      },
+      "111": {
+        "L": {
+          "affected_vertices": 2624,
+          "max_shift_m": 0.03948,
+          "usable_rays": 157
+        },
+        "R": {
+          "affected_vertices": 2632,
+          "max_shift_m": 0.02991175404118869,
+          "usable_rays": 156
+        }
+      },
+      "135": {
+        "L": {
+          "affected_vertices": 2634,
+          "max_shift_m": 0.03948,
+          "usable_rays": 158
+        },
+        "R": {
+          "affected_vertices": 2363,
+          "max_shift_m": 0.02939572602369002,
+          "usable_rays": 158
+        }
+      },
+      "159": {
+        "L": {
+          "affected_vertices": 2648,
+          "max_shift_m": 0.03948,
+          "usable_rays": 157
+        },
+        "R": {
+          "affected_vertices": 1982,
+          "max_shift_m": 0.028562077742167923,
+          "usable_rays": 159
+        }
+      },
+      "184": {
+        "L": {
+          "affected_vertices": 2871,
+          "max_shift_m": 0.03948,
+          "usable_rays": 157
+        },
+        "R": {
+          "affected_vertices": 1746,
+          "max_shift_m": 0.026544749621689234,
+          "usable_rays": 159
+        }
+      },
+      "208": {
+        "L": {
+          "affected_vertices": 3076,
+          "max_shift_m": 0.03948,
+          "usable_rays": 157
+        },
+        "R": {
+          "affected_vertices": 1686,
+          "max_shift_m": 0.02566012696694397,
+          "usable_rays": 157
+        }
+      }
+    },
+    "sewn_neck_points": 217,
+    "strap_width_range_m": [
+      0.06199984666801835,
+      0.06200012761392386
+    ],
+    "tailoring_samples": [
+      13,
+      37,
+      62,
+      86,
+      111,
+      135,
+      159,
+      184,
+      208
+    ]
+  },
+  "hidden_donor": {
+    "faces": 54752,
+    "neck": "continuous collar sewn in posed space",
+    "sling": "constant width separate leather",
+    "source": "Elvaerwyn male boho top 1",
+    "vertices": 27618
+  },
+  "source_frame_cameras": true,
+  "index_to_cloth_target_m": 9.920469747844454e-07,
+  "dependency_check": {
+    "bindings": {},
+    "scope": "Images, libraries, cache_files, clips, sounds, fonts, volumes; not arbitrary node paths or complete simulation-cache closure"
+  },
+  "images": {
+    "front": {
+      "source_frame": 13,
+      "sha256": "dd86ea1e08bb70abc6df53cc15647d34bc13a605e64af2e5743ca6681c45c66f"
+    },
+    "left": {
+      "source_frame": 208,
+      "sha256": "2b4ac15f7aacc3d6030be76365a064805f4de2996a6399d7dcb2ed09dbe81a4a"
+    },
+    "right": {
+      "source_frame": 208,
+      "sha256": "1d72281e1b76bfe750d9cc1f121257b90c85075cdc2f2b13cf47b83c94850840"
+    },
+    "rear": {
+      "source_frame": 208,
+      "sha256": "b1144122793b94e5b0e6268d5f92be944b443a7172e473d16a762ebaab0a78fc"
+    },
+    "high-rear": {
+      "source_frame": 111,
+      "sha256": "484695c1dae039afdddf2abc2ddce0f63cada09aefa097bf7958bcd152c91212"
+    },
+    "covered": {
+      "source_frame": 13,
+      "sha256": "af2ce874e31b97419cd18a6b8d8cbfb505224d98fef6560f7176bbd2e1bb3a67"
+    }
+  },
+  "limits": "Six stills, including a mid-reach sample. Wrist orientation, cloth contact and visible collar fit require image review. No continuous movement or production lighting is asserted."
+}

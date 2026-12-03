@@ -1,0 +1,18 @@
+{
+  "hypothesis": "The seam is cut around the raised or lowered arm itself, placing the large flap over the biceps. The reference bears the outer fabric on the torso around an oblique armhole. Test that orientation before varying any decorative surface.",
+  "coverage": [
+    "mounted actual cameras",
+    "both sleeve states",
+    "neck and shoulder contact",
+    "retained actor identity"
+  ],
+  "target": "cloth surface and free-end connection",
+  "protected": [
+    "face_and_groom",
+    "forehead_seating",
+    "fixed_wearing_poses"
+  ],
+  "falsifier": "Any open rear neck, shoulder shell, folded or interpenetrating leather, or lost film reach blocks clearance.",
+  "responds_to": "drape577-judge-356",
+  "discriminating_test": "At the bars and ear, follow the upper edge back into the armpit. It must look supported by the shoulder, without a horizontal projecting cap. Preserve the neckline at the halfway reach and both leather edges."
+}

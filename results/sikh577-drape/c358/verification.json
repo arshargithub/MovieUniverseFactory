@@ -1,0 +1,102 @@
+{
+  "cycle": 358,
+  "retained_head_rest_mesh": true,
+  "garment": {
+    "coat_faces": 40416,
+    "inward_wrist_travel_from_shoulder_m": {
+      "13": {
+        "L": -0.17337,
+        "R": -0.17337
+      },
+      "37": {
+        "L": -0.1756,
+        "R": -0.15025
+      },
+      "62": {
+        "L": -0.18146,
+        "R": -0.07873
+      },
+      "86": {
+        "L": -0.18853,
+        "R": 0.02941
+      },
+      "111": {
+        "L": -0.19555,
+        "R": 0.15914
+      },
+      "135": {
+        "L": -0.20073,
+        "R": 0.26524
+      },
+      "159": {
+        "L": -0.20396,
+        "R": 0.32959
+      },
+      "184": {
+        "L": -0.20554,
+        "R": 0.35481
+      },
+      "208": {
+        "L": -0.20595,
+        "R": 0.35883
+      }
+    },
+    "method": "Connected torso and set-in sleeves with common armhole vertices. Skin confined to the neck opening.",
+    "sewn_neck_points": 217,
+    "strap_width_range_m": [
+      0.0619998520663226,
+      0.06200019808490888
+    ],
+    "tailoring_samples": [
+      13,
+      37,
+      62,
+      86,
+      111,
+      135,
+      159,
+      184,
+      208
+    ]
+  },
+  "hidden_donor": {
+    "faces": 54752,
+    "neck": "continuous collar sewn in posed space",
+    "sling": "constant width separate leather",
+    "source": "Elvaerwyn male boho top 1",
+    "vertices": 27618
+  },
+  "source_frame_cameras": true,
+  "index_to_cloth_target_m": 9.920469747844454e-07,
+  "dependency_check": {
+    "bindings": {},
+    "scope": "Images, libraries, cache_files, clips, sounds, fonts, volumes; not arbitrary node paths or complete simulation-cache closure"
+  },
+  "images": {
+    "front": {
+      "source_frame": 13,
+      "sha256": "016a3deb7d699703e43d816a6da5d4b0659ed48df60c2bce1c7859e0769a4abe"
+    },
+    "left": {
+      "source_frame": 208,
+      "sha256": "c965a0cc5da86b84977b2861d95a8eaeba2b7bb93490a50b42e3229f4242a725"
+    },
+    "right": {
+      "source_frame": 208,
+      "sha256": "bace2f1d53278178da4832725af752e8e268397b35a0e70d7a0676dbe2a98f57"
+    },
+    "rear": {
+      "source_frame": 208,
+      "sha256": "bedff35233f2b40a7e9e4223c3ac3839fdbc4624ead04908b6252499a90620bc"
+    },
+    "high-rear": {
+      "source_frame": 111,
+      "sha256": "eb7769b233ad3f3cebc02a523ac790725d669cf23facbce994ef1d04e1a58d28"
+    },
+    "covered": {
+      "source_frame": 13,
+      "sha256": "8d49bcecd757cebf7b4046532d614d850e03cb02eccbb21a85026db4f92750a2"
+    }
+  },
+  "limits": "Six stills, including a mid-reach sample. Wrist orientation, cloth contact and visible collar fit require image review. No continuous movement or production lighting is asserted."
+}

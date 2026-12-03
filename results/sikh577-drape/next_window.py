@@ -12,7 +12,8 @@ with p.scope():
     w=p.load(d/('sewn-window.json' if sewn else 'window.json'))
     w.update(responds_to=f'drape577-judge-{cycle}',hypothesis='The collar must enclose the body at the nape while the band loads the shoulder without sinking or arching away. Match the actual references as well as the ray controls.')
     if sewn:
-        w['hypothesis']='Test the continuous cut against the reference at the actual bars, midway to the ear and at the ear. Check the whole shoulder and overlap before funding another panel treatment.'
+        w['hypothesis']='The seam is cut around the raised or lowered arm itself, placing the large flap over the biceps. The reference bears the outer fabric on the torso around an oblique armhole. Test that orientation before varying any decorative surface.'
+        w['discriminating_test']='At the bars and ear, follow the upper edge back into the armpit. It must look supported by the shoulder, without a horizontal projecting cap. Preserve the neckline at the halfway reach and both leather edges.'
     target=d/f'window-after-{cycle}.json';p.write(target,w)
     method='continuous-pattern-to-motorcycle-poses' if sewn else 'pose-fitted-collar-and-cut-leather'
     c.governance(task,'checkpoint_open',dict(method=method,limit=5,plan=p.bind(target)),name)

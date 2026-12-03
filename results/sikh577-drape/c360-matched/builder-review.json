@@ -1,0 +1,74 @@
+{
+  "candidate": {
+    "artifacts": {
+      "approach_close": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c360-drape577-covered/frame.png",
+        "sha256": "2774fe41ab15861cbb1977981f6431da1523d28db1c73cc2efb7b45c0bbdcfc7"
+      },
+      "film_cameras": {
+        "path": "results/sikh577-drape/c360-matched/film-cameras.png",
+        "sha256": "0516c9662c6bcf3b015bdcc5919936d8e5947f62c0af2bfbd71742524f956bce"
+      },
+      "front": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c360-drape577-front/frame.png",
+        "sha256": "727254ee88cd7209a261224cb811e70d7efc81b8400bcf4d257ee4fd9d27fd8b"
+      },
+      "left": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c360-drape577-left/frame.png",
+        "sha256": "f1a5f4d0a5535944c4f94388acc645c50bedb9bc3adab5853b6ac5a73e7e2459"
+      },
+      "mid_reach": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c360-drape577-high-rear/frame.png",
+        "sha256": "b3459c660a134f9891dba23510216137304ec12681e25ce5f7e85ca9845416c7"
+      },
+      "native": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c360-drape577-dress/scene.blend",
+        "sha256": "f3a3214d8286543c2966c511aab32015c15416bffb8022e0514b39fdd1755a9c"
+      },
+      "rear": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c360-drape577-rear/frame.png",
+        "sha256": "7f4b1feb44d7b18079a6fddc8d045863058eef36199cdbaedd851edff1aee444"
+      },
+      "right": {
+        "path": ".runtime/factory-native/sikh552-rider-face-turban-c360-drape577-right/frame.png",
+        "sha256": "a231230c4bd6e1eeb230c54223129d2506fcfe690e6dc7de4270cd1c0072d7ab"
+      }
+    },
+    "version": "C360 riding costume"
+  },
+  "checks": [
+    {
+      "cell": "source",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "At both film cameras the dark coat reads as a cross-front jacket with loose sleeves. The sloping seam sits above a clothed upper arm. No gap separates the arm from the torso in the reach.",
+      "status": "PASS"
+    },
+    {
+      "cell": "portrait_form",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "From the bars the shoulder follows the arm into a fold rather than protruding above the sleeve. The lapel, leather and cloth remain distinct against the walnut front.",
+      "status": "PASS"
+    },
+    {
+      "cell": "opposite_form",
+      "criterion": "two_view_fit",
+      "mismatches": [
+        "The large open pocket is gone. At the far ear the rear shoulder is still squared at its lateral edge, with a broad level ridge under the leather that does not read like the shoulder in the source. The ear-side and halfway views are appreciably better."
+      ],
+      "observation": "The large open pocket is gone. At the far ear the rear shoulder is still squared at its lateral edge, with a broad level ridge under the leather that does not read like the shoulder in the source. The ear-side and halfway views are appreciably better.",
+      "status": "FAIL"
+    },
+    {
+      "cell": "brow",
+      "criterion": "two_view_fit",
+      "mismatches": [],
+      "observation": "The neck meets the narrower collar from behind, the turban and face stay clear, and the leather stays on top of the raised shoulder at the final reach.",
+      "status": "PASS"
+    }
+  ],
+  "cycle": 360,
+  "task": "sikh552-rider-face-turban",
+  "unit": "seated_jacket"
+}

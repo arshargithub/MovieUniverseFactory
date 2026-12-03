@@ -9,6 +9,9 @@ why='Fit an independent fixed-width leather strip and sewn collar to the evaluat
 target=f.target;loft=f.loft;names=['dress','front','left','right','rear','high-rear','covered']
 selected=loft.SEWN_EDIT if (D/'sewn-window.json').exists() else loft.POSED_EDIT
 if selected==loft.SEWN_EDIT:why='Build a patterned riding coat with shared sleeve and torso seams against the donor joints, fitted neck and motorcycle. Test its crossed front and shoulder support in both poses.'
+if (D/'outer-window.json').exists():
+    selected=loft.LAYER_EDIT
+    why='Support two distinct garments on the seated body. A sleeveless outer wrap follows the shoulder and chest over a continuous long-sleeved tunic; refit the bandolier to the outermost cloth. Inspect both endpoints and the halfway pose.'
 args=(f.args[0],selected,'drape577',why,[324,319])
 def stages(*aa):
     p.crown_plan.views[:]=names
@@ -46,4 +49,6 @@ with p.scope():
         p.articulate.admit_change=admit_retro
         orig=f.fit.admit
         f.fit.admit=lambda:orig('drape577-stage-'+str(c.state(task)['cycle']))
+        from bind_new_operation import bind_if_due
+        bind_if_due(sys.modules[__name__])
         p.articulate.dispatch_stage(*args)

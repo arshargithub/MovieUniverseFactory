@@ -342,7 +342,7 @@ def native_operation(root, state, step, recipe, prior_runs, prior_reviews, *, pa
                       and state['brief'].get('micro_unit555', {}).get('unit') == 'released_shamla'
                       and bool(state['brief'].get('checkpoint569')))
         jacket_fit = (unit_id == "seated_jacket_shoulder" and kinds == {"sikh_rider_surface_loft"}
-                      and recipe["edits"][0].get("phase") in {"seated_weighted_jacket", "posed_shoulder_and_independent_leather", "pattern_cut_riding_coat"}
+                      and recipe["edits"][0].get("phase") in {"seated_weighted_jacket", "posed_shoulder_and_independent_leather", "pattern_cut_riding_coat", "outer_wrap_over_riding_tunic"}
                       and state["brief"].get("micro_unit555", {}).get("unit") == "seated_jacket"
                       and bool(state["brief"].get("checkpoint569")))
         pattern_fit = (unit_id == 'fixed_width_shamla_fit' and kinds == {'sikh_rider_surface_loft'}

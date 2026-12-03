@@ -145,5 +145,34 @@
         }
       ]
     }
+  },
+  "outer578": {
+    "task": "sikh552-rider-face-turban",
+    "method": "sleeveless-outer-wrap-over-complete-tunic",
+    "after": "drape577-judge-362",
+    "director": {
+      "path": "results/sikh577-drape/director.txt",
+      "sha256": "8addf3490c31fc2f2d17bae7a03b889021a86e0ce5abb95f1bb836a0f488f3a6"
+    },
+    "disposition": {
+      "path": "results/sikh577-drape/retire-362.json",
+      "sha256": "9087ecda6f04b4a31bca97036e36d004ccc2ca9470a8d9d05707e50b163d5023"
+    },
+    "baseline": {
+      "path": ".runtime/factory-native/sikh552-rider-face-turban-c307-meridians568-dress/scene.blend",
+      "sha256": "5345d4ff2a6293568e91991b6099840a7097349afb10ca45b89163e378b69ad4"
+    },
+    "target": "cloth surface and free-end connection",
+    "limit": 5,
+    "total_limit": 15,
+    "recipe": {
+      "edits": [
+        {
+          "kind": "sikh_rider_surface_loft",
+          "target": "Sikh rider head",
+          "phase": "outer_wrap_over_riding_tunic"
+        }
+      ]
+    }
   }
 }
