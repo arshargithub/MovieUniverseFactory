@@ -45,3 +45,10 @@ when the model receives only the parent intent and image roles. Treat disagreeme
 between a colour pixel and an estimated surface ID as a reason to inspect the
 material and adjacent pixels under the actual lighting. Distinguish it from a
 confirmed visible defect.
+
+When one view hides a junction that another reveals, register each required
+landmark in its native camera and include its bounds in the actual detail crop.
+Review both ears or other affected counterparts separately if either can hide a
+defect. Check the whole view as well. Record an absolute observation and floor
+for each required region on the incumbent and the trial. A preferred incumbent
+can carry the same defect. A comparative hold cannot clear it for downstream use.
