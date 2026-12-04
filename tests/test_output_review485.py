@@ -549,3 +549,17 @@ def test_intended_and_revealing_coverage_cannot_be_pooled_across_form_cells(case
                                  packet['views'], packet['references'])
     with pytest.raises(ValueError, match='WHOLE_FORM_VIEWS'):
         o.prepare(case['c'], packet, 'split-coverage')
+
+
+def test_new_visual_mandate_reaches_reviewer_without_changing_frozen_packet(case):
+    from movie_factory.blind_form_review import comparison_references, OUTCOME_INSTRUCTIONS
+    original = case['packet']
+    references = [dict(original['references'][0], whole_form_authority=True)]
+    revised = o.packet_from_state(case['state'],original['candidate'],original['domain'],
+                                  original['builder'],original['views'],comparison_references(references))
+    original_input, original_images = o.model_input(original)
+    new_input, new_images = o.model_input(revised)
+    assert OUTCOME_INSTRUCTIONS in new_input['image_order'][0]['limits']
+    assert OUTCOME_INSTRUCTIONS not in original_input['image_order'][0]['limits']
+    assert OUTCOME_INSTRUCTIONS not in references[0]['limits']
+    assert new_images == original_images

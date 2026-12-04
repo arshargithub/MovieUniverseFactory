@@ -1,0 +1,81 @@
+"""Outcome comparison for reversible, reference-led appearance corrections."""
+
+OUTCOME_INSTRUCTIONS = (
+    "Begin with the governing reference images. Describe the visible relationships that "
+    "give the subject its recognizable form at the intended framing. Judge the finished "
+    "appearance; a description of the production request or evidence of a change does "
+    "not establish a visual match. Inspect the adjacent shapes, negative spaces, material "
+    "boundaries and silhouette as well as the named feature. Identify where a difference "
+    "starts and ends, how it reads at shot size and whether a revealing view supports it. "
+    "Allow differences of identity, perspective, lighting, textile variation and stylization "
+    "within the reference's stated role. Treat a clearly visible material regression as "
+    "blocking. Reserve unobservable for a required relationship the images cannot show."
+)
+
+
+def comparison_prompt(subject, references, views):
+    """The caller retains revision identities. The model sees the same brief for either order."""
+    return dict(
+        subject=subject,
+        image_order=references + views,
+        instructions=OUTCOME_INSTRUCTIONS + (
+            " These are two anonymized alternatives, A and B. First compare each to the "
+            "reference independently, then choose the closer one, tie or unobservable. "
+            "Either, both or neither may meet the production floor. Do not infer chronology. "
+            "An intentional change can still damage the whole appearance. A tie is legitimate "
+            "when there is no consequential difference at the intended scale. Before deciding, "
+            "give the strongest visible evidence against your preferred option. Return JSON "
+            "with preference (A/B/tie/unobservable), A and B (each containing floor "
+            "pass/fail/unobservable, observation and adjacent_effect), deciding_evidence "
+            "and strongest_counterevidence. Localize differences by view and region."
+        ),
+    )
+
+
+def disposition(result, candidate):
+    """A relative win alone cannot clear a candidate. A tie supplies no improvement evidence."""
+    if candidate not in ('A', 'B'):
+        raise ValueError('Unknown candidate')
+    other = 'B' if candidate == 'A' else 'A'
+    for key in ('A', 'B'):
+        row = result.get(key, {})
+        if (row.get('floor') not in ('pass', 'fail', 'unobservable')
+                or not all(isinstance(row.get(k), str) and row[k].strip()
+                           for k in ('observation', 'adjacent_effect'))):
+            return 'unverified'
+    if not all(isinstance(result.get(k), str) and result[k].strip()
+               for k in ('deciding_evidence', 'strongest_counterevidence')):
+        return 'unverified'
+    preference = result.get('preference')
+    if preference not in ('A', 'B', 'tie', 'unobservable'):
+        return 'unverified'
+    if result[candidate]['floor'] == 'fail' or preference == other:
+        return 'hold'
+    if result[candidate]['floor'] == 'unobservable' or preference == 'unobservable':
+        return 'unverified'
+    return 'eligible_for_scoped_review' if preference == candidate else 'no_visible_gain'
+
+
+def reversed_order_disposition(first, candidate_slot, reversed_result):
+    """An optional order-control replay must agree after identities are restored."""
+    first_call = disposition(first, candidate_slot)
+    second_slot = 'B' if candidate_slot == 'A' else 'A'
+    second_call = disposition(reversed_result, second_slot)
+    if first_call != second_call:
+        return 'unverified'
+    if first.get('preference') in ('A', 'B'):
+        mirrored_preference = 'B' if first['preference'] == 'A' else 'A'
+        if reversed_result.get('preference') != mirrored_preference:
+            return 'unverified'
+    return first_call
+
+
+def comparison_references(references):
+    """Carry the visual mandate in new packets without invalidating sealed receipts."""
+    return [
+        {**ref, 'limits': ref['limits'] + ' ' + OUTCOME_INSTRUCTIONS
+         + ' Give the strongest visible evidence against your judgment. Describe each '
+           'material junction at both ends, then judge its consequence at intended scale.'}
+        if ref.get('whole_form_authority') else dict(ref)
+        for ref in references
+    ]

@@ -400,10 +400,17 @@ def execute(folder,state,unit,observation,*,held=False,checks=None):
         native=q['candidate']['artifacts']['native'],scope=q['domain'],calls=1,purpose='production',provider='Existing tool-free ChatGPT-authenticated Sol 6.1 High runtime.'))
     with closing(c.connect()) as con:events=eyes.events(con)
     if not any(e['id']==prefix for e in events):eyes.authorize_calls(c,bind(grant),1,'production',prefix)
-    packet=eyes.packet_from_state(state,q['candidate'],q['domain'],'01a0878c-e7a2-75e0-873c-c31d97f879a1',q['views'],q['references'],set(q['criteria']))
     dest=base/'request.json'
-    if not dest.exists():write_once(dest,dict(request=eyes.prepare(c,packet,prefix+'-packet')))
-    req=load(dest)['request'];prompt,images=eyes.model_input(packet);write_once(base/'input.json',dict(prompt=prompt,images=images))
+    if dest.exists():
+        req=load(dest)['request']
+        packet=next(e['data']['packet'] for e in events if e['kind']=='request' and e['data']['request']==req)
+        if packet['candidate']!=q['candidate']:
+            raise ValueError('Frozen independent request belongs to a different native candidate')
+    else:
+        from movie_factory.blind_form_review import comparison_references
+        packet=eyes.packet_from_state(state,q['candidate'],q['domain'],'01a0878c-e7a2-75e0-873c-c31d97f879a1',q['views'],comparison_references(q['references']),set(q['criteria']))
+        req=eyes.prepare(c,packet,prefix+'-packet');write_once(dest,dict(request=req))
+    prompt,images=eyes.model_input(packet);write_once(base/'input.json',dict(prompt=prompt,images=images))
     raw=base/'raw.json'
     if not raw.exists():eyes.run_frozen(c,prefix,prompt,images,Path(tempfile.mkdtemp(dir='/private/tmp',prefix='rider555-')),ROOT/raw,prefix+'-call',request=req)
     result=load(raw)['result']
