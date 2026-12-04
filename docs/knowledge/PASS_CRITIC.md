@@ -35,3 +35,13 @@ Keep artwork differences that read only at inspection magnification in context
 by returning to shot size. A stable preference on one frozen pair is a
 regression test. Qualification also requires a new pair and an acceptable
 control so that indiscriminate rejection cannot earn credit.
+
+For a correction inside a larger inherited task, inspect the exact outgoing
+critic prompt before submitting it. The governing image role must state the
+current audience-visible relationship and the views that can show it. Keep the
+parent's wider acceptance criteria and record any separate findings against
+those criteria. A work-package title or private scope field is insufficient
+when the model receives only the parent intent and image roles. Treat disagreement
+between a colour pixel and an estimated surface ID as a reason to inspect the
+material and adjacent pixels under the actual lighting. Distinguish it from a
+confirmed visible defect.

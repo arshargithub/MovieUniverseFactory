@@ -23,3 +23,22 @@ differences, the character's own temple width and lighting can differ from
 the artwork. A simple improvement in straightness can still create a sharp
 lining tip, an ear pocket or a lifted lower hem. A better contour trace
 alone did not clear C457.
+
+The later material test found an additional limitation in the native-ray check.
+A ray can hit navy cloth while its antialiased colour pixel includes neighbouring
+skin. In C469 five rows flagged on the viewer's left. The matched enlarged colour
+frame did not show the hanging gold point seen in C448. At x348, y256 the winding
+raster sampled indigo [25, 24, 47] while the lit frame measured [104, 77, 61].
+The geometry and UV projection is an approximation to the shaded pixel. Report
+this as a localized inspection flag. It cannot establish pigment identity or
+reject the frame by itself. The frontal colour control and the portrait view
+must establish whether a triangle of material is visible. C469 was rejected for
+a separate, verifiable defect: isolated violet patches above the opposite ear.
+The original and C468 controls did not contain those patches.
+
+When assembling a blind review, inspect the final model-facing brief. In this
+rider's inherited apparel task the original intent covered the lower face and
+shoulder. The packet's internal domain description did not reach the model.
+Name the active visual question and the geographic extent of its reference in
+the actual transmitted image roles. Keep the full parent criterion intact and
+report its failures separately. A local brow judgment cannot clear the outfit.
