@@ -42,3 +42,15 @@ shoulder. The packet's internal domain description did not reach the model.
 Name the active visual question and the geographic extent of its reference in
 the actual transmitted image roles. Keep the full parent criterion intact and
 report its failures separately. A local brow judgment cannot clear the outfit.
+
+A held-out garment trial exposed two ways a front-only material test can miss a
+real defect. In C477 the local forehead grid found one connected band while the
+complete head visibly had a separate buff patch above the apex. C478 removed
+that patch in all three complete native views, yet still hooked the far lip
+in the portrait. Its frontal reference trace improved on both sides. The
+builder withheld C478. Two fresh anonymous reads in reversed order both
+preferred C400 and failed C478, independently citing a step on the opposite
+side of the frontal opening. A visible defect identified by either review
+is sufficient to withhold. Record different localizations separately.
+For paired corrections, give both reviewers revealing views of the junction
+on each relevant side, alongside the complete head and its intended framing.
