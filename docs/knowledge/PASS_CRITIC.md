@@ -52,3 +52,16 @@ Review both ears or other affected counterparts separately if either can hide a
 defect. Check the whole view as well. Record an absolute observation and floor
 for each required region on the incumbent and the trial. A preferred incumbent
 can carry the same defect. A comparative hold cannot clear it for downstream use.
+An explicit Director rejection remains binding for that exact artifact and
+visible region. Keep the label out of the blind packet. After unblinding,
+record whether each order actually recognized the known problem. A missed
+control limits what the critic can qualify, even if its preferred image looks
+reasonable; it never reinstates the rejected incumbent.
+When both orders clear a Director-rejected feature, suspend comparative
+qualification for that feature. Test absolute recognition once on unlabeled
+whole views with their complete detail crops. Use a known rejected angle
+and a known sound angle only when their labels have independent authority.
+To check a repair, freeze its identity and the controls before adding the
+unlabeled repair to a fresh absolute test. Record each observation separately.
+Keep this diagnostic distinct from the original release decision. A passing
+diagnostic on the motivating example does not qualify a new class of work.

@@ -104,3 +104,17 @@ def test_retaining_an_incumbent_requires_its_own_revealing_view():
     assert retained_form_floor({'B':good},'B',{'A':missing},('opposite_ear',))=='unverified'
     assert retained_form_floor({'B':good},'B',{'A':bad},('opposite_ear',))=='hold'
     assert retained_form_floor({'B':good},'B',{'A':good},('opposite_ear',))=='pass'
+
+
+def test_director_rejected_native_is_a_control_even_when_both_models_prefer_the_repair():
+    from movie_factory.blind_form_review import require_rejected_region_control
+    src = {'A': {'native':'new'}, 'B': {'native':'original'}}
+    control = {'native':'original', 'region':'ear'}
+    good = {'regions':{'ear':{'floor':'pass','observation':'Fits'}}}
+    bad = {'regions':{'ear':{'floor':'fail','observation':'Unattached lower point'}}}
+    first, second = {'A':good,'B':bad}, {'A':bad,'B':good}
+    require_rejected_region_control(src, first, second, control)
+    with pytest.raises(ValueError, match='known regional rejection'):
+        require_rejected_region_control(src, first, {'A':good,'B':good}, control)
+    with pytest.raises(ValueError, match='Unidentified'):
+        require_rejected_region_control(src, first, second, {**control,'native':'other'})

@@ -1,5 +1,7 @@
 """Outcome comparison for reversible, reference-led appearance corrections."""
 
+from pathlib import Path
+
 OUTCOME_INSTRUCTIONS = (
     "Begin with the governing reference images. Describe the visible relationships that "
     "give the subject its recognizable form at the intended framing. Judge the finished "
@@ -121,12 +123,26 @@ def comparison_references(references):
     ]
 
 
+def require_rejected_region_control(sources, first, reversal, control):
+    """A critic that clears a known defect in either order cannot certify its repair."""
+    slots = [s for s in ('A', 'B') if sources[s]['native'] == control['native']]
+    if len(slots) != 1:
+        raise ValueError('Unidentified Director control in the frozen comparison')
+    first_slot = slots[0]
+    second_slot = 'B' if first_slot == 'A' else 'A'
+    for result, slot in ((first, first_slot), (reversal, second_slot)):
+        finding = result.get(slot, {}).get('regions', {}).get(control['region'], {})
+        if finding.get('floor') != 'fail' or not str(finding.get('observation') or '').strip():
+            raise ValueError('Critic did not reproduce the known regional rejection')
+
+
 def require_declared_comparison(folder, native, read, bind):
     """Check a predeclared order control on the exact native before promotion."""
     plan_path = folder / 'order-control-plan.json'
     if not plan_path.exists():
         return
-    if read(plan_path)['native'] != native:
+    plan = read(plan_path)
+    if plan['native'] != native:
         raise ValueError('Comparison plan belongs to a different native')
     verdict = read(folder / 'comparison-verdict.json')
     inputs = {}
@@ -140,6 +156,12 @@ def require_declared_comparison(folder, native, read, bind):
     slots = [slot for slot in ('A', 'B') if sources[slot]['native'] == native]
     if len(slots) != 1:
         raise ValueError('Comparison does not uniquely identify this native')
-    actual = reversed_order_disposition(inputs['first_call']['result'], slots[0], inputs['second_call']['result'], read(plan_path).get('regions', ()))
+    first, second = inputs['first_call']['result'], inputs['second_call']['result']
+    for control in plan.get('rejected_region_controls', ()):
+        record = control['director']
+        if bind(Path(record['path'])) != record or control['region'] not in plan['regions']:
+            raise ValueError('Invalid Director rejection evidence for comparison')
+        require_rejected_region_control(sources, first, second, control)
+    actual = reversed_order_disposition(first, slots[0], second, plan.get('regions', ()))
     if actual != 'eligible_for_scoped_review' or verdict['controlled'] != actual:
         raise ValueError('The blinded comparison does not establish a visible improvement')
