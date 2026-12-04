@@ -94,3 +94,13 @@ def test_preferred_baseline_cannot_clear_a_shared_or_unobserved_ear_defect():
     for slot in ('A','B'):
         data[slot]['regions']['far_ear'] = dict(floor='fail', observation='visible cloth prong')
     assert regional_disposition(data, 'A', ('far_ear',)) == 'hold'
+
+
+def test_retaining_an_incumbent_requires_its_own_revealing_view():
+    from movie_factory.blind_form_review import retained_form_floor
+    good=dict(floor='pass', regions={'opposite_ear':dict(floor='pass',observation='Visible turn')})
+    missing=dict(floor='pass', regions={})
+    bad=dict(floor='pass', regions={'opposite_ear':dict(floor='fail',observation='Flap standing away')})
+    assert retained_form_floor({'B':good},'B',{'A':missing},('opposite_ear',))=='unverified'
+    assert retained_form_floor({'B':good},'B',{'A':bad},('opposite_ear',))=='hold'
+    assert retained_form_floor({'B':good},'B',{'A':good},('opposite_ear',))=='pass'

@@ -79,6 +79,21 @@ def regional_disposition(result, candidate, regions):
     return disposition(result, candidate)
 
 
+def retained_form_floor(first, first_slot, reversal, regions):
+    """Absolute evidence for carrying an incumbent forward after a comparison."""
+    opposite = 'B' if first_slot == 'A' else 'A'
+    statuses = []
+    for result, slot in ((first, first_slot), (reversal, opposite)):
+        row = result.get(slot, {})
+        statuses.append(row.get('floor'))
+        for key in regions:
+            finding = row.get('regions', {}).get(key, {})
+            statuses.append(finding.get('floor') if finding.get('observation') else None)
+    if 'fail' in statuses:
+        return 'hold'
+    return 'pass' if statuses and all(status == 'pass' for status in statuses) else 'unverified'
+
+
 def reversed_order_disposition(first, candidate_slot, reversed_result, regions=()):
     """An optional order-control replay must agree after identities are restored."""
     first_call = regional_disposition(first, candidate_slot, regions)
