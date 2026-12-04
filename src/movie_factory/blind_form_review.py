@@ -56,11 +56,34 @@ def disposition(result, candidate):
     return 'eligible_for_scoped_review' if preference == candidate else 'no_visible_gain'
 
 
-def reversed_order_disposition(first, candidate_slot, reversed_result):
+def require_region_coverage(camera, crop, landmark_camera, bounds):
+    """Fail before review if the stated detail does not include the full landmark."""
+    if (camera != landmark_camera or not (crop[0] <= bounds[0] < bounds[2] <= crop[2]
+                                         and crop[1] <= bounds[1] < bounds[3] <= crop[3])):
+        raise ValueError('Detail crop omits part of the required landmark')
+
+
+def regional_disposition(result, candidate, regions):
+    """A shared fault can disqualify both options, including an incumbent."""
+    for name in regions:
+        for slot in ('A', 'B'):
+            finding = result.get(slot, {}).get('regions', {}).get(name, {})
+            if (finding.get('floor') not in ('pass', 'fail', 'unobservable')
+                    or not str(finding.get('observation') or '').strip()):
+                return 'unverified'
+        status = result[candidate]['regions'][name]['floor']
+        if status == 'fail':
+            return 'hold'
+        if status == 'unobservable':
+            return 'unverified'
+    return disposition(result, candidate)
+
+
+def reversed_order_disposition(first, candidate_slot, reversed_result, regions=()):
     """An optional order-control replay must agree after identities are restored."""
-    first_call = disposition(first, candidate_slot)
+    first_call = regional_disposition(first, candidate_slot, regions)
     second_slot = 'B' if candidate_slot == 'A' else 'A'
-    second_call = disposition(reversed_result, second_slot)
+    second_call = regional_disposition(reversed_result, second_slot, regions)
     if first_call != second_call:
         return 'unverified'
     if first.get('preference') in ('A', 'B'):
@@ -102,6 +125,6 @@ def require_declared_comparison(folder, native, read, bind):
     slots = [slot for slot in ('A', 'B') if sources[slot]['native'] == native]
     if len(slots) != 1:
         raise ValueError('Comparison does not uniquely identify this native')
-    actual = reversed_order_disposition(inputs['first_call']['result'], slots[0], inputs['second_call']['result'])
+    actual = reversed_order_disposition(inputs['first_call']['result'], slots[0], inputs['second_call']['result'], read(plan_path).get('regions', ()))
     if actual != 'eligible_for_scoped_review' or verdict['controlled'] != actual:
         raise ValueError('The blinded comparison does not establish a visible improvement')

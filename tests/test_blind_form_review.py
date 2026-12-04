@@ -73,3 +73,24 @@ def test_declared_control_cannot_be_overridden_by_a_pass_label(tmp_path):
     store('reversed-form.json', {'result': observed('tie', 'pass')})
     with pytest.raises(ValueError, match='evidence changed'):
         require_declared_comparison(tmp_path, native, read, bind)
+
+
+def test_an_ear_can_be_missing_from_an_opposite_view_detail():
+    from movie_factory.blind_form_review import require_region_coverage
+    import pytest
+    ear = (423, 279, 466, 318)
+    with pytest.raises(ValueError):
+        require_region_coverage('high-rear', (332, 191, 409, 273), 'high-rear', ear)
+    require_region_coverage('high-rear', (390, 250, 487, 337), 'high-rear', ear)
+
+
+def test_preferred_baseline_cannot_clear_a_shared_or_unobserved_ear_defect():
+    from movie_factory.blind_form_review import regional_disposition
+    data = {slot: dict(floor='pass', observation='coherent brow',
+                       adjacent_effect='closed edges', regions={})
+            for slot in ('A', 'B')}
+    data.update(preference='A', deciding_evidence='full sequence', strongest_counterevidence='ear')
+    assert regional_disposition(data, 'A', ('far_ear',)) == 'unverified'
+    for slot in ('A','B'):
+        data[slot]['regions']['far_ear'] = dict(floor='fail', observation='visible cloth prong')
+    assert regional_disposition(data, 'A', ('far_ear',)) == 'hold'
