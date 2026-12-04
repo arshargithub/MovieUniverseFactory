@@ -74,8 +74,10 @@ def comparison_references(references):
     """Carry the visual mandate in new packets without invalidating sealed receipts."""
     return [
         {**ref, 'limits': ref['limits'] + ' ' + OUTCOME_INSTRUCTIONS
-         + ' Give the strongest visible evidence against your judgment. Describe each '
-           'material junction at both ends, then judge its consequence at intended scale.'}
+         + ' Give the strongest visible evidence against your judgment. Where a junction '
+           'defines the referenced form, trace its visible extent and ends. Judge the '
+           'consequence at intended scale. Keep concealed or unspecified details outside '
+           'the artistic floor unless the active brief requires them.'}
         if ref.get('whole_form_authority') else dict(ref)
         for ref in references
     ]
