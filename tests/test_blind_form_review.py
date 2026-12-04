@@ -39,3 +39,37 @@ def test_an_order_sensitive_comparison_cannot_advance():
     first = observed('A', 'pass')
     assert reversed_order_disposition(first, 'B', observed('A','pass')) == 'unverified'
     assert reversed_order_disposition(first, 'B', observed('B','pass')) == 'hold'
+
+
+def test_declared_control_cannot_be_overridden_by_a_pass_label(tmp_path):
+    import hashlib
+    import json
+    from movie_factory.blind_form_review import require_declared_comparison
+
+    def bind(path):
+        return {'path': str(path), 'sha256': hashlib.sha256(path.read_bytes()).hexdigest()}
+
+    def read(path):
+        return json.loads(path.read_text())
+
+    def store(name, value):
+        path = tmp_path / name
+        path.write_text(json.dumps(value))
+        return bind(path)
+
+    native = {'path': 'rider.blend', 'sha256': 'frozen'}
+    store('order-control-plan.json', {'native': native})
+    decision = {'controlled': 'eligible_for_scoped_review'}
+    decision['mapping'] = store('pair-sources.json', {'sources': {'B': {'native': native}, 'A': {'native': {'path':'other'}}}})
+    decision['first_call'] = store('independent-form.json', {'result': observed('tie', 'pass')})
+    decision['second_call'] = store('reversed-form.json', {'result': observed('tie', 'pass')})
+    store('comparison-verdict.json', decision)
+    with pytest.raises(ValueError, match='visible improvement'):
+        require_declared_comparison(tmp_path, native, read, bind)
+    decision['first_call'] = store('independent-form.json', {'result': observed('B', 'pass')})
+    decision['second_call'] = store('reversed-form.json', {'result': observed('A', 'pass')})
+    store('comparison-verdict.json', decision)
+    require_declared_comparison(tmp_path, native, read, bind)
+    store('reversed-form.json', {'result': observed('tie', 'pass')})
+    with pytest.raises(ValueError, match='evidence changed'):
+        require_declared_comparison(tmp_path, native, read, bind)

@@ -79,3 +79,27 @@ def comparison_references(references):
         if ref.get('whole_form_authority') else dict(ref)
         for ref in references
     ]
+
+
+def require_declared_comparison(folder, native, read, bind):
+    """Check a predeclared order control on the exact native before promotion."""
+    plan_path = folder / 'order-control-plan.json'
+    if not plan_path.exists():
+        return
+    if read(plan_path)['native'] != native:
+        raise ValueError('Comparison plan belongs to a different native')
+    verdict = read(folder / 'comparison-verdict.json')
+    inputs = {}
+    for key, filename in [('first_call', 'independent-form.json'),
+                          ('second_call', 'reversed-form.json'), ('mapping', 'pair-sources.json')]:
+        path = folder / filename
+        if bind(path) != verdict[key]:
+            raise ValueError('Frozen comparison evidence changed')
+        inputs[key] = read(path)
+    sources = inputs['mapping']['sources']
+    slots = [slot for slot in ('A', 'B') if sources[slot]['native'] == native]
+    if len(slots) != 1:
+        raise ValueError('Comparison does not uniquely identify this native')
+    actual = reversed_order_disposition(inputs['first_call']['result'], slots[0], inputs['second_call']['result'])
+    if actual != 'eligible_for_scoped_review' or verdict['controlled'] != actual:
+        raise ValueError('The blinded comparison does not establish a visible improvement')

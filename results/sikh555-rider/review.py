@@ -394,6 +394,8 @@ def execute(folder,state,unit,observation,*,held=False,checks=None):
                  checks=checks if checks is not None else [dict(criterion=CRIT,cell='source',status='FAIL' if held else 'PASS',observation=observation,mismatches=[])])
     report=folder/'builder-review.json';write_once(report,builder)
     if not held:
+        from movie_factory.blind_form_review import require_declared_comparison
+        require_declared_comparison(folder,q['candidate']['artifacts']['native'],load,bind)
         ordered_units555.builder(c,TASK,bind(report),prefix+'-builder')
     base=folder/'independent';base.mkdir(exist_ok=True);grant=base/'assignment.json'
     write_once(grant,dict(task=TASK,cycle=cycle,director_request=bind(D5/'director.txt'),authority=bind(D5/'director.txt'),
