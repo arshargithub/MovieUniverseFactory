@@ -274,3 +274,5 @@ are not Director AV approval. No generic new cycle grant clears retirement.
 Lightweight routes remain lightweight. `context_hygiene current` uses explicit397
 adoption without repinning or clearing legacy307. Read the measured qualification
 and limitations before claiming savings, artistic readiness or reduced inputs.
+
+For a reference-led appearance correction that previously escaped review, apply the anonymized comparison in docs/knowledge/PASS_CRITIC.md before promoting a replacement. The builder owns procedure and measurements. The critic judges reference fidelity, the whole form and collateral changes from neutral imagery. Bind the comparison and its verdict to the exact revisions. A scoped pass for a readable feature cannot clear adjacent material defects.
