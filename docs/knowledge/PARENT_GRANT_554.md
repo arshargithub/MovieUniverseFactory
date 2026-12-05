@@ -15,3 +15,37 @@ When a critic flags an adjacent feature, compare it with the untouched source in
 A method stop retires a method. The builder owns switching to another viable method that fits the approved outcome, quality floor, resources and grant. Record the failed evidence, alternative, expected difference and first falsifying test, admit that test on the existing ledger and execute it. A new handler, donor, fitting technique or reversible pose study is a tactical change when its prerequisites are authorized. An empty method registry or an exhausted child window alone cannot end the parent pass.
 
 Before a stopped handoff with cycles remaining, classify each viable alternative. Continue an authorized alternative internally. For a blocked one, identify the specific external dependency, material change to the approved result, missing authority, or evidence that makes the alternative impractical. Include the consequence and its source. The controller checks those declarations; the builder remains responsible for finding alternatives and judging their viability.
+
+### Immediately before a final production reply
+
+Ask “If the Director gave no reply, what useful action could I take next
+within this grant?” Check the outstanding parent outcomes, including independent
+work. A useful action advances an outcome or tests a specific uncertainty.
+Repeating a retired method or resubmitting the same evidence for a preferred
+verdict does neither. An ordinary question can receive a progress reply. An
+explicit request to stop or discuss first takes effect immediately, including
+when tools are unavailable.
+
+From the checkout root, run the check on the existing production task:
+
+    .venv/bin/python -m movie_factory.parent_handoff554 --task TASK --next-action "Concrete authorized action"
+
+A continue result means execute that action. With no proposed reason or action
+the check defaults to reassessing the parent, and withholds final handoff.
+For an integrated package, genuine Director decision or external blocker, or
+exhaustion of the parent grant, use the normal handoff evidence:
+
+    .venv/bin/python -m movie_factory.parent_handoff554 --task TASK --reason REASON --cycle N --evidence BINDINGS.json --id EVENT
+
+BINDINGS.json is the same evidence mapping used by Controller.handoff438. Reuse
+it and its event ID when they are current. The command runs that validator and
+returns its receipt ID. Only exit 0 permits the proposed production handoff.
+Exit 2 means the turn stays active: follow the next action or resolve the
+reported validation issue. A technical failure of this command supplies no
+artistic verdict. A child window ending cannot establish parent exhaustion.
+At actual grant exhaustion apply the existing retained-progress render rule.
+
+This check governs supported handoffs and the operator's choice to end a chat
+turn. The desktop client's final-message channel is outside repository control.
+An engineering-only recommendation or implementation can be delivered upon
+completion of its own scope.
